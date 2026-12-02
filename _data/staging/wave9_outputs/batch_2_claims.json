@@ -1,0 +1,1602 @@
+{
+  "verdicts": [
+    {
+      "claim_id": "CLM-0574",
+      "proposed_mechanism": "Activating or inhibiting carbonic anhydrase shifts the local rate of CO2-to-carbonic-acid conversion, altering tissue CO2 tension to regulate bone mineralization, neural excitability, and cellular water balance.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Human genetic deficiency syndromes, clinical pharmacology, and endocrine physiology confirm that the 15 human alpha-carbonic anhydrase (CA) isoforms play major physiological roles across bone remodeling, neuronal excitability, and epithelial fluid transport ([Supuran, 2008, Curr Pharm Des](https://pubmed.ncbi.nlm.nih.gov/18336305/); [Supuran, 2025, ACS Med Chem Lett](https://pubmed.ncbi.nlm.nih.gov/41089480/)). First, CA II is indispensable for osteoclast-mediated bone resorption: autosomal recessive CA II deficiency causes osteopetrosis (abnormally dense, sclerotic bone) alongside renal tubular acidosis and cerebral calcification—though contrary to Peat's implication of healthy 'strength,' CA II-deficient osteopetrotic bone is structurally brittle and prone to frequent fractures ([Sly et al., 1991, Clin Biochem](https://pubmed.ncbi.nlm.nih.gov/1959222/); [Shah et al., 2004, Hum Mutat](https://pubmed.ncbi.nlm.nih.gov/15300855/)). Second, brain CA isoforms strongly modulate neuronal excitability—controlling depolarizing GABA_A bicarbonate efflux and synaptic pH transients—which underlies clinical use of CA inhibitors (acetazolamide, topiramate, zonisamide) as anticonvulsants and emerging neuropathic-pain agents ([Kaila et al., 1992, Neuroreport](https://pubmed.ncbi.nlm.nih.gov/1377040/); [Autere et al., 1999, J Neurophysiol](https://pubmed.ncbi.nlm.nih.gov/10036281/); [Supuran, 2016, Expert Rev Neurother](https://pubmed.ncbi.nlm.nih.gov/27211329/)). Third, CA activity drives epithelial electrolyte and water transport in the kidney, eye, and choroid plexus, exploited clinically by CA-inhibitor diuretics and antiglaucoma agents ([Supuran et al., 2003, Med Res Rev](https://pubmed.ncbi.nlm.nih.gov/12500287/); [Wagner et al., 2019, Semin Nephrol](https://pubmed.ncbi.nlm.nih.gov/31300090/)). Hormonal regulation of CA expression is also well documented, including T3 suppression of erythroid CA I ([Yoshida, 1996, Tohoku J Exp Med](https://pubmed.ncbi.nlm.nih.gov/8804152/)), PTH/estrogen regulation of osteoclast CA II ([Gay & Weber, 2000, Crit Rev Eukaryot Gene Expr](https://pubmed.ncbi.nlm.nih.gov/11272465/)), and aldosterone/acidosis co-regulation of renal CA II ([Cheval et al., 2006, Physiol Genomics](https://pubmed.ncbi.nlm.nih.gov/16868073/)). However, Peat overstates CA as a universal master regulator of 'the structure and function of the tissues and organs' via local CO2 tension; organ architecture is governed primarily by developmental transcriptional and signaling networks rather than CA-adjusted tissue CO2.",
+      "mechanism_rationale": "Peat correctly identifies the reversible CO2 hydration reaction catalyzed by CA (CO2 + H2O <-> H+ + HCO3-) and hormonal modulation of CA isoforms ([Supuran, 2008, Curr Pharm Des](https://pubmed.ncbi.nlm.nih.gov/18336305/); [Gay & Weber, 2000, Crit Rev Eukaryot Gene Expr](https://pubmed.ncbi.nlm.nih.gov/11272465/)). However, his framing that CA acts primarily by adjusting 'local tissue CO2 tension' misidentifies the principal physiological effectors. Because CA is an equilibrium catalyst, its organ-level actions work chiefly by rapidly supplying H+ and HCO3- ions to active ion pumps and channels: in bone, cytosolic CA II supplies H+ for osteoclast vacuolar H+-ATPase acidification of the resorption lacuna ([Sly et al., 1991, Clin Biochem](https://pubmed.ncbi.nlm.nih.gov/1959222/); [Gay & Weber, 2000, Crit Rev Eukaryot Gene Expr](https://pubmed.ncbi.nlm.nih.gov/11272465/)); in neurons, intraneuronal and extracellular CA replenish intracellular HCO3- and buffer interstitial pH during GABA_A channel efflux, controlling depolarizing Cl-/HCO3- reversal potentials and VGCC-mediated Ca2+ influx ([Kaila et al., 1992, Neuroreport](https://pubmed.ncbi.nlm.nih.gov/1377040/); [Autere et al., 1999, J Neurophysiol](https://pubmed.ncbi.nlm.nih.gov/10036281/); [Supuran, 2016, Expert Rev Neurother](https://pubmed.ncbi.nlm.nih.gov/27211329/)); and in the kidney and eye, CA couples bicarbonate generation to Na+/H+ and Na+/HCO3- transport driving fluid secretion and reabsorption ([Wagner et al., 2019, Semin Nephrol](https://pubmed.ncbi.nlm.nih.gov/31300090/)).",
+      "field_first_primary_year": 1991,
+      "field_consensus_year": 2003,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "The clinical and physiological roles of carbonic anhydrase in osteoclast bone resorption/osteopetrosis ([Sly et al., 1991, Clin Biochem](https://pubmed.ncbi.nlm.nih.gov/1959222/)), GABAergic neuronal excitability ([Kaila et al., 1992, Neuroreport](https://pubmed.ncbi.nlm.nih.gov/1377040/); [Autere et al., 1999, J Neurophysiol](https://pubmed.ncbi.nlm.nih.gov/10036281/)), endocrine regulation ([Yoshida, 1996, Tohoku J Exp Med](https://pubmed.ncbi.nlm.nih.gov/8804152/); [Gay & Weber, 2000, Crit Rev Eukaryot Gene Expr](https://pubmed.ncbi.nlm.nih.gov/11272465/)), and renal/ocular fluid transport ([Supuran et al., 2003, Med Res Rev](https://pubmed.ncbi.nlm.nih.gov/12500287/); [Supuran, 2008, Curr Pharm Des](https://pubmed.ncbi.nlm.nih.gov/18336305/)) were thoroughly established years to decades before Peat's 2011 Wayback capture.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Supuran, 2008, Curr Pharm Des",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18336305/",
+          "doi": "10.2174/138161208783877884",
+          "pmid": "18336305",
+          "pub_year": 2008,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Comprehensive overview of 16 mammalian alpha-CA isoforms in CO2/bicarbonate transport, pH homeostasis, fluid/electrolyte secretion, and clinical CA inhibitors (diuretics, antiglaucoma, anticonvulsants).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Supuran, 2025, ACS Med Chem Lett",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41089480/",
+          "doi": "10.1021/acsmedchemlett.5c00443",
+          "pmid": "41089480",
+          "pub_year": 2025,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Modern update summarizing 15 human CA isoforms and established clinical CA inhibitor uses in diuresis, glaucoma, epilepsy, and obesity.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Sly et al., 1991, Clin Biochem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1959222/",
+          "doi": "10.1016/0009-9120(91)80005-n",
+          "pmid": "1959222",
+          "pub_year": 1991,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Establishes autosomal recessive CA II deficiency causes osteopetrosis (with frequent bone fractures), renal tubular acidosis, and cerebral calcification via defective osteoclast H+ secretion and renal acidification.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Shah et al., 2004, Hum Mutat",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15300855/",
+          "doi": "10.1002/humu.9266",
+          "pmid": "15300855",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Genetic sequencing of 21 CA II-deficient patients confirming osteopetrosis, renal tubular acidosis, cerebral calcification, and multiple fractures by adolescence.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gay & Weber, 2000, Crit Rev Eukaryot Gene Expr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11272465/",
+          "doi": "10.1615/critreveukargeneexpr.v10.i3-4.10",
+          "pmid": "11272465",
+          "pub_year": 2000,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Reviews direct and indirect regulation of osteoclast carbonic anhydrase and vacuolar H+-ATPase by PTH/PTHrP and estrogen.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Yoshida, 1996, Tohoku J Exp Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8804152/",
+          "doi": "10.1620/tjem.178.345",
+          "pmid": "8804152",
+          "pub_year": 1996,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Demonstrates physiological free T3 suppresses erythrocyte carbonic anhydrase-I expression in vivo and in vitro.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Cheval et al., 2006, Physiol Genomics",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16868073/",
+          "doi": "10.1152/physiolgenomics.00069.2006",
+          "pmid": "16868073",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Shows metabolic acidosis and aldosterone/vasopressin activation co-regulate renal collecting duct carbonic anhydrase-2 alongside H+-ATPase and ion/water transporters.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kaila et al., 1992, Neuroreport",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1377040/",
+          "doi": "10.1097/00001756-199201000-00028",
+          "pmid": "1377040",
+          "pub_year": 1992,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Proves extracellular CA controls brain interstitial alkaline pH transients driven by HCO3- efflux through postsynaptic GABAA channels.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Autere et al., 1999, J Neurophysiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10036281/",
+          "doi": "10.1152/jn.1999.81.2.811",
+          "pmid": "10036281",
+          "pub_year": 1999,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Demonstrates CA inhibition (ethoxyzolamide) blocks bicarbonate-dependent depolarizing GABAA synaptic Ca2+ influx in adult rat hippocampal slices.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Supuran, 2016, Expert Rev Neurother",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27211329/",
+          "doi": "10.1080/14737175.2016.1193009",
+          "pmid": "27211329",
+          "pub_year": 2016,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Reviews how CA II/VII inhibition reduces bicarbonate-dependent GABAA depolarization in spinal pain circuits.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Supuran et al., 2003, Med Res Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12500287/",
+          "doi": "10.1002/med.10025",
+          "pmid": "12500287",
+          "pub_year": 2003,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "establishes_timeline",
+          "notes": "Establishes mature pre-2011 consensus on CA isoforms and clinical CA inhibitor mechanisms in glaucoma, epilepsy, and diuresis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Wagner et al., 2019, Semin Nephrol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31300090/",
+          "doi": "10.1016/j.semnephrol.2019.04.004",
+          "pmid": "31300090",
+          "pub_year": 2019,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Details molecular mechanism of CA II coupling bicarbonate reclamation and H+ secretion to renal ion/water transport.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"carbonic anhydrase\" AND osteopetrosis AND Sly[au]) OR (\"carbonic anhydrase\" AND Kaila[au] AND GABA AND bicarbonate) OR (\"carbonic anhydrase\" AND \"hormonal\" AND regulation AND review[pt])",
+          "result_count": 8,
+          "summary": "Retrieved Sly 1991, Shah 2004, Yoshida 1996, Kaila 1992, Autere 1999 on CA II osteopetrosis, thyroid CA I regulation, and GABAergic HCO3- excitability."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Supuran[au] AND \"carbonic anhydrase\" AND physiological AND review[pt]) OR (\"carbonic anhydrase\" AND (\"parathyroid hormone\" OR estrogen OR aldosterone) AND (bone OR osteoclast OR kidney))",
+          "result_count": 10,
+          "summary": "Retrieved Supuran 2003/2008/2016/2025, Gay & Weber 2000, Cheval 2006, and Wagner 2019."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-1038",
+      "proposed_mechanism": "Spontaneous reversible reaction of CO2 with amine groups on peptides and proteins forms carbamino groups that alter electrical charge, water/fat interactions, and shape, protecting amine sites from nonenzymic sugar glycation and irreversible stress-induced modification.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "in_vitro_only",
+      "confidence": "high",
+      "phenomenon_rationale": "Spontaneous, reversible nucleophilic addition of CO2 to unprotonated protein amine groups to form negatively charged carbamate (carbamino) adducts that alter protein charge, conformation, and biological activity is a genuinely confirmed biochemical phenomenon—classically established in hemoglobin ([Ferguson & Roughton, 1934, J Physiol](https://pubmed.ncbi.nlm.nih.gov/16994616/); [Rossi-Bernardi & Roughton, 1967, J Physiol](https://pubmed.ncbi.nlm.nih.gov/16992238/); [Kilmartin & Rossi-Bernardi, 1973, Physiol Rev](https://pubmed.ncbi.nlm.nih.gov/4593770/)) and plant RuBisCO ([Lorimer & Miziorko, 1980, Biochemistry](https://pubmed.ncbi.nlm.nih.gov/6778504/)). Remarkably, structural biology and chemical-trapping proteomics published after Peat's 1997–2012 essay revealed that reversible physiological CO2 carbamylation is indeed broader than hemoglobin alone: moderate physiological increases in PCO2 directly open connexin-26 (Cx26) hemichannels and close Cx26 gap junctions via carbamylation of Lys125 and Lys108 ([Meigh et al., 2013, Elife](https://pubmed.ncbi.nlm.nih.gov/24220509/); [Nijjar et al., 2025, J Physiol](https://pubmed.ncbi.nlm.nih.gov/39907096/)), covalently trapped carbamate proteomics identified multiple CO2-binding soluble proteins ([Linthwaite et al., 2018, Nat Commun](https://pubmed.ncbi.nlm.nih.gov/30082797/)), and physiological pCO2 carbamylates mammalian ubiquitin at its N-terminus and Lys6/33/48/63 to reduce Lys48 ubiquitination and downregulate NF-kappaB signaling ([Linthwaite et al., 2021, Sci Adv](https://pubmed.ncbi.nlm.nih.gov/34559559/)). However, Peat vastly overgeneralizes this reaction: because physiological lysine epsilon-amines (pKa ~10.5) are predominantly protonated (-NH3+) and unreactive with CO2, carbamate formation is strictly site-specific—occurring only in specialized, reduced-hydration microenvironments where an amine remains neutral (-NH2) ([Meigh, 2015, Biochem Soc Trans](https://pubmed.ncbi.nlm.nih.gov/26009191/)). It does NOT broadly govern hormones, receptors, tubules, and filaments across the proteome; there is no primary evidence that reversible CO2 carbamylation competes globally against nonenzymatic glycation to prevent stress-induced protein denaturation in vivo; and mainstream developmental/evolutionary biology has never validated a CO2/lactate carbamino mechanism as a primary non-genetic driver of development and evolution.",
+      "mechanism_rationale": "Peat's core chemical step—spontaneous, rapid, reversible formation of negatively charged carbamate groups when CO2 reacts with unprotonated N-terminal or lysine amines, altering local charge and protein conformation—is biochemically confirmed for specialized CO2-sensing sites such as hemoglobin N-termini, RuBisCO Lys201, Cx26 Lys108/Lys125 (forming an intersubunit salt bridge with Arg104), and ubiquitin ([Kilmartin & Rossi-Bernardi, 1973, Physiol Rev](https://pubmed.ncbi.nlm.nih.gov/4593770/); [Meigh et al., 2013, Elife](https://pubmed.ncbi.nlm.nih.gov/24220509/); [Meigh, 2015, Biochem Soc Trans](https://pubmed.ncbi.nlm.nih.gov/26009191/); [Linthwaite et al., 2021, Sci Adv](https://pubmed.ncbi.nlm.nih.gov/34559559/); [Nijjar et al., 2025, J Physiol](https://pubmed.ncbi.nlm.nih.gov/39907096/)). However, Peat's mechanistic extensions—that essentially every protein's bulk water/fat affinity shifts reversibly with CO2, that carbamino occupancy broadly blocks pathological sugar glycation and irreversible stress denaturation, and that CO2/lactate ratios thereby direct morphogenesis and evolution—are constrained by strict neutral-amine microenvironment requirements ([Meigh, 2015, Biochem Soc Trans](https://pubmed.ncbi.nlm.nih.gov/26009191/)) and remain unsupported by in vivo primary evidence.",
+      "field_first_primary_year": 1934,
+      "field_consensus_year": null,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Classic carbamino modification of hemoglobin was established in 1934–1973 ([Ferguson & Roughton, 1934, J Physiol](https://pubmed.ncbi.nlm.nih.gov/16994616/); [Kilmartin & Rossi-Bernardi, 1973, Physiol Rev](https://pubmed.ncbi.nlm.nih.gov/4593770/)) and RuBisCO in 1980 ([Lorimer & Miziorko, 1980, Biochemistry](https://pubmed.ncbi.nlm.nih.gov/6778504/)). While post-2012 discoveries of physiological CO2 carbamylation in Cx26 ([Meigh et al., 2013, Elife](https://pubmed.ncbi.nlm.nih.gov/24220509/)) and mammalian ubiquitin/NF-kappaB ([Linthwaite et al., 2018, Nat Commun](https://pubmed.ncbi.nlm.nih.gov/30082797/); [Linthwaite et al., 2021, Sci Adv](https://pubmed.ncbi.nlm.nih.gov/34559559/)) expanded the recognized scope of CO2-protein carbamylation after Peat's 1997–2012 essay, his overarching thesis—that universal carbamino modification protects the proteome from glycation/denaturation and serves as a primary non-genetic driver of development and evolution—remains an unestablished, idiosyncratic hypothesis never adopted by mainstream biochemistry.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Ferguson & Roughton, 1934, J Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16994616/",
+          "doi": "10.1113/jphysiol.1934.sp003213",
+          "pmid": "16994616",
+          "pub_year": 1934,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Foundational discovery of physiological carbamino CO2 binding to hemoglobin.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Rossi-Bernardi & Roughton, 1967, J Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16992238/",
+          "doi": "10.1113/jphysiol.1967.sp008152",
+          "pmid": "16992238",
+          "pub_year": 1967,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Quantifies oxygen-linked carbamino CO2 binding and buffer power modulation in human hemoglobin.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kilmartin & Rossi-Bernardi, 1973, Physiol Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/4593770/",
+          "doi": "10.1152/physrev.1973.53.4.836",
+          "pmid": "4593770",
+          "pub_year": 1973,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_mechanism",
+          "notes": "Definitive review of reversible CO2 carbamino formation at hemoglobin N-terminal alpha-amines altering charge and oxygen affinity.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lorimer & Miziorko, 1980, Biochemistry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6778504/",
+          "doi": "10.1021/bi00564a027",
+          "pmid": "6778504",
+          "pub_year": 1980,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Demonstrates CO2 carbamate formation on a specific lysine epsilon-amino group activating RuBisCO.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Meigh et al., 2013, Elife",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24220509/",
+          "doi": "10.7554/eLife.01213",
+          "pmid": "24220509",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Proves physiological CO2 directly opens connexin-26 hemichannels by carbamylating Lys125 to form a salt bridge with Arg104.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Meigh, 2015, Biochem Soc Trans",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26009191/",
+          "doi": "10.1042/BST20150026",
+          "pmid": "26009191",
+          "pub_year": 2015,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Reviews physiological protein carbamylation, emphasizing it is strictly site-specific and requires neutral NH2 amines in reduced-hydration microenvironments.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Linthwaite et al., 2018, Nat Commun",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30082797/",
+          "doi": "10.1038/s41467-018-05475-z",
+          "pmid": "30082797",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Develops triethyloxonium covalent trapping to systematically detect reversible CO2 carbamates in physiological proteomes.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Linthwaite et al., 2021, Sci Adv",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34559559/",
+          "doi": "10.1126/sciadv.abi5507",
+          "pmid": "34559559",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Identifies mammalian ubiquitin as a CO2-binding protein via N-terminal and Lys6/33/48/63 carbamylation, attenuating Lys48 ubiquitination and NF-kappaB activation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Nijjar et al., 2025, J Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39907096/",
+          "doi": "10.1113/JP285885",
+          "pmid": "39907096",
+          "pub_year": 2025,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Confirms concentration-dependent CO2 carbamylation of Lys108 and Lys125 in human Cx26 differentially gating hemichannels vs gap junctions.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"carbon dioxide\" AND carbamylation AND protein AND Linthwaite[au]) OR (connexin AND carbamylation AND \"carbon dioxide\" AND Meigh[au]) OR (carbamino AND glycation AND \"carbon dioxide\")",
+          "result_count": 7,
+          "summary": "Retrieved Meigh 2013/2015, Linthwaite 2018/2021, and Nijjar 2021/2025; zero primary studies confirmed broad anti-glycation carbamino protection."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Kilmartin[au] AND \"carbon dioxide\" AND hemoglobin) OR (Roughton[au] AND carbamino) OR (Lorimer[au] AND Miziorko[au] AND carbamate)",
+          "result_count": 7,
+          "summary": "Retrieved Ferguson & Roughton 1934, Rossi-Bernardi & Roughton 1967, Kilmartin & Rossi-Bernardi 1973, and Lorimer & Miziorko 1980."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0502",
+      "proposed_mechanism": "Fructose stimulates carbohydrate oxidation, oxygen consumption, CO2 production, blood temperature rise, and diet-induced thermogenesis—even in obese individuals whose metabolic response to glucose is blunted.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "This multi-part claim combines confirmed acute thermogenic and rodent observations with decisively refuted claims about human chronic energy expenditure, weight-gain immunity, and clinical intravenous fructose safety. First, acute postprandial and exercise physiology genuinely confirm that single oral doses of fructose produce modestly greater short-term diet-induced thermogenesis, CO2 exhalation, and arterial blood temperature rise than glucose—and preserve acute postprandial thermogenesis in obese/T2DM humans whose glucose-induced thermogenesis is blunted ([Macor et al., 1990, Minerva Endocrinol](https://pubmed.ncbi.nlm.nih.gov/2099997/); [Tappy & Jéquier, 1993, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/8213608/); [Brundin & Wahren, 1993, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/8476028/), though Brundin & Wahren's 2-h thermic difference of 5.0% vs 3.7% was non-significant). Similarly, adding 1.2 g/min fructose to saturating 1.2 g/min glucose during prolonged cycling increases exogenous carbohydrate oxidation ~50% ([Jentjens & Jeukendrup, 2005, Br J Nutr](https://pubmed.ncbi.nlm.nih.gov/15946410/)), and rats given sucrose/cola drinking solutions can increase caloric intake 15–50% without extra weight gain via brown adipose tissue thermogenesis ([Bukowiecki et al., 1983, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/6837766/)). Second, however, Peat's extrapolation to chronic human resting metabolic rate and weight-gain immunity is directly refuted by human trials and meta-analyses: a 10-week controlled trial in overweight/obese adults consuming 25%-energy fructose vs glucose beverages showed fructose significantly DECREASED resting energy expenditure (P=0.031) and net fat oxidation ([Cox et al., 2012, Eur J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/21952692/)); and systematic reviews/meta-analyses of controlled human feeding trials prove isocaloric fructose gives zero weight-loss advantage (-0.14 kg, 95% CI -0.37 to 0.10) while hypercaloric fructose/free sugars significantly INCREASE human body weight (+0.53 kg, 95% CI 0.26–0.79; +0.75 kg, P=0.001 in ad libitum RCTs) ([Sievenpiper et al., 2012, Ann Intern Med](https://pubmed.ncbi.nlm.nih.gov/22351714/); [Te Morenga et al., 2012, BMJ](https://pubmed.ncbi.nlm.nih.gov/23321486/)). Third, clinical parenteral fructose therapy in shock, surgical stress, and infection was largely abandoned decades before Peat's essays because intravenous fructose/sorbitol causes hepatic ATP depletion, severe lactic acidosis, hyperuricemia, and fatal acute hepatorenal failure in undiagnosed hereditary fructose intolerance ([Woods & Alberti, 1972, Lancet](https://pubmed.ncbi.nlm.nih.gov/4118217/); [Ali et al., 1998, J Med Genet](https://pubmed.ncbi.nlm.nih.gov/9610797/)).",
+      "mechanism_rationale": "Peat correctly notes that insulin-independent initial hepatic uptake of fructose bypasses insulin resistance to preserve acute postprandial thermogenesis in obese humans ([Macor et al., 1990, Minerva Endocrinol](https://pubmed.ncbi.nlm.nih.gov/2099997/); [Tappy & Jéquier, 1993, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/8213608/)). However, his broader metabolic interpretation misreads the underlying biochemistry: Tappy & Jéquier showed greater acute fructose thermogenesis is primarily higher OBLIGATORY hepatic ATP-hydrolysis cost of processing/storing fructose as glycogen (3.5–4.5 mol ATP/mol vs 2.5 mol/mol for glucose), not superior cellular respiratory efficiency ([Tappy & Jéquier, 1993, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/8213608/)); Brundin & Wahren found acute fructose raised arterial lactate and lowered arterial pH while failing to increase cardiac output or splanchnic blood flow, attributing the higher CO2 exhalation and heat retention to extrasplanchnic lactate oxidation ([Brundin & Wahren, 1993, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/8476028/)); cycling exogenous CHO oxidation rises ~50% via parallel intestinal SGLT1 + GLUT5 transport rather than resting metabolic acceleration ([Jentjens & Jeukendrup, 2005, Br J Nutr](https://pubmed.ncbi.nlm.nih.gov/15946410/)); rat cola/sucrose weight stability depended on massive interscapular brown adipose tissue hypertrophy (+91% weight, +167% cytochrome oxidase) that does not translate to adult humans ([Bukowiecki et al., 1983, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/6837766/)); and sustained high-fructose intake suppresses rather than stimulates human resting energy expenditure ([Cox et al., 2012, Eur J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/21952692/)).",
+      "field_first_primary_year": 1972,
+      "field_consensus_year": 1998,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "The severe hazards of intravenous fructose in critical illness (lactic acidosis, ATP depletion, fatal HFI hepatorenal failure) were established in 1972–1998 ([Woods & Alberti, 1972, Lancet](https://pubmed.ncbi.nlm.nih.gov/4118217/); [Ali et al., 1998, J Med Genet](https://pubmed.ncbi.nlm.nih.gov/9610797/)), and the obligatory hepatic ATP-cost basis of acute fructose thermogenesis was already defined by 1993 ([Tappy & Jéquier, 1993, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/8213608/))—well before Peat's 2008–2012 essays advocated clinical fructose therapy and extrapolated rodent IBAT studies ([Bukowiecki et al., 1983, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/6837766/)) to human caloric-surplus weight-gain immunity, which 2012 human trials and meta-analyses further refuted ([Cox et al., 2012, Eur J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/21952692/); [Sievenpiper et al., 2012, Ann Intern Med](https://pubmed.ncbi.nlm.nih.gov/22351714/); [Te Morenga et al., 2012, BMJ](https://pubmed.ncbi.nlm.nih.gov/23321486/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Macor et al., 1990, Minerva Endocrinol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2099997/",
+          "doi": null,
+          "pmid": "2099997",
+          "pub_year": 1990,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Shows acute 75 g oral fructose preserves postprandial RMR rise in 9 obese humans whose glucose response is blunted.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Tappy & Jéquier, 1993, Am J Clin Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8213608/",
+          "doi": "10.1093/ajcn/58.5.766S",
+          "pmid": "8213608",
+          "pub_year": 1993,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Confirms greater acute fructose thermogenesis in lean and obese humans but explains it via higher obligatory hepatic ATP hydrolysis cost (3.5-4.5 vs 2.5 mol ATP/mol).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Brundin & Wahren, 1993, Am J Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8476028/",
+          "doi": "10.1152/ajpendo.1993.264.4.E504",
+          "pmid": "8476028",
+          "pub_year": 1993,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Shows higher CO2 exhalation and blood temperature after 75 g fructose, but non-significant 2-h thermic difference vs glucose (5.0% vs 3.7%) accompanied by rising arterial lactate and falling pH.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Jentjens & Jeukendrup, 2005, Br J Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15946410/",
+          "doi": "10.1079/bjn20041368",
+          "pmid": "15946410",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "RCT in 8 cyclists showing ~50% higher exogenous CHO oxidation with 2.4 g/min glucose+fructose vs 1.2 g/min glucose via dual intestinal absorption.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bukowiecki et al., 1983, Am J Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6837766/",
+          "doi": "10.1152/ajpregu.1983.244.4.R500",
+          "pmid": "6837766",
+          "pub_year": 1983,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Demonstrates rat sucrose/Coca-Cola +50% caloric intake without weight gain is driven by massive rodent interscapular brown adipose tissue hypertrophy.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Cox et al., 2012, Eur J Clin Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21952692/",
+          "doi": "10.1038/ejcn.2011.159",
+          "pmid": "21952692",
+          "pub_year": 2012,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "10-week controlled human trial proving 25%-energy fructose beverages significantly DECREASED resting energy expenditure (P=0.031) and net fat oxidation in overweight/obese adults, unlike glucose.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Sievenpiper et al., 2012, Ann Intern Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22351714/",
+          "doi": "10.7326/0003-4819-156-4-201202210-00007",
+          "pmid": "22351714",
+          "pub_year": 2012,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Meta-analysis of 31 isocaloric (n=637) and 10 hypercaloric (n=119) human controlled feeding trials: no weight advantage isocalorically (-0.14 kg, NS) and significant weight gain (+0.53 kg) with hypercaloric fructose.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Te Morenga et al., 2012, BMJ",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23321486/",
+          "doi": "10.1136/bmj.e7492",
+          "pmid": "23321486",
+          "pub_year": 2012,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "WHO-commissioned meta-analysis of 30 RCTs and 38 cohorts: increased ad libitum dietary sugars significantly increased adult body weight (+0.75 kg, P=0.001) with zero isoenergetic advantage (0.04 kg).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Woods & Alberti, 1972, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/4118217/",
+          "doi": "10.1016/s0140-6736(72)92791-2",
+          "pmid": "4118217",
+          "pub_year": 1972,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Landmark clinical warning documenting lactic acidosis, hepatic ATP depletion, and metabolic toxicity of intravenous fructose.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ali et al., 1998, J Med Genet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9610797/",
+          "doi": "10.1136/jmg.35.5.353",
+          "pmid": "9610797",
+          "pub_year": 1998,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Reviews hereditary fructose intolerance (aldolase B deficiency), documenting that parenteral fructose or sorbitol infusions can be fatal.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Sievenpiper[au] AND fructose AND \"body weight\" AND 2012[dp]) OR (Te Morenga[au] AND dietary sugars AND body weight AND BMJ[ta]) OR (Cox[au] AND Stanhope[au] AND \"energy expenditure\" AND fructose AND 2012[dp])",
+          "result_count": 4,
+          "summary": "Retrieved Cox 2012 Eur J Clin Nutr (fructose decreases REE), Sievenpiper 2012 Ann Intern Med, and Te Morenga 2012 BMJ."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"parenteral\" OR \"intravenous\") AND fructose AND (\"lactic acidosis\" OR \"hereditary fructose intolerance\") AND (Cox[au] OR \"contraindicated\" OR \"fatal\")",
+          "result_count": 6,
+          "summary": "Retrieved Woods & Alberti 1972 Lancet, Locher 1987, and Ali, Rellos & Cox 1998 J Med Genet on fatal parenteral fructose/sorbitol toxicity."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0581",
+      "proposed_mechanism": "Glycolysis plus fatty-acid oxidation yields less CO2 than glucose oxidation, impairing CO2-dependent hepatic conversion of ammonia to urea; accumulated ammonia then suppresses oxidative respiration and stimulates glycolytic lactate production (whereas CO2 inhibits lactate formation).",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "Primary biochemical and clinical physiology confirms the downstream toxic effects of elevated ammonia on cellular energy metabolism, while refuting Peat's upstream assertion that stress-related glycolysis and fatty-acid oxidation starve hepatic ureagenesis of CO2 or that 'high estrogen' produces hyperammonemia. On the confirmed side: pathological ammonia concentrations (0.2–2 mM) directly inhibit brain mitochondrial alpha-ketoglutarate dehydrogenase complex (KGDHC) and disrupt the malate-aspartate shuttle, suppressing TCA oxidative flux and elevating brain lactate/pyruvate ratios ([Lai & Cooper, 1986, J Neurochem](https://pubmed.ncbi.nlm.nih.gov/3760866/); [Cooper & Lai, 1987, Neurochem Pathol](https://pubmed.ncbi.nlm.nih.gov/2888066/)); and ammonium ions (NH4+) directly activate phosphofructokinase-1 (PFK-1) and relieve ATP inhibition to stimulate glycolysis in nervous tissue and muscle ([Sugden & Newsholme, 1975, Biochem J](https://pubmed.ncbi.nlm.nih.gov/128356/)). Exhaustive exercise also elevates arterial ammonia in linear correlation with lactate (r=0.85, P<0.001) ([Eriksson et al., 1985, Clin Physiol](https://pubmed.ncbi.nlm.nih.gov/4042572/); [Banister & Cameron, 1990, Int J Sports Med](https://pubmed.ncbi.nlm.nih.gov/2193891/)). On the refuted side: stress metabolism and fatty-acid oxidation do NOT cause CO2-limited hepatic urea-cycle failure in humans with intact liver function—direct hepatic-vein catheterization in exercising humans proves splanchnic ammonia removal remains completely unaltered during intense exercise and rises during recovery ([Eriksson et al., 1985, Clin Physiol](https://pubmed.ncbi.nlm.nih.gov/4042572/)). Moreover, Peat's cited source for 'high estrogen' causing hyperammonemia ([Grody et al., 1994, J Inherit Metab Dis](https://pubmed.ncbi.nlm.nih.gov/7837763/)) directly contradicts him: in two women with defective ureagenesis/idiopathic menstrual-linked crises, continuous ovarian steroid administration suppressed ovulation/menstruation and resolved the hyperammonemia.",
+      "mechanism_rationale": "Peat is partially right on the downstream intracellular limb—ammonia genuinely suppresses mitochondrial respiration via KGDHC inhibition and malate-aspartate shuttle interference ([Lai & Cooper, 1986, J Neurochem](https://pubmed.ncbi.nlm.nih.gov/3760866/); [Cooper & Lai, 1987, Neurochem Pathol](https://pubmed.ncbi.nlm.nih.gov/2888066/)) and allosterically stimulates glycolytic PFK-1 ([Sugden & Newsholme, 1975, Biochem J](https://pubmed.ncbi.nlm.nih.gov/128356/)). However, his upstream hepatic mechanism—that glycolysis plus fatty-acid oxidation starves the urea cycle of CO2—is biochemically wrong: (1) mitochondrial carbamoyl phosphate synthetase 1 (CPS1) uses bicarbonate (HCO3-, Km ~2–7 mM), which sits well below physiological hepatic/plasma bicarbonate (~22–25 mM), and hepatic urea-cycle flux is regulated primarily by NH4+ load, mitochondrial ATP, and obligate allosteric activation of CPS1 by N-acetylglutamate (NAG) ([Meijer et al., 1985, Eur J Biochem](https://pubmed.ncbi.nlm.nih.gov/3979393/); [Meijer et al., 1990, Physiol Rev](https://pubmed.ncbi.nlm.nih.gov/2194222/); [Matsumoto et al., 2019, J Hum Genet](https://pubmed.ncbi.nlm.nih.gov/31110235/)); (2) hepatic fatty-acid beta-oxidation actually SUPPORTS rather than impairs ureagenesis by supplying mitochondrial ATP, CO2, and acetyl-CoA required for NAG synthesis; (3) when systemic metabolic acidosis lowers pH/bicarbonate, the liver purposefully shifts nitrogen disposal from periportal urea synthesis to perivenous glutamine synthesis to conserve bicarbonate for acid-base homeostasis rather than failing from fat-oxidation CO2 shortage ([Guder et al., 1987, J Clin Chem Clin Biochem](https://pubmed.ncbi.nlm.nih.gov/3320262/); [Häussinger, 1990, JPEN J Parenter Enteral Nutr](https://pubmed.ncbi.nlm.nih.gov/2205732/)); and (4) exercise hyperammonemia derives predominantly from skeletal-muscle purine nucleotide cycle AMP deamination, not cortisol proteolysis or hepatic clearance failure ([Eriksson et al., 1985, Clin Physiol](https://pubmed.ncbi.nlm.nih.gov/4042572/); [Banister & Cameron, 1990, Int J Sports Med](https://pubmed.ncbi.nlm.nih.gov/2193891/)).",
+      "field_first_primary_year": 1975,
+      "field_consensus_year": 1990,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Both the genuine intracellular effects of ammonia on PFK-1 ([Sugden & Newsholme, 1975, Biochem J](https://pubmed.ncbi.nlm.nih.gov/128356/)) and KGDHC ([Lai & Cooper, 1986, J Neurochem](https://pubmed.ncbi.nlm.nih.gov/3760866/)) AND the refutation of CO2-starved hepatic ureagenesis—showing unaltered hepatic ammonia uptake during exercise ([Eriksson et al., 1985, Clin Physiol](https://pubmed.ncbi.nlm.nih.gov/4042572/)) and CPS1/NAG/bicarbonate-pH regulation of hepatic urea versus glutamine synthesis ([Meijer et al., 1990, Physiol Rev](https://pubmed.ncbi.nlm.nih.gov/2194222/); [Häussinger, 1990, JPEN J Parenter Enteral Nutr](https://pubmed.ncbi.nlm.nih.gov/2205732/))—were established textbook biochemistry 15–30 years before Peat's 2005–2009 essays.",
+      "own_source_contradiction_note": "[SRC-4018] (Grody et al., 1994, J Inherit Metab Dis, PMID 7837763, bibliography-inferred on fatigue-aging-recuperation para 63) directly contradicts Peat's phenomenon assertion that 'high estrogen' produces hyperammonemia: Grody et al. reported two female patients with defective ureagenesis/idiopathic menstrual-linked hyperammonemia in whom continuous ovarian steroid administration (ethinyl estradiol/norgestrel suppressing ovulation and menstruation) and hysterectomy alleviated rather than caused hyperammonemia. (Separately, SRC-4016 Eriksson et al. 1985 PMID 4042572 demonstrated unaltered splanchnic ammonia removal during exercise, undercutting the hepatic-disposal-failure mechanism asserted bare in lactate.)",
+      "evidence": [
+        {
+          "citation_label": "Sugden & Newsholme, 1975, Biochem J",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/128356/",
+          "doi": "10.1042/bj1500113",
+          "pmid": "128356",
+          "pub_year": 1975,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Demonstrates NH4+ plus Pi directly activates brain PFK-1 and relieves ATP inhibition of vertebrate muscle PFK-1, stimulating glycolysis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lai & Cooper, 1986, J Neurochem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3760866/",
+          "doi": "10.1111/j.1471-4159.1986.tb00768.x",
+          "pmid": "3760866",
+          "pub_year": 1986,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Proves pathological ammonia (0.2-2 mM) inhibits brain mitochondrial alpha-ketoglutarate dehydrogenase complex (KGDHC), impairing TCA cycle flux.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Cooper & Lai, 1987, Neurochem Pathol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2888066/",
+          "doi": "10.1007/BF02833601",
+          "pmid": "2888066",
+          "pub_year": 1987,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Reviews hyperammonemic elevation of brain lactate/pyruvate ratios via malate-aspartate shuttle interference and KGDHC inhibition.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Eriksson et al., 1985, Clin Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/4042572/",
+          "doi": "10.1111/j.1475-097x.1985.tb00753.x",
+          "pmid": "4042572",
+          "pub_year": 1985,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Human catheterization study proving exercise hyperammonemia arises from contracting muscle (correlating with lactate r=0.85) while hepatic/splanchnic ammonia removal remains unaltered.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Banister & Cameron, 1990, Int J Sports Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2193891/",
+          "doi": "10.1055/s-2007-1024864",
+          "pmid": "2193891",
+          "pub_year": 1990,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Reviews exercise-induced hyperammonemia and CNS toxicity, identifying skeletal-muscle purine nucleotide cycle (AMP deamination) as the predominant source.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Grody et al., 1994, J Inherit Metab Dis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7837763/",
+          "doi": "10.1007/BF00711592",
+          "pmid": "7837763",
+          "pub_year": 1994,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Peat's own cited source: continuous ovarian steroids resolved menstrual-linked hyperammonemia in two patients with defective ureagenesis/idiopathic crises, refuting 'high estrogen causes hyperammonemia.'",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Meijer et al., 1985, Eur J Biochem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3979393/",
+          "doi": "10.1111/j.1432-1033.1985.tb08824.x",
+          "pmid": "3979393",
+          "pub_year": 1985,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Shows hepatic urea synthesis is controlled by CPS1 activity via intramitochondrial N-acetylglutamate and ammonia concentration rather than CO2 shortage.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Meijer et al., 1990, Physiol Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2194222/",
+          "doi": "10.1152/physrev.1990.70.3.701",
+          "pmid": "2194222",
+          "pub_year": 1990,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "establishes_timeline",
+          "notes": "Landmark Physiol Rev synthesis establishing regulation of mammalian hepatic ornithine/urea cycle function by NAG, ATP, and amino acid flux.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Guder et al., 1987, J Clin Chem Clin Biochem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3320262/",
+          "doi": "10.1515/cclm.1987.25.8.457",
+          "pmid": "3320262",
+          "pub_year": 1987,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_mechanism",
+          "notes": "Establishes that pH/bicarbonate regulation shifts hepatic ammonium detoxification from urea to glutamine synthesis in metabolic acidosis to conserve bicarbonate for systemic pH homeostasis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Häussinger, 1990, JPEN J Parenter Enteral Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2205732/",
+          "doi": "10.1177/014860719001400405",
+          "pmid": "2205732",
+          "pub_year": 1990,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_mechanism",
+          "notes": "Details acinar liver zonation (periportal urea cycle + perivenous glutamine synthetase scavengers) maintaining systemic ammonia and bicarbonate homeostasis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Matsumoto et al., 2019, J Hum Genet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31110235/",
+          "doi": "10.1038/s10038-019-0614-4",
+          "pmid": "31110235",
+          "pub_year": 2019,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "context",
+          "notes": "Modern urea cycle review confirming five urea-cycle enzymes plus N-acetylglutamate synthase (NAGS) and mitochondrial transporters govern ammonia disposal.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Meijer[au] AND \"urea synthesis\" AND Physiol Rev[ta]) OR (Lai[au] AND Cooper[au] AND ammonia AND \"alpha-ketoglutarate dehydrogenase\") OR (Sugden[au] AND Newsholme[au] AND phosphofructokinase AND ammonium)",
+          "result_count": 6,
+          "summary": "Retrieved Sugden & Newsholme 1975, Lai & Cooper 1986/1991, Cooper & Lai 1987, and Meijer 1990."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Haussinger[au] AND urea AND \"bicarbonate\" AND liver) OR (Meijer[au] AND \"N-acetylglutamate\" AND urea) OR (\"urea cycle\" AND \"N-acetylglutamate\" AND review[pt])",
+          "result_count": 10,
+          "summary": "Retrieved Meijer 1985/2003, Guder/Häussinger 1987, Häussinger 1990, and Matsumoto 2019."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0953",
+      "proposed_mechanism": "Work-producing contraction reduces volume and emits heat as ordered interfacial water-protein structures collapse, whereas relaxation and stretching absorb heat and store physical energy in water-protein-lipid structure interacting with ATP synthesis; ATP lowers muscle protein viscosity and maintains relaxation so its depletion produces rigor mortis and contracture.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "in_vitro_only",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat weaves together three genuine classic biophysical observations with two directly false assertions—one negated by his own cited study. Confirmed elements: (1) Mg-ATP binding to myosin IS strictly required to dissociate actomyosin crossbridges and restore the soft relaxed resting state, so ATP depletion causes rigor mortis and ischemic contracture once anaerobic glycolysis halts ([Lymn & Taylor, 1971, Biochemistry](https://pubmed.ncbi.nlm.nih.gov/4258719/); [Kingsley et al., 1991, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/1877673/); [Geeves & Holmes, 1999, Annu Rev Biochem](https://pubmed.ncbi.nlm.nih.gov/10872464/)); (2) contracting frog muscle exhibits a minute (~0.002%) transient active-state volume dip (preceded by an initial volume increase; [Abbott & Baskin, 1962, J Physiol](https://pubmed.ncbi.nlm.nih.gov/13858824/)) and active eccentric lengthening absorbs mechanical stretch work (`heat produced < mechanical work input`; [Constable et al., 1997, J Physiol](https://pubmed.ncbi.nlm.nih.gov/9409483/)); and (3) unmyelinated nerve action potentials display biphasic initial heat—positive heat during depolarization followed by negative heat reabsorption during repolarization (briefly cooling ~2 micro-degC below baseline in K+-free solutions; [Howarth et al., 1968, J Physiol](https://pubmed.ncbi.nlm.nih.gov/5636997/)). Refuted elements: (4) skeletal muscle does NOT absorb heat (cool like an expanding soap film) during relaxation—Peat's own cited source [Curtin & Woledge (1974, J Physiol)](https://pubmed.ncbi.nlm.nih.gov/4546216/) proved that frog muscle continues to EVOLVE (produce) positive heat + work during relaxation, increasing rather than reversing the unexplained positive-heat discrepancy ([Barclay et al., 1993, J Physiol](https://pubmed.ncbi.nlm.nih.gov/8254523/)); and (5) ATP is NOT merely a relaxation plasticizer—ATP hydrolysis directly energizes the actomyosin power stroke and Ca2+ pumping.",
+      "mechanism_rationale": "Peat's proposed Gilbert-Ling / Kelvin soap-film mechanism—attributing muscle contraction and nerve excitation to exothermic collapse and endothermic re-ordering of bulk vicinal water-protein-lipid structures—is decisively refuted by molecular structural biology, electrophysiology, and two of Peat's own cited sources. First, skeletal muscle contraction operates via the sliding-filament actomyosin ATPase crossbridge cycle ([Huxley & Niedergerke, 1954, Nature](https://pubmed.ncbi.nlm.nih.gov/13165697/); [Lymn & Taylor, 1971, Biochemistry](https://pubmed.ncbi.nlm.nih.gov/4258719/); [Geeves & Holmes, 1999, Annu Rev Biochem](https://pubmed.ncbi.nlm.nih.gov/10872464/)): Mg-ATP binding detaches myosin from actin (explaining why ATP loss causes rigor), ATP hydrolysis primes the myosin head, and actin re-binding with phosphate release drives a 60–70° lever-arm rotation. Second, Peat's cited 'entropy driven' paper ([Davis & Rodgers, 1995, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/7479824/)) directly contradicts his water-collapse model: it explicitly anchors tension generation inside the actomyosin-ADP ATPase crossbridge cycle energized by phosphate release ('providing the energy to tension the spring') and uses laser T-jumps to show the entropy-driven force step is ENDOTHERMIC (promoted by heating—opposite to Peat's exothermic contraction / cooling relaxation sign). Third, muscle relaxation evolves positive heat from crossbridge detachment and ATP-driven SERCA Ca2+ reuptake rather than cooling like a soap bubble ([Curtin & Woledge, 1974, J Physiol](https://pubmed.ncbi.nlm.nih.gov/4546216/); [Barclay et al., 1993, J Physiol](https://pubmed.ncbi.nlm.nih.gov/8254523/)). Fourth, nerve action potentials are governed by voltage-gated Na+/K+ ionic currents ([Hodgkin & Huxley, 1952, J Physiol](https://pubmed.ncbi.nlm.nih.gov/12991237/)), with reversible initial nerve heat arising from membrane capacitance and membrane dipole/conformational entropy shifts during depolarization and repolarization ([Howarth et al., 1968, J Physiol](https://pubmed.ncbi.nlm.nih.gov/5636997/)).",
+      "field_first_primary_year": 1952,
+      "field_consensus_year": 1974,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "The Hodgkin-Huxley ionic action potential ([Hodgkin & Huxley, 1952, J Physiol](https://pubmed.ncbi.nlm.nih.gov/12991237/)), sliding-filament theory ([Huxley & Niedergerke, 1954, Nature](https://pubmed.ncbi.nlm.nih.gov/13165697/)), Lymn-Taylor actomyosin ATPase crossbridge cycle ([Lymn & Taylor, 1971, Biochemistry](https://pubmed.ncbi.nlm.nih.gov/4258719/)), and exothermic muscle relaxation heat ([Curtin & Woledge, 1974, J Physiol](https://pubmed.ncbi.nlm.nih.gov/4546216/)) were definitive biophysical consensus—further confirmed by X-ray crystallography of the myosin lever-arm power stroke ([Geeves & Holmes, 1999, Annu Rev Biochem](https://pubmed.ncbi.nlm.nih.gov/10872464/))—decades before Peat's 2005–2013 essays revived a soap-film water-phase contraction model.",
+      "own_source_contradiction_note": "Two explicit non-adversarial citations directly contradict CLM-0953: [SRC-3476] (Curtin & Woledge, 1974, J Physiol, PMID 4546216) contradicts BOTH phenomenon and mechanism—Peat cited it to assert heat is absorbed during muscle relaxation, whereas Curtin & Woledge proved positive heat + work continued to be evolved during frog muscle relaxation (increasing the positive-heat discrepancy rather than reversing it). [SRC-3477] (Davis & Rodgers, 1995, PNAS, PMID 7479824) contradicts Peat's non-ATPase exothermic water-collapse mechanism—Davis & Rodgers explicitly anchored the endothermic (T-jump heat-promoted) entropy-driven force step inside the actomyosin-ADP ATPase crossbridge cycle energized by phosphate release.",
+      "evidence": [
+        {
+          "citation_label": "Hodgkin & Huxley, 1952, J Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12991237/",
+          "doi": "10.1113/jphysiol.1952.sp004764",
+          "pmid": "12991237",
+          "pub_year": 1952,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Nobel-winning quantitative demonstration that voltage-gated transmembrane Na+/K+ ionic currents generate nerve excitation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Huxley & Niedergerke, 1954, Nature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/13165697/",
+          "doi": "10.1038/173971a0",
+          "pmid": "13165697",
+          "pub_year": 1954,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Landmark sliding-filament proof that muscle contraction occurs via overlapping thick and thin filaments sliding past one another.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lymn & Taylor, 1971, Biochemistry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/4258719/",
+          "doi": "10.1021/bi00801a004",
+          "pmid": "4258719",
+          "pub_year": 1971,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Establishes the actomyosin ATPase kinetic cycle: ATP binding detaches crossbridges (relaxation) while ATP hydrolysis and product release drive force generation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Geeves & Holmes, 1999, Annu Rev Biochem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10872464/",
+          "doi": "10.1146/annurev.biochem.68.1.687",
+          "pmid": "10872464",
+          "pub_year": 1999,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_mechanism",
+          "notes": "X-ray crystallography and kinetics confirming 60-70° myosin lever-arm rotation coupled to phosphate release and ATP-mediated actin detachment.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Curtin & Woledge, 1974, J Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/4546216/",
+          "doi": "10.1113/jphysiol.1974.sp010535",
+          "pmid": "4546216",
+          "pub_year": 1974,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Peat's own cited source proving positive heat + work continues to be evolved during frog muscle relaxation (not absorbed), contradicting Peat's cooling-relaxation claim.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Barclay et al., 1993, J Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8254523/",
+          "doi": "10.1113/jphysiol.1993.sp019787",
+          "pmid": "8254523",
+          "pub_year": 1993,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Partitions muscle heat into actomyosin crossbridge cycling heat and non-crossbridge Ca2+ turnover (SERCA/parvalbumin) heat.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Davis & Rodgers, 1995, Proc Natl Acad Sci U S A",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7479824/",
+          "doi": "10.1073/pnas.92.23.10482",
+          "pmid": "7479824",
+          "pub_year": 1995,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's own cited source proving the entropy-driven force step is an endothermic actomyosin-ADP crossbridge transition energized by ATP-derived phosphate release.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Constable et al., 1997, J Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9409483/",
+          "doi": "10.1111/j.1469-7793.1997.205bc.x",
+          "pmid": "9409483",
+          "pub_year": 1997,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Shows mechanical work absorption during active eccentric lengthening (positive heat < work input), not heat absorption during relaxation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kingsley et al., 1991, Am J Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1877673/",
+          "doi": "10.1152/ajpheart.1991.261.2.H469",
+          "pmid": "1877673",
+          "pub_year": 1991,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "31P-NMR study proving myocardial ischemic contracture begins when anaerobic glycolytic ATP synthesis stops, triggering myofibrillar rigor bonds.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Howarth et al., 1968, J Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/5636997/",
+          "doi": "10.1113/jphysiol.1968.sp008434",
+          "pmid": "5636997",
+          "pub_year": 1968,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Quantifies biphasic positive/negative initial heat in rabbit vagus nerve (brief cooling ~2 micro-degC below baseline in K+-free solution), attributing most heat to membrane entropy changes during depolarization/repolarization.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Abbott & Baskin, 1962, J Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/13858824/",
+          "doi": "10.1113/jphysiol.1962.sp006893",
+          "pmid": "13858824",
+          "pub_year": 1962,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Classic frog sartorius measurement showing minute (~0.002%) biphasic volume change (initial increase followed by active-state decrease) during isometric contraction.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Geeves[au] AND Holmes[au] AND myosin AND \"Annu Rev Biochem\"[ta]) OR (Barclay[au] AND Curtin[au] AND \"relaxation\" AND heat) OR (Howarth[au] AND Keynes[au] AND Ritchie[au] AND 1968[dp])",
+          "result_count": 3,
+          "summary": "Retrieved Geeves & Holmes 1999, Barclay/Curtin/Woledge 1993, and Howarth/Keynes/Ritchie 1968."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Lymn[au] AND Taylor[au] AND myosin AND 1971[dp]) OR (Huxley[au] AND Niedergerke[au] AND 1954[dp]) OR (Hodgkin[au] AND Huxley[au] AND 1952[dp] AND \"quantitative description\")",
+          "result_count": 4,
+          "summary": "Retrieved Hodgkin & Huxley 1952, Huxley & Niedergerke 1954, and Lymn & Taylor 1971."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0337",
+      "proposed_mechanism": null,
+      "phenomenon_status": "refuted",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "Primary neurochemical, vascular, and epidemiological evidence decisively refutes the claim that high altitude 'protects against excessive serotonin release.' First, in the peripheral and pulmonary circulation, chronic hypoxia DOES NOT suppress serotonin action—instead, it POTENTIATES serotonin-mediated pulmonary artery smooth muscle proliferation and vasoconstriction by upregulating the serotonin transporter (5-HTT) and 5-HT1B receptor signaling, directly driving hypoxic pulmonary hypertension (which is attenuated in 5-HTT-knockout mice and aggravated by 5-HT infusion; [Eddahibi et al., 1997, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/9087590/); [Eddahibi et al., 2000, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/10841514/); [Eddahibi et al., 2002, J Lab Clin Med](https://pubmed.ncbi.nlm.nih.gov/12024106/); [Wallace et al., 2015, Am J Respir Crit Care Med](https://pubmed.ncbi.nlm.nih.gov/25871906/)). Second, in the central nervous system, while hypobaric hypoxia does reduce oxygen-dependent tryptophan hydroxylase (TPH) synthesis and lower regional brain serotonin levels (e.g., frontal cortex, limbic regions, and female prefrontal cortex/hippocampus/brainstem), this effect is neither uniformly unidirectional—brain serotonin actually INCREASED at 2 weeks in male rat hippocampus and brainstem ([Kanekar et al., 2021, Psychopharmacology (Berl)](https://pubmed.ncbi.nlm.nih.gov/34159421/)) and Peat's own bibliography source [Vaccari et al. (1978, Neurochem Res)](https://pubmed.ncbi.nlm.nih.gov/34112/) found TPH activity INCREASED in cortex and cerebellum while decreasing in hypothalamus and striatum—nor 'protective': hypoxic brain serotonin depletion causes disrupted sleep architecture, impaired fear memory, treatment-resistant depression-like behavior, and is a primary candidate driver of the robustly documented elevation in human depression and suicide rates at high altitude ([Ray et al., 2011, Neurochem Int](https://pubmed.ncbi.nlm.nih.gov/21075155/); [Kanekar et al., 2015, High Alt Med Biol](https://pubmed.ncbi.nlm.nih.gov/25803141/); [Kious et al., 2018, Harv Rev Psychiatry](https://pubmed.ncbi.nlm.nih.gov/29517615/); [Kumari et al., 2020, Life Sci](https://pubmed.ncbi.nlm.nih.gov/32188570/)).",
+      "mechanism_rationale": "No causal mechanism was proposed on this claim (mechanism_status='none_proposed'). Modern physiology shows that hypobaric hypoxia produces opposing, clinically harmful serotonergic perturbations across compartments: centrally, reduced O2 tension limits oxygen-dependent tryptophan hydroxylase (TPH2), inducing region- and sex-specific brain serotonin depletion associated with SSRI-resistant depression and suicide risk ([Kious et al., 2018, Harv Rev Psychiatry](https://pubmed.ncbi.nlm.nih.gov/29517615/); [Kanekar et al., 2021, Psychopharmacology (Berl)](https://pubmed.ncbi.nlm.nih.gov/34159421/)), whereas in the pulmonary vasculature, hypoxia transcriptionally upregulates pulmonary arterial 5-HTT and 5-HT1B receptor signaling to drive maladaptive smooth-muscle hyperplasia and hypoxic pulmonary hypertension ([Eddahibi et al., 2000, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/10841514/); [Eddahibi et al., 2002, J Lab Clin Med](https://pubmed.ncbi.nlm.nih.gov/12024106/)).",
+      "field_first_primary_year": 1978,
+      "field_consensus_year": 2002,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Both Peat's own cited 1978 study showing bidirectional regional TPH changes and hypoxic neurotransmitter imbalance ([Vaccari et al., 1978, Neurochem Res](https://pubmed.ncbi.nlm.nih.gov/34112/)) and landmark pulmonary vascular studies proving chronic hypoxia amplifies serotonin-mediated pulmonary hypertension via 5-HTT overexpression ([Eddahibi et al., 1997, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/9087590/); [Eddahibi et al., 2000, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/10841514/); [Eddahibi et al., 2002, J Lab Clin Med](https://pubmed.ncbi.nlm.nih.gov/12024106/)) had already refuted a protective anti-serotonin view of high altitude before Peat's 2001–2006 assertion window; subsequent clinical epidemiology further linked high-altitude serotonin deficits to depression and suicide ([Kious et al., 2018, Harv Rev Psychiatry](https://pubmed.ncbi.nlm.nih.gov/29517615/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Vaccari et al., 1978, Neurochem Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34112/",
+          "doi": "10.1007/BF00965576",
+          "pmid": "34112",
+          "pub_year": 1978,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Peat's own cited source: chronic 3,800 m hypoxia altered rat brain TPH bidirectionally (up in cortex/cerebellum, down in hypothalamus/striatum), causing developmental neurotransmitter imbalances.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Eddahibi et al., 1997, Am J Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9087590/",
+          "doi": "10.1152/ajpheart.1997.272.3.H1173",
+          "pmid": "9087590",
+          "pub_year": 1997,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Demonstrates 5-HT potentiates pulmonary hypertension and vascular remodeling during chronic hypoxia (10% O2).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Eddahibi et al., 2000, J Clin Invest",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10841514/",
+          "doi": "10.1172/JCI8678",
+          "pmid": "10841514",
+          "pub_year": 2000,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Proves hypoxia upregulates pulmonary vascular 5-HTT and 5-HT mitogenic activity; 5-HTT-/- knockout mice show markedly attenuated hypoxic pulmonary hypertension.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Eddahibi et al., 2002, J Lab Clin Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12024106/",
+          "doi": "10.1067/mlc.2002.122181",
+          "pmid": "12024106",
+          "pub_year": 2002,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Review establishing hypoxia-induced transcriptional upregulation of 5-HTT in pulmonary artery smooth muscle cells as a driver of hypoxic pulmonary hypertension.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Wallace et al., 2015, Am J Respir Crit Care Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25871906/",
+          "doi": "10.1164/rccm.201412-2148OC",
+          "pmid": "25871906",
+          "pub_year": 2015,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Shows 5-HT1B receptor upregulation mediates hypoxic pulmonary hypertension in mice via miR-96 suppression.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ray et al., 2011, Neurochem Int",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21075155/",
+          "doi": "10.1016/j.neuint.2010.11.003",
+          "pmid": "21075155",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Shows 14 days of hypobaric hypoxia lowers frontal-cortex and brainstem serotonin alongside elevated catecholamines, disrupting REM and deep sleep architecture.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kanekar et al., 2015, High Alt Med Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25803141/",
+          "doi": "10.1089/ham.2014.1070",
+          "pmid": "25803141",
+          "pub_year": 2015,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Demonstrates simulated altitude (4,500-20,000 ft) induces depression-like behavior in female rats linked to hypoxic serotonin depletion and bioenergetic impairment.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kious et al., 2018, Harv Rev Psychiatry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29517615/",
+          "doi": "10.1097/HRP.0000000000000158",
+          "pmid": "29517615",
+          "pub_year": 2018,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Reviews robust human epidemiological evidence linking higher altitude of residence to increased depression and suicide via chronic hypobaric hypoxia impairing serotonin synthesis and brain bioenergetics.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kumari et al., 2020, Life Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32188570/",
+          "doi": "10.1016/j.lfs.2020.117555",
+          "pmid": "32188570",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Shows hypobaric hypoxia reduces limbic TPH and serotonin (while elevating corticosterone, norepinephrine, and glutamate), causing fear-memory impairment.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kanekar et al., 2021, Psychopharmacology (Berl)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34159421/",
+          "doi": "10.1007/s00213-021-05902-y",
+          "pmid": "34159421",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Shows altitude (4,500-10,000 ft) lowers brain 5-HT in female rats (worsening depression/SSRI resistance) while INCREASING 2-week hippocampal/brainstem 5-HT in males.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"high altitude\" OR \"hypobaric hypoxia\") AND serotonin AND (synthesis OR \"tryptophan hydroxylase\" OR depression OR pulmonary) AND (Kanekar[au] OR MacLean[au] OR Ray[au])",
+          "result_count": 6,
+          "summary": "Retrieved Ray 2011, Kanekar 2015/2021, Kumari 2020 on hypobaric hypoxia lowering brain 5-HT and causing depression/sleep/memory deficits."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Eddahibi[au] AND serotonin AND hypoxia AND pulmonary) OR (Kious[au] AND altitude AND serotonin AND depression) OR (MacLean[au] AND serotonin AND \"hypoxic pulmonary\")",
+          "result_count": 10,
+          "summary": "Retrieved Kious 2018 Harv Rev Psychiatry, Eddahibi 1997/2000/2002, and Wallace 2015 proving hypoxia amplifies pulmonary 5-HT hypertension and human altitude depression/suicide."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0494",
+      "proposed_mechanism": "The placenta converts maternal glucose into fructose and permits unidirectional maternal-to-fetal fructose transfer (preventing back-diffusion), maintaining high embryonic fructose levels that sustain ATP and oxidative redox potential under low oxygen.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "Multiple reproductive and developmental facts in this claim are genuinely confirmed, but Peat overstates fructose's dominance in human gestation by conflating human embryonic polyol physiology with ungulate fetal blood physiology. Confirmed facts: (1) fructose synthesized by the seminal vesicles is indeed the principal sugar in human and many mammalian seminal plasmas ([Mann, 1946, Biochem J](https://pubmed.ncbi.nlm.nih.gov/20273629/); [Mann & Lutwak-Mann, 1976, Andrologia](https://pubmed.ncbi.nlm.nih.gov/793447/)); (2) in first-trimester human pregnancies (5–12 wk), fructose alongside sorbitol, inositol, erythritol, and ribitol reaches significantly higher concentrations in coelomic and amniotic fluids than in maternal serum via an active conceptus polyol pathway hypothesized to maintain ATP and pyridine-nucleotide redox balance under low oxygen ([Jauniaux et al., 2005, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/15562012/); [Burton et al., 2017, Placenta](https://pubmed.ncbi.nlm.nih.gov/28187917/)); and (3) human full-term umbilical cord blood fructose also exceeds maternal blood concentrations (P=0.024) and rises further at 48 h postnatally, confirming endogenous fetal-placental sorbitol-pathway production ([Trindade et al., 2011, Early Hum Dev](https://pubmed.ncbi.nlm.nih.gov/21276669/)). However, calling fructose 'the main sugar... in the developing fetus' conflates ungulates/cetaceans with humans: whereas fructose truly is the most abundant hexose in fetal blood and intrauterine fluid of sheep, pigs, and other ungulates ([Bazer et al., 2024, Exp Biol Med (Maywood)](https://pubmed.ncbi.nlm.nih.gov/39529665/)), in human pregnancy glucose—transported continuously from maternal plasma via facilitative GLUT transporters—remains the predominant circulating fetal sugar and primary energy substrate throughout gestation ([Hay, 1995, Reprod Fertil Dev](https://pubmed.ncbi.nlm.nih.gov/8606945/); [Hay, 2006, Trans Am Clin Climatol Assoc](https://pubmed.ncbi.nlm.nih.gov/18528484/)).",
+      "mechanism_rationale": "Peat accurately describes endogenous placental/conceptus conversion of maternal glucose into fructose via the polyol (aldose reductase / sorbitol dehydrogenase) pathway to regenerate NAD+/NADP+ and sustain glycolytic ATP production in the physiological low-oxygen first-trimester niche ([Jauniaux et al., 2005, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/15562012/); [Trindade et al., 2011, Early Hum Dev](https://pubmed.ncbi.nlm.nih.gov/21276669/); [Burton et al., 2017, Placenta](https://pubmed.ncbi.nlm.nih.gov/28187917/)). However, two key mechanistic claims are inaccurate or species-conflated for humans: first, fetal fructose derives overwhelmingly from endogenous placental/fetal synthesis from glucose rather than bulk unidirectional transfer of maternal blood fructose ([Hay, 1995, Reprod Fertil Dev](https://pubmed.ncbi.nlm.nih.gov/8606945/); [Trindade et al., 2011, Early Hum Dev](https://pubmed.ncbi.nlm.nih.gov/21276669/)), while complete uterine sequestration preventing back-diffusion of massive fructose pools is specifically characterized in ungulates and cetaceans ([Bazer et al., 2024, Exp Biol Med (Maywood)](https://pubmed.ncbi.nlm.nih.gov/39529665/)); second, contrary to Peat's broader anti-glycolytic framing, [Burton et al. (2017, Placenta)](https://pubmed.ncbi.nlm.nih.gov/28187917/) explicitly emphasize that the human placental polyol pathway serves to sustain GLYCOLYSIS rather than oxidative phosphorylation during early proliferation, preserving carbon skeletons for biosynthesis and minimizing reactive oxygen species.",
+      "field_first_primary_year": 1946,
+      "field_consensus_year": 2005,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Seminal fructose was discovered in 1946 ([Mann, 1946, Biochem J](https://pubmed.ncbi.nlm.nih.gov/20273629/)), placental glucose-to-fructose metabolism was established in mammalian physiology well before 1995 ([Hay, 1995, Reprod Fertil Dev](https://pubmed.ncbi.nlm.nih.gov/8606945/)), and the exact human first-trimester polyol-pathway redox/ATP hypothesis Peat presents was published in 2005 by his directly cited source ([Jauniaux et al., 2005, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/15562012/)), 5–7 years before Peat's 2010–2012 essay.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Mann, 1946, Biochem J",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20273629/",
+          "doi": "10.1042/bj0400481",
+          "pmid": "20273629",
+          "pub_year": 1946,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Landmark discovery establishing fructose as the normal primary sugar of mammalian seminal plasma.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Mann & Lutwak-Mann, 1976, Andrologia",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/793447/",
+          "doi": "10.1111/j.1439-0272.1976.tb02139.x",
+          "pmid": "793447",
+          "pub_year": 1976,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Confirms human seminal vesicles and ampullae as the main source of seminal plasma fructose.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Jauniaux et al., 2005, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15562012/",
+          "doi": "10.1210/jc.2004-1513",
+          "pmid": "15562012",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Demonstrates elevated fructose and polyols in 5-12 wk human coelomic/amniotic fluid vs maternal serum, proposing redox and ATP maintenance under low O2.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Trindade et al., 2011, Early Hum Dev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21276669/",
+          "doi": "10.1016/j.earlhumdev.2010.12.005",
+          "pmid": "21276669",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Shows human full-term umbilical cord blood fructose exceeds maternal levels (P=0.024) via endogenous fetal-placental sorbitol pathway.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Burton et al., 2017, Placenta",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28187917/",
+          "doi": "10.1016/j.placenta.2017.01.130",
+          "pmid": "28187917",
+          "pub_year": 2017,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Clarifies that the human early-placental polyol pathway reoxidizes pyridine nucleotides specifically to sustain GLYCOLYSIS (not oxidative phosphorylation) and protect against ROS.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hay, 1995, Reprod Fertil Dev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8606945/",
+          "doi": "10.1071/rd9950365",
+          "pmid": "8606945",
+          "pub_year": 1995,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Establishes maternal-to-fetal facilitative glucose transport as the primary placental-fetal energy supply, with placental glucose consumption generating placental lactate and fructose.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hay, 2006, Trans Am Clin Climatol Assoc",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18528484/",
+          "doi": null,
+          "pmid": "18528484",
+          "pub_year": 2006,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Confirms glucose and fetal insulin govern primary human fetal energy metabolism and growth.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bazer et al., 2024, Exp Biol Med (Maywood)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39529665/",
+          "doi": "10.3389/ebm.2024.10200",
+          "pmid": "39529665",
+          "pub_year": 2024,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Documents that high fetal-blood/uterine fructose dominance and non-back-diffusing sequestration are hallmarks of ungulates and cetaceans (distinct from humans).",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Burton[au] AND Jauniaux[au] AND polyol) OR (\"seminal plasma\" AND fructose AND Mann[au]) OR (Trindade[au] AND fructose AND human AND placenta)",
+          "result_count": 7,
+          "summary": "Retrieved Mann 1946, Mann & Lutwak-Mann 1976, Burton/Jauniaux 2017, and Trindade 2011."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Hay[au] AND \"fetal glucose\" AND placenta AND review[pt]) OR (fructose AND placenta AND ungulate AND Bazer[au])",
+          "result_count": 4,
+          "summary": "Retrieved Hay 1995/2006 on human placental-fetal glucose dominance and Moses/Bazer 2024 on ungulate fetal fructose sequestration."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0497",
+      "proposed_mechanism": "Fructose-1,6-bisphosphate acts as a stronger antioxidant than fructose, inhibits mast-cell histamine release, and downregulates TNF-alpha, IL-6, nitric oxide synthase, and NF-kappaB activation.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Every specific preclinical pharmacological effect Peat lists for exogenous fructose-1,6-bisphosphate (FBP/FDP) is corroborated in peer-reviewed experimental studies, though clinical translation remains limited and unapproved by the FDA. In preclinical models, exogenous FBP inhibits rat mast-cell histamine release ([Schinetti et al., 1983, Int J Tissue React](https://pubmed.ncbi.nlm.nih.gov/6190771/)), exerts stronger antioxidant protection against H2O2 than fructose in cultured astroglial C6 cells ([Spasojević et al., 2009, Carbohydr Res](https://pubmed.ncbi.nlm.nih.gov/19591975/)), reduces brain ROS and preserves cerebral glucose metabolism in experimental sepsis ([Catarina et al., 2018, Brain Res](https://pubmed.ncbi.nlm.nih.gov/29932894/)), attenuates LPS-induced acute lung injury and endotoxic inflammation while suppressing TNF-alpha, IL-6, inducible nitric oxide synthase (iNOS), and NF-kappaB nuclear translocation ([Yin et al., 2008, Int Immunopharmacol](https://pubmed.ncbi.nlm.nih.gov/18824250/)), and exhibits broad anti-inflammatory/cytoprotective activity across rodent sepsis and hypoxia-ischemia models ([Nunes et al., 2003, Pharmacol Res](https://pubmed.ncbi.nlm.nih.gov/12526859/); [Alva et al., 2016, Curr Med Chem](https://pubmed.ncbi.nlm.nih.gov/27758716/)). In humans, small randomized clinical trials of intravenous FDP in cardiac surgery (CABG and valve replacement) reported reduced perioperative CK-MB/troponin I and improved cardiac index—though a 120-patient dose-ranging CABG RCT found 3 of 5 regimens gave no benefit and 1 required adjustment for metabolic acidosis ([Riedel et al., 2004, Anesth Analg](https://pubmed.ncbi.nlm.nih.gov/14693576/); [Xu et al., 2024, Eur J Cardiothorac Surg](https://pubmed.ncbi.nlm.nih.gov/39120890/)). Crucial boundaries prevent a 'confirmed' verdict: FBP has no FDA drug approval for shock, sepsis, or ischemia and lacks large Phase III clinical trials in human endotoxic shock; moreover, FBP is a canonical glycolytic intermediate of GLUCOSE (not uniquely a 'fructose metabolite'), and high-dose IV FDP pharmacology (200–500 mg/kg) has not been shown to result from dietary sugar consumption.",
+      "mechanism_rationale": "Preclinical pharmacology confirms that exogenous FBP suppresses NF-kappaB nuclear translocation, TNF-alpha, IL-6, and iNOS transcription ([Yin et al., 2008, Int Immunopharmacol](https://pubmed.ncbi.nlm.nih.gov/18824250/)), inhibits mast-cell histamine degranulation ([Schinetti et al., 1983, Int J Tissue React](https://pubmed.ncbi.nlm.nih.gov/6190771/)), and attenuates oxidative stress (proposed to include iron chelation preventing Fenton chemistry and ROS suppression; [Spasojević et al., 2009, Carbohydr Res](https://pubmed.ncbi.nlm.nih.gov/19591975/); [Catarina et al., 2018, Brain Res](https://pubmed.ncbi.nlm.nih.gov/29932894/)). However, Peat's framing omits the primary bioenergetic co-mechanisms emphasized in pharmacology—namely that exogenous FBP enters anaerobic glycolysis downstream of acidosis-inhibited phosphofructokinase-1 (PFK-1) to sustain ischemic ATP generation, chelates extracellular Ca2+, and stabilizes organelle membranes ([Riedel et al., 2004, Anesth Analg](https://pubmed.ncbi.nlm.nih.gov/14693576/); [Alva et al., 2016, Curr Med Chem](https://pubmed.ncbi.nlm.nih.gov/27758716/))—and mischaracterizes intermediary metabolism by calling FBP a 'fructose metabolite' when FBP is synthesized primarily from glucose-6-phosphate via PFK-1, whereas hepatic fructolysis bypasses PFK-1 via ketohexokinase to fructose-1-phosphate.",
+      "field_first_primary_year": 1983,
+      "field_consensus_year": 2008,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Every preclinical mechanism Peat lists—mast-cell histamine inhibition ([Schinetti et al., 1983, Int J Tissue React](https://pubmed.ncbi.nlm.nih.gov/6190771/)), anti-inflammatory sepsis protection ([Nunes et al., 2003, Pharmacol Res](https://pubmed.ncbi.nlm.nih.gov/12526859/)), CABG clinical cardioprotection ([Riedel et al., 2004, Anesth Analg](https://pubmed.ncbi.nlm.nih.gov/14693576/)), suppression of TNF-alpha/IL-6/iNOS/NF-kappaB ([Yin et al., 2008, Int Immunopharmacol](https://pubmed.ncbi.nlm.nih.gov/18824250/)), and superior antioxidant action over fructose ([Spasojević et al., 2009, Carbohydr Res](https://pubmed.ncbi.nlm.nih.gov/19591975/))—was already published in peer-reviewed literature prior to Peat's 2010–2012 essay.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Schinetti et al., 1983, Int J Tissue React",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6190771/",
+          "doi": null,
+          "pmid": "6190771",
+          "pub_year": 1983,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Early primary report demonstrating fructose-1,6-diphosphate inhibits rat mast-cell histamine release.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Spasojević et al., 2009, Carbohydr Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19591975/",
+          "doi": "10.1016/j.carres.2009.05.023",
+          "pmid": "19591975",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Demonstrates F1,6BP protects C6 astroglial cells against H2O2 more potently than fructose via proposed iron sequestration.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Yin et al., 2008, Int Immunopharmacol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18824250/",
+          "doi": "10.1016/j.intimp.2008.09.004",
+          "pmid": "18824250",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Shows IV FDP (400 mg/kg) attenuates LPS-induced murine acute lung injury and suppresses TNF-alpha, IL-6, iNOS, and NF-kappaB nuclear translocation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Nunes et al., 2003, Pharmacol Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12526859/",
+          "doi": "10.1016/s1043-6618(02)00255-4",
+          "pmid": "12526859",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Demonstrates anti-inflammatory (non-antimicrobial) protection by FBP (500 mg/kg) in rat experimental sepsis and carrageenan inflammation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Alva et al., 2016, Curr Med Chem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27758716/",
+          "doi": "10.2174/0929867323666161014144250",
+          "pmid": "27758716",
+          "pub_year": 2016,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Reviews F1,6BP cytoprotection across hypoxia/ischemia/sepsis models, emphasizing glycolytic ATP preservation, membrane stability, NO/antioxidant modulation, and preclinical stage.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Catarina et al., 2018, Brain Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29932894/",
+          "doi": "10.1016/j.brainres.2018.06.024",
+          "pmid": "29932894",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Shows FBP preserves cerebral FDG-PET glucose metabolism and lowers brain ROS in murine experimental sepsis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Riedel et al., 2004, Anesth Analg",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14693576/",
+          "doi": "10.1213/01.ANE.0000094336.97693.90",
+          "pmid": "14693576",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Double-blind dose-ranging CABG RCT (n=120): IV + cardioplegic FDP lowered CK-MB and raised cardiac index in 1 regimen, while 3 of 5 regimens showed no benefit and 1 caused metabolic acidosis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Xu et al., 2024, Eur J Cardiothorac Surg",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39120890/",
+          "doi": "10.1093/ejcts/ezae306",
+          "pmid": "39120890",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Small randomized double-blind trial (n=40) showing FDP postconditioning lowered CK-MB, cTnI, hs-CRP, and arrhythmias during valve replacement surgery.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"fructose-1,6-bisphosphate\" OR \"fructose-1,6-diphosphate\") AND (histamine OR \"mast cell\" OR \"NF-kappaB\" OR \"endotoxic shock\" OR sepsis) AND (Alva[au] OR Schinetti[au] OR Nunes[au] OR Yin[au])",
+          "result_count": 6,
+          "summary": "Retrieved Schinetti 1983, Nunes 2003, Yin 2008, de Mello 2011, Alva 2016, and Catarina 2018."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"fructose-1,6-bisphosphate\" OR \"fructose-1,6-diphosphate\") AND (Riedel[au] OR \"randomized\" AND \"coronary artery bypass\")",
+          "result_count": 6,
+          "summary": "Retrieved Riedel 2004 Anesth Analg, Gal 2007, and Xu 2024 Eur J Cardiothorac Surg."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"fructose-1,6-bisphosphate\" OR \"fructose-1,6-diphosphate\" FDA approval OR clinical trial",
+          "result_count": 5,
+          "summary": "Confirmed 1998 FDA Orphan Drug Designation for sickle cell crises but zero FDA prescription drug approval for shock, sepsis, or ischemia."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0506",
+      "proposed_mechanism": "Acid hydrolysis reveals large quantities of unlabeled starch-like carbohydrates in HFCS beverages beyond free fructose and glucose.",
+      "phenomenon_status": "refuted",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "in_vitro_only",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat's claim that commercial HFCS beverages contain 'several times more' total carbohydrate than nutrition labels—largely as hidden 'starch-like materials'—rests solely on an un-peer-reviewed 2010 Experimental Biology conference abstract (Wahjudi et al., FASEB J 2010;24(S1):562.1, which Peat erroneously cited as JAMA November 10, 2010) that was never published as a peer-reviewed full paper and has been decisively refuted by multiple independent, multi-laboratory peer-reviewed analytical studies. First, [Ventura et al. (2011, Obesity (Silver Spring))](https://pubmed.ncbi.nlm.nih.gov/20948525/) used independent certified-laboratory HPLC on 23 popular sugar-sweetened beverages and found total sugar content ranged from 85% to 128% of food-label values (nowhere near 400–500%), with free fructose averaging 59% of total sugars (range 47–65%). Second, [Walker et al. (2014, Nutrition)](https://pubmed.ncbi.nlm.nih.gov/24985013/) re-analyzed HFCS beverages across three separate independent laboratories using three distinct methods explicitly capable of detecting maltose and other sugars, finding consistent, reproducible monosaccharide profiles averaging 60.6% +/- 2.7% free fructose and ~39.4% glucose—not several-fold hidden starch polymers. Third, [White et al. (2015, Int J Obes (Lond))](https://pubmed.ncbi.nlm.nih.gov/24798032/) conducted 160 validated HPLC measurements across two independent laboratories on 80 randomly selected commercial HFCS-55 carbonated beverages, confirming fructose accounted for 55.58% of total sugars (95% CI 55.51–55.65%) and that total sugar contents matched U.S. federal nutrition labeling and Food Chemicals Codex standards. Notably, Wahjudi and colleagues' own subsequent peer-reviewed clinical soda-ingestion study ([Patterson et al., 2018, J Nutr Intermed Metab](https://pubmed.ncbi.nlm.nih.gov/31058204/)) treated commercial HFCS soft drinks as standard fructose-plus-glucose beverages rather than 4–5x unlabeled starch drinks.",
+      "mechanism_rationale": "Commercial HFCS-55 is enzymatically isomerized from fully hydrolyzed cornstarch dextrose and consists overwhelmingly (~95–96%) of free fructose and free glucose with only minor traces (<=4–5%) of maltose and higher saccharides, verified across independent validated HPLC and multi-method analyses ([Ventura et al., 2011, Obesity (Silver Spring)](https://pubmed.ncbi.nlm.nih.gov/20948525/); [Walker et al., 2014, Nutrition](https://pubmed.ncbi.nlm.nih.gov/24985013/); [White et al., 2015, Int J Obes (Lond)](https://pubmed.ncbi.nlm.nih.gov/24798032/)). As [White et al. (2015, Int J Obes (Lond))](https://pubmed.ncbi.nlm.nih.gov/24798032/) noted, prior extreme compositional discrepancies reflected unverified analytical methodology (such as unvalidated acid-hydrolysis/GC-MS derivatization artifacts) rather than massive hidden 'starch-like materials' multiplying soda carbohydrate content 4–5x above federal labels.",
+      "field_first_primary_year": 2011,
+      "field_consensus_year": 2015,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "In 2010–2012, Peat amplified an un-peer-reviewed 2010 FASEB conference abstract (misattributing it to JAMA) claiming 4–5x hidden starch-like carbohydrates in HFCS sodas; peer-reviewed analytical food chemistry never adopted that finding and uniformly refuted it across independent laboratories from 2011 to 2015 ([Ventura et al., 2011, Obesity (Silver Spring)](https://pubmed.ncbi.nlm.nih.gov/20948525/); [Walker et al., 2014, Nutrition](https://pubmed.ncbi.nlm.nih.gov/24985013/); [White et al., 2015, Int J Obes (Lond)](https://pubmed.ncbi.nlm.nih.gov/24798032/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Ventura et al., 2011, Obesity (Silver Spring)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20948525/",
+          "doi": "10.1038/oby.2010.255",
+          "pmid": "20948525",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Independent HPLC analysis of 23 popular SSBs: total sugars were 85-128% of food labels (not 400-500%), with mean 59% free fructose.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Walker et al., 2014, Nutrition",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24985013/",
+          "doi": "10.1016/j.nut.2014.04.003",
+          "pmid": "24985013",
+          "pub_year": 2014,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Three independent labs and three assay methods (including maltose detection) confirmed HFCS sodas are ~60.6% free fructose / ~39.4% glucose without several-fold hidden starch polymers.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "White et al., 2015, Int J Obes (Lond)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24798032/",
+          "doi": "10.1038/ijo.2014.73",
+          "pmid": "24798032",
+          "pub_year": 2015,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "160 validated HPLC analyses across 2 labs on 80 commercial HFCS-55 sodas confirming 55.58% fructose and full federal nutrition-label compliance, attributing prior outliers to unverified methodology.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Patterson et al., 2018, J Nutr Intermed Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31058204/",
+          "doi": "10.1016/j.jnim.2018.08.004",
+          "pmid": "31058204",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Subsequent peer-reviewed study by Wahjudi, Patterson, Mao & Lee treating commercial 12-oz HFCS sodas as standard free fructose + glucose beverages in adolescents.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Ventura[au] AND Goran[au] AND \"high fructose corn syrup\" AND beverages) OR (Walker[au] AND Goran[au] AND \"high-fructose corn syrup\" AND beverages) OR (White[au] AND Hobbs[au] AND \"high-fructose corn syrup\")",
+          "result_count": 5,
+          "summary": "Retrieved Ventura 2011 Obesity, Walker 2014 Nutrition, and White 2015 Int J Obes refuting 4-5x hidden starch claims."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Wahjudi[au] AND fructose[tiab]",
+          "result_count": 2,
+          "summary": "Retrieved Wahjudi 2010 Clin Biochem (serum GC/MS) and Patterson/Wahjudi 2018; confirmed Wahjudi 2010 beverage 4-5x abstract was never published as a peer-reviewed full paper."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0507",
+      "proposed_mechanism": null,
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat's citation of USDA Economic Research Service (ERS) ecological food-availability trends is directionally accurate regarding proportional calorie shares, but his framing obscures absolute sweetener growth and his causal inference exonerating sugar while blaming PUFAs for obesity and diabetes is directly refuted by randomized controlled trials and prospective cohort meta-analyses. On the confirmed statistical side: the [USDA ERS Food Availability Data System](https://www.ers.usda.gov/data-products/food-availability-per-capita-data-system/) and peer-reviewed analyses of Loss-Adjusted Food Availability (LAFA) confirm that between 1970 and 2007–2009 total U.S. per-capita calorie availability rose markedly, driven predominantly by added fats/oils and flour/cereal starch products—with [Carden & Carr (2013, Nutr J)](https://pubmed.ncbi.nlm.nih.gov/24053221/) reporting +14.6% fat energy and +13.0% glucose/starch energy versus ~0% net change in total fructose availability across 1970–2009, while added sugars' proportional share of total calories edged slightly down after peaking around 1999. However, Peat's inference fails on three critical grounds: (1) quoting proportional percentage shares obscures that ABSOLUTE per-capita added sweetener availability still increased +14.6% from 54.1 to 62.0 kg/yr between 1970 and 2007 ([Barnard, 2010, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/20335547/)), and USDA ERS's own dietary assessments concluded Americans substantially exceeded guidelines for added fats, refined grains, AND added sugars; (2) systematic reviews and meta-analyses prove free sugars and sugar-sweetened beverages causally increase ad libitum adult weight (+0.75 kg in RCTs; OR 1.55 for childhood overweight/obesity; [Te Morenga et al., 2012, BMJ](https://pubmed.ncbi.nlm.nih.gov/23321486/)) and independently increase type 2 diabetes incidence by 18% per daily serving (13% after adiposity adjustment; 8.7% U.S. population attributable fraction = ~1.8 million cases/10 yr; [Imamura et al., 2015, BMJ](https://pubmed.ncbi.nlm.nih.gov/26199070/)); and (3) a landmark meta-analysis of 102 randomized controlled feeding trials (4,220 adults) directly refutes Peat's anti-PUFA diabetes hypothesis, proving that replacing carbohydrate or saturated fat with polyunsaturated fat (PUFA) significantly LOWERS HbA1c, fasting glucose, fasting insulin, and HOMA-IR while IMPROVING acute insulin secretion capacity ([Imamura et al., 2016, PLoS Med](https://pubmed.ncbi.nlm.nih.gov/27434027/)).",
+      "mechanism_rationale": "No mechanistic pathway was proposed on this claim (mechanism_status='none_proposed'). Modern clinical nutrition science establishes that the U.S. obesity epidemic was driven by positive net energy balance across multiple energy-dense food sources—added fats, refined starches, and liquid caloric sugars—rather than uniquely by PUFAs or uniquely by fructose ([Te Morenga et al., 2012, BMJ](https://pubmed.ncbi.nlm.nih.gov/23321486/); [Carden & Carr, 2013, Nutr J](https://pubmed.ncbi.nlm.nih.gov/24053221/)), while isocaloric controlled feeding trials demonstrate that dietary PUFAs improve rather than impair glycemia, insulin sensitivity, and beta-cell function ([Imamura et al., 2016, PLoS Med](https://pubmed.ncbi.nlm.nih.gov/27434027/)).",
+      "field_first_primary_year": 2008,
+      "field_consensus_year": 2015,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Peat directly cited USDA ERS's already-published 1970–2007 food-availability data ([USDA ERS Food Availability Data System](https://www.ers.usda.gov/data-products/food-availability-per-capita-data-system/); [Barnard, 2010, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/20335547/)) in 2010–2012, while appending a contrarian anti-PUFA/sugar-exonerating causal interpretation that controlled feeding trials and cohort meta-analyses subsequently refuted ([Te Morenga et al., 2012, BMJ](https://pubmed.ncbi.nlm.nih.gov/23321486/); [Imamura et al., 2015, BMJ](https://pubmed.ncbi.nlm.nih.gov/26199070/); [Imamura et al., 2016, PLoS Med](https://pubmed.ncbi.nlm.nih.gov/27434027/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "USDA ERS Food Availability Data System",
+          "url": "https://www.ers.usda.gov/data-products/food-availability-per-capita-data-system/",
+          "doi": null,
+          "pmid": null,
+          "pub_year": 2008,
+          "source_tier": "regulator_document",
+          "stance": "supports_phenomenon",
+          "notes": "Official USDA Economic Research Service Food Availability & Loss-Adjusted Food Availability series (with EIB-33 dietary assessment) tracking 1970-2007 U.S. calorie and food-group shifts."
+        },
+        {
+          "citation_label": "Barnard, 2010, Am J Clin Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20335547/",
+          "doi": "10.3945/ajcn.2010.28701G",
+          "pmid": "20335547",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Documents large increases in added oils and rebounding flour/cereals alongside a +14.6% absolute rise in U.S. per-capita added sweeteners from 54.1 to 62.0 kg/yr (1970-2007).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Carden & Carr, 2013, Nutr J",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24053221/",
+          "doi": "10.1186/1475-2891-12-130",
+          "pmid": "24053221",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "USDA LAFA 1970-2009 analysis confirming +14.6% fat energy and +13.0% glucose/starch energy vs ~0% net change in total fructose availability.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Te Morenga et al., 2012, BMJ",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23321486/",
+          "doi": "10.1136/bmj.e7492",
+          "pmid": "23321486",
+          "pub_year": 2012,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Meta-analysis of 30 RCTs and 38 cohorts demonstrating free sugars/SSBs causally increase ad libitum body weight (+0.75 kg) and childhood obesity odds (OR 1.55).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Imamura et al., 2015, BMJ",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26199070/",
+          "doi": "10.1136/bmj.h3576",
+          "pmid": "26199070",
+          "pub_year": 2015,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Meta-analysis of 17 prospective cohorts (38,253 T2DM cases): SSBs increase T2DM risk 18%/serving/day (13% adiposity-adjusted; 8.7% U.S. population attributable fraction).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Imamura et al., 2016, PLoS Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27434027/",
+          "doi": "10.1371/journal.pmed.1002087",
+          "pmid": "27434027",
+          "pub_year": 2016,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Meta-analysis of 102 randomized controlled feeding trials (4,220 adults) proving PUFA improves HbA1c, fasting glucose/insulin, HOMA-IR, and acute insulin secretion vs carbohydrate or SFA.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "site:ers.usda.gov \"Loss-Adjusted Food Availability\" 1970 2007 \"added fats\" \"flour and cereal\" \"added sugars\" calories",
+          "result_count": 6,
+          "summary": "Verified official USDA ERS Food Availability Data System and EIB-33 (Wells & Buzby 2008)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Barnard[au] AND \"food availability\" AND 1909) OR (Carden[au] AND Carr[au] AND \"food availability\") OR (Imamura[au] AND \"sugar sweetened beverages\" AND BMJ[ta]) OR (Imamura[au] AND \"polyunsaturated\" AND \"PLoS Med\"[ta])",
+          "result_count": 4,
+          "summary": "Retrieved Barnard 2010 AJCN, Carden & Carr 2013 Nutr J, Imamura 2015 BMJ, and Imamura 2016 PLoS Med."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0568",
+      "proposed_mechanism": "The brain's intense oxidative metabolism generates a large fraction of systemic CO2 and neurally regulates the oxidative efficiency and metabolic fuel use of peripheral organs.",
+      "phenomenon_status": "refuted",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "Comparative allometry and human organ-mass calorimetry decisively refute the claim that resting metabolic rate (BMR/REE) scales proportionally with brain size rather than body weight within or across species. First, across 619 mammalian species spanning five orders of magnitude, BMR scales tightly with body mass (`BMR ~ M^0.67` to `M^0.75`, varying modestly by lineage; [White & Seymour, 2003, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/12637681/); [White et al., 2009, Evolution](https://pubmed.ncbi.nlm.nih.gov/19519636/)). Second, within a species (humans), MRI-measured organ-tissue calorimetry proves REE is predicted by the sum of all lean organ and tissue masses—heart and kidneys (~440 kcal/kg/day), brain (~240), liver (~200), skeletal muscle (~13), and adipose (~4.5)—where brain mass varies very little among adults while total lean/organ mass drives intraspecific REE differences ([Wang et al., 2010, Am J Hum Biol](https://pubmed.ncbi.nlm.nih.gov/20058259/); [Wang et al., 2012, Obesity (Silver Spring)](https://pubmed.ncbi.nlm.nih.gov/21836642/)). Third, across 42 vertebrate species spanning fish, amphibians, reptiles, birds, and mammals, the entire central nervous system consumes only 2%–8% of basal metabolic rate (with humans as an extreme encephalized primate outlier at ~20%), directly refuting Peat's assertion that the brain supplies a 'very large proportion' of total organismal CO2 across vertebrates ([Mink et al., 1981, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/7282965/)). Fourth, while comparative analyses find a residual positive correlation between relative brain size and BMR AFTER controlling for body mass, this reflects the evolutionary energetic constraint of affording an expensive organ—NOT BMR scaling with brain size instead of body weight ([Armstrong, 1983, Science](https://pubmed.ncbi.nlm.nih.gov/6407108/); [Isler & van Schaik, 2006, Biol Lett](https://pubmed.ncbi.nlm.nih.gov/17148287/)). Finally, Peat's cat-versus-crocodile comparison conflates the massive endotherm-versus-ectotherm metabolic grade shift with brain-size scaling.",
+      "mechanism_rationale": "Although cortical neural tissue exhibits a high mass-specific oxidative TCA rate (~240 kcal/kg/day in humans; [Hyder et al., 1996, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/8755523/); [Wang et al., 2012, Obesity (Silver Spring)](https://pubmed.ncbi.nlm.nih.gov/21836642/)), the brain does NOT supply a dominant share of whole-body CO2 (accounting for only 2%–8% of vertebrate BMR and ~20% in humans, versus ~80% from liver, kidneys, heart, and skeletal muscle; [Mink et al., 1981, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/7282965/); [Wang et al., 2012, Obesity (Silver Spring)](https://pubmed.ncbi.nlm.nih.gov/21836642/)). Moreover, evolutionary physiology establishes the reverse causal direction from Peat's mechanism: higher whole-body BMR and maternal energy turnover enable a lineage to sustain the high energetic cost of evolving a larger brain—rather than brain-derived CO2 or brain size dictating peripheral resting oxygen consumption ([Armstrong, 1983, Science](https://pubmed.ncbi.nlm.nih.gov/6407108/); [Hofman, 1983, J Theor Biol](https://pubmed.ncbi.nlm.nih.gov/6656284/); [Isler & van Schaik, 2006, Biol Lett](https://pubmed.ncbi.nlm.nih.gov/17148287/)).",
+      "field_first_primary_year": 1981,
+      "field_consensus_year": 2006,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Vertebrate comparative physiology had established by 1981–1983 that the CNS consumes only 2%–8% of BMR across vertebrates ([Mink et al., 1981, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/7282965/)) and that systemic metabolic capacity constrains brain size rather than brain size governing BMR ([Armstrong, 1983, Science](https://pubmed.ncbi.nlm.nih.gov/6407108/); [Hofman, 1983, J Theor Biol](https://pubmed.ncbi.nlm.nih.gov/6656284/)), reinforced by body-mass BMR scaling ([White & Seymour, 2003, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/12637681/)), phylogenetic brain-BMR trade-off analyses ([Isler & van Schaik, 2006, Biol Lett](https://pubmed.ncbi.nlm.nih.gov/17148287/)), and human organ-mass REE calorimetry ([Wang et al., 2010, Am J Hum Biol](https://pubmed.ncbi.nlm.nih.gov/20058259/)) prior to Peat's 2011 essay.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Mink et al., 1981, Am J Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7282965/",
+          "doi": "10.1152/ajpregu.1981.241.3.R203",
+          "pmid": "7282965",
+          "pub_year": 1981,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "42-species vertebrate analysis proving the CNS accounts for only 2-8% of basal metabolism in most vertebrates (primates/humans exceptional).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Armstrong, 1983, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6407108/",
+          "doi": "10.1126/science.6407108",
+          "pmid": "6407108",
+          "pub_year": 1983,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Shows interspecific brain-body scaling reflects the energetic supply capacity of the body supporting a metabolically costly brain.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hofman, 1983, J Theor Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6656284/",
+          "doi": "10.1016/s0022-5193(83)80011-3",
+          "pmid": "6656284",
+          "pub_year": 1983,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Demonstrates maternal metabolic energy supply limits encephalization and gestation length rather than brain size driving systemic BMR.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "White & Seymour, 2003, Proc Natl Acad Sci U S A",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12637681/",
+          "doi": "10.1073/pnas.0436428100",
+          "pmid": "12637681",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "619-species mammalian analysis proving BMR scales with body mass (M^2/3 after temperature/digestive control).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Isler & van Schaik, 2006, Biol Lett",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17148287/",
+          "doi": "10.1098/rsbl.2006.0538",
+          "pmid": "17148287",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Shows positive residual correlation between brain size and BMR after controlling for body mass, explained by the energetic cost of maintaining larger brains.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "White et al., 2009, Evolution",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19519636/",
+          "doi": "10.1111/j.1558-5646.2009.00747.x",
+          "pmid": "19519636",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Phylogenetically informed analysis confirming mammalian BMR scales with body mass with lineage-specific allometric exponents.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Wang et al., 2010, Am J Hum Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20058259/",
+          "doi": "10.1002/ajhb.21020",
+          "pmid": "20058259",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Human MRI-calorimetry showing intraspecific REE scales with multi-organ lean body mass and cellularity rather than brain size alone.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Wang et al., 2012, Obesity (Silver Spring)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21836642/",
+          "doi": "10.1038/oby.2011.256",
+          "pmid": "21836642",
+          "pub_year": 2012,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Quantifies human organ-specific resting metabolic rates (heart/kidneys 440, brain 240, liver 200, muscle 13 kcal/kg/day), showing peripheral organs dominate total resting O2 consumption.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hyder et al., 1996, Proc Natl Acad Sci U S A",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8755523/",
+          "doi": "10.1073/pnas.93.15.7612",
+          "pmid": "8755523",
+          "pub_year": 1996,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Peat's bibliography paper showing ~3-fold oxidative TCA rise in stimulated rat cortex, providing no support for whole-body brain-size BMR scaling.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Mink[au] AND Blumenschine[au] AND brain AND \"body metabolism\") OR (White[au] AND Seymour[au] AND \"mammalian basal metabolic rate\") OR (Wang[au] AND Ying[au] AND \"organ-tissue\" AND \"resting energy expenditure\")",
+          "result_count": 5,
+          "summary": "Retrieved Mink 1981, White & Seymour 2003, White et al. 2009, and Wang et al. 2010/2012."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Isler[au] AND \"basal metabolic rate\" AND brain) OR (Armstrong[au] AND 1983[dp] AND \"brain size\" AND metabolic) OR (Hofman[au] AND 1983[dp] AND brain AND metabolic)",
+          "result_count": 5,
+          "summary": "Retrieved Armstrong 1983 Science, Hofman 1983 J Theor Biol, and Isler & van Schaik 2006 Biol Lett."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0575",
+      "proposed_mechanism": "Compensatory accumulation of bicarbonate buffers elevated tissue CO2 to maintain normal pH during dormancy or hypercapnia.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "Comparative and clinical acid-base physiology confirms compensatory bicarbonate buffering during sustained CO2 elevation and confirms higher ICU mortality in lactic acidosis than most non-lactate acidoses, while refuting Peat's characterization of hibernating mammals and his implication that hypercapnic acidosis is generally benign. Confirmed elements: (1) in burrowing cane toads (Bufo marinus), progressive plasma [HCO3-] elevation fully compensates rising arterial PCO2 during dormancy to restore baseline blood pH at steady state ([Boutilier et al., 1979, J Exp Biol](https://pubmed.ncbi.nlm.nih.gov/11799692/)); (2) in humans with chronic steady-state hypercapnia (up to ~70 mmHg PaCO2), renal bicarbonate retention (`delta[HCO3-]/deltaPaCO2 = 0.48 mEq/L per mmHg`) substantially defends blood pH, keeping mean arterial pH near the lower-normal to mildly acidemic range (7.37 +/- 0.02; [Schwartz et al., 1965, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/14260169/); [Madias & Adrogué, 2003, Nephron Physiol](https://pubmed.ncbi.nlm.nih.gov/12660492/); [González et al., 2018, Kidney Int Rep](https://pubmed.ncbi.nlm.nih.gov/30197983/)); and (3) in critically ill ICU patients, lactic acidosis carries markedly higher mortality (56%) than strong-ion-gap (39%) or hyperchloremic (29%) acidosis ([Gunnerson et al., 2006, Crit Care](https://pubmed.ncbi.nlm.nih.gov/16507145/)), and brief experimental hypercapnic acidosis can attenuate acute non-infectious lung/sepsis injury in rats ([Costello et al., 2009, Crit Care Med](https://pubmed.ncbi.nlm.nih.gov/19531945/)). Critical qualifications and refutations: (4) in hibernating mammals (marmots, hamsters, dormice), comparative acid-base studies actually demonstrate a STRONG UNCOMPENSATED HYPERCAPNIC ACIDOSIS (relative to temperature-adjusted neutral pH) that suppresses thermogenesis and metabolism rather than simple pH constancy ([Malan et al., 1973, Respir Physiol](https://pubmed.ncbi.nlm.nih.gov/4688287/); [Malan, 1978, Experientia Suppl](https://pubmed.ncbi.nlm.nih.gov/348489/); [Malan, 2014, Integr Comp Biol](https://pubmed.ncbi.nlm.nih.gov/24585189/)); (5) acute CO2 retention always induces immediate respiratory acidemia before slow renal compensation develops ([Madias & Adrogué, 2003, Nephron Physiol](https://pubmed.ncbi.nlm.nih.gov/12660492/)); and (6) sustained or severe clinical hypercapnia is significantly harmful—in 1,899 mechanically ventilated ARDS patients across 40 countries, severe hypercapnia (PaCO2 >= 50 mmHg) independently nearly doubled ICU mortality (OR 1.93, P=0.001; [Nin et al., 2017, Intensive Care Med](https://pubmed.ncbi.nlm.nih.gov/28108768/)), while prolonged hypercapnic acidosis impairs neutrophil phagocytosis and worsens bacterial pneumonia lung injury ([O'Croinin et al., 2008, Crit Care Med](https://pubmed.ncbi.nlm.nih.gov/18552698/); [Adrogué & Madias, 2020, Am J Kidney Dis](https://pubmed.ncbi.nlm.nih.gov/31473018/)).",
+      "mechanism_rationale": "Under the Henderson-Hasselbalch relationship, secondary compensatory elevation of plasma and tissue [HCO3-] IS the exact established physiological mechanism that defends blood pH against sustained PCO2 elevation—achieving full steady-state pH restoration in burrowing toads ([Boutilier et al., 1979, J Exp Biol](https://pubmed.ncbi.nlm.nih.gov/11799692/)) and partial renal-acidification defense in chronic human hypercapnia ([Schwartz et al., 1965, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/14260169/); [Madias & Adrogué, 2003, Nephron Physiol](https://pubmed.ncbi.nlm.nih.gov/12660492/)). However, Peat's mechanism is only partially right in mammals: renal compensation in chronic human hypercapnia is incomplete (pH still declines by -0.0012 units per mmHg PaCO2; [González et al., 2018, Kidney Int Rep](https://pubmed.ncbi.nlm.nih.gov/30197983/)), acute CO2 elevation produces unbuffered acidemia until renal adaptation occurs over days, and hibernating mammals actively maintain a temperature-corrected hypercapnic acidosis rather than neutralizing pH ([Malan, 2014, Integr Comp Biol](https://pubmed.ncbi.nlm.nih.gov/24585189/)).",
+      "field_first_primary_year": 1965,
+      "field_consensus_year": 2003,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Renal bicarbonate compensation in chronic hypercapnia ([Schwartz et al., 1965, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/14260169/); [Brackett et al., 1969, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/5764855/); [Madias & Adrogué, 2003, Nephron Physiol](https://pubmed.ncbi.nlm.nih.gov/12660492/)), burrowing-toad pH compensation ([Boutilier et al., 1979, J Exp Biol](https://pubmed.ncbi.nlm.nih.gov/11799692/)), hibernation acid-base physiology ([Malan et al., 1973, Respir Physiol](https://pubmed.ncbi.nlm.nih.gov/4688287/); [Malan, 1978, Experientia Suppl](https://pubmed.ncbi.nlm.nih.gov/348489/)), and higher mortality in ICU lactic acidosis ([Gunnerson et al., 2006, Crit Care](https://pubmed.ncbi.nlm.nih.gov/16507145/)) were all established decades or years before Peat's 2011 essay, while clinical studies later quantified the independent mortality hazard of severe hypercapnia in ARDS ([Nin et al., 2017, Intensive Care Med](https://pubmed.ncbi.nlm.nih.gov/28108768/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Schwartz et al., 1965, J Clin Invest",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14260169/",
+          "doi": "10.1172/JCI105143",
+          "pmid": "14260169",
+          "pub_year": 1965,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Classic physiological study quantifying renal bicarbonate defense of extracellular pH and its limits in graded chronic hypercapnia.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Brackett et al., 1969, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/5764855/",
+          "doi": null,
+          "pmid": "5764855",
+          "pub_year": 1969,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Landmark human clinical acid-base characterization of chronic hypercapnia compensation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Boutilier et al., 1979, J Exp Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11799692/",
+          "doi": "10.1242/jeb.82.1.357",
+          "pmid": "11799692",
+          "pub_year": 1979,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Demonstrates progressive plasma [HCO3-] elevation fully compensates rising arterial PCO2 to restore steady-state baseline pH in burrowing Bufo marinus.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Malan et al., 1973, Respir Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/4688287/",
+          "doi": "10.1016/0034-5687(73)90109-6",
+          "pmid": "4688287",
+          "pub_year": 1973,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Early comparative study of pulmonary ventilation and acid-base state in hibernating marmots and hamsters.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Malan, 1978, Experientia Suppl",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/348489/",
+          "doi": "10.1007/978-3-0348-5559-4_35",
+          "pmid": "348489",
+          "pub_year": 1978,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Documents that mammalian hibernation is characterized by a strong ventilatory hypercapnic acidosis controlling thermogenesis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Malan, 2014, Integr Comp Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24585189/",
+          "doi": "10.1093/icb/icu002",
+          "pmid": "24585189",
+          "pub_year": 2014,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Modern synthesis confirming temperature-corrected hypercapnic acidosis is a universal inhibitory component of mammalian hibernation and ectotherm dormancy.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Madias & Adrogué, 2003, Nephron Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12660492/",
+          "doi": "10.1159/000069557",
+          "pmid": "12660492",
+          "pub_year": 2003,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_mechanism",
+          "notes": "Reviews two-stage (acute nonbicarbonate buffer vs chronic renal acidification/bicarbonate retention) defense of systemic pH in respiratory acidosis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "González et al., 2018, Kidney Int Rep",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30197983/",
+          "doi": "10.1016/j.ekir.2018.06.001",
+          "pmid": "30197983",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Prospective study in 28 stable chronic hypercapnic outpatients: delta[HCO3-]/deltaPaCO2 = 0.48 mEq/L/mmHg maintains mean pH 7.37 (mid-normal to mild acidemia, slope -0.0012/mmHg).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gunnerson et al., 2006, Crit Care",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16507145/",
+          "doi": "10.1186/cc3987",
+          "pmid": "16507145",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "851-patient ICU cohort proving lactic acidosis carries markedly higher mortality (56%) than strong-ion-gap (39%) or hyperchloremic (29%) acidosis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Costello et al., 2009, Crit Care Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19531945/",
+          "doi": "10.1097/CCM.0b013e3181a385d3",
+          "pmid": "19531945",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Rat cecal-ligation-puncture sepsis model showing hypercapnic acidosis attenuated hypotension, lactate accumulation, and lung injury.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "O'Croinin et al., 2008, Crit Care Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18552698/",
+          "doi": "10.1097/CCM.0b013e31817d1b59",
+          "pmid": "18552698",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Demonstrates prolonged (>48 h) hypercapnic acidosis impairs neutrophil phagocytosis, increases lung bacterial load, and worsens E. coli pneumonia injury.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Nin et al., 2017, Intensive Care Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28108768/",
+          "doi": "10.1007/s00134-016-4611-1",
+          "pmid": "28108768",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Multicenter 40-country cohort (1,899 ARDS patients) proving severe hypercapnia (PaCO2 >= 50 mmHg) independently increases ICU mortality (OR 1.93, P=0.001).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Adrogué & Madias, 2020, Am J Kidney Dis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31473018/",
+          "doi": "10.1053/j.ajkd.2019.05.029",
+          "pmid": "31473018",
+          "pub_year": 2020,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Reviews deleterious cardiovascular and CNS consequences of severe respiratory acidemia in clinical practice.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Malan[au] AND \"acid-base\" AND hibernation) OR (Gunnerson[au] AND Kellum[au] AND \"lactic acidosis\" AND mortality) OR (Laffey[au] AND \"hypercapnic acidosis\" AND \"Crit Care Med\"[ta])",
+          "result_count": 6,
+          "summary": "Retrieved Malan 1973/1978/2014, Gunnerson 2006 Crit Care, O'Croinin 2008, and Costello 2009."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Brackett[au] AND \"chronic hypercapnia\" AND \"N Engl J Med\"[ta]) OR (Adrogue[au] AND Madias[au] AND \"respiratory acidosis\") OR (Nin[au] AND \"hypercapnia\" AND \"ARDS\" AND mortality)",
+          "result_count": 8,
+          "summary": "Retrieved Schwartz/Brackett 1965, Brackett 1969, Madias & Adrogué 2003, Nin 2017, González/Adrogué 2018, and Adrogué & Madias 2020."
+        }
+      ]
+    }
+  ]
+}

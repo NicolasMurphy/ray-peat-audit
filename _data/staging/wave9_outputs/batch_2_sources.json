@@ -1,0 +1,657 @@
+{
+  "sources": [
+    {
+      "source_id": "SRC-0165",
+      "doi": "10.1007/BF00965576",
+      "pmid": "34112",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/34112/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Vaccari A, Brotman S, Cimino J, Timiras PS (1978, Neurochem Res 3(3):295-311; PMID 34112). Exposed rats from birth to adulthood to chronic moderate high-altitude hypoxia (3,800 m, 12.8% O2) and measured brain monoamine synthesizing (tyrosine and tryptophan hydroxylases) and catabolizing (COMT, MAO) enzymes across six brain regions. Tyrosine and tryptophan hydroxylase activities were more affected than catabolizing enzymes, showing region-specific bidirectional changes: INCREASED in cerebral cortex and cerebellum, but DECREASED in hypothalamus, mesodiencephalon, and corpus striatum. Did not measure serotonin release; authors concluded chronic hypoxia directly alters O2-dependent hydroxylases to cause early and long-term catecholamine/serotonin imbalances explaining neurologic, behavioral, and endocrine disturbances.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 34112",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed metadata, DOI, and abstract for Vaccari et al. (1978)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0337",
+          "citation_fidelity": "misrepresents",
+          "contradiction_axis": "none",
+          "fidelity_note": "Bibliography-inferred citation in tryptophan-serotonin-aging (ref 70). Vaccari et al. (1978) did not measure serotonin release and did not show protective suppression of serotonin by high altitude: chronic hypoxia (3,800 m) altered tryptophan hydroxylase bidirectionally (increasing it in cortex and cerebellum while decreasing it in hypothalamus, mesodiencephalon, and striatum), which the authors interpreted as hypoxia-induced neurotransmitter imbalances causing neurologic, behavioral, and endocrine disturbances."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0629",
+      "doi": "10.1210/jc.2004-1513",
+      "pmid": "15562012",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/15562012/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "[CONCATENATED REF NOTE: sugar-issues ref_index 10 merges Jauniaux E et al. (2005, J Clin Endocrinol Metab 90(2):1171-1175, PMID 15562012, DB head record—Peat's inline citation for CLM-0494) with Jentjens RL & Jeukendrup AE (2005, Br J Nutr 93(4):485-492, PMID 15946410, DOI 10.1079/bjn20041368—Peat's inline citation for CLM-0502) and Kapur (2000).] Jauniaux et al. (2005, PMID 15562012) measured sugars and polyols in matched maternal serum and human conceptus fluids at 5-12 wk gestation: fructose, inositol, sorbitol, erythritol, and ribitol were significantly higher in coelomic and amniotic fluids than in maternal serum (reverse for glucose and glycerol), demonstrating an active early-pregnancy polyol pathway that may help maintain ATP and cellular redox potential under low oxygen. Jentjens & Jeukendrup (2005, PMID 15946410) tested 8 trained male cyclists over 150 min at 60% VO2max ingesting water, 1.2 g/min glucose, or 1.2 g/min glucose + 1.2 g/min fructose (2.4 g/min total CHO): adding fructose raised peak exogenous CHO oxidation (1.75 vs 1.06 g/min, P<0.01) and last-90-min exogenous CHO oxidation by ~50% (1.49 vs 0.99 g/min, P<0.05) by engaging dual intestinal transport.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 15562012",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed metadata, DOI, and abstract for Jauniaux et al. (2005)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Jentjens[au] AND Jeukendrup[au] AND 2005[dp] AND 485[pg]",
+          "result_count": 1,
+          "summary": "Resolved Peat's inline-cited paper embedded in concatenated ref_index 10: Jentjens & Jeukendrup (2005, PMID 15946410) and retrieved full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0494",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Jauniaux et al. (2005, PMID 15562012) directly supports that first-trimester human coelomic and amniotic fluids contain significantly higher fructose and other polyols (sorbitol, inositol, erythritol, ribitol) than maternal serum via an active conceptus polyol pathway hypothesized to maintain ATP and pyridine-nucleotide redox potential under low oxygen. However, Peat extrapolates beyond Jauniaux (2005) to seminal/intrauterine fluids, unidirectional non-back-diffusing maternal fructose transfer, and describing fructose itself (rather than the broader polyol pathway alongside glucose) as the main sugar of human fetal development."
+        },
+        {
+          "claim_id": "CLM-0502",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "DB head record Jauniaux et al. (2005, PMID 15562012) is unrelated embryonic polyol physiology merged via bibliography concatenation. Peat's actual inline-cited study in ref_index 10—Jentjens & Jeukendrup (2005, PMID 15946410)—accurately supports ~50% higher EXOGENOUS ingested carbohydrate oxidation during prolonged cycling when 1.2 g/min fructose is added on top of saturating 1.2 g/min glucose (2.4 vs 1.2 g/min total intake, exploiting parallel SGLT1 and GLUT5 intestinal absorption), but Peat extrapolates an exercise intestinal-absorption phenomenon to resting metabolic rate, weight-gain immunity, and clinical fructose therapy in shock/infection."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0632",
+      "doi": "10.1042/bj1020177",
+      "pmid": "4291557",
+      "pmcid": "PMC1270225",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/4291557/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "[CONCATENATED REF NOTE: sugar-issues ref_index 22 merges 13 papers led by Thieden HI & Lundquist F (1967, Biochem J 102(1):177-180, PMID 4291557, DB head record: fructose increases pyruvate, lowers lactate/pyruvate ratio, and boosts O2 uptake with ethanol in rat liver slices) with Peat's inline-cited papers for CLM-0502 (Bukowiecki LJ et al., 1983, Am J Physiol 244(4):R500-R507, PMID 6837766, DOI 10.1152/ajpregu.1983.244.4.R500) and CLM-0506 (Wahjudi PN et al., 2010, FASEB J 24(1_supplement):562.1, DOI 10.1096/fasebj.24.1_supplement.562.1—erroneously cited by Peat as JAMA Nov 10, 2010).] Bukowiecki et al. (1983, PMID 6837766) found rats drinking Coca-Cola or sucrose solution with ad libitum chow increased energy intake by 50% without excess weight gain and improved cold resistance, mediated by marked hypertrophy of interscapular brown adipose tissue (IBAT weight +91%, cellularity +59%, cytochrome oxidase +167%). Wahjudi et al. (2010, FASEB J meeting abstract 562.1) reported in an un-peer-reviewed conference abstract that GC/MS after mild acid hydrolysis measured 4-5x higher glucose/fructose than nutrition labels in 10 HFCS beverages, suggesting hidden oligosaccharides/disaccharides could contribute to childhood obesity; this 4-5x finding was never published as a peer-reviewed full paper.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 4291557",
+          "result_count": 1,
+          "summary": "Retrieved PubMed metadata, PMCID, and abstract for DB head record Thieden & Lundquist (1967)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Bukowiecki[au] AND 1983[dp] AND R500[pg]",
+          "result_count": 1,
+          "summary": "Resolved Peat's inline-cited paper for CLM-0502 in concatenated ref_index 22: Bukowiecki et al. (1983, PMID 6837766) and retrieved full abstract."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Wahjudi\" \"562.1\" \"underestimation of carbohydrate content in beverages\" \"acid hydrolysis\" \"FASEB\"",
+          "result_count": 4,
+          "summary": "Resolved Peat's inline-cited Wahjudi et al. (2010) to FASEB J 2010;24(S1):562.1 (DOI 10.1096/fasebj.24.1_supplement.562.1), an un-peer-reviewed conference abstract misattributed by Peat to JAMA Nov 10, 2010."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0502",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "DB head record Thieden & Lundquist (1967, PMID 4291557) is an in vitro rat-liver-slice ethanol study merged via bibliography concatenation. Peat's actual inline-cited study in ref_index 22—Bukowiecki et al. (1983, PMID 6837766)—accurately supports that rats given Coca-Cola or sucrose plus chow increased caloric intake by 50% without excess weight gain via massive rodent interscapular brown adipose tissue (IBAT) diet-induced thermogenesis (+91% weight, +167% cytochrome oxidase), but Peat extrapolates rodent IBAT thermogenesis to human weight-gain immunity and clinical fructose therapy in shock/infection."
+        },
+        {
+          "claim_id": "CLM-0506",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "DB head record Thieden & Lundquist (1967, PMID 4291557) is unrelated liver enzymology merged via bibliography concatenation. Peat's actual inline-cited source in ref_index 22—Wahjudi et al. (2010)—was misattributed by Peat to JAMA (Nov 10, 2010) when it was in fact an un-peer-reviewed Experimental Biology conference abstract (FASEB J 2010;24(S1):562.1, DOI 10.1096/fasebj.24.1_supplement.562.1). Peat accurately quotes the abstract's unverified 4-5x acid-hydrolysis claim and childhood-obesity sentence, while stretching its reported oligosaccharides/disaccharides into 'starch-like materials' to exonerate fructose from obesity risk."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0633",
+      "doi": "10.1016/j.carres.2009.05.023",
+      "pmid": "19591975",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/19591975/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Spasojević I, Bajić A, Jovanović K, Spasić M, Andjus P (2009, Carbohydr Res 344(13):1676-1681; PMID 19591975). Compared glucose, fructose, and fructose-1,6-bisphosphate in cultured rat astroglial C6 cells exposed to H2O2 oxidative stress using confocal microscopy and MTT viability assays. Fructose preserved redox status and cell viability, and fructose-1,6-bisphosphate exerted an even more pronounced antioxidant/protective effect, proposed to occur via iron sequestration preventing Fenton reactions. Crucially, the authors explicitly contrasted acute cytoprotective infusion/ingestion against 'the well-known negative effects of frequent consumption of fructose under physiological conditions.'",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 19591975",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed metadata, DOI, and abstract for Spasojević et al. (2009)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0497",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports Peat's specific adduced statement that fructose-1,6-bisphosphate is an even more effective in vitro antioxidant than fructose against H2O2 in C6 astroglial cells (via proposed iron sequestration). However, Spasojević et al. (2009) did not investigate mast-cell histamine release, endotoxic shock, TNF-alpha, IL-6, nitric oxide synthase, or NF-kappaB, and explicitly warned about 'the well-known negative effects of frequent consumption of fructose under physiological conditions.'"
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0635",
+      "doi": "10.1038/ajh.2008.41",
+      "pmid": "18437120",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/18437120/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "[CONCATENATED REF NOTE: sugar-issues ref_index 5 merges Brosnan MJ & Carkner RD (2008, Am J Hypertens 21(6):708-714, PMID 18437120, DB head record: 2 wk of 60% fructose caused profound glucose intolerance and hypertriglyceridemia in SHRSP and WKY rats without raising BP or hepatic JNK/NF-kappaB, while upregulating hepatic SOD) with Peat's inline-cited paper for CLM-0502, Brundin T & Wahren J (1993, Am J Physiol 264(4 Pt 1):E504-E513, PMID 8476028, DOI 10.1152/ajpendo.1993.264.4.E504).] Brundin & Wahren (1993, PMID 8476028) gave healthy humans 75 g oral fructose, 75 g glucose, or water for 2 h with catheterization and indirect calorimetry: total O2 uptake rose 9.5% after fructose vs 8.8% after glucose, and the 2-h thermic effect (5.0% vs 3.7% of ingested energy) was NOT statistically significant; fructose raised RER (0.84 to 0.97 vs 0.86 for glucose), arterial blood temperature, and CO2 exhalation, while raising arterial LACTATE and lowering arterial pH (PCO2 unchanged), with no cardiac output or splanchnic blood-flow increase (unlike glucose +28% and +56%). Authors attributed the CO2 rise and heat accumulation to extrasplanchnic lactate oxidation.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 18437120",
+          "result_count": 1,
+          "summary": "Retrieved PubMed metadata, DOI, and abstract for DB head record Brosnan & Carkner (2008)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Brundin[au] AND Wahren[au] AND 1993[dp] AND E504[pg]",
+          "result_count": 1,
+          "summary": "Resolved Peat's inline-cited paper in concatenated ref_index 5: Brundin & Wahren (1993, PMID 8476028) and retrieved full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0502",
+          "citation_fidelity": "misrepresents",
+          "contradiction_axis": "none",
+          "fidelity_note": "DB head record Brosnan & Carkner (2008, PMID 18437120) found 60% fructose induced glucose intolerance and hypertriglyceridemia in rats (merged via concatenation). Peat's actual inline-cited study in ref_index 5—Brundin & Wahren (1993, PMID 8476028)—did observe increased arterial blood temperature and greater CO2 production (RER 0.97 vs 0.86) after 75 g fructose, but Peat misrepresents the thermogenic/O2-consumption outcome by presenting it as 'greater oxygen consumption' when total O2 rise was only 9.5% vs 8.8% and the 2-h thermic effect difference (5.0% vs 3.7%) was NOT statistically significant, while omitting that fructose raised arterial lactate and lowered arterial pH (with CO2 exhalation attributed to extrasplanchnic lactate oxidation)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0637",
+      "doi": "10.1016/j.physbeh.2008.12.018",
+      "pmid": "19162053",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/19162053/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "[CONCATENATED REF NOTE: sugar-issues ref_index 16 merges Pecoraro N, de Jong H & Dallman MF (2009, Physiol Behav 96(4-5):651-661, PMID 19162053, DB head record: unexpected downshift from 32% to 4% sucrose activates rat HPA axis ACTH/corticosterone) with Plante et al. (2003) and Peat's inline-cited paper for CLM-0502, Ruzzin J, Lai YC & Jensen J (2005, Diabetes Metab 31(2):178-188, PMID 15959424, DOI 10.1016/s1262-3636(07)70184-2).] Ruzzin et al. (2005, PMID 15959424) fed rats standard chow ad libitum with water or 10.5%/35% fructose or sucrose drinking solutions for 11 weeks: fructose and sucrose solutions increased daily energy intake by ~15% without increasing body weight or impairing in vitro insulin-stimulated skeletal-muscle glucose uptake or PKB Ser473 phosphorylation; urinary noradrenaline rose only in the 35% sucrose group.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 19162053",
+          "result_count": 1,
+          "summary": "Retrieved PubMed metadata, DOI, and abstract for DB head record Pecoraro et al. (2009)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Ruzzin[au] AND Jensen[au] AND 2005[dp] AND 178[pg]",
+          "result_count": 1,
+          "summary": "Resolved Peat's inline-cited paper in concatenated ref_index 16: Ruzzin et al. (2005, PMID 15959424) and retrieved full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0502",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "DB head record Pecoraro et al. (2009, PMID 19162053) is unrelated rat HPA-axis negative-contrast behavior merged via concatenation. Peat's actual inline-cited study in ref_index 16—Ruzzin et al. (2005, PMID 15959424)—faithfully supports that rats given 10.5% or 35% sucrose/fructose solutions for 11 weeks consumed ~15% more calories without extra weight gain, but Peat extrapolates an 11-week rodent drinking study (without calorimetry or human data) to human weight-gain resistance and clinical fructose therapy in shock/infection."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0638",
+      "doi": "10.1186/ar2515",
+      "pmid": "18947376",
+      "pmcid": "PMC2592799",
+      "canonical_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2592799/",
+      "retrieval_status": "full_text",
+      "source_findings_summary": "[CONCATENATED REF NOTE: sugar-issues ref_index 21 merges Szekanecz Z & Koch AE (2008, Arthritis Res Ther 10(5):224, PMID 18947376, PMCID PMC2592799, DB head record—full text verified in prior wave: reviews endothelial activation, vascular permeability, and accelerated atherosclerosis in rheumatic diseases with zero mention of fructose) with Peat's inline-cited review for CLM-0502, Tappy L & Jéquier E (1993, Am J Clin Nutr 58(5 Suppl):766S-770S, PMID 8213608, DOI 10.1093/ajcn/58.5.766S).] Tappy & Jéquier (1993, PMID 8213608) reviewed human carbohydrate thermogenesis, concluding that acute fructose ingestion induces greater obligatory thermogenesis than glucose due to higher hepatic ATP hydrolysis cost (3.5-4.5 mol ATP/mol fructose vs 2.5 mol ATP/mol glucose stored as glycogen), and that obese and T2DM subjects with blunted glucose-induced thermogenesis retain normal acute thermogenesis after fructose because initial hepatic fructose metabolism is insulin-independent.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 18947376",
+          "result_count": 1,
+          "summary": "Verified DB head record Szekanecz & Koch (2008, PMID 18947376, PMCID PMC2592799)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Tappy[au] AND Jequier[au] AND 1993[dp] AND 766S[pg]",
+          "result_count": 1,
+          "summary": "Resolved Peat's inline-cited paper in concatenated ref_index 21: Tappy & Jéquier (1993, PMID 8213608) and retrieved full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0502",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "DB head record Szekanecz & Koch (2008, PMID 18947376) is an unrelated rheumatic vasculature review merged via bibliography concatenation. Peat's actual inline-cited review in ref_index 21—Tappy & Jéquier (1993, PMID 8213608)—directly supports greater acute postprandial thermogenesis from fructose vs glucose and preserved acute fructose thermogenesis in obese/T2DM humans, but attributes this to higher obligatory hepatic ATP hydrolysis cost of glycogen storage (3.5-4.5 vs 2.5 mol ATP/mol) and provides zero support for chronic caloric-surplus weight-gain immunity or clinical fructose therapy in shock/infection."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0641",
+      "doi": null,
+      "pmid": "2099997",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/2099997/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Macor C, De Palo C, Vettor R, Sicolo N, De Palo E, Federspil G (1990, Minerva Endocrinol 15(4):273-277; PMID 2099997; Italian article with verified English PubMed abstract). Administered 75 g oral glucose and 75 g oral fructose on separate days to 9 obese and 6 normal-weight controls, measuring resting metabolic rate (RMR) by indirect calorimetry per kg lean mass. Glucose-induced RMR increase was significantly blunted in obese subjects vs controls, whereas fructose-induced RMR increase in obese subjects was significantly higher than their glucose response and equal to controls, supporting insulin resistance as the cause of blunted glucose thermogenesis since initial fructose metabolism is insulin-independent.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 2099997",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed metadata and English abstract for Macor et al. (1990)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0502",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Faithfully supports Peat's specific inline statement that acute 75 g fructose preserved postprandial RMR rise in 9 obese humans whose glucose response was blunted (attributed to insulin-independent initial fructose metabolism). However, Peat extrapolates a single-dose acute calorimetry experiment into chronic weight-gain prevention during caloric excess and clinical fructose therapy in shock, surgery, and infection."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0648",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": "https://www.ers.usda.gov/data-products/food-availability-per-capita-data-system/",
+      "retrieval_status": "full_text",
+      "source_findings_summary": "USDA Economic Research Service (ERS) Food Availability (Per Capita) Data System and Loss-Adjusted Food Availability (LAFA) series (1970-2007/2009; accompanied by Wells & Buzby 2008 EIB-33 and peer-reviewed analyses Barnard 2010 AJCN PMID 20335547 and Carden & Carr 2013 Nutr J PMID 24053221). Tracks commodity disappearance and loss-adjusted U.S. per-capita calorie availability from 1970 onward: total daily per-capita energy availability increased markedly (~400-600 kcal/day depending on loss-adjustment vintage), with added fats/oils and flour/cereal products driving the largest proportional share gains, while added sugars' percentage share dipped slightly (~1%) between 1970 and 2007 after peaking around 1999—even though absolute per-capita sweetener availability still rose +14.6% (54.1 to 62.0 kg/yr). ERS dietary assessments (Wells & Buzby 2008 EIB-33) explicitly concluded Americans overconsumed added fats, refined grains, AND added sugars relative to federal guidelines.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "site:ers.usda.gov \"Loss-Adjusted Food Availability\" 1970 2007 \"added fats\" \"flour and cereal\" \"added sugars\" calories",
+          "result_count": 6,
+          "summary": "Verified USDA ERS LAFA dataset structure, 1970-2007 trends, and Wells & Buzby (2008) EIB-33 dietary assessment."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Barnard[au] AND \"food availability\" AND 1909) OR (Carden[au] AND Carr[au] AND \"food availability\")",
+          "result_count": 2,
+          "summary": "Verified peer-reviewed quantifications of USDA ERS 1970-2007/2009 data (Barnard 2010 PMID 20335547; Carden & Carr 2013 PMID 24053221)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0507",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Accurately reflects USDA ERS directional proportional-share trends (added fats and flour/cereals drove the majority of the 1970-2007 per-capita calorie expansion while added sugars' proportional percentage share slipped slightly after peaking in 1999). However, Peat obscures that absolute per-capita added sweetener availability still increased +14.6% (54.1 to 62.0 kg/yr, 1970-2007) and extrapolates ecological food-supply shares to exonerate sugar and blame PUFAs for obesity and diabetes, diverging from USDA ERS's own EIB-33 conclusion that Americans must substantially cut added fats, refined grains, AND added sugars."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0931",
+      "doi": "10.1073/pnas.93.15.7612",
+      "pmid": "8755523",
+      "pmcid": "PMC38794",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8755523/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Hyder F, Chase JR, Behar KL, Mason GF, Siddeek M, Rothman DL, Shulman RG (1996, Proc Natl Acad Sci U S A 93(15):7612-7617; PMID 8755523, PMCID PMC38794). Used localized 1H[13C]NMR spectroscopy of C4-glutamate turnover from [1-13C]glucose in rat somatosensory cortex at rest and during forepaw stimulation. Cortical TCA cycle flux (V_TCA) increased ~3-fold from 0.49 +/- 0.03 to 1.48 +/- 0.82 micromol/g/min (P<0.01) while ~75% of C4-glutamate came from C1-glucose in both states, proving oxidative glucose metabolism supplies the majority of energy during sustained brain activation rather than non-oxidative glycolysis.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 8755523",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed metadata, DOI, PMCID, and abstract for Hyder et al. (1996)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0568",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Bibliography-inferred link in co2 (ref 15). Hyder et al. (1996) supports only the narrow premise that stimulated cerebral cortex relies predominantly on oxidative TCA metabolism; it contains zero data on allometric scaling of resting metabolic rate with brain size rather than body weight, cat-versus-crocodile oxygen consumption, systemic CO2 share, or neural regulation of peripheral tissue CO2/lactate balance."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0952",
+      "doi": "10.1242/jeb.82.1.357",
+      "pmid": "11799692",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/11799692/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Boutilier RG, Randall DJ, Shelton G, Toews DP (1979, J Exp Biol 82:357-365; PMID 11799692). Studied blood acid-base regulation in burrowing cane toads (Bufo marinus) entering dormancy with skin covered by substrate and nares at the surface. Hypoventilation and loss of cutaneous respiration elevated arterial PCO2, producing an initial respiratory acidosis that was progressively compensated by rising plasma [HCO3-] until at steady state blood pH matched the non-burrowed baseline at a new elevated [HCO3-]/PCO2 equilibrium.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 11799692",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed metadata, DOI, and abstract for Boutilier et al. (1979)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0575",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Faithfully supports Peat's specific burrowing-toad observation (progressive bicarbonate elevation fully compensates rising arterial PCO2 to restore steady-state baseline pH in dormant Bufo marinus). However, Boutilier et al. (1979) explicitly classify the initial CO2 rise as compensated respiratory acidosis and provide no data on hibernating hamsters/dormice or comparative toxicity of CO2 acidosis versus lactic acidosis."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2738",
+      "doi": "10.1113/jphysiol.1962.sp006893",
+      "pmid": "13858824",
+      "pmcid": "PMC1359602",
+      "canonical_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1359602/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Abbott BC, Baskin RJ (1962, J Physiol 161:379-391; PMID 13858824, PMCID PMC1359602; pre-abstract PubMed record with PMC digitized summary verified via web search). Measured extremely minute volume changes (~10^-5 cm3/g, ~0.002%) in frog sartorius muscle during single isometric and isotonic twitches. Isometric twitches showed a biphasic profile—a rapid initial volume INCREASE followed by a transient volume DECREASE (maximal at rest length and prolonged by iodide, linking it to the contractile active state) before returning to baseline; isotonic shortening superimposed an additional volume INCREASE. Contains no support for a vicinal-to-bulk water phase change replacing actomyosin crossbridge mechanics.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 13858824",
+          "result_count": 1,
+          "summary": "Confirmed PubMed metadata, DOI, and PMCID PMC1359602 (historical 1962 scanned paper with no indexed PubMed abstract)."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Volume changes in frog muscle during contraction\" \"Abbott\" \"Baskin\" \"SUMMARY\" \"1.\" \"volume\"",
+          "result_count": 4,
+          "summary": "Verified PMC-indexed summary of biphasic isometric volume change (~10^-5 cm3/g: initial increase, active-state decrease, return; isotonic shortening increase)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0953",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's narrow observation that contracting frog muscle undergoes a minute transient volume decrease (~0.002%) linked to the active state, but Peat omits the preceding initial volume increase and isotonic shortening volume increase and extrapolates this tiny biophysical volume dip into a non-ATPase vicinal-to-bulk water phase transition."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3475",
+      "doi": "10.1111/j.1469-7793.1997.205bc.x",
+      "pmid": "9409483",
+      "pmcid": "PMC1160105",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9409483/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Constable JK, Barclay CJ, Gibbs CL (1997, J Physiol 505(Pt 1):205-215; PMID 9409483, PMCID PMC1160105). Measured initial heat production and mechanical work input during isovelocity active lengthening (eccentric contraction) of mouse fast-twitch EDL, slow-twitch soleus, and toad tibialis anterior muscle fibers at 21 °C. In all three muscles, more mechanical work was done ON the contracting muscle than heat was produced (positive heat was still released, but less than mechanical work input), demonstrating partial absorption of external stretch work during active lengthening; did NOT study passive relaxation cooling.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 9409483",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed metadata, DOI, PMCID, and abstract for Constable et al. (1997)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0953",
+          "citation_fidelity": "misrepresents",
+          "contradiction_axis": "none",
+          "fidelity_note": "While accurately supporting Peat's secondary sentence that stretching an active muscle absorbs mechanical energy (heat produced < work done on muscle), Peat misrepresents Constable et al. (1997) by explicitly citing it for 'During relaxation, recovering from excitation, heat is absorbed'—Constable et al. studied active eccentric lengthening (where positive heat was still produced, not endothermic cooling during relaxation) and did not propose soap-film water-protein phase recovery."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3476",
+      "doi": "10.1113/jphysiol.1974.sp010535",
+      "pmid": "4546216",
+      "pmcid": "PMC1330891",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/4546216/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Curtin NA, Woledge RC (1974, J Physiol 238(2):437-446; PMID 4546216, PMCID PMC1330891). Measured phosphocreatine (PCr) and ATP changes alongside heat + work production specifically during relaxation following 2 s or 15 s tetanic contractions in frog muscle (n=53). During relaxation, chemical breakdown (ATP + PCr, -0.105 +/- 0.078 micromol/g) was LESS than required to explain the positive heat + work PRODUCED during relaxation, leading the authors to conclude that the unexplained positive-heat discrepancy does NOT diminish (i.e., heat is NOT reabsorbed) during relaxation—it actually INCREASES.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 4546216",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed metadata, DOI, PMCID, and abstract for Curtin & Woledge (1974)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0953",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "both",
+          "fidelity_note": "Non-adversarial explicit citation in phosphate-activation-aging. Peat cites Curtin & Woledge (1974) to assert 'During relaxation, recovering from excitation, heat is absorbed' (like an expanding soap film), whereas Curtin & Woledge's own abstract directly proves the exact opposite: positive heat + work continued to be PRODUCED during frog muscle relaxation—exceeding simultaneous ATP + PCr breakdown so that the unexplained heat production discrepancy increased rather than reversing via heat absorption—directly contradicting both Peat's phenomenon and his cooling-relaxation mechanism."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3477",
+      "doi": "10.1073/pnas.92.23.10482",
+      "pmid": "7479824",
+      "pmcid": "PMC40635",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7479824/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Davis JS, Rodgers ME (1995, Proc Natl Acad Sci U S A 92(23):10482-10486; PMID 7479824, PMCID PMC40635). Used laser temperature-jump perturbations on skinned rabbit psoas muscle fibers to probe actomyosin ATPase tension generation. Concluded that de novo tension generation occurs via an entropy-driven (endothermic, heat-promoted) structural transition between strongly bound crossbridges in the actomyosin-ADP state, indirectly coupled to prior phosphate release from ATP hydrolysis via an irreversible escapement step ('with phosphate release providing the energy to tension the spring').",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 7479824",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed metadata, DOI, PMCID, and abstract for Davis & Rodgers (1995)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0953",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "mechanism",
+          "fidelity_note": "Non-adversarial explicit citation in phosphate-activation-aging. Peat quotes the phrase 'entropy driven' out of context to support a non-ATPase exothermic water-protein-lipid collapse model in which contraction emits heat and ATP mainly restores relaxation. Davis & Rodgers (1995) directly contradict this mechanism: they explicitly anchor tension generation inside the actomyosin-ADP ATPase crossbridge cycle energized by phosphate release from ATP hydrolysis ('phosphate release providing the energy to tension the spring'), and their laser T-jump experiment proves the entropy-driven force-generating transition is ENDOTHERMIC (promoted by heating, opposite to Peat's exothermic-contraction/cooling-relaxation thermodynamic sign)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3478",
+      "doi": "10.1098/rspl.1857.0061",
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": "https://doi.org/10.1098/rspl.1857.0061",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Thomson W (Lord Kelvin) (1858/1859, Proc R Soc Lond 9:255-256; DOI 10.1098/rspl.1857.0061). Extract of two February 1858 letters to J. P. Joule titled 'On the thermal effect of drawing out a film of liquid.' Applying Carnot's thermodynamic principle to liquid surface tension (which decreases with rising temperature), Thomson proved that adiabatically stretching or enlarging a liquid film (such as a soap bubble) produces a reversible cooling effect (heat absorption), whereas contraction emits heat. Pure equilibrium interface physics with zero biological, muscle, or nerve content.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"doi.org/10.1098/rspl\" \"On the thermal effect of drawing out a film of liquid\"",
+          "result_count": 3,
+          "summary": "Verified Royal Society canonical publication details and DOI 10.1098/rspl.1857.0061 (Proc R Soc Lond 9:255-256, 1858/1859) and thermodynamic content."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0953",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Accurately quotes Kelvin's 1858 equilibrium surface-tension thermodynamics that enlarging a soap film causes cooling, but extrapolates an inanimate liquid-interface physics analogy into a biological mechanism for active muscle relaxation and nerve excitation."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3479",
+      "doi": "10.1113/jphysiol.1965.sp007633",
+      "pmid": "14298125",
+      "pmcid": "PMC1357296",
+      "canonical_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1357296/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Abbott BC, Howarth JV, Ritchie JM (1965, J Physiol 178(2):368-383; PMID 14298125, PMCID PMC1357296; pre-abstract PubMed record with PMC/Royal Society summary verified via web search and corroborated by Howarth, Keynes & Ritchie 1968 PMID 5636997). Measured initial heat production of the action potential in crustacean limb and rabbit vagus unmyelinated nerve fibers, showing a biphasic thermal profile: rapid positive heat release during depolarization followed closely by negative heat reabsorption during repolarization, yielding a very small or near-zero net initial heat (or transiently net negative under cold/altered-ion conditions such as K+-free media).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 14298125",
+          "result_count": 1,
+          "summary": "Confirmed PubMed metadata, DOI, and PMCID PMC1357296 (historical 1965 scanned paper with no indexed PubMed abstract)."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Abbott\" \"Howarth\" \"Ritchie\" 1965 \"below\" OR \"negative heat\" OR \"net heat\" \"crab\" \"vagus\"",
+          "result_count": 4,
+          "summary": "Verified PMC-indexed findings of biphasic positive/negative initial nerve heat in crustacean and rabbit vagus unmyelinated fibers."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0953",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports the classic observation of biphasic initial heat (heating followed by heat reabsorption, occasionally dipping slightly below baseline under cold/altered-ion conditions) during unmyelinated nerve impulses. However, Peat extrapolates membrane depolarization/repolarization electro-thermal entropy into a unified intracellular water-protein-lipid soap-film theory for both nerve excitation and muscle relaxation."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-4014",
+      "doi": "10.1055/s-2007-1024864",
+      "pmid": "2193891",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/2193891/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Banister EW, Cameron BJ (1990, Int J Sports Med 11(Suppl 2):S129-S142; PMID 2193891). Reviews exercise-induced hyperammonemia (EIH) and compares it with ammonia toxicity in disease states, convulsions, and hyperbaric hyperoxia. States that exercise elevates blood ammonia predominantly via increased activity of the skeletal-muscle purine nucleotide cycle (PNC, AMP deamination), after which ammonia diffuses into blood and may cross the blood-brain barrier to cause transient CNS dysfunction (motor incoordination, ataxia, stupor) and contribute to central/peripheral fatigue. Does not propose cortisol-driven proteolysis, CO2 shortage limiting hepatic ureagenesis, or a tumor-like ammonia-lactate cycle.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 2193891",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed metadata, DOI, and abstract for Banister & Cameron (1990)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0581",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports that exhaustive exercise (and hyperbaric hyperoxia) produces hyperammonemia that may contribute to CNS dysfunction/stupor and fatigue. However, Banister & Cameron (1990) attribute exercise ammonia predominantly to the skeletal-muscle purine nucleotide cycle (AMP deamination) rather than cortisol-driven proteolysis or CO2 insufficiency impairing hepatic urea synthesis, and provide zero support for a CO2-limited Krebs cycle or self-reinforcing ammonia-lactate loop."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-4015",
+      "doi": null,
+      "pmid": "10566186",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/10566186/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "De Nardo D, Franconi G, Sabino D (1999, Ann Ital Med Int 14(3):196-201; PMID 10566186; Italian article with verified English PubMed abstract). Case series of 3 female patients with profound hypothyroidism (TSH > 100 mIU/L) causing severe hypothyroid myopathy (CK up to 4,090 U/L) and hyperammonemia (124-150 micrograms/dL), all completely normalized by L-thyroxine monotherapy. Authors hypothesized increased muscle ammonia release from hypothyroid myopathy plus decreased hepatic ureagenesis due to thyroid hormone lack; zero mention of CO2 deficiency, fat oxidation, or ammonia-stimulated glycolysis.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 10566186",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed metadata and English abstract for De Nardo et al. (1999)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0581",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports the narrow clinical case-series finding that profound hypothyroidism with severe myopathy can produce hyperammonemia reversible with levothyroxine, but extrapolates far beyond this 3-patient report to Peat's systemic CO2-shortage urea-cycle failure and ammonia-driven glycolytic lactate loop."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-4016",
+      "doi": "10.1111/j.1475-097x.1985.tb00753.x",
+      "pmid": "4042572",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/4042572/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Eriksson LS, Broberg S, Björkman O, Wahren J (1985, Clin Physiol 5(4):325-336; PMID 4042572). Used leg and hepatic-vein catheterization in 11 healthy humans during graded bicycle exercise (35%, 55%, 80% VO2max) and 60 min recovery. Arterial ammonia rose curvilinearly from 22 to 84 micromol/L and correlated linearly with arterial lactate (r=0.85, P<0.001) and alanine (r=0.75, P<0.001). Leg muscle switched from basal net uptake to large net ammonia production (46 micromol/min), whereas SPLANCHNIC (HEPATIC) AMMONIA UPTAKE WAS UNALTERED during exercise (12 micromol/min) and increased transiently during recovery, proving exercise hyperammonemia arises from contracting muscle rather than impaired hepatic clearance.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 4042572",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed metadata, DOI, and abstract for Eriksson et al. (1985)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0581",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Bibliography-inferred citation in fatigue-aging-recuperation (ref 19). Supports that intense exercise elevates plasma ammonia linearly with plasma lactate (r=0.85, P<0.001), but Eriksson et al.'s direct hepatic-vein catheterization finding that splanchnic (hepatic) ammonia removal remains completely unaltered during exercise and rises post-exercise directly undercuts the merged CLM-0581 mechanism (asserted bare in lactate) that stress metabolism starves hepatic ammonia-to-urea conversion."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-4017",
+      "doi": "10.1007/978-1-4615-1989-8_20",
+      "pmid": "7741011",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7741011/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Graham TE (1994, Adv Exp Med Biol 368:181-195; PMID 7741011, DOI 10.1007/978-1-4615-1989-8_20). Confirmed PubMed and Springer bibliographic record for a review chapter titled 'Exercise-induced hyperammonemia: skeletal muscle ammonia metabolism and the peripheral and central effects,' but no PubMed abstract or open-access full text is available.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 7741011",
+          "result_count": 1,
+          "summary": "Confirmed PubMed metadata and DOI for 1994 Adv Exp Med Biol chapter; abstract is null."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Graham\" \"Exercise-induced hyperammonemia: skeletal muscle ammonia metabolism and the peripheral and central effects\" \"springer\" abstract",
+          "result_count": 4,
+          "summary": "Confirmed Springer chapter metadata; full text is paywalled and no verbatim abstract is publicly indexed."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0581",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "1994 Adv Exp Med Biol book chapter has only PubMed/Springer title metadata with no indexed abstract or open-access full text (metadata_only); cannot directly verify chapter-level mechanistic claims."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-4018",
+      "doi": "10.1007/BF00711592",
+      "pmid": "7837763",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7837763/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Grody WW, Chang RJ, Panagiotis NM, Matz D, Cederbaum SD (1994, J Inherit Metab Dis 17(5):566-574; PMID 7837763). Reported two female patients—one with a known inherited inborn error of ureagenesis and one idiopathic—who suffered recurrent transient severe hyperammonemia worsening after sexual maturity and parturition in association with the menstrual cycle. BOTH patients responded favorably to CONTINUOUS OVARIAN STEROID ADMINISTRATION (suppressing ovulation and menstruation) and ultimately to simple hysterectomy.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 7837763",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed metadata, DOI, and abstract for Grody et al. (1994)."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Grody\" \"1994\" \"hyperammonaemia\" \"menstrual\" \"hysterectomy\" \"oral contraceptive\" OR \"estrogen\"",
+          "result_count": 1,
+          "summary": "Confirmed continuous ovarian steroids (ethinyl estradiol/norgestrel oral contraceptives) suppressed hyperammonemic episodes in both patients."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0581",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "phenomenon",
+          "fidelity_note": "Bibliography-inferred citation in fatigue-aging-recuperation (ref 26) supporting Peat's claim that 'hyperammonemia... can be produced... by high estrogen.' Grody et al. (1994) directly contradict this phenomenon: the two patients had defective ureagenesis/idiopathic menstrual-linked crises (not normal physiology), and BOTH improved with continuous ovarian steroid administration (ethinyl estradiol/norgestrel suppressing ovulation and menstruation) and hysterectomy—showing continuous estrogen/progestin therapy alleviated rather than caused hyperammonemia."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-4019",
+      "doi": "10.2169/internalmedicine.32.655",
+      "pmid": "8312666",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8312666/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Hitoshi S, Terao Y, Sakuta M (1993, Intern Med 32(8):655-658; PMID 8312666). Single case report of a 53-year-old woman with pre-existing portal-systemic encephalopathy and hypothalamic hypothyroidism whose hyperammonemia and impaired consciousness improved following levothyroxine sodium replacement, suggesting hypothyroidism can exacerbate hyperammonemia in portal-systemic encephalopathy.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 8312666",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed metadata, DOI, and abstract for Hitoshi et al. (1993)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0581",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports the narrow single-patient observation that hypothalamic hypothyroidism can exacerbate hyperammonemia in a patient with pre-existing portal-systemic encephalopathy and responds to levothyroxine, but contains zero evidence for CO2 shortage limiting hepatic ureagenesis or a self-reinforcing ammonia-glycolysis/lactate cycle."
+        }
+      ]
+    }
+  ]
+}

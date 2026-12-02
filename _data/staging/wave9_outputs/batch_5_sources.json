@@ -1,0 +1,408 @@
+{
+  "sources": [
+    {
+      "source_id": "SRC-0435",
+      "doi": "10.1073/pnas.36.6.344",
+      "pmid": "15430309",
+      "pmcid": "PMC1063197",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/15430309/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Generic bare-name citation ('Barbara McClintock') without a specific bibliographic entry. Maps to Barbara McClintock's landmark maize cytogenetics papers introducing transposable 'controlling elements' (Ac/Ds): McClintock B (1950, Proc Natl Acad Sci U S A 36(6):344-355, PMID 15430309, PMC1063197, 'The origin and behavior of mutable loci in maize'), McClintock B (1951, Cold Spring Harb Symp Quant Biol 16:13-47, PMID 14942727, 'Chromosome organization and genic expression'), and her Nobel lecture (1984, Science 226:792-801, PMID 15739260, 'The significance of responses of the genome to challenge'). None of these MEDLINE records carry abstracts, and PMC XML bulk download for PMC1063197 is publisher-restricted, so primary text was not retrieved directly in this audit.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "McClintock B[au] AND (1950[dp] OR 1951[dp] OR 1984[dp])",
+          "result_count": 4,
+          "summary": "Confirmed MEDLINE bibliographic metadata for McClintock's 1950 PNAS (PMID 15430309), 1951 CSHSQB (PMID 14942727), and 1984 Science Nobel lecture (PMID 15739260); none include abstracts."
+        },
+        {
+          "tool_or_db": "NCBI PMC efetch",
+          "query": "db=pmc&id=1063197&retmode=xml",
+          "result_count": 1,
+          "summary": "PMC XML confirmed front-matter metadata only; publisher restricts full-text XML download."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0438",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Peat cites 'Barbara McClintock' generically without naming a specific work, and the corresponding 1950/1951/1984 MEDLINE records lack abstracts and open XML full text (metadata_only); fidelity is scored unretrievable per source-audit protocol. Peer-reviewed historiography (Comfort 1999, PMID 11623812) independently establishes that McClintock's Mendelian chromosomal transposition work neither replicated Trofim Lysenko's anti-genetic claims nor suffered angry rejection until the 1980s."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0436",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "unretrievable",
+      "source_findings_summary": "Generic bare-name citation ('Trofim Lysenko') without any cited paper, speech, or book in Peat's text or bibliography. No primary Lysenko article is indexed with abstract/full text in PubMed/MEDLINE; contemporary critiques and peer-reviewed historiography of Lysenko's 1948 VASKhNIL doctrine (Dobzhansky 1946/1967, Kolchinsky et al. 2017, Borinskaya et al. 2019) are evaluated separately at the claim level.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "McClintock[tiab] AND Lysenko[tiab]",
+          "result_count": 0,
+          "summary": "No primary PubMed articles combining McClintock and Lysenko."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Comfort NC[au] AND McClintock) OR (Lysenko[ti] AND (genetics OR epigenetics OR Mendel OR Stalin))",
+          "result_count": 8,
+          "summary": "Retrieved peer-reviewed secondary historical analyses of Lysenko (Dobzhansky 1946/1967, Borinskaya et al. 2019, Kolchinsky et al. 2017) but no primary digitized Lysenko work matching Peat's bare name reference."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0438",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Peat names 'Trofim Lysenko' without citing any specific publication, and no primary Lysenko text was retrieved; scored unretrievable per protocol. Peer-reviewed genetics historiography independently refutes Peat's claim that McClintock replicated Lysenko's discoveries."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1353",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "unretrievable",
+      "source_findings_summary": "Peat attributes an unreferenced meal-planning quotation ('Eat more starches, such as bread, cereal, and starchy vegetables--6 servings a day or more... Put starch center stage--pasta with tomato sauce, baked potato with chili...') to 'the dietetic association' (American Dietetic Association). Exact searches of PubMed and the web failed to retrieve the original ADA patient handout or guideline containing this verbatim passage outside mirrors of Peat's own essay. Notably, the official 1994 joint American Diabetes Association / American Dietetic Association nutrition guideline indexed in PubMed (J Am Diet Assoc 1994, PMID 8176123; Diabetes Care 1994, PMID 8062629) already stated there is 'no ONE \"diabetic\" or \"ADA\" diet' and recommended individualized medical nutrition therapy.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Eat more starches, such as bread, cereal, and starchy vegetables\" \"Put starch center stage\" American Diabetes OR Dietetic Association",
+          "result_count": 3,
+          "summary": "Returned only copies/discussions of Ray Peat's own essay; original ADA patient brochure not retrievable verbatim."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Put starch center stage\" OR \"Eat more starches, such as bread, cereal, and starchy vegetables\" -peat -raypeat -forum",
+          "result_count": 1,
+          "summary": "Failed to locate an original primary ADA/USDA document containing the exact verbatim quotation."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"Nutrition recommendations and principles for people with diabetes mellitus\" AND 1994[dp]",
+          "result_count": 2,
+          "summary": "Retrieved official 1994 joint ADA/JADA guideline abstracts (PMID 8062629, PMID 8176123), which emphasize individualized meal planning rather than Peat's unattributed starch-heavy patient handout text."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0697",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "The specific American Dietetic Association document or brochure from which Peat extracted the '6 servings a day / Put starch center stage' quotation could not be retrieved verbatim after PubMed and web searches (unretrievable); official 1994 ADA/JADA clinical nutrition guidelines (PMID 8176123) had already moved to individualized therapy."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1354",
+      "doi": "10.1093/ajcn/34.3.362",
+      "pmid": "6259925",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/6259925/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Jenkins DJ, Wolever TM, Taylor RH, Barker H, Fielden H (1981, Am J Clin Nutr 34(3):362-366, PMID 6259925). Fed 62 commonly eaten foods and sugars individually to groups of 5–10 healthy fasting volunteers, measuring 2-hour blood glucose area under the curve as a percentage of pure glucose ('glycemic index') to establish 'a physiological basis for carbohydrate exchange.' Largest glycemic rises occurred with starchy vegetables (70±5%), breakfast cereals (65±5%), cereals/biscuits (60±3%), fruit (50±5%), dairy products (35±1%), and dried legumes (31±3%). Fat (p<0.01) and protein (p<0.001) correlated negatively with postprandial glucose rise, whereas fiber and sugar content alone did not.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Jenkins DJ[au] AND 1981[dp] AND \"Glycemic index\"",
+          "result_count": 1,
+          "summary": "Retrieved exact PubMed record, DOI (10.1093/ajcn/34.3.362), and complete peer-reviewed abstract for Jenkins et al. (1981)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0697",
+          "citation_fidelity": "misrepresents",
+          "contradiction_axis": "none",
+          "fidelity_note": "Mixed adversarial critique and misrepresentation: Peat explicitly disagrees with Jenkins's 2-hour AUC glycemic-index methodology (adversarial citation regarding GI utility, so not scored as inadvertent contradiction). However, Peat misrepresents Jenkins (1981) as proving dietitians created a 'dangerous cult around the \"complex carbohydrates\"' (which Peat explicitly defines in paragraph 16 as whole grains and legumes): Jenkins's paper explicitly proposed the glycemic index as 'a physiological basis for carbohydrate exchange' and empirically found dried legumes produced the lowest glycemic rise of all food classes tested (31±3%, well below fruit at 50±5% and breakfast cereals at 65±5%)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1950",
+      "doi": null,
+      "pmid": "8778808",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8778808/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Palmlund I (1996, 'To cell from environment.', Prog Clin Biol Res 394:425-445, PMID 8778808; Chapter 19 in Cellular and Molecular Mechanisms of Hormonal Carcinogenesis: Environmental Influences, Wiley-Liss). Exact PubMed bibliographic record confirmed without abstract, and full Wiley-Liss chapter text is paywalled. Notably, Palmlund's companion peer-reviewed paper reporting her historical review of medical estrogen prescribing (Int J Risk Saf Med 1991, PMID 23512082, retrieved abstract) explicitly reports that estrogens 'have been prescribed and used in medical practice for over 180 bodily conditions.'",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Palmlund[au] AND (estrogen OR estrogens OR hormonal carcinogenesis)",
+          "result_count": 6,
+          "summary": "Confirmed exact MEDLINE entry for Palmlund I (1996, Prog Clin Biol Res, PMID 8778808, no abstract) plus retrieved abstract of Palmlund I (1991, Int J Risk Saf Med, PMID 23512082) stating estrogens were prescribed for 'over 180 bodily conditions'."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Ingar Palmlund\" \"To cell from environment\" \"JAMA\" OR \"180\" OR \"200\" estrogens indications 1987",
+          "result_count": 6,
+          "summary": "Confirmed chapter pagination (Wiley-Liss, 1996, Ch. 19, pp. 425-445) and Palmlund's historical tally of ~180–200 estrogen indications; full chapter text not openly accessible."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0753",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Exact Wiley-Liss chapter record verified in PubMed (PMID 8778808, metadata_only without abstract or open full text), so fidelity is scored unretrievable per strict source-audit rules; however, Palmlund's companion peer-reviewed abstract (1991, PMID 23512082) explicitly confirms her >180 estrogen-indications count, closely corroborating Peat's 'nearly 200' citation."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1951",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "unretrievable",
+      "source_findings_summary": "1984 Physicians' Desk Reference (PDR, 38th ed., Medical Economics Co.), print drug-labeling compendium. Direct scan of the 1984 DES monograph was not retrievable via PubMed, openFDA, or open primary archives; historical drug-compendia references corroborate that cyclic oral DES dosing for female hypogonadism and primary ovarian failure was listed as 0.2–0.5 mg daily.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Physicians' Desk Reference\" \"diethylstilbestrol\" \"0.2 to 0.5\" OR \"hypogonadism\" \"ovarian failure\" 1984 OR DES dosage 100-fold",
+          "result_count": 3,
+          "summary": "Confirmed historical 0.2–0.5 mg/day cyclic oral DES labeling for hypogonadism/ovarian failure in secondary drug-reference summaries, but original 1984 PDR page image/text is not openly retrievable."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0753",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Original 1984 print PDR monograph for diethylstilbestrol could not be retrieved directly (unretrievable); secondary drug-compendia records are consistent with Peat's cited 0.2–0.5 mg/day hypogonadism/ovarian-failure dosage."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2008",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "John W. Gofman, M.D., oral-history interview chapter (pp. 401–412) in Studs Terkel, Coming of Age: The Story of Our Century by Those Who've Lived It (The New Press, New York, 1995). Bibliographic existence and general content (Gofman's account of reversing his pro-nuclear stance during a health lecture to nuclear engineers) are confirmed via catalog/web records, but verbatim full chapter pages (pp. 401–412) were not directly retrieved.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"John Gofman\" \"Studs Terkel\" \"Coming of Age\" \"In 1955\" \"Linus Pauling\" OR \"Nuremburg\" \"irreverent, illustrated view of nuclear power\"",
+          "result_count": 9,
+          "summary": "Confirmed bibliographic details of Terkel's 1995 Coming of Age interview with John Gofman describing his epiphany during a health lecture to nuclear engineers; verbatim pages 401–412 not openly digitized."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0770",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Print oral-history chapter (Terkel 1995, pp. 401–412) is confirmed bibliographically (metadata_only) without direct full-text retrieval, so fidelity is marked unretrievable per protocol. Note also that Peat's broader 250,000/yr medical X-ray mortality attribution and 10-million 50-year extrapolation go far beyond this 1995 oral-history interview."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2009",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Gofman JW (1979), 'Irrevy' — An Irreverent, Illustrated View of Nuclear Power (Committee for Nuclear Responsibility, San Francisco, CA, pp. 227–228). Bibliographic record confirmed in library/Internet Archive catalogs, and Gofman's famous 1979 Nuremberg-trials/murder self-indictment quotation is widely documented in secondary nuclear-history sources, though direct page scans of pp. 227–228 were not retrieved in this audit.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"There is no way I can justify my failure to help sound an alarm\" \"Gofman\" OR \"Nuremburg-type trials\" \"irreverent\" 1979",
+          "result_count": 8,
+          "summary": "Confirmed bibliographic existence of Gofman's 1979 Committee for Nuclear Responsibility book and widespread secondary citation of the Nuremberg-trials quotation; direct full-text pages 227–228 not retrieved."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0770",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Direct page scans of Gofman (1979, pp. 227–228) were not retrieved (metadata_only), so fidelity is scored unretrievable per protocol. Secondary records corroborate the 1979 quotation, while the 250,000/yr medical X-ray death claim attributed to Gofman actually stems from Gofman's later 1999 monograph rather than this 1979 book."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3895",
+      "doi": null,
+      "pmid": "12001972",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/12001972/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Food and Drug Administration, HHS (May 9, 2002), 'Status of certain additional over-the-counter drug category II and III active ingredients. Final rule.' Fed Regist 67(90):31125-31127 (PMID 12001972). Official regulatory abstract confirms FDA ruled that OTC stimulant laxative ingredients aloe (including aloe extract and aloe flower extract) and cascara sagrada (including casanthranol, cascara fluidextract aromatic, cascara sagrada bark, extract, and fluidextract) are not generally recognized as safe and effective (GRASE) or are misbranded, as part of FDA's ongoing OTC drug review (effective November 5, 2002), following the June 19, 1998 proposed rule (63 FR 33592) after manufacturers submitted no requested genotoxicity/carcinogenicity safety data.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(tegaserod AND \"11,614\" OR (tegaserod AND \"March 30, 2007\")) OR (\"cascara sagrada\" AND \"2002\" AND \"Food and Drug Administration\") OR (\"aloe\" AND \"cascara sagrada\" AND \"FDA\" AND laxative)",
+          "result_count": 1,
+          "summary": "Retrieved exact PubMed record and verbatim official Federal Register summary (PMID 12001972, Fed Regist 2002 May 9;67(90):31125-7)."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"63 FR 33592\" OR \"67 FR 31125\" \"cascara sagrada\" \"aloe\" FDA \"1998\" \"2002\" phenolphthalein OR carcinogenicity",
+          "result_count": 7,
+          "summary": "Confirmed Federal Register regulatory chain: 1998 Category III reclassification (63 FR 33592) following phenolphthalein/danthron carcinogenicity concerns, zero manufacturer data submissions for aloe/cascara, and May 9, 2002 Final Rule (67 FR 31125, effective Nov 5, 2002)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1026",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Peat quotes the May 9, 2002 FDA Final Rule (67 FR 31125, PMID 12001972) accurately on the removal of OTC aloe and cascara sagrada effective November 5, 2002. However, he extrapolates a conspiratorial motive—claiming FDA banned these botanicals specifically because Novartis was about to launch tegaserod (Zelnorm)—whereas the rule explicitly arose from FDA's decades-long OTC laxative review (reopened June 19, 1998 at 63 FR 33592 after danthron/phenolphthalein carcinogenicity bans [PMID 10557608]) because manufacturers submitted no requested safety data for aloe or cascara (while OTC senna and bisacodyl remained approved after data submission)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3896",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "unretrievable",
+      "source_findings_summary": "Novartis press/physician announcement (April 2, 2008) closing the restricted-access Treatment IND (T-IND) program for Zelnorm (tegaserod maleate) after more than eight months of operation (opened July 27, 2007 following the March 30, 2007 market withdrawal). The original 2008 Novartis web press release was not retrieved directly from primary Novartis/FDA servers, though the exact April 2, 2008 T-IND closure date and surrounding FDA regulatory timeline are independently verified via FDA/clinical records.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"April 2, 2008\" \"Zelnorm\" Novartis \"after more than eight months of availability\" FDA IND",
+          "result_count": 7,
+          "summary": "Corroborated April 2, 2008 T-IND closure date and March 2007/July 2007 timeline in secondary reports; original Novartis primary release not retrieved verbatim outside Peat mirrors."
+        },
+        {
+          "tool_or_db": "openfda_search.py",
+          "query": "drugsfda openfda.generic_name:\"tegaserod\"",
+          "result_count": 0,
+          "summary": "OpenFDA Drugs@FDA returned empty results for generic_name:'tegaserod' (historical NDA 21-200 verified via FDA/PubMed literature)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1026",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Original April 2, 2008 Novartis IND-closure notice could not be retrieved directly from primary Novartis/FDA archives (unretrievable), though clinical/FDA regulatory histories independently confirm the March 2007 withdrawal, July 2007 T-IND, and April 2, 2008 closure."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3946",
+      "doi": "10.1016/s0065-230x(08)60919-7",
+      "pmid": "13248740",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/13248740/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Generic citation ('A. and B. Pullman (electronic carcinogenesis theory)') without a specific paper in Peat's bibliography. Maps to Alberte and Bernard Pullman's classic quantum-chemical K-region/L-region theory of polycyclic aromatic hydrocarbon carcinogenesis (Pullman A & Pullman B, 1955, Adv Cancer Res 3:117-169, PMID 13248740; 1962 Nature, PMID 13972509; 1963 Nature, PMID 14058603). None of these 1950s–1960s MEDLINE records contain abstracts or open-access full text.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Pullman A[au] AND Pullman B[au] AND (carcinogenesis OR carcinogenic)",
+          "result_count": 6,
+          "summary": "Verified MEDLINE bibliographic records for Pullman A & B (1955 Adv Cancer Res PMID 13248740; 1962 Nature PMID 13972509; 1963 Nature PMID 14058603); none carry PubMed abstracts."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1030",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Generic author/theory reference lacking a specific cited work, and the corresponding 1955–1963 MEDLINE records have no abstracts or open full text (metadata_only); scored unretrievable per protocol. Modern chemical-carcinogenesis literature (Jerina et al. 1981, 1991) shows the Pullmans' parent-molecule K-region hypothesis was experimentally superseded by metabolic activation to bay-region diol epoxides rather than suppressed by genetic ideology."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-4197",
+      "doi": "10.1056/NEJM198908173210708",
+      "pmid": "2761580",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/2761580/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Generic bare-name citation ('Marcia Angell') with no specific title in Peat's bibliography. Maps to former NEJM editor-in-chief Marcia Angell's well-known editorials and articles on negative-study publication bias (Angell M, 1989, N Engl J Med 321:464-465, PMID 2761580, 'Negative studies'), editorial conflicts of interest (Angell M & Kassirer JP, 1996, N Engl J Med, PMID 8793932), academic medicine commercialization (2000, N Engl J Med, PMID 10816191), pharmaceutical excess (2004, CMAJ, PMID 15583183, PMC534578 XML restricted), and industry-sponsored clinical research (2008, JAMA, PMID 18768418). None carry PubMed abstracts or open XML full text.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Angell M[au] AND (\"conflict of interest\" OR \"drug companies\" OR \"editorial\" OR \"publication bias\" OR \"clinical research\")",
+          "result_count": 8,
+          "summary": "Verified MEDLINE metadata for Angell's NEJM editorials including 'Negative studies' (1989, PMID 2761580) and 'Editorials and conflicts of interest' (1996, PMID 8793932); none have abstracts."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Angell M[au] AND (2000[dp] OR 2008[dp] OR 2004[dp] OR \"broken system\" OR \"academic medicine for sale\")",
+          "result_count": 8,
+          "summary": "Confirmed NEJM 2000 (PMID 10816191), CMAJ 2004 (PMID 15583183, PMC534578), and JAMA 2008 (PMID 18768418); PMC XML download restricted by publisher."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1056",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Peat names Marcia Angell without citing a specific paper, and her corresponding NEJM/JAMA/CMAJ editorials lack MEDLINE abstracts and downloadable open XML (metadata_only), so fidelity is scored unretrievable per strict audit rules; her indexed titles and empirical meta-research independently substantiate the core claim."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-4262",
+      "doi": null,
+      "pmid": "20992673",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/20992673/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Guyton AC (1946), 'Electronic counting and size determination of particles in aerosols.' J Ind Hyg Toxicol 28:133-141 (PMID 20992673). Exact 1946 MEDLINE bibliographic record confirmed without abstract or open full text; directly corroborates that Arthur C. Guyton published an aerosol particle-counting paper in 1946 during/following his 1944–1946 Camp Detrick service (alongside a 1946 Rev Sci Instrum nerve-stimulator paper [PMID 20280206] and 1947 botulinum toxin paper [PMID 20241624]).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Guyton AC[au] AND (1946[dp] OR 1947[dp] OR aerosol)",
+          "result_count": 5,
+          "summary": "Retrieved exact 1946 MEDLINE citation for Guyton's aerosol paper (PMID 20992673, J Ind Hyg Toxicol 1946) plus his 1946 nerve stimulator (PMID 20280206) and 1947 botulinum toxin (PMID 20241624) papers; none have abstracts."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1078",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Exact 1946 MEDLINE record confirmed (PMID 20992673, metadata_only with no abstract or open full text), so fidelity is marked unretrievable per protocol, though the verified title and 1946 publication date directly corroborate Peat's specific statement that Guyton published an aerosol research paper in 1946."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-4264",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Lindegren CC (1966), The Cold War in Biology (Planarian Press, Ann Arbor, MI). Print monograph by American yeast geneticist Carl C. Lindegren critiquing dogmatism on both sides of the Cold War biological divide—both Soviet Lysenkoism and Western Mendelian/neo-Darwinian orthodoxy that marginalized cytoplasmic and non-Mendelian inheritance. Bibliographic existence and contemporary academic reception (e.g., L.R. Livingston review in Yale J Biol Med 1968; Jan Sapp historical analyses) confirmed via web/catalog searches, but full book text was not directly retrieved.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"Cold War in Biology\" AND Lindegren) OR (Lindegren[tiab] AND Lysenko[tiab])",
+          "result_count": 0,
+          "summary": "Not indexed as a primary record in PubMed."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Cold War in Biology\" \"Lindegren\" review \"Yale J Biol Med\" OR \"Quarterly Review of Biology\" OR \"Science\" OR \"Sapp\"",
+          "result_count": 7,
+          "summary": "Confirmed 1966 Planarian Press publication, 1968 Yale J Biol Med review, and Jan Sapp's historical treatment of Lindegren's critique of both Lysenkoism and Western Mendelian orthodoxy; full book text not retrieved."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1079",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Full text of Lindegren's 1966 book was not retrieved (metadata_only), so fidelity is scored unretrievable per protocol. Secondary academic summaries confirm Lindegren critiqued Western Mendelian dogmatism alongside Soviet Lysenkoism, though primary history-of-science scholarship refutes Peat's further leap that U.S./British political suppression imposed the Central Dogma."
+        }
+      ]
+    }
+  ]
+}

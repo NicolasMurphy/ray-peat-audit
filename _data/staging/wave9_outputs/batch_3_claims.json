@@ -1,0 +1,1541 @@
+{
+  "verdicts": [
+    {
+      "claim_id": "CLM-0122",
+      "proposed_mechanism": "Associated with problems of energy metabolism promoted by excess serotonin.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat's bare assertion that excessive serotonin promotes 'some panic reactions' captures one real side of a well-established psychopharmacological paradox, while omitting the opposite, dominant therapeutic role of serotonin in inhibiting panic. On the confirming side, placebo-controlled human challenge trials demonstrated that acute serotonergic stimulation provokes panic attacks in vulnerable individuals: oral meta-chlorophenylpiperazine (mCPP, a direct postsynaptic 5-HT2C/5-HT agonist) triggered panic attacks in 60% of panic-disorder patients versus none in healthy controls or depressed patients ([Kahn et al., 1988, Psychiatry Res](https://pubmed.ncbi.nlm.nih.gov/3217461/)), and the indirect serotonin releaser fenfluramine provoked significantly greater acute anxiety and neuroendocrine activation in panic-disorder patients than in controls ([Targum & Marshall, 1989, Psychiatry Res](https://pubmed.ncbi.nlm.nih.gov/2669003/)). Clinically, early initiation of selective serotonin reuptake inhibitors (SSRIs) can also trigger a transient 'jitteriness/anxiety syndrome'—including acute panic attacks and agitation in approximately 7% of newly treated patients during the first month ([Harada et al., 2014, Neuropsychiatr Dis Treat](https://pubmed.ncbi.nlm.nih.gov/25419134/)). On the contradicting side, however, sustained enhancement of serotonergic neurotransmission is a first-line evidence-based treatment that *prevents* panic attacks: a BMJ network meta-analysis of 87 RCTs (12,800 adults) confirmed that SSRIs significantly increase panic-disorder remission versus placebo (RR 1.38, 95% CI 1.26–1.50; [Chawla et al., 2022, BMJ](https://pubmed.ncbi.nlm.nih.gov/35045991/)), corroborated by a Cochrane network meta-analysis ([Guaiana et al., 2023, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/38014714/)). Thus, acute serotonergic surges can indeed provoke some panic reactions, whereas tonic serotonergic signaling in brainstem panic circuits inhibits them.",
+      "mechanism_rationale": "Peat's proposed mechanism—that excess serotonin induces panic by impairing cellular energy metabolism—is not supported by modern panic neurobiology (mechanism_status='wrong_mechanism'). Instead, the dual role of serotonin in panic is explained by topographically distinct neural circuits and receptor subtypes (the Deakin/Graeff hypothesis): acute forebrain/amygdala 5-HT2C activation facilitates anticipatory anxiety and panic provocation ([Kahn et al., 1988, Psychiatry Res](https://pubmed.ncbi.nlm.nih.gov/3217461/)), whereas serotonergic projections from the ventrolateral dorsal raphe and ventrolateral periaqueductal gray (DRVL/VLPAG) tonically inhibit panic-like escape responses in the dorsal periaqueductal gray (dPAG) and are potentiated by chronic SSRI therapy ([Paul et al., 2014, Neurosci Biobehav Rev](https://pubmed.ncbi.nlm.nih.gov/24661986/)). Meanwhile, metabolic/respiratory panic triggers such as CO2 inhalation and sodium lactate act via central chemoreception—specifically misfiring of an evolved suffocation alarm ([Klein, 1993, Arch Gen Psychiatry](https://pubmed.ncbi.nlm.nih.gov/8466392/)) and direct acidosis sensing by amygdala acid-sensing ion channels (ASIC1a; [Ziemann et al., 2009, Cell](https://pubmed.ncbi.nlm.nih.gov/19945383/))—rather than serotonin-induced suppression of oxidative energy metabolism.",
+      "field_first_primary_year": 1988,
+      "field_consensus_year": 1998,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Placebo-controlled human provocation trials showing mCPP and fenfluramine trigger panic reactions in panic-disorder patients were published in 1988–1989 ([Kahn et al., 1988, Psychiatry Res](https://pubmed.ncbi.nlm.nih.gov/3217461/); [Targum & Marshall, 1989, Psychiatry Res](https://pubmed.ncbi.nlm.nih.gov/2669003/)), and the dual serotonergic framework alongside SSRI antipanic efficacy was already well established by the late 1990s ([Deakin, 1998, Int Clin Psychopharmacol](https://pubmed.ncbi.nlm.nih.gov/9690958/); [Bourin et al., 1998, J Psychosom Res](https://pubmed.ncbi.nlm.nih.gov/9483472/))—well before Peat's 2000–2012 essay.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Kahn et al., 1988, Psychiatry Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3217461/",
+          "doi": "10.1016/0165-1781(88)90163-1",
+          "pmid": "3217461",
+          "pub_year": 1988,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Placebo-controlled challenge showing oral mCPP (5-HT agonist) provoked panic attacks in 60% of panic-disorder patients vs 0% in depressed and healthy controls.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Targum & Marshall, 1989, Psychiatry Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2669003/",
+          "doi": "10.1016/0165-1781(89)90210-2",
+          "pmid": "2669003",
+          "pub_year": 1989,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Demonstrated heightened acute anxiogenic and neuroendocrine responses to the indirect 5-HT agonist fenfluramine in panic-disorder patients.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Harada et al., 2014, Neuropsychiatr Dis Treat",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25419134/",
+          "doi": "10.2147/NDT.S70637",
+          "pmid": "25419134",
+          "pub_year": 2014,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Prospective cohort (n=301) documenting antidepressant-induced jitteriness/anxiety syndrome (including panic attacks and agitation) in 7.0% of patients during the first month.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Chawla et al., 2022, BMJ",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35045991/",
+          "doi": "10.1136/bmj-2021-066084",
+          "pmid": "35045991",
+          "pub_year": 2022,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Network meta-analysis of 87 RCTs (n=12,800) establishing SSRIs as high-remission, first-line pharmacotherapy for panic disorder (RR 1.38 vs placebo).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Guaiana et al., 2023, Cochrane Database Syst Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38014714/",
+          "doi": "10.1002/14651858.CD012729.pub3",
+          "pmid": "38014714",
+          "pub_year": 2023,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Cochrane network meta-analysis confirming clinical efficacy of SSRIs and other serotonergic antidepressants in adult panic disorder.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Paul et al., 2014, Neurosci Biobehav Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24661986/",
+          "doi": "10.1016/j.neubiorev.2014.03.010",
+          "pmid": "24661986",
+          "pub_year": 2014,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_mechanism",
+          "notes": "Reviews the Deakin/Graeff hypothesis demonstrating DRVL/VLPAG serotonergic inhibition of dPAG panic circuits and central chemoreceptor modulation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Klein, 1993, Arch Gen Psychiatry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8466392/",
+          "doi": "10.1001/archpsyc.1993.01820160076009",
+          "pmid": "8466392",
+          "pub_year": 1993,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Landmark false suffocation alarm theory linking CO2/lactate panic triggers to respiratory chemosensing rather than serotonin-impaired cellular energy metabolism.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ziemann et al., 2009, Cell",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19945383/",
+          "doi": "10.1016/j.cell.2009.10.029",
+          "pmid": "19945383",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Demonstrated that amygdala ASIC1a acid-sensing ion channels directly detect CO2-induced acidosis to trigger innate fear/panic behavior.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Deakin, 1998, Int Clin Psychopharmacol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9690958/",
+          "doi": "10.1097/00004850-199804004-00001",
+          "pmid": "9690958",
+          "pub_year": 1998,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Pre-2000 synthesis explaining the paradoxical roles of serotonin in panic, anxiety, and SSRI antipanic efficacy.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bourin et al., 1998, J Psychosom Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9483472/",
+          "doi": "10.1016/s0022-3999(97)00203-1",
+          "pmid": "9483472",
+          "pub_year": 1998,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "1998 review of panicogenic challenge agents including serotonergic agonists, CO2, lactate, yohimbine, and CCK.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(mCPP OR m-chlorophenylpiperazine OR fenfluramine) AND panic disorder AND serotonin",
+          "result_count": 5,
+          "summary": "Retrieved human serotonergic challenge studies and panic neurobiology reviews (PMIDs 8912948, 3048049, 9483472, 1891509, 29113874)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Deakin Graeff[tiab] OR (serotonin AND panic AND periaqueductal gray) OR (SSRI AND panic disorder AND meta-analysis)",
+          "result_count": 6,
+          "summary": "Retrieved BMJ 2022 and Cochrane 2023 panic disorder network meta-analyses (PMIDs 35045991, 38014714) and Deakin/Graeff review (PMID 24661986)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Kahn RS[au] AND 1988[dp] AND m-chlorophenylpiperazine AND panic) OR (Ziemann AE[au] AND 2009[dp] AND Cell[ta] AND ASIC1a)",
+          "result_count": 3,
+          "summary": "Retrieved Kahn et al. 1988 mCPP panic provocation trial (PMID 3217461) and Ziemann et al. 2009 Cell ASIC1a chemosensor study (PMID 19945383); also retrieved Targum 1989 (PMID 2669003), Klein 1993 (PMID 8466392), and Harada 2014 (PMID 25419134)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0125",
+      "proposed_mechanism": null,
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat's claim that 'anti-serotonin drugs have caused improvement in both children and adults' with autism is partially confirmed by gold-standard clinical trials and FDA approvals—but with two critical pharmacological and clinical qualifications. First, the only two FDA-approved medications for autism spectrum disorder—risperidone (approved October 2006 for ages 5–16) and aripiprazole (approved November 2009 for ages 6–17)—are atypical antipsychotics with prominent 5-HT2A receptor antagonism alongside dopamine D2 antagonism/partial agonism. In children and adolescents, the landmark multisite RCT by [McCracken et al., 2002, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/12151468/) (n=101) showed risperidone achieved a 69% positive response rate on ABC Irritability versus 12% on placebo (p<0.001), and [Owen et al., 2009, Pediatrics](https://pubmed.ncbi.nlm.nih.gov/19948625/) (n=98) demonstrated efficacy for aripiprazole; a 2025 Cochrane network meta-analysis of 17 RCTs (n=1,027) confirmed short-term irritability reductions in children for both risperidone (MD -7.89, 95% CI -9.37 to -6.42) and aripiprazole (MD -6.26, 95% CI -7.62 to -4.91; [Meza et al., 2025, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/40396498/)). In autistic adults, a double-blind placebo-controlled RCT of risperidone (n=31) likewise showed 57% response versus 0% on placebo (p<0.002) for repetitive behavior, aggression, irritability, and anxiety ([McDougle et al., 1998, Arch Gen Psychiatry](https://pubmed.ncbi.nlm.nih.gov/9672054/)), though [Meza et al., 2025, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/40396498/) emphasize adult RCT evidence remains scarce (only that single trial). Second, however, these benefits are strictly limited to non-core behavioral symptoms (irritability, aggression, tantrums, stereotypy)—[McDougle et al., 1998, Arch Gen Psychiatry](https://pubmed.ncbi.nlm.nih.gov/9672054/) explicitly noted no measurable improvement in core social behavior or language—and require combined D2/5-HT2A pharmacology rather than pure serotonin antagonism: the 5-HT2A/D2 blocker lurasidone failed to beat placebo for irritability ([Meza et al., 2025, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/40396498/)), and the serotonin-depleting drug fenfluramine failed to establish durable clinical benefit in controlled 1980s pediatric trials ([Campbell, 1988, J Child Psychol Psychiatry](https://pubmed.ncbi.nlm.nih.gov/3280580/)). Notably, conversely, Cochrane synthesis of SSRIs found no evidence of benefit and emerging evidence of harm in autistic children, with only weak small-study evidence in adults ([Williams et al., 2013, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/23959778/)).",
+      "mechanism_rationale": "No causal mechanism was proposed on this vaguely attributed clinical claim (mechanism_status='none_proposed'). Modern psychopharmacology attributes the anti-irritability and anti-aggression effects of risperidone and aripiprazole in autism to combined central dopamine D2 receptor modulation and serotonin 5-HT2A receptor antagonism (improving behavioral dysregulation while carrying metabolic/weight-gain and extrapyramidal adverse effects), rather than isolated peripheral or central serotonin blockade ([McCracken et al., 2002, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/12151468/); [Chopko & Lindsley, 2018, ACS Chem Neurosci](https://pubmed.ncbi.nlm.nih.gov/29695153/)).",
+      "field_first_primary_year": 1998,
+      "field_consensus_year": 2006,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Double-blind RCT efficacy of the 5-HT2A/D2 antagonist risperidone was established in autistic adults in 1998 ([McDougle et al., 1998, Arch Gen Psychiatry](https://pubmed.ncbi.nlm.nih.gov/9672054/)) and in autistic children in 2002 ([McCracken et al., 2002, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/12151468/)), culminating in FDA approval of risperidone (October 2006) and aripiprazole (November 2009) prior to Peat's verified Wayback web ceiling (2012-06-13), while fenfluramine trials had already been conducted in the 1980s ([Campbell, 1988, J Child Psychol Psychiatry](https://pubmed.ncbi.nlm.nih.gov/3280580/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "McDougle et al., 1998, Arch Gen Psychiatry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9672054/",
+          "doi": "10.1001/archpsyc.55.7.633",
+          "pmid": "9672054",
+          "pub_year": 1998,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Double-blind placebo-controlled RCT (n=31 adults with autism/PDD-NOS): risperidone (5-HT2A/D2 antagonist) yielded 57% response vs 0% placebo (p<0.002) for aggression, irritability, and repetitive behavior, without changing core social/language deficits.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "McCracken et al., 2002, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12151468/",
+          "doi": "10.1056/NEJMoa013171",
+          "pmid": "12151468",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Landmark RUPP Autism Network RCT (n=101 children 5–17 y): risperidone produced 69% positive response vs 12% placebo (p<0.001) on ABC Irritability, forming the basis for 2006 FDA approval.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Owen et al., 2009, Pediatrics",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19948625/",
+          "doi": "10.1542/peds.2008-3782",
+          "pmid": "19948625",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Double-blind RCT (n=98 children/adolescents 6–17 y) demonstrating efficacy of aripiprazole (D2/5-HT1A partial agonist, 5-HT2A antagonist) for autism-associated irritability, supporting 2009 FDA approval.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Meza et al., 2025, Cochrane Database Syst Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40396498/",
+          "doi": "10.1002/14651858.CD014965.pub2",
+          "pmid": "40396498",
+          "pub_year": 2025,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Cochrane network meta-analysis (17 RCTs, n=1,027): confirms short-term irritability benefit for risperidone and aripiprazole in children, null effect for lurasidone, very sparse adult evidence (1 RCT), and weight-gain/EPS harms.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Williams et al., 2013, Cochrane Database Syst Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23959778/",
+          "doi": "10.1002/14651858.CD004677.pub3",
+          "pmid": "23959778",
+          "pub_year": 2013,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "context",
+          "notes": "Cochrane review (9 RCTs, n=320): no evidence of SSRI benefit and emerging evidence of harm in autistic children; only weak small-study evidence in adults.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Campbell, 1988, J Child Psychol Psychiatry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3280580/",
+          "doi": "10.1111/j.1469-7610.1988.tb00684.x",
+          "pmid": "3280580",
+          "pub_year": 1988,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Historical appraisal of fenfluramine (serotonin-depleting drug) trials in autism demonstrating failure to sustain early open-label claims.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Chopko & Lindsley, 2018, ACS Chem Neurosci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29695153/",
+          "doi": "10.1021/acschemneuro.8b00159",
+          "pmid": "29695153",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Chemical neuroscience review detailing risperidone's dual 5-HT2A and D2 receptor antagonist pharmacology.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(McCracken[au] AND risperidone AND autism) OR (McDougle[au] AND risperidone AND adults AND autism)",
+          "result_count": 5,
+          "summary": "Retrieved McCracken et al. 2002 NEJM RCT (PMID 12151468) and related pharmacotherapy reviews."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(McDougle CJ[au] AND risperidone AND adults AND autism) OR (Campbell M[au] AND fenfluramine AND autism) OR (Owen R[au] AND aripiprazole AND autism AND 2009[dp])",
+          "result_count": 5,
+          "summary": "Retrieved McDougle 1998 adult risperidone RCT (PMID 9672054), Owen 2009 aripiprazole RCT (PMID 19948625), and Campbell 1988 fenfluramine autism review (PMID 3280580)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Williams K[au] AND autism AND \"selective serotonin reuptake inhibitors\" AND Cochrane",
+          "result_count": 3,
+          "summary": "Retrieved Cochrane SSRI review (Williams 2013, PMID 23959778) and Cochrane atypical antipsychotic network meta-analysis (Meza 2025, PMID 40396498)."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "FDA approval risperidone 2006 aripiprazole 2009 autism irritability site:fda.gov OR accessdata.fda.gov",
+          "result_count": 5,
+          "summary": "Verified FDA approval dates: risperidone (October 2006, ages 5–16) and aripiprazole (November 2009, ages 6–17) for autism-associated irritability."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0030",
+      "proposed_mechanism": "LSD blocks peripheral serotonin actions (smooth muscle contraction, antidiuresis), depresses raphe serotonergic neuron firing, facilitates reticular-formation-like arousal, and weakens inhibitory serotonergic sensory filtering.",
+      "phenomenon_status": "refuted",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "While LSD was historically shown in 1953–1954 to antagonize serotonin in certain isolated peripheral smooth-muscle assays (rat uterus, rabbit ear; reviewed in [Nichols, 2016, Pharmacol Rev](https://pubmed.ncbi.nlm.nih.gov/26841800/)) and does suppress dorsal raphe firing ([Trulson & Jacobs, 1979, Science](https://pubmed.ncbi.nlm.nih.gov/451617/)) and alter thalamocortical sensory gating ([Preller et al., 2019, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/30692255/)), Peat's central pharmacological thesis—that LSD acts functionally as a central serotonin *antagonist* whose psychological and arousal effects stem from suppressing raphe serotonergic firing—is decisively refuted by decades of molecular pharmacology and randomized human clinical trials. Radioligand structure-activity studies in the 1980s established that LSD and classic psychedelics act centrally as **agonists or partial agonists at postsynaptic 5-HT2 (specifically 5-HT2A) receptors**, with human hallucinogenic potency strongly tracking 5-HT2 receptor affinity (r = 0.90; [Glennon et al., 1984, Life Sci](https://pubmed.ncbi.nlm.nih.gov/6513725/); [Titeler et al., 1988, Psychopharmacology](https://pubmed.ncbi.nlm.nih.gov/3127847/)). Cryo-EM structural biology directly visualizes LSD stabilizing the active Gq-coupled signaling conformation of the 5-HT2A receptor ([Kim et al., 2020, Cell](https://pubmed.ncbi.nlm.nih.gov/32946782/); [Cummins et al., 2025, Pharmacol Rev](https://pubmed.ncbi.nlm.nih.gov/40418878/)). Most decisively, multiple randomized, double-blind, placebo-controlled human crossover trials prove that pretreatment or post-administration of the **selective 5-HT2A receptor antagonist ketanserin** completely blocks or rapidly reverses LSD's subjective psychedelic effects, sensory-thalamic connectivity alterations, and dreamlike/primary-process cognitive effects ([Preller et al., 2017, Curr Biol](https://pubmed.ncbi.nlm.nih.gov/28132813/); [Preller et al., 2018, Elife](https://pubmed.ncbi.nlm.nih.gov/30355445/); [Becker et al., 2023, Int J Neuropsychopharmacol](https://pubmed.ncbi.nlm.nih.gov/36342343/)). If LSD functioned centrally as a serotonin antagonist, a 5-HT2A antagonist would mimic or potentiate LSD rather than abolish its effects.",
+      "mechanism_rationale": "Peat's proposed central mechanism is directly refuted both by modern neuroscience and by his own cited sources (mechanism_status='wrong_mechanism'). First, LSD's acute psychedelic, arousal, and cortico-striato-thalamo-cortical sensory-gating effects are causally mediated by **agonist activation of postsynaptic cortical layer V 5-HT2A receptors** (blocked completely by ketanserin; [Nichols, 2016, Pharmacol Rev](https://pubmed.ncbi.nlm.nih.gov/26841800/); [Preller et al., 2018, Elife](https://pubmed.ncbi.nlm.nih.gov/30355445/); [Preller et al., 2019, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/30692255/)). Second, even LSD's well-known suppression of dorsal raphe neuron firing occurs via **agonism** at inhibitory somatodendritic 5-HT1A autoreceptors—as Peat's own cited source [Jacobs et al., 1983, Eur J Pharmacol](https://pubmed.ncbi.nlm.nih.gov/6873185/) explicitly stated by classifying LSD as a 'serotonin agonist drug.' Third, Peat's other cited source [Trulson & Jacobs, 1979, Science](https://pubmed.ncbi.nlm.nih.gov/451617/) demonstrated three major dissociations (dose sensitivity, time course, and tolerance persistence) proving that raphe firing depression does not mediate LSD's behavioral effects. Finally, Peat misrepresented [Spigset et al., 2004, Scand J Clin Lab Invest](https://pubmed.ncbi.nlm.nih.gov/15025423/), which used [3H]LSD purely as an in vitro radioligand to measure 5-HT2A receptor down-regulation in carcinoid patients, not pharmacological antagonism.",
+      "field_first_primary_year": 1979,
+      "field_consensus_year": 1988,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Gaddum's 1953–1954 central serotonin-antagonist hypothesis and the 1970s raphe-suppression hypothesis had already been undermined in 1979 ([Trulson & Jacobs, 1979, Science](https://pubmed.ncbi.nlm.nih.gov/451617/)) and decisively superseded by the postsynaptic 5-HT2 agonist consensus by 1984–1988 ([Glennon et al., 1984, Life Sci](https://pubmed.ncbi.nlm.nih.gov/6513725/); [Titeler et al., 1988, Psychopharmacology](https://pubmed.ncbi.nlm.nih.gov/3127847/))—more than a decade before Peat's 2000–2012 essays, and subsequently proven causally in human ketanserin-blockade RCTs ([Preller et al., 2017, Curr Biol](https://pubmed.ncbi.nlm.nih.gov/28132813/); [Becker et al., 2023, Int J Neuropsychopharmacol](https://pubmed.ncbi.nlm.nih.gov/36342343/)).",
+      "own_source_contradiction_note": "Direct own-source contradiction on mechanism from 2 explicitly cited sources: [SRC-0069] Jacobs et al. (1983, PMID 6873185) explicitly classifies LSD as a 'serotonin agonist drug' acting via inhibitory autoreceptors rather than a serotonin antagonist; [SRC-0091] Trulson & Jacobs (1979, PMID 451617) demonstrated three experimental dissociations (dose, duration, and tolerance) refuting the hypothesis that raphe firing suppression mediates LSD's behavioral effects. Additionally, [SRC-0090] Spigset et al. (2004, PMID 15025423) is misrepresented: reduced in vitro [3H]LSD Bmax reflected chronic 5-HT-induced 5-HT2A receptor down-regulation, not pharmacological antagonism.",
+      "evidence": [
+        {
+          "citation_label": "Nichols, 2016, Pharmacol Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26841800/",
+          "doi": "10.1124/pr.115.011478",
+          "pmid": "26841800",
+          "pub_year": 2016,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Definitive pharmacological review establishing consensus that LSD and classic psychedelics act as cortical 5-HT2A receptor agonists/partial agonists while recounting historical peripheral antagonism assays.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Preller et al., 2017, Curr Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28132813/",
+          "doi": "10.1016/j.cub.2016.12.030",
+          "pmid": "28132813",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Human fMRI placebo-controlled crossover RCT proving selective 5-HT2A receptor antagonist ketanserin completely blocks subjective and neural LSD effects.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Preller et al., 2018, Elife",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30355445/",
+          "doi": "10.7554/eLife.35082",
+          "pmid": "30355445",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Human RCT (n=24) showing ketanserin completely blocks LSD-induced sensory-somatomotor and thalamic global connectivity shifts matching cortical 5-HT2A gene expression.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Preller et al., 2019, Proc Natl Acad Sci U S A",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30692255/",
+          "doi": "10.1073/pnas.1815129116",
+          "pmid": "30692255",
+          "pub_year": 2019,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Shows LSD alters cortico-striato-thalamo-cortical sensory gating in humans via 5-HT2A receptor agonism rather than serotonergic blockade.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Becker et al., 2023, Int J Neuropsychopharmacol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36342343/",
+          "doi": "10.1093/ijnp/pyac075",
+          "pmid": "36342343",
+          "pub_year": 2023,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Double-blind crossover human RCT showing 5-HT2A antagonist ketanserin reverses ongoing acute LSD psychedelic responses.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kim et al., 2020, Cell",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32946782/",
+          "doi": "10.1016/j.cell.2020.08.024",
+          "pmid": "32946782",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Cryo-EM structural proof of LSD stabilizing the active Gq-coupled signaling conformation of the human 5-HT2A receptor.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Cummins et al., 2025, Pharmacol Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40418878/",
+          "doi": "10.1016/j.pharmr.2025.100059",
+          "pmid": "40418878",
+          "pub_year": 2025,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_mechanism",
+          "notes": "Comprehensive 2025 review of 5-HT2A agonist pharmacology and functional selectivity of ergolines like LSD.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Glennon et al., 1984, Life Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6513725/",
+          "doi": "10.1016/0024-3205(84)90436-3",
+          "pmid": "6513725",
+          "pub_year": 1984,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Landmark 1984 study establishing strong correlation between hallucinogenic potency (including LSD) and cortical 5-HT2 receptor affinity.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Titeler et al., 1988, Psychopharmacology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3127847/",
+          "doi": "10.1007/BF00176847",
+          "pmid": "3127847",
+          "pub_year": 1988,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "1988 radioligand binding evidence implicating brain 5-HT2 receptor stimulation (r=0.90 with hallucinogenic potency) for LSD and phenethylamines.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Trulson & Jacobs, 1979, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/451617/",
+          "doi": "10.1126/science.451617",
+          "pmid": "451617",
+          "pub_year": 1979,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's own cited source (SRC-0091) demonstrating three dissociations proving raphe firing suppression does not explain LSD's behavioral effects.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Jacobs et al., 1983, Eur J Pharmacol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6873185/",
+          "doi": "10.1016/0014-2999(83)90249-2",
+          "pmid": "6873185",
+          "pub_year": 1983,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's own cited source (SRC-0069) explicitly classifying LSD as a 'serotonin agonist drug' acting on raphe autoreceptors.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Spigset et al., 2004, Scand J Clin Lab Invest",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15025423/",
+          "doi": "10.1080/00365510310003409",
+          "pmid": "15025423",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Peat's cited source (SRC-0090) showing lower platelet [3H]LSD Bmax in carcinoid patients reflects 5-HT2A receptor down-regulation, not pharmacological antagonism.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Nichols DE[au] AND psychedelics AND 5-HT2A AND LSD AND Pharmacology",
+          "result_count": 5,
+          "summary": "Retrieved Nichols 2016 Pharmacol Rev (PMID 26841800), Cummins 2025 Pharmacol Rev (PMID 40418878), and Kim 2020 Cell cryo-EM (PMID 32946782)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "LSD AND ketanserin AND 5-HT2A AND human AND (Preller OR Holze OR Vollenweider)",
+          "result_count": 5,
+          "summary": "Retrieved Preller 2018 Elife (PMID 30355445), Preller 2019 PNAS (PMID 30692255), and Becker 2023 IJNP (PMID 36342343); also retrieved Preller 2017 Curr Biol (PMID 28132813)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Glennon RA[au] AND Titeler M[au] AND 5-HT2 AND hallucinogens",
+          "result_count": 4,
+          "summary": "Retrieved Glennon 1984 Life Sci (PMID 6513725) and Titeler 1988 Psychopharmacology (PMID 3127847) establishing the 1980s 5-HT2 agonist consensus."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0044",
+      "proposed_mechanism": "Because pure serotonergic activation causes sedation/helplessness rather than depression relief, SSRI antidepressant effects stem from non-serotonergic actions (e.g., increasing adrenaline and dopamine activity).",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat's core critique—that simple elevation of synaptic serotonin does not by itself explain antidepressant efficacy and that clinically effective antidepressants span diverse serotonergic and non-serotonergic targets—is substantially aligned with modern psychopharmacology, yet several key pharmacological and historical assertions embedded in his thesis are inaccurate. Supporting his broad critique: a systematic umbrella review of 17 studies found no consistent evidence that depression is caused by lowered serotonin levels or activity ([Moncrieff et al., 2023, Mol Psychiatry](https://pubmed.ncbi.nlm.nih.gov/35854107/)), a meta-analysis of 45 acute tryptophan depletion (ATD) studies showed 5-HT depletion does not induce depression in healthy volunteers ([Ruhé et al., 2007, Mol Psychiatry](https://pubmed.ncbi.nlm.nih.gov/17389902/)), and a network meta-analysis of 522 RCTs (n=116,477) confirmed superior-to-placebo efficacy across 21 pharmacologically heterogeneous antidepressants—including SSRIs, norepinephrine/dopamine agents, alpha-2/5-HT2 antagonists (mirtazapine), melatonergic agents (agomelatine; [Cipriani et al., 2018, Lancet](https://pubmed.ncbi.nlm.nih.gov/29477251/)), and the atypical antidepressant tianeptine, which acts via mu-opioid receptor agonism ([Samuels et al., 2017, Neuropsychopharmacology](https://pubmed.ncbi.nlm.nih.gov/28303899/)). Conversely, three specific pillars of Peat's claim fail: (1) Peat conflated **isoniazid** (which lacks potent MAO inhibition and is not a standard antidepressant) with its derivative **iproniazid**, the first clinical MAOI antidepressant—which strongly inhibits MAO and elevates brain serotonin alongside catecholamines ([Pletscher, 1991, Experientia](https://pubmed.ncbi.nlm.nih.gov/1999242/)); (2) although [Davies & Shepherd, 1955, Lancet](https://pubmed.ncbi.nlm.nih.gov/14392947/) reported outpatient improvement with reserpine and historians debate whether reserpine truly causes depression ([Baumeister et al., 2003, J Hist Neurosci](https://pubmed.ncbi.nlm.nih.gov/12953623/)), reserpine non-selectively depletes *all* vesicular monoamines (dopamine, norepinephrine, and serotonin) and is not a validated antidepressant; and (3) crucially, ATD *does* precipitate depressive relapse in patients remitted on SSRIs ([Ruhé et al., 2007, Mol Psychiatry](https://pubmed.ncbi.nlm.nih.gov/17389902/)), proving that intact serotonergic signaling IS functionally necessary for maintaining SSRI clinical remission.",
+      "mechanism_rationale": "Peat's proposed alternative mechanism—that SSRIs relieve depression via non-serotonergic catecholamine (adrenaline/dopamine) elevation because pure serotonergic activation causes only sedation/helplessness—is refuted by pharmacology (mechanism_status='wrong_mechanism'). Highly selective SSRIs such as escitalopram and citalopram have negligible direct affinity for norepinephrine or dopamine transporters yet outperform placebo in major depression ([Cipriani et al., 2018, Lancet](https://pubmed.ncbi.nlm.nih.gov/29477251/)), and acute tryptophan depletion reverses SSRI-induced remission ([Ruhé et al., 2007, Mol Psychiatry](https://pubmed.ncbi.nlm.nih.gov/17389902/)). Modern neuroscience instead explains the 2–4 week clinical lag and cross-class convergence of antidepressants through downstream synaptic plasticity—including somatodendritic 5-HT1A autoreceptor desensitization, neurogenesis/synaptogenesis, BDNF signaling, and direct allosteric binding of diverse antidepressants (including SSRIs and ketamine) to the transmembrane domain of the **TrkB neurotrophin receptor** ([Casarotto et al., 2021, Cell](https://pubmed.ncbi.nlm.nih.gov/33606976/); [Sharp & Collins, 2024, Curr Top Behav Neurosci](https://pubmed.ncbi.nlm.nih.gov/37955823/)).",
+      "field_first_primary_year": 1991,
+      "field_consensus_year": 2004,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Mainstream psychopharmacology had already recognized well before Peat's 2012 Wayback ceiling (and around his 2000 floor) that acute synaptic serotonin elevation alone does not explain delayed antidepressant efficacy and that downstream intracellular/plasticity adaptations mediate clinical recovery across heterogeneous drug classes ([Ban, 2001, J Neural Transm](https://pubmed.ncbi.nlm.nih.gov/11478422/); [Slattery et al., 2004, Fundam Clin Pharmacol](https://pubmed.ncbi.nlm.nih.gov/14748749/); [Ruhé et al., 2007, Mol Psychiatry](https://pubmed.ncbi.nlm.nih.gov/17389902/)), while Peat's isoniazid/iproniazid error had been documented in historical reviews since at least 1991 ([Pletscher, 1991, Experientia](https://pubmed.ncbi.nlm.nih.gov/1999242/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Moncrieff et al., 2023, Mol Psychiatry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35854107/",
+          "doi": "10.1038/s41380-022-01661-0",
+          "pmid": "35854107",
+          "pub_year": 2023,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Systematic umbrella review of 17 studies finding no consistent evidence that depression is caused by lowered serotonin concentrations or activity.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ruhé et al., 2007, Mol Psychiatry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17389902/",
+          "doi": "10.1038/sj.mp.4001949",
+          "pmid": "17389902",
+          "pub_year": 2007,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Meta-analysis of monoamine depletion studies: acute tryptophan depletion does not lower mood in healthy controls, but DOES induce relapse in SSRI-remitted depressed patients.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Cipriani et al., 2018, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29477251/",
+          "doi": "10.1016/S0140-6736(17)32802-7",
+          "pmid": "29477251",
+          "pub_year": 2018,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Network meta-analysis of 522 RCTs (n=116,477) showing all 21 tested antidepressants (including selective SSRIs and non-SSRI classes) outperform placebo in adult MDD.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Casarotto et al., 2021, Cell",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33606976/",
+          "doi": "10.1016/j.cell.2021.01.034",
+          "pmid": "33606976",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Demonstrated that chemically diverse typical (SSRIs, TCAs) and fast-acting antidepressants bind directly to TrkB neurotrophin receptors to facilitate BDNF-driven neuroplasticity.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Sharp & Collins, 2024, Curr Top Behav Neurosci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37955823/",
+          "doi": "10.1007/7854_2023_452",
+          "pmid": "37955823",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Modern review detailing serotonergic and downstream neuroplasticity mechanisms of SSRI therapy.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Samuels et al., 2017, Neuropsychopharmacology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28303899/",
+          "doi": "10.1038/npp.2017.60",
+          "pmid": "28303899",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Established that the atypical antidepressant tianeptine exerts its antidepressant-like effects via mu-opioid receptor agonism rather than SERT inhibition.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Pletscher, 1991, Experientia",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1999242/",
+          "doi": "10.1007/BF02041242",
+          "pmid": "1999242",
+          "pub_year": 1991,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Historical account confirming iproniazid (an MAO inhibitor derived from isoniazid), not isoniazid itself, became the first MAOI antidepressant.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Baumeister et al., 2003, J Hist Neurosci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12953623/",
+          "doi": "10.1076/jhin.12.2.207.15535",
+          "pmid": "12953623",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Historical critique challenging the assumption that reserpine reliably causes depression while contextualizing early monoamine-hypothesis history.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Davies & Shepherd, 1955, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14392947/",
+          "doi": "10.1016/s0140-6736(55)92118-8",
+          "pmid": "14392947",
+          "pub_year": 1955,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Peat's cited source (SRC-0003, metadata_only on PubMed): early controlled outpatient trial of reserpine in anxious and depressed patients.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ban, 2001, J Neural Transm",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11478422/",
+          "doi": "10.1007/s007020170047",
+          "pmid": "11478422",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "2001 historical pharmacology review noting early recognition of limitations in single-monoamine models.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Slattery et al., 2004, Fundam Clin Pharmacol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14748749/",
+          "doi": "10.1111/j.1472-8206.2004.00195.x",
+          "pmid": "14748749",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "2004 review documenting the shift in antidepressant pharmacology from acute monoamine theories toward common downstream cellular/plasticity targets.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Moncrieff J[au] AND serotonin AND depression AND umbrella",
+          "result_count": 2,
+          "summary": "Retrieved Moncrieff et al. 2023 Mol Psychiatry umbrella review (PMID 35854107)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Cipriani[au] AND antidepressants AND 2018[dp] AND Lancet) OR (tianeptine AND serotonin AND depression AND mu-opioid)",
+          "result_count": 6,
+          "summary": "Retrieved Cipriani 2018 Lancet network meta-analysis (PMID 29477251) and Sharp & Collins 2024 SSRI review (PMID 37955823)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Casarotto PC[au] AND TrkB AND antidepressants) OR (Gassaway MM[au] AND tianeptine AND opioid) OR (Ruhe HG[au] AND \"tryptophan depletion\" AND meta-analysis)",
+          "result_count": 7,
+          "summary": "Retrieved Casarotto 2021 Cell (PMID 33606976), Samuels 2017 Neuropsychopharmacology (PMID 28303899), Pletscher 1991 Experientia (PMID 1999242), and Ruhé 2007 Mol Psychiatry (PMID 17389902)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0133",
+      "proposed_mechanism": "Large neutral amino acids compete with tryptophan for cellular transport, decreasing tryptophan availability for serotonin synthesis.",
+      "phenomenon_status": "confirmed",
+      "mechanism_status": "confirmed",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Both the phenomenon and its underlying competitive-transport physiology are firmly confirmed across rodent neurochemistry, human metabolic studies, and randomized clinical trials. In mammalian brain, raising circulating branched-chain amino acids (BCAAs: leucine, isoleucine, valine) reliably lowers brain tryptophan uptake and central serotonin synthesis and turnover ([Fernstrom & Wurtman, 1972, Science](https://pubmed.ncbi.nlm.nih.gov/5077329/); [Fernstrom, 2013, Amino Acids](https://pubmed.ncbi.nlm.nih.gov/22677921/)). Peat's inferred bibliography source directly demonstrates this effect in vivo: continuous intravenous BCAA infusion in rats with acute liver failure raised the plasma BCAA/aromatic amino acid ratio two- to fourfold, lowered plasma and brain tryptophan, and nearly normalized elevated brain 5-HT and 5-HIAA across five brain regions ([Herneth et al., 1998, J Neural Transm](https://pubmed.ncbi.nlm.nih.gov/9869330/)). Controlled oral BCAA administration similarly reduces brain tryptophan concentration and serotonin synthesis in sedentary and exercising rats ([Choi et al., 2013, Amino Acids](https://pubmed.ncbi.nlm.nih.gov/23904096/)), and human dietary protein/amino acid manipulations predictably alter plasma Trp/LNAA ratios ([Fernstrom et al., 1979, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/573061/)). One important physiological caveat is that BCAAs are not selective for serotonin: they simultaneously compete with tyrosine and phenylalanine for blood-brain barrier transport and therefore also lower central catecholamine (dopamine/norepinephrine) synthesis—an effect actually leveraged clinically in a randomized trial of a 60 g/day BCAA drink to reduce manic symptoms ([Scarna et al., 2003, Br J Psychiatry](https://pubmed.ncbi.nlm.nih.gov/12611783/); [Choi et al., 2013, Amino Acids](https://pubmed.ncbi.nlm.nih.gov/23904096/)).",
+      "mechanism_rationale": "Peat's proposed mechanism—competitive inhibition between large neutral amino acids (LNAAs, including BCAAs) and tryptophan for cellular transport, thereby limiting substrate availability for serotonin synthesis—is confirmed textbook neurochemistry (mechanism_status='confirmed'). Tryptophan hydroxylase is unsaturated at physiological brain tryptophan concentrations, so brain 5-HT synthesis rate is governed directly by tryptophan influx across the shared blood-brain barrier LNAA transporter (LAT1/SLC7A5), which depends on the plasma ratio of tryptophan to the sum of competing LNAAs ([Fernstrom & Wurtman, 1972, Science](https://pubmed.ncbi.nlm.nih.gov/5077329/); [Fernstrom, 2013, Amino Acids](https://pubmed.ncbi.nlm.nih.gov/22677921/)). Similar BCAA–tryptophan uptake competition also occurs in peripheral tissues such as pancreatic beta cells ([Hernandez et al., 2024, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/38066593/)).",
+      "field_first_primary_year": 1972,
+      "field_consensus_year": 1979,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Competitive inhibition of brain tryptophan uptake and serotonin synthesis by plasma LNAAs/BCAAs was discovered in 1972 ([Fernstrom & Wurtman, 1972, Science](https://pubmed.ncbi.nlm.nih.gov/5077329/)) and extended to human dietary physiology by 1979 ([Fernstrom et al., 1979, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/573061/))—two to three decades prior to Peat's 2000–2012 essay.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Fernstrom & Wurtman, 1972, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/5077329/",
+          "doi": "10.1126/science.178.4059.414",
+          "pmid": "5077329",
+          "pub_year": 1972,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Landmark discovery demonstrating brain tryptophan and serotonin concentrations are governed by the plasma ratio of tryptophan to competing neutral amino acids (including leucine, isoleucine, and valine).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Fernstrom et al., 1979, Am J Clin Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/573061/",
+          "doi": "10.1093/ajcn/32.9.1912",
+          "pmid": "573061",
+          "pub_year": 1979,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Human dietary feeding study confirming plasma Trp/LNAA ratio shifts with protein intake predictably modulate brain monoamine precursor availability.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Herneth et al., 1998, J Neural Transm",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9869330/",
+          "doi": "10.1007/s007020050106",
+          "pmid": "9869330",
+          "pub_year": 1998,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat's inferred bibliography reference (SRC-0005): IV BCAA infusions lowered brain tryptophan and normalized elevated brain 5-HT and 5-HIAA in acute-liver-failure rats.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Fernstrom, 2013, Amino Acids",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22677921/",
+          "doi": "10.1007/s00726-012-1330-y",
+          "pmid": "22677921",
+          "pub_year": 2013,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_mechanism",
+          "notes": "Authoritative review confirming dietary BCAAs competitively reduce BBB tryptophan uptake and brain serotonin synthesis while concurrently lowering tyrosine and catecholamine synthesis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Choi et al., 2013, Amino Acids",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23904096/",
+          "doi": "10.1007/s00726-013-1566-1",
+          "pmid": "23904096",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Demonstrated oral BCAA supplements lower rat brain tryptophan and serotonin synthesis during exercise, but simultaneously lower brain tyrosine and catecholamine synthesis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Scarna et al., 2003, Br J Psychiatry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12611783/",
+          "doi": "10.1192/bjp.182.3.210",
+          "pmid": "12611783",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Human RCT (n=25): 60 g/day BCAA drink acutely lowered mania ratings via competitive LNAA reduction of brain tyrosine/catecholamines alongside tryptophan.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hernandez et al., 2024, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38066593/",
+          "doi": "10.1210/clinem/dgad708",
+          "pmid": "38066593",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Notes peripheral BCAA–tryptophan uptake competition into cells such as pancreatic beta cells.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Fernstrom JD[au] AND Wurtman RJ[au] AND 1972[dp] AND Science[ta]) OR (Scarna A[au] AND \"branched-chain\" AND mania) OR (Fernstrom JD[au] AND \"branched-chain\" AND tryptophan AND serotonin AND 2013[dp])",
+          "result_count": 5,
+          "summary": "Retrieved Fernstrom & Wurtman 1972 Science (PMID 5077329), Scarna 2003 Br J Psychiatry RCT (PMID 12611783), Fernstrom 2013 Amino Acids (PMID 22677921), and Choi 2013 Amino Acids (PMID 23904096)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"branched-chain amino acids\" AND tryptophan AND serotonin AND (human OR exercise OR mood OR mania)",
+          "result_count": 5,
+          "summary": "Retrieved Fernstrom et al. 1979 human protein/LNAA studies (PMIDs 573061, 573062) and Hernandez et al. 2024 (PMID 38066593)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0188",
+      "proposed_mechanism": "Visual deprivation or blurring elevates ocular serotonin, promoting axial eyeball growth that is blocked by serotonin antagonists.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "animal_in_vivo",
+      "confidence": "high",
+      "phenomenon_rationale": "In avian (chick) animal models of experimental myopia, serotonergic receptor antagonism genuinely inhibits axial elongation and myopic progression—an intriguing experimental finding first reported by Peat's cited source and recently strengthened by independent chick pharmacology—yet Peat's broader claim is overstated and factually inaccurate regarding darkness. Supporting the experimental chick phenomenon: [George et al., 2005, Exp Eye Res](https://pubmed.ncbi.nlm.nih.gov/15949800/) found daily intravitreal serotonin antagonist combinations inhibited -15 D lens-induced myopia (LIM) in chicks by ~50% (p<0.01), though they did NOT affect form-deprivation myopia (FDM) and high-dose exogenous serotonin paradoxically also inhibited LIM. More recently, [Thomson et al., 2023, Biomed Pharmacother](https://pubmed.ncbi.nlm.nih.gov/37742601/) and [Thomson et al., 2026, Biomed Pharmacother](https://pubmed.ncbi.nlm.nih.gov/41496334/) confirmed in chicks that direct intravitreal 5-HT receptor antagonists (mianserin, methiothepin) dose-dependently inhibit both FDM and LIM, while exogenous serotonin blunted atropine's and pirenzepine's anti-myopic actions by ~70%. However, two critical caveats prevent full confirmation: (1) **constant darkness does not simply produce nearsightedness (myopia)**—classic chick dark-rearing studies proved that while brief darkness accelerates daily axial growth rate and thins the choroid ([Nickla et al., 2001, Invest Ophthalmol Vis Sci](https://pubmed.ncbi.nlm.nih.gov/11222514/)), chicks reared in constant darkness actually become **hyperopic** due to severe corneal flattening despite globe enlargement ([Gottlieb et al., 1987, Invest Ophthalmol Vis Sci](https://pubmed.ncbi.nlm.nih.gov/3610540/)), whereas constant light without at least 4 h/day of darkness also induces severe hyperopia ([Li et al., 2000, Vision Res](https://pubmed.ncbi.nlm.nih.gov/10915880/)); and (2) anti-serotonin protection against myopia remains strictly **preclinical (intravitreal chick injections)** with zero clinical trial validation in humans.",
+      "mechanism_rationale": "Peat's proposed mechanism is partially right regarding serotonergic receptor participation in chick ocular growth, but incomplete and inaccurate regarding net serotonin elevation and the primary mammalian pathway (mechanism_status='partially_right'). While chick studies show elevated retinal 5-HT receptor binding in FDM/LIM and suggest muscarinic antagonists like atropine may act partly via serotonergic receptor blockade ([Thomson et al., 2026, Biomed Pharmacother](https://pubmed.ncbi.nlm.nih.gov/41496334/)), direct mass-spectrometry measurements in [Thomson et al., 2023, Biomed Pharmacother](https://pubmed.ncbi.nlm.nih.gov/37742601/) revealed that **experimental myopia did NOT significantly increase retinal serotonin synthesis, levels, release, or catabolism**—contradicting Peat's assumption of simple ocular serotonin excess. Furthermore, across avian, rodent, and primate/human vision research, **reduced retinal dopamine release** (stimulated by bright outdoor light and depressed by dim indoor light or form deprivation) remains the primary consensus retinal stop-signal regulating axial eye growth ([Feldkaemper & Schaeffel, 2013, Exp Eye Res](https://pubmed.ncbi.nlm.nih.gov/23434455/)).",
+      "field_first_primary_year": 2005,
+      "field_consensus_year": null,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Peat cited [George et al., 2005, Exp Eye Res](https://pubmed.ncbi.nlm.nih.gov/15949800/) six to ten years after publication in his 2011–2015 essay; although newer chick experiments have revived interest in retinal serotonergic signaling ([Thomson et al., 2023, Biomed Pharmacother](https://pubmed.ncbi.nlm.nih.gov/37742601/); [Thomson et al., 2026, Biomed Pharmacother](https://pubmed.ncbi.nlm.nih.gov/41496334/)), mainstream ophthalmology still centers on retinal dopamine ([Feldkaemper & Schaeffel, 2013, Exp Eye Res](https://pubmed.ncbi.nlm.nih.gov/23434455/)) and has never adopted Peat's generalized darkness-induced serotonin hypothesis of human myopia.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "George et al., 2005, Exp Eye Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15949800/",
+          "doi": "10.1016/j.exer.2005.03.021",
+          "pmid": "15949800",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's cited source (SRC-0178): intravitreal 5-HT antagonists inhibited chick LIM by ~50% but failed in FDM, high-dose 5-HT also inhibited LIM, darkness was untested, and authors concluded 5-HT's role remains unclear.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Thomson et al., 2023, Biomed Pharmacother",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37742601/",
+          "doi": "10.1016/j.biopha.2023.115542",
+          "pmid": "37742601",
+          "pub_year": 2023,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Chick myopia study showing 5-HT receptor antagonists inhibit experimental myopia and serotonin blunts atropine's effect, while showing experimental myopia does NOT raise retinal 5-HT synthesis/release.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Thomson et al., 2026, Biomed Pharmacother",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41496334/",
+          "doi": "10.1016/j.biopha.2025.118922",
+          "pmid": "41496334",
+          "pub_year": 2026,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "2026 chick study confirming mianserin/methiothepin inhibit both FDM and LIM and both models exhibit increased retinal 5-HT receptor binding blocked by atropine/pirenzepine.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gottlieb et al., 1987, Invest Ophthalmol Vis Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3610540/",
+          "doi": null,
+          "pmid": "3610540",
+          "pub_year": 1987,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Landmark chick study showing dark-reared eyes become refractively HYPEROPIC (due to severe corneal flattening) despite globe enlargement, unlike diurnally form-deprived myopic eyes.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Nickla et al., 2001, Invest Ophthalmol Vis Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11222514/",
+          "doi": null,
+          "pmid": "11222514",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Shows 3–4 days of constant darkness accelerates daily axial growth rate and thins the choroid in chicks via endogenous circadian rhythms.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Li et al., 2000, Vision Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10915880/",
+          "doi": "10.1016/s0042-6989(00)00098-5",
+          "pmid": "10915880",
+          "pub_year": 2000,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Demonstrated normal chick emmetropization requires at least 4 continuous hours of darkness per day to prevent constant-light corneal flattening and hyperopia.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Feldkaemper & Schaeffel, 2013, Exp Eye Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23434455/",
+          "doi": "10.1016/j.exer.2013.02.007",
+          "pmid": "23434455",
+          "pub_year": 2013,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_mechanism",
+          "notes": "Authoritative review establishing light-stimulated retinal dopamine release as the primary conserved ocular growth stop-signal across chicks, mammals, and human outdoor-light myopia protection.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "serotonin AND myopia AND (antagonist OR dark OR darkness OR chick OR retina OR dopamine)",
+          "result_count": 6,
+          "summary": "Retrieved George 2005 (PMID 15949800) and recent chick serotonergic myopia studies Thomson 2023 (PMID 37742601) and Thomson 2026 (PMID 41496334)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Feldkaemper M[au] AND Schaeffel F[au] AND dopamine AND myopia) OR (Gottlieb MD[au] AND 1987[dp] AND dark AND chick)",
+          "result_count": 8,
+          "summary": "Retrieved Feldkaemper & Schaeffel 2013 dopamine review (PMID 23434455), Gottlieb 1987 dark-rearing hyperopia study (PMID 3610540), Nickla 2001 (PMID 11222514), and Li 2000 (PMID 10915880)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0254",
+      "proposed_mechanism": "Excess tryptophan and its metabolites directly trigger inflammatory and connective-tissue injury resembling EMS.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat's thesis is partially confirmed on two narrow factual points—rare non-Showa Denko / post-epidemic EMS cases have been documented, and extreme high-dose L-tryptophan diets in rats can induce partial inflammatory and connective-tissue pathology—but substantially understates the overwhelming epidemiological proof that the 1989 EMS epidemic was caused by contaminated lots from a single manufacturer (Showa Denko K.K.). Epidemiological case-control investigations traced **97% (29/30)** of Minnesota cases (OR 19.3, p<0.001; [Belongia et al., 1990, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/2370887/)) and **98% (45/46)** of Oregon cases ([Slutsker et al., 1990, JAMA](https://pubmed.ncbi.nlm.nih.gov/2355442/)) to Showa Denko L-tryptophan manufactured using a modified *Bacillus amyloliquefaciens* strain (Strain V) and reduced powdered-carbon purification, correlating specifically with the trace impurity 'peak E'—1,1'-ethylidenebis[tryptophan] (EBT; OR 8.0; [Mayeno et al., 1990, Science](https://pubmed.ncbi.nlm.nih.gov/2270484/)). A South Carolina cohort likewise found 45 of 47 definite EMS cases occurred in users of a single contaminated brand with a strong dose-response ([Kamb et al., 1992, JAMA](https://pubmed.ncbi.nlm.nih.gov/1727200/)). Crucially, after the FDA recalled L-tryptophan supplements in 1989–1990 the epidemic abruptly ceased, and **following the lifting of FDA restrictions in 2005, no second epidemic emerged** ([Allen et al., 2011, Arthritis Rheum](https://pubmed.ncbi.nlm.nih.gov/21702023/); [Das et al., 2004, Toxicol Lett](https://pubmed.ncbi.nlm.nih.gov/15068828/)). Nevertheless, rare sporadic cases outside the 1989 Showa Denko lots *have* occurred—including a rigorously documented post-epidemic L-tryptophan-associated EMS case ([Allen et al., 2011, Arthritis Rheum](https://pubmed.ncbi.nlm.nih.gov/21702023/))—and Peat's cited rat study confirmed that extreme dietary L-tryptophan (1–5% of diet) induced connective-tissue expansion and inflammatory cell proliferation in rat lung, spleen, and muscle without reproducing full clinical EMS ([Gross et al., 1999, Adv Exp Med Biol](https://pubmed.ncbi.nlm.nih.gov/10721094/)).",
+      "mechanism_rationale": "Peat's mechanistic premise—that excess tryptophan and its metabolites can contribute to inflammatory and fibrotic connective-tissue injury—is partially right as a cofactor/amplifying pathway, while incomplete as a standalone cause of human EMS (mechanism_status='partially_right'). In [Gross et al., 1999, Adv Exp Med Biol](https://pubmed.ncbi.nlm.nih.gov/10721094/), high-dose tryptophan produced rat connective-tissue inflammation that was dramatically *worsened*—with mortality and skin changes—when serotonin synthesis was blocked by p-CPA to shunt tryptophan into the **kynurenine pathway**, implicating kynurenine metabolites rather than serotonin in amplifying tissue injury. In humans, immunogenetic susceptibility combined with immune-mediated activation of TGF-β, IL-4, and eosinophil degranulation—triggered overwhelmingly by trace manufacturing contaminants such as EBT in 1989 and only exceedingly rarely by uncontaminated L-tryptophan—accounts for clinical EMS ([Mayeno et al., 1990, Science](https://pubmed.ncbi.nlm.nih.gov/2270484/); [Allen et al., 2011, Arthritis Rheum](https://pubmed.ncbi.nlm.nih.gov/21702023/)).",
+      "field_first_primary_year": 1990,
+      "field_consensus_year": 1992,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "The single-manufacturer Showa Denko contaminant consensus was firmly established by CDC/FDA epidemiological studies in 1990–1992 ([Belongia et al., 1990, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/2370887/); [Slutsker et al., 1990, JAMA](https://pubmed.ncbi.nlm.nih.gov/2355442/); [Kamb et al., 1992, JAMA](https://pubmed.ncbi.nlm.nih.gov/1727200/)), a decade before Peat's 2001–2006 essay; although rare post-epidemic cases later revived interest in tryptophan-metabolism cofactors ([Allen et al., 2011, Arthritis Rheum](https://pubmed.ncbi.nlm.nih.gov/21702023/)), mainstream toxicology has never adopted Peat's view that dietary tryptophan alone replaces contaminant causality.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Belongia et al., 1990, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2370887/",
+          "doi": "10.1056/NEJM199008093230601",
+          "pmid": "2370887",
+          "pub_year": 1990,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Minnesota case-control study linking 97% (29/30) of EMS cases to Showa Denko L-tryptophan (OR 19.3), reduced carbon filtration (OR 9.0), Strain V bacteria, and HPLC peak E (OR 8.0).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Slutsker et al., 1990, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2355442/",
+          "doi": null,
+          "pmid": "2355442",
+          "pub_year": 1990,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Oregon case-control study showing 98% (45/46) of EMS cases used L-tryptophan from a single Japanese manufacturer (Jan–Jun 1989 lots).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Mayeno et al., 1990, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2270484/",
+          "doi": "10.1126/science.2270484",
+          "pmid": "2270484",
+          "pub_year": 1990,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Chemically characterized 'peak E' contaminant as 1,1'-ethylidenebis[tryptophan] (EBT).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kamb et al., 1992, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1727200/",
+          "doi": "10.1001/jama.267.1.77",
+          "pmid": "1727200",
+          "pub_year": 1992,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Cohort of 418 L-tryptophan users: 45 of 47 definite EMS cases occurred in users of one contaminated brand with steep dose-response (50% definite EMS at >4,000 mg/day).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Allen et al., 2011, Arthritis Rheum",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21702023/",
+          "doi": "10.1002/art.30514",
+          "pmid": "21702023",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Documented a rare post-epidemic case of L-tryptophan-associated EMS with activated TGF-beta/IL-4 skin signaling, while confirming no new epidemic occurred after the 2005 FDA ban lift.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gross et al., 1999, Adv Exp Med Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10721094/",
+          "doi": null,
+          "pmid": "10721094",
+          "pub_year": 1999,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Peat's cited source (SRC-0117): 1–5% dietary L-tryptophan induced rat connective-tissue/inflammatory changes amplified by p-CPA-induced kynurenine shunting.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Das et al., 2004, Toxicol Lett",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15068828/",
+          "doi": "10.1016/j.toxlet.2003.12.070",
+          "pmid": "15068828",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Toxicology safety review of L-tryptophan and 5-HTP distinguishing 1989 Showa Denko contaminant EMS from pure precursor safety.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Belongia EA[au] AND 1990[dp] AND eosinophilia-myalgia) OR (Allen JA[au] AND eosinophilia-myalgia AND 2011[dp]) OR (Slutsker L[au] AND 1990[dp] AND eosinophilia-myalgia)",
+          "result_count": 3,
+          "summary": "Retrieved Belongia 1990 NEJM (PMID 2370887), Slutsker 1990 JAMA (PMID 2355442), and Allen 2011 Arthritis Rheum (PMID 21702023)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Mayeno AN[au] AND 1990[dp] AND Science[ta]) OR (Kamb ML[au] AND 1992[dp] AND JAMA[ta])",
+          "result_count": 2,
+          "summary": "Retrieved Mayeno 1990 Science (PMID 2270484) and Kamb 1992 JAMA (PMID 1727200)."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"FDA\" \"L-tryptophan\" \"eosinophilia-myalgia syndrome\" 1989 1990 2001 Showa Denko site:fda.gov OR cdc.gov",
+          "result_count": 9,
+          "summary": "Verified 1989–1990 FDA L-tryptophan recall timeline and CDC epidemiological findings (>1,500 cases linked to Showa Denko)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0443",
+      "proposed_mechanism": "Endotoxin and dietary tryptophan/methionine drive polyamine synthesis, whereas avoiding gut irritants and eating tryptophan/methionine-deficient gelatin reduces precursor load and soothes the intestinal lining.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "animal_in_vivo",
+      "confidence": "high",
+      "phenomenon_rationale": "Two specific biochemical components of Peat's claim are well confirmed in animal and cellular physiology, whereas his tryptophan assertion and his overarching dietary gelatin prescription are unsupported. Confirmed components: (1) bacterial endotoxin (lipopolysaccharide, LPS) potently induces **ornithine decarboxylase (ODC)** and raises **putrescine** in mouse liver, lung, spleen, and kidney via IL-1/TNF signaling ([Endo, 1982, Biochem Pharmacol](https://pubmed.ncbi.nlm.nih.gov/7046756/); [Endo, 1989, Biochem Pharmacol](https://pubmed.ncbi.nlm.nih.gov/2784963/)—though notably in Endo 1982, LPS elevated putrescine without increasing spermidine or spermine); and (2) **dietary methionine** directly fuels synthesis of the higher polyamines **spermidine and spermine**, and 1% L-methionine supplementation increased intestinal S-adenosylmethionine decarboxylase activity, spermidine/spermine levels, crypt proliferation, and azoxymethane-induced colon tumors in rats ([Duranton et al., 1999, Carcinogenesis](https://pubmed.ncbi.nlm.nih.gov/10190567/); [Sanderson et al., 2019, Nat Rev Cancer](https://pubmed.ncbi.nlm.nih.gov/31515518/); [Wu et al., 2025, Nat Commun](https://pubmed.ncbi.nlm.nih.gov/40038267/)). Unsupported/erroneous components: (3) **tryptophan is NOT a biosynthetic precursor of mammalian polyamines**, which derive from ornithine (via arginine/proline) and methionine (via decarboxylated S-adenosylmethionine; [Pegg & McCann, 1982, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/6814260/); [Casero et al., 2018, Nat Rev Cancer](https://pubmed.ncbi.nlm.nih.gov/30181570/)); and (4) no human clinical trials demonstrate that consuming gelatin reduces intestinal or systemic polyamine levels or protects against polyamine excess (moreover, physiological polyamines are essential for normal epithelial homeostasis and cellular viability, not purely toxic; [Pegg, 2016, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/27268251/)).",
+      "mechanism_rationale": "Peat's mechanistic chain is partially right on methionine and endotoxin but biochemically flawed on tryptophan and gelatin (mechanism_status='partially_right'). Methionine genuinely supplies the aminopropyl moieties (via S-adenosylmethionine and AMD1/SAMDC) required to convert putrescine into spermidine and spermine ([Pegg & McCann, 1982, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/6814260/); [Zabala-Letona et al., 2017, Nature](https://pubmed.ncbi.nlm.nih.gov/28658205/)), and LPS induces ODC via proinflammatory cytokines ([Endo, 1989, Biochem Pharmacol](https://pubmed.ncbi.nlm.nih.gov/2784963/)). However, tryptophan does not enter the polyamine biosynthetic pathway, and Peat's rationale for gelatin overlooks a major biochemical irony: although gelatin lacks tryptophan and is low in methionine (and rich in glycine, which buffers excess methionine in rodent aging models; [Johnson & Cuellar, 2023, Ageing Res Rev](https://pubmed.ncbi.nlm.nih.gov/37004845/)), gelatin/collagen is naturally enriched in **arginine and proline**, which are direct metabolic precursors of **ornithine**, the carbon-nitrogen backbone of putrescine itself ([Pegg, 2016, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/27268251/)).",
+      "field_first_primary_year": 1982,
+      "field_consensus_year": null,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Both LPS induction of ODC ([Endo, 1982, Biochem Pharmacol](https://pubmed.ncbi.nlm.nih.gov/7046756/)) and the methionine/SAMDC contribution to intestinal polyamines ([Pegg & McCann, 1982, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/6814260/); [Duranton et al., 1999, Carcinogenesis](https://pubmed.ncbi.nlm.nih.gov/10190567/)) were established well before Peat's 2005–2014 essay, while his composite dietary prescription—regular gelatin to prevent endotoxin/tryptophan/methionine-driven polyamine excess—remains an idiosyncratic dietary hypothesis never adopted or tested in clinical gastroenterology.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Endo, 1982, Biochem Pharmacol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7046756/",
+          "doi": "10.1016/0006-2952(82)90394-x",
+          "pmid": "7046756",
+          "pub_year": 1982,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Demonstrated E. coli LPS (down to 1 ug/kg) rapidly induces ODC and increases putrescine (though not spermidine or spermine) in mouse tissues.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Endo, 1989, Biochem Pharmacol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2784963/",
+          "doi": "10.1016/0006-2952(89)90335-3",
+          "pmid": "2784963",
+          "pub_year": 1989,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Showed recombinant IL-1 and TNF-alpha mediate ODC induction and putrescine synthesis during inflammatory/endotoxin responses.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Duranton et al., 1999, Carcinogenesis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10190567/",
+          "doi": "10.1093/carcin/20.3.493",
+          "pmid": "10190567",
+          "pub_year": 1999,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat's inferred bibliography source (SRC-0445): 1% dietary L-methionine raised SAMDC activity, spermidine/spermine, crypt proliferation, and colon tumors in AOM-treated rats.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Pegg & McCann, 1982, Am J Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6814260/",
+          "doi": "10.1152/ajpcell.1982.243.5.C212",
+          "pmid": "6814260",
+          "pub_year": 1982,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Foundational review defining mammalian polyamine biosynthesis from ornithine and methionine/dcSAM (not tryptophan).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Pegg, 2016, J Biol Chem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27268251/",
+          "doi": "10.1074/jbc.R116.731661",
+          "pmid": "27268251",
+          "pub_year": 2016,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Comprehensive review of mammalian polyamine physiology establishing essential roles in cell viability, protein/nucleic acid synthesis, and normal tissue growth.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Casero et al., 2018, Nat Rev Cancer",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30181570/",
+          "doi": "10.1038/s41568-018-0050-3",
+          "pmid": "30181570",
+          "pub_year": 2018,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_mechanism",
+          "notes": "Review of polyamine metabolism and cancer showing biosynthesis proceeds via ornithine/ODC and methionine/AMD1 under mTORC1/MYC control, without a tryptophan biosynthetic pathway.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Sanderson et al., 2019, Nat Rev Cancer",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31515518/",
+          "doi": "10.1038/s41568-019-0187-8",
+          "pmid": "31515518",
+          "pub_year": 2019,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_mechanism",
+          "notes": "Reviews how dietary methionine modulates cellular methylation, redox balance, and polyamine synthesis in health and cancer.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Zabala-Letona et al., 2017, Nature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28658205/",
+          "doi": "10.1038/nature22964",
+          "pmid": "28658205",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Demonstrated mTORC1-dependent stabilization of AMD1 controls dcSAM generation from methionine to sustain oncogenic polyamine synthesis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Wu et al., 2025, Nat Commun",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40038267/",
+          "doi": "10.1038/s41467-025-57511-4",
+          "pmid": "40038267",
+          "pub_year": 2025,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Recent demonstration that the methionine-to-spermidine metabolic axis inhibits tumor pyroptosis in vivo.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Johnson & Cuellar, 2023, Ageing Res Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37004845/",
+          "doi": "10.1016/j.arr.2023.101922",
+          "pmid": "37004845",
+          "pub_year": 2023,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "context",
+          "notes": "Reviews glycine (abundant in gelatin) as a potential methionine-restriction mimetic in rodents without demonstrating human intestinal polyamine reduction.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Endo Y[au] AND lipopolysaccharide AND \"ornithine decarboxylase\") OR (Pegg AE[au] AND polyamines AND 2016[dp]) OR (Casero RA[au] AND polyamine AND cancer AND Nat Rev Cancer[ta])",
+          "result_count": 5,
+          "summary": "Retrieved Endo 1982 (PMID 7046756), Endo 1989 (PMID 2784963), Pegg 2016 (PMID 27268251), and Casero 2018 Nat Rev Cancer (PMID 30181570)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(tryptophan OR methionine OR gelatin OR collagen) AND (polyamine OR spermidine OR spermine) AND (biosynthesis OR synthesis OR intestine OR colon)",
+          "result_count": 6,
+          "summary": "Retrieved Sanderson 2019 Nat Rev Cancer (PMID 31515518), Pegg & McCann 1982 (PMID 6814260), Zabala-Letona 2017 Nature (PMID 28658205), Wu 2025 Nat Commun (PMID 40038267), and Johnson 2023 (PMID 37004845); confirmed zero clinical trials of gelatin lowering polyamines."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0619",
+      "proposed_mechanism": "Low-density lipoprotein receptor-related protein (LRP) suppresses intestinal serotonin production, linking higher LDL and lower HDL to protection against bone loss and vertebral fractures.",
+      "phenomenon_status": "mixed_or_contested",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "The epidemiological relationship between serum lipoproteins and bone strength splits sharply across HDL versus LDL—confirming Peat's remark on HDL observationally while refuting his claim that higher serum LDL protects bone strength. On HDL, meta-analyses of observational studies indeed find a modest inverse relationship between HDL-C and bone status (i.e., higher HDL-C in osteoporosis patients vs normal BMD): [Chen et al., 2018, Eur Rev Med Pharmacol Sci](https://pubmed.ncbi.nlm.nih.gov/29364465/) (10 studies in postmenopausal women: HDL-C MD +2.63 mg/dL in osteoporosis, p=0.02) and [Zhao et al., 2021, J Bone Miner Metab](https://pubmed.ncbi.nlm.nih.gov/33415412/) (12 studies, n=12,395 unmedicated adults: HDL-C elevated by +0.05 mmol/L in osteoporosis, 95% CI 0.03–0.07). On LDL, however, Peat's assertion that higher serum LDL means stronger bones is contradicted by general-population meta-analyses and causal human genetics. Even Peat's sole cited study—which found lower LDL-C independently associated with vertebral fractures specifically in 116 women with primary hyperparathyroidism (pHPT)—simultaneously reported that serum LDL-C was **negatively** correlated with femoral-neck BMD Z-score ([Kaji et al., 2010, Exp Clin Endocrinol Diabetes](https://pubmed.ncbi.nlm.nih.gov/19609845/)). General-population meta-analyses show no bone-protective benefit of higher LDL-C ([Chen et al., 2018, Eur Rev Med Pharmacol Sci](https://pubmed.ncbi.nlm.nih.gov/29364465/) found higher total cholesterol and a positive trend for LDL-C in osteoporosis; [Zhao et al., 2021, J Bone Miner Metab](https://pubmed.ncbi.nlm.nih.gov/33415412/) found null LDL-C differences). Most decisively, large-scale two-sample Mendelian randomization across UK Biobank and GEFOS (400 lipid SNPs) demonstrated that genetically **higher LDL-C causally DECREASES bone mineral density** (heel eBMD beta = -0.06 SD per SD LDL-C, p = 4e-6; total-body BMD beta = -0.05, p = 0.006), independent of HDL-C and triglycerides, indicating LDL lowering increases rather than decreases BMD ([Zheng et al., 2020, J Bone Miner Res](https://pubmed.ncbi.nlm.nih.gov/32163637/)).",
+      "mechanism_rationale": "Peat's proposed mechanism contains two fundamental errors (mechanism_status='wrong_mechanism'). First, Peat conflates the historical name of **low-density lipoprotein receptor-related protein 5 (LRP5)** with circulating serum LDL/HDL lipoprotein metabolism: despite its structural homology to the LDL receptor family, LRP5 functions biologically in bone as a canonical **Wnt/beta-catenin signaling coreceptor**, NOT as a physiological mediator linking elevated serum LDL or low HDL to skeletal protection. Second, Peat relies on the 2008 hypothesis by [Yadav et al., 2008, Cell](https://pubmed.ncbi.nlm.nih.gov/19041748/) (reviewed in [Karsenty & Yadav, 2011, Annu Rev Med](https://pubmed.ncbi.nlm.nih.gov/21073335/)) that LRP5 regulates bone mass by inhibiting duodenal *Tph1* and gut serotonin synthesis—a mechanism that **failed independent multi-laboratory genetic replication** in [Cui et al., 2011, Nat Med](https://pubmed.ncbi.nlm.nih.gov/21602802/), which used osteocyte-specific and limb-specific inducible *Lrp5* knock-in/knock-out mice to prove that LRP5 regulates bone mass **locally within mature bone cells (osteocytes)** rather than via gut-derived serotonin.",
+      "field_first_primary_year": 2008,
+      "field_consensus_year": 2020,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Peat's 2011–2012 essay merged [Yadav et al., 2008, Cell](https://pubmed.ncbi.nlm.nih.gov/19041748/) (LRP5/gut serotonin) with [Kaji et al., 2010, Exp Clin Endocrinol Diabetes](https://pubmed.ncbi.nlm.nih.gov/19609845/) (pHPT LDL fractures) at the exact moment [Cui et al., 2011, Nat Med](https://pubmed.ncbi.nlm.nih.gov/21602802/) overturned the gut-serotonin LRP5 mechanism; mainstream bone biology never adopted Peat's lipoprotein-LRP5-serotonin synthesis, and causal Mendelian randomization subsequently proved higher LDL-C reduces rather than strengthens BMD ([Zheng et al., 2020, J Bone Miner Res](https://pubmed.ncbi.nlm.nih.gov/32163637/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Zheng et al., 2020, J Bone Miner Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32163637/",
+          "doi": "10.1002/jbmr.3989",
+          "pmid": "32163637",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Two-sample Mendelian randomization (400 lipid SNPs, UK Biobank & GEFOS) proving genetically higher LDL-C causally lowers heel eBMD (beta=-0.06, p=4e-6) and total-body BMD (beta=-0.05, p=0.006).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Chen et al., 2018, Eur Rev Med Pharmacol Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29364465/",
+          "doi": "10.26355/eurrev_201801_14093",
+          "pmid": "29364465",
+          "pub_year": 2018,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Meta-analysis of 10 studies in postmenopausal women: HDL-C (+2.63 mg/dL, p=0.02) and total cholesterol (+14.82 mg/dL, p=0.02) were higher in osteoporosis, with no protective effect of higher LDL-C (p=0.0532 trending higher in osteoporosis).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Zhao et al., 2021, J Bone Miner Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33415412/",
+          "doi": "10.1007/s00774-020-01189-9",
+          "pmid": "33415412",
+          "pub_year": 2021,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Meta-analysis (12 studies, n=12,395 unmedicated subjects): HDL-C was modestly elevated in osteoporosis (+0.05 mmol/L), while LDL-C showed no significant difference.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kaji et al., 2010, Exp Clin Endocrinol Diabetes",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19609845/",
+          "doi": "10.1055/s-0029-1224152",
+          "pmid": "19609845",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's cited source (SRC-1106): lower LDL-C predicted vertebral fracture in 116 women with primary hyperparathyroidism, yet LDL-C correlated NEGATIVELY with femoral-neck BMD Z-score.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Yadav et al., 2008, Cell",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19041748/",
+          "doi": "10.1016/j.cell.2008.09.059",
+          "pmid": "19041748",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Originating paper proposing Lrp5 inhibits duodenal Tph1/gut serotonin synthesis to control bone mass.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Karsenty & Yadav, 2011, Annu Rev Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21073335/",
+          "doi": "10.1146/annurev-med-090710-133426",
+          "pmid": "21073335",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Review summarizing the Karsenty group's gut-serotonin Lrp5 hypothesis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Cui et al., 2011, Nat Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21602802/",
+          "doi": "10.1038/nm.2388",
+          "pmid": "21602802",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Independent multi-lab genetic study refuting the gut-serotonin hypothesis and proving Lrp5 acts locally in bone osteocytes (Wnt signaling) to regulate bone mass.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Yadav[au] AND Karsenty[au] AND Lrp5 AND serotonin AND bone) OR (Cui Y[au] AND Lrp5 AND serotonin AND bone)",
+          "result_count": 5,
+          "summary": "Retrieved Yadav 2008 Cell (PMID 19041748), Karsenty & Yadav 2011 (PMID 21073335), and Cui 2011 Nat Med replication/refutation (PMID 21602802)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Zheng J[au] AND LDL AND \"bone mineral density\" AND Mendelian) OR (Chen YY[au] AND osteoporosis AND (HDL OR LDL) AND meta-analysis) OR (HDL AND LDL AND osteoporosis AND \"meta-analysis\"[pt])",
+          "result_count": 7,
+          "summary": "Retrieved Zheng 2020 JBMR Mendelian randomization (PMID 32163637), Chen 2018 meta-analysis (PMID 29364465), and Zhao 2021 meta-analysis (PMID 33415412)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-1010",
+      "proposed_mechanism": "Excess extracellular serotonin lowers metabolic rate and induces depression/learned helplessness (aggravated by SSRIs), whereas coffee/caffeine increases cellular metabolic energy and stimulates neuronal serotonin uptake and inactivation.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "This multi-part claim combines one well-replicated epidemiological finding with one strongly age-restricted clinical risk and one outright misreading of animal pharmacology. First, Peat's assertion that coffee drinkers have a markedly lower incidence of suicide is **confirmed in large prospective U.S. cohorts**: a 10-year follow-up of 86,626 female nurses reported a 58–66% lower suicide risk with 2–3 cups/day (RR 0.34, 95% CI 0.17–0.68) and >=4 cups/day (RR 0.42, p_trend=0.002; [Kawachi et al., 1996, Arch Intern Med](https://pubmed.ncbi.nlm.nih.gov/8604958/)), replicated across 208,424 U.S. men and women (277 suicides) with pooled multivariate RR 0.55 for 2–3 cups/day and 0.47 for >=4 cups/day of caffeinated coffee (p_trend<0.001; [Lucas et al., 2014, World J Biol Psychiatry](https://pubmed.ncbi.nlm.nih.gov/23819683/)). Second, Peat's claim of a 'large increase in suicide rate among people who use' SSRIs is **only partially true for suicidal ideation/behavior in youth and young adults (<25 years), and refuted for adults >=25**: FDA meta-analyses of 24 pediatric RCTs (n=4,582) found modestly increased suicidal ideation/behavior (RR 1.95 overall, 1.66 for SSRIs in MDD; 4% vs 2%, with zero completed suicides; [Hammad et al., 2006, Arch Gen Psychiatry](https://pubmed.ncbi.nlm.nih.gov/16520440/)), and FDA analysis of 372 adult RCTs (n=99,231) proved strict age stratification—elevated suicidal behavior under age 25 (OR 2.30, 95% CI 1.04–5.09), neutral-to-protective in ages 25–64 (OR 0.79 for ideation/behavior, 0.87 for behavior), and strongly protective in ages >=65 (OR 0.37 for ideation/behavior, 0.06 for behavior; [Stone et al., 2009, BMJ](https://pubmed.ncbi.nlm.nih.gov/19671933/)). Third, Peat's claim that caffeine reverses behavioral despair in animal swimming tests 'more effectively than so-called antidepressants' is **refuted by psychopharmacology and contradicted by his own cited source**: psychostimulants (caffeine, amphetamine) produce classic **false positives** in the forced swim test via nonspecific locomotor hyperactivity—explicitly distinguished from true antidepressant activity by both [Rusakov & Val'dman, 1983, Farmakol Toksikol](https://pubmed.ncbi.nlm.nih.gov/6226535/) and modern behavioral despair methodology ([Castagné et al., 2009, Eur J Pharmacol](https://pubmed.ncbi.nlm.nih.gov/19549518/)).",
+      "mechanism_rationale": "Peat's proposed mechanism—that caffeine counters serotonin-induced hypometabolism and depression by stimulating neuronal serotonin uptake (inactivation/storage)—is refuted by modern neuropharmacology (mechanism_status='wrong_mechanism'). At physiological concentrations achieved from drinking coffee, caffeine's primary molecular targets in the brain are **adenosine A1 and A2A receptors**, where it acts as a competitive antagonist ([Fredholm et al., 1999, Pharmacol Rev](https://pubmed.ncbi.nlm.nih.gov/10049999/)). Blockade of striatal adenosine A2A receptors allosterically disinhibits **dopamine D2 receptor signaling** within A2A–D2 heteromers, driving caffeine's psychomotor-stimulant, arousal, and mood-modulating actions ([Ferré et al., 1997, Trends Neurosci](https://pubmed.ncbi.nlm.nih.gov/9347617/); [Cunha et al., 2008, Curr Pharm Des](https://pubmed.ncbi.nlm.nih.gov/18537674/); [Ferré et al., 2016, Neuropharmacology](https://pubmed.ncbi.nlm.nih.gov/26051403/)). Caffeine does not act pharmacologically as a direct SERT/serotonin-uptake enhancer to reverse depression.",
+      "field_first_primary_year": 1996,
+      "field_consensus_year": 2006,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "The inverse prospective association between coffee drinking and suicide was published in 1996 ([Kawachi et al., 1996, Arch Intern Med](https://pubmed.ncbi.nlm.nih.gov/8604958/)), and the FDA issued its pediatric antidepressant suicidality boxed warning in October 2004 (published in [Hammad et al., 2006, Arch Gen Psychiatry](https://pubmed.ncbi.nlm.nih.gov/16520440/))—both preceding Peat's earliest verified Wayback capture (2006-08-10), while adenosine receptor antagonism had already become consensus caffeine pharmacology in the 1990s ([Fredholm et al., 1999, Pharmacol Rev](https://pubmed.ncbi.nlm.nih.gov/10049999/)).",
+      "own_source_contradiction_note": "Direct own-source contradiction on both phenomenon and mechanism: [SRC-3830] Rusakov & Val'dman (1983, Farmakol Toksikol, PMID 6226535—whose English abstract Peat pasted verbatim in caffeine ref 22) explicitly stated that caffeine and amphetamine's 30-minute increase in active swimming is a psychostimulant effect 'which is not characteristic for antidepressants,' directly contradicting Peat's claim that this proves caffeine reverses behavioral despair more effectively than antidepressants.",
+      "evidence": [
+        {
+          "citation_label": "Kawachi et al., 1996, Arch Intern Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8604958/",
+          "doi": null,
+          "pmid": "8604958",
+          "pub_year": 1996,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "10-year prospective cohort of 86,626 U.S. nurses finding strong inverse association between coffee/caffeine intake and suicide (RR 0.34 for 2–3 cups/day, 0.42 for >=4 cups/day, p_trend=0.002).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lucas et al., 2014, World J Biol Psychiatry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23819683/",
+          "doi": "10.3109/15622975.2013.795243",
+          "pmid": "23819683",
+          "pub_year": 2014,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Pooled prospective analysis of 208,424 U.S. adults (277 suicides) confirming ~45–53% lower suicide risk with >=2 cups/day caffeinated coffee (RR 0.55 and 0.47, p_trend<0.001).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hammad et al., 2006, Arch Gen Psychiatry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16520440/",
+          "doi": "10.1001/archpsyc.63.3.332",
+          "pmid": "16520440",
+          "pub_year": 2006,
+          "source_tier": "regulator_document",
+          "stance": "qualifies_phenomenon",
+          "notes": "FDA meta-analysis of 24 pediatric antidepressant RCTs (n=4,582): RR 1.95 overall and 1.66 for SSRIs in MDD for suicidal ideation/behavior (4% vs 2%), with zero completed suicides.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Stone et al., 2009, BMJ",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19671933/",
+          "doi": "10.1136/bmj.b2880",
+          "pmid": "19671933",
+          "pub_year": 2009,
+          "source_tier": "regulator_document",
+          "stance": "qualifies_phenomenon",
+          "notes": "FDA meta-analysis of 372 adult antidepressant RCTs (n=99,231): suicidality risk is strictly age-dependent—increased under age 25 (behavior OR 2.30), neutral/protective ages 25–64 (OR 0.79/0.87), and protective >=65 (OR 0.37/0.06).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Rusakov & Val'dman, 1983, Farmakol Toksikol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6226535/",
+          "doi": null,
+          "pmid": "6226535",
+          "pub_year": 1983,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Peat's own cited source (SRC-3830) explicitly flagging caffeine's 30-minute active swimming surge as a psychostimulant effect 'not characteristic for antidepressants.'",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Castagné et al., 2009, Eur J Pharmacol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19549518/",
+          "doi": "10.1016/j.ejphar.2009.06.018",
+          "pmid": "19549518",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Reviews the forced swim / behavioral despair test noting psychostimulants act as classic false positives despite not being clinically active antidepressants.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Fredholm et al., 1999, Pharmacol Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10049999/",
+          "doi": null,
+          "pmid": "10049999",
+          "pub_year": 1999,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_mechanism",
+          "notes": "Definitive pharmacological review establishing competitive antagonism of central adenosine A1 and A2A receptors as caffeine's primary physiological mechanism in the brain.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ferré et al., 1997, Trends Neurosci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9347617/",
+          "doi": "10.1016/s0166-2236(97)01096-5",
+          "pmid": "9347617",
+          "pub_year": 1997,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Demonstrated striatal adenosine A2A–dopamine D2 receptor antagonism underlies caffeine's central motor/arousal stimulant actions.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Cunha et al., 2008, Curr Pharm Des",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18537674/",
+          "doi": "10.2174/138161208784480090",
+          "pmid": "18537674",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Reviews adenosine A2A receptor antagonism in mood/psychiatric disorders via dopaminergic and synaptic-plasticity modulation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ferré et al., 2016, Neuropharmacology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26051403/",
+          "doi": "10.1016/j.neuropharm.2015.05.028",
+          "pmid": "26051403",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Details allosteric signaling within striatal adenosine A2A–dopamine D2 heterotetramers targeted by caffeine.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Lucas M[au] AND coffee AND suicide) OR (Kawachi I[au] AND coffee AND suicide) OR (Stone M[au] AND suicidality AND antidepressants AND BMJ[ta])",
+          "result_count": 5,
+          "summary": "Retrieved Kawachi 1996 (PMID 8604958), Lucas 2014 (PMID 23819683), and Stone 2009 BMJ FDA adult suicidality analysis (PMID 19671933)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Hammad TA[au] AND 2006[dp] AND suicidality AND antidepressants) OR (Fredholm BB[au] AND 1999[dp] AND caffeine AND Pharmacol Rev[ta]) OR (Ferre S[au] AND caffeine AND adenosine AND review[pt])",
+          "result_count": 8,
+          "summary": "Retrieved Hammad 2006 FDA pediatric suicidality analysis (PMID 16520440), Fredholm 1999 Pharmacol Rev (PMID 10049999), Ferré 1997/2016 (PMIDs 9347617, 26051403), Cunha 2008 (PMID 18537674), and Castagné 2009 (PMID 19549518)."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"FDA\" antidepressants \"suicidality\" 2004 2007 \"young adults\" \"24\" \"black box\" site:fda.gov",
+          "result_count": 5,
+          "summary": "Verified FDA October 2004 pediatric boxed warning and May 2007 expansion to young adults ages 18–24 with no increased risk >24 and reduced risk >=65."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-1064",
+      "proposed_mechanism": "Conventionalism and submission to authority promote compartmentalized thinking that tolerates contradictory beliefs and resists analogical reasoning.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "This two-part psychology claim is sharply split: Peat accurately summarizes Bob Altemeyer's empirically supported Right-Wing Authoritarianism (RWA) research, whereas his attached unnamed '1960s Miller Analogies Test' anecdote is unverified and decisively refuted by modern psychometric meta-analysis. First, peer-reviewed political and social psychology robustly confirms that Altemeyer operationalized the authoritarian follower personality around conventionalism, authoritarian submission, and authority-sanctioned aggression, and that high RWA scores empirically correlate with dogmatism, prejudice/hostility, lower integrative complexity, and modestly lower cognitive reasoning scores: [Altemeyer, 2004, J Soc Psychol](https://pubmed.ncbi.nlm.nih.gov/15279331/) (pooling ~4,000 university students and >2,600 parents) confirmed high RWAs exhibit high dogmatism and ethnocentrism; a meta-analysis of 88 samples across 12 countries (n=22,818) demonstrated substantial links with dogmatism-intolerance of ambiguity (r = 0.34), lower openness to experience (r = -0.32), need for order/closure (r = 0.26), and lower integrative complexity (r = -0.20; [Jost et al., 2003, Psychol Bull](https://pubmed.ncbi.nlm.nih.gov/12784934/)); and a meta-analysis of 67 studies (N = 84,017) confirmed a significant inverse association between cognitive ability and right-wing authoritarian/ideological attitudes (r = -0.20, 95% CI -0.23 to -0.17; [Onraet et al., 2015, Eur J Pers](https://doi.org/10.1002/per.2027)). Second, by contrast, Peat's unreferenced 1960s anecdote claiming graduate students near average on the Miller Analogies Test (MAT) earned the highest grades while high-scoring analogical thinkers earned the worst grades could not be verified in any published study and is directly contradicted by the definitive psychometric meta-analysis of the MAT across 18 academic and vocational criteria: [Kuncel et al., 2004, J Pers Soc Psychol](https://pubmed.ncbi.nlm.nih.gov/14717633/) established that higher MAT scores are robust, positive, generalizable predictors of graduate GPA, comprehensive exams, degree attainment, creativity evaluations, and career performance—refuting the claim that graduate schools select against high analogical thinkers.",
+      "mechanism_rationale": "Peat's proposed psychological mechanism is partially right regarding authoritarian cognitive style but unsupported regarding graduate selection against analogical reasoning (mechanism_status='partially_right'). Motivated deference to in-group authorities, need for cognitive closure, intolerance of ambiguity, and reduced integrative complexity genuinely help explain dogmatic, compartmentalized, and uncritical belief maintenance among high-RWA individuals ([Jost et al., 2003, Psychol Bull](https://pubmed.ncbi.nlm.nih.gov/12784934/); [Onraet et al., 2015, Eur J Pers](https://doi.org/10.1002/per.2027)). However, extending this into a mechanism whereby graduate academic evaluation penalizes high analogical ability is contradicted by positive linear MAT predictive validity for both graduate grades and creativity ([Kuncel et al., 2004, J Pers Soc Psychol](https://pubmed.ncbi.nlm.nih.gov/14717633/)).",
+      "field_first_primary_year": 1981,
+      "field_consensus_year": 2004,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Altemeyer's RWA construct (developed from 1981 through *The Authoritarians* in 2006) and the landmark cognitive-rigidity meta-analysis ([Jost et al., 2003, Psychol Bull](https://pubmed.ncbi.nlm.nih.gov/12784934/)) were established prior to Peat's 2008–2010 essay—while the MAT inverted-U claim had already been squarely contradicted four years earlier by [Kuncel et al., 2004, J Pers Soc Psychol](https://pubmed.ncbi.nlm.nih.gov/14717633/).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Altemeyer, 2004, J Soc Psychol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15279331/",
+          "doi": "10.3200/SOCP.144.4.421-448",
+          "pmid": "15279331",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peer-reviewed RWA synthesis across ~4,000 students and >2,600 parents confirming high RWA links with dogmatism, ethnocentrism, and prejudice.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Jost et al., 2003, Psychol Bull",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12784934/",
+          "doi": "10.1037/0033-2909.129.3.339",
+          "pmid": "12784934",
+          "pub_year": 2003,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_mechanism",
+          "notes": "Meta-analysis (88 samples, n=22,818) confirming associations with dogmatism-intolerance of ambiguity (r=0.34), need for closure (r=0.26), and lower integrative complexity (r=-0.20).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Onraet et al., 2015, Eur J Pers",
+          "url": "https://doi.org/10.1002/per.2027",
+          "doi": "10.1002/per.2027",
+          "pmid": null,
+          "pub_year": 2015,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Meta-analysis of 67 studies (N=84,017) confirming modest inverse correlation (r=-0.20) between cognitive ability and right-wing authoritarian/ideological attitudes, strongest for authoritarianism.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kuncel et al., 2004, J Pers Soc Psychol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14717633/",
+          "doi": "10.1037/0022-3514.86.1.148",
+          "pmid": "14717633",
+          "pub_year": 2004,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Comprehensive psychometric meta-analysis proving higher Miller Analogies Test scores positively and generalizably predict graduate GPA, degree attainment, creativity, and career performance—refuting Peat's inverted-U anecdote.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Kuncel NR[au] AND \"Miller Analogies Test\") OR (Jost JT[au] AND authoritarianism AND dogmatism) OR (Altemeyer B[au] AND authoritarianism)",
+          "result_count": 3,
+          "summary": "Retrieved Kuncel et al. 2004 JPSP MAT meta-analysis (PMID 14717633), Jost et al. 2003 Psychol Bull meta-analysis (PMID 12784934), and Altemeyer 2004 J Soc Psychol (PMID 15279331)."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Onraet\" 2015 \"cognitive ability\" \"right-wing authoritarianism\" meta-analysis DOI \"European Journal of Personality\"",
+          "result_count": 4,
+          "summary": "Verified Onraet et al. 2015 Eur J Pers meta-analysis (DOI 10.1002/per.2027; 67 studies, N=84,017, r=-0.20)."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Miller Analogies Test\" \"1960s\" OR \"average\" \"highest grades\" \"deviated\" OR \"curvilinear\" graduate students",
+          "result_count": 3,
+          "summary": "Found no independent peer-reviewed 1960s study showing an inverted-U MAT-graduate GPA curve; search returned Peat's own essay."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0075",
+      "proposed_mechanism": "Estrogen-elevated or excess central serotonin drives involuntary hyperkinetic movement disorders, opposed by dopaminergic/antiserotonin agents.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat accurately cites two real drug-induced clinical movement disorders—SSRI-induced akathisia and rare oral-contraceptive-induced chorea—but falsely links excess serotonin to Huntington's chorea and gets Huntington's disease pharmacotherapy completely backwards. Confirmed clinical phenomena: (1) serotonergic antidepressants (SSRIs) can induce extrapyramidal movement disorders, most commonly **akathisia** (accounting for 45.1% of 71 reviewed SSRI-EPS cases; [Leo, 1996, J Clin Psychiatry](https://pubmed.ncbi.nlm.nih.gov/8909330/); [Lane, 1998, J Psychopharmacol](https://pubmed.ncbi.nlm.nih.gov/9694033/)), and 5-HT2A antagonists (mirtazapine, mianserin, trazodone) significantly reduce antipsychotic-induced akathisia in RCT network meta-analysis ([Gerolymos et al., 2024, JAMA Netw Open](https://pubmed.ncbi.nlm.nih.gov/38451521/)); and (2) estrogen-containing **oral contraceptives** are a confirmed rare cause of reversible chorea, predominantly in young women with preexisting striatal vulnerability such as prior Sydenham chorea ([Nausieda et al., 1979, Neurology](https://pubmed.ncbi.nlm.nih.gov/574224/)). Decisively refuted components: (3) **Huntington's chorea is NOT caused by excess serotonin**—it is an autosomal dominant monogenic neurodegenerative disease caused by an expanded **CAG trinucleotide repeat in the *HTT* (*IT15*) gene on chromosome 4p16.3**, discovered in 1993 ([Huntington's Disease Collaborative Research Group, 1993, Cell](https://pubmed.ncbi.nlm.nih.gov/8458085/)), and Peat's cited postmortem paper explicitly stated that elevated striatal 5-HT concentration *'can most likely be accounted for by striatal atrophy'* ([Kish et al., 1987, Ann Neurol](https://pubmed.ncbi.nlm.nih.gov/2445259/)); and (4) **Huntington's chorea does NOT respond to bromocriptine or anti-serotonin therapy**: in a double-blind crossover trial, the dopamine agonist **bromocriptine exacerbated Huntington's chorea** ([Kartzinel et al., 1976, Arch Neurol](https://pubmed.ncbi.nlm.nih.gov/132915/)), Peat's own cited source found **no effect from serotonin depletion with PCPA** ([Agnoli et al., 1977, Encephale](https://pubmed.ncbi.nlm.nih.gov/200412/)), and the FDA-approved antichorea gold standard is **dopamine depletion via VMAT2 inhibition** (tetrabenazine, FDA-approved 2008 after reducing UHDRS chorea by 3.5 units vs placebo, p<0.0001; [Huntington Study Group, 2006, Neurology](https://pubmed.ncbi.nlm.nih.gov/16476934/)) or D2 receptor blockade.",
+      "mechanism_rationale": "Peat's unified serotonergic-versus-dopaminergic mechanism is partially right for akathisia but directionally inverted for chorea (mechanism_status='partially_right'). For **SSRI-induced and antipsychotic-induced akathisia**, excessive serotonergic (5-HT2A/2C) inhibition of nigrostriatal/mesocortical dopaminergic activity genuinely contributes to pathogenesis and explains why 5-HT2A antagonists such as mirtazapine and mianserin alleviate akathisia ([Lane, 1998, J Psychopharmacol](https://pubmed.ncbi.nlm.nih.gov/9694033/); [Gerolymos et al., 2024, JAMA Netw Open](https://pubmed.ncbi.nlm.nih.gov/38451521/)). For **oral-contraceptive chorea** and **Huntington's chorea**, however, the mechanism is the exact opposite of Peat's hypothesis: hyperkinetic chorea reflects **relative striatal dopaminergic overactivity/supersensitivity** combined with degeneration of striatal GABAergic medium spiny neurons—which is why estrogen-induced striatal dopaminergic sensitization provokes OC chorea ([Nausieda et al., 1979, Neurology](https://pubmed.ncbi.nlm.nih.gov/574224/)), dopaminergic agonists like bromocriptine *worsen* Huntington's chorea ([Kartzinel et al., 1976, Arch Neurol](https://pubmed.ncbi.nlm.nih.gov/132915/)), serotonin depletion (PCPA) fails ([Agnoli et al., 1977, Encephale](https://pubmed.ncbi.nlm.nih.gov/200412/)), and dopamine-depleting VMAT2 inhibitors relieve it ([Huntington Study Group, 2006, Neurology](https://pubmed.ncbi.nlm.nih.gov/16476934/)).",
+      "field_first_primary_year": 1976,
+      "field_consensus_year": 1996,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Well before Peat's 2000–2012 essay, double-blind trials had already shown bromocriptine exacerbates Huntington's chorea ([Kartzinel et al., 1976, Arch Neurol](https://pubmed.ncbi.nlm.nih.gov/132915/)), OC chorea had been linked to dopaminergic sensitization ([Nausieda et al., 1979, Neurology](https://pubmed.ncbi.nlm.nih.gov/574224/)), the causal *HTT* CAG-repeat mutation had been discovered ([Huntington's Disease Collaborative Research Group, 1993, Cell](https://pubmed.ncbi.nlm.nih.gov/8458085/)), and SSRI akathisia had been characterized ([Leo, 1996, J Clin Psychiatry](https://pubmed.ncbi.nlm.nih.gov/8909330/); [Lane, 1998, J Psychopharmacol](https://pubmed.ncbi.nlm.nih.gov/9694033/)), making Peat's serotonergic/bromocriptine framing of Huntington's chorea obsolete at publication.",
+      "own_source_contradiction_note": "Direct own-source contradiction on mechanism: [SRC-0174] Agnoli et al. (1977, Encephale, PMID 200412) explicitly tested serotonin depletion with PCPA in degenerative chorea and found no clinical effect (while finding improvement with both bromocriptine and the dopamine antagonist haloperidol), concluding a DA/GABA pathogenesis—contradicting Peat's serotonergic causation and antiserotonin-drug mechanism.",
+      "evidence": [
+        {
+          "citation_label": "Leo, 1996, J Clin Psychiatry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8909330/",
+          "doi": "10.4088/jcp.v57n1002",
+          "pmid": "8909330",
+          "pub_year": 1996,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Review of 71 SSRI-induced EPS cases showing akathisia (45.1%) is the most common manifestation, mediated by serotonergic inhibition of CNS dopaminergic pathways.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lane, 1998, J Psychopharmacol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9694033/",
+          "doi": "10.1177/026988119801200212",
+          "pmid": "9694033",
+          "pub_year": 1998,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Reviews SSRI-induced akathisia and EPS as consequences of serotonergically mediated dopaminergic inhibition.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gerolymos et al., 2024, JAMA Netw Open",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38451521/",
+          "doi": "10.1001/jamanetworkopen.2024.1527",
+          "pmid": "38451521",
+          "pub_year": 2024,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_mechanism",
+          "notes": "Network meta-analysis (15 RCTs, n=492) confirming 5-HT2A antagonists (mirtazapine, mianserin, trazodone) significantly reduce antipsychotic-induced akathisia (whereas cyproheptadine did not).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Nausieda et al., 1979, Neurology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/574224/",
+          "doi": "10.1212/wnl.29.12.1605",
+          "pmid": "574224",
+          "pub_year": 1979,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Documents 5 cases of reversible chorea induced by estrogen-containing oral contraceptives in young women with preexisting striatal vulnerability, attributing mechanism to altered central dopaminergic activity.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Huntington's Disease Collaborative Research Group, 1993, Cell",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8458085/",
+          "doi": "10.1016/0092-8674(93)90585-e",
+          "pmid": "8458085",
+          "pub_year": 1993,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Landmark discovery proving Huntington's disease is caused by an autosomal dominant CAG trinucleotide repeat expansion in the HTT (IT15) gene on chromosome 4p16.3.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kartzinel et al., 1976, Arch Neurol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/132915/",
+          "doi": "10.1001/archneur.1976.00500070059012",
+          "pmid": "132915",
+          "pub_year": 1976,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Double-blind crossover trial in Huntington's chorea demonstrating bromocriptine exacerbated rather than improved chorea, confirming dopaminergic overactivity in chorea.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Huntington Study Group, 2006, Neurology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16476934/",
+          "doi": "10.1212/01.wnl.0000198586.85250.13",
+          "pmid": "16476934",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Pivotal RCT (n=84) proving VMAT2 monoamine/dopamine depletion with tetrabenazine significantly reduces Huntington's chorea (-3.5 UHDRS units vs placebo, p<0.0001), leading to 2008 FDA approval.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kish et al., 1987, Ann Neurol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2445259/",
+          "doi": "10.1002/ana.410220318",
+          "pmid": "2445259",
+          "pub_year": 1987,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's cited source (SRC-0173) explicitly explaining that above-normal postmortem striatal serotonin concentration in HD is most likely accounted for by striatal atrophy.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Agnoli et al., 1977, Encephale",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/200412/",
+          "doi": null,
+          "pmid": "200412",
+          "pub_year": 1977,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's own cited source (SRC-0174): found no effect of serotonin depletion (PCPA) in degenerative chorea and concluded a DA/GABA pathogenesis.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Lane RM[au] AND SSRI AND akathisia) OR (Leo RJ[au] AND SSRI AND movement) OR (Kartzinel R[au] AND bromocriptine AND Huntington)",
+          "result_count": 5,
+          "summary": "Retrieved Leo 1996 (PMID 8909330), Lane 1998 (PMID 9694033), Kartzinel 1976 bromocriptine exacerbation RCT (PMID 132915), and Gerolymos 2024 akathisia network meta-analysis (PMID 38451521)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Nausieda PA[au] AND 1979[dp] AND chorea) OR (Cell[ta] AND 1993[dp] AND \"Huntington's disease\" AND \"trinucleotide repeat\") OR (Neurology[ta] AND 2006[dp] AND tetrabenazine AND Huntington AND chorea)",
+          "result_count": 5,
+          "summary": "Retrieved Nausieda 1979 OC chorea (PMID 574224), Huntington's Disease Collaborative Research Group 1993 Cell (PMID 8458085), and Huntington Study Group 2006 Neurology tetrabenazine RCT (PMID 16476934)."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"tetrabenazine\" \"Huntington\" FDA approval 2008 chorea site:fda.gov OR accessdata.fda.gov",
+          "result_count": 3,
+          "summary": "Verified August 15, 2008 FDA approval of tetrabenazine (Xenazine, VMAT2 inhibitor) as first FDA-approved therapy for Huntington's chorea."
+        }
+      ]
+    }
+  ]
+}

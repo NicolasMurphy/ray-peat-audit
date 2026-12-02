@@ -1,0 +1,847 @@
+{
+  "sources": [
+    {
+      "source_id": "SRC-0014",
+      "doi": "10.1016/s0022-2828(85)80121-8",
+      "pmid": "4078905",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/4078905/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Sole MJ, Benedict CR, Versteeg DH, de Kloet ER (1985, J Mol Cell Cardiol 17(11):1055-63). In genetically cardiomyopathic hamsters with congestive heart failure, brain serotonin was increased in five nuclei (mammillary bodies, ventromedial, periventricular, and paraventricular hypothalamic nuclei, and centralis superior raphe nucleus) alongside increased pons-medulla 5-HT turnover and cardiac sympathetic tone. Both digitoxin and ASI-222 (a polar aminoglycoside that does NOT cross the blood-brain barrier) normalized pons-medulla 5-HT turnover and reduced cardiac sympathetic tone, and digitoxin normalized 5-HT in the centralis superior and ventromedial nuclei. The study observes altered central 5-HT turnover secondary to hereditary cardiomyopathy and shows normalization via peripheral cardiac glycosides rather than demonstrating that excess serotonin causes or promotes heart failure via impaired energy metabolism.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 4078905",
+          "result_count": 1,
+          "summary": "Retrieved PubMed metadata, DOI, and complete abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0120",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Reports elevated serotonin in specific brain nuclei secondary to hereditary congestive heart failure in hamsters—and shows that a peripheral cardiac glycoside (ASI-222) that does not cross the blood-brain barrier normalizes pons-medulla serotonin turnover—indicating central serotonergic activation is secondary to hemodynamic failure rather than demonstrating that excess serotonin causally promotes heart failure via cellular energy failure."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0353",
+      "doi": null,
+      "pmid": "2100739",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/2100739/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Harding JE, Charlton VE (1990, J Dev Physiol 14(3):139-46). In chronically catheterized fetal sheep infused for 2 hours with neutralized lactate (n=12) or beta-hydroxybutyrate (n=12), no net cerebral uptake of lactate or ketone was detected, while cerebral arteriovenous glucose difference fell 30% (P<0.05). Crucially, however, cerebral arteriovenous oxygen difference and cerebral hemispheric blood flow were UNCHANGED (meaning cerebral oxygen consumption/mitochondrial respiration was not suppressed). Authors speculated that high perinatal lactate or ketone states might act deleteriously in part by inhibiting fetal brain glucose uptake.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 2100739",
+          "result_count": 1,
+          "summary": "Retrieved PubMed metadata and complete abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0404",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports a 30% decrease in fetal sheep brain glucose arteriovenous difference during exogenous lactate (or beta-hydroxybutyrate) infusion, but directly reports unchanged cerebral oxygen arteriovenous difference and unchanged cerebral blood flow (showing NO suppression of mitochondrial respiration), and does not test pyruvate, mitochondrial degradation, ATP depletion, cell death, or CO2-binding competition."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0642",
+      "doi": "10.1007/s001010050212",
+      "pmid": "8678268",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8678268/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Adolph M, Eckart A, Eckart J (1995, Anaesthesist 44(11):770-81). Randomized crossover trial in 20 aseptic surgical ICU patients comparing isocaloric intravenous fructose+lipids vs glucose+lipids total parenteral nutrition over 10 h. Parenteral fructose produced a significantly smaller rise in blood glucose and a LESS pronounced rise in serum insulin than parenteral glucose, and concomitant lipid administration did NOT impair glucose utilization. Note: this record was linked to CLM-0510 only because Peat's sugar-issues bibliography ref 1 concatenated Adolph et al. (1995) directly onto Al-Waili (2004, J Med Food 7(1):100-7, PMID 15117561), which is the paper Peat actually cites inline for honey.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 8678268",
+          "result_count": 1,
+          "summary": "Retrieved PubMed metadata, DOI, and complete abstract for Adolph et al. (1995)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"Natural honey lowers plasma glucose\" AND Al-Waili[au]",
+          "result_count": 2,
+          "summary": "Also retrieved the concatenated second paper in ref 1: Al-Waili NS (2004, J Med Food 7(1):100-7, PMID 15117561) reporting pilot reductions in CRP, homocysteine, glucose, and lipids with natural honey (n=5-9), whereas artificial honey (pure free glucose + free fructose) raised TG and LDL-C in hyperlipidemic patients."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0510",
+          "citation_fidelity": "tangential",
+          "contradiction_axis": "none",
+          "fidelity_note": "Linked to CLM-0510 solely via a bibliography line-concatenation artifact merging Adolph et al. (1995, PMID 8678268, IV fructose vs glucose TPN in surgical ICU patients) with Peat's actual inline citation Al-Waili (2004, J Med Food 7(1):100-7, PMID 15117561). Adolph et al. (1995) does not evaluate honey, ulcers, colitis, CRP, or homocysteine (and found IV fructose raised insulin less than glucose). Notably, Peat's intended inline source Al-Waili (2004, PMID 15117561) DOES report small pilot (n=5-9) reductions in CRP, homocysteine, glucose, and lipids and higher insulin than sucrose in 5 diabetic subjects, yet found 'artificial honey' (pure free glucose + free fructose) INCREASED triglycerides and LDL-C in hyperlipidemic subjects—directly undercutting Peat's proposed free-fructose/free-glucose mechanism."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0771",
+      "doi": "10.1161/01.hyp.8.6.497",
+      "pmid": "3011665",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/3011665/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Ellison DH, Shneidman R, Morris C, McCarron DA (1986, Hypertension 8(6):497-505). Controlled dietary study in 7 essential hypertensive and 7 matched normotensive subjects receiving 600 mg/d calcium and 10, 160, or 510 mEq/d sodium before, during, and after a 3-hour IV calcium infusion (3.75 mg/kg/h). Hypertensives had elevated baseline urinary cAMP (reflecting enhanced parathyroid activity) and lower urinary potassium. Baseline dietary sodium had no effect on systolic, diastolic, or mean arterial pressure (no inverse salt-BP relationship). Crucially, during IV calcium infusion, systolic blood pressure INCREASED in both groups, diastolic blood pressure INCREASED specifically when dietary sodium was HIGH, and mean arterial pressure INCREASED only in hypertensive subjects (P=0.007).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Ellison[au] AND McCarron[au] AND 1986[dp] AND calcium",
+          "result_count": 1,
+          "summary": "Resolved SRC-0771 to PMID 3011665 with DOI and complete abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0539",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "phenomenon",
+          "fidelity_note": "Direct own-source contradiction on phenomenon: Peat selectively quotes only the final two sentences of the abstract while asserting in CLM-0539 that dietary salt is inversely associated with BP and that intravenous calcium infusion relaxes blood vessels and lowers BP (milk p38). Ellison et al. (1986) reported the opposite: IV calcium infusion significantly INCREASED systolic BP in both groups and mean arterial pressure in hypertensives (P=0.007), while HIGH dietary sodium specifically caused diastolic BP to rise during calcium infusion (and baseline sodium showed no inverse BP effect)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0772",
+      "doi": "10.1161/01.hyp.2.2.162",
+      "pmid": "7380520",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7380520/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "McCarron DA, Pingree PA, Rubin RJ, Gaucher SM, Molitch M, Krutzik S (1980, Hypertension 2(2):162-8). Pilot case-control study in 34 hypertensive patients vs matched normotensive controls showing higher mean serum PTH (79.1 vs 66.9 uLEq/uL, P<0.025) with identical serum calcium (9.5 mg%) and significant relative hypercalciuria (P<0.005) at any level of urinary sodium. Authors concluded enhanced PTH activity appeared to be a physiological homeostatic response to an intrinsic renal 'urinary calcium leak' in essential hypertension, not dietary calcium deficiency, and did not evaluate dietary sodium intake vs blood pressure.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 7380520",
+          "result_count": 1,
+          "summary": "Retrieved PubMed metadata, DOI, and complete abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0539",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports elevated PTH in a small pilot cohort of hypertensive patients, but attributes it to an intrinsic renal urinary calcium leak rather than dietary calcium deficiency, and provides no evidence that calcium deficiency is the primary nutritional cause of hypertension or that dietary salt is inversely associated with blood pressure."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0773",
+      "doi": "10.1016/0002-9343(87)90268-3",
+      "pmid": "3544831",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/3544831/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "McCarron DA, Morris CD, Bukoski R (1987, Am J Med 82(1B):27-33). Narrative review discussing the 'calcium paradox' of essential hypertension—that Ca2+ drives smooth-muscle contraction and calcium channel blockers lower BP while supplemental dietary calcium can also modestly ameliorate hypertension—proposing possible defects in cellular calcium transport or binding as a unifying theoretical construct. Does not test dietary sodium vs blood pressure or prove dietary calcium deficiency is the primary cause of essential hypertension.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "McCarron[au] AND \"calcium paradox\" AND 1987[dp]",
+          "result_count": 1,
+          "summary": "Resolved SRC-0773 to PMID 3544831 with DOI and complete abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0539",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Narrative review proposing a theoretical intracellular-calcium-transport construct to reconcile calcium channel blockers and supplemental dietary calcium; does not demonstrate that dietary calcium deficiency supersedes sodium as the primary nutritional cause of essential hypertension or that salt intake is inversely associated with blood pressure."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0774",
+      "doi": "10.1016/0895-7061(95)00214-6",
+      "pmid": "8845076",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8845076/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Young EW, Morris CD, Holcomb S, McMillan G, McCarron DA (1995, Am J Hypertens 8(10 Pt 1):957-64). Controlled study of 16 unmedicated hypertensive men (MAP 108 mmHg) vs 15 normotensive men (MAP 89 mmHg). Crucially, there were NO group differences in baseline serum ionized calcium (1.25 vs 1.26 mmol/L), baseline intact PTH (36 +/- 9 vs 40 +/- 14 pg/mL), baseline or calcium-deprived 1,25(OH)2D (32 vs 32 pg/mL; 50 vs 48 pg/mL), urinary calcium excretion, or creatinine clearance. Only maximal PTH stimulated by 2 h EDTA-induced acute hypocalcemia was higher in hypertensives (150 vs 130 pg/mL, P<0.001), indicating an intrinsic alteration in maximal parathyroid secretory capacity independent of serum calcium or vitamin D status.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 8845076",
+          "result_count": 1,
+          "summary": "Retrieved PubMed metadata, DOI, and complete abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0539",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "mechanism",
+          "fidelity_note": "Direct own-source contradiction on mechanism: Peat cites Young et al. (1995) to support his mechanism that dietary calcium deficiency causes chronic elevation of PTH driving hypertension, whereas Young et al.'s own data showed NO chronic baseline elevation of intact PTH in hypertensives (36 +/- 9 vs 40 +/- 14 pg/mL in controls) and NO difference in baseline ionized calcium, 1,25(OH)2D, or urinary calcium—explicitly concluding that heightened maximal EDTA-stimulated PTH reflects an intrinsic parathyroid secretory alteration independent of calcium or vitamin D levels."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0775",
+      "doi": "10.1093/ajh/7.12.1052",
+      "pmid": "7702798",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7702798/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Rao RM, Yan Y, Wu Y (1994, Am J Hypertens 7(12):1052-7). In spontaneously hypertensive rats (SHR) fed 0.2% (low), 0.5% (medium), or 2.0% (high) dietary calcium from 6 to 22 weeks of age, high calcium reduced systolic BP (182 vs 227 mmHg, P<0.001) and lowered plasma PTH (15 vs 44 pg/mL, P<0.05; SBP-PTH r=0.3, P<0.001) and reduced the percentage rise in thrombin-stimulated platelet cytosolic calcium (though basal platelet cytosolic Ca2+ was lowest in the 0.2% low-Ca group at 134 nmol/L vs 202 nmol/L in normal-Ca and 145 nmol/L in high-Ca).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 7702798",
+          "result_count": 1,
+          "summary": "Retrieved PubMed metadata, DOI, and complete abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0539",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports dietary calcium lowering systolic BP, PTH, and thrombin-stimulated platelet Ca2+ percent responses in inbred spontaneously hypertensive rats (though basal cytosolic Ca2+ was actually lowest in the low-Ca group), but does not test dietary sodium or demonstrate that calcium deficiency rather than excess sodium is the primary nutritional cause of human essential hypertension."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0810",
+      "doi": "10.1093/ajcn/72.1.168",
+      "pmid": "10871576",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/10871576/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Kerstetter JE, Svastisalee CM, Caseria DM, Mitnick ME, Insogna KL (2000, Am J Clin Nutr 72(1):168-73). Four-day randomized crossover feeding trial in 8 young healthy women comparing 0.7, 0.8, 0.9, and 1.0 g protein/kg/d on moderate calcium/sodium diets. By day 4 of the 0.7 and 0.8 g/kg diets—but not the 0.9 or 1.0 g/kg diets—midmolecule PTH, calcitriol, and nephrogenous cAMP rose 1.5–3.5-fold (reflecting acutely reduced intestinal calcium absorption). Authors concluded that the 0.8 g/kg protein RDA causes short-term perturbations in calcium homeostasis in young women; long-term adaptation, BMD, fracture, and soft-tissue calcification were not studied.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 10871576",
+          "result_count": 1,
+          "summary": "Retrieved PubMed metadata, DOI, and complete abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0548",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports acute 4-day PTH elevation at 0.7 and 0.8 g/kg protein in 8 young women, but Peat extrapolates this short-term homeostatic perturbation (which also elevated calcitriol to compensate for reduced intestinal Ca absorption) to chronic osteoporosis and soft-tissue calcification—outcomes Kerstetter et al. (2000) never measured."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0811",
+      "doi": "10.1046/j.1525-139x.2002.00052.x",
+      "pmid": "12100455",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/12100455/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Wilmer WA, Magro CM (2002, Semin Dial 15(3):172-86). Clinical review of calciphylaxis (calcific uremic arteriolopathy), a small-vessel mural calcification and thrombotic vasculopathy occurring predominantly in patients with end-stage renal failure/dialysis. Identified prolonged hyperphosphatemia, elevated Ca x P product, warfarin use, protein C/S deficiency, obesity, diabetes, and protein malnutrition as clinical risk factors in renal failure patients. Does not examine 0.8 g/kg dietary protein or generalized soft-tissue calcification in non-uremic populations.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 12100455",
+          "result_count": 1,
+          "summary": "Retrieved PubMed metadata, DOI, and complete abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0548",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Identifies protein malnutrition as one risk factor for uremic calciphylaxis in end-stage renal failure patients (alongside hyperphosphatemia, elevated Ca x P product, and warfarin), but does not demonstrate that 0.8 g/kg dietary protein causes PTH-driven soft-tissue calcification or osteoporosis in the general population."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0812",
+      "doi": "10.1301/002966402320583406",
+      "pmid": "12392151",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/12392151/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Bell J, Whiting SJ (2002, Nutr Rev 60(10 Pt 1):337-41). Nutrition review noting that despite traditional acid-ash concerns that excess protein promotes osteoporosis, prospective cohort and intervention studies in older adults show animal protein protects bone mineral density (especially in elderly women, with a positive protein-calcium interaction) and reduces fracture risk, whereas low protein intake harms skeletal mass.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 12392151",
+          "result_count": 1,
+          "summary": "Retrieved PubMed metadata, DOI, and complete abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0548",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Accurately reflects Bell & Whiting's review supporting protective effects of adequate/animal protein (in interaction with calcium) for preserving BMD and reducing fractures in older women, though it does not address soft-tissue calcification or 0.8 g/kg PTH thresholds."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0960",
+      "doi": "10.1016/0304-3835(90)90261-u",
+      "pmid": "2157546",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/2157546/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Miralpeix M, Azcon-Bieto J, Bartrons R, Argiles JM (1990, Cancer Lett 50(3):173-8). Isolated murine Lewis lung carcinoma cells exhibited low basal respiration and cytochrome-c oxidase activity, high glycolytic enzyme capacities and fructose-2,6-bisphosphate, high lactate production, and a marked Crabtree effect in the presence of 10 mM glucose. Does not test whether lactate/pyruvate physically compete with CO2 for mitochondrial lysine sites or kill cells.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Miralpeix[au] AND 1990[dp]",
+          "result_count": 3,
+          "summary": "Resolved SRC-0960 to PMID 2157546 with DOI and complete abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0404",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's narrow inline point that the Crabtree effect occurs in a fast-growing cancer cell line (Lewis lung carcinoma), but does not support his broader thesis that lactate and pyruvate act as systemic mitochondrial toxins displacing CO2 from mitochondrial protein sites, depleting ATP, and killing cells."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0961",
+      "doi": "10.1111/j.1432-1033.1993.tb17637.x",
+      "pmid": "8444168",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8444168/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Guppy M, Greiner E, Brand K (1993, Eur J Biochem 212(1):95-9). In rat thymocytes transitioning from resting to mitogen-stimulated proliferation (48 h), total ATP turnover DOUBLED and glucose inhibited O2 consumption by 58% (Crabtree effect absent in resting cells), with 61% of ATP turnover supplied by glycolysis to lactate driven by an 8–10-fold induction of glycolytic enzymes. Authors explicitly interpreted this proliferative Crabtree shift as physiologically ADVANTAGEOUS for sparing endogenous fuels and minimizing oxidative free-radical (ROS) production—not as ATP-depleting lactate toxicity.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Guppy M[au] AND (Crabtree OR glycolysis OR proliferating OR lymphocytes OR thymocytes)",
+          "result_count": 6,
+          "summary": "Resolved SRC-0961 to PMID 8444168 with DOI and complete abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0404",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's narrow inline observation that proliferating normal cells (rat thymocytes) exhibit a Crabtree effect (58% inhibition of O2 uptake by glucose), but Peat extrapolates this into a toxic, ATP-depleting pathology—whereas Guppy et al. found total ATP turnover doubled and concluded the proliferative Crabtree shift is an adaptive advantage that spares fuel and minimizes free-radical formation."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1066",
+      "doi": null,
+      "pmid": "7859021",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7859021/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Bushinsky DA, Ori Y (1993, Curr Opin Nephrol Hypertens 2(4):588-96). Review of neonatal mouse calvariae culture experiments showing that metabolic acidosis (reduced medium [HCO3-]) causes acute physicochemical calcium efflux (mobilizing carbonated apatite and exchanging H+ for bone-surface Na+/K+) and chronic (>48 h) osteoclastic stimulation plus osteoblastic inhibition. By contrast, at an identical decrement in pH, respiratory acidosis (elevated pCO2) causes far less acute Ca efflux, no measurable proton influx, and no measurable chronic calcium efflux.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 7859021",
+          "result_count": 1,
+          "summary": "Retrieved PubMed metadata and complete abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0610",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports Peat's core distinction that low-bicarbonate metabolic acidosis drives acute physicochemical and chronic cell-mediated bone calcium loss whereas elevated-pCO2 respiratory acidosis causes no chronic net calcium efflux in cultured neonatal mouse calvariae (note: models reduced [HCO3-] rather than specifically lactic acid, and does not test osteopetrosis or acetazolamide)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1067",
+      "doi": "10.1002/jbmr.5650080112",
+      "pmid": "8427052",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8427052/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Bushinsky DA, Wolbach W, Sessler NE, Mogilevsky R, Levi-Setti R (1993, J Bone Miner Res 8(1):93-102). High-resolution scanning ion microprobe study of neonatal mouse calvariae cultured 48 h in low-bicarbonate metabolic acidosis (pH 7.10, [HCO3-] 12 mM) vs neutral medium (pH 7.41, [HCO3-] 25 mM) with or without calcitonin. Metabolic acidosis significantly increased both cell-mediated and calcitonin-insensitive physicochemical bone calcium efflux and depleted surface Na/Ca ratio.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 8427052",
+          "result_count": 1,
+          "summary": "Retrieved PubMed metadata, DOI, and complete abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0610",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports that low-bicarbonate metabolic acidosis mobilizes bone calcium and surface ions via both osteoclastic and physicochemical dissolution in neonatal mouse calvariae (though it models reduced [HCO3-] rather than lactic acid specifically)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1068",
+      "doi": "10.1152/ajprenal.00128.2003",
+      "pmid": "12759230",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/12759230/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Bushinsky DA, Smith SB, Gavrilov KL, Gavrilov LF, Li J, Levi-Setti R (2003, Am J Physiol Renal Physiol 285(3):F532-9). Scanning ion microprobe study of neonatal mouse calvariae cultured 51 h in low-bicarbonate metabolic acidosis (pH ~7.14, [HCO3-] ~13 mM) vs control (pH ~7.45, [HCO3-] ~26 mM). Chronic metabolic acidosis significantly depleted bulk cross-sectional bone phosphate and bone HCO3- (paralleling 7-day NH4Cl metabolic acidosis in vivo), with mineral phosphate depletion exceeding HCO3- depletion.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 12759230",
+          "result_count": 1,
+          "summary": "Retrieved PubMed metadata, DOI, and complete abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0610",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports Peat's explicit inline statement that chronic low-bicarbonate metabolic acidosis depletes both bone carbonate/bicarbonate and bone mineral phosphate."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1069",
+      "doi": "10.1007/BF02556624",
+      "pmid": "3034387",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/3034387/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Hall GE, Kenny AD (1987, Calcif Tissue Int 40(4):212-8). In cultured neonatal mouse half-calvaria, PTH (16.7 nM) stimulated bone resorption (calcium release), glucose utilization, lactic acid release, and lysosomal beta-glucuronidase release. Acetazolamide (100 uM, carbonic anhydrase inhibitor) completely inhibited PTH-induced bone resorption, glucose utilization, lactic acid release, and beta-glucuronidase release without cytotoxicity (no LDH rise) or blocking PTH-stimulated cAMP. Authors concluded acetazolamide inhibits hormonally stimulated bone resorption via carbonic anhydrase inhibition in bone cells—not via systemic CO2 retention promoting calcification.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 3034387",
+          "result_count": 1,
+          "summary": "Retrieved PubMed metadata, DOI, and complete abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0610",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports Peat's explicit inline statement that acetazolamide inhibits PTH-induced bone resorption, lactic acid release, and beta-glucuronidase release in cultured mouse calvariae; note, however, that Hall & Kenny attribute this to blocking local bone-cell/osteoclast carbonic anhydrase (required for osteoclastic H+ acid secretion), not to tissue CO2 retention promoting calcification."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1070",
+      "doi": "10.1152/jappl.1997.83.4.1159",
+      "pmid": "9338424",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9338424/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Ashizawa N, Fujimura R, Tokuyama K, Suzuki M (1997, J Appl Physiol 83(4):1159-63). In 10 men performing an acute bout of heavy resistance exercise (60–80% 1RM), blood lactate rose, blood/urine pH fell, and urinary calcium excretion increased via decreased renal tubular calcium reabsorption (fractional excretion rose with unchanged filtered load), accompanied by DECREASED plasma PTH and DECREASED urinary deoxypyridinoline (a marker of osteoclastic bone resorption). Authors speculated non-cell-mediated physicochemical bone dissolution might contribute, but did not directly measure bone calcium loss or chronic BMD effects.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 9338424",
+          "result_count": 1,
+          "summary": "Retrieved PubMed metadata, DOI, and complete abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0610",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Shows acute transient post-resistance-exercise hypercalciuria driven primarily by reduced renal tubular calcium reabsorption alongside DECREASED PTH and DECREASED osteoclastic resorption (urinary deoxypyridinoline); authors merely speculated physicochemical bone dissolution might be involved without measuring bone mineral loss, whereas Peat asserts definitively that exercise lactic acid 'causes calcium loss from bone' (and ignores that resistance training increases BMD long-term)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1071",
+      "doi": "10.1210/endo-119-5-2249",
+      "pmid": "3769870",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/3769870/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Lafeber FP, Schaefer HI, Herrmann-Erlee MP, Wendelaar Bonga SE (1986, Endocrinology 119(5):2249-55). In embryonic mouse calvaria cultures, both PTH and rainbow trout Stannius corpuscle extracts produced dose-dependent stimulation of lactate production, calcium and phosphate release, beta-glucuronidase release, and osteoclastic bone-resorbing activity.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 3769870",
+          "result_count": 1,
+          "summary": "Retrieved PubMed metadata, DOI, and complete abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0610",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports the narrow inline observation Peat cites it for—that PTH stimulates lactate production alongside calcium/phosphate release and osteoclastic resorption in cultured embryonic mouse calvaria."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2018",
+      "doi": "10.1093/jn/130.12.2889",
+      "pmid": "11110842",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/11110842/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Petzke KJ, Elsner A, Proll J, Thielecke F, Metges CC (2000, J Nutr 130(12):2889-96). Adult rats fed casein-based diets for 15 weeks containing 13.8% (adequate, AP), 25.7% (medium, MP), 51.3% (high, HP), or 51.3% without vitamin E (HP-toc). Plasma protein carbonyls and liver TBARS were higher in AP and HP-toc than in MP and HP (P<0.05), and liver GSH was significantly lower in AP (P<0.01). Concluded long-term high casein protein did not increase oxidative stress and unexpectedly adequate (13.8%) protein showed higher oxidative stress markers than MP/HP; bone density, calcium metabolism, and PTH were not measured.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Petzke[au] AND 2000[dp] AND \"oxidative stress\"",
+          "result_count": 1,
+          "summary": "Resolved SRC-2018 to PMID 11110842 with DOI and complete abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0548",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Accurately quotes the exact dietary protein percentages (13.8%, 25.7%, 51.3%) and higher plasma protein carbonyls on the 13.8% casein diet in rats, but extrapolates rat plasma carbonyls/liver TBARS to human age-related bone shrinkage, osteoporosis prevention, and 150–300 g/day human protein targets—none of which Petzke et al. (2000) measured."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3322",
+      "doi": "10.1007/BF01868735",
+      "pmid": "3999119",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/3999119/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Strange K, Phillips JE (1985, J Membr Biol 83(1-2):25-37). Microelectrode study of the anterior rectal salt gland of aquatic mosquito larvae (Aedes dorsalis). Active transepithelial HCO3- secretion and Cl- transport are mediated by specific membrane transport proteins: an apical Cl--selective ion channel, an apical electrogenic HCO3- exit step, and a basolateral DIDS-sensitive 1:1 Cl-/HCO3- exchanger coupling Cl- exit to active HCO3- entry against a 77.1 mV electrochemical gradient. Acetazolamide, DIDS, or serosal CO2/HCO3- removal hyperpolarized the apical membrane and inhibited transport. Directly operates via membrane ion channels and active transporters in an aquatic insect, not pump-free carbonic-acid streaming or CO2 evaporation into air.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 3999119",
+          "result_count": 1,
+          "summary": "Retrieved PubMed metadata, DOI, and complete abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0947",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "mechanism",
+          "fidelity_note": "Direct own-source contradiction on mechanism: Peat's central mechanistic thesis in CLM-0947 is that CO2 Lewis-acid protein binding, outward-streaming carbonic acid, and CO2 evaporation into air drive salt-gland and cellular salt extrusion WITHOUT membrane pumps or transporters. Strange & Phillips (1985)—the sole source linked to CLM-0947—explicitly demonstrates membrane-transporter-driven active transport in an aquatic mosquito larva via a basolateral DIDS-sensitive 1:1 Cl-/HCO3- exchanger, an apical Cl--selective channel, and active HCO3- transport against a 77.1 mV electrochemical gradient (showing only that carbonic anhydrase/CO2 supplies HCO3- substrate to the membrane exchanger, not pump-free CO2 extrusion)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3379",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Orr TG, Johnstone PN, Haden RL (1931, Surg Gynecol Obstet 52:941-944). 'Use of Hypertonic Sodium Chloride Solutions to Stimulate Peristalsis.' Pre-MEDLINE surgical paper confirmed via bibliographic citations (note Peat's typo 'Orr, FG' for Thomas G. Orr); neither an official abstract nor open digitized full text is retrievable from PubMed or open scholarly archives.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Orr TG[au] AND hypertonic AND peristalsis",
+          "result_count": 0,
+          "summary": "Not indexed in PubMed (1931 pre-MEDLINE issue of Surgery, Gynecology & Obstetrics)."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Use of Hypertonic Sodium Chloride Solutions to Stimulate Peristalsis\" Orr Johnstone Haden 1931",
+          "result_count": 4,
+          "summary": "Confirmed bibliographic citation (Orr TG, Johnstone PN, Haden RL, Surg Gynecol Obstet 1931;52:941-944) and secondary historical context on IV hypertonic NaCl for adynamic/paralytic ileus; primary text and abstract not openly retrievable."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0949",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "1931 pre-MEDLINE paper (Surg Gynecol Obstet 52:941-944) confirmed bibliographically (metadata_only), but primary abstract and full text are not retrievable; cannot directly verify its experimental protocol or whether Orr et al. proposed Peat's osmotic smooth-muscle-shrinking mechanism or enema/constipation extrapolation."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3713",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Norman Wingate (N. W.) Pirie (specific publication not cited by Peat). Bibliographic indexing confirms Pirie's landmark leaf-protein publications—including Lancet 1959 (PMID 14433195), Science 1966;152(3730):1701-5 (PMID 5328118), Proc Nutr Soc 1969 (PMID 5786625), and monographs (1971, 1978)—but no specific publication was cited and the indexed 1959–1979 MEDLINE entries lack PubMed abstracts and open full text.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Pirie NW[au] AND \"leaf protein\"",
+          "result_count": 5,
+          "summary": "Confirmed MEDLINE bibliographic records for Pirie's classic leaf-protein articles (PMIDs 14433195, 5328118, 5786625, 4664547), all lacking abstracts."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Pirie\" \"Leaf protein as a human food\" \"Science\" 1966 OR \"1701\" abstract OR summary",
+          "result_count": 6,
+          "summary": "Confirmed Pirie's 1959/1966/1971/1978 leaf-protein advocacy; specific source uncited and primary full text paywalled/unretrieved."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0546",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Peat names Norman Pirie inline without citing a specific publication, and Pirie's classic 1959–1979 leaf-protein articles in MEDLINE have metadata only without abstracts or open full text; cannot score citation fidelity directly against a retrieved primary text."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3714",
+      "doi": "10.1111/j.1442-200X.2009.02811.x",
+      "pmid": "19438827",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/19438827/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Miyazawa T, Itahashi K, Imai T (2009, Pediatr Int 51(2):251-5). Multicenter survey of 145 Japanese high-risk neonatal medical institutions covering 69,796 hospitalized neonates (2004–2005). Diagnosed neonatal cow's milk allergy (NMA) incidence was 0.21% overall and 0.35% in birthweight <1,000 g; GI symptoms prompted suspicion in 80% of units, oral challenge tests were performed in only 15% of institutions, and lymphocyte stimulation tests in 5.5%. Authors concluded that current clinical tests may be INSUFFICIENT to diagnose non-IgE-mediated delayed neonatal cow's milk allergy and urged greater clinician awareness—NOT that cow's milk allergy is overdiagnosed or actually caused by carrageenan or vitamin A/D fortification additives.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Miyazawa[au] AND 2009[dp] AND milk",
+          "result_count": 1,
+          "summary": "Resolved SRC-3714 to PMID 19438827 with DOI and complete abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0987",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Peat accurately transcribes the survey's numbers (69,796 hospitalized newborns, 0.21%, 0.35% for <1 kg, 15% challenge testing, 5.5% LST), but extrapolates a Japanese NICU survey of *neonatal* non-IgE milk allergy (where authors concluded current tests may be *insufficient* to capture delayed non-IgE CMA) into an argument that general cow's milk allergy is rare/unconfirmed and largely attributable to commercial vitamin A/D additives and carrageenan."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3715",
+      "doi": "10.1007/BF02205245",
+      "pmid": "1211312",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/1211312/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Abdullahi SE, De Bastiani G, Nogarin L, Velo GP (1975, Agents Actions 5(4):371-3). In rats subjected to acute carrageenan footpad injection (a standard acute inflammation screening assay), salmon calcitonin (20 MRC U/kg) substantially inhibited paw edema while lowering serum calcium; authors hypothesized that calcitonin-induced hypocalcemia might inhibit prostaglandin synthesis or release. Does not investigate oral dietary carrageenan, dairy allergy, or calcium-disturbance toxicity of food carrageenan.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 1211312",
+          "result_count": 1,
+          "summary": "Retrieved PubMed metadata, DOI, and complete abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0987",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Shows salmon calcitonin inhibits acute injected carrageenan paw edema in rats via hypothesized hypocalcemia-linked prostaglandin suppression; Peat extrapolates a standard pharmacological paw-edema assay into evidence that oral dietary carrageenan in milk causes human toxicity by disturbing calcium metabolism."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3716",
+      "doi": "10.1007/s12272-001-1243-0",
+      "pmid": "18704332",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/18704332/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Halici Z, Suleyman H, Cadirci E (2008, Arch Pharm Res 31(7):891-9). In rats, L-type calcium channel blockers (amlodipine, lacidipine, nicardipine) dose-dependently reduced both carrageenan-induced paw edema (comparable to or greater than indomethacin) and hyaluronidase-induced capillary permeability, demonstrating broad anti-inflammatory effects of CCBs. Does not evaluate dietary carrageenan in milk or show that carrageenan toxicity specifically arises from calcium metabolism disruption.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 18704332",
+          "result_count": 1,
+          "summary": "Retrieved PubMed metadata, DOI, and complete abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0987",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Uses injected carrageenan paw edema and hyaluronidase permeability merely as general inflammation models to demonstrate anti-inflammatory properties of L-type CCBs (alongside indomethacin); does not show that oral carrageenan in dairy products exerts human toxicity by disrupting calcium metabolism."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3717",
+      "doi": "10.1016/j.carres.2007.10.020",
+      "pmid": "18054351",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/18054351/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Janaswamy S, Chandrasekaran R (2008, Carbohydr Res 343(2):364-73). Solid-state X-ray fiber diffraction crystallographic study of iota-carrageenan showing that 15 Ca2+ ions and 64 water molecules cross-link four double helices to drive the solid-state polymorph II-to-III transition in gels. Purely physical-chemical structural study with no biological, toxicological, or clinical data.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 18054351",
+          "result_count": 1,
+          "summary": "Retrieved PubMed metadata, DOI, and complete abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0987",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Purely solid-state X-ray crystallography describing how Ca2+ ions stabilize iota-carrageenan gel helices; extrapolates far beyond structural polymer chemistry to assert that dietary carrageenan causes human toxicity by disturbing physiological calcium metabolism."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3718",
+      "doi": "10.1016/s0091-6749(95)70091-9",
+      "pmid": "7751512",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7751512/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Tarlo SM, Dolovich J, Listgarten C (1995, J Allergy Clin Immunol 95(5 Pt 1):933-6). Single clinical case report of a patient who experienced IgE-mediated anaphylaxis during a barium enema without latex allergy; double-blind skin testing and specific IgE RAST identified carrageenan in the barium enema solution as the allergen, and prior GI symptoms resolved on a carrageenan-free diet. Authors concluded carrageenan is a previously unreported cause of barium-enema anaphylaxis that 'potentially could account for some symptoms related to milk products or baby formula.'",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 7751512",
+          "result_count": 1,
+          "summary": "Retrieved PubMed metadata, DOI, and complete abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0987",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports the specific carrageenan sub-claim—documenting an IgE-mediated 'pseudo-latex' anaphylaxis to carrageenan and explicitly speculating it could account for some dairy/formula symptoms—though as a single case report it does not establish that carrageenan is a frequent cause of commercial milk reactions or support vitamin A/D fortification allergenicity."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3736",
+      "doi": "10.1080/07315724.2009.10719765",
+      "pmid": "19828899",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/19828899/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Hilpert KF, West SG, Bagshaw DM, Fishell V, Barnhart L, et al. (2009, J Am Coll Nutr 28(2):142-9). Randomized 3-period crossover feeding trial (5 weeks each) in 23 stage 1 hypertensive adults comparing dairy-rich fruits & vegetables (D-F&V: 3.4 dairy servings/d), low-dairy F&V (0.4 servings/d), and Western control (0.4 servings/d). Both D-F&V and F&V lowered SBP and DBP identically (~2 mmHg vs control, P<0.05). D-F&V lowered 1,25(OH)2D (P<0.01) and erythrocyte intracellular Ca2+ ((Ca)i, P<0.01), with greater net DBP reduction restricted to a (Ca)i-responder subgroup. Crucially, serum calcium, PARATHYROID HORMONE (PTH), calcitonin, and renin activity were UNCHANGED across all diets.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 19828899",
+          "result_count": 1,
+          "summary": "Retrieved PubMed metadata, DOI, and complete abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0539",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "mechanism",
+          "fidelity_note": "Direct own-source contradiction on mechanism: Peat cites Hilpert et al. (2009) under his thesis that dietary calcium/dairy lowers blood pressure and intracellular calcium primarily by suppressing chronically elevated PTH, whereas Hilpert et al. explicitly measured PTH and found serum calcium, PTH, calcitonin, and renin activity were UNCHANGED (attributing the subgroup (Ca)i and DBP effect to 1,25(OH)2D reduction, and finding identical ~2 mmHg overall BP reductions on dairy-rich and low-dairy F&V diets)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3774",
+      "doi": null,
+      "pmid": "7349769",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7349769/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Watt J, Marcus R (1981, Cancer Detect Prev 4(1-4):129-34). Narrative review of animal feeding/drinking-water studies showing harmful effects of degraded carrageenan (poligeenan) and some undegraded carrageenan preparations in rodents/guinea pigs—including ulcerative colitis-like bowel lesions, mucosal hyperplasia/metaplasia, carcinogen enhancement, and colorectal tumors—noting FDA restriction of degraded carrageenan and urging caution regarding undegraded carrageenan in human food. Reports animal data only; does not demonstrate carrageenan-induced colitis in humans.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 7349769",
+          "result_count": 1,
+          "summary": "Retrieved PubMed metadata and complete abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0987",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Reviews animal (primarily guinea pig/rodent) ulcerative colonic injury from degraded and undegraded carrageenan, whereas Peat invokes it to state that 'Carrageenan has been found to cause colitis and anaphylaxis in humans'—extrapolating animal colitis models to confirmed human clinical colitis."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-4059",
+      "doi": "10.1007/BF01211109",
+      "pmid": "3353494",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/3353494/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Seymour CB, Mothersill C (1988, Radiat Environ Biophys 27(1):49-57). In vitro radiation-survival study in CHO-K1 cells showing that exposing cells to three different inhibitors of glycolysis prior to ionizing radiation REDUCED cell survival in a concentration-dependent manner—matching their prior findings when blocking pyruvate-to-lactate conversion with oxamate or added lactate.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 3353494",
+          "result_count": 1,
+          "summary": "Retrieved PubMed metadata, DOI, and complete abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0404",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "phenomenon",
+          "fidelity_note": "Direct own-source contradiction on phenomenon: Peat explicitly cites Seymour & Mothersill (1988) to assert that 'Blocking the production of lactic acid can make cells more resistant... poisoning its formation could improve cell survival' (altitude-mortality p30), whereas Seymour & Mothersill's abstract reports the exact opposite—glycolysis inhibitors and blocking pyruvate-to-lactate with oxamate REDUCED cell survival after ionizing radiation (radiosensitization, not improved resistance/survival)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-4060",
+      "doi": null,
+      "pmid": "918622",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/918622/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Moret PR, Lutzen U (1977, Schweiz Med Wochenschr 107(44):1585-6). Experimental study in hypoxic rat myocardium (isolated anoxic perfused heart and 3-day 3,454 m altitude hypoxia) showing piridoxilate maintained higher myocardial ATP with much lower lactate production, hypothesized to act similarly to sodium dichloroacetate (activating pyruvate oxidation). Does not demonstrate that lactate or pyruvate physically displace CO2 from mitochondrial proteins or act as direct mitochondrial toxins.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 918622",
+          "result_count": 1,
+          "summary": "Retrieved PubMed metadata and complete abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0404",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Shows piridoxilate (a dichloroacetate-like pyruvate-oxidation activator) preserved myocardial ATP with lower lactate accumulation during hypoxia in rats, but does not show that endogenous lactate or pyruvate directly poison mitochondrial respiration, compete with CO2 for lysine binding sites, or cause a systemic Crabtree effect."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-4061",
+      "doi": "10.1086/517828",
+      "pmid": "9593038",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9593038/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Steele PM, Augustine NH, Hill HR (1998, J Infect Dis 177(5):1418-21). In vitro study in human mononuclear cells showing pathologic lactate concentrations (4–8 mM) alone stimulated TNF-alpha secretion (207% of control, P=0.001) and amplified group B streptococcus-induced TNF-alpha (1,019% of control), IL-1beta, and IL-6 release. Does not investigate mitochondrial respiration, ATP depletion, cell death, or CO2 protein-binding competition.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 9593038",
+          "result_count": 1,
+          "summary": "Retrieved PubMed metadata, DOI, and complete abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0404",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's secondary observation that pathologic lactate concentrations (4–8 mM) can amplify proinflammatory cytokine secretion (TNF-alpha, IL-1beta, IL-6) in human mononuclear cells in vitro, but does not demonstrate suppression of mitochondrial respiration, ATP depletion, mitochondrial degradation, or CO2-binding competition."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,446 @@
+{
+  "sources": [
+    {
+      "source_id": "SRC-0003",
+      "doi": "10.1016/s0140-6736(55)92118-8",
+      "pmid": "14392947",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/14392947/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Davies DL, Shepherd M (1955, Lancet 266(6881):117-120; PMID 14392947; DOI 10.1016/s0140-6736(55)92118-8; note Peat wrote vol. 269). Confirmed MEDLINE and OpenAlex (W2058861638) bibliographic indexing for this early randomized placebo-controlled trial of reserpine in anxious and depressed outpatients, but neither PubMed nor OpenAlex provides an abstract or open-access full text (paywalled 1955 Lancet article). Peer-reviewed historical psychopharmacology analyses (e.g., Baumeister et al., 2003, J Hist Neurosci, PMID 12953623) note that Davies & Shepherd (1955) reported symptomatic improvement in anxious/depressed outpatients treated with reserpine in a 54-patient controlled trial.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Davies DL[au] AND Shepherd M[au] AND reserpine AND 1955[dp]",
+          "result_count": 1,
+          "summary": "Confirmed PMID 14392947 and DOI 10.1016/s0140-6736(55)92118-8 in The Lancet (1955); abstract is null on PubMed."
+        },
+        {
+          "tool_or_db": "OpenAlex",
+          "query": "https://api.openalex.org/works/https://doi.org/10.1016/s0140-6736(55)92118-8",
+          "result_count": 1,
+          "summary": "Confirmed OpenAlex record W2058861638; abstract_inverted_index is null and no open-access full text is available."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Davies\" \"Shepherd\" \"Reserpine in the Treatment of Anxious and Depressed Patients\" Lancet 1955",
+          "result_count": 5,
+          "summary": "Confirmed historical descriptions of Davies & Shepherd (1955) as a 54-patient controlled outpatient trial reporting improvement with reserpine; original Lancet text remains paywalled."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0044",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Only MEDLINE and OpenAlex bibliographic metadata were directly retrievable for Davies & Shepherd (1955, Lancet, PMID 14392947); no abstract or open-access full text is available to verify exact patient outcomes or depression-vs-anxiety breakdown, though secondary historical literature confirms it was an early controlled trial reporting benefit of reserpine in anxious/depressed outpatients."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0005",
+      "doi": "10.1007/s007020050106",
+      "pmid": "9869330",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9869330/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Herneth AM, Steindl P, Ferenci P, Roth E, Hörtnagl H (1998, J Neural Transm (Vienna) 105(8-9):975-986; PMID 9869330; DOI 10.1007/s007020050106). In rats with thioacetamide-induced acute liver failure (hepatic encephalopathy), continuous intravenous branched-chain amino acid (BCAA) infusions (1 and 2 g/kg/24 h) raised the plasma BCAA/aromatic amino acid ratio two- and fourfold, lowered both plasma and brain tryptophan levels across five brain regions, and at the higher dose nearly normalized elevated brain 5-HT, 5-HIAA, and 5-HIAA/5-HT turnover indices.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 9869330",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI 10.1007/s007020050106, and full abstract for Herneth et al. (1998)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0133",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports CLM-0133: intravenous BCAA infusions raised the plasma BCAA/aromatic amino acid ratio 2- to 4-fold, lowered plasma and brain tryptophan, and normalized elevated brain 5-HT and 5-HIAA across five brain regions in acute-liver-failure rats (note: animal intravenous liver-failure model rather than oral dietary BCAAs in healthy humans)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0035",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Bowman WC, Rand MJ (1980), Textbook of Pharmacology, 2nd edition, Oxford: Blackwell Scientific Publications. Confirmed standard British pharmacology textbook bibliographic record via web search; OpenAlex and PubMed contain no digitized chapter text or abstract, so Peat's specific P11 attribution (that LSD produces arousal similar to reticular formation stimulation by facilitating sensory input into the reticular formation) could not be directly verified against the textbook passage.",
+      "search_logs": [
+        {
+          "tool_or_db": "OpenAlex",
+          "query": "https://api.openalex.org/works?search=Textbook+of+Pharmacology+Bowman+Rand&per-page=2",
+          "result_count": 0,
+          "summary": "No digitized full text or abstract indexed in OpenAlex for Bowman & Rand (1980)."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Bowman\" \"Rand\" \"Textbook of Pharmacology\" 1980 LSD serotonin \"reticular\" OR \"antagonist\"",
+          "result_count": 3,
+          "summary": "Confirmed bibliographic record of Bowman & Rand (1980) 2nd ed. (Blackwell Scientific Publications); verbatim textbook passage on LSD and reticular formation was not directly retrievable."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0030",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Print textbook (Bowman & Rand, 1980, 2nd ed.) confirmed bibliographically (metadata_only), but the specific chapter text on LSD, serotonin, and the reticular formation could not be retrieved for direct verification."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0057",
+      "doi": "10.1080/02791072.2002.10399962",
+      "pmid": "12422936",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/12422936/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Goodman N (2002, J Psychoactive Drugs 34(3):263-272; PMID 12422936; DOI 10.1080/02791072.2002.10399962). Theoretical review exploring similarities between LSD effects and nondrug-induced mystical experiences. Describes the serotonergic diffuse neuromodulatory system projecting widely to the neocortex as normally filtering environmental/somatosensory information, and proposes that LSD acts upon this system to open the sensory filter so increased somatosensory data are processed and deemed salient. Does not classify LSD as a peripheral or central serotonin antagonist.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 12422936",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI 10.1080/02791072.2002.10399962, and full abstract for Goodman (2002)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0030",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's narrow P11 attribution that Goodman describes the serotonergic diffuse neuromodulatory system as a sensory filter opened by LSD; however, Goodman's abstract does not characterize LSD as a peripheral or central serotonin antagonist or attribute sensory disinhibition to serotonergic blockade, so enlisting it under Peat's broader central-antagonist thesis extrapolates beyond the source."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0069",
+      "doi": "10.1016/0014-2999(83)90249-2",
+      "pmid": "6873185",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/6873185/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Jacobs BL, Heym J, Rasmussen K (1983, Eur J Pharmacol 90(2-3):275-278; PMID 6873185; DOI 10.1016/0014-2999(83)90249-2). Single-unit electrophysiology in unanesthetized, unrestrained cats showed significant negative correlations between baseline waking discharge rate and neural inhibition following systemic 5-MeO-DMT or LSD across dorsal raphe, nucleus centralis superior, and nucleus raphe pallidus serotonergic neurons. Crucially, the authors explicitly classify LSD and 5-MeO-DMT as 'serotonin agonist drugs' acting via inhibitory autoreceptors on raphe neurons.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 6873185",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI 10.1016/0014-2999(83)90249-2, and full abstract for Jacobs et al. (1983)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0030",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "mechanism",
+          "fidelity_note": "Non-adversarial explicit inline citation in serotonin-disease-aging-inflammation P11 under Peat's thesis that LSD acts functionally as a central serotonin antagonist. Jacobs et al. (1983) explicitly classify LSD (alongside 5-MeO-DMT) as 'serotonin agonist drugs' whose inhibition of raphe firing depends on somatodendritic autoreceptor density—directly contradicting Peat's central serotonin-antagonist mechanism."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0070",
+      "doi": "10.1159/000414570",
+      "pmid": "2891030",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/2891030/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Bibliographic resolver mismatch documented: Peat's bibliography (serotonin-disease-aging-inflammation ref 43) cites Jacobs BL (1987), 'How hallucinogenic drugs work,' American Scientist 75(4):386-392 (Peat wrote pp. 386-91), whereas the automated resolver linked Heym J, Jacobs BL (1987), 'Serotonergic mechanisms of hallucinogenic drug effects,' Monogr Neural Sci 13:55-81 (PMID 2891030; DOI 10.1159/000414570). Neither PMID 2891030 (no PubMed abstract) nor Jacobs (1987, American Scientist; paywalled on JSTOR, no OpenAlex abstract/OA text) had directly retrievable primary text or abstract. Secondary bibliographic summaries note that Jacobs (1987, American Scientist) reviewed the field's shift away from pure raphe-suppression models toward postsynaptic 5-HT2 receptor agonism.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 2891030",
+          "result_count": 1,
+          "summary": "Confirmed PMID 2891030 (Heym & Jacobs 1987, Monogr Neural Sci) has no PubMed abstract and differs from Peat's raw American Scientist 1987 citation."
+        },
+        {
+          "tool_or_db": "OpenAlex",
+          "query": "https://api.openalex.org/works?search=How+hallucinogenic+drugs+work+Jacobs+1987&per-page=2",
+          "result_count": 0,
+          "summary": "No open-access text or abstract indexed in OpenAlex for Jacobs (1987, American Scientist 75:386-392)."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"How Hallucinogenic Drugs Work\" \"Barry L. Jacobs\" \"American Scientist\" 1987 \"5-HT2\" OR \"agonist\" OR \"antagonist\" OR \"raphe\"",
+          "result_count": 6,
+          "summary": "Confirmed bibliographic citation of Jacobs BL (1987, American Scientist 75(4):386-392) and secondary descriptions emphasizing postsynaptic 5-HT2 receptor agonism; primary full text not directly retrieved."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0030",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Neither Peat's actual target article (Jacobs BL, 1987, American Scientist 75:386-392) nor the mismatched resolved record (Heym & Jacobs, 1987, Monogr Neural Sci, PMID 2891030) had directly retrievable primary text or abstract (metadata_only); secondary summaries indicate Jacobs (1987) argued for postsynaptic 5-HT2 agonism rather than serotonin antagonism, but verbatim fidelity cannot be directly scored."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0090",
+      "doi": "10.1080/00365510310003409",
+      "pmid": "15025423",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/15025423/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Spigset O, Kristoffersson A, Mjörndal T (2004, Scand J Clin Lab Invest 64(1):3-8; PMID 15025423; DOI 10.1080/00365510310003409). Used [3H]LSD in vitro solely as a standard radioligand probe to quantify platelet 5-HT2A receptor binding density (Bmax) and dissociation constant (Kd) in 9 carcinoid tumor patients vs controls. Found lower Bmax (17.6 vs 23.9 fmol/mg protein, p=0.007) and higher Kd (1.14 vs 0.71 nmol/L, p=0.03) in carcinoid patients (no effect of 5 bananas/day in healthy volunteers), concluding the results reflect down-regulation of platelet 5-HT2A receptors in response to chronically elevated endogenous serotonin.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 15025423",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI 10.1080/00365510310003409, and full structured abstract for Spigset et al. (2004)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0030",
+          "citation_fidelity": "misrepresents",
+          "contradiction_axis": "none",
+          "fidelity_note": "Peat (serotonin-disease-aging-inflammation P9) claims lower [3H]LSD binding in carcinoid patients 'support[s] the idea of antagonism between the substances' (LSD and serotonin). In reality, Spigset et al. used [3H]LSD strictly as an in vitro radioligand assay of platelet 5-HT2A receptor density and explicitly concluded the reduced Bmax reflects chronic 5-HT-induced receptor down-regulation, providing zero evidence that LSD acts as a pharmacological antagonist of serotonin."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0091",
+      "doi": "10.1126/science.451617",
+      "pmid": "451617",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/451617/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Trulson ME, Jacobs BL (1979, Science 205(4405):515-518; PMID 451617; DOI 10.1126/science.451617). Simultaneously recorded dorsal raphe serotonergic unit activity and behavior after LSD administration in freely moving cats to test whether LSD's behavioral effects are mediated by raphe firing depression. While LSD depressed raphe firing, the study demonstrated three critical dissociations undermining simple raphe-suppression mediation: (i) low LSD doses produced marked behavioral effects with only small raphe decreases; (ii) behavioral effects outlasted raphe firing depression; and (iii) during behavioral tolerance to LSD, raphe neurons remained at least as suppressed by LSD as in the nontolerant condition.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 451617",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI 10.1126/science.451617, and full abstract for Trulson & Jacobs (1979)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0030",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "mechanism",
+          "fidelity_note": "Non-adversarial explicit inline citation in serotonin-disease-aging-inflammation P11 arguing that LSD's psychological and arousal effects arise from depressing raphe serotonergic firing. While Trulson & Jacobs (1979) confirmed LSD depresses raphe firing, the paper's central experimental conclusion—three major dissociations in dose sensitivity, time course, and tolerance—directly contradicts Peat's causal mechanism that raphe suppression mediates LSD's behavioral and psychological effects."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0117",
+      "doi": null,
+      "pmid": "10721094",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/10721094/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Gross B, Ronen N, Honigman S, Livne E (1999, Adv Exp Med Biol 467:507-516; PMID 10721094). Female CD-1 rats fed 20% casein diets supplemented with extreme doses of 1%, 2%, or 5% L-tryptophan for 3-12 weeks showed slowed weight gain and increased connective tissue plus inflammatory cell proliferation in lung, spleen, and gastrocnemius muscle, with zero mortality from Trp alone. Crucially, inhibiting serotonin synthesis with p-CPA (tryptophan hydroxylase inhibitor) to divert Trp into the kynurenine pathway caused substantial mortality, alopecia, skin changes, and augmented tissue damage. Authors acknowledged epidemic studies implicated the contaminant EBT in EMS and concluded excessive Trp/kynurenine metabolites could amplify some pathological features of EMS.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 10721094",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata and full abstract for Gross et al. (1999)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0254",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's specific animal citation that high-dose dietary L-tryptophan (1-5% diet) induced connective-tissue expansion and inflammatory cell proliferation in rat lung, spleen, and muscle; however, Peat extrapolates an extreme-dose rat model (which lacked peripheral eosinophilia/full EMS and showed worse pathology and mortality when serotonin synthesis was blocked with p-CPA to drive kynurenines) to dispute the contaminant etiology of human EMS, which Gross et al. themselves acknowledged."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0173",
+      "doi": "10.1002/ana.410220318",
+      "pmid": "2445259",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/2445259/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Kish SJ, Shannak K, Hornykiewicz O (1987, Ann Neurol 22(3):386-389; PMID 2445259; DOI 10.1002/ana.410220318). Postmortem neurochemical mapping of Huntington's disease (HD) striatum found elevated mean concentrations of serotonin and 5-HIAA in most caudate/putamen subdivisions alongside reduced dopamine and HVA (with normal levels in nucleus accumbens and substantia nigra). Crucially, the authors explicitly stated that 'the above-normal serotonin can most likely be accounted for by striatal atrophy,' while speculating from animal data that relative striatal 5-HT excess might secondarily facilitate neurodegeneration.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Kish[au] AND 1987[dp] AND (Huntington OR chorea OR serotonin)",
+          "result_count": 1,
+          "summary": "Resolved exact target paper PMID 2445259 (Kish, Shannak & Hornykiewicz, 1987, Ann Neurol) and retrieved full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0075",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports the narrow empirical statement that postmortem striatal serotonin concentrations were elevated in Huntington's disease patients; however, Kish et al. explicitly attributed the elevation primarily to striatal tissue atrophy concentrating spared serotonergic terminals—not to excess serotonin causing Huntington's chorea."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0174",
+      "doi": null,
+      "pmid": "200412",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/200412/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Agnoli A, Casacchia M, Ruggieri S (1977, Encephale 3(4):337-345; PMID 200412). Acute and chronic neuropharmacological trial in 7 patients with degenerative hypotonic-hyperkinetic chorea (including Huntington's chorea). Chronic treatment tested haloperidol, para-chlorophenylalanine (PCPA, a serotonin synthesis inhibitor), and bromocriptine. Reported positive effects with both bromocriptine and the D2 antagonist haloperidol, but NO effect from serotonin depletion with PCPA ('shows any [i.e., no] effect of PCPA'), concluding: 'Our results confirm a DA/GABA interaction in the pathogenesis of degenerative chorea.'",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Agnoli[au] AND 1977[dp] AND (bromocriptine OR Huntington OR chorea)",
+          "result_count": 2,
+          "summary": "Resolved exact target paper PMID 200412 (Agnoli, Casacchia & Ruggieri, 1977, Encephale) and retrieved full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0075",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "mechanism",
+          "fidelity_note": "Non-adversarial explicit inline citation in serotonin-depression-aggression P18 under Peat's thesis that excess serotonin produces Huntington's chorea responsive to antiserotonin/dopaminergic bromocriptine. Although Agnoli et al. (1977) did report positive results with bromocriptine (and equally with the dopamine antagonist haloperidol) in 7 patients, they directly tested serotonin depletion via PCPA and found no effect, concluding degenerative chorea reflects a DA/GABA interaction—directly contradicting Peat's serotonergic mechanism."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0178",
+      "doi": "10.1016/j.exer.2005.03.021",
+      "pmid": "15949800",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/15949800/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "George A, Schmid KL, Pow DV (2005, Exp Eye Res 81(5):616-625; PMID 15949800; DOI 10.1016/j.exer.2005.03.021). Investigated retinal serotonin in 7-day-old chicks exposed to -15 D lens-induced myopia (LIM) or form-deprivation myopia (FDM); did NOT test darkness. Daily intravitreal combination 5-HT antagonists inhibited LIM by ~50% (p<0.01; selective 5-HT2 antagonist mianserin slightly less), and LIM eyes had 12.5% more central retinal 5-HT amacrine cells. However, 5-HT antagonists had NO effect on FDM (-8.88 vs -9.28 D), and high-dose exogenous 5-HT itself also inhibited LIM (-9.30 vs -13.19 D). Authors concluded that while manipulations alter eye growth, 'the role of this transmitter system within this process remains unclear.'",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "George A[au] AND Schmid KL[au] AND serotonin AND myopia",
+          "result_count": 1,
+          "summary": "Resolved exact target paper PMID 15949800 (George, Schmid & Pow, 2005, Exp Eye Res) and retrieved full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0188",
+          "citation_fidelity": "misrepresents",
+          "contradiction_axis": "none",
+          "fidelity_note": "While George et al. (2005) did show ~50% inhibition of chick -15 D lens-induced myopia (LIM) by intravitreal 5-HT antagonists and a 12.5% increase in central retinal 5-HT amacrine cells, Peat misrepresents its scope and certainty by adding 'darkness' (never tested by George et al.), implying protection against form-deprivation blurring (which George et al. found was unaffected by 5-HT antagonists), omitting that high-dose exogenous serotonin itself inhibited LIM, and omitting the authors' explicit conclusion that serotonin's role remains unclear."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0445",
+      "doi": "10.1093/carcin/20.3.493",
+      "pmid": "10190567",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/10190567/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Duranton B, Freund JN, Galluser M, Schleiffer R, Gossé F, Bergmann C, Hasselmann M, Raul F (1999, Carcinogenesis 20(3):493-497; PMID 10190567; DOI 10.1093/carcin/20.3.493). In azoxymethane-treated Wistar rats, adding 1% L-methionine to an isoenergetic diet for 12 weeks stimulated ileal crypt cell proliferation, doubled colonic aberrant hyperproliferative crypts and induced colon tumors, accompanied by elevated S-adenosylmethionine decarboxylase activity, increased spermidine and spermine formation, and Cdx-1 upregulation. Did not study bacterial endotoxin, tryptophan, or gelatin.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 10190567",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI 10.1093/carcin/20.3.493, and full abstract for Duranton et al. (1999)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0443",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports the specific rat biochemical finding that dietary L-methionine supplementation increases intestinal spermidine and spermine synthesis via S-adenosylmethionine decarboxylase and promotes azoxymethane-induced colon carcinogenesis; however, Duranton et al. never investigated bacterial endotoxin, dietary tryptophan, or protective effects of gelatin."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1106",
+      "doi": "10.1055/s-0029-1224152",
+      "pmid": "19609845",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/19609845/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Kaji H, Hisa I, Inoue Y, Sugimoto T (2010, Exp Clin Endocrinol Diabetes 118(6):371-376; PMID 19609845; DOI 10.1055/s-0029-1224152). Cross-sectional study of 116 female patients with primary hyperparathyroidism (pHPT) and 116 age-matched controls. Lower serum LDL-cholesterol was independently associated with vertebral fracture risk in pHPT women after adjusting for age, body size, renal function, bone parameters, and disease severity. Notably, however, serum LDL-cholesterol was NEGATIVELY correlated with femoral-neck BMD Z-score in the same study. Did not evaluate HDL-bone protection, LRP5, or intestinal serotonin.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 19609845",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI 10.1055/s-0029-1224152, and full abstract for Kaji et al. (2010)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0619",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Accurately reflects Kaji et al.'s narrow finding that lower serum LDL-C independently predicted vertebral fractures in 116 women with primary hyperparathyroidism; however, Peat generalizes from a specialized endocrine-disease cohort to general bone strength, omits that LDL-C was negatively correlated with femoral-neck BMD Z-score in the same paper, and adds unreferenced HDL, LRP, and gut-serotonin claims absent from Kaji et al."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3830",
+      "doi": null,
+      "pmid": "6226535",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/6226535/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Rusakov DIu, Val'dman AV (1983, Farmakol Toksikol 46(5):107-111; PMID 6226535, Russian article with verified English abstract on PubMed). Evaluated the forced swimming test across mouse strains and rats for screening tricyclic, atypical, and MAO-A antidepressants vs non-antidepressants (haloperidol, diazepam, pentobarbital). Crucially, the authors explicitly distinguished psychostimulants from antidepressants: 'Psychostimulants (amphetamine, caffeine) dramatically increased the time of active swimming. The effect lasted throughout all the 30 minutes of testing, which is not characteristic for antidepressants.'",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 6226535",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata and full English abstract for Rusakov & Val'dman (1983)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1010",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "both",
+          "fidelity_note": "Non-adversarial bibliography citation (caffeine ref 22, where Peat even reproduced the abstract verbatim) invoked to claim caffeine 'reverses the state of helplessness or despair, often more effectively than so-called antidepressants.' Rusakov & Val'dman explicitly concluded that caffeine and amphetamine's sustained 30-minute increase in active swimming is a nonspecific psychostimulant effect 'which is not characteristic for antidepressants'—directly contradicting Peat on both phenomenon (true antidepressant despair reversal vs psychostimulant false positive) and mechanism."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-4207",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": "https://theauthoritarians.org/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Altemeyer B (2006), The Authoritarians, self-published monograph (University of Manitoba / theauthoritarians.org). Confirmed bibliographic existence and summary of Altemeyer's book defining Right-Wing Authoritarianism (RWA) via authoritarian submission, authoritarian aggression, and conventionalism and discussing compartmentalized/contradictory thinking and dogmatism. Direct programmatic download of the full PDF from theauthoritarians.org returned HTTP 403 (not bypassed) and OpenAlex contained no full text, so retrieval_status is recorded as metadata_only.",
+      "search_logs": [
+        {
+          "tool_or_db": "curl",
+          "query": "https://theauthoritarians.org/wp-content/uploads/2024/08/TheAuthoritarians.pdf",
+          "result_count": 0,
+          "summary": "Direct HTTP HEAD request returned HTTP 403; access gate not bypassed."
+        },
+        {
+          "tool_or_db": "OpenAlex",
+          "query": "https://api.openalex.org/works?search=The+Authoritarians+Altemeyer+2006&per-page=2",
+          "result_count": 0,
+          "summary": "No full text or abstract available via OpenAlex API."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "site:theauthoritarians.org \"compartmentalized\" OR \"contradictory\" OR \"conventionalism\" OR \"dogmatic\"",
+          "result_count": 11,
+          "summary": "Confirmed Bob Altemeyer's 2006 monograph on theauthoritarians.org covers the three RWA traits, compartmentalized contradictory thinking, and dogmatism; full PDF not directly read."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1064",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Full text of Altemeyer (2006, The Authoritarians) could not be directly retrieved programmatically (HTTP 403, not bypassed; metadata_only), so direct passage-level fidelity cannot be scored—though web bibliographic summaries and Altemeyer's peer-reviewed publications corroborate his three RWA traits and claims on dogmatism and compartmentalized thinking (note also that the 1960s Miller Analogies Test study in CLM-1064 is an unnamed external anecdote, not from Altemeyer)."
+        }
+      ]
+    }
+  ]
+}
