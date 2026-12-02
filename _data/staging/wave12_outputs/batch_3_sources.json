@@ -1,0 +1,534 @@
+{
+  "sources": [
+    {
+      "source_id": "SRC-0029",
+      "doi": "10.1136/vr.c502",
+      "pmid": "20118469",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/20118469/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Alberghina D, Giannetto C, Visser EK, Ellis AD (2010, Vet Rec 166(5):133-6). Measured plasma tryptophan (TRP) and serotonin (5-HT) in 36 trained Dutch warmblood horses after 8 weeks on a high-fibre (n=18) vs. high-starch (n=18) diet, sampled at rest 3 h post-feeding. Plasma 5-HT (P<0.05) and plasma pH (P<0.01) were significantly higher in horses fed the high-fibre diet than the high-starch diet, and plasma TRP was higher in mares than geldings (P<0.05). Bacterial toxins, endotoxin, gut irritation, and anxiety/aggression were not measured.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 20118469",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI 10.1136/vr.c502, and full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0222",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's narrow observation that a high-fibre diet produced higher circulating plasma 5-HT than a high-starch diet in horses. However, Alberghina et al. did not measure bacterial toxins, endotoxin, gut irritation, or anxiety/aggression, and actually found higher plasma pH on the high-fibre diet versus lower plasma pH and lower 5-HT on the high-starch diet—undermining Peat's broader thesis that both fermentable fibers and starchy grains drive gut irritation and toxic hyper-serotonergic stress."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0047",
+      "doi": "10.1152/ajpendo.00102.2006",
+      "pmid": "17179393",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/17179393/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Figueiredo HF, Ulrich-Lai YM, Choi DC, Herman JP (2007, Am J Physiol Endocrinol Metab 292(4):E1173-82). In restraint-stressed ovariectomized (OVX) female rats, physiological estradiol (E2) enhanced plasma corticosterone responses, but markedly attenuated stress-induced hypothalamic PVN c-fos expression and inhibited plasma ACTH responses—central inhibitory effects mimicked by progesterone alone or with E2 without changing basal PVN CRH mRNA. In dexamethasone-blocked OVX rats challenged with exogenous ACTH, E2 markedly enhanced plasma and adrenal corticosterone responses, proving E2 potentiates stress glucocorticoids via peripheral adrenal ACTH sensitivity rather than increased ACTH or serotonergic mechanisms (serotonin was not measured).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 17179393",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI 10.1152/ajpendo.00102.2006, and full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0202",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "mechanism",
+          "fidelity_note": "Peat cites Figueiredo et al. (2007) to assert that females have reduced serotonin uptake prolonging serotonergic signaling, 'which increases glucocorticoids and ACTH.' While Figueiredo et al. confirm E2 enhances corticosterone responses to acute restraint stress in female rats, their own data directly contradict Peat's mechanism and ACTH claim: E2 markedly attenuated hypothalamic PVN activation and inhibited plasma ACTH responses (mimicked by progesterone), demonstrating that E2 raises corticosterone via peripheral adrenal sensitivity to ACTH rather than elevated ACTH or prolonged central serotonergic activity (serotonin was never measured)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0064",
+      "doi": "10.1016/j.physbeh.2004.04.002",
+      "pmid": "15276799",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/15276799/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Hanstock TL, Clayton EH, Li KM, Mallet PE (2004, Physiol Behav 82(2-3):357-68). Thirty-six male Wistar rats were fed commercial chow, a soluble carbohydrate (SC) diet, or a fermentable carbohydrate (FC) diet and tested on social interaction and light/dark emergence tasks. Rats on the FC diet exhibited higher caecal lactic acid and volatile fatty acid (VFA) concentrations accompanied by increased anxiety-like behavior (less time in the light compartment) and aggression (increased fighting). Crucially, these behavioral associations occurred regardless of prefrontal cortex (PFC) dopamine and 5-HT concentrations; bacterial endotoxin and blood serotonin were not measured.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 15276799",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI 10.1016/j.physbeh.2004.04.002, and full abstract."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Hanstock\" \"2004\" \"Anxiety and aggression associated with the fermentation\" \"pectin\" OR \"endotoxin\" OR \"diet\" OR \"serotonin\"",
+          "result_count": 2,
+          "summary": "Confirmed study focus on caecal lactic acid/VFA acidosis rather than endotoxin or systemic serotonin."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0222",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports the rat behavioral observation that hindgut carbohydrate fermentation raising caecal lactic acid and VFAs is associated with increased anxiety-like behavior and aggression. However, Hanstock et al. did not measure bacterial endotoxin, gut irritation, or circulating blood serotonin, did not specifically indict pectins/fructooligosaccharides as bacterial-toxin generators, and explicitly reported that anxiety and aggression increased regardless of prefrontal cortex 5-HT concentrations (proposing acidosis rather than serotonergic mediation)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0071",
+      "doi": "10.1001/archpsyc.62.5.529",
+      "pmid": "15867106",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/15867106/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Kendler KS, Kuhn JW, Vittum J, Prescott CA, Riley B (2005, Arch Gen Psychiatry 62(5):529-35). Population-based study of 549 adult male and female twins examining interactions between 5-HTTLPR serotonin transporter genotype and stressful life events (SLEs) predicting major depression and generalized anxiety syndrome. Individuals homozygous for the short (SS) 5-HTTLPR allele showed greater sensitivity to the depressogenic effects of SLEs—specifically common low-threat events—than SL or LL genotypes, with no genotype-by-SLE interaction for generalized anxiety syndrome. The authors explicitly concluded that replication of these results was needed.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 15867106",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI 10.1001/archpsyc.62.5.529, and full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0202",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Accurately summarizes Kendler et al.'s (2005) reported twin-study finding that 5-HTTLPR SS homozygotes (the lower-transcribing serotonin transporter variant associated with reduced SERT expression in vitro) exhibited heightened vulnerability to stress-induced major depression, particularly after mild/low-threat stressors. Note that Kendler et al. assayed genotype rather than direct cellular serotonin uptake, found no effect for generalized anxiety, and explicitly called for replication."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0089",
+      "doi": "10.1093/cercor/bhq003",
+      "pmid": "20139149",
+      "pmcid": "PMC2951843",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/20139149/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Shansky RM, Hamo C, Hof PR, Lou W, McEwen BS, Morrison JH (2010, Cereb Cortex 20(11):2560-7). Retrograde-tracing morphometric study in ovariectomized (OVX) female rats treated with estradiol or vehicle and subjected to 10 days of 2-h immobilization stress or rest. Estradiol interacted with stress to increase apical dendritic length at intermediate branches and spine density specifically in basolateral amygdala (BLA)-projecting layer III medial prefrontal cortex neurons (which were resilient in male rats), and also increased spine density in unstressed animals. Serotonin, serotonin uptake, ACTH, and glucocorticoids were not measured.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 20139149",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI 10.1093/cercor/bhq003, PMCID PMC2951843, and full abstract."
+        },
+        {
+          "tool_or_db": "ncbi_pmc_efetch",
+          "query": "db=pmc&id=PMC2951843",
+          "result_count": 1,
+          "summary": "Returned metadata-only XML (7,871 bytes, publisher restricts XML body); zero mention of serotonin, uptake, ACTH, or glucocorticoids in abstract/metadata."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0202",
+          "citation_fidelity": "misrepresents",
+          "contradiction_axis": "none",
+          "fidelity_note": "Peat cites Shansky et al. (2010) inline alongside Figueiredo et al. (2007) to claim that females 'have reduced uptake of serotonin (prolonging its effects), which increases glucocorticoids and ACTH.' While Shansky et al. show estrogen increases stress-induced dendritic remodeling in female rat mPFC-to-BLA projection neurons, the study never measured serotonin, serotonin reuptake, glucocorticoids, or ACTH."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0093",
+      "doi": "10.1271/bbb.62.816",
+      "pmid": "9614715",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9614715/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Yokogoshi H, Mochizuki M, Saitoh K (1998, Biosci Biotechnol Biochem 62(4):816-7). Following administration of L-theanine to rats, brain tryptophan concentration significantly increased or tended to increase, whereas brain serotonin (5-HT) and 5-hydroxyindoleacetic acid (5-HIAA) concentrations decreased. Experiments using inhibitors of serotonin metabolism led the authors to speculate that theanine both reduced brain serotonin synthesis and increased serotonin degradation.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 9614715",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI 10.1271/bbb.62.816, and full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0237",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Peat's statement that L-theanine 'has been reported to decrease the amount of serotonin in the brain, probably by decreasing its synthesis and increasing its degradation' closely paraphrases Yokogoshi et al.'s (1998) abstract and mechanistic speculation in rats."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0094",
+      "doi": "10.1271/bbb.59.615",
+      "pmid": "7539642",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7539642/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Yokogoshi H, Kato Y, Sagesaka YM, Takihara-Matsuura T, Kakuda T, Takeuchi N (1995, Biosci Biotechnol Biochem 59(4):615-8). Intraperitoneal administration of L-theanine (0, 500, 1000, 1500, 2000 mg/kg) to spontaneously hypertensive rats (SHR) and Wistar Kyoto (WKY) rats significantly and dose-dependently decreased brain 5-hydroxyindole levels in both strains, and significantly lowered blood pressure in SHR (but not WKY) at high doses (1500–2000 mg/kg), whereas structurally similar glutamine had no effect on blood pressure or heart rate.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 7539642",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI 10.1271/bbb.59.615, and full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0237",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports the finding that L-theanine reduces brain 5-hydroxyindole concentrations in rats, though at supraphysiological intraperitoneal doses (500–2000 mg/kg) far above dietary tea exposure."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0140",
+      "doi": "10.1016/0006-8993(75)90290-5",
+      "pmid": "1079743",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/1079743/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Neckers L, Sze PY (1975, Brain Res 93(1):123-32). A single intraperitoneal injection of hydrocortisone acetate (20 mg/kg) in mice accelerated whole-brain 5-HT accumulation following MAO inhibition with pargyline without altering tryptophan hydroxylase or 5-HTP decarboxylase activity. Brain tryptophan rose 50% within 1 h, localized mainly in nerve endings, and in vitro hydrocortisone (10^-5–10^-7 M) or corticosterone (10^-5 M) stimulated L-[3H]-tryptophan uptake into brain synaptosomes (whereas androgenic and progesterone-like steroids were ineffective).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 1079743",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI 10.1016/0006-8993(75)90290-5, and full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0284",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports Peat's assertion that acute hydrocortisone (cortisol) increases brain serotonin formation in mice via enhanced synaptosomal tryptophan uptake (note: Peat's inline citation 'Neckers and Sze, 1976' conflates Neckers & Sze 1975 with solo-authored Sze 1976)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0159",
+      "doi": null,
+      "pmid": "15419",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/15419/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Sze PY (1976, Adv Biochem Psychopharmacol 15:251-65). Review proposing two loci of glucocorticoid action on brain serotonergic neurons in rodents: (1) an immediate direct action at concentrations >10^-7 M stimulating tryptophan uptake by brain synaptosomes to accelerate 5-HT synthesis, and (2) a slower permissive requirement for glucocorticoids in developmental and drug-induced (reserpine, ethanol) increases in brain tryptophan hydroxylase activity.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 15419",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata and full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0284",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports acute and permissive glucocorticoid promotion of brain 5-HT synthesis in rodent models (conflated in Peat's inline citation as 'Neckers and Sze, 1976')."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0184",
+      "doi": "10.1210/endo-117-2-662",
+      "pmid": "4017953",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/4017953/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Sapolsky RM, Donnelly TM (1985, Endocrinology 117(2):662-6). Aged male rats exhibit delayed termination of the adrenocortical stress response and consequently hypersecrete corticosterone during the post-stress period. Stress-induced growth of tumors derived from virally transformed fetal rat cells was accelerated in aged rats, and mimicking the aged post-stress corticosterone profile in young rats via exogenous steroid administration similarly accelerated tumor growth. Brain serotonin was not measured.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 4017953",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI 10.1210/endo-117-2-662, and full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0282",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports the cited observation that aged male rats have an impaired ability to shut off post-stress glucocorticoid (corticosterone) secretion, but Sapolsky & Donnelly (1985) did not measure brain serotonin or link delayed glucocorticoid termination to rising brain serotonin in aging."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0679",
+      "doi": null,
+      "pmid": "830422",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/830422/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Jones LA, Bern HA (1977, Cancer Res 37(1):67-75). Neonatal female BALB/cfC3H mice received 5 daily injections of 17beta-estradiol and/or progesterone (100 ug/day) starting within 36 h of birth; half were ovariectomized at day 40 and all were killed at 12 months. Progesterone alone induced ovary-dependent persistent vaginal cornification, vaginal/cervical hyperplastic downgrowths and lesions (less frequent than estradiol alone), and—like low-dose estradiol and combined E2+P4—earlier onset and higher incidence of mammary tumors. Crucially, in mice ovariectomized at day 40, normal mammary development did not occur and mammary tumors failed to appear regardless of neonatal treatment.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 830422",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata and full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0517",
+          "citation_fidelity": "misrepresents",
+          "contradiction_axis": "none",
+          "fidelity_note": "Adversarial citation: Peat explicitly critiques Jones & Bern (1977) as confounded by 0.02 mL/day sesame oil volume and presumed unabsorbed progesterone crystals causing local tissue irritation (not scored as 'contradicts' because Peat explicitly disagrees with the paper). However, Peat misrepresents the study's design and causal evidence by omitting that (1) Jones & Bern included vehicle controls yet saw earlier onset and higher mammary tumor incidence specifically with neonatal progesterone/estradiol, and (2) day-40 ovariectomy completely abolished mammary tumorigenesis in all neonatal treatment groups—demonstrating an ovary-dependent endocrine imprinting mechanism rather than non-specific local oil or crystal irritation."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0704",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "unretrievable",
+      "source_findings_summary": "Unpublished pre-meeting letter attributed by Ray Peat to endocrinologist Richard A. Edgren sent to California's Proposition 65 / OEHHA scientific advisory committee prior to its progesterone carcinogenicity hearing (progesterone was listed under Prop 65 in January 1988). Not digitized or publicly retrievable on oehha.ca.gov or open scholarly archives outside Ray Peat's own essay and mirrors.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Richard Edgren\" OEHHA progesterone carcinogenicity letter \"oral study\"",
+          "result_count": 7,
+          "summary": "Returned only raypeat.com and secondary mirrors quoting Peat; no primary copy of Edgren's letter."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "site:oehha.ca.gov progesterone \"1988\" OR \"1989\" OR \"2004\" OR \"2005\" OR \"2006\" \"Richard Edgren\" OR \"Edgren\"",
+          "result_count": 4,
+          "summary": "Found OEHHA's August 2004 progesterone hazard identification document citing Peterson & Edgren (1965), but not Edgren's pre-meeting letter or 1987/1988 SAP correspondence."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Careful evaluation of data from a properly conducted oral study\" -raypeat",
+          "result_count": 4,
+          "summary": "Returned only raypeat.com references; exact quoted sentence is not archived in any independent online document."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0517",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Richard Edgren's unpublished pre-meeting letter to the California Proposition 65 / OEHHA committee could not be retrieved from OEHHA archives or independent scholarly databases; Peat's quoted sentence and its surrounding context cannot be independently verified."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0705",
+      "doi": "10.1016/0041-008x(73)90054-9",
+      "pmid": "4735809",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/4735809/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Capel-Edwards K, Hall DE, Fellowes KP, Vallance DK, Davies MJ, Lamb D, Robertson WB (1973, Toxicol Appl Pharmacol 24(3):474-488). Bibliographic indexing confirmed via PubMed (PMID 4735809) and DOI 10.1016/0041-008x(73)90054-9, but PubMed holds no abstract and the 1973 paywalled Elsevier full text is not openly retrievable.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 4735809",
+          "result_count": 1,
+          "summary": "Confirmed PubMed metadata and DOI 10.1016/0041-008x(73)90054-9; abstract is null."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Capel-Edwards\" \"Long-term administration of progesterone to the female beagle dog\" \"sterile abscesses\" OR \"vehicle\" OR \"subcutaneous\"",
+          "result_count": 5,
+          "summary": "Confirmed bibliographic citation in Toxicol Appl Pharmacol (1973); only raypeat.com and mirrors contained the quoted sterile-abscess/vehicle excerpts; full text paywalled."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0517",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Only bibliographic metadata exists in PubMed (no abstract; 1973 full text paywalled). Peat misdates the study as '1962' in prose (P81), and his quoted claims regarding benzyl alcohol/ethanol/ethyl oleate solvent crystallization, 518 daily 4 mL injections, sterile abscesses, and liver/kidney enlargement cannot be verified without retrieving the paywalled full text."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0706",
+      "doi": "10.1111/j.1600-0773.1983.tb01104.x",
+      "pmid": "6135293",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/6135293/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Svendsen O (1983, Acta Pharmacol Toxicol (Copenh) 52(4):298-304). Investigated local muscle damage in rabbits 3 days after 2 mL intramuscular injection of neuroleptic drugs formulated in aqueous solution versus oily vehicles (Viscoleo, sesame oil, methyl oleate, or squalane). All aqueous preparations produced large areas of necrotic muscle tissue at the injection site; crucially, Viscoleo almost completely neutralized this local muscle damage, and sesame oil, methyl oleate, and squalane vehicles also neutralized the local damaging effect (though less completely than Viscoleo).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 6135293",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI 10.1111/j.1600-0773.1983.tb01104.x, and full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0517",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "phenomenon",
+          "fidelity_note": "Peat lists Svendsen (1983) in his bibliography alongside his argument that oily injection vehicles (sesame oil, ethyl oleate, vegetable oils) produce severe local tissue damage and sterile abscesses. Svendsen's actual results directly contradict this claim: aqueous neuroleptic formulations caused large necrotic muscle lesions in rabbits, whereas oily vehicles—specifically Viscoleo, sesame oil, methyl oleate, and squalane—neutralized and reduced local muscle damage."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3683",
+      "doi": null,
+      "pmid": "11121511",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/11121511/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Elenkov IJ, Wilder RL, Chrousos GP, Vizi ES (2000, Pharmacol Rev 52(4):595-638). Comprehensive review of sympathetic nervous system (SNS)–immune interactions. Sympathetic norepinephrine and circulating epinephrine acting via the beta2-adrenoceptor–cAMP–PKA pathway inhibit type 1/proinflammatory cytokines (IL-12, TNF-alpha, IFN-gamma) while stimulating type 2/anti-inflammatory cytokines (IL-10, TGF-beta), systemically suppressing Th1 cellular immunity and shifting toward Th2 humoral immunity. However, the authors explicitly note that locally, under certain conditions, catecholamines can boost regional inflammation by inducing IL-1, TNF-alpha, and IL-8, and discuss SNS effects on tumor growth. Histamine and serotonin are not categorized as parasympathetic proliferative mediators.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 11121511",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata and full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0983",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's sub-claim that sympathetic catecholamines via beta2-adrenoceptor/cAMP/PKA signaling inhibit systemic Th1 proinflammatory cytokines (IL-12, TNF-alpha, IFN-gamma) and elevate IL-10. However, Elenkov et al. explicitly qualify that catecholamines can stimulate local IL-1/TNF-alpha/IL-8 inflammation and suppress Th1 cellular immunity (which does not straightforwardly restrain tumors), and provide no support for Peat's classification of histamine and serotonin as parasympathetic proliferative agents."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3684",
+      "doi": "10.1152/ajpcell.2000.279.5.C1665",
+      "pmid": "11029315",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/11029315/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Yan L, Herrmann V, Hofer JK, Insel PA (2000, Am J Physiol Cell Physiol 279(5):C1665-74). In wild-type murine S49 T-lymphoma cells (derived from immature CD4+/CD8+ thymocytes), beta-adrenergic receptor activation and cAMP-elevating agents (8-bromo-cAMP, cholera toxin, forskolin) induce growth arrest and apoptosis via Gs-alpha and protein kinase A (PKA), an effect blocked by Bcl-2 overexpression. The authors note that beta-AR/cAMP signaling regulates growth across cell types and promotes cell death in some cells, specifically suggesting a mechanism for controlling immature T-cell proliferation.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Yan Herrmann Insel S49 lymphoma beta-adrenergic 2000 -> --pmids 11029315",
+          "result_count": 1,
+          "summary": "Resolved PMID 11029315 and DOI 10.1152/ajpcell.2000.279.5.C1665 and retrieved full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0983",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports the specific mechanistic sub-claim that beta-adrenergic/cAMP/PKA signaling causes growth arrest and apoptosis in immature murine S49 T-lymphoma cells in vitro, but Peat generalizes this lineage-specific thymocyte/lymphoma apoptosis into a broad rule that adrenaline and sympathetic nerves generally restrain cell division."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3685",
+      "doi": "10.1097/00024382-200014010-00011",
+      "pmid": "10909895",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/10909895/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Wu CC, Liao MH, Chen SJ, Chou TC, Chen A, Yen MH (2000, Shock 14(1):60-7). In LPS-endotoxemic anesthetized rats and mice, pretreatment with the selective beta2-agonist terbutaline inhibited TNF-alpha production, attenuated iNOS expression and nitric oxide (nitrite/nitrate) overproduction, enhanced anti-inflammatory IL-10 release, prevented delayed hypotension and vascular hyporeactivity to norepinephrine, reduced lung and liver neutrophil infiltration, and improved survival in severe murine endotoxemia.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Terbutaline prevents circulatory failure mitigates mortality rodents endotoxemia",
+          "result_count": 1,
+          "summary": "Resolved PMID 10909895 and DOI 10.1097/00024382-200014010-00011 and retrieved full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0983",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's mechanistic sub-claim that beta2-adrenergic/cAMP activation suppresses LPS-induced TNF-alpha and iNOS/nitric oxide overproduction while elevating IL-10 in endotoxemic rodents, but does not address cell proliferation restraint or histamine/serotonin as parasympathetic agents."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3686",
+      "doi": "10.1093/carcin/22.3.473",
+      "pmid": "11238189",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/11238189/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Weddle DL, Tithoff P, Williams M, Schuller HM (2001, Carcinogenesis 22(3):473-9). Human exocrine pancreatic ductal carcinoma cell lines (Panc-1 and BXPC-3) predominantly expressed beta2-adrenergic receptors and exhibited high basal arachidonic acid (AA) release. The selective beta2-adrenergic antagonist ICI118,551 significantly reduced basal AA release and DNA synthesis, whereas the tobacco nitrosamine/beta-adrenergic agonist NNK stimulated DNA synthesis—an effect blocked by the beta2-blocker ICI118,551, the COX inhibitor aspirin, or the 5-LOX inhibitor MK-886.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 11238189",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI 10.1093/carcin/22.3.473, and full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0983",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "both",
+          "fidelity_note": "Peat embeds the full abstract of Weddle et al. (2001) in his references section (without any adversarial critique in the essay body) while asserting that adrenaline and sympathetic nerves restrain cell division and oppose pro-inflammatory mediators. Weddle et al.'s own data directly contradict both the phenomenon and mechanism: beta2-adrenergic signaling in human pancreatic ductal carcinoma cells stimulated pro-inflammatory arachidonic acid (COX-2/5-LOX) release and drove DNA synthesis/cell proliferation, whereas beta2-adrenergic blockade reduced both."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3743",
+      "doi": "10.1210/endo.138.7.5228",
+      "pmid": "9202202",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9202202/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Funk JL, Moser AH, Grunfeld C, Feingold KR (1997, Endocrinology 138(7):2665-73). In rats given a near-lethal dose of bacterial endotoxin (LPS), hepatic PTH-related protein (PTHrP) mRNA and periportal hepatocyte protein were acutely induced while PTH/PTHrP receptor mRNA was down-regulated. Exogenous PTHrP(1-34) stimulated the hepatic acute-phase response in mice and rats (raising hepatic SAA mRNA, circulating SAA, serum triglycerides, and hepatic fatty acid synthesis), whereas PTHrP(7-34) amide had no effect. Milk, dairy digestion, gut bacteria, and intestinal endotoxin absorption were not studied.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 9202202",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI 10.1210/endo.138.7.5228, and full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0990",
+          "citation_fidelity": "tangential",
+          "contradiction_axis": "none",
+          "fidelity_note": "Establishes only background liver pathology during severe systemic LPS endotoxemia (hepatic PTHrP induction and acute-phase SAA/triglyceride elevation); provides zero evidence that milk is efficiently digested, fosters safe gut bacteria, or reduces intestinal endotoxin absorption."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3744",
+      "doi": "10.1159/000213888",
+      "pmid": "19390191",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/19390191/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Danielsson Niemi L, Hernell O, Johansson I (2009, Caries Res 43(3):171-8). In an in vitro hydroxyapatite model coated with saliva or gp340, human milk fractions and purified human milk proteins—caseins (including a synthetic C-terminal beta-casein peptide), lactoferrin (including a peptide homologous to an inhibitory bovine lactoferrin stretch), IgA, and IgG, plus moderately alpha-lactalbumin and bile salt-stimulated lipase—inhibited adhesion of Streptococcus mutans and S. sobrinus strains, whereas albumin and lysozyme had no effect and none of the milk proteins themselves promoted adhesion.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 19390191",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI 10.1159/000213888, and full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0990",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports Peat's cautiously phrased sub-claim that milk components inhibit cariogenic streptococcal adhesion to hydroxyapatite in vitro (and notes sequence homology to an inhibitory bovine lactoferrin region). However, the study tested human milk in vitro—where human IgA and bile salt-stimulated lipase also contributed—rather than clinical caries prevention from adult cow's milk consumption, and provides no evidence regarding milk's gut-microbiota or anti-endotoxin claims."
+        }
+      ]
+    }
+  ]
+}

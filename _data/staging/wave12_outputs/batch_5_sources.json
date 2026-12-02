@@ -1,0 +1,584 @@
+{
+  "sources": [
+    {
+      "source_id": "SRC-0427",
+      "doi": "10.1136/jcp.44.5.410",
+      "pmid": "2045500",
+      "pmcid": "PMC496874",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/2045500/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Fletcher S, Neill WA, Norval M (1991, J Clin Pathol 44(5):410-415). In vitro flow-cytometry study exposing three cervical carcinoma cell lines and primary cultured cervical squamous epithelial cells to seminal-fluid polyamines (spermine and spermidine). Cell growth rate did not change, but indications of hypodiploidy or hyperdiploidy appeared in some cultures at certain spermine/spermidine concentrations; authors suggested exogenous seminal polyamines interact with cervical DNA and could potentially induce or promote dysplasia.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 2045500",
+          "result_count": 1,
+          "summary": "Verified PMID 2045500, DOI 10.1136/jcp.44.5.410, PMCID PMC496874, and retrieved full PubMed abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0440",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports only the narrow in-vitro sub-point that exogenous spermine and spermidine at certain concentrations can induce aneuploidy (hypodiploidy or hyperdiploidy) in cultured cervical squamous cells. Provides zero evidence on dietary polyamines from stressed/aged meat or cold-stored vegetables, intestinal absorption, blood-brain barrier entry, or systemic stress-related human diseases."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0441",
+      "doi": "10.1093/humrep/deg211",
+      "pmid": "12721169",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/12721169/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Dash PR, Cartwright JE, Whitley GS (2003, Hum Reprod 18(5):959-968). Time-lapse microscopy study in cultured human extravillous trophoblast cells (SGHPL-4). Exogenous spermine (and to a lesser extent spermidine) rapidly induced DNA fragmentation and Z-VAD-fmk-sensitive apoptosis (without detectable caspase-2, -3, -6, -8, or -9 activity) specifically via extracellular oxidation generating hydrogen peroxide; nitric oxide inhibited this spermine-induced apoptosis.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 12721169",
+          "result_count": 1,
+          "summary": "Verified PMID 12721169, DOI 10.1093/humrep/deg211, and retrieved full PubMed abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0440",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports only the in-vitro observation that exogenous spermine/spermidine added to cultured trophoblast cells causes apoptosis—specifically via oxidation to hydrogen peroxide rather than Peat's postulated cationic signaling 'code' disruption—and provides no evidence regarding dietary polyamines from meat/vegetables, tissue/brain uptake, or human stress-related disease."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1028",
+      "doi": "10.1016/0968-0004(85)90159-8",
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": "https://doi.org/10.1016/0968-0004(85)90159-8",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Letendre ED (1985). 'The importance of iron in the pathogenesis of infection and neoplasia.' Trends in Biochemical Sciences 10(4):166-168 (DOI 10.1016/0968-0004(85)90159-8). Bibliographic metadata and DOI confirmed via OpenAlex and scholarly index web search; not indexed in PubMed and Elsevier's 1985 paywalled review has no open-access abstract or full text.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Letendre[au] AND 1985[dp] AND iron",
+          "result_count": 1,
+          "summary": "Returned only Letendre & Gibbons 1985 BBRC (PMID 3839125) on canadaphore; the 1985 TIBS review is not indexed on PubMed."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Letendre\" \"Importance of iron in the pathogenesis of infection and neoplasm\" \"Trends in Biochemical\" 1985",
+          "result_count": 6,
+          "summary": "Confirmed bibliographic details (Trends in Biochemical Sciences, April 1985, Vol 10, Issue 4, pp. 166-168) and DOI 10.1016/0968-0004(85)90159-8."
+        },
+        {
+          "tool_or_db": "OpenAlex API",
+          "query": "https://api.openalex.org/works/https://doi.org/10.1016/0968-0004(85)90159-8",
+          "result_count": 1,
+          "summary": "Confirmed title 'The importance of iron in the pathogenesis of infection and neoplasia' (1985) with abstract_inverted_index=None (paywalled, metadata only)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0591",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Bibliographic record and DOI (10.1016/0968-0004(85)90159-8) verified via OpenAlex and scholarly web indices, but the 1985 Trends in Biochemical Sciences review is not indexed on PubMed and neither its abstract nor full text is openly retrievable; primary-text citation fidelity is therefore scored unretrievable under strict Rule 1."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1033",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "unretrievable",
+      "source_findings_summary": "Bare inline attribution to 'the World Health Organization' in 'the 1960s' allegedly finding a 'great increase in the death rate from infectious diseases, especially malaria' when iron supplements were given to anemic Africans. No title, report number, year, or bibliography entry was provided. Targeted PubMed and web searches found no 1960s WHO African iron-supplementation mortality study (a 1960 WHO Bulletin report from Mauritius, PMID 20604074, actually recommended dietary iron fortification); the famous early African iron-repletion/malaria reactivation observations were independent academic studies by Masawe et al. (1974) in Tanzania and Murray et al. (1978) in Somali nomads, followed later by the Pemba/Zanzibar RCT (Sazawal et al., 2006).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"World Health Organization\" OR WHO) AND iron AND malaria AND (1960:1975[dp])",
+          "result_count": 3,
+          "summary": "No 1960s WHO African iron-supplementation infectious-mortality study found; 1960 WHO Bulletin paper (Stott, PMID 20604074) instead advocated oral iron enrichment for anemia in Mauritius."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"World Health Organization\" 1960s iron supplements Africa malaria mortality OR Murray 1978 iron malaria Africa",
+          "result_count": 7,
+          "summary": "Confirmed WHO promoted iron supplementation in the 1960s and published Scrimshaw/Taylor/Gordon 1968 monograph on nutrition and infection, while the seminal African iron-repletion malaria-activation study was Murray et al. (1978, BMJ) rather than a 1960s WHO mortality trial."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"World Health Organization\" \"1960s\" OR \"1968\" OR \"1969\" \"iron\" \"malaria\" Africa death rate OR mortality",
+          "result_count": 6,
+          "summary": "No 1960s WHO iron-supplementation trial reporting increased infectious mortality in Africa located."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0591",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "No specific 1960s WHO document is cited or retrievable after PubMed and web searches; Peat appears to conflate later independent African iron-repletion/malaria studies (e.g., Masawe et al. 1974; Murray et al. 1978) with a '1960s WHO' study."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1202",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Bare inline mention of Russian physiologist I. P. Pavlov ('His therapeutic recommendation of beef broth for many ailments was ignored') with no specific publication, year, or bibliography entry provided by Peat.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Pavlov\" \"The Work of the Digestive Glands\" \"meat broth\" OR \"beef broth\" OR \"meat extract\" gastric secretion",
+          "result_count": 4,
+          "summary": "Confirmed Pavlov's 1897/1902 treatise The Work of the Digestive Glands investigated meat broth as a physiological chemical excitant of gastric secretion, but no specific clinical therapeutic recommendation 'for many ailments' was cited by Peat."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0652",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Bare inline author mention without any cited publication, edition, or page reference; cannot verify Peat's claim that Pavlov broadly recommended beef broth therapeutically 'for many ailments' (Pavlov's classic 1897/1902 monograph studied meat broth physiologically as a gastric secretagogue rather than as a clinical cure for colitis, dysentery, ulcers, or celiac disease)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1207",
+      "doi": "10.1097/00075197-200303000-00013",
+      "pmid": "12589194",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/12589194/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Split bibliography entry (gelatin ref 26) containing the verbatim PubMed abstract text of Zhong Z, Wheeler MD, Li X, Froh M, Schemmer P, Yin M, Bunzendaul H, Bradford B, Lemasters JJ (2003, Curr Opin Clin Nutr Metab Care 6(2):229-240, PMID 12589194; paired with ref 27 / SRC-1208). Reviews preclinical/experimental evidence that L-glycine protects against hemorrhagic/endotoxic/septic shock, organ ischemia-reperfusion injury, hepatic/renal toxicants, peptidoglycan-polysaccharide arthritis, and chemically and stress-induced gastric ulcers while inhibiting gastric secretion via glycine-gated chloride channels on macrophages/inflammatory cells and blockade of necrotic plasma-membrane pores.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Zhong Z[au] AND \"L-Glycine\" AND 2003[dp]",
+          "result_count": 1,
+          "summary": "Resolved verbatim quote in gelatin ref 26 directly to Zhong et al. 2003 (PMID 12589194, DOI 10.1097/00075197-200303000-00013) and verified full PubMed abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0652",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Duplicate split-reference excerpt of Zhong et al. 2003 (SRC-1208). Supports the preclinical mechanism that L-glycine protects gastric mucosa against chemically and stress-induced ulcers, but provides no human clinical trial evidence for colitis, dysentery, peptic ulcers, or celiac disease—and notably states that L-glycine inhibits gastric secretion, standing in physiological tension with Peat's claim that gelatinous beef broth acts by stimulating digestive juice secretion."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1208",
+      "doi": "10.1097/00075197-200303000-00013",
+      "pmid": "12589194",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/12589194/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Zhong Z, Wheeler MD, Li X, Froh M, Schemmer P, Yin M, Bunzendaul H, Bradford B, Lemasters JJ (2003, Curr Opin Clin Nutr Metab Care 6(2):229-240). Narrative review of L-glycine's anti-inflammatory, immunomodulatory, and cytoprotective effects primarily in rodent/preclinical models (shock, ischemia-reperfusion, toxic liver/kidney injury, experimental arthritis, chemically/stress-induced gastric ulcers). Notes glycine inhibits gastric secretion, activates plasma-membrane chloride channels on macrophages to blunt calcium influx and cytokine/ROS release, and prevents necrotic plasma-membrane pore opening.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Zhong Z[au] AND \"L-Glycine\" AND 2003[dp]",
+          "result_count": 1,
+          "summary": "Resolved PMID 12589194, DOI 10.1097/00075197-200303000-00013, and retrieved verified PubMed abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0652",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports the preclinical finding that L-glycine protects the gastric mucosa against chemically and stress-induced ulcers (in animal models), but does not establish human clinical efficacy of glycine or gelatinous beef broth for colitis, dysentery, peptic ulcer disease, or celiac disease, and reports that glycine inhibits (rather than stimulates) gastric secretion."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1218",
+      "doi": "10.1016/0091-3057(92)90393-t",
+      "pmid": "1333082",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/1333082/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Skeie B, Petersen AJ, Manner T, Askanazi J, Jellum E, Steen PA (1992, Pharmacol Biochem Behav 43(3):669-671). Randomized rat study (n=20) showing intraperitoneal 4% branched-chain amino acids (300 mg/kg) significantly prolonged latency to picrotoxin-induced seizures compared with saline placebo (11.2 +/- 1.9 vs 8.3 +/- 1.8 min, p < 0.03). Authors noted the CNS mechanism remains unclear and hypothesized effects on the GABA-benzodiazepine receptor complex.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Skeie B[au] AND \"branched-chain\" AND (1992[dp] OR 1994[dp])",
+          "result_count": 2,
+          "summary": "Resolved Skeie et al. 1992 (PMID 1333082, DOI 10.1016/0091-3057(92)90393-t) and retrieved full PubMed abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0644",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Accurately supports the narrow rodent finding that intraperitoneal BCAAs raise the seizure threshold (prolong latency) to picrotoxin. However, Peat extrapolates far beyond the paper to assert a unified 'lipophilic carbon spacer' inhibitory pharmacology across alanine, proline, beta-aminopropanoic acid, epsilon-aminocaproic acid, and taurine, and adds unsubstantiated anti-inflammatory, anti-invasive, and anti-angiogenic claims."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1219",
+      "doi": "10.1016/0091-3057(94)90504-5",
+      "pmid": "8029279",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8029279/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Skeie B, Petersen AJ, Manner T, Askanazi J, Steen PA (1994, Pharmacol Biochem Behav 47(3):733-735). Rat study showing individual administration of valine, leucine, or isoleucine (300 mg/kg, n=10 each) significantly prolonged latency to picrotoxin-induced seizures versus placebo, whereas a balanced amino acid solution (Vamin-Glucose) had no effect on seizure threshold. Authors concluded the CNS mechanism remains unclear and that the antiseizure effect is specific to BCAAs.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Skeie B[au] AND \"branched-chain\" AND (1992[dp] OR 1994[dp])",
+          "result_count": 2,
+          "summary": "Resolved Skeie et al. 1994 (PMID 8029279, DOI 10.1016/0091-3057(94)90504-5) and retrieved full PubMed abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0644",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports the specific empirical observation that individual BCAAs (valine, leucine, isoleucine) increase picrotoxin seizure threshold in rats whereas a balanced amino acid solution (Vamin-Glucose) did not. However, Skeie et al. explicitly state the effect is specific for BCAAs with an unclear mechanism, whereas Peat extrapolates this into a broad lipophilic carbon-spacer theory spanning glycine/GABA analogs, alanine, proline, taurine, and epsilon-aminocaproic acid and uses it to dismiss balanced nutritional amino-acid requirements."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1220",
+      "doi": null,
+      "pmid": "191897",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/191897/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Durelli L, Quattrocolo G, Buffa C, Valentini C, Mutani R (1976, Riv Neurol 46(3):254-261). Experimental cat study demonstrating that direct cortical perfusion of taurine abolished epileptiform EEG abnormalities in both Premarin (conjugated estrogens) and cobalt cortical epileptogenic foci, acting faster on Premarin foci (hypothesized direct inhibition) than cobalt foci (hypothesized metabolic derivative).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 191897",
+          "result_count": 1,
+          "summary": "Verified PMID 191897 and retrieved English PubMed abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0644",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports the narrow experimental observation that direct cortical perfusion of taurine suppresses Premarin- and cobalt-induced focal epileptiform EEG discharges in cats, but does not establish systemic 'antiestrogenic' receptor pharmacology, a shared lipophilic carbon-spacer mechanism across aliphatic amino acids, or anti-invasive/anti-angiogenic activity."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1238",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Bare inline attribution to Pavlov ('Pavlov's observation of its effectiveness in stimulating the secretion of digestive juices') without citing a specific book, edition, or page. Corresponds historically to I. P. Pavlov's treatise The Work of the Digestive Glands (1897 Russian; 1902 English translation by W. H. Thompson), which famously identified meat broth as an important chemical excitant of gastric secretion in dogs, though without investigating gelatin for colitis, dysentery, ulcers, or celiac disease.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"The Work of the Digestive Glands\" Pavlov 1902 \"meat broth\" OR \"meat-broth\" OR \"beef\" site:archive.org OR site:pmc.ncbi.nlm.nih.gov",
+          "result_count": 2,
+          "summary": "Confirmed historical passage in Pavlov's The Work of the Digestive Glands (1902, Internet Archive) describing meat broth as an important chemical excitant of gastric secretion; Peat did not cite a specific work or edition."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0652",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "No specific bibliographic source was cited by Peat (inline author reference only). Historically, Pavlov's 1897/1902 treatise The Work of the Digestive Glands did document meat broth as a chemical excitant of gastric secretion, but did not establish clinical efficacy of gelatinous broth for colitis, dysentery, ulcers, or celiac disease."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2930",
+      "doi": null,
+      "pmid": "3670965",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/3670965/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Orlowski JP, Gillis J, Kilham HA (1987, Pediatrics 80(5):638-642). Retrospective review of 20 CDC-criteria Reye syndrome cases (1973-1982) at The Children's Hospital, Camperdown, Australia (90% pathologically confirmed, 45% mortality; 0 cases in 1983-1985). Aspirin/salicylate ingestion occurred in 1/20 cases (5%) and paracetamol (acetaminophen) in 6/20 cases (30%). Authors noted pediatric aspirin had accounted for <1% of total analgesic/antipyretic dosage units sold in Australia over the prior 25 years, with paracetamol dominating the market, and questioned the salicylate-Reye association.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 3670965",
+          "result_count": 1,
+          "summary": "Verified PMID 3670965 and retrieved full PubMed abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0889",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Accurately reflects Orlowski et al.'s raw case counts (6/20 paracetamol vs. 1/20 aspirin) and the authors' own skepticism toward the salicylate-Reye hypothesis. However, Peat omits the crucial market-share denominator in Orlowski's own abstract—that pediatric aspirin was <1% of Australian analgesic sales while paracetamol dominated (>99%)—which makes the raw 6:1 count a base-rate fallacy if used to imply acetaminophen carried greater risk (5% case exposure vs. <1% market share actually represents relative over-representation of aspirin), and Orlowski does not address 1980s U.S. warning campaigns or Tylenol sales."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2931",
+      "doi": "10.3181/00379727-178-42007",
+      "pmid": "3918312",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/3918312/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Ligumsky M, Guth PH, Elashoff J, Kauffman GL Jr, Hansen D, Paulsen G (1985, Proc Soc Exp Biol Med 178(2):250-253). In fasted male rats given subcutaneous indomethacin (20 mg/kg), concomitant intragastric salicylic acid at high doses (200-400 mg/kg) significantly reduced indomethacin-induced gastric mucosal lesions while counteracting indomethacin's inhibition of mucosal cyclooxygenase (ex vivo PGF2alpha synthesis); salicylic acid alone did not inhibit cyclooxygenase.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 3918312",
+          "result_count": 1,
+          "summary": "Verified PMID 3918312, DOI 10.3181/00379727-178-42007, and retrieved full PubMed abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0890",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports only the narrow rat finding that massive intragastric salicylic acid (200-400 mg/kg—precisely the mega-dosing Peat criticizes in aspirin ulcer studies) reduces acute indomethacin-induced gastric lesions by blocking indomethacin's COX inhibition. Crucially, salicylic acid lacks aspirin's acetyl group and did not inhibit mucosal COX (unlike oral aspirin, which irreversibly acetylates gastric COX-1); extrapolating this to claim aspirin does not inherently cause GI ulcers at realistic human doses is unsupported."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2932",
+      "doi": "10.1016/s0928-4257(01)00009-2",
+      "pmid": "11595418",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/11595418/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Takeuchi K, Hase S, Mizoguchi H, Komoike Y, Tanaka A (2001, J Physiol Paris 95(1-6):51-57). Rat small-intestine study showing subcutaneous aspirin (20-200 mg/kg), unlike subcutaneous indomethacin, flurbiprofen, naproxen, or diclofenac, did not induce small-intestinal hemorrhagic lesions despite reducing mucosal PGE2, and dose-dependently prevented indomethacin-induced small-intestinal lesions (mimicked by equimolar salicylic acid, 17.8-178 mg/kg) by suppressing intestinal hypermotility and enterobacterial translocation.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 11595418",
+          "result_count": 1,
+          "summary": "Verified PMID 11595418, DOI 10.1016/s0928-4257(01)00009-2, and retrieved full PubMed abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0890",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Accurately supports that subcutaneous aspirin (via its metabolite salicylic acid) did not damage the rat small intestine and protected against indomethacin-induced small-intestinal lesions. However, Takeuchi et al. administered aspirin subcutaneously and examined only the small intestine—not gastric ulceration from oral aspirin—so Peat severely extrapolates this to dismiss oral aspirin's well-established gastroduodenal ulcer and bleeding risk in humans."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2933",
+      "doi": null,
+      "pmid": "11209977",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/11209977/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "FitzGerald GA, Austin S, Egan K, Cheng Y, Pratico D (2000, Ann Med 32 Suppl 1:21-26). Review noting selective COX-2 inhibitors were developed to reduce gastrointestinal complications of traditional NSAIDs, and discussing cardiovascular biology: while prostacyclin receptor (IP) deletion accelerated mouse atherogenesis, selective COX-2 inhibition (~60% prostacyclin suppression) did not accelerate mouse atherogenesis. Authors warned that partial prostacyclin suppression without platelet COX-1 thromboxane inhibition may be undesirable in acute vascular occlusive syndromes, while stating selective COX-2 inhibitors are unlikely to accelerate underlying atherosclerotic disease progression.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 11209977",
+          "result_count": 1,
+          "summary": "Verified PMID 11209977 and retrieved full PubMed abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0890",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's specific warning that selective COX-2 inhibitors may elevate acute vascular occlusive/thrombotic risk compared with aspirin (by suppressing prostacyclin without inhibiting platelet thromboxane), though FitzGerald et al. explicitly qualified that these drugs are unlikely to accelerate underlying vascular disease progression—and notably premised the entire review on reducing established GI complications of traditional NSAIDs, cutting against Peat's broader thesis."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3755",
+      "doi": null,
+      "pmid": "905287",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/905287/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Davidson J (1977). 'Attempts to overcome anti-nutritive factors in field beans (Vicia faba L) and field peas (Pisum sativum) fed in diets to laying hens.' Proceedings of the Nutrition Society 36(2):51A (PMID 905287). Indexed on PubMed with title and bibliographic metadata only; no PubMed abstract and no open-access full text retrieved across PubMed, OpenAlex, and web search.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 905287",
+          "result_count": 1,
+          "summary": "Confirmed PubMed indexing (PMID 905287) with abstract=null."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Davidson\" \"51A\" \"field beans\" \"laying hens\" \"Proceedings of the Nutrition Society\" 1977 cambridge.org OR \"abstract\"",
+          "result_count": 3,
+          "summary": "Confirmed short proceedings communication (Proc Nutr Soc 1977;36(2):51A) has no indexed abstract or open-access full text."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0996",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "PubMed record (PMID 905287) contains bibliographic metadata and title only with no abstract or openly retrievable full text; primary-text citation fidelity is therefore scored unretrievable under strict Rule 1 (and the title itself concerns raw/processed Vicia faba and Pisum sativum in laying hens rather than human nutrition tables or grain protein value)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3810",
+      "doi": "10.1016/0306-3623(94)00293-2",
+      "pmid": "8742516",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8742516/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Kröger H, Ehrlich W, Klewer M, Grätz R, Dietrich A, Miesel R (1996, Gen Pharmacol 27(1):167-170). Oral acetaminophen (500 mg/kg) hepatotoxicity study in male NMRI mice measuring serum transaminases (GOT, GPT) and nuclear liver PARP activity. Co-injection with nicotinic acid amide (nicotinamide), benzamide, caffeine, theophylline, or thymidine inhibited acetaminophen-induced GOT and GPT release by 90-99%; however, the authors explicitly reported that liver nuclear PARP activity 'remained essentially unchanged.'",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 8742516",
+          "result_count": 1,
+          "summary": "Verified PMID 8742516, DOI 10.1016/0306-3623(94)00293-2, and retrieved full PubMed abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1013",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "mechanism",
+          "fidelity_note": "Directly contradicts Peat's causal mechanism: Peat cites this study to claim toxins activate PARP (draining cellular energy) and that caffeine and niacin protect cells by inhibiting PARP, yet Kröger et al.'s own direct measurement of liver nuclear PARP activity found 'PARP-activity remained essentially unchanged' even while transaminase release fell 90-99%. Moreover, Kröger et al. tested nicotinic acid amide (nicotinamide)—not niacin (nicotinic acid)—and provided no data on apoptosis, brain/immune protection, or tumor promotion."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3833",
+      "doi": "10.1016/0167-4889(92)90017-6",
+      "pmid": "1336398",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/1336398/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Tanaka S, Koike T (1992, Biochim Biophys Acta 1175(1):114-122). In vitro study of NGF-deprived rat superior cervical ganglion sympathetic neurons. Caffeine promoted neuronal survival dose-dependently at supraphysiological millimolar concentrations (EC50 = 6 mM; cAMP assayed at 20 mM), potentiated other phosphodiesterase inhibitors (theophylline, IBMX, Ro 20-1724), and acted by sustaining elevated intracellular cAMP and Ca2+ levels; PARP was neither tested nor mentioned.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 1336398",
+          "result_count": 1,
+          "summary": "Verified PMID 1336398, DOI 10.1016/0167-4889(92)90017-6, and retrieved full PubMed abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1013",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports the narrow in-vitro sub-claim that caffeine rescues NGF-deprived cultured sympathetic neurons via sustained PDE-inhibition/cAMP elevation, but only at lethal millimolar concentrations (EC50 = 6 mM; 20 mM for cAMP restoration—over 100x toxic human plasma levels), with zero involvement of PARP, niacin, liver/immune cells, or in-vivo tumor safety."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3842",
+      "doi": "10.1073/pnas.200357097",
+      "pmid": "11005841",
+      "pmcid": "PMC17228",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/11005841/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Jiang Q, Elson-Schwab I, Courtemanche C, Ames BN (2000, Proc Natl Acad Sci U S A 97(21):11494-11499). In vitro macrophage (RAW264.7) and human epithelial (A549) study showing gamma-tocopherol (IC50 4-7.5 uM) and its metabolite gamma-CEHC (IC50 ~30 uM) directly inhibited COX-2 catalytic activity (competing with arachidonic acid independently of antioxidant activity) and moderately suppressed LPS-induced iNOS expression/nitrite accumulation, whereas 50 uM alpha-tocopherol produced only weak (25%) inhibition in macrophages and no effect in epithelial cells.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 11005841",
+          "result_count": 1,
+          "summary": "Verified PMID 11005841, DOI 10.1073/pnas.200357097, PMCID PMC17228, and retrieved full PubMed abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1022",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports the specific biochemical sub-claim that gamma-tocopherol inhibits COX-2 activity and moderately suppresses iNOS expression in vitro far more effectively than alpha-tocopherol alone. (Does not address commercial manufacturing impurity drift, clinical trials, or tocotrienol toxicity.)"
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3849",
+      "doi": "10.1271/bbb.56.1420",
+      "pmid": "1368948",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/1368948/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Koba K, Abe K, Ikeda I, Sugano M (1992, Biosci Biotechnol Biochem 56(9):1420-1423). Three-week feeding study in spontaneously hypertensive rats comparing 0.2% dietary alpha-tocopherol vs. a 1:1.7 alpha-tocopherol/tocotrienols mixture. Both significantly blunted systolic blood pressure elevation, increased aortic prostacyclin 1.5-fold, and altered liver phospholipid fatty acids suggesting reduced linoleic acid desaturation (without changing microsomal delta-6/delta-5 desaturase activities), with effects generally clearer for tocotrienols than alpha-tocopherol alone. No liver enlargement or toxicity is reported.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 1368948",
+          "result_count": 1,
+          "summary": "Verified PMID 1368948, DOI 10.1271/bbb.56.1420, and retrieved full PubMed abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1022",
+          "citation_fidelity": "tangential",
+          "contradiction_axis": "none",
+          "fidelity_note": "Bibliography-inferred link that does not report liver enlargement, hepatotoxicity, or manufacturing impurity drift; notably, its finding that a tocotrienol-containing mixture produced clearer hypotensive, prostacyclin-elevating, and lipid-modulating effects than alpha-tocopherol alone undercuts Peat's skeptical dismissal of unsaturated tocotrienols."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3876",
+      "doi": "10.1006/bbrc.2002.6439",
+      "pmid": "11846411",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/11846411/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Chen H, Li D, Saldeen T, Romeo F, Mehta JL (2002, Biochem Biophys Res Commun 291(2):349-353). In cultured rat cardiac myocytes exposed to 24 h hypoxia and 3 h reoxygenation, pretreatment with 50 uM mixed tocopherols (alpha-, gamma-, delta-tocopherols) significantly outperformed 50 uM alpha-tocopherol alone (p < 0.05) in reducing LDH release, preserving superoxide dismutase activity, and blunting iNOS upregulation; authors suggested lack of clinical trial efficacy of commercial vitamin E may reflect absence of gamma- and delta-tocopherols.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Chen H[au] AND Saldeen[au] AND tocopherol AND 2002[dp]",
+          "result_count": 1,
+          "summary": "Resolved PMID 11846411, DOI 10.1006/bbrc.2002.6439, and retrieved verified PubMed abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1022",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Peat quotes Chen et al. accurately verbatim: the paper directly supports that mixed tocopherols (alpha-, gamma-, delta-tocopherols) outperformed alpha-tocopherol alone in preserving SOD, suppressing iNOS, and protecting cultured rat myocytes from hypoxia-reoxygenation injury, and explicitly voiced the authors' hypothesis regarding clinical-trial failure of isolated alpha-tocopherol. (In-vitro study only; does not address commercial batch impurity drift or tocotrienol toxicity.)"
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3883",
+      "doi": "10.1016/0378-3782(94)90196-1",
+      "pmid": "7712952",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7712952/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Ghebremeskel K, Burns L, Burden TJ, Harbige L, Costeloe K, Powell JJ, Crawford M (1994, Early Hum Dev 39(3):177-188). Cord-blood nutrient study in low-income Hackney, London mothers after UK Department of Health advice against liver in pregnancy. No retinyl esters were detected (no biochemical sign of vitamin A toxicity); cord vitamin A and zinc correlated positively with birthweight (and vitamin A with head circumference, length, gestation), whereas vitamin E showed no significant association with birth anthropometrics. Authors suggested mothers were marginal in vitamins A, E, and zinc, called liver the cheapest best source of vitamins A, E, heme iron, and B vitamins, and argued the UK DoH advice may have been misplaced for low-income mothers.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Ghebremeskel K[au] AND 1994[dp] AND \"cord blood\"",
+          "result_count": 1,
+          "summary": "Resolved PMID 7712952, DOI 10.1016/0378-3782(94)90196-1, and retrieved verified PubMed abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1024",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports the narrow point that authors considered liver an inexpensive nutrient-dense source of vitamins A and E and questioned the 1990 UK Department of Health anti-liver pregnancy warning in a low-income London cohort. However, it provides zero support for Peat's claim of a 1970s pharmaceutical magazine conspiracy fabricating natural vitamin A toxicity, does not quantify liver vitamin E storage vs. nutrition charts, and does not address vitamin K synergy."
+        }
+      ]
+    }
+  ]
+}

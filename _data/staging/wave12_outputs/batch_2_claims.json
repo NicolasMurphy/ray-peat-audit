@@ -1,0 +1,1381 @@
+{
+  "verdicts": [
+    {
+      "claim_id": "CLM-0743",
+      "proposed_mechanism": "Alpha-ketoacids undergo decarboxylation (e.g., nonenzymatic decarboxylation in the presence of hydrogen peroxide) to produce protective carbon dioxide, rather than acting merely as metabolic energy substrates.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "animal_in_vivo",
+      "confidence": "high",
+      "phenomenon_rationale": "Pyruvate and other α-ketoacids genuinely exert potent neuroprotective effects in vitro and in rodent brain-injury models, and against hydrogen peroxide (H2O2) toxicity this protection is indeed driven by nonenzymatic α-ketoacid decarboxylation rather than energy-substrate metabolism—precisely as demonstrated in Peat's inferred source ([Desagher et al., 1997, J Neurosci](https://pubmed.ncbi.nlm.nih.gov/9364052/)). Earlier biochemical studies established that mammalian cells secrete pyruvate as an antioxidant defense because pyruvate and other α-ketoacids react rapidly, stoichiometrically, and nonenzymatically with H2O2 ([O'Donnell-Tormey et al., 1987, J Exp Med](https://pubmed.ncbi.nlm.nih.gov/3102672/); [Salahudeen et al., 1991, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/1752950/)). In cultured striatal neurons, both pyruvate (≤1 mM) and non-energy-substrate α-ketoacids (such as α-ketobutyrate) strongly prevented exogenous and menadione-generated H2O2 toxicity, whereas the energy substrate lactate failed ([Desagher et al., 1997, J Neurosci](https://pubmed.ncbi.nlm.nih.gov/9364052/)). However, Peat's framing that brain protection operates *primarily* through decarboxylation generating CO2 rather than energy metabolism omits major in vivo metabolic mechanisms and overstates clinical translation: in PARP-1-mediated ischemia/reperfusion injury, pyruvate and TCA-cycle substrates protect neurons and astrocytes specifically by bypassing blocked glycolysis to restore mitochondrial ATP/energy supply ([Ying et al., 2002, J Cereb Blood Flow Metab](https://pubmed.ncbi.nlm.nih.gov/12142562/)), and chronic oral pyruvate halts rodent acquired epilepsy through an array of combined actions including anaplerotic mitochondrial fueling, ROS scavenging, PARP-1 abatement, blood-brain glutamate efflux, and brain glycogen restoration ([Popova et al., 2017, Neurobiol Dis](https://pubmed.ncbi.nlm.nih.gov/28709994/); [Malkov et al., 2018, Neurobiol Dis](https://pubmed.ncbi.nlm.nih.gov/29705187/)). Human clinical neuroprotection from dietary α-ketoacids remains unestablished.",
+      "mechanism_rationale": "Peat is right that nonenzymatic α-ketoacid decarboxylation provides an energy-independent neuroprotective pathway against H2O2, but he misrepresents why that reaction protects neurons. When α-ketoacids react nonenzymatically with H2O2 (e.g., pyruvate + H2O2 → acetate + CO2 + H2O; α-ketoglutarate + H2O2 → succinate + CO2 + H2O), cytoprotection arises because the reaction **stoichiometrically destroys toxic H2O2**, NOT because the liberated CO2 byproduct is the neuroprotective agent ([O'Donnell-Tormey et al., 1987, J Exp Med](https://pubmed.ncbi.nlm.nih.gov/3102672/); [Salahudeen et al., 1991, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/1752950/); [Desagher et al., 1997, J Neurosci](https://pubmed.ncbi.nlm.nih.gov/9364052/); [Fedotcheva et al., 2006, Free Radic Biol Med](https://pubmed.ncbi.nlm.nih.gov/16781453/)). In fact, [Desagher et al., 1997, J Neurosci](https://pubmed.ncbi.nlm.nih.gov/9364052/) never attributed protection to CO2 and explicitly found that higher pyruvate (10 mM) abolished neuroprotection due to proton-cotransport cytosolic acidification, which slowed H2O2 decarboxylation and worsened peroxide toxicity. Furthermore, in vivo brain protection also relies heavily on pyruvate's direct mitochondrial energy-substrate and anaplerotic functions ([Ying et al., 2002, J Cereb Blood Flow Metab](https://pubmed.ncbi.nlm.nih.gov/12142562/); [Popova et al., 2017, Neurobiol Dis](https://pubmed.ncbi.nlm.nih.gov/28709994/)).",
+      "field_first_primary_year": 1987,
+      "field_consensus_year": 1997,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Nonenzymatic H2O2 scavenging by α-ketoacid decarboxylation was established in mammalian cells in 1987 ([O'Donnell-Tormey et al., 1987, J Exp Med](https://pubmed.ncbi.nlm.nih.gov/3102672/)) and in cultured neurons in 1997 ([Desagher et al., 1997, J Neurosci](https://pubmed.ncbi.nlm.nih.gov/9364052/)), while pyruvate's complementary energy-substrate rescue of PARP-1 neuronal death was proven in 2002 ([Ying et al., 2002, J Cereb Blood Flow Metab](https://pubmed.ncbi.nlm.nih.gov/12142562/))—all years before Peat's 2006–2009 assertion (Wayback 2009-10-06). Peat's idiosyncratic reinterpretation attributing α-ketoacid neuroprotection to CO2 generation rather than direct H2O2 neutralization and bioenergetic support has never been adopted by neurobiology.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "O'Donnell-Tormey et al., 1987, J Exp Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3102672/",
+          "doi": "10.1084/jem.165.2.500",
+          "pmid": "3102672",
+          "pub_year": 1987,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Demonstrated mammalian cells secrete pyruvate as an antioxidant defense; pyruvate and other alpha-ketoacids react rapidly, stoichiometrically, and nonenzymatically to scavenge H2O2.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Salahudeen et al., 1991, J Clin Invest",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1752950/",
+          "doi": "10.1172/JCI115511",
+          "pmid": "1752950",
+          "pub_year": 1991,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Demonstrated 1-C decarboxylation of pyruvate scavenging H2O2 to water, protecting renal cells in vitro and kidneys in vivo from H2O2 injury.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Desagher et al., 1997, J Neurosci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9364052/",
+          "doi": "10.1523/JNEUROSCI.17-23-09060.1997",
+          "pmid": "9364052",
+          "pub_year": 1997,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's inferred source: showed pyruvate (<=1 mM) and non-energy-substrate alpha-ketobutyrate protect striatal neurons against H2O2 via nonenzymatic peroxide-scavenging decarboxylation, not CO2 production.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ying et al., 2002, J Cereb Blood Flow Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12142562/",
+          "doi": "10.1097/00004647-200207000-00002",
+          "pmid": "12142562",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Proved TCA substrates including pyruvate prevent PARP-1-mediated neuronal and astrocytic death by acting directly as mitochondrial energy substrates when glycolysis is blocked.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Fedotcheva et al., 2006, Free Radic Biol Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16781453/",
+          "doi": "10.1016/j.freeradbiomed.2006.02.012",
+          "pmid": "16781453",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Confirmed nonenzymatic peroxide decarboxylation of alpha-ketoglutarate, pyruvate, and oxaloacetate yields succinate, acetate, and malonate plus CO2 in mitochondria.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Popova et al., 2017, Neurobiol Dis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28709994/",
+          "doi": "10.1016/j.nbd.2017.07.012",
+          "pmid": "28709994",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Showed chronic oral pyruvate halts acquired epilepsy in three rodent models via combined anaplerotic fuel provision, ROS scavenging, PARP-1 inhibition, glutamate efflux, and glycogen augmentation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Malkov et al., 2018, Neurobiol Dis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29705187/",
+          "doi": "10.1016/j.nbd.2018.04.016",
+          "pmid": "29705187",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Demonstrated exogenous pyruvate normalizes post-seizure brain glucose hypometabolism in hippocampal slices via mitochondrial energy support and antioxidant action.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Desagher[au] AND pyruvate AND 1997[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Peat's inferred source Desagher et al. (1997, J Neurosci, PMID 9364052)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(O'Donnell-Tormey[au] AND pyruvate AND 1987[dp]) OR (Zilberter[au] AND pyruvate AND neuroprotection) OR (Ying W[au] AND pyruvate AND PARP AND 2002[dp]) OR (Salahudeen[au] AND pyruvate AND \"hydrogen peroxide\" AND 1991[dp])",
+          "result_count": 8,
+          "summary": "Retrieved O'Donnell-Tormey 1987 (PMID 3102672), Salahudeen 1991 (PMID 1752950), Ying 2002 (PMID 12142562), Popova 2017 (PMID 28709994), and Malkov 2018 (PMID 29705187)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0978",
+      "proposed_mechanism": "While isolated-mitochondria assays suggest acetylcholine conserves ATP per unit oxygen via alpha-ketoglutarate oxidation, in intact cells and organs acetylcholine, histamine, and serotonin curtail oxygen delivery/utilization and activate anaerobic glycolysis.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "animal_in_vivo",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat's two-level claim blends several genuine experimental findings from Eastern European and modern cardiac physiology with a major physiological inversion regarding vascular blood flow. First, F. Z. Meerson indeed defined the cholinergic/vagal system as one of the body's 'stress-limiting systems' that protects the heart against catecholamine toxicity, arrhythmias, and ischemic necrosis ([Meerson et al., 1991, Basic Res Cardiol](https://pubmed.ncbi.nlm.nih.gov/1877972/); [Meerson, 1994, Clin Cardiol](https://pubmed.ncbi.nlm.nih.gov/8088022/)). Second, Maria Kondrashova's Russian/Ukrainian bioenergetics school genuinely reported reciprocal autonomic mitochondrial substrate shifts—with adrenergic stimulation activating succinate dehydrogenase (SDH) while cholinergic signaling and α-ketoglutarate synergistically shifted mitochondrial oxidation toward α-ketoglutarate dehydrogenase (KDH) and improved respiratory efficiency ([Doliba et al., 1993, Fiziol Zh](https://pubmed.ncbi.nlm.nih.gov/8045321/); [Hordii et al., 1994, Fiziol Zh](https://pubmed.ncbi.nlm.nih.gov/7758605/); [Kondrashova et al., 2009, Int J Biochem Cell Biol](https://pubmed.ncbi.nlm.nih.gov/19410011/); [Zakharchenko et al., 2013, Int J Biochem Cell Biol](https://pubmed.ncbi.nlm.nih.gov/22814171/)). Third, modern cardiac biology confirms that nonneuronal cardiomyocyte acetylcholine (via choline acetyltransferase overexpression) can lower cellular O2 consumption while augmenting glucose uptake via HIF-1α—yet crucially this is an **ischemia-protective defense** that improves post-MI survival rather than causing destructive hypoxia ([Kakinuma et al., 2013, J Am Heart Assoc](https://pubmed.ncbi.nlm.nih.gov/23525439/)). However, Peat's overarching organ-level claim that parasympathetic/acetylcholine signaling restricts blood flow and drives hypoxic lactic acid production in healthy organisms is **inverted**: in normal arteries with intact endothelium, acetylcholine is the canonical **endothelium-dependent vasodilator** that *increases* blood flow ([Furchgott & Zawadzki, 1980, Nature](https://pubmed.ncbi.nlm.nih.gov/6253831/)); paradoxical coronary vasoconstriction to acetylcholine occurs only when the endothelium is damaged or atherosclerotic ([Ludmer et al., 1986, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/3093861/)).",
+      "mechanism_rationale": "Peat's mechanistic synthesis is incorrect across both tiers. At the subcellular level, cholinergic modulation of mitochondrial enzymes (as reported by the Kondrashova/Hordii school) is mediated via plasma-membrane muscarinic receptors and intracellular second messengers (e.g., cGMP, transamination, Ca2+/HIF-1α signaling) rather than direct acetylcholine action on isolated mitochondria to generate protective CO2 ([Hordii et al., 1994, Fiziol Zh](https://pubmed.ncbi.nlm.nih.gov/7758605/); [Kondrashova et al., 2009, Int J Biochem Cell Biol](https://pubmed.ncbi.nlm.nih.gov/19410011/); [Kakinuma et al., 2013, J Am Heart Assoc](https://pubmed.ncbi.nlm.nih.gov/23525439/)). At the organ and organismic level, parasympathetic vagal tone reduces myocardial oxygen *demand* via muscarinic M2-mediated bradycardia and negative inotropy—conserving oxygen and preventing ischemic injury ([Meerson, 1994, Clin Cardiol](https://pubmed.ncbi.nlm.nih.gov/8088022/); [Kakinuma et al., 2013, J Am Heart Assoc](https://pubmed.ncbi.nlm.nih.gov/23525439/))—while dilating intact vasculature through endothelial M3-stimulated nitric oxide (EDRF) release ([Furchgott & Zawadzki, 1980, Nature](https://pubmed.ncbi.nlm.nih.gov/6253831/)). Lumping acetylcholine with serotonin and histamine as a physiological restrictor of organ blood flow confuses diseased endothelial-denuded vasospasm ([Ludmer et al., 1986, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/3093861/)) with normal parasympathetic physiology.",
+      "field_first_primary_year": 1980,
+      "field_consensus_year": 1986,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Endothelium-dependent vasodilation by acetylcholine was established in 1980 ([Furchgott & Zawadzki, 1980, Nature](https://pubmed.ncbi.nlm.nih.gov/6253831/)), atherosclerotic paradoxical coronary constriction in 1986 ([Ludmer et al., 1986, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/3093861/)), Meerson's cholinergic stress-limiting cardioprotection in 1991–1994 ([Meerson et al., 1991, Basic Res Cardiol](https://pubmed.ncbi.nlm.nih.gov/1877972/); [Meerson, 1994, Clin Cardiol](https://pubmed.ncbi.nlm.nih.gov/8088022/)), and Kondrashova/Doliba's reciprocal SDH/KDH reports in 1993–1994 ([Doliba et al., 1993, Fiziol Zh](https://pubmed.ncbi.nlm.nih.gov/8045321/)). Writing in 2006–2007 (Wayback 2007-12-29), Peat combined established Soviet bioenergetics motifs with a contrarian anti-parasympathetic blood-flow-restriction and lactic-acidosis model that mainstream vascular and autonomic physiology does not accept.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Furchgott & Zawadzki, 1980, Nature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6253831/",
+          "doi": "10.1038/288373a0",
+          "pmid": "6253831",
+          "pub_year": 1980,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Landmark Nobel-winning study proving acetylcholine potently dilates healthy arteries via endothelium-derived relaxing factor (NO); constriction occurs only when endothelium is stripped.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ludmer et al., 1986, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3093861/",
+          "doi": "10.1056/NEJM198610233151702",
+          "pmid": "3093861",
+          "pub_year": 1986,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Human coronary angiography showing ACh dose-dependently dilates normal coronary arteries (1.94 to 2.16 mm) and causes paradoxical vasoconstriction only in atherosclerotic/endothelium-damaged vessels.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Meerson et al., 1991, Basic Res Cardiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1877972/",
+          "doi": "10.1007/BF02190541",
+          "pmid": "1877972",
+          "pub_year": 1991,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Demonstrated cholinergic, GABAergic, and opioidergic stress-limiting systems plus myocardial structural stabilization protect the heart against catecholamine toxicity and ischemic/reperfusion injury.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Doliba et al., 1993, Fiziol Zh",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8045321/",
+          "doi": null,
+          "pmid": "8045321",
+          "pub_year": 1993,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Kondrashova group study reporting reciprocal activation of alpha-ketoglutarate oxidation and inhibition of succinate oxidation in rat liver/heart mitochondria synergistically with acetylcholine.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hordii et al., 1994, Fiziol Zh",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7758605/",
+          "doi": null,
+          "pmid": "7758605",
+          "pub_year": 1994,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Review of reciprocal catecholamine-succinate-cAMP vs acetylcholine-alpha-ketoglutarate-cGMP regulation of secretory cell respiration mediated via plasma-membrane receptors.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Meerson, 1994, Clin Cardiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8088022/",
+          "doi": "10.1002/clc.4960170705",
+          "pmid": "8088022",
+          "pub_year": 1994,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Reviews Meerson's cholinergic/vagal stress-limiting system protecting cardiomyocytes from severe stress arrhythmias and injury.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kondrashova et al., 2009, Int J Biochem Cell Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19410011/",
+          "doi": "10.1016/j.biocel.2009.04.020",
+          "pmid": "19410011",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Demonstrated traditional mitochondrial isolation disrupts physiological network regulation; preserved ex vivo assays show adrenaline boosts SDH while KDH changes reciprocally.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Zakharchenko et al., 2013, Int J Biochem Cell Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22814171/",
+          "doi": "10.1016/j.biocel.2012.07.003",
+          "pmid": "22814171",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Reported physiological transition from adrenergic-SDH dominance to cholinergic-KDH dominance during moderate adaptive stress supporting recovery.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kakinuma et al., 2013, J Am Heart Assoc",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23525439/",
+          "doi": "10.1161/JAHA.112.004887",
+          "pmid": "23525439",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Cardiomyocyte ACh (ChAT overexpression) reduced cellular O2 utilization and increased glucose uptake via HIF-1alpha, protecting hearts against ischemia-reperfusion and post-MI mortality.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Furchgott[au] AND Zawadzki[au] AND 1980[dp]) OR (Ludmer[au] AND acetylcholine AND 1986[dp]) OR (Kondrashova[au] AND (acetylcholine OR \"alpha-ketoglutarate\") AND mitochondria)",
+          "result_count": 8,
+          "summary": "Retrieved Furchgott & Zawadzki 1980 (PMID 6253831), Ludmer 1986 (PMID 3093861), Doliba 1993 (PMID 8045321), Hordii 1994 (PMID 7758605), Kondrashova 2009 (PMID 19410011), and Zakharchenko 2013 (PMID 22814171)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Meerson[au] AND \"stress-limiting\") OR (Kakinuma Y[au] AND acetylcholine AND ischemia AND mitochondria)",
+          "result_count": 7,
+          "summary": "Retrieved Meerson 1991 (PMID 1877972), Meerson 1994 (PMID 8088022), and Kakinuma 2013 (PMID 23525439)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-1009",
+      "proposed_mechanism": "By accelerating metabolic rate and cellular glucose uptake/oxidation, caffeine taken while fasting drops blood sugar and provokes compensatory adrenaline release (causing shakiness, anxiety, and pressor effects), whereas consuming coffee with milk/cream and carbohydrate supplies glucose to prevent adrenaline surges and sustain energy.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Several distinct empirical observations in Peat's claim are confirmed by controlled human trials, whereas its clinical core regarding hypoglycemia, anxiety, and fasting blood-pressure confounding is refuted. **Confirmed:** caffeine measurably raises resting metabolic rate and meal thermogenesis in lean and obese humans ([Acheson et al., 1980, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/7369170/)); robustly enhances aerobic endurance and reduces fatigue at 3–6 mg/kg ([Wagner, 1989, Am J Hosp Pharm](https://pubmed.ncbi.nlm.nih.gov/2683762/); [Guest et al., 2021, J Int Soc Sports Nutr](https://pubmed.ncbi.nlm.nih.gov/33388079/)); acutely elevates blood pressure (+8.1/+5.7 mm Hg for ≥3 h) without raising longer-term (≥2 wk) blood pressure or chronic cardiovascular disease risk during habitual coffee consumption ([Mesas et al., 2011, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/21880846/)); and plain oral water indeed triggers a pronounced sympathetic pressor surge in older adults and autonomic-failure patients ([Jordan et al., 2000, Circulation](https://pubmed.ncbi.nlm.nih.gov/10662747/)), while meals (especially carbohydrate-rich) cause postprandial hypotension in the elderly ([Jansen & Lipsitz, 1995, Ann Intern Med](https://pubmed.ncbi.nlm.nih.gov/7825766/)). **Refuted:** fasting caffeine does NOT drop blood glucose to cause jitteriness, anxiety, or blood-pressure spikes—in fasting human trials caffeine raised metabolic rate and fat oxidation while plasma glucose and carbohydrate oxidation did not fall ([Acheson et al., 1980, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/7369170/)), and in randomized glucose-clamp trials caffeine actually *intensified* autonomic/neuroglycopenic symptoms and doubled adrenaline release during moderate hypoglycemia rather than relieving hypoglycemia symptoms ([Debrah et al., 1996, Lancet](https://pubmed.ncbi.nlm.nih.gov/8531542/)).",
+      "mechanism_rationale": "Peat's proposed mechanism—that caffeine accelerates cellular glucose uptake/oxidation, thereby lowering fasting blood sugar to trigger compensatory adrenaline (causing anxiety and pressor responses)—is directly refuted by human hyperinsulinemic-euglycemic clamp and pharmacogenetic RCTs. In a double-blind crossover euglycemic clamp where blood glucose was strictly clamped constant (eliminating any fall in blood sugar), caffeine still **reduced** insulin-mediated whole-body glucose uptake by 15% (P < 0.05), elevated plasma free fatty acids, raised plasma epinephrine **fivefold** (P < 0.0005), and significantly increased blood pressure (P < 0.001) ([Keijzers et al., 2002, Diabetes Care](https://pubmed.ncbi.nlm.nih.gov/11815511/)). Likewise, [Acheson et al., 1980, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/7369170/) found caffeine increased thermogenesis primarily via elevated free fatty acids and **fat oxidation**, without increasing carbohydrate oxidation or lowering plasma glucose. Finally, caffeine's anxiogenic and jitteriness side effects are driven directly by central **adenosine A2A receptor antagonism**—demonstrated by significant association between acute caffeine-induced anxiety and *ADORA2A* 1976T/T receptor polymorphisms in double-blind trials ([Alsene et al., 2003, Neuropsychopharmacology](https://pubmed.ncbi.nlm.nih.gov/12825092/))—and its ergogenic endurance benefit operates primarily via central adenosine receptor blockade reducing perceived exertion ([Guest et al., 2021, J Int Soc Sports Nutr](https://pubmed.ncbi.nlm.nih.gov/33388079/)).",
+      "field_first_primary_year": 1980,
+      "field_consensus_year": 2002,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Every confirmed physiological component Peat noted in his 2000–2006 essay (Wayback 2006-08-10)—caffeine thermogenesis ([Acheson et al., 1980, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/7369170/)), ergogenic endurance ([Wagner, 1989, Am J Hosp Pharm](https://pubmed.ncbi.nlm.nih.gov/2683762/)), postprandial meal hypotension ([Jansen & Lipsitz, 1995, Ann Intern Med](https://pubmed.ncbi.nlm.nih.gov/7825766/)), and the water-drinking pressor reflex ([Jordan et al., 2000, Circulation](https://pubmed.ncbi.nlm.nih.gov/10662747/))—was already established prior to publication. Conversely, his central mechanistic hypothesis blaming fasting hypoglycemia for caffeine's catecholamine, pressor, and anxiogenic effects was directly refuted by 2002–2003 human clamp and *ADORA2A* trials ([Keijzers et al., 2002, Diabetes Care](https://pubmed.ncbi.nlm.nih.gov/11815511/); [Alsene et al., 2003, Neuropsychopharmacology](https://pubmed.ncbi.nlm.nih.gov/12825092/)) and remains unaccepted in clinical pharmacology.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Acheson et al., 1980, Am J Clin Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7369170/",
+          "doi": "10.1093/ajcn/33.5.989",
+          "pmid": "7369170",
+          "pub_year": 1980,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Controlled human trials proving caffeine/coffee raises resting metabolic rate and meal thermogenesis via increased FFA mobilization and fat oxidation, with NO drop in plasma glucose or increase in carbohydrate oxidation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Wagner, 1989, Am J Hosp Pharm",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2683762/",
+          "doi": null,
+          "pmid": "2683762",
+          "pub_year": 1989,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat's cited sports-pharmacy review noting caffeine improves fuel-use efficiency and reduces fatigue.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Jansen & Lipsitz, 1995, Ann Intern Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7825766/",
+          "doi": "10.7326/0003-4819-122-4-199502150-00009",
+          "pmid": "7825766",
+          "pub_year": 1995,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Establishes postprandial hypotension (>=20 mm Hg SBP drop after meals) in older adults due to splanchnic blood pooling and insulin/GI peptide vasodilation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Debrah et al., 1996, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8531542/",
+          "doi": "10.1016/s0140-6736(96)91557-3",
+          "pmid": "8531542",
+          "pub_year": 1996,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Double-blind crossover clamp trial showing 250 mg caffeine doubled adrenaline at 3.8 mmol/L glucose and intensified autonomic/neuroglycopenic symptoms during moderate hypoglycemia rather than relieving them.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Jordan et al., 2000, Circulation",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10662747/",
+          "doi": "10.1161/01.cir.101.5.504",
+          "pmid": "10662747",
+          "pub_year": 2000,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Demonstrated plain oral water elicits a marked sympathetic pressor surge in older subjects and autonomic failure patients, confounding pressor studies.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Keijzers et al., 2002, Diabetes Care",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11815511/",
+          "doi": "10.2337/diacare.25.2.364",
+          "pmid": "11815511",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Double-blind crossover euglycemic-clamp RCT proving caffeine reduces insulin sensitivity/whole-body glucose uptake by 15% while directly raising epinephrine 5-fold, FFAs, and BP even when blood glucose is held strictly constant.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Alsene et al., 2003, Neuropsychopharmacology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12825092/",
+          "doi": "10.1038/sj.npp.1300232",
+          "pmid": "12825092",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Double-blind trial (n=94) linking acute caffeine-induced anxiety directly to ADORA2A adenosine A2A receptor gene polymorphisms (1976T/T).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Mesas et al., 2011, Am J Clin Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21880846/",
+          "doi": "10.3945/ajcn.111.016667",
+          "pmid": "21880846",
+          "pub_year": 2011,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Meta-analysis confirming acute caffeine raises BP (+8.1/+5.7 mm Hg for >=3 h), whereas habitual coffee consumption (>=2 wk) does not elevate chronic BP or CVD risk.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Guest et al., 2021, J Int Soc Sports Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33388079/",
+          "doi": "10.1186/s12970-020-00383-4",
+          "pmid": "33388079",
+          "pub_year": 2021,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "ISSN Position Stand confirming consistent moderate-to-large aerobic endurance benefits of caffeine (3–6 mg/kg) and genetic/pharmacological mediation of anxiety side effects.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Keijzers[au] AND caffeine AND \"insulin sensitivity\" AND 2002[dp]) OR (Jordan J[au] AND \"water drinking\" AND \"blood pressure\" AND Circulation[ta] AND 2000[dp]) OR (Jansen RW[au] AND \"postprandial hypotension\" AND 1995[dp]) OR (Mesas[au] AND caffeine AND \"blood pressure\" AND 2011[dp])",
+          "result_count": 5,
+          "summary": "Retrieved Keijzers 2002 (PMID 11815511), Jordan 2000 (PMID 10662747), Jansen & Lipsitz 1995 (PMID 7825766), and Mesas 2011 (PMID 21880846)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Acheson KJ[au] AND caffeine AND \"metabolic rate\" AND 1980[dp]) OR (Guest NS[au] AND caffeine AND 2021[dp]) OR (Alsene K[au] AND caffeine AND anxiety AND 2003[dp]) OR (Debrah K[au] AND caffeine AND hypoglycaemia AND Lancet[ta] AND 1996[dp])",
+          "result_count": 4,
+          "summary": "Retrieved Acheson 1980 (PMID 7369170), Guest 2021 (PMID 33388079), Alsene 2003 (PMID 12825092), and Debrah 1996 (PMID 8531542)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-1017",
+      "proposed_mechanism": "Caffeine stimulates cerebral oxidative metabolism, elevating local carbon dioxide production, which dilates cerebral blood vessels and expands cerebral capacitance blood volume.",
+      "phenomenon_status": "refuted",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat's general physiological claim—that caffeine decreases cerebrovascular resistance and expands cerebral blood volume—is directly refuted across intact human and mammalian cerebrovascular physiology. While Peat accurately reports the narrow isolated-organ observation in [Krasil'nikov, 1975, Fiziol Zh SSSR Im I M Sechenova](https://pubmed.ncbi.nlm.nih.gov/1204863/) (where direct intracarotid caffeine injection into a hemodynamically isolated, constant-flow perfused cat brain lowered perfusion resistance and expanded capacitance volume), in intact humans at dietary and clinical doses (200–250 mg oral caffeine), caffeine is a well-established, potent **cerebral vasoconstrictor** that *increases* cerebrovascular resistance and **decreases cerebral blood flow (CBF) by 20%–35%**. Double-blind 133Xe-inhalation trials proved 250 mg oral caffeine significantly reduces human cerebral perfusion at 30 and 90 minutes ([Mathew & Wilson, 1985, Stroke](https://pubmed.ncbi.nlm.nih.gov/3901422/)); transcranial Doppler in a double-blind crossover trial showed 250 mg caffeine immediately and sustainably reduced middle cerebral artery blood velocity from 60 to 50 cm/s (P < 0.001) ([Debrah et al., 1996, Lancet](https://pubmed.ncbi.nlm.nih.gov/8531542/)); calibrated ASL-MRI confirmed a **34.5% drop in CBF** after 200 mg caffeine ([Perthen et al., 2008, Neuroimage](https://pubmed.ncbi.nlm.nih.gov/18191583/)); and randomized perfusion MRI across low, moderate, and high daily users confirmed 250 mg caffeine lowered gray-matter CBF by an average of **27%** across both abstinent and native caffeinated states ([Addicott et al., 2009, Hum Brain Mapp](https://pubmed.ncbi.nlm.nih.gov/19219847/)).",
+      "mechanism_rationale": "Peat's proposed mechanism—that caffeine dilates cerebral vessels by boosting brain oxidative metabolism and vasodilatory CO2—is directly disproved by calibrated human quantitative fMRI comparing caffeine against hypercapnia in the same individuals. In [Perthen et al., 2008, Neuroimage](https://pubmed.ncbi.nlm.nih.gov/18191583/), mild hypercapnia (CO2) indeed dilated cerebral vessels and *increased* CBF by +46.6%, whereas 200 mg caffeine **uncoupled** metabolism from blood flow, slashing CBF by **-34.5%** with no significant CMRO2 change (+5.2%). Even more decisively, [Griffeth et al., 2011, Neuroimage](https://pubmed.ncbi.nlm.nih.gov/21586328/) confirmed that caffeine **simultaneously increased baseline brain oxygen metabolism (CMRO2 +22%) while strongly reducing baseline CBF (-27%)**—proving that caffeine's direct **adenosine A2A/A2B receptor antagonism** on cerebrovascular smooth muscle overrides metabolic/CO2 vasodilatory coupling to cause net cerebral vasoconstriction ([Addicott et al., 2009, Hum Brain Mapp](https://pubmed.ncbi.nlm.nih.gov/19219847/)). Krasil'nikov (1975) did not measure brain metabolism or CO2; vasodilatory responses to direct intra-arterial boluses in isolated perfused vessels reflect high local concentrations inhibiting phosphodiesterase rather than physiological systemic CO2 coupling.",
+      "field_first_primary_year": 1985,
+      "field_consensus_year": 1985,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Caffeine-induced cerebral vasoconstriction and reduction of human CBF via adenosine antagonism were already thoroughly established clinical pharmacology decades before Peat's 2000–2006 essay (Wayback 2006-08-10)—confirmed in double-blind human trials by 1985 ([Mathew & Wilson, 1985, Stroke](https://pubmed.ncbi.nlm.nih.gov/3901422/)) and 1996 ([Debrah et al., 1996, Lancet](https://pubmed.ncbi.nlm.nih.gov/8531542/)) and subsequently quantified at -27% to -34.5% CBF via MRI ([Perthen et al., 2008, Neuroimage](https://pubmed.ncbi.nlm.nih.gov/18191583/); [Addicott et al., 2009, Hum Brain Mapp](https://pubmed.ncbi.nlm.nih.gov/19219847/); [Griffeth et al., 2011, Neuroimage](https://pubmed.ncbi.nlm.nih.gov/21586328/)). Extrapolating a 1975 isolated cat-brain intracarotid perfusion study ([Krasil'nikov, 1975, Fiziol Zh SSSR Im I M Sechenova](https://pubmed.ncbi.nlm.nih.gov/1204863/)) to assert CO2-driven cerebral vasodilation ran directly counter to long-established cerebrovascular science.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Krasil'nikov, 1975, Fiziol Zh SSSR Im I M Sechenova",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1204863/",
+          "doi": null,
+          "pmid": "1204863",
+          "pub_year": 1975,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's cited source: intracarotid caffeine reduced CVR and increased CBV in hemodynamically isolated constant-flow cat brains; did not assess oxidative metabolism or CO2.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Mathew & Wilson, 1985, Stroke",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3901422/",
+          "doi": "10.1161/01.str.16.5.814",
+          "pmid": "3901422",
+          "pub_year": 1985,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Double-blind controlled human trial proving 250 mg oral caffeine produces marked cerebral vasoconstriction and reduced CBF at 30 and 90 minutes.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Debrah et al., 1996, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8531542/",
+          "doi": "10.1016/s0140-6736(96)91557-3",
+          "pmid": "8531542",
+          "pub_year": 1996,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Double-blind crossover trial confirming 250 mg oral caffeine immediately reduces human middle cerebral artery blood velocity from 60 to 50 cm/s (P < 0.001).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Perthen et al., 2008, Neuroimage",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18191583/",
+          "doi": "10.1016/j.neuroimage.2007.10.049",
+          "pmid": "18191583",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Calibrated BOLD/ASL fMRI proving hypercapnia (CO2) increases CBF (+46.6%), whereas 200 mg caffeine uncouples flow and metabolism by slashing CBF (-34.5%).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Addicott et al., 2009, Hum Brain Mapp",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19219847/",
+          "doi": "10.1002/hbm.20732",
+          "pmid": "19219847",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "RCT quantitative perfusion MRI proving 250 mg caffeine reduces gray-matter CBF by an average of 27% via adenosine-receptor-mediated vasoconstriction across low, moderate, and high chronic users.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Griffeth et al., 2011, Neuroimage",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21586328/",
+          "doi": "10.1016/j.neuroimage.2011.04.064",
+          "pmid": "21586328",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Demonstrated caffeine reduces baseline CBF (-27%) even while elevating baseline brain oxygen metabolism (CMRO2 +22%), directly disproving metabolic/CO2-driven cerebral vasodilation.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Mathew RJ[au] AND caffeine AND \"cerebral blood flow\" AND 1985[dp]) OR (Addicott[au] AND caffeine AND \"cerebral blood flow\" AND 2009[dp]) OR (Griffeth[au] AND caffeine AND \"cerebral metabolic rate\" AND 2011[dp])",
+          "result_count": 3,
+          "summary": "Retrieved Mathew & Wilson 1985 (PMID 3901422) and Addicott 2009 (PMID 19219847)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Griffeth VE[au] AND Perthen[au] AND caffeine AND 2011[dp]) OR (Perthen JE[au] AND caffeine AND \"cerebral blood flow\" AND 2008[dp])",
+          "result_count": 4,
+          "summary": "Retrieved Perthen 2008 (PMID 18191583) and Griffeth 2011 (PMID 21586328) calibrated BOLD/ASL human studies."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-1035",
+      "proposed_mechanism": "Elevated tissue temperature produced by intense work increases metabolic oxygen consumption independently of lactate disposal, whereas lowering temperature decreases oxygen consumption even in the presence of lactic acid.",
+      "phenomenon_status": "confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat's critique of A. V. Hill's 1920s textbook equation—equating post-exercise 'oxygen debt' strictly with the oxidative disposal/resynthesis of circulating lactic acid—is fully confirmed by modern exercise physiology. Following pioneering mitochondrial temperature studies by [Brooks et al., 1971, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/4323901/) and [Brooks et al., 1971, Med Sci Sports](https://pubmed.ncbi.nlm.nih.gov/4255374/), the landmark review by [Gaesser & Brooks, 1984, Med Sci Sports Exerc](https://pubmed.ncbi.nlm.nih.gov/6369064/) formally dismantled the classical lactacid oxygen-debt theory and replaced the causal term 'oxygen debt' with **excess post-exercise oxygen consumption (EPOC)**. Multi-species physiological evidence confirmed that post-exercise VO2 kinetics dissociate cleanly from blood and muscle lactate clearance, that lactate serves primarily as an oxidizable mitochondrial fuel rather than forcing massive Cori-cycle resynthesis, and that elevated body/tissue temperature independently increases mitochondrial O2 consumption while cooling reduces it regardless of lactate concentration ([Gaesser & Brooks, 1984, Med Sci Sports Exerc](https://pubmed.ncbi.nlm.nih.gov/6369064/); [Børsheim & Bahr, 2003, Sports Med](https://pubmed.ncbi.nlm.nih.gov/14599232/)).",
+      "mechanism_rationale": "Peat is substantially right that elevated post-exercise tissue temperature ($Q_{10}$ thermal acceleration of mitochondrial respiration) independently elevates oxygen uptake regardless of lactate—a mechanism [Gaesser & Brooks, 1984, Med Sci Sports Exerc](https://pubmed.ncbi.nlm.nih.gov/6369064/) explicitly highlighted as 'perhaps the most important' mitochondrial stimulator among catecholamines, thyroid hormones, glucocorticoids, fatty acids, Ca2+, and temperature. However, subsequent synthesis by [Børsheim & Bahr, 2003, Sports Med](https://pubmed.ncbi.nlm.nih.gov/14599232/) qualified the relative magnitude of temperature: while elevated body temperature, oxygen-store replenishment, ATP/creatine-phosphate resynthesis, circulation, ventilation, and lactate oxidation drive the rapid EPOC component, the cost of sustained elevated temperature during the *prolonged* EPOC phase is relatively modest, with **increased triglyceride/fatty-acid substrate cycling** and a shift from carbohydrate to fat oxidation playing major roles in prolonged post-exercise VO2.",
+      "field_first_primary_year": 1971,
+      "field_consensus_year": 1984,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Brooks and colleagues demonstrated the independent role of mitochondrial temperature in post-exercise oxygen consumption in 1971 ([Brooks et al., 1971, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/4323901/); [Brooks et al., 1971, Med Sci Sports](https://pubmed.ncbi.nlm.nih.gov/4255374/)), and exercise physiology formally adopted the multifactorial EPOC consensus dismantling Hill's 1920s lactic-acid oxygen-debt hypothesis in 1984 ([Gaesser & Brooks, 1984, Med Sci Sports Exerc](https://pubmed.ncbi.nlm.nih.gov/6369064/)), further refined by [Børsheim & Bahr, 2003, Sports Med](https://pubmed.ncbi.nlm.nih.gov/14599232/). Peat's 1999–2007 assertion (Wayback 2007-10-18) accurately echoed an already well-established 1970s–1980s consensus.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Brooks et al., 1971, Am J Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/4323901/",
+          "doi": "10.1152/ajplegacy.1971.220.4.1053",
+          "pmid": "4323901",
+          "pub_year": 1971,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Pioneering demonstration that elevated temperature directly increases skeletal muscle mitochondrial O2 consumption, contributing to post-exercise oxygen debt independently of lactate.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Brooks et al., 1971, Med Sci Sports",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/4255374/",
+          "doi": null,
+          "pmid": "4255374",
+          "pub_year": 1971,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Companion study showing temperature-dependent elevation of liver mitochondrial respiratory O2 consumption contributing to oxygen debt.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gaesser & Brooks, 1984, Med Sci Sports Exerc",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6369064/",
+          "doi": null,
+          "pmid": "6369064",
+          "pub_year": 1984,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Landmark consensus review formally refuting Hill's 1920s lactic-acid oxygen-debt equation, introducing EPOC, and highlighting elevated temperature as a primary factor driving recovery O2 uptake.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Børsheim & Bahr, 2003, Sports Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14599232/",
+          "doi": "10.2165/00007256-200333140-00002",
+          "pmid": "14599232",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Modern EPOC review confirming temperature contributes to rapid EPOC while qualifying that triglyceride/fatty-acid cycling and fat oxidation dominate prolonged EPOC.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Gaesser[au] AND Brooks[au] AND 1984[dp]) OR (Brooks GA[au] AND \"oxygen debt\" AND temperature AND 1971[dp]) OR (Borsheim[au] AND Bahr[au] AND 2003[dp])",
+          "result_count": 4,
+          "summary": "Retrieved Brooks et al. 1971 (PMIDs 4323901, 4255374), Gaesser & Brooks 1984 (PMID 6369064), and Børsheim & Bahr 2003 (PMID 14599232)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-1040",
+      "proposed_mechanism": "Carbon dioxide maintains blood acid-base balance, serves as the principal control of spontaneous respiration, exerts tonic support on the heart and peripheral circulation, and dilates constricted cerebral microvessels (as cited in Henderson's review of Lovenhart's catatonia findings).",
+      "phenomenon_status": "refuted",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat's sweeping clinical and institutional thesis—that inhaled carbon dioxide therapy is 'extremely safe' and clinically effective for preventing anesthesia respiratory arrest, postoperative shock/pneumonia, stimulating newborn respiration, resuscitating drowning/suffocation victims, and treating heart disease and catatonia, and declined only because corporate medicine favors 'dangerous' treatments—is refuted by modern clinical medicine and resuscitation science. Exogenous CO2 inhalation is NOT safe or indicated in apnea, drowning, asphyxia, neonatal resuscitation, or circulatory shock because such patients are **already hypercapnic and acidotic** ([Adrogué et al., 1989, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/2513727/)); adding exogenous CO2 precipitates severe **respiratory acidosis**, CNS depression (CO2 narcosis), pulmonary vasoconstriction with acute right-ventricular overload/cor pulmonale, cardiac arrhythmias, hypotension in asphyxiated immature brains, and dangerous intracranial hypertension in acute brain injury or near-drowning ([Hasegawa et al., 1992, Pediatr Neurol](https://pubmed.ncbi.nlm.nih.gov/1558575/); [Sachdeva, 1999, Crit Care Clin](https://pubmed.ncbi.nlm.nih.gov/10331129/); [Epstein & Singh, 2001, Respir Care](https://pubmed.ncbi.nlm.nih.gov/11262556/); [Giraud et al., 2021, Ann Intensive Care](https://pubmed.ncbi.nlm.nih.gov/33709318/); [Al Sharie et al., 2025, J Anesth Analg Crit Care](https://pubmed.ncbi.nlm.nih.gov/41185081/)). Moreover, high-concentration CO2 inhalation (35%) reliably provokes acute panic attacks ([Verburg et al., 1998, Psychiatry Res](https://pubmed.ncbi.nlm.nih.gov/9657425/)). Modern neonatal resuscitation guidelines rely on positive-pressure ventilation with air/O2—never inhaled CO2 ([Aziz et al., 2020, Circulation](https://pubmed.ncbi.nlm.nih.gov/33081528/)), and catatonia is durably treated first-line with benzodiazepines (lorazepam) and ECT (80–100% response) rather than fleeting minutes-long CO2 arousal ([Rogers et al., 2023, Clin Med (Lond)](https://pubmed.ncbi.nlm.nih.gov/37236789/); [Hirjak et al., 2024, Nat Rev Dis Primers](https://pubmed.ncbi.nlm.nih.gov/39025858/)). Refuting Peat's corporate-bias narrative, modern medicine actively uses controlled CO2 physiology where evidence supports safety and benefit—including **permissive hypercapnia** in lung-protective ARDS/neonatal ventilation ([Bigatello et al., 2001, Curr Opin Crit Care](https://pubmed.ncbi.nlm.nih.gov/11373509/); [Thome & Carlo, 2002, Semin Neonatol](https://pubmed.ncbi.nlm.nih.gov/12464503/)), carbogen + nicotinamide radiosensitization in bladder cancer ([Anzela et al., 2021, J Med Imaging Radiat Oncol](https://pubmed.ncbi.nlm.nih.gov/34196122/)), CO2 balneotherapy in peripheral arterial disease ([Duse et al., 2026, Cardiovasc Res](https://pubmed.ncbi.nlm.nih.gov/42334380/)), and ongoing re-evaluation of isocapnic hyperpnea for CO poisoning ([Fisher et al., 2011, Exp Physiol](https://pubmed.ncbi.nlm.nih.gov/21967899/)). Note that Peat's cited Henderson (1940) *Cyclopedia* chapter was unretrievable in full text, so the verdict rests on modern primary and guideline evidence.",
+      "mechanism_rationale": "Peat accurately summarizes foundational textbook respiratory physiology from Henderson—CO2 is central to blood acid-base buffering, chemoreceptor control of spontaneous breathing, and potent microvascular vasodilation (recently shown to act as a 'triple vasodilator' via endothelial NO/sGC, SKCa/IKCa, and myogenic KV channels; [Duse et al., 2026, Cardiovasc Res](https://pubmed.ncbi.nlm.nih.gov/42334380/)). However, this physiological summary omits the well-established dose-dependent pathophysiological hazards of hypercapnia: elevated PaCO2 lowers arterial/intracellular pH, suppresses CNS respiratory drive at high tensions, induces cerebral vasodilation that dangerously spikes intracranial pressure in brain injury or near-drowning ([Sachdeva, 1999, Crit Care Clin](https://pubmed.ncbi.nlm.nih.gov/10331129/); [Al Sharie et al., 2025, J Anesth Analg Crit Care](https://pubmed.ncbi.nlm.nih.gov/41185081/)), constricts pulmonary arteries increasing right-ventricular afterload ([Giraud et al., 2021, Ann Intensive Care](https://pubmed.ncbi.nlm.nih.gov/33709318/)), and provokes sympathoadrenal panic ([Verburg et al., 1998, Psychiatry Res](https://pubmed.ncbi.nlm.nih.gov/9657425/)). In catatonia, neurobiology centers on GABA-A/glutamate/dopamine motor-circuit dysfunction rather than simple cerebral vasoconstriction ([Hirjak et al., 2024, Nat Rev Dis Primers](https://pubmed.ncbi.nlm.nih.gov/39025858/)).",
+      "field_first_primary_year": 1989,
+      "field_consensus_year": 2001,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Routine exogenous CO2/carbogen inhalation for neonatal asphyxia, drowning, anesthesia arrest, surgical shock, and catatonia had already been abandoned on clear clinical safety and efficacy grounds decades before Peat's 1997–2012 essay (Wayback 2012-06-08), while modern critical care had concurrently formalized both the hazards of acute respiratory acidosis/hypercapnia ([Adrogué et al., 1989, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/2513727/); [Sachdeva, 1999, Crit Care Clin](https://pubmed.ncbi.nlm.nih.gov/10331129/); [Epstein & Singh, 2001, Respir Care](https://pubmed.ncbi.nlm.nih.gov/11262556/)) and evidence-based permissive hypercapnia ([Bigatello et al., 2001, Curr Opin Crit Care](https://pubmed.ncbi.nlm.nih.gov/11373509/); [Thome & Carlo, 2002, Semin Neonatol](https://pubmed.ncbi.nlm.nih.gov/12464503/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Adrogué et al., 1989, Am J Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2513727/",
+          "doi": "10.1152/ajprenal.1989.257.6.F1087",
+          "pmid": "2513727",
+          "pub_year": 1989,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Demonstrated circulatory failure/shock and arrest already generate profound venous hypercapnia and tissue acidosis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hasegawa et al., 1992, Pediatr Neurol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1558575/",
+          "doi": "10.1016/0887-8994(92)90052-z",
+          "pmid": "1558575",
+          "pub_year": 1992,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Showed prolonged hypoxic loading with CO2 in immature rabbit brains exacerbated acidosis, hypotension, and loss of cerebrovascular autoregulation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Verburg et al., 1998, Psychiatry Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9657425/",
+          "doi": "10.1016/s0165-1781(98)00009-2",
+          "pmid": "9657425",
+          "pub_year": 1998,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Demonstrated 35% CO2 inhalation reliably provokes acute panic attacks and anxiety symptoms.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Sachdeva, 1999, Crit Care Clin",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10331129/",
+          "doi": "10.1016/s0749-0704(05)70055-5",
+          "pmid": "10331129",
+          "pub_year": 1999,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Review of near-drowning resuscitation noting hypercapnic strategies are unsuitable when hypoxic-ischemic CNS injury is present.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Epstein & Singh, 2001, Respir Care",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11262556/",
+          "doi": null,
+          "pmid": "11262556",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Reviews pathophysiology and principal CNS and cardiovascular toxicities of acute respiratory acidosis (primary hypercapnia).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bigatello et al., 2001, Curr Opin Crit Care",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11373509/",
+          "doi": "10.1097/00075198-200102000-00006",
+          "pmid": "11373509",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Reviews clinical adoption of controlled permissive hypercapnia during low-tidal-volume lung-protective ventilation in ARDS, refuting Peat's claim that medicine shuns CO2 physiology.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Thome & Carlo, 2002, Semin Neonatol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12464503/",
+          "doi": "10.1053/siny.2002.0135",
+          "pmid": "12464503",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Reviews permissive hypercapnia (avoiding accidental ventilator hypocapnia, not exogenous CO2 inhalation) in neonatal intensive care.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Fisher et al., 2011, Exp Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21967899/",
+          "doi": "10.1113/expphysiol.2011.059428",
+          "pmid": "21967899",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Documents historical use of carbogen for CO poisoning, its replacement by hyperbaric O2, and modern isocapnic hyperpnea physiology.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Aziz et al., 2020, Circulation",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33081528/",
+          "doi": "10.1161/CIR.0000000000000902",
+          "pmid": "33081528",
+          "pub_year": 2020,
+          "source_tier": "regulator_document",
+          "stance": "refutes_phenomenon",
+          "notes": "2020 AHA Neonatal Resuscitation Practice Guidelines establishing positive-pressure ventilation (never inhaled CO2) as standard newborn resuscitation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Giraud et al., 2021, Ann Intensive Care",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33709318/",
+          "doi": "10.1186/s13613-021-00824-6",
+          "pmid": "33709318",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Documents adverse extrapulmonary/CNS, pulmonary vasoconstrictive, right-ventricular afterload, and acute cor pulmonale hazards of hypercapnic acidosis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Anzela et al., 2021, J Med Imaging Radiat Oncol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34196122/",
+          "doi": "10.1111/1754-9485.13265",
+          "pmid": "34196122",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Documents standard-of-care clinical use of carbogen (98% O2/2% CO2) + nicotinamide radiosensitization in UK/Australian muscle-invasive bladder cancer.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Rogers et al., 2023, Clin Med (Lond)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37236789/",
+          "doi": "10.7861/clinmed.2023-0113",
+          "pmid": "37236789",
+          "pub_year": 2023,
+          "source_tier": "regulator_document",
+          "stance": "refutes_phenomenon",
+          "notes": "British Association for Psychopharmacology Catatonia Guideline establishing benzodiazepines (lorazepam) and ECT—not CO2 inhalation—as first-line catatonia therapy.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hirjak et al., 2024, Nat Rev Dis Primers",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39025858/",
+          "doi": "10.1038/s41572-024-00534-w",
+          "pmid": "39025858",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Comprehensive primer on catatonia neurobiology and evidence-based treatment (lorazepam, ECT, NMDA antagonists).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Al Sharie et al., 2025, J Anesth Analg Crit Care",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41185081/",
+          "doi": "10.1186/s44158-025-00295-2",
+          "pmid": "41185081",
+          "pub_year": 2025,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Confirms maintaining normocapnia is critical in acute brain injury to avoid both hypocapnic ischemia and hypercapnic intracranial hypertension.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Duse et al., 2026, Cardiovasc Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42334380/",
+          "doi": "10.1093/cvr/cvag134",
+          "pmid": "42334380",
+          "pub_year": 2026,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Identifies CO2 as a triple vasodilator (NO/sGC, SKCa/IKCa, KV channels) mediating microvascular reactivity and CO2 balneotherapy in peripheral arterial disease.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"carbon dioxide\" AND \"balneotherapy\" AND microcirculation) OR (\"permissive hypercapnia\" AND ARDS AND Review[pt]) OR (\"carbon dioxide\" AND resuscitation AND (neonatal OR carbogen))",
+          "result_count": 9,
+          "summary": "Retrieved Duse 2026 (PMID 42334380), Bigatello 2001 (PMID 11373509), Thome & Carlo 2002 (PMID 12464503), Sachdeva 1999 (PMID 10331129), Fisher 2011 (PMID 21967899), and Anzela 2021 (PMID 34196122)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"neonatal resuscitation\" AND \"American Heart Association\" AND 2020[dp]) OR (\"carbon dioxide\" AND \"panic\" AND \"35%\" AND Griez[au]) OR (catatonia AND lorazepam AND Review[pt]) OR (\"hypercapnia\" AND \"respiratory acidosis\" AND Review[pt])",
+          "result_count": 12,
+          "summary": "Retrieved Aziz 2020 AHA Guideline (PMID 33081528), Verburg 1998 (PMID 9657425), Rogers 2023 (PMID 37236789), Hirjak 2024 (PMID 39025858), Epstein & Singh 2001 (PMID 11262556), Giraud 2021 (PMID 33709318), Hasegawa 1992 (PMID 1558575), Adrogué 1989 (PMID 2513727), and Al Sharie 2025 (PMID 41185081)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0501",
+      "proposed_mechanism": "Amphipathic soap-like fatty acids introduce water into relatively hydrophobic cellular substance and impair the terminal oxidative stage of respiration, causing cytochrome c to shift from its stable, hydrophobic oxidized state into a reduced form that detaches and triggers apoptosis.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "in_vitro_only",
+      "confidence": "high",
+      "phenomenon_rationale": "Two narrow empirical components of Peat's claim have legitimate biochemical grounding, while its sweeping assertion that physiological fatty acid oxidation dissolves mitochondria and triggers apoptosis via reduced cytochrome c is refuted. First, excessive non-esterified **saturated** free fatty acids (lipotoxicity, particularly palmitate when poorly sequestered into triglycerides) genuinely impair mitochondrial integrity and induce apoptosis in non-adipose cells ([Listenberger et al., 2003, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/12629214/)). Second, in Peat's actual inline-cited paper (concatenated inside ref_index 11 behind unrelated Kelly 1967), [Macchioni et al., 2010, Mol Cell Biochem](https://pubmed.ncbi.nlm.nih.gov/20352475/) did observe in cardiolipin liposomes and isolated brain mitochondria that oxidized cytochrome c displays stronger hydrophobic cardiolipin binding than reduced cytochrome c, and that free fatty acids complex exclusively with *reduced* cytochrome c—hypothesizing this could facilitate detachment during pharmacological Complex IV inhibition (NaN3) or oxygen lack. However, physiological **fatty acid oxidation** does NOT impair Complex IV or dissolve mitochondria—it is a primary physiological bioenergetic pathway in myocardium, liver, and muscle—and [Listenberger et al., 2003, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/12629214/) proved that **unsaturated oleic acid actually protects cells against palmitate-induced apoptosis** (the exact opposite of Macchioni et al.'s in vitro reduced-cytochrome c binding order: palmitate < linoleate < oleate). Crucially, releasing **reduced** cytochrome c does NOT drive apoptotic cell death—as demonstrated by [Borutaite & Brown, 2007, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/17690099/) and [Brown & Borutaite, 2008, Biochim Biophys Acta](https://pubmed.ncbi.nlm.nih.gov/18439415/), reduced (Fe2+) cytochrome c is apoptotically *inactive*! (Both DB-linked sources SRC-0630 [Kelly 1967, concatenation mismatch] and SRC-0640 [Nasonov] were metadata-only/unretrievable, so this verdict rests directly on Macchioni et al. 2010 and modern primary biochemistry.)",
+      "mechanism_rationale": "Peat's mechanistic chain is contradicted at every major step by primary mitochondrial and apoptosis biochemistry. First, three independent research groups established that **oxidized (Fe3+) cytochrome c** activates the Apaf-1 apoptosome and caspase-9 cascade, whereas **reduced (Fe2+) cytochrome c CANNOT activate caspases**; in healthy cells, cytosolic reductants rapidly keep leaked cytochrome c *reduced* specifically to *prevent* apoptosis, while Complex IV re-oxidizes cytochrome c during apoptosis to maximize caspase activation ([Borutaite & Brown, 2007, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/17690099/); [Brown & Borutaite, 2008, Biochim Biophys Acta](https://pubmed.ncbi.nlm.nih.gov/18439415/)). Second, canonical mitochondrial cytochrome c release in vivo is driven by **cardiolipin peroxidation** (catalyzed by cytochrome c's own cardiolipin-oxygenase activity) combined with Bcl-2/Bax-mediated outer mitochondrial membrane permeabilization ([Kagan et al., 2005, Nat Chem Biol](https://pubmed.ncbi.nlm.nih.gov/16408039/)), NOT by 'soap-like fatty acids introducing wetness into hydrophobic cell substance.' Third, [Macchioni et al., 2010, Mol Cell Biochem](https://pubmed.ncbi.nlm.nih.gov/20352475/) inhibited Complex IV pharmacologically with sodium azide (NaN3)—not by fatty acid oxidation—and never demonstrated cellular apoptosis. Finally, even Dmitrii Nasonov's historical Universal Cellular Reaction (summarized in [Matveev, 2005, Cell Mol Biol (Noisy-le-grand)](https://pubmed.ncbi.nlm.nih.gov/16359621/)) attributed excitation-linked hydrophobicity shifts to reversible protein conformational transitions exposing hydrophobic domains, not fatty-acid 'wetting.'",
+      "field_first_primary_year": 2003,
+      "field_consensus_year": 2008,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Prior to Peat's 2010–2012 essay (Wayback 2012-05-31), primary biochemistry had already established palmitate lipotoxicity rescued by oleate ([Listenberger et al., 2003, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/12629214/)), cardiolipin-peroxidation/MOMP cytochrome c release ([Kagan et al., 2005, Nat Chem Biol](https://pubmed.ncbi.nlm.nih.gov/16408039/)), and the requirement for *oxidized* (Fe3+)—not reduced (Fe2+)—cytochrome c to trigger caspase apoptosis ([Borutaite & Brown, 2007, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/17690099/); [Brown & Borutaite, 2008, Biochim Biophys Acta](https://pubmed.ncbi.nlm.nih.gov/18439415/)). Peat extrapolated [Macchioni et al., 2010, Mol Cell Biochem](https://pubmed.ncbi.nlm.nih.gov/20352475/) into a contrarian FAO-dissolution and cellular-'wetting' model that bioenergetics has never accepted.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Listenberger et al., 2003, Proc Natl Acad Sci U S A",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12629214/",
+          "doi": "10.1073/pnas.0630588100",
+          "pmid": "12629214",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Showed excess saturated palmitate induces lipotoxic apoptosis whereas unsaturated oleate rescues cells by channeling fatty acids into triglycerides—inverting Macchioni's reduced-cyt c binding order.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kagan et al., 2005, Nat Chem Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16408039/",
+          "doi": "10.1038/nchembio727",
+          "pmid": "16408039",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Established canonical apoptotic cytochrome c release requires cardiolipin oxidation (via cytochrome c cardiolipin-oxygenase activity) and Bcl-2 family MOMP.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Matveev, 2005, Cell Mol Biol (Noisy-le-grand)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16359621/",
+          "doi": null,
+          "pmid": "16359621",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Peer-reviewed summary of D. N. Nasonov's Universal Cellular Reaction and cell hydrophobicity concept based on reversible protein structural transitions.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Borutaite & Brown, 2007, J Biol Chem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17690099/",
+          "doi": "10.1074/jbc.M700322200",
+          "pmid": "17690099",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Proved oxidized cytochrome c stimulates caspase activation while chemically reducing intracellular cytochrome c strongly inhibits apoptosis and caspase activation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Brown & Borutaite, 2008, Biochim Biophys Acta",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18439415/",
+          "doi": "10.1016/j.bbabio.2008.03.024",
+          "pmid": "18439415",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Review of three independent groups confirming oxidized (Fe3+) cytochrome c activates the apoptosome/caspases whereas reduced (Fe2+) cytochrome c cannot.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Macchioni et al., 2010, Mol Cell Biochem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20352475/",
+          "doi": "10.1007/s11010-010-0446-1",
+          "pmid": "20352475",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's actual inline-cited study (concatenated in ref_index 11): showed NaN3 Complex IV block releases reduced cyt c and FFAs (palmitate < linoleate < oleate) bind reduced cyt c in liposomes/isolated brain mitochondria; did not test FAO or apoptosis.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Brown GC[au] AND Borutaite[au] AND \"cytochrome c\" AND redox AND apoptosis) OR (Kagan VE[au] AND cardiolipin AND \"cytochrome c\" AND 2005[dp]) OR (Listenberger[au] AND oleate AND palmitate AND lipotoxicity AND 2003[dp])",
+          "result_count": 5,
+          "summary": "Retrieved Brown & Borutaite 2008 (PMID 18439415), Borutaite & Brown 2007 (PMID 17690099), Kagan 2005 (PMID 16408039), and Listenberger 2003 (PMID 12629214)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Macchioni[au] AND \"Cytochrome c redox state\" AND 2010[dp]) OR (Matveev[au] AND Nasonov)",
+          "result_count": 2,
+          "summary": "Retrieved Macchioni et al. 2010 (PMID 20352475) and Matveev 2005 (PMID 16359621)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0570",
+      "proposed_mechanism": "Loss of intact motor innervation disrupts local glucose oxidation and CO2 generation while fatty acid oxidation continues, elevating toxic oxidative lipid fragments and mitochondrial ROS that promote muscle atrophy.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "animal_in_vivo",
+      "confidence": "high",
+      "phenomenon_rationale": "Multiple empirical features of Peat's claim about denervated skeletal muscle are confirmed by primary neuromuscular literature, while its overarching 'patterned neural control of local CO2' framing and claim of constant muscle work are inaccurate or unestablished. **Confirmed:** denervation rapidly induces skeletal muscle insulin resistance and impaired insulin-stimulated glucose uptake/glycogen synthesis within 6–24 hours ([Burant et al., 1984, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/6437249/)); chronically partially denervated human forearm muscles exhibit elevated resting lactate output alongside preserved fatty acid oxidation ([Karpati et al., 1979, Can J Neurol Sci](https://pubmed.ncbi.nlm.nih.gov/487296/)); surgical sciatic denervation triggers a dramatic (~30-fold) surge in skeletal muscle mitochondrial oxidant production strongly correlated with muscle atrophy ([Muller et al., 2007, Am J Physiol Regul Integr Comp Physiol](https://pubmed.ncbi.nlm.nih.gov/17584954/)); and follow-up work by the same laboratory proved that the dominant mitochondrial oxidant species driving denervation atrophy are specifically **fatty acid hydroperoxides**, whose detoxification via GPX4 overexpression significantly blunts atrophy ([Bhattacharya et al., 2009, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/19001413/)). **Refuted/unsupported:** although denervated myofibers exhibit spontaneous electrical fibrillations, nerve transection renders muscle mechanically paralyzed/permanently relaxed rather than in sustained contractile work ([Yadav & Dabur, 2024, Eur J Pharmacol](https://pubmed.ncbi.nlm.nih.gov/38492879/)), Karpati et al. actually observed *increased* resting oxygen utilization in partially denervated forearms, and no primary evidence establishes that 'patterned nervous activity governs local tissue CO2 production' as the upstream regulator preventing muscle atrophy.",
+      "mechanism_rationale": "Peat's mechanistic intuition hits remarkably close on one biochemical detail—oxidative **fatty acid hydroperoxides** released from denervated muscle mitochondria indeed drive denervation atrophy ([Bhattacharya et al., 2009, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/19001413/))—but misidentifies both their biochemical origin and the broader atrophy cascade. Rather than arising from uninterrupted fatty acid β-oxidation secondary to lost neural CO2 patterning, [Bhattacharya et al., 2009, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/19001413/) demonstrated that these lipid hydroperoxides originate from mitochondrial bilayer lipid peroxidation released via **cytosolic phospholipase A2 (cPLA2)**. Meanwhile, [Karpati et al., 1979, Can J Neurol Sci](https://pubmed.ncbi.nlm.nih.gov/487296/) attributed excessive lactate output in partially denervated forearms to concurrent regional ischemia from defective vascular autoregulation, and modern neuromuscular consensus establishes that denervation atrophy is executed by loss of contractile/neurotrophic signaling, elevated resting intracellular Ca2+, mitochondrial permeability transition pore (mPTP) opening, AMPK activation suppressing Akt/mTOR, mitophagy, apoptosis, and FoxO/NF-κB induction of the muscle-specific E3 ubiquitin ligases **MuRF1** and **MAFbx/atrogin-1** ([Siu & Alway, 2009, Front Biosci (Landmark Ed)](https://pubmed.ncbi.nlm.nih.gov/19273076/); [Foletta et al., 2011, Pflugers Arch](https://pubmed.ncbi.nlm.nih.gov/21221630/); [Yadav & Dabur, 2024, Eur J Pharmacol](https://pubmed.ncbi.nlm.nih.gov/38492879/)).",
+      "field_first_primary_year": 1979,
+      "field_consensus_year": 2009,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "All confirmed empirical findings—forearm denervation lactate/FFA metabolism ([Karpati et al., 1979, Can J Neurol Sci](https://pubmed.ncbi.nlm.nih.gov/487296/)), denervation insulin resistance ([Burant et al., 1984, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/6437249/)), 30-fold denervation mitochondrial ROS ([Muller et al., 2007, Am J Physiol Regul Integr Comp Physiol](https://pubmed.ncbi.nlm.nih.gov/17584954/)), and cPLA2-mediated fatty acid hydroperoxides ([Bhattacharya et al., 2009, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/19001413/))—were published 2 to 32 years before Peat's 2011 essay (Wayback 2011-02-25). His unifying thesis that patterned nervous activity governs local tissue CO2 production to prevent toxic β-oxidation fragments remains an idiosyncratic framework outside mainstream neuromuscular biology.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Karpati et al., 1979, Can J Neurol Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/487296/",
+          "doi": "10.1017/s0317167100119481",
+          "pmid": "487296",
+          "pub_year": 1979,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's inferred source: showed increased resting O2 uptake, abnormally high lactate output, and intact FFA oxidation in chronically partially denervated human forearms, attributed to regional ischemia.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Burant et al., 1984, Am J Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6437249/",
+          "doi": "10.1152/ajpendo.1984.247.5.E657",
+          "pmid": "6437249",
+          "pub_year": 1984,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Demonstrated rapid skeletal muscle insulin resistance and impaired insulin-stimulated glucose transport/glycogen synthesis within 6–24 h after sciatic denervation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Muller et al., 2007, Am J Physiol Regul Integr Comp Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17584954/",
+          "doi": "10.1152/ajpregu.00767.2006",
+          "pmid": "17584954",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat's inferred source: showed ~30-fold increase in muscle mitochondrial ROS 7 days after surgical denervation, strongly correlated with atrophy.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bhattacharya et al., 2009, J Biol Chem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19001413/",
+          "doi": "10.1074/jbc.M806311200",
+          "pmid": "19001413",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Proved the majority of denervated muscle mitochondrial ROS consists of cPLA2-released fatty acid hydroperoxides from mitochondrial membranes (not beta-oxidation fragments); GPX4 overexpression blunted atrophy.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Siu & Alway, 2009, Front Biosci (Landmark Ed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19273076/",
+          "doi": "10.2741/3253",
+          "pmid": "19273076",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Reviews NF-kappaB, FoxO/MuRF1/MAFbx ubiquitin-proteasome, and apoptotic pathways governing denervation-induced muscle loss.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Foletta et al., 2011, Pflugers Arch",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21221630/",
+          "doi": "10.1007/s00424-010-0919-9",
+          "pmid": "21221630",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Reviews regulation and proteolytic role of MAFbx/atrogin-1 and MuRF1 E3 ubiquitin ligases in skeletal muscle atrophy.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Yadav & Dabur, 2024, Eur J Pharmacol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38492879/",
+          "doi": "10.1016/j.ejphar.2024.176506",
+          "pmid": "38492879",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Modern review detailing how sciatic nerve injury leaves muscle mechanically relaxed with elevated resting Ca2+, mPTP opening, mitophagy, and AMPK/Akt-mTOR suppression driving atrophy.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Karpati[au] AND \"partial chronic denervation\" AND 1979[dp]) OR (Muller FL[au] AND \"Denervation-induced skeletal muscle atrophy\" AND 2007[dp]) OR (Bhattacharya A[au] AND denervation AND \"phospholipase A2\" AND 2009[dp]) OR (Burant CF[au] AND denervation AND \"glucose\" AND insulin AND 1984[dp])",
+          "result_count": 4,
+          "summary": "Retrieved Karpati 1979 (PMID 487296), Muller 2007 (PMID 17584954), Bhattacharya 2009 (PMID 19001413), and Burant 1984 (PMID 6437249)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"muscle atrophy\" AND denervation AND (MuRF1 OR atrogin-1 OR ROS) AND Review[pt])",
+          "result_count": 6,
+          "summary": "Retrieved Siu & Alway 2009 (PMID 19273076), Foletta 2011 (PMID 21221630), and Yadav & Dabur 2024 (PMID 38492879)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0686",
+      "proposed_mechanism": "When cells cannot absorb or oxidize glucose, intracellular glycopenia impairs energy-dependent cellular and vascular functions (such as cerebrovascular barrier integrity) and signals the brain to raise blood glucose adaptively; high-glucose in vitro deterioration is an artifact of artificial lactic acid accumulation.",
+      "phenomenon_status": "refuted",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat's thesis—that chronic diabetic complications (vascular leakiness, retinopathy, nephropathy, neuropathy, organ degeneration) are caused by intracellular glucose deprivation rather than extracellular hyperglycemia, and that blood hyperglycemia is merely benign adaptive compensation—is definitively refuted by landmark multi-decade randomized controlled trials. In the Diabetes Control and Complications Trial (DCCT; n=1,441 Type 1 diabetes patients, 6.5-year follow-up), intensively lowering extracellular blood glucose reduced incident retinopathy by **76%**, retinopathy progression by **54%**, microalbuminuria by **39%**, overt albuminuria by **54%**, and clinical neuropathy by **60%**—even though intensive insulin therapy increased severe hypoglycemia two- to threefold ([DCCT Research Group, 1993, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/8366922/)). In Type 2 diabetes, UKPDS 33 (n=3,867, 10 years) proved intensive blood-glucose lowering cut microvascular endpoints by **25%** (P=0.0099) ([UKPDS Group (UKPDS 33), 1998, Lancet](https://pubmed.ncbi.nlm.nih.gov/9742976/)), and 10-year post-trial follow-up (UKPDS 80) established durable reductions in microvascular disease (-24%, P=0.001), myocardial infarction (-15% sulfonylurea/insulin, -33% metformin), and all-cause mortality (-13% sulfonylurea/insulin, -27% metformin) ([Holman et al. (UKPDS 80), 2008, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/18784090/)). While Peat's cited rat study ([Uezu & Murakami, 1993, Gen Pharmacol](https://pubmed.ncbi.nlm.nih.gov/8482510/)) legitimately showed that acute insulin-induced *hypoglycemia* or 2-deoxy-glucose neuroglycopenia increases acute blood-brain barrier permeability, that acute hypoglycemic phenomenon does not cause chronic diabetic microvascular or macrovascular complications.",
+      "mechanism_rationale": "Peat's proposed causal mechanism—intracellular glycopenia—is the **exact opposite** of established cellular pathophysiology in diabetic complication target tissues. Unlike skeletal muscle and adipocytes (insulin-dependent GLUT4) or vascular smooth muscle cells (which downregulate GLUT1 protein by ~50% in 22 mM glucose), **vascular endothelial cells**, retinal capillary cells, renal glomerular mesangial cells, and peripheral neurons/Schwann cells transport glucose via insulin-independent GLUT1 and **fail to downregulate glucose uptake during hyperglycemia** ([Kaiser et al., 1993, Diabetes](https://pubmed.ncbi.nlm.nih.gov/7678404/)). Consequently, chronic extracellular hyperglycemia produces **intracellular hyperglycemia (glucose overload)**—NOT intracellular glycopenia! As synthesized in Michael Brownlee's unifying paradigm, intracellular glucose excess drives mitochondrial electron-transport-chain **superoxide overproduction**, which inhibits GAPDH and shunts upstream glycolytic intermediates into four proven tissue-damaging pathways: polyol flux, intracellular advanced glycation end-products (AGEs), protein kinase C (PKC) activation, and the hexosamine pathway ([Brownlee, 2001, Nature](https://pubmed.ncbi.nlm.nih.gov/11742414/); [Brownlee, 2005, Diabetes](https://pubmed.ncbi.nlm.nih.gov/15919781/)). These pathways are verified in vivo in diabetic animals and humans—not mere cell-culture lactic-acid artifacts.",
+      "field_first_primary_year": 1993,
+      "field_consensus_year": 2001,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "The causal role of chronic hyperglycemia in diabetic complications and its intracellular glucose-overload mechanism were firmly established years before Peat's 2008–2012 essay (Wayback 2012-06-13) by DCCT ([DCCT Research Group, 1993, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/8366922/)), endothelial GLUT1 dysregulation ([Kaiser et al., 1993, Diabetes](https://pubmed.ncbi.nlm.nih.gov/7678404/)), UKPDS 33 ([UKPDS Group (UKPDS 33), 1998, Lancet](https://pubmed.ncbi.nlm.nih.gov/9742976/)), Brownlee's unifying superoxide/AGE/PKC/polyol paradigm ([Brownlee, 2001, Nature](https://pubmed.ncbi.nlm.nih.gov/11742414/); [Brownlee, 2005, Diabetes](https://pubmed.ncbi.nlm.nih.gov/15919781/)), and UKPDS 80 ([Holman et al. (UKPDS 80), 2008, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/18784090/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "DCCT Research Group, 1993, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8366922/",
+          "doi": "10.1056/NEJM199309303291401",
+          "pmid": "8366922",
+          "pub_year": 1993,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Landmark T1DM RCT (n=1,441) proving intensive blood-glucose lowering cut retinopathy (-76%), microalbuminuria (-39%), albuminuria (-54%), and neuropathy (-60%).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kaiser et al., 1993, Diabetes",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7678404/",
+          "doi": "10.2337/diab.42.1.80",
+          "pmid": "7678404",
+          "pub_year": 1993,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Proved vascular endothelial cells fail to downregulate GLUT1 glucose transport under high glucose, producing intracellular hyperglycemia rather than glycopenia.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Uezu & Murakami, 1993, Gen Pharmacol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8482510/",
+          "doi": "10.1016/0306-3623(93)90016-q",
+          "pmid": "8482510",
+          "pub_year": 1993,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's cited rat study showing acute insulin hypoglycemia and 2-DG glycopenia raise acute cerebrovascular Evans blue permeability—distinct from chronic diabetic complications.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "UKPDS Group (UKPDS 33), 1998, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9742976/",
+          "doi": null,
+          "pmid": "9742976",
+          "pub_year": 1998,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Landmark T2DM RCT (n=3,867) proving intensive glycemic control reduced diabetic microvascular complications by 25% (P=0.0099).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Brownlee, 2001, Nature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11742414/",
+          "doi": "10.1038/414813a",
+          "pmid": "11742414",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Establishes the unifying biochemical mechanism linking hyperglycemia-driven intracellular glucose excess and mitochondrial superoxide overproduction to polyol, AGE, PKC, and hexosamine damage.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Brownlee, 2005, Diabetes",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15919781/",
+          "doi": "10.2337/diabetes.54.6.1615",
+          "pmid": "15919781",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Banting Lecture detailing why diabetic vascular/nerve target cells suffer intracellular hyperglycemia rather than glucose deprivation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Holman et al. (UKPDS 80), 2008, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18784090/",
+          "doi": "10.1056/NEJMoa0806470",
+          "pmid": "18784090",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "10-year post-trial UKPDS follow-up confirming lasting legacy reductions in microvascular disease (-24%), MI (-15% to -33%), and all-cause mortality (-13% to -27%) from earlier blood-glucose control.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"UK Prospective Diabetes Study\"[ti] AND Lancet[ta] AND 1998[dp] AND 837[pg]) OR (Brownlee M[au] AND 2001[dp] AND Nature[ta]) OR (Brownlee M[au] AND 2005[dp] AND Diabetes[ta]) OR (Holman RR[au] AND 2008[dp] AND \"N Engl J Med\"[ta] AND \"10-year\")",
+          "result_count": 4,
+          "summary": "Retrieved UKPDS 33 (PMID 9742976), Brownlee 2001 (PMID 11742414), Brownlee 2005 (PMID 15919781), and UKPDS 80 (PMID 18784090)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(329[vi] AND 977[pg] AND 1993[dp] AND \"N Engl J Med\"[ta]) OR (Kaiser N[au] AND \"glucose transport\" AND endothelial AND 1993[dp])",
+          "result_count": 2,
+          "summary": "Retrieved DCCT 1993 (PMID 8366922) and Kaiser et al. 1993 endothelial GLUT1 study (PMID 7678404)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0687",
+      "proposed_mechanism": "Topical sugar replenishes depleted local wound glucose, eradicates bacterial infection, regulates intercellular communication, and optimizes collagen and extracellular-matrix synthesis to heal wounds with minimal scarring.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Several real clinical and experimental observations anchor Peat's claim, though its universal efficacy and 'no scarring' generalizations outstrip controlled clinical evidence. **Confirmed:** in STZ-diabetic Yorkshire pigs, wound-fluid glucose indeed dropped from serum-tracking levels to undetectable by day 9 alongside delayed reepithelialization ([Velander et al., 2008, Wound Repair Regen](https://pubmed.ncbi.nlm.nih.gov/18318812/)); packing open post-cardiac-surgery sternal mediastinitis with granulated sugar in an uncontrolled clinical series (n=19) achieved near-complete debridement, rapid granulation, and wound sterilization in a mean of 7.6 days with zero sternal recurrence ([Trouillet et al., 1985, Lancet](https://pubmed.ncbi.nlm.nih.gov/2862372/)); the Cochrane systematic review (26 RCTs, n=3,011) found **moderate-quality evidence** that honey healed infected postoperative wounds faster than antiseptic washes plus gauze with fewer adverse events (RR 1.69, 95% CI 1.10–2.61) and **high-quality evidence** that honey healed partial-thickness burns faster than conventional dressings (-4.68 days) ([Jull et al., 2015, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/25742878/)); and systematic reviews of **topical insulin** (typically standalone rather than co-applied with glucose) show supportive adjunctive acceleration of diabetic foot ulcer closure, though with low-to-moderate methodological certainty ([Nasiru et al., 2026, J Wound Care](https://pubmed.ncbi.nlm.nih.gov/42970433/)). **Unconfirmed/overstated:** Cochrane graded the evidence for honey in **diabetic foot ulcers** (2 trials, n=93) and chronic venous ulcers as **low quality / unclear**, honey outperformed sugar dressings in limited mixed-wound data, and controlled trials do NOT substantiate Peat's sweeping claims of scarless healing across diabetic ulcers and leprosy wounds ([Jull et al., 2015, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/25742878/)).",
+      "mechanism_rationale": "Peat is partially right that concentrated sugar/honey eradicates wound bacteria and that sucrose modulates scar-fibroblast collagen synthesis in vitro ([Kössi et al., 2001, World J Surg](https://pubmed.ncbi.nlm.nih.gov/11338013/)), but he misidentifies the primary physiological mechanisms. Concentrated granulated sugar (sucrose) kills wound pathogens (*S. aureus*, *P. aeruginosa*, *E. coli*, *K. pneumoniae*) primarily by creating a **hyperosmolar environment of extremely low water activity ($a_w$)** that osmotically dehydrates and inhibits bacteria—NOT by feeding depleted wound cells metabolic glucose ([Chirife et al., 1983, Antimicrob Agents Chemother](https://pubmed.ncbi.nlm.nih.gov/6870223/)); moreover, intact disaccharide sucrose is not directly oxidized as cellular fuel by dermal cells lacking brush-border sucrase. In [Velander et al., 2008, Wound Repair Regen](https://pubmed.ncbi.nlm.nih.gov/18318812/), delayed diabetic pig healing was linked to marked wound **IGF-1 depletion** rather than proved to result from glucose exhaustion, and in [Kössi et al., 2001, World J Surg](https://pubmed.ncbi.nlm.nih.gov/11338013/), high sucrose (15–25 mM) selectively reduced excess type I collagen in keloid/hypertrophic scar fibroblasts while actually *suppressing* both type I and III collagen in normal granulation fibroblasts rather than uniformly optimizing ECM synthesis or intercellular communication. Similarly, topical insulin accelerates diabetic healing via insulin-receptor/PI3K-Akt/angiogenic signaling rather than simply delivering glucose ([Nasiru et al., 2026, J Wound Care](https://pubmed.ncbi.nlm.nih.gov/42970433/)).",
+      "field_first_primary_year": 1983,
+      "field_consensus_year": 2015,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "The low-water-activity antimicrobial mechanism of granulated sugar ([Chirife et al., 1983, Antimicrob Agents Chemother](https://pubmed.ncbi.nlm.nih.gov/6870223/)), clinical granulated-sugar packing of post-cardiac-surgery mediastinitis ([Trouillet et al., 1985, Lancet](https://pubmed.ncbi.nlm.nih.gov/2862372/)), in vitro sucrose modulation of scar-fibroblast collagen ([Kössi et al., 2001, World J Surg](https://pubmed.ncbi.nlm.nih.gov/11338013/)), and diabetic pig wound-fluid glucose disappearance ([Velander et al., 2008, Wound Repair Regen](https://pubmed.ncbi.nlm.nih.gov/18318812/)) were all published prior to Peat's 2008–2012 essay (Wayback 2012-06-13), with the Cochrane update ([Jull et al., 2015, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/25742878/)) subsequently confirming selective benefits in burns and infected postoperative wounds while tempering claims for diabetic foot ulcers.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Chirife et al., 1983, Antimicrob Agents Chemother",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6870223/",
+          "doi": "10.1128/AAC.23.5.766",
+          "pmid": "6870223",
+          "pub_year": 1983,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Established that concentrated sugar kills wound bacteria (E. coli, P. aeruginosa, K. pneumoniae, S. aureus) via osmotic low water activity (aw), not cellular glucose feeding.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Trouillet et al., 1985, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2862372/",
+          "doi": "10.1016/s0140-6736(85)91498-9",
+          "pmid": "2862372",
+          "pub_year": 1985,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Clinical series (n=19) showing granulated sugar packing debrided and sterilized open post-cardiac-surgery sternal mediastinitis in mean 7.6 days without recurrence.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kössi et al., 2001, World J Surg",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11338013/",
+          "doi": "10.1007/s002680020038",
+          "pmid": "11338013",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's inferred source: showed sucrose downregulates type I collagen in keloid/hypertrophic scar fibroblasts toward normal, while high doses suppress collagen I & III in normal granulation fibroblasts.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Velander et al., 2008, Wound Repair Regen",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18318812/",
+          "doi": "10.1111/j.1524-475X.2008.00367.x",
+          "pmid": "18318812",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's inferred source: showed STZ-diabetic pig wound-fluid glucose fell to undetectable by day 9 alongside reduced IGF-1 and delayed reepithelialization; did not test topical sugar or glucose+insulin.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Jull et al., 2015, Cochrane Database Syst Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25742878/",
+          "doi": "10.1002/14651858.CD005083.pub4",
+          "pmid": "25742878",
+          "pub_year": 2015,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Cochrane meta-analysis (26 RCTs, n=3,011): moderate-quality evidence honey beats antiseptics+gauze in infected postoperative wounds and high-quality evidence in burns, but low-quality/unclear evidence in diabetic foot ulcers.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Nasiru et al., 2026, J Wound Care",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42970433/",
+          "doi": "10.12968/jowc.2025.0211",
+          "pmid": "42970433",
+          "pub_year": 2026,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Systematic review (16 studies, n=1,056) finding supportive adjunctive efficacy of topical insulin (standalone, not glucose+insulin) for diabetic foot ulcer closure.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Jull AB[au] AND honey AND wounds AND 2015[dp]) OR (Trouillet JL[au] AND sugar AND mediastinitis AND 1985[dp]) OR (Chirife J[au] AND sugar AND wounds AND \"water activity\") OR (\"topical insulin\" AND \"diabetic\" AND wounds AND \"systematic review\"[ti])",
+          "result_count": 6,
+          "summary": "Retrieved Jull 2015 Cochrane review (PMID 25742878), Trouillet 1985 (PMID 2862372), Chirife 1983 (PMID 6870223), and Nasiru 2026 (PMID 42970433)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-1039",
+      "proposed_mechanism": "Increased atmospheric CO2 elevates planetary metabolic capacity to support emergent biological forms, whereas deleting major interacting ecosystems or degrading biological complexity through non-lethal insults can cause systemic collapse or delayed sterility generations later.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "animal_in_vivo",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat's compound ecological-evolutionary claim splits sharply between confirmed ecological/toxicological realities and a refuted evolutionary framing of global warming. **Confirmed components:** rising atmospheric CO2 has measurably stimulated global terrestrial leaf-scale photosynthesis and contributed roughly half of the historical increase in global photosynthetic carbon uptake (CO2 fertilization), though constrained by water, nutrients, and warming ([Walker et al., 2021, New Phytol](https://pubmed.ncbi.nlm.nih.gov/32789857/)); widespread human destruction of ecosystems and biodiversity genuinely risks abrupt, irreversible planetary-scale regime shifts ('state shifts' / collapse) ([Barnosky et al., 2012, Nature](https://pubmed.ncbi.nlm.nih.gov/22678279/)); and transient non-lethal environmental exposures can indeed cause transgenerational fertility impairments across multiple subsequent generations in experimental animals—for example, gestational vinclozolin or methoxychlor exposure in rats reprogrammed male germline DNA methylation and induced decreased spermatogenesis and elevated infertility across F1–F4 generations ([Anway et al., 2005, Science](https://pubmed.ncbi.nlm.nih.gov/15933200/)). **Refuted component:** anthropogenic global warming does NOT advance planetary biology toward the net emergence of new biological forms; global meta-analysis proves warming **accelerates species extinction risk**, threatening up to one in six species under current trajectories ([Urban, 2015, Science](https://pubmed.ncbi.nlm.nih.gov/25931559/)), far outpacing macroevolutionary speciation.",
+      "mechanism_rationale": "Peat's causal leap—extrapolating cellular ROS inhibition by CO2 in [Boljevic et al., 1996, Vojnosanit Pregl](https://pubmed.ncbi.nlm.nih.gov/9229940/) and [Kogan et al., 1997, Izv Akad Nauk Ser Biol](https://pubmed.ncbi.nlm.nih.gov/9190222/) into a Vernadskyan mechanism whereby rising atmospheric CO2 and global warming elevate planetary metabolism to generate new biological forms—fails on both physiological scaling and evolutionary mechanisms. Kogan et al. and Boljevic et al. applied pCO2 of 37–146 mm Hg (**5.1%–20% CO2**, i.e., ~51,000–200,000 ppm), orders of magnitude above ambient atmospheric CO2 (~0.04% / 420 ppm, up from ~280 ppm pre-industrially), which cannot produce direct cellular ROS suppression in air-breathing animals regulated around ~40 mm Hg arterial pCO2. On the planetary scale, while higher atmospheric CO2 enhances C3 plant carbon assimilation ([Walker et al., 2021, New Phytol](https://pubmed.ncbi.nlm.nih.gov/32789857/)), concurrent global warming disrupts thermal niches, phenology, and habitat connectivity faster than dispersal or speciation can compensate, driving net extinction rather than emergent new forms ([Urban, 2015, Science](https://pubmed.ncbi.nlm.nih.gov/25931559/); [Barnosky et al., 2012, Nature](https://pubmed.ncbi.nlm.nih.gov/22678279/)). Similarly, delayed multi-generational subfertility arises from specific **germline epigenetic reprogramming** (altered DNA methylation/epimutations; [Anway et al., 2005, Science](https://pubmed.ncbi.nlm.nih.gov/15933200/)) rather than a generalized loss of 'biological complexity.'",
+      "field_first_primary_year": 2005,
+      "field_consensus_year": 2015,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Peat's 1997–2012 essay (Wayback 2012-06-08) combined mainstream ecological concern over ecosystem collapse (formalized globally in [Barnosky et al., 2012, Nature](https://pubmed.ncbi.nlm.nih.gov/22678279/)) and experimental transgenerational germline fertility defects ([Anway et al., 2005, Science](https://pubmed.ncbi.nlm.nih.gov/15933200/)) with a contrarian, Vernadsky-inspired pro-global-warming evolutionary claim directly contradicted by climate-extinction ecology ([Urban, 2015, Science](https://pubmed.ncbi.nlm.nih.gov/25931559/)) and never adopted by evolutionary or Earth-system sciences.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Boljevic et al., 1996, Vojnosanit Pregl",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9229940/",
+          "doi": null,
+          "pmid": "9229940",
+          "pub_year": 1996,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Appended inside Peat's ref_index 2: tested 5.1%–20% CO2 (37.5–146 mm Hg) on cellular ROS inhibition—orders of magnitude above atmospheric CO2.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kogan et al., 1997, Izv Akad Nauk Ser Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9190222/",
+          "doi": null,
+          "pmid": "9190222",
+          "pub_year": 1997,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Peat's inferred source: reported ROS suppression at 37–146 mm Hg CO2 (~5%–20%) with a brief speculative mention of atmospheric CO2; cannot support global warming generating new biological forms.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Anway et al., 2005, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15933200/",
+          "doi": "10.1126/science.1108190",
+          "pmid": "15933200",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Demonstrated transient non-lethal gestational endocrine-disruptor exposure induces epigenetic male germline DNA methylation changes and reduced fertility across F1–F4 rat generations.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Barnosky et al., 2012, Nature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22678279/",
+          "doi": "10.1038/nature11018",
+          "pmid": "22678279",
+          "pub_year": 2012,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Establishes that widespread anthropogenic ecosystem destruction risks abrupt, irreversible planetary-scale biosphere regime shifts.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Urban, 2015, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25931559/",
+          "doi": "10.1126/science.aaa4984",
+          "pmid": "25931559",
+          "pub_year": 2015,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Global meta-analysis demonstrating anthropogenic climate warming accelerates global extinction risks (threatening up to 1 in 6 species), refuting net emergence of new biological forms.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Walker et al., 2021, New Phytol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32789857/",
+          "doi": "10.1111/nph.16866",
+          "pmid": "32789857",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Synthesizes evidence that rising atmospheric CO2 increases global plant photosynthesis and terrestrial carbon uptake (~half of historical photosynthetic gain), though strongly constrained by other global-change drivers.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Urban MC[au] AND extinction AND climate AND Science[ta] AND 2015[dp]) OR (Barnosky AD[au] AND \"state shift\" AND Nature[ta] AND 2012[dp]) OR (Anway MD[au] AND \"transgenerational\" AND Science[ta] AND 2005[dp]) OR (Walker AP[au] AND \"CO2\" AND \"terrestrial\" AND \"New Phytol\"[ta] AND 2021[dp])",
+          "result_count": 4,
+          "summary": "Retrieved Urban 2015 (PMID 25931559), Barnosky 2012 (PMID 22678279), Anway 2005 (PMID 15933200), and Walker 2021 (PMID 32789857)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-1042",
+      "proposed_mechanism": "Because ordinary bulk water opposes dehydration condensation, amino acid polymerization and ATP synthesis are energetically costly in dilute water yet proceed spontaneously in relatively dry or water-controlling environments to yield self-organizing catalytic structures.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "in_vitro_only",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat's origin-of-life and bioenergetics thesis combines genuine prebiotic thermodynamic principles with clearly refuted claims rejecting lipid membranes and essential fatty acids. **Confirmed:** modern prebiotic chemistry agrees that dilute bulk water ('primeval soup') thermodynamically opposes dehydration-condensation polymerization of amino acids and nucleotides, and that **terrestrial dry / wet-dry cycling geothermal environments** (volcanic hot-spring pools) drive spontaneous condensation of proto-peptides and polymers ([Damer & Deamer, 2020, Astrobiology](https://pubmed.ncbi.nlm.nih.gov/31841362/); [Frenkel-Pinter et al., 2020, Chem Rev](https://pubmed.ncbi.nlm.nih.gov/32101414/)). Furthermore, excluding bulk water at the tight catalytic site of ATP synthase genuinely makes bound ADP + Pi ⇌ ATP formation near-isoenergetic ([Boyer, 1993, Biochim Biophys Acta](https://pubmed.ncbi.nlm.nih.gov/8417777/); [Zhou & Boyer, 1993, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/8420929/)). **Refuted:** Sidney Fox's hot-lava thermal proteinoids ([Fox, 1965, Nature](https://pubmed.ncbi.nlm.nih.gov/14243409/)) have NOT displaced nucleic-acid/lipid protocell models in abiogenesis ([Orgel, 2004, Crit Rev Biochem Mol Biol](https://pubmed.ncbi.nlm.nih.gov/15217990/)); **amphiphilic lipid bilayer membranes are universal and indispensable** both in leading wet-dry origin-of-life protocell models ([Deamer, 2017, Life (Basel)](https://pubmed.ncbi.nlm.nih.gov/28106741/); [Damer & Deamer, 2020, Astrobiology](https://pubmed.ncbi.nlm.nih.gov/31841362/)) and in chemiosmotic cellular bioenergetics across all domains of life ([Mitchell, 1961, Nature](https://pubmed.ncbi.nlm.nih.gov/13771349/); [Lane & Martin, 2012, Cell](https://pubmed.ncbi.nlm.nih.gov/23260134/)); and Peat's explicit corollary in P31 that humans do not need essential fatty acids to build cell membranes is refuted by clinical nutrition—deficiency of dietary linoleic (18:2ω-6) and α-linolenic (18:3ω-3) acids causes clinically established **essential fatty acid deficiency (EFAD)** with epidermal barrier breakdown, scaly dermatitis, and growth impairment ([Hansen & Artmann, 2008, J Neuroendocrinol](https://pubmed.ncbi.nlm.nih.gov/18426507/); [Gramlich et al., 2015, JPEN J Parenter Enteral Nutr](https://pubmed.ncbi.nlm.nih.gov/26187936/)). (Peat's cited Fox 1965/1973 and Fox & Dose 1977 sources were metadata-only, so this verdict rests on modern prebiotic, bioenergetic, and clinical primary literature.)",
+      "mechanism_rationale": "Peat correctly identifies the basic physical-chemistry constraint that removing bulk water favors dehydration condensation (peptide-bond formation during wet-dry cycles; [Damer & Deamer, 2020, Astrobiology](https://pubmed.ncbi.nlm.nih.gov/31841362/); [Frenkel-Pinter et al., 2020, Chem Rev](https://pubmed.ncbi.nlm.nih.gov/32101414/)) and lowers the energy barrier to bound ATP formation inside ATP synthase's water-excluded catalytic pocket ([Boyer, 1993, Biochim Biophys Acta](https://pubmed.ncbi.nlm.nih.gov/8417777/); [Zhou & Boyer, 1993, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/8420929/)). However, Peat's conclusion that 'the problem of ATP synthesis essentially disappears' merely by controlling water—without needing lipid membranes—violates bioenergetic thermodynamics: in Boyer's binding-change mechanism, **releasing tightly bound ATP** and sustaining continuous catalytic turnover still strictly require free-energy input from a **transmembrane proton-motive force maintained across an ion-impermeable lipid membrane** ([Mitchell, 1961, Nature](https://pubmed.ncbi.nlm.nih.gov/13771349/); [Zhou & Boyer, 1993, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/8420929/); [Lane & Martin, 2012, Cell](https://pubmed.ncbi.nlm.nih.gov/23260134/)). Likewise, even in terrestrial wet-dry origin-of-life chemistry, amphiphilic lipid membranes are essential to concentrate reactants, encapsulate polymers, and sustain primitive redox proton gradients ([Deamer, 2017, Life (Basel)](https://pubmed.ncbi.nlm.nih.gov/28106741/); [Damer & Deamer, 2020, Astrobiology](https://pubmed.ncbi.nlm.nih.gov/31841362/)).",
+      "field_first_primary_year": 1961,
+      "field_consensus_year": 1993,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Chemiosmotic ATP synthesis across lipid membranes ([Mitchell, 1961, Nature](https://pubmed.ncbi.nlm.nih.gov/13771349/)), Fox's dry thermal proteinoid experiments ([Fox, 1965, Nature](https://pubmed.ncbi.nlm.nih.gov/14243409/)), and Boyer's binding-change mechanism showing bound isoenergetic ATP formation requiring proton-motive energy for release ([Boyer, 1993, Biochim Biophys Acta](https://pubmed.ncbi.nlm.nih.gov/8417777/); [Zhou & Boyer, 1993, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/8420929/)) were all established well before Peat's 1993–2010 essay (Wayback 2010-01-20). While prebiotic wet-dry condensation chemistry remains active and validated ([Damer & Deamer, 2020, Astrobiology](https://pubmed.ncbi.nlm.nih.gov/31841362/)), Peat's anti-lipid-membrane and anti-EFA conclusions remain rejected across biochemistry, origin-of-life research, and clinical nutrition.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Mitchell, 1961, Nature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/13771349/",
+          "doi": "10.1038/191144a0",
+          "pmid": "13771349",
+          "pub_year": 1961,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Nobel-winning chemiosmotic theory proving cellular oxidative ATP synthesis couples electron transport to transmembrane proton gradients across intact lipid membranes.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Fox, 1965, Nature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14243409/",
+          "doi": "10.1038/205328a0",
+          "pmid": "14243409",
+          "pub_year": 1965,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Peat's cited historical paper introducing dry thermal amino-acid polycondensation into proteinoids and microspheres.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Boyer, 1993, Biochim Biophys Acta",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8417777/",
+          "doi": "10.1016/0005-2728(93)90063-l",
+          "pmid": "8417777",
+          "pub_year": 1993,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Nobel-winning binding-change mechanism establishing that while bound ATP synthesis is near-isoenergetic at the tight site, transmembrane proton-motive energy is strictly required for ATP release.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Zhou & Boyer, 1993, J Biol Chem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8420929/",
+          "doi": null,
+          "pmid": "8420929",
+          "pub_year": 1993,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Demonstrated proton-motive energization drives cooperative catalytic-site shifts in ATP synthase required for continuous ATP production.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Orgel, 2004, Crit Rev Biochem Mol Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15217990/",
+          "doi": "10.1080/10409230490460765",
+          "pmid": "15217990",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Reviews prebiotic chemistry, the RNA world, and prebiotic membrane formation, illustrating why modern abiogenesis moved beyond Fox's thermal proteinoids.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hansen & Artmann, 2008, J Neuroendocrinol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18426507/",
+          "doi": "10.1111/j.1365-2826.2008.01687.x",
+          "pmid": "18426507",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Documents that lack of structural essential fatty acid linoleic acid causes epidermal barrier breakdown, scaly skin, water loss, and growth retardation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lane & Martin, 2012, Cell",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23260134/",
+          "doi": "10.1016/j.cell.2012.11.050",
+          "pmid": "23260134",
+          "pub_year": 2012,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Demonstrates ion gradients across lipid membranes are as universal across Bacteria and Archaea as the genetic code itself.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gramlich et al., 2015, JPEN J Parenter Enteral Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26187936/",
+          "doi": "10.1177/0148607115595977",
+          "pmid": "26187936",
+          "pub_year": 2015,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Confirms dietary essentiality of linoleic acid (18:2omega-6) and alpha-linolenic acid (18:3omega-3) in humans and clinical/biochemical EFAD criteria.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Deamer, 2017, Life (Basel)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28106741/",
+          "doi": "10.3390/life7010005",
+          "pmid": "28106741",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Reviews the necessity of prebiotic amphiphilic lipid membranes assembling into cellular compartments in volcanic freshwater pools.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Damer & Deamer, 2020, Astrobiology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31841362/",
+          "doi": "10.1089/ast.2019.2045",
+          "pmid": "31841362",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Hot Spring Hypothesis confirming wet-dry cycles overcome the water problem for polymerization, while explicitly requiring amphiphilic lipid-encapsulated protocells.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Frenkel-Pinter et al., 2020, Chem Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32101414/",
+          "doi": "10.1021/acs.chemrev.9b00664",
+          "pmid": "32101414",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Comprehensive Chemical Reviews synthesis of prebiotic peptide condensation and synergistic co-evolution with nucleic acids and lipids.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Damer B[au] AND Deamer D[au] AND \"hot spring\" AND 2020[dp]) OR (Frenkel-Pinter[au] AND \"prebiotic peptides\" AND 2020[dp]) OR (Lane N[au] AND Martin WF[au] AND Cell[ta] AND 2012[dp]) OR (Boyer PD[au] AND \"ATP synthase\" AND \"binding change\" AND 1993[dp]) OR (Deamer D[au] AND \"lipid membranes\" AND \"origin of life\")",
+          "result_count": 8,
+          "summary": "Retrieved Damer & Deamer 2020 (PMID 31841362), Frenkel-Pinter 2020 (PMID 32101414), Lane & Martin 2012 (PMID 23260134), Boyer 1993 (PMID 8417777), Zhou & Boyer 1993 (PMID 8420929), and Deamer 2017 (PMID 28106741)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Mitchell P[au] AND \"Coupling of phosphorylation to electron\" AND 1961[dp]) OR (Orgel LE[au] AND \"Prebiotic chemistry\" AND 2004[dp]) OR (\"essential fatty acid deficiency\" AND human AND (linoleic OR membrane) AND Review[pt])",
+          "result_count": 7,
+          "summary": "Retrieved Mitchell 1961 (PMID 13771349), Orgel 2004 (PMID 15217990), Hansen & Artmann 2008 (PMID 18426507), and Gramlich 2015 (PMID 26187936)."
+        }
+      ]
+    }
+  ]
+}

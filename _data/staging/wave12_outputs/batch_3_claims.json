@@ -1,0 +1,1594 @@
+{
+  "verdicts": [
+    {
+      "claim_id": "CLM-0126",
+      "proposed_mechanism": null,
+      "phenomenon_status": "mixed_or_contested",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "Serotonin's effects on blood glucose are strongly species-, compartment-, and context-dependent rather than unidirectionally hypoglycemic. Supporting Peat's assertion in a specific rodent model, peripherally administered 5-HT (>=20 mg/kg) induces dose-dependent hypoglycemia in normal mice by stimulating insulin secretion via 5-HT1/5-HT2 receptors, an effect absent in streptozotocin-diabetic mice ([Yamada et al., 1989, Life Sci](https://pubmed.ncbi.nlm.nih.gov/2689822/); [Sugimoto et al., 1990, Jpn J Pharmacol](https://pubmed.ncbi.nlm.nih.gov/2148781/)). Clinically, serotonergic antidepressants with high SERT affinity are also associated with modest hypoglycemia risk in WHO pharmacovigilance data (ROR 1.84; 95% CI: 1.40–2.42; [Derijks et al., 2008, Eur J Clin Pharmacol](https://pubmed.ncbi.nlm.nih.gov/18196226/)), in diabetic patients after >3 years of use (OR 2.75; 95% CI: 1.31–5.77; [Derijks et al., 2008, Pharmacoepidemiol Drug Saf](https://pubmed.ncbi.nlm.nih.gov/18302302/)), and in isolated nondiabetic case reports ([Pollak et al., 2001, Ann Pharmacother](https://pubmed.ncbi.nlm.nih.gov/11724085/)). However, contradicting any general mammalian rule that serotonin causes hypoglycemia, peripherally injected 5-HT in **rats** produces the opposite effect—marked **hyperglycemia**—via 5-HT2A-stimulated adrenal epinephrine release ([Yamada et al., 1995, Life Sci](https://pubmed.ncbi.nlm.nih.gov/7637555/)). Most decisively, modern metabolic endocrinology demonstrates that endogenous **gut-derived peripheral serotonin** during fasting actively *defends and raises* blood glucose by promoting hepatic gluconeogenesis and inhibiting hepatocyte glucose uptake, while genetic or pharmacological inhibition of peripheral serotonin synthesis *improves* hyperglycemia and glucose intolerance in diet-induced obesity ([Sumara et al., 2012, Cell Metab](https://pubmed.ncbi.nlm.nih.gov/23085101/); [Martin et al., 2019, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/31527237/); [Yabut et al., 2019, Endocr Rev](https://pubmed.ncbi.nlm.nih.gov/30901029/)).",
+      "mechanism_rationale": "Peat did not propose a specific physiological mechanism for this bare claim. Established modern physiology demonstrates multiple opposing mechanisms across compartments: in mice, exogenous 5-HT stimulates pancreatic beta-cell insulin release via 5-HT1/5-HT2 signaling to lower glucose ([Yamada et al., 1989, Life Sci](https://pubmed.ncbi.nlm.nih.gov/2689822/); [Sugimoto et al., 1990, Jpn J Pharmacol](https://pubmed.ncbi.nlm.nih.gov/2148781/)); in rats, peripheral 5-HT2A activation triggers adrenal medullary adrenaline release to raise glucose ([Yamada et al., 1995, Life Sci](https://pubmed.ncbi.nlm.nih.gov/7637555/)); and during mammalian fasting, gut-derived serotonin acts via hepatocyte Htr2b receptors to stimulate gluconeogenic enzymes (FBPase, G6Pase) and block GLUT2-mediated glucose uptake while stimulating adipocyte lipolysis, whereas fed-state peripheral serotonin promotes insulin secretion and lipid anabolism ([Sumara et al., 2012, Cell Metab](https://pubmed.ncbi.nlm.nih.gov/23085101/); [Yabut et al., 2019, Endocr Rev](https://pubmed.ncbi.nlm.nih.gov/30901029/)).",
+      "field_first_primary_year": 1989,
+      "field_consensus_year": 2012,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Both mouse 5-HT-induced hypoglycemia ([Yamada et al., 1989, Life Sci](https://pubmed.ncbi.nlm.nih.gov/2689822/)) and rat 5-HT-induced hyperglycemia ([Yamada et al., 1995, Life Sci](https://pubmed.ncbi.nlm.nih.gov/7637555/)) were published well before Peat's 2000–2012 assertion window. Subsequent discovery that endogenous gut-derived serotonin promotes hepatic gluconeogenesis and elevates glycemia ([Sumara et al., 2012, Cell Metab](https://pubmed.ncbi.nlm.nih.gov/23085101/); [Yabut et al., 2019, Endocr Rev](https://pubmed.ncbi.nlm.nih.gov/30901029/)) further established a bidirectional metabolic paradigm rather than Peat's unidirectional hypoglycemia generalization.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Yamada et al., 1989, Life Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2689822/",
+          "doi": "10.1016/0024-3205(89)90547-x",
+          "pmid": "2689822",
+          "pub_year": 1989,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Demonstrates peripheral 5-HT (>=20 mg/kg) causes hypoglycemia and raises serum insulin in mice via 5-HT1 and 5-HT2 receptors.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Sugimoto et al., 1990, Jpn J Pharmacol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2148781/",
+          "doi": "10.1254/jjp.54.93",
+          "pmid": "2148781",
+          "pub_year": 1990,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Shows 5-HT induces dose-dependent hypoglycemia and insulin release in normal mice, abolished in streptozotocin-diabetic mice.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Yamada et al., 1995, Life Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7637555/",
+          "doi": "10.1016/0024-3205(95)02010-g",
+          "pmid": "7637555",
+          "pub_year": 1995,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Shows peripheral 5-HT induces hyperglycemia (not hypoglycemia) in rats via 5-HT2A-mediated adrenal adrenaline release without raising insulin.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Pollak et al., 2001, Ann Pharmacother",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11724085/",
+          "doi": "10.1345/aph.1Z431",
+          "pmid": "11724085",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Case report of recurrent hypoglycemia in a nondiabetic patient on sertraline resolving upon SSRI withdrawal.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Derijks et al., 2008, Eur J Clin Pharmacol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18196226/",
+          "doi": "10.1007/s00228-007-0441-y",
+          "pmid": "18196226",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "WHO ADR database case-control analysis showing antidepressants associate with both hyperglycemia (ROR 1.52) and hypoglycemia (ROR 1.84, strongest for SERT-affinity SSRIs).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Derijks et al., 2008, Pharmacoepidemiol Drug Saf",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18302302/",
+          "doi": "10.1002/pds.1562",
+          "pmid": "18302302",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Nested case-control study of 40,600 diabetic patients: overall antidepressant hypoglycemia OR 1.36 (NS), rising to OR 2.75 after >3 years with a trend strongest for high-SERT-affinity agents.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Sumara et al., 2012, Cell Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23085101/",
+          "doi": "10.1016/j.cmet.2012.09.014",
+          "pmid": "23085101",
+          "pub_year": 2012,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Demonstrates gut-derived serotonin during fasting elevates/defends blood glucose via Htr2b-mediated hepatic gluconeogenesis, GLUT2 glucose-uptake blockade, and lipolysis; blocking GDS improves glucose intolerance.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Martin et al., 2019, Proc Natl Acad Sci U S A",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31527237/",
+          "doi": "10.1073/pnas.1909311116",
+          "pmid": "31527237",
+          "pub_year": 2019,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Shows improved host glucose handling from microbiome depletion requires suppression of gut-derived peripheral serotonin synthesis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Yabut et al., 2019, Endocr Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30901029/",
+          "doi": "10.1210/er.2018-00283",
+          "pmid": "30901029",
+          "pub_year": 2019,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Authoritative review of central vs. peripheral serotonin regulation of energy storage, insulin secretion, lipogenesis, and glycemia.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(serotonin[tiab] OR 5-HT[tiab]) AND (hypoglycemia[tiab] OR hypoglycaemia[tiab])",
+          "result_count": 6,
+          "summary": "Retrieved clinical SSRI hypoglycemia case reports and metabolic reviews."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(serotonin[tiab] OR \"gut-derived serotonin\"[tiab]) AND (gluconeogenesis[tiab] OR \"glucose homeostasis\"[tiab] OR \"blood glucose\"[tiab]) AND (Sumara[au] OR Yabut[au] OR Watanabe[au] OR Yamada[au])",
+          "result_count": 6,
+          "summary": "Retrieved Sumara 2012 Cell Metab, Martin 2019 PNAS, Yamada 1989 Life Sci, and Sugimoto 1990 Jpn J Pharmacol."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Yamada[au] AND serotonin[tiab] AND hyperglycemia[tiab] AND rats[tiab]) OR (Derijks[au] AND hypoglycaemia[tiab])",
+          "result_count": 4,
+          "summary": "Retrieved Yamada 1995 rat 5-HT2A hyperglycemia study and Derijks 2008 clinical pharmacovigilance/cohort studies."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0136",
+      "proposed_mechanism": "Raising the ratio of tryptophan to competing large neutral amino acids facilitates tryptophan uptake and conversion to serotonin.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "confirmed",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat accurately summarizes the classic Fernstrom–Wurtman nutrient-neurotransmitter hypothesis, which is confirmed under low-protein high-carbohydrate meal conditions but substantially attenuated in typical protein-containing human meals. In rats, carbohydrate ingestion or insulin injection sequentially raises plasma tryptophan relative to competing amino acids, brain tryptophan, and brain serotonin ([Fernstrom & Wurtman, 1971, Science](https://pubmed.ncbi.nlm.nih.gov/5120086/)). In controlled human crossover trials, a high-carbohydrate, very-low-protein breakfast (69.9 g carbohydrate, 5.2 g protein) significantly raised the plasma tryptophan-to-large-neutral-amino-acid (Trp:LNAA) ratio relative to a high-protein breakfast (median 54% difference, P<0.01; [Wurtman et al., 2003, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/12499331/)), corroborating earlier human breakfast trials ([Ashley et al., 1985, J Neural Transm](https://pubmed.ncbi.nlm.nih.gov/4067599/); [Gendall & Joyce, 2000, Eat Behav](https://pubmed.ncbi.nlm.nih.gov/15001067/)). However, real-world dietary impact is sharply constrained: as little as 2–4% of meal calories from typical dietary protein can blunt or prevent a rise in plasma Trp:LNAA ([Benton & Donohoe, 1999, Public Health Nutr](https://pubmed.ncbi.nlm.nih.gov/10610080/)), 40 g of starch alone failed to alter plasma Trp:LNAA in fasting men whereas dietary protein source produced 3-fold shifts ([Fernstrom et al., 2013, Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/23395255/)), and direct proof that typical carbohydrate meals meaningfully raise synaptic serotonin release in the living human brain remains limited ([Rouch et al., 2001, Nutr Neurosci](https://pubmed.ncbi.nlm.nih.gov/11842877/)).",
+      "mechanism_rationale": "The proposed biochemical mechanism is confirmed as a core principle of nutritional neurochemistry: tryptophan shares a saturable, competitive blood-brain barrier transport carrier (LAT1) with other large neutral amino acids (leucine, isoleucine, valine, tyrosine, phenylalanine), and brain tryptophan hydroxylase is normally unsaturated with substrate; consequently, insulin-driven clearance of competing BCAAs into skeletal muscle raises the plasma Trp:LNAA ratio, increasing brain tryptophan influx and accelerating 5-HT synthesis ([Fernstrom & Wurtman, 1971, Science](https://pubmed.ncbi.nlm.nih.gov/5120086/); [Fernstrom, 2013, Amino Acids](https://pubmed.ncbi.nlm.nih.gov/22677921/)). One physiological caveat is that enhanced serotonin synthesis does not automatically guarantee proportional synaptic release, which remains gated by serotonergic neuronal firing ([Rouch et al., 2001, Nutr Neurosci](https://pubmed.ncbi.nlm.nih.gov/11842877/)).",
+      "field_first_primary_year": 1971,
+      "field_consensus_year": 1985,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Both the rodent carbohydrate-tryptophan-serotonin mechanism ([Fernstrom & Wurtman, 1971, Science](https://pubmed.ncbi.nlm.nih.gov/5120086/)) and human breakfast Trp:LNAA trials and protein-threshold critiques ([Ashley et al., 1985, J Neural Transm](https://pubmed.ncbi.nlm.nih.gov/4067599/); [Benton & Donohoe, 1999, Public Health Nutr](https://pubmed.ncbi.nlm.nih.gov/10610080/)) were well-established decades before Peat's 2000–2012 essay.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Fernstrom & Wurtman, 1971, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/5120086/",
+          "doi": "10.1126/science.174.4013.1023",
+          "pmid": "5120086",
+          "pub_year": 1971,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Landmark rodent paper showing carbohydrate consumption or insulin raises plasma and brain tryptophan and increases brain serotonin content.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ashley et al., 1985, J Neural Transm",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/4067599/",
+          "doi": "10.1007/BF01252031",
+          "pmid": "4067599",
+          "pub_year": 1985,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Human breakfast trial (n=6): carbohydrate-rich meal increased plasma Trp:LNAA (0.13 to 0.15, P<0.04) while 20% protein decreased it (0.14 to 0.11).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Benton & Donohoe, 1999, Public Health Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10610080/",
+          "doi": "10.1017/s1368980099000555",
+          "pmid": "10610080",
+          "pub_year": 1999,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Review demonstrating that as little as 2–4% of meal calories as protein prevents carbohydrate-induced increases in tryptophan availability in typical mixed meals.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gendall & Joyce, 2000, Eat Behav",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15001067/",
+          "doi": "10.1016/s1471-0153(00)00006-4",
+          "pmid": "15001067",
+          "pub_year": 2000,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Human crossover study (n=9) showing plasma Trp:LNAA rose significantly after a high-carbohydrate meal versus protein and mixed meals.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Rouch et al., 2001, Nutr Neurosci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11842877/",
+          "doi": "10.1080/1028415x.2001.11747351",
+          "pmid": "11842877",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Rat study showing carbohydrate raises plasma Trp:LNAA, but brain 5-HT release is not obligatorily coupled to precursor-driven synthesis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Wurtman et al., 2003, Am J Clin Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12499331/",
+          "doi": "10.1093/ajcn/77.1.128",
+          "pmid": "12499331",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Human randomized crossover trial showing high-carbohydrate/low-protein vs. high-protein breakfasts produced a median 54% difference in plasma Trp:LNAA.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Fernstrom, 2013, Amino Acids",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22677921/",
+          "doi": "10.1007/s00726-012-1330-y",
+          "pmid": "22677921",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Authoritative review confirming competitive blood-brain barrier LNAA transport controls brain tryptophan uptake and serotonin synthesis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Fernstrom et al., 2013, Clin Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23395255/",
+          "doi": "10.1016/j.clnu.2012.11.027",
+          "pmid": "23395255",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Human trial (n=6): 40 g starch did not significantly alter plasma Trp:LNAA, whereas alpha-lactalbumin raised it 50% and zein/gluten reduced it.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Fernstrom[au] OR Wurtman[au]) AND carbohydrate[tiab] AND tryptophan[tiab] AND serotonin[tiab]",
+          "result_count": 6,
+          "summary": "Retrieved Wurtman 1983, 1995 and Fernstrom historical carbohydrate-serotonin studies."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Fernstrom[au] AND Wurtman[au] AND carbohydrate[tiab] AND (1971[dp] OR 1972[dp])) OR (Wurtman[au] AND \"Am J Clin Nutr\"[ta] AND carbohydrate[tiab] AND tryptophan[tiab] AND 2003[dp])",
+          "result_count": 2,
+          "summary": "Retrieved Fernstrom & Wurtman 1971 Science and Wurtman et al. 2003 Am J Clin Nutr RCT."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Benton[au] AND Donohoe[au] AND carbohydrate[tiab] AND tryptophan[tiab]) OR (Fernstrom[au] AND \"large neutral\"[tiab] AND tryptophan[tiab] AND 2013[dp])",
+          "result_count": 3,
+          "summary": "Retrieved Benton & Donohoe 1999 protein-threshold critique and Fernstrom 2013 Amino Acids & Clin Nutr human studies."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0217",
+      "proposed_mechanism": null,
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "human_observational",
+      "confidence": "medium",
+      "phenomenon_rationale": "Primary gastroenterology and pharmacology literature confirms that serotonin plays genuinely context-dependent, bidirectional roles in experimental gastric ulceration, though Peat's specific attribution of acute-stress protection to 'serotonergic nerves' is only partially substantiated and clinical human evidence points primarily toward increased bleeding risk with serotonergic drugs. On the ulcerogenic side, exogenous serotonin reliably produces acute hemorrhagic gastric mucosal lesions in rodents via mucosal vasoconstriction and microcirculatory ischemia ([Hashizume et al., 1979, Arch Int Pharmacodyn Ther](https://pubmed.ncbi.nlm.nih.gov/508012/); [Gidener et al., 1996, Int J Exp Pathol](https://pubmed.ncbi.nlm.nih.gov/8943734/)), and endogenous gastric 5-HT release contributes to acetazolamide-induced hemorrhagic ulceration attenuated by methysergide ([Cho et al., 1984, Digestion](https://pubmed.ncbi.nlm.nih.gov/6327441/)). Clinically, meta-analyses encompassing >1 million patients confirm that SSRIs increase upper gastrointestinal bleeding risk (pooled OR 1.55–1.66, rising to OR 4.25 with concurrent NSAIDs; [Anglin et al., 2014, Am J Gastroenterol](https://pubmed.ncbi.nlm.nih.gov/24777151/); [Jiang et al., 2015, Clin Gastroenterol Hepatol](https://pubmed.ncbi.nlm.nih.gov/24993365/)). Conversely, in rodent acute water-immersion restraint stress (WIRS) ulcer models, serotonergic signaling is gastroprotective: depleting endogenous 5-HT with PCPA *aggravates* stress gastric lesions, whereas 5-HT supplementation and acute administration of fluoxetine or duloxetine significantly protect against WIRS gastric ulcers ([Ji et al., 2012, Eur J Pharmacol](https://pubmed.ncbi.nlm.nih.gov/22789173/); [Ding et al., 2023, Eur J Pharmacol](https://pubmed.ncbi.nlm.nih.gov/36627097/)). However, protection against acute stress ulcers depends heavily on peripheral plasma/mucosal 5-HT and suppression of adrenal medullary norepinephrine (with dual NE+5-HT agents outperforming selective 5-HT modulation; [Ji et al., 2012, Eur J Pharmacol](https://pubmed.ncbi.nlm.nih.gov/22789173/); [Ding et al., 2023, Eur J Pharmacol](https://pubmed.ncbi.nlm.nih.gov/36627097/)), rather than exclusively serotonergic nerve signaling, and human clinical confirmation of serotonergic stress-ulcer protection is lacking.",
+      "mechanism_rationale": "Peat did not propose a mechanism for this bare claim. Mechanistically, high-dose exogenous 5-HT causes gastric mucosal vasoconstriction, reduced mucosal blood flow, and adrenal-dependent microvascular congestion leading to hemorrhagic erosions ([Hashizume et al., 1979, Arch Int Pharmacodyn Ther](https://pubmed.ncbi.nlm.nih.gov/508012/); [Gidener et al., 1996, Int J Exp Pathol](https://pubmed.ncbi.nlm.nih.gov/8943734/)), while SSRIs deplete platelet 5-HT stores impairing hemostasis and sensitizing gastric mucosa to bleeding ([Anglin et al., 2014, Am J Gastroenterol](https://pubmed.ncbi.nlm.nih.gov/24777151/)). Conversely, under acute restraint stress in rats, hypothalamic-vagal signaling alters intragastric blood flow and 5-HT release ([Salim, 1988, J Psychiatr Res](https://pubmed.ncbi.nlm.nih.gov/3294384/)), and elevating peripheral 5-HT while suppressing adrenal medullary norepinephrine attenuates oxidative mucosal injury ([Ding et al., 2023, Eur J Pharmacol](https://pubmed.ncbi.nlm.nih.gov/36627097/)).",
+      "field_first_primary_year": 1979,
+      "field_consensus_year": 2014,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Experimental serotonin-induced ischemic gastric ulcers ([Hashizume et al., 1979, Arch Int Pharmacodyn Ther](https://pubmed.ncbi.nlm.nih.gov/508012/); [Cho et al., 1984, Digestion](https://pubmed.ncbi.nlm.nih.gov/6327441/); [Gidener et al., 1996, Int J Exp Pathol](https://pubmed.ncbi.nlm.nih.gov/8943734/)) and central/hypothalamovagal serotonergic modulation of stress-induced mucosal injury ([Salim, 1988, J Psychiatr Res](https://pubmed.ncbi.nlm.nih.gov/3294384/)) were established decades before Peat's 2011–2015 essay.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Hashizume et al., 1979, Arch Int Pharmacodyn Ther",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/508012/",
+          "doi": null,
+          "pmid": "508012",
+          "pub_year": 1979,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Demonstrates serotonin-induced gastric mucosal blood-flow reduction and experimental ulceration in rats, prevented by improving mucosal microcirculation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Cho et al., 1984, Digestion",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6327441/",
+          "doi": "10.1159/000199001",
+          "pmid": "6327441",
+          "pub_year": 1984,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Shows endogenous gastric serotonin and histamine release contribute to hemorrhagic gastric ulceration in rats, attenuated by methysergide.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Salim, 1988, J Psychiatr Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3294384/",
+          "doi": "10.1016/0022-3956(88)90026-x",
+          "pmid": "3294384",
+          "pub_year": 1988,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Reviews CNS hypothalamovagal control of gastric blood flow, 5-HT release, and stress-induced gastroduodenal mucosal injury.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gidener et al., 1996, Int J Exp Pathol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8943734/",
+          "doi": "10.1046/j.1365-2613.1996.d01-216.x",
+          "pmid": "8943734",
+          "pub_year": 1996,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Shows i.v. 5-HT inhibits gastric acid yet produces hemorrhagic gastric lesions in rats via an adrenal-dependent mechanism.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ji et al., 2012, Eur J Pharmacol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22789173/",
+          "doi": "10.1016/j.ejphar.2012.06.041",
+          "pmid": "22789173",
+          "pub_year": 2012,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Demonstrates fluoxetine and dual NE/5-HT antidepressants significantly protect rats against water-immersion restraint stress gastric ulcers.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Anglin et al., 2014, Am J Gastroenterol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24777151/",
+          "doi": "10.1038/ajg.2014.82",
+          "pmid": "24777151",
+          "pub_year": 2014,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Meta-analysis of 19 studies (n>393,000): SSRIs increase upper GI bleeding risk (OR 1.66 case-control, 1.68 cohort; OR 4.25 with NSAIDs).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Jiang et al., 2015, Clin Gastroenterol Hepatol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24993365/",
+          "doi": "10.1016/j.cgh.2014.06.021",
+          "pmid": "24993365",
+          "pub_year": 2015,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Meta-analysis of 22 studies (>1,073,000 individuals): SSRIs increase upper GI bleeding odds (OR 1.55; 95% CI: 1.35–1.78).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ding et al., 2023, Eur J Pharmacol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36627097/",
+          "doi": "10.1016/j.ejphar.2023.175499",
+          "pmid": "36627097",
+          "pub_year": 2023,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Shows PCPA 5-HT depletion aggravates while 5-HT supplementation and duloxetine alleviate restraint-stress gastric ulcers in rats via peripheral 5-HT elevation and reduced adrenal NE.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(serotonin[tiab] OR 5-HT[tiab]) AND (\"gastric ulcer\"[tiab] OR \"gastric mucosal\"[tiab]) AND (stress[tiab] OR protect*[tiab] OR ulcerogen*[tiab])",
+          "result_count": 6,
+          "summary": "Retrieved Cho 1984, Salim 1988, Ji 2012, and Ding 2023 showing both ulcerogenic and stress-protective effects of 5-HT."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"serotonin-induced\"[tiab] AND \"gastric\"[tiab] AND (ulcer*[tiab] OR lesion*[tiab])) AND (ischemia[tiab] OR vasoconstriction[tiab] OR mucosal[tiab])",
+          "result_count": 4,
+          "summary": "Retrieved Hashizume 1979 and Gidener 1996 establishing experimental 5-HT-induced gastric mucosal ischemia and erosions."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"selective serotonin reuptake\"[tiab] OR SSRI[tiab]) AND (\"peptic ulcer\"[tiab] OR \"upper gastrointestinal bleeding\"[tiab]) AND \"meta-analysis\"[tiab]",
+          "result_count": 3,
+          "summary": "Retrieved Anglin 2014 and Jiang 2015 clinical meta-analyses confirming elevated upper GI bleeding risk with SSRIs."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0232",
+      "proposed_mechanism": null,
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "Bananas, pineapples, and tomatoes undeniably contain measurable serotonin, and under a specific metabolic-interaction vulnerability (co-ingestion with alcohol) dietary banana serotonin can provoke physiological symptoms in humans—whereas eating these fruits alone causes no measurable systemic serotonergic effects in healthy humans due to rapid first-pass degradation. Quantitative assays established substantial serotonin in pineapples (17.0 µg/g), bananas (15.0 µg/g), plantains (30.3 µg/g), and tomatoes (3.2 µg/g) ([Anderson et al., 1958, Science](https://pubmed.ncbi.nlm.nih.gov/13495503/); [West, 1959, J Pharm Pharmacol](https://pubmed.ncbi.nlm.nih.gov/13655189/); [Foy & Parratt, 1961, J Pharm Pharmacol](https://pubmed.ncbi.nlm.nih.gov/13701135/); [Feldman & Lee, 1985, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/2413754/)). However, in healthy adults consuming these fruits alone, intestinal and hepatic monoamine oxidase rapidly oxidizes ingested serotonin into urinary 5-hydroxyindoleacetic acid (5-HIAA)—a well-known cause of false-positive carcinoid screening assays—without raising platelet serotonin concentration ([Feldman & Lee, 1985, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/2413754/); [Kema et al., 1992, Clin Chem](https://pubmed.ncbi.nlm.nih.gov/1382000/); [Mashige et al., 1996, Ann Clin Biochem](https://pubmed.ncbi.nlm.nih.gov/8929065/); [Corcuff et al., 2017, Endocr Connect](https://pubmed.ncbi.nlm.nih.gov/28566493/)) and without altering platelet 5-HT2A receptor density or affinity even after eating five bananas daily for one week ([Spigset et al., 2004, Scand J Clin Lab Invest](https://pubmed.ncbi.nlm.nih.gov/15025423/)). Notably supporting Peat's qualifier ('in susceptible people'), a human experimental challenge showed that when three bananas (~10 mg serotonin) were co-ingested with moderate ethanol (0.5 g/kg)—diverting serotonin catabolism from 5-HIAA to 5-hydroxytryptophol (5-HTOL; ~100-fold ratio elevation)—7 of 10 subjects developed transient serotonin-linked physiological symptoms (diarrhea, headache, and fatigue), whereas bananas or ethanol alone produced no such symptoms ([Helander & Some, 2000, Life Sci](https://pubmed.ncbi.nlm.nih.gov/10968409/)).",
+      "mechanism_rationale": "Peat did not propose a mechanism for this bare claim. In human physiology, oral serotonin does not cross the blood-brain barrier and undergoes extensive first-pass oxidative deamination by intestinal and hepatic MAO-A to inactive 5-HIAA (excreted in urine, median ~20% recovery; [Kema et al., 1992, Clin Chem](https://pubmed.ncbi.nlm.nih.gov/1382000/)), preventing systemic blood-serotonin elevation ([Feldman & Lee, 1985, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/2413754/)). Only when catabolic clearance is perturbed—such as ethanol metabolism raising NADH/NAD+ and shifting aldehyde intermediate metabolism from 5-HIAA to biologically active 5-hydroxytryptophol (5-HTOL)—does dietary fruit serotonin provoke systemic symptoms ([Helander & Some, 2000, Life Sci](https://pubmed.ncbi.nlm.nih.gov/10968409/)).",
+      "field_first_primary_year": 1958,
+      "field_consensus_year": 1992,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Serotonin content in bananas, tomatoes, and pineapples ([Anderson et al., 1958, Science](https://pubmed.ncbi.nlm.nih.gov/13495503/); [West, 1959, J Pharm Pharmacol](https://pubmed.ncbi.nlm.nih.gov/13655189/); [Foy & Parratt, 1961, J Pharm Pharmacol](https://pubmed.ncbi.nlm.nih.gov/13701135/); [Feldman & Lee, 1985, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/2413754/)), first-pass urinary 5-HIAA clearance without platelet elevation ([Kema et al., 1992, Clin Chem](https://pubmed.ncbi.nlm.nih.gov/1382000/)), and banana-plus-ethanol 5-HTOL physiological symptoms ([Helander & Some, 2000, Life Sci](https://pubmed.ncbi.nlm.nih.gov/10968409/)) were all established 11–53 years prior to Peat's 2011–2015 essay.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Anderson et al., 1958, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/13495503/",
+          "doi": "10.1126/science.127.3292.236",
+          "pmid": "13495503",
+          "pub_year": 1958,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Original demonstration that banana feeding elevates urinary 5-HIAA excretion.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "West, 1959, J Pharm Pharmacol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/13655189/",
+          "doi": null,
+          "pmid": "13655189",
+          "pub_year": 1959,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Early identification of serotonin/tryptamines in tomatoes.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Foy & Parratt, 1961, J Pharm Pharmacol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/13701135/",
+          "doi": "10.1111/j.2042-7158.1961.tb11840.x",
+          "pmid": "13701135",
+          "pub_year": 1961,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Early identification of 5-hydroxytryptamine in pineapples.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Feldman & Lee, 1985, Am J Clin Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2413754/",
+          "doi": "10.1093/ajcn/42.4.639",
+          "pmid": "2413754",
+          "pub_year": 1985,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Quantifies serotonin in 80 foods (pineapple 17.0, banana 15.0, tomato 3.2 ug/g) and proves ingestion raises urinary 5-HIAA with no change in platelet serotonin.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kema et al., 1992, Clin Chem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1382000/",
+          "doi": null,
+          "pmid": "1382000",
+          "pub_year": 1992,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Human feeding study (n=15): serotonin-rich diet caused pronounced urinary 5-HIAA surges (median 20% recovery) but zero significant change in platelet serotonin.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Mashige et al., 1996, Ann Clin Biochem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8929065/",
+          "doi": "10.1177/000456329603300106",
+          "pmid": "8929065",
+          "pub_year": 1996,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Confirms banana, pineapple, and tomato significantly increase urinary 5-HIAA above reference limits in healthy humans.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Helander & Some, 2000, Life Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10968409/",
+          "doi": "10.1016/s0024-3205(00)00674-3",
+          "pmid": "10968409",
+          "pub_year": 2000,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Human experimental study (n=10): 3 bananas (~10 mg 5-HT) alone caused no symptoms, but combined with ethanol (0.5 g/kg) elevated 5-HTOL/5-HIAA ~100-fold and provoked diarrhea, headache, and fatigue in 7/10 subjects.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Spigset et al., 2004, Scand J Clin Lab Invest",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15025423/",
+          "doi": "10.1080/00365510310003409",
+          "pmid": "15025423",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Shows eating 5 bananas/day for 1 week had zero effect on human platelet 5-HT2A receptor binding (Bmax or Kd), unlike endogenous carcinoid serotonin excess.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Corcuff et al., 2017, Endocr Connect",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28566493/",
+          "doi": "10.1530/EC-17-0071",
+          "pmid": "28566493",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Clinical endocrine consensus noting serotonin-rich foods interfere with urinary 5-HIAA diagnostic assays.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "serotonin[tiab] AND (banana*[tiab] OR pineapple*[tiab] OR tomato*[tiab])",
+          "result_count": 6,
+          "summary": "Retrieved West 1959, Foy & Parratt 1961, and Corcuff 2017 confirming fruit serotonin content and urinary 5-HIAA interference."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"5-HIAA\"[tiab] OR \"5-hydroxyindoleacetic\"[tiab]) AND (banana*[tiab] OR pineapple*[tiab] OR tomato*[tiab])",
+          "result_count": 6,
+          "summary": "Retrieved Anderson 1958, Feldman & Lee 1985, Mashige 1996, and Spigset 2004 showing rapid 5-HIAA clearance without platelet 5-HT/receptor changes."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(banana[tiab] OR pineapple[tiab] OR \"serotonin-rich\"[tiab]) AND (serotonin[tiab]) AND (MAOI[tiab] OR \"monoamine oxidase\"[tiab] OR carcinoid[tiab] OR symptom*[tiab] OR blood[tiab])",
+          "result_count": 5,
+          "summary": "Retrieved Helander & Some 2000 demonstrating banana + alcohol 5-HTOL-mediated physiological symptoms in 7/10 humans, plus Kema 1992 via Kema query."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0222",
+      "proposed_mechanism": "Colonic fermentation of poorly digested fibers/starches increases bacterial endotoxin and gut irritation, elevating systemic serotonin and behavioral stress.",
+      "phenomenon_status": "refuted",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat's overarching claim—that fermentable dietary fibers such as pectins, fructooligosaccharides (FOS), grains, beans, and seeds promote bacterial toxin/endotoxin formation, gut irritation, elevated blood serotonin, and anxiety/aggression—is refuted in human clinical trials, where the observed direction is the opposite for endotoxin and neutral-to-protective for anxiety. A systematic review and meta-analysis of 16 human randomized controlled trials (n=792) found that prebiotic fermentable fiber supplementation **significantly lowered** circulating bacterial lipopolysaccharide (endotoxin) levels with high certainty of evidence (SMD = -0.88; 95% CI: -1.28 to -0.47; P<0.001) and reinforced gut barrier integrity ([Ghorbani et al., 2025, Pharmacol Res](https://pubmed.ncbi.nlm.nih.gov/40378939/)). Similarly, a 2024 systematic review and meta-analysis of 23 observational studies (n=181,405) and 10 RCTs (n=740) found higher dietary fiber intake was **inversely associated** with anxiety (d = -0.25; 95% CI: -0.38 to -0.12) and depression (d = -0.11), while fiber supplementation RCTs caused no increase in anxiety (d = -0.30; 95% CI: -0.67 to 0.07) or depression (d = -0.47; [Aslam et al., 2024, Nutr Rev](https://pubmed.ncbi.nlm.nih.gov/38007616/)); a meta-analysis of 34 controlled trials likewise found prebiotics did not increase anxiety or depression ([Liu et al., 2019, Neurosci Biobehav Rev](https://pubmed.ncbi.nlm.nih.gov/31004628/)). Peat extrapolates heavily from two narrow non-human studies: in Wistar rats, a fermentable carbohydrate diet inducing caecal lactic-acid/VFA acidosis increased anxiety-like behavior and aggression ([Hanstock et al., 2004, Physiol Behav](https://pubmed.ncbi.nlm.nih.gov/15276799/)), and in horses a high-fibre diet yielded higher resting plasma 5-HT AND higher plasma pH than a high-starch diet ([Alberghina et al., 2010, Vet Rec](https://pubmed.ncbi.nlm.nih.gov/20118469/)—a comparison that undermines Peat's lumping of starchy grains with fiber).",
+      "mechanism_rationale": "Peat's proposed mechanism—that colonic fermentation of pectins, FOS, grains, and legumes elevates bacterial endotoxin translocation and systemic serotonin to drive behavioral stress—is contradicted by human interventional biology and by his own cited rat paper. In humans, microbial fermentation of prebiotic fibers produces short-chain fatty acids (especially butyrate) and fosters *Bifidobacterium*-enriched barriers that *reduce* intestinal permeability and circulating LPS/endotoxemia ([Musso et al., 2010, Diabetes Care](https://pubmed.ncbi.nlm.nih.gov/20876708/); [Ghorbani et al., 2025, Pharmacol Res](https://pubmed.ncbi.nlm.nih.gov/40378939/)). Furthermore, Peat's own cited behavioral study ([Hanstock et al., 2004, Physiol Behav](https://pubmed.ncbi.nlm.nih.gov/15276799/)) neither measured bacterial endotoxin nor blood serotonin, and explicitly reported that rat anxiety and aggression increased **regardless of prefrontal cortex 5-HT concentrations**, attributing the effect to hindgut lactic-acid/VFA acidosis rather than serotonergic stress.",
+      "field_first_primary_year": 2004,
+      "field_consensus_year": 2019,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "By 2010—prior to Peat's 2011–2015 essay—metabolic gastroenterology already linked fermentable prebiotic fibers to improved gut barrier function and *lower* metabolic endotoxemia ([Musso et al., 2010, Diabetes Care](https://pubmed.ncbi.nlm.nih.gov/20876708/)). Subsequent meta-analyses of human RCTs ([Liu et al., 2019, Neurosci Biobehav Rev](https://pubmed.ncbi.nlm.nih.gov/31004628/); [Aslam et al., 2024, Nutr Rev](https://pubmed.ncbi.nlm.nih.gov/38007616/); [Ghorbani et al., 2025, Pharmacol Res](https://pubmed.ncbi.nlm.nih.gov/40378939/)) firmly contradict Peat's contrarian anti-fiber endotoxin-anxiety hypothesis, which mainstream nutrition and gastroenterology have never adopted.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Hanstock et al., 2004, Physiol Behav",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15276799/",
+          "doi": "10.1016/j.physbeh.2004.04.002",
+          "pmid": "15276799",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's cited rat study: hindgut carbohydrate fermentation raising caecal lactic acid/VFAs increased anxiety and aggression, but occurred regardless of prefrontal cortex 5-HT and without measuring endotoxin.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Alberghina et al., 2010, Vet Rec",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20118469/",
+          "doi": "10.1136/vr.c502",
+          "pmid": "20118469",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's cited equine study: high-fibre diet produced higher plasma 5-HT and higher plasma pH than a high-starch diet, without testing endotoxin or anxiety.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Musso et al., 2010, Diabetes Care",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20876708/",
+          "doi": "10.2337/dc10-0556",
+          "pmid": "20876708",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Review documenting prebiotic/fermentable fiber modulation of gut microbiota reducing metabolic endotoxemia and gut permeability.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Liu et al., 2019, Neurosci Biobehav Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31004628/",
+          "doi": "10.1016/j.neubiorev.2019.03.023",
+          "pmid": "31004628",
+          "pub_year": 2019,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Meta-analysis of 34 controlled trials showing prebiotics do not worsen depression (d=-0.08, p=0.51) or anxiety (d=0.12, p=0.11) vs. placebo.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Aslam et al., 2024, Nutr Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38007616/",
+          "doi": "10.1093/nutrit/nuad143",
+          "pmid": "38007616",
+          "pub_year": 2024,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Systematic review & meta-analysis of 23 observational studies (n=181,405) and 10 RCTs (n=740): higher fiber intake inversely associates with anxiety (d=-0.25) and depression, with no adverse effect in RCTs.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ghorbani et al., 2025, Pharmacol Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40378939/",
+          "doi": "10.1016/j.phrs.2025.107780",
+          "pmid": "40378939",
+          "pub_year": 2025,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Systematic review & meta-analysis of 16 human RCTs (n=792): prebiotic supplementation significantly reduces circulating LPS/endotoxin (SMD = -0.88; P<0.001; high certainty).",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(prebiotic*[tiab] OR fructooligosaccharide*[tiab] OR inulin[tiab] OR \"dietary fiber\"[tiab]) AND (endotoxin[tiab] OR lipopolysaccharide[tiab] OR LPS[tiab]) AND (\"randomized\"[tiab] OR \"meta-analysis\"[tiab] OR trial[tiab])",
+          "result_count": 6,
+          "summary": "Retrieved Ghorbani 2025 meta-analysis of 16 prebiotic RCTs showing strong LPS reduction, plus Musso 2010 and Reshef 2024."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(prebiotic*[tiab] OR \"dietary fiber\"[tiab] OR FODMAP[tiab]) AND (anxiety[tiab] OR depression[tiab]) AND \"meta-analysis\"[tiab]",
+          "result_count": 6,
+          "summary": "Retrieved Aslam 2024 fiber-anxiety/depression meta-analysis and Liu 2019 prebiotic/probiotic clinical trial meta-analysis."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0237",
+      "proposed_mechanism": "Theanine probably decreases brain serotonin synthesis and increases its degradation.",
+      "phenomenon_status": "mixed_or_contested",
+      "mechanism_status": "plausible_untested",
+      "evidence_scope": "animal_in_vivo",
+      "confidence": "high",
+      "phenomenon_rationale": "Animal neurochemistry evidence on L-theanine's effect on brain serotonin concentration is genuinely contradictory across dose, route, brain region, and physiological state, and brain serotonin has never been directly measured after L-theanine in humans. Supporting Peat's statement, Yokogoshi and colleagues reported that high-dose intraperitoneal L-theanine (500–2000 mg/kg) dose-dependently lowered brain 5-hydroxyindoles in WKY and SHR rats ([Yokogoshi et al., 1995, Biosci Biotechnol Biochem](https://pubmed.ncbi.nlm.nih.gov/7539642/)) and lowered brain 5-HT and 5-HIAA in rats despite elevated brain tryptophan ([Yokogoshi et al., 1998, Biosci Biotechnol Biochem](https://pubmed.ncbi.nlm.nih.gov/9614715/)); a more recent mouse sleep study also observed lower brain 5-HT after L-theanine ([Zhang et al., 2021, Ann Palliat Med](https://pubmed.ncbi.nlm.nih.gov/33966405/)). Directly contradicting any uniform serotonin-lowering effect, however, Yokogoshi's own laboratory published in the *exact same year* that intragastric L-theanine in conscious rats produced significant **increases** in brain serotonin and/or dopamine in the striatum, hypothalamus, and hippocampus ([Yokogoshi et al., 1998, Neurochem Res](https://pubmed.ncbi.nlm.nih.gov/9566605/)). Subsequent rodent studies likewise reported that dietary or low-dose oral L-theanine **increased** brain serotonin concentrations in lactating rat pups ([Yamada et al., 2007, Life Sci](https://pubmed.ncbi.nlm.nih.gov/17904164/)) and in the prefrontal cortex, nucleus accumbens, hippocampus, and striatum of chronic-stress rats (at a physiologically relevant 2 mg/kg dose; [Shen et al., 2019, Phytother Res](https://pubmed.ncbi.nlm.nih.gov/30474152/)), and neuropharmacology reviews summarize L-theanine as increasing rather than depleting brain serotonin, dopamine, and GABA ([Nathan et al., 2006, J Herb Pharmacother](https://pubmed.ncbi.nlm.nih.gov/17182482/)).",
+      "mechanism_rationale": "Peat's proposed mechanism—that L-theanine decreases brain serotonin synthesis while simultaneously increasing its degradation—directly paraphrases an explicit speculation made by [Yokogoshi et al., 1998, Biosci Biotechnol Biochem](https://pubmed.ncbi.nlm.nih.gov/9614715/) based on indirect metabolic-inhibitor experiments in rats (note also that simultaneous reduction in 5-HIAA alongside 5-HT argues against accelerated MAO-mediated degradation unless clearance also changed). Direct enzymatic demonstration of TPH2 inhibition or MAO activation by L-theanine in vivo has not been established; instead, modern neuropharmacology attributes L-theanine's central actions primarily to competitive blood-brain barrier transport via the leucine-preferring carrier, antagonism of AMPA/kainate/NMDA/group-I metabotropic glutamate receptors, and downstream modulation of GABA, dopamine, and stress-responsive monoamines ([Yokogoshi et al., 1998, Neurochem Res](https://pubmed.ncbi.nlm.nih.gov/9566605/); [Nathan et al., 2006, J Herb Pharmacother](https://pubmed.ncbi.nlm.nih.gov/17182482/)).",
+      "field_first_primary_year": 1986,
+      "field_consensus_year": null,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Animal experiments reporting theanine-induced brain monoamine alterations date back to [Kimura & Murata, 1986, Chem Pharm Bull](https://pubmed.ncbi.nlm.nih.gov/3769108/) and [Yokogoshi et al., 1995, Biosci Biotechnol Biochem](https://pubmed.ncbi.nlm.nih.gov/7539642/). However, well before Peat's 2011–2015 essay, conflicting studies showing L-theanine *elevating* brain serotonin ([Yokogoshi et al., 1998, Neurochem Res](https://pubmed.ncbi.nlm.nih.gov/9566605/); [Nathan et al., 2006, J Herb Pharmacother](https://pubmed.ncbi.nlm.nih.gov/17182482/); [Yamada et al., 2007, Life Sci](https://pubmed.ncbi.nlm.nih.gov/17904164/)) were already published, and no consensus exists that dietary L-theanine decreases brain serotonin.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Kimura & Murata, 1986, Chem Pharm Bull",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3769108/",
+          "doi": "10.1248/cpb.34.3053",
+          "pmid": "3769108",
+          "pub_year": 1986,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Early study examining effects of theanine on rat brain norepinephrine and serotonin levels.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Yokogoshi et al., 1995, Biosci Biotechnol Biochem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7539642/",
+          "doi": "10.1271/bbb.59.615",
+          "pmid": "7539642",
+          "pub_year": 1995,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat's cited study: high-dose i.p. theanine (500–2000 mg/kg) dose-dependently lowered brain 5-hydroxyindoles in WKY and SHR rats.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Yokogoshi et al., 1998, Biosci Biotechnol Biochem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9614715/",
+          "doi": "10.1271/bbb.62.816",
+          "pmid": "9614715",
+          "pub_year": 1998,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat's cited brief note: theanine lowered rat brain 5-HT and 5-HIAA despite rising tryptophan; authors speculated decreased synthesis and increased degradation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Yokogoshi et al., 1998, Neurochem Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9566605/",
+          "doi": "10.1023/a:1022490806093",
+          "pmid": "9566605",
+          "pub_year": 1998,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Same group showed intragastric theanine in conscious rats significantly increased serotonin and/or dopamine in striatum, hypothalamus, and hippocampus.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Nathan et al., 2006, J Herb Pharmacother",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17182482/",
+          "doi": null,
+          "pmid": "17182482",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Neuropharmacology review summarizing animal studies as showing L-theanine increases brain serotonin, dopamine, and GABA while antagonizing glutamate receptors.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Yamada et al., 2007, Life Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17904164/",
+          "doi": "10.1016/j.lfs.2007.08.023",
+          "pmid": "17904164",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Dietary L-theanine fed to lactating dams increased brain serotonin, dopamine, glycine, and GABA in infant rats.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Shen et al., 2019, Phytother Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30474152/",
+          "doi": "10.1002/ptr.6237",
+          "pmid": "30474152",
+          "pub_year": 2019,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Low-dose oral L-theanine (2 mg/kg) significantly increased 5-HT in PFC, nucleus accumbens, hippocampus, and striatum in chronic unpredictable mild stress rats.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Zhang et al., 2021, Ann Palliat Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33966405/",
+          "doi": "10.21037/apm-21-663",
+          "pmid": "33966405",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Mouse sleep study reporting L-theanine raised brain ACh and GABA while lowering brain 5-HT.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "theanine[tiab] AND serotonin[tiab] AND brain[tiab]",
+          "result_count": 8,
+          "summary": "Retrieved Kimura 1986, Yokogoshi 1998 (both Biosci Biotechnol Biochem and Neurochem Res), and Zhang 2021."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(theanine[tiab] AND serotonin[tiab] AND (Shen[au] OR Ogawa[au] OR Yamada[au]) AND (rat[tiab] OR mice[tiab] OR mouse[tiab])) OR (Nathan[au] AND theanine[tiab] AND neurotransmitter*[tiab])",
+          "result_count": 4,
+          "summary": "Retrieved Nathan 2006 review, Yamada 2007 Life Sci, and Shen 2019 Phytother Res showing L-theanine increases brain serotonin in multiple rodent models."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0282",
+      "proposed_mechanism": "Impaired glucocorticoid negative feedback in aging interacts with rising brain serotonin synthesis.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "The claim combines one robustly confirmed endocrinological finding with one unsupported generalization that fails in human brain aging. First, age-related impairment in shutting off glucocorticoid secretion is well confirmed: aged male rats exhibit delayed termination of the post-stress corticosterone response ([Sapolsky & Donnelly, 1985, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/4017953/)), and a meta-analysis of 45 human aging studies (n=1,295) confirmed significantly elevated cortisol responses to challenge and weaker suppression after dexamethasone/feedback challenges in older adults (Cohen's d = 0.42; 95% CI: 0.26–0.57; nearly threefold stronger in women at d = 0.65 vs. men at d = 0.24; [Otte et al., 2005, Psychoneuroendocrinology](https://pubmed.ncbi.nlm.nih.gov/15358445/)). Second, however, Peat's assertion that 'in old age, the amount of serotonin in the brain increases' generalizes from a single female Long-Evans rat cohort where brain 5-HT remained unchanged from 2 to 30 months and increased only in extreme 36-month survivors ([Timiras et al., 1984, Neurobiol Aging](https://pubmed.ncbi.nlm.nih.gov/6514109/)). In **human aging**, postmortem neurochemistry and in vivo PET neuroimaging consistently demonstrate **progressive decline** across the central serotonergic system—including serotonergic neuron and neurotransmitter loss ([Meltzer et al., 1998, Neuropsychopharmacology](https://pubmed.ncbi.nlm.nih.gov/9571651/)), a 9.6–10.5% per decade decline in midbrain and thalamic serotonin transporter (5-HTT) binding in healthy adults aged 20–79 ([Yamamoto et al., 2002, Life Sci](https://pubmed.ncbi.nlm.nih.gov/12074934/)), and an ~8% per decade decline in cortical 5-HT2A receptor binding ([Meltzer et al., 1998, Brain Res](https://pubmed.ncbi.nlm.nih.gov/9824691/); [Moses-Kolko et al., 2011, Neuropsychopharmacology](https://pubmed.ncbi.nlm.nih.gov/21849982/)).",
+      "mechanism_rationale": "Peat's proposed mechanism—that age-related impaired glucocorticoid negative feedback is tightly coupled to rising brain serotonin synthesis—is not supported by neuroendocrinology. Sapolsky & Donnelly (1985) did not measure serotonin, and mainstream HPA-aging physiology attributes impaired cortisol shutoff primarily to hippocampal mineralocorticoid/glucocorticoid receptor down-regulation and hypothalamic-pituitary feedback changes rather than rising brain 5-HT ([Sapolsky & Donnelly, 1985, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/4017953/); [Otte et al., 2005, Psychoneuroendocrinology](https://pubmed.ncbi.nlm.nih.gov/15358445/)). Moreover, rather than driving rising brain serotonin in human aging, central serotonergic markers progressively decline across adult human life ([Meltzer et al., 1998, Neuropsychopharmacology](https://pubmed.ncbi.nlm.nih.gov/9571651/); [Yamamoto et al., 2002, Life Sci](https://pubmed.ncbi.nlm.nih.gov/12074934/)), and glucocorticoid receptor activation in mouse dorsal raphe suppresses rather than stimulates *Tph2* expression ([Clark et al., 2005, Biol Psychiatry](https://pubmed.ncbi.nlm.nih.gov/15820718/); [Vincent et al., 2018, Neurosci Lett](https://pubmed.ncbi.nlm.nih.gov/29174640/)).",
+      "field_first_primary_year": 1984,
+      "field_consensus_year": 1998,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Impaired HPA glucocorticoid shutoff in aging was established by [Sapolsky & Donnelly, 1985, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/4017953/) and meta-analytically confirmed in humans by [Otte et al., 2005, Psychoneuroendocrinology](https://pubmed.ncbi.nlm.nih.gov/15358445/), whereas human postmortem and PET evidence of central serotonergic *decline* in aging was already synthesized before Peat's 2001–2006 essay ([Meltzer et al., 1998, Neuropsychopharmacology](https://pubmed.ncbi.nlm.nih.gov/9571651/); [Yamamoto et al., 2002, Life Sci](https://pubmed.ncbi.nlm.nih.gov/12074934/)). Peat's contrarian thesis linking impaired cortisol negative feedback to rising senescent brain serotonin has never been adopted by gerontology or neuroendocrinology.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Timiras et al., 1984, Neurobiol Aging",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6514109/",
+          "doi": "10.1016/0197-4580(84)90068-x",
+          "pmid": "6514109",
+          "pub_year": 1984,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Peat's inferred source: female rat brain 5-HT remained unchanged from 2 to 30 months and rose only at extreme 36-month senescence.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Sapolsky & Donnelly, 1985, Endocrinology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/4017953/",
+          "doi": "10.1210/endo-117-2-662",
+          "pmid": "4017953",
+          "pub_year": 1985,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat's cited paper confirming aged male rats fail to terminate post-stress corticosterone secretion efficiently (did not measure serotonin).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Meltzer et al., 1998, Neuropsychopharmacology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9571651/",
+          "doi": "10.1016/S0893-133X(97)00194-2",
+          "pmid": "9571651",
+          "pub_year": 1998,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Reviews postmortem and PET evidence demonstrating serotonin neuron and neurotransmitter loss in normal human aging and late-life disorders.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Meltzer et al., 1998, Brain Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9824691/",
+          "doi": "10.1016/s0006-8993(98)00909-3",
+          "pmid": "9824691",
+          "pub_year": 1998,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "In vivo PET study demonstrating reduced cortical 5-HT2A receptor binding in human aging persisting after partial-volume atrophy correction.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Yamamoto et al., 2002, Life Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12074934/",
+          "doi": "10.1016/s0024-3205(02)01745-9",
+          "pmid": "12074934",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "In vivo [11C](+)McN5652 PET in healthy men (ages 20–79): living human brain SERT declines 9.6%/decade in thalamus and 10.5%/decade in midbrain.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Otte et al., 2005, Psychoneuroendocrinology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15358445/",
+          "doi": "10.1016/j.psyneuen.2004.06.002",
+          "pmid": "15358445",
+          "pub_year": 2005,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Meta-analysis of 45 human studies (n=1,295) confirming increased cortisol challenge responses and weaker negative-feedback suppression in older adults (d=0.42; d=0.65 women, d=0.24 men).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Clark et al., 2005, Biol Psychiatry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15820718/",
+          "doi": "10.1016/j.biopsych.2004.12.008",
+          "pmid": "15820718",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Shows glucocorticoid receptor agonist dexamethasone decreases dorsal raphe TPH2 mRNA in mice (blocked by mifepristone).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Moses-Kolko et al., 2011, Neuropsychopharmacology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21849982/",
+          "doi": "10.1038/npp.2011.163",
+          "pmid": "21849982",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "PET imaging in 71 healthy adults (ages 20–80) confirming 8%/decade decline in cortical 5-HT2A binding and 4.5%/decade decline in raphe 5-HT1A binding.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Vincent et al., 2018, Neurosci Lett",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29174640/",
+          "doi": "10.1016/j.neulet.2017.11.041",
+          "pmid": "29174640",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Targeted viral deletion of dorsal raphe glucocorticoid receptors in mice increased tph2 mRNA, proving endogenous DRN GR suppresses tph2 transcription.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Meltzer[au] AND serotonin[tiab] AND aging[tiab]) OR (Otte[au] AND cortisol[tiab] AND aging[tiab] AND \"meta-analysis\"[tiab])",
+          "result_count": 5,
+          "summary": "Retrieved Otte 2005 cortisol-aging meta-analysis, Meltzer 1998 reviews/PET studies, and Moses-Kolko 2011 human PET aging study."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Rodriguez[au] AND serotonin[tiab] AND aging[tiab] AND brain[tiab]) OR (\"serotonin transporter\"[tiab] AND aging[tiab] AND PET[tiab] AND healthy[tiab])",
+          "result_count": 5,
+          "summary": "Retrieved Yamamoto 2002 living human PET study showing ~10%/decade SERT decline with healthy aging."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0284",
+      "proposed_mechanism": null,
+      "phenomenon_status": "mixed_or_contested",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "animal_in_vivo",
+      "confidence": "high",
+      "phenomenon_rationale": "Glucocorticoid regulation of brain serotonin synthesis is genuinely bidirectional and depends strongly on species, duration, peripheral tryptophan shunting, and neural locus rather than uniformly increasing brain 5-HT formation. Supporting Peat's statement in specific rodent contexts, acute intraperitoneal hydrocortisone (20 mg/kg) in mice raised nerve-ending tryptophan levels by 50% within 1 h and accelerated whole-brain 5-HT accumulation after MAO inhibition ([Neckers & Sze, 1975, Brain Res](https://pubmed.ncbi.nlm.nih.gov/1079743/); [Sze, 1976, Adv Biochem Psychopharmacol](https://pubmed.ncbi.nlm.nih.gov/15419/)), and chronic 21-day oral corticosterone in adult male rats increased dorsal raphe TPH2 protein expression and elevated basal and stress-evoked in vivo TPH2 activity ([Donner et al., 2016, Psychoneuroendocrinology](https://pubmed.ncbi.nlm.nih.gov/26454419/)). Directly contradicting any unidirectional rule, however, classic studies published *prior* to Neckers & Sze demonstrated that hydrocortisone **decreases** rat brain 5-HT and 5-HIAA across multiple brain regions by inducing hepatic tryptophan 2,3-dioxygenase (TDO/pyrrolase) and diverting circulating tryptophan into kynurenine—an effect prevented by the TDO inhibitor allopurinol ([Green & Curzon, 1968, Nature](https://pubmed.ncbi.nlm.nih.gov/5749362/); [Curzon & Green, 1971, Br J Pharmacol](https://pubmed.ncbi.nlm.nih.gov/5136463/)). Furthermore, at the transcriptional level in mice, glucocorticoid receptor activation with dexamethasone **inhibits** dorsal raphe *Tph2* mRNA expression (blocked by mifepristone; [Clark et al., 2005, Biol Psychiatry](https://pubmed.ncbi.nlm.nih.gov/15820718/)), and targeted genetic deletion of dorsal raphe glucocorticoid receptors *increases* *Tph2* expression ([Vincent et al., 2018, Neurosci Lett](https://pubmed.ncbi.nlm.nih.gov/29174640/)).",
+      "mechanism_rationale": "Peat did not propose a mechanism in this claim's canonical statement. Established neuroendocrinology demonstrates competing glucocorticoid pathways: (1) acute enhancement of synaptosomal tryptophan uptake in mice ([Neckers & Sze, 1975, Brain Res](https://pubmed.ncbi.nlm.nih.gov/1079743/)) and CRHR2-modulated sensitization of dorsal raphe TPH2 protein/activity under chronic corticosterone in rats ([Donner et al., 2016, Psychoneuroendocrinology](https://pubmed.ncbi.nlm.nih.gov/26454419/)), versus (2) glucocorticoid induction of hepatic TDO shunting systemic tryptophan away from brain 5-HT synthesis toward kynurenine ([Green & Curzon, 1968, Nature](https://pubmed.ncbi.nlm.nih.gov/5749362/)) and direct dorsal raphe glucocorticoid-receptor repression of *Tph2* transcription in mice ([Clark et al., 2005, Biol Psychiatry](https://pubmed.ncbi.nlm.nih.gov/15820718/); [Vincent et al., 2018, Neurosci Lett](https://pubmed.ncbi.nlm.nih.gov/29174640/)).",
+      "field_first_primary_year": 1968,
+      "field_consensus_year": null,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Seven years before Peat's cited mouse uptake studies ([Neckers & Sze, 1975, Brain Res](https://pubmed.ncbi.nlm.nih.gov/1079743/); [Sze, 1976, Adv Biochem Psychopharmacol](https://pubmed.ncbi.nlm.nih.gov/15419/)), [Green & Curzon, 1968, Nature](https://pubmed.ncbi.nlm.nih.gov/5749362/) had already demonstrated that hydrocortisone *decreases* rat brain 5-HT via hepatic TDO induction. Subsequent TPH2 molecular genetics ([Clark et al., 2005, Biol Psychiatry](https://pubmed.ncbi.nlm.nih.gov/15820718/); [Donner et al., 2016, Psychoneuroendocrinology](https://pubmed.ncbi.nlm.nih.gov/26454419/); [Vincent et al., 2018, Neurosci Lett](https://pubmed.ncbi.nlm.nih.gov/29174640/)) confirm species- and context-specific bidirectional regulation rather than Peat's unidirectional assertion.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Green & Curzon, 1968, Nature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/5749362/",
+          "doi": "10.1038/2201095a0",
+          "pmid": "5749362",
+          "pub_year": 1968,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Classic Nature paper showing hydrocortisone provokes a decrease in brain 5-HT via hepatic tryptophan pyrrolase (TDO) induction, prevented by allopurinol.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Curzon & Green, 1971, Br J Pharmacol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/5136463/",
+          "doi": "10.1111/j.1476-5381.1971.tb07175.x",
+          "pmid": "5136463",
+          "pub_year": 1971,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Demonstrates regional decreases in rat brain 5-HIAA and 5-HT after hydrocortisone via kynurenine-pathway diversion.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Neckers & Sze, 1975, Brain Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1079743/",
+          "doi": "10.1016/0006-8993(75)90290-5",
+          "pmid": "1079743",
+          "pub_year": 1975,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat's cited study: acute hydrocortisone (20 mg/kg i.p.) in mice raised brain tryptophan 50% via synaptosomal uptake and accelerated pargyline-blocked 5-HT accumulation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Sze, 1976, Adv Biochem Psychopharmacol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15419/",
+          "doi": null,
+          "pmid": "15419",
+          "pub_year": 1976,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat's cited review describing acute glucocorticoid stimulation of synaptosomal tryptophan uptake and permissive role in TPH induction.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Clark et al., 2005, Biol Psychiatry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15820718/",
+          "doi": "10.1016/j.biopsych.2004.12.008",
+          "pmid": "15820718",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Shows dexamethasone suppresses dorsal raphe TPH2 mRNA in male and female mice via glucocorticoid receptors (reversed by mifepristone).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Donner et al., 2016, Psychoneuroendocrinology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26454419/",
+          "doi": "10.1016/j.psyneuen.2015.09.024",
+          "pmid": "26454419",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Shows 21-day chronic corticosterone in adult male rats increases dorsal raphe TPH2 protein and elevates basal and CRHR2-dependent stress-induced in vivo 5-HT synthesis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Vincent et al., 2018, Neurosci Lett",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29174640/",
+          "doi": "10.1016/j.neulet.2017.11.041",
+          "pmid": "29174640",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Localized AAV-Cre deletion of dorsal raphe GR in male mice increased tph2 mRNA, proving endogenous DRN glucocorticoid receptors inhibit tph2 expression.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Curzon[au] AND hydrocortisone[tiab] AND \"5-hydroxytryptamine\"[tiab]) OR (Donner[au] AND glucocorticoid*[tiab] AND tph2[tiab])",
+          "result_count": 6,
+          "summary": "Retrieved Green & Curzon 1968 Nature, Curzon & Green 1971 Br J Pharmacol, Vincent 2018 Neurosci Lett, and Donner 2016 Psychoneuroendocrinology."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Clark[au] AND \"tryptophan hydroxylase\"[tiab] AND (dexamethasone[tiab] OR glucocorticoid*[tiab]))",
+          "result_count": 2,
+          "summary": "Retrieved Clark et al. 2005 Biol Psychiatry demonstrating dexamethasone suppression of murine DRN TPH2 mRNA."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0990",
+      "proposed_mechanism": "Efficient digestion of milk supports benign intestinal bacteria and limits bacterial endotoxin translocation to the liver (where endotoxemia otherwise induces PTHrP and acute-phase responses), while specific milk components block cariogenic streptococci from binding tooth surfaces.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "This compound claim is confirmed on its dental caries sub-claim, mixed on gut microbiota and digestibility, and unconfirmed in human clinical trials on reducing endotoxin absorption. First, plain cow's milk has very low cariogenicity and observational, plaque-pH, and enamel studies support a protective association against dental caries (classified as 'possible' decreased risk by WHO in 2003; [Woodward & Rugg-Gunn, 2020, Monogr Oral Sci](https://pubmed.ncbi.nlm.nih.gov/31940625/)), and specific human milk proteins (beta-casein peptides, lactoferrin sequences homologous to bovine lactoferrin, IgA/IgG) inhibit *Streptococcus mutans* adhesion to hydroxyapatite in vitro ([Danielsson Niemi et al., 2009, Caries Res](https://pubmed.ncbi.nlm.nih.gov/19390191/)). Second, a systematic review of eight adult RCTs (n=468) found dairy products (milk, yogurt, kefir) increased beneficial *Lactobacillus* and *Bifidobacterium* in three trials, though whey/casein isolates and dairy dose had no consistent effect and overall clinical significance remains uncertain ([Aslam et al., 2020, Gut Microbes](https://pubmed.ncbi.nlm.nih.gov/32835617/)); moreover, milk is not universally 'digested efficiently' in adult humans because primary genetic lactase deficiency causes lactose malabsorption across the majority of the global adult population ([Misselwitz et al., 2019, Gut](https://pubmed.ncbi.nlm.nih.gov/31427404/)). Third, while concentrated bovine/human **milk-derived extracellular vesicles** protected gut tight junctions and reduced hepatic LPS translocation in mouse colitis and NASH models ([Tong et al., 2023, Sci Adv](https://pubmed.ncbi.nlm.nih.gov/37043568/)), human clinical trials have **not** confirmed that drinking whole dairy milk reduces intestinal endotoxin absorption: a randomized crossover trial of MFGM-enriched dairy milk in adults with metabolic syndrome found no improvement in fasting endotoxin, postprandial endotoxin, or intestinal permeability ([Pokala et al., 2023, Nutrients](https://pubmed.ncbi.nlm.nih.gov/37513677/)), and milk-fat meals actually induce postprandial chylomicron-associated endotoxemia whose kinetics depend on lipid emulsification ([Vors et al., 2017, Lipids Health Dis](https://pubmed.ncbi.nlm.nih.gov/28545546/)).",
+      "mechanism_rationale": "Peat's mechanistic chain is only partially right. The dental anti-adhesion mechanism—casein and lactoferrin peptides inhibiting *S. mutans* binding to tooth hydroxyapatite—is supported in vitro ([Danielsson Niemi et al., 2009, Caries Res](https://pubmed.ncbi.nlm.nih.gov/19390191/)), working alongside milk's low lactose acidogenicity and calcium/phosphate remineralization ([Woodward & Rugg-Gunn, 2020, Monogr Oral Sci](https://pubmed.ncbi.nlm.nih.gov/31940625/)). Systemic endotoxemia indeed induces hepatic PTHrP and acute-phase responses in rats ([Funk et al., 1997, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/9202202/)), and isolated milk extracellular vesicles can reinforce murine tight junctions ([Tong et al., 2023, Sci Adv](https://pubmed.ncbi.nlm.nih.gov/37043568/)). However, Peat's core dietary premise that milk's 'efficient digestion' lowers human endotoxin absorption fails clinically: most adult humans genetically lack intestinal lactase ([Misselwitz et al., 2019, Gut](https://pubmed.ncbi.nlm.nih.gov/31427404/)), dietary milk fat co-transports LPS via chylomicrons postprandially ([Vors et al., 2017, Lipids Health Dis](https://pubmed.ncbi.nlm.nih.gov/28545546/)), and controlled MFGM-milk intake failed to lower fasting or postprandial endotoxemia or gut permeability in humans ([Pokala et al., 2023, Nutrients](https://pubmed.ncbi.nlm.nih.gov/37513677/)).",
+      "field_first_primary_year": 1997,
+      "field_consensus_year": 2020,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "While milk's low cariogenicity and anti-adhesive milk proteins ([Danielsson Niemi et al., 2009, Caries Res](https://pubmed.ncbi.nlm.nih.gov/19390191/); [Woodward & Rugg-Gunn, 2020, Monogr Oral Sci](https://pubmed.ncbi.nlm.nih.gov/31940625/)) and hepatic PTHrP induction by LPS ([Funk et al., 1997, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/9202202/)) were published before Peat's 2011 Wayback capture, Peat's central gut-liver thesis—that whole milk's efficient digestion lowers intestinal endotoxin absorption in adults—has never achieved clinical consensus and was not confirmed in human endotoxemia RCTs ([Vors et al., 2017, Lipids Health Dis](https://pubmed.ncbi.nlm.nih.gov/28545546/); [Pokala et al., 2023, Nutrients](https://pubmed.ncbi.nlm.nih.gov/37513677/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Funk et al., 1997, Endocrinology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9202202/",
+          "doi": "10.1210/endo.138.7.5228",
+          "pmid": "9202202",
+          "pub_year": 1997,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Peat's inferred background citation: near-lethal LPS induces hepatic PTHrP and acute-phase responses in rodents (does not test milk or gut bacteria).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Danielsson Niemi et al., 2009, Caries Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19390191/",
+          "doi": "10.1159/000213888",
+          "pmid": "19390191",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Peat's cited in vitro study showing human milk caseins, lactoferrin (homologous to bovine lactoferrin), IgA, and IgG inhibit S. mutans adhesion to hydroxyapatite.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Vors et al., 2017, Lipids Health Dis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28545546/",
+          "doi": "10.1186/s12944-017-0486-6",
+          "pmid": "28545546",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Human randomized crossover trial (n=16) showing 40 g milk fat breakfast triggers chylomicron-associated postprandial endotoxemia (kinetics modulated by emulsification).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Misselwitz et al., 2019, Gut",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31427404/",
+          "doi": "10.1136/gutjnl-2019-318404",
+          "pmid": "31427404",
+          "pub_year": 2019,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Clinical gastroenterology review detailing widespread primary adult lactase deficiency and lactose malabsorption rather than universal efficient digestion.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Woodward & Rugg-Gunn, 2020, Monogr Oral Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31940625/",
+          "doi": "10.1159/000455374",
+          "pmid": "31940625",
+          "pub_year": 2020,
+          "source_tier": "authoritative_monograph",
+          "stance": "supports_phenomenon",
+          "notes": "Comprehensive oral-health review confirming plain bovine milk has very low cariogenicity and protective epidemiological/enamel associations (WHO 2003 'possible' reduced risk).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Aslam et al., 2020, Gut Microbes",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32835617/",
+          "doi": "10.1080/19490976.2020.1799533",
+          "pmid": "32835617",
+          "pub_year": 2020,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Systematic review of 8 adult RCTs (n=468): dairy products increased Lactobacillus/Bifidobacterium in 3 trials, but whey/casein isolates had no effect and clinical benefits remain uncertain.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Tong et al., 2023, Sci Adv",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37043568/",
+          "doi": "10.1126/sciadv.ade5041",
+          "pmid": "37043568",
+          "pub_year": 2023,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Preclinical mouse study showing purified oral bovine/human milk extracellular vesicles restore gut tight junctions and reduce LPS translocation to liver in colitis and NASH.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Pokala et al., 2023, Nutrients",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37513677/",
+          "doi": "10.3390/nu15143259",
+          "pmid": "37513677",
+          "pub_year": 2023,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Human randomized crossover trial in metabolic syndrome: 2-week MFGM-enriched dairy milk did not reduce fasting endotoxin, postprandial endotoxin, or gut permeability.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(dairy[tiab] OR milk[tiab]) AND (endotoxemia[tiab] OR lipopolysaccharide[tiab]) AND (\"randomized\"[tiab] OR postprandial[tiab] OR \"intestinal permeability\"[tiab])",
+          "result_count": 5,
+          "summary": "Retrieved Pokala 2023 human MFGM-milk RCT, Vors 2017 milk-fat postprandial endotoxemia RCT, and Tong 2023 Sci Adv milk EV preclinical study."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"cow's milk\"[tiab] OR \"bovine milk\"[tiab] OR \"milk consumption\"[tiab]) AND \"dental caries\"[tiab] AND (review[pt] OR \"meta-analysis\"[tiab] OR cohort[tiab])",
+          "result_count": 5,
+          "summary": "Retrieved Woodward & Rugg-Gunn 2020 Monogr Oral Sci dental caries review."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Misselwitz[au] AND lactose[tiab] AND Gut[ta] AND 2019[dp]) OR (Aslam[au] AND dairy[tiab] AND \"gut microbiota\"[tiab] AND 2020[dp])",
+          "result_count": 2,
+          "summary": "Retrieved Misselwitz 2019 Gut lactose malabsorption review and Aslam 2020 Gut Microbes systematic review of 8 dairy RCTs."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0202",
+      "proposed_mechanism": "Impaired serotonin clearance/uptake prolongs extracellular serotonergic action, heightening stress-axis activation and vulnerability to depression.",
+      "phenomenon_status": "refuted",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat's thesis—that reduced cellular serotonin uptake via the 5-HTTLPR polymorphism or female physiology drives stress-induced depression and HPA activation—has been decisively refuted in large-scale human psychiatric genetics and rests on misread animal studies. While Peat accurately reports the small twin-study replication of [Kendler et al., 2005, Arch Gen Psychiatry](https://pubmed.ncbi.nlm.nih.gov/15867106/) (n=549), a landmark meta-analysis of 14 studies (n=14,250) published **before** Peat's essay found zero association between 5-HTTLPR genotype and depression (OR 1.05; 95% CI: 0.98–1.13) and zero genotype-by-stress interaction (OR 1.01; 95% CI: 0.94–1.10) in men, women, or combined ([Risch et al., 2009, JAMA](https://pubmed.ncbi.nlm.nih.gov/19531786/)). This null result was definitively confirmed by a pre-specified consortium meta-analysis of 31 datasets (n=38,802; [Culverhouse et al., 2018, Mol Psychiatry](https://pubmed.ncbi.nlm.nih.gov/28373689/)) and a preregistered mega-analysis of 18 depression candidate genes across n=62,138 to 443,264 participants ([Border et al., 2019, Am J Psychiatry](https://pubmed.ncbi.nlm.nih.gov/30845820/)), which concluded historical 5-HTTLPR × stress findings were false positives. While women do exhibit higher prevalence of anxiety and depression and estrogen enhances stress reactivity in rodent models ([Songtachalert et al., 2018, Curr Top Med Chem](https://pubmed.ncbi.nlm.nih.gov/30430940/); [Shansky et al., 2010, Cereb Cortex](https://pubmed.ncbi.nlm.nih.gov/20139149/)), neither [Shansky et al., 2010, Cereb Cortex](https://pubmed.ncbi.nlm.nih.gov/20139149/) nor [Figueiredo et al., 2007, Am J Physiol Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/17179393/) measured serotonin uptake, and human neuroimaging does not support global female SERT deficiency driving stress hypercortisolemia ([Moses-Kolko et al., 2011, Neuropsychopharmacology](https://pubmed.ncbi.nlm.nih.gov/21849982/); [Silberbauer et al., 2022, Mol Psychiatry](https://pubmed.ncbi.nlm.nih.gov/36071112/)).",
+      "mechanism_rationale": "Peat's proposed causal mechanism—that reduced serotonin reuptake prolongs extracellular serotonergic signaling to raise ACTH/glucocorticoids and trigger depression—is directly refuted on both genetic and neuroendocrine grounds. First, large-scale human genetic studies find no causal interaction between the lower-transcribing 5-HTTLPR S allele and stress-induced depression ([Risch et al., 2009, JAMA](https://pubmed.ncbi.nlm.nih.gov/19531786/); [Culverhouse et al., 2018, Mol Psychiatry](https://pubmed.ncbi.nlm.nih.gov/28373689/); [Border et al., 2019, Am J Psychiatry](https://pubmed.ncbi.nlm.nih.gov/30845820/)). Second, Peat's own cited endocrinology paper directly contradicts his ACTH/serotonin-uptake mechanism: [Figueiredo et al., 2007, Am J Physiol Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/17179393/) proved that while estradiol increased plasma corticosterone in stressed female rats, it markedly **attenuated** hypothalamic PVN activation and **inhibited** plasma ACTH responses (effects mimicked by progesterone), enhancing corticosterone instead through peripheral adrenal sensitivity to exogenous ACTH—with zero measurement of serotonin. Similarly, [Shansky et al., 2010, Cereb Cortex](https://pubmed.ncbi.nlm.nih.gov/20139149/) studied dendritic remodeling in mPFC-to-BLA neurons without measuring serotonin, SERT, ACTH, or glucocorticoids.",
+      "field_first_primary_year": 2005,
+      "field_consensus_year": 2018,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Although Peat relied on [Kendler et al., 2005, Arch Gen Psychiatry](https://pubmed.ncbi.nlm.nih.gov/15867106/), a major JAMA meta-analysis (n=14,250) had already failed to replicate the 5-HTTLPR × stress depression interaction ([Risch et al., 2009, JAMA](https://pubmed.ncbi.nlm.nih.gov/19531786/)) two to six years before Peat's 2011–2015 essay, and [Figueiredo et al., 2007, Am J Physiol Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/17179393/) had already disproved Peat's claim that estradiol elevates ACTH via central serotonergic activation. Later consortium analyses ([Culverhouse et al., 2018, Mol Psychiatry](https://pubmed.ncbi.nlm.nih.gov/28373689/); [Border et al., 2019, Am J Psychiatry](https://pubmed.ncbi.nlm.nih.gov/30845820/)) definitively closed the candidate-gene hypothesis.",
+      "own_source_contradiction_note": "[SRC-0047] Figueiredo et al. (2007) directly contradicts Peat's causal mechanism and ACTH claim: while E2 elevated corticosterone in stressed female rats, E2 markedly attenuated hypothalamic PVN activation and inhibited plasma ACTH (mimicked by progesterone), acting peripherally via adrenal sensitivity to ACTH rather than elevated ACTH or reduced serotonin uptake (serotonin was never measured).",
+      "evidence": [
+        {
+          "citation_label": "Kendler et al., 2005, Arch Gen Psychiatry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15867106/",
+          "doi": "10.1001/archpsyc.62.5.529",
+          "pmid": "15867106",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Peat's cited twin study (n=549) reporting 5-HTTLPR SS sensitivity to mild stressful life events in major depression while calling for replication.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Figueiredo et al., 2007, Am J Physiol Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17179393/",
+          "doi": "10.1152/ajpendo.00102.2006",
+          "pmid": "17179393",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's own cited source: E2 enhanced corticosterone in stressed OVX rats via peripheral adrenal sensitivity to ACTH while INHIBITING plasma ACTH and hypothalamic PVN c-fos (mimicked by progesterone); did not measure serotonin.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Risch et al., 2009, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19531786/",
+          "doi": "10.1001/jama.2009.878",
+          "pmid": "19531786",
+          "pub_year": 2009,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Landmark meta-analysis (14 studies, n=14,250): zero main effect of 5-HTTLPR (OR 1.05) and zero genotype-by-stress interaction (OR 1.01) on depression in men, women, or combined.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Shansky et al., 2010, Cereb Cortex",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20139149/",
+          "doi": "10.1093/cercor/bhq003",
+          "pmid": "20139149",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Peat's cited morphometric study: E2 promoted stress-induced dendritic growth in female rat mPFC-to-BLA neurons; never measured serotonin, SERT, ACTH, or glucocorticoids.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Moses-Kolko et al., 2011, Neuropsychopharmacology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21849982/",
+          "doi": "10.1038/npp.2011.163",
+          "pmid": "21849982",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Human PET study (n=71) characterizing nuanced age, sex, and estradiol interactions with 5-HT1A/2A receptors rather than female SERT loss driving hypercortisolemia.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Culverhouse et al., 2018, Mol Psychiatry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28373689/",
+          "doi": "10.1038/mp.2017.44",
+          "pmid": "28373689",
+          "pub_year": 2018,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Consortium meta-analysis of 31 datasets (n=38,802): no significant 5-HTTLPR × stress interaction in depression across any stressor or subgroup definition.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Songtachalert et al., 2018, Curr Top Med Chem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30430940/",
+          "doi": "10.2174/1568026618666181115093136",
+          "pmid": "30430940",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Reviews multifactorial sex differences in anxiety, HPA-serotonin crosstalk, and immune-activated IDO/kynurenine pathways.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Border et al., 2019, Am J Psychiatry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30845820/",
+          "doi": "10.1176/appi.ajp.2018.18070881",
+          "pmid": "30845820",
+          "pub_year": 2019,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Preregistered analysis across n=62,138 to 443,264 individuals finding zero support for 5-HTTLPR or 17 other depression candidate genes or gene-by-environment interactions.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Silberbauer et al., 2022, Mol Psychiatry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36071112/",
+          "doi": "10.1038/s41380-022-01733-1",
+          "pmid": "36071112",
+          "pub_year": 2022,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Human [11C]DASB PET/MRI trial (n=79) examining sex and ABCB1 effects on in vivo SERT drug occupancy.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Risch[au] AND \"5-HTTLPR\"[tiab] AND depression[tiab] AND 2009[dp]) OR (Culverhouse[au] AND \"5-HTTLPR\"[tiab] AND depression[tiab]) OR (Border[au] AND \"Am J Psychiatry\"[ta] AND depression[tiab] AND 2019[dp])",
+          "result_count": 4,
+          "summary": "Retrieved Risch 2009 JAMA, Culverhouse 2018 Mol Psychiatry, and Border 2019 Am J Psychiatry definitively refuting 5-HTTLPR × stress in depression."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(sex differences[tiab] OR female[tiab]) AND \"serotonin transporter\"[tiab] AND (human[tiab] OR PET[tiab] OR estrogen[tiab])",
+          "result_count": 5,
+          "summary": "Retrieved Songtachalert 2018 and Silberbauer 2022 human PET SERT studies."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0517",
+      "proposed_mechanism": "Tissue damage, crystalline precipitation, and foreign-body or solvent irritation stimulate local production of nitric oxide, prostanoids, and pro-inflammatory/tumor-promoting cytokines alongside systemic stress reactions affecting the immune system.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Several core toxicological observations in Peat's argument are genuinely established, while his generalizations regarding oily vehicles, human foreign-body cancer risk, and a universal oral-study requirement overreach modern regulatory toxicology. Confirmed facts include: (1) smooth chemically inert plastic films and disks reliably induce local subcutaneous sarcomas in rodents ('solid-state' or foreign-body carcinogenesis; [Oppenheimer et al., 1948, Proc Soc Exp Biol Med](https://pubmed.ncbi.nlm.nih.gov/18902284/); [Oppenheimer et al., 1958, Cancer](https://pubmed.ncbi.nlm.nih.gov/13500316/); [Brand et al., 1976, CRC Crit Rev Toxicol](https://pubmed.ncbi.nlm.nih.gov/791580/)); (2) repeated subcutaneous injections of physically irritating or hypo-osmotic liquids—including ice-cold distilled water—produced occasional local injection-site sarcomas in historical rat assays, prompting toxicologists to warn that rat subcutaneous sarcomas are an unreliable index of systemic chemical carcinogenicity ([Warabioka, 1956, Gan](https://pubmed.ncbi.nlm.nih.gov/13415151/); [Grasso & Golberg, 1966, Food Cosmet Toxicol](https://pubmed.ncbi.nlm.nih.gov/5336274/)); (3) talc is recognized as carcinogenic—classified as Group 2B (perineal use) by IARC in 2006 and upgraded to **Group 2A ('probably carcinogenic to humans')** in 2024 based on animal evidence, mechanistic inflammation, and limited human ovarian cancer evidence ([Stayner et al., 2024, Lancet Oncol](https://pubmed.ncbi.nlm.nih.gov/38976996/); [Mirabelli & Terracini, 2024, Epidemiol Prev](https://pubmed.ncbi.nlm.nih.gov/38995135/)); and (4) concurrent vehicle/sham controls are mandatory in valid carcinogenicity bioassays ([Takeda et al., 2023, Environ Toxicol](https://pubmed.ncbi.nlm.nih.gov/36478108/)). However, three major parts of Peat's thesis fail: (a) humans are highly resistant to solid-state foreign-body tumorigenesis compared to rodents, so standard biocompatible implants show negligible carcinogenic risk in humans ([Brand, 1988, Clin Plast Surg](https://pubmed.ncbi.nlm.nih.gov/3066560/); [Adel et al., 2017, Int Urogynecol J](https://pubmed.ncbi.nlm.nih.gov/27738738/)); (b) Peat's own cited source [Svendsen, 1983, Acta Pharmacol Toxicol](https://pubmed.ncbi.nlm.nih.gov/6135293/) directly contradicts his oily-vehicle toxicity claim by showing aqueous formulations caused large necrotic muscle lesions in rabbits whereas **sesame oil, methyl oleate, Viscoleo, and squalane neutralized local muscle damage**; and (c) regulatory guidelines (OECD TG 451, ICH S1B(R1)) require testing via the clinically/environmentally relevant exposure route with vehicle controls and mechanistic weight-of-evidence rather than universally mandating oral administration ([FDA ICH S1B(R1) Guidance, 2022](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/s1br1-addendum-s1b-testing-carcinogenicity-pharmaceuticals-guidance-industry); [Downes & Foster, 2015, Toxicol Pathol](https://pubmed.ncbi.nlm.nih.gov/26296629/)).",
+      "mechanism_rationale": "Peat's mechanistic account is partially right for local foreign-body and talc tumorigenesis, where chronic macrophage-implant interactions, fibrotic encapsulation, and inflammatory mediators contribute to neoplastic progression in susceptible rodents and to talc's mechanistic carcinogenic profile ([Moizhess, 2008, Biochemistry (Mosc)](https://pubmed.ncbi.nlm.nih.gov/18707584/); [Stayner et al., 2024, Lancet Oncol](https://pubmed.ncbi.nlm.nih.gov/38976996/)). However, the mechanism fails as a general explanation for parenteral hormone bioassays and oily vehicles: [Svendsen, 1983, Acta Pharmacol Toxicol](https://pubmed.ncbi.nlm.nih.gov/6135293/) showed sesame oil and oleate vehicles *reduced* rather than caused local necrotic injury relative to aqueous formulations; solid-state sarcomagenesis in rodents depends critically on smooth implant geometry and species-specific capsule biology that rarely translates to humans ([Brand, 1988, Clin Plast Surg](https://pubmed.ncbi.nlm.nih.gov/3066560/)); and in Peat's own adversarially cited neonatal progesterone study ([Jones & Bern, 1977, Cancer Res](https://pubmed.ncbi.nlm.nih.gov/830422/)), distant mammary tumors occurred above vehicle controls and were **completely abolished by day-40 ovariectomy**, proving ovary-dependent endocrine imprinting rather than non-specific local oil or crystal inflammation.",
+      "field_first_primary_year": 1948,
+      "field_consensus_year": 1988,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "All confirmed toxicological principles Peat invokes in 2006–2007—rodent plastic-film carcinogenesis ([Oppenheimer et al., 1948, Proc Soc Exp Biol Med](https://pubmed.ncbi.nlm.nih.gov/18902284/); [Brand et al., 1976, CRC Crit Rev Toxicol](https://pubmed.ncbi.nlm.nih.gov/791580/)), rat subcutaneous injection-site sarcoma artifacts ([Warabioka, 1956, Gan](https://pubmed.ncbi.nlm.nih.gov/13415151/); [Grasso & Golberg, 1966, Food Cosmet Toxicol](https://pubmed.ncbi.nlm.nih.gov/5336274/)), human resistance to implant sarcomas ([Brand, 1988, Clin Plast Surg](https://pubmed.ncbi.nlm.nih.gov/3066560/)), mandatory vehicle controls, and IARC's 2006 talc Group 2B evaluation—were already established decades earlier (as Peat himself notes by referencing the 1970s–1980s). His additional claim that oily vehicles drive injection necrosis had already been contradicted by his own cited source ([Svendsen, 1983, Acta Pharmacol Toxicol](https://pubmed.ncbi.nlm.nih.gov/6135293/)).",
+      "own_source_contradiction_note": "[SRC-0706] Svendsen (1983) directly contradicts Peat's oily-vehicle local-damage claim: in rabbit intramuscular tests, aqueous neuroleptic formulations caused large necrotic muscle areas whereas oily vehicles (Viscoleo, sesame oil, methyl oleate, and squalane) neutralized and reduced local muscle damage.",
+      "evidence": [
+        {
+          "citation_label": "Oppenheimer et al., 1948, Proc Soc Exp Biol Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18902284/",
+          "doi": "10.3181/00379727-67-16195p",
+          "pmid": "18902284",
+          "pub_year": 1948,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Original demonstration of sarcomas induced in rats by subcutaneous implantation of inert cellophane film.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Warabioka, 1956, Gan",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/13415151/",
+          "doi": null,
+          "pmid": "13415151",
+          "pub_year": 1956,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Historical rat study reporting subcutaneous sarcoma induction following repeated injections of ice-cold distilled water.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Oppenheimer et al., 1958, Cancer",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/13500316/",
+          "doi": "10.1002/1097-0142(195801/02)11:1<204::aid-cncr2820110132>3.0.co;2-8",
+          "pmid": "13500316",
+          "pub_year": 1958,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Characterizes fibrotic presarcomatous latency in plastic-implant carcinogenesis in rats.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Grasso & Golberg, 1966, Food Cosmet Toxicol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/5336274/",
+          "doi": "10.1016/s0015-6264(66)80539-4",
+          "pmid": "5336274",
+          "pub_year": 1966,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Classic toxicological review establishing that local rat subcutaneous sarcomas can arise from physical/osmotic irritation rather than true chemical carcinogenicity.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Brand et al., 1976, CRC Crit Rev Toxicol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/791580/",
+          "doi": "10.1080/10408447609164018",
+          "pmid": "791580",
+          "pub_year": 1976,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Comprehensive review of foreign-body tumorigenesis mechanisms and surface-geometry dependence.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Jones & Bern, 1977, Cancer Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/830422/",
+          "doi": null,
+          "pmid": "830422",
+          "pub_year": 1977,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's adversarially cited study: neonatal progesterone elevated mammary tumor incidence vs. controls, and day-40 ovariectomy completely abolished mammary tumors—proving endocrine rather than local crystal-irritation carcinogenesis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Svendsen, 1983, Acta Pharmacol Toxicol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6135293/",
+          "doi": "10.1111/j.1600-0773.1983.tb01104.x",
+          "pmid": "6135293",
+          "pub_year": 1983,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Peat's own cited source: aqueous IM neuroleptic formulations caused large necrotic muscle areas in rabbits, whereas sesame oil, methyl oleate, Viscoleo, and squalane neutralized local muscle damage.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Brand, 1988, Clin Plast Surg",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3066560/",
+          "doi": null,
+          "pmid": "3066560",
+          "pub_year": 1988,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Establishes that humans are highly resistant to foreign-body tumorigenesis compared with rodents, making biocompatible implants virtually noncarcinogenic in humans.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Moizhess, 2008, Biochemistry (Mosc)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18707584/",
+          "doi": "10.1134/s0006297908070043",
+          "pmid": "18707584",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Reviews macrophage-implant interactions and chronic inflammatory microenvironments in foreign-body carcinogenesis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Downes & Foster, 2015, Toxicol Pathol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26296629/",
+          "doi": "10.1177/0192623315598578",
+          "pmid": "26296629",
+          "pub_year": 2015,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Reviews regulatory evolution from 2-year rodent bioassays toward mode-of-action and human-relevance frameworks under OECD and ICH S1.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Adel et al., 2017, Int Urogynecol J",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27738738/",
+          "doi": "10.1007/s00192-016-3170-x",
+          "pmid": "27738738",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Review of implanted polypropylene meshes finding no increased malignancy incidence in humans.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "FDA ICH S1B(R1) Guidance, 2022",
+          "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/s1br1-addendum-s1b-testing-carcinogenicity-pharmaceuticals-guidance-industry",
+          "doi": null,
+          "pmid": null,
+          "pub_year": 2022,
+          "source_tier": "regulator_document",
+          "stance": "qualifies_phenomenon",
+          "notes": "FDA final guidance adopting ICH S1B(R1) integrative weight-of-evidence and clinically relevant route carcinogenicity assessment."
+        },
+        {
+          "citation_label": "Takeda et al., 2023, Environ Toxicol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36478108/",
+          "doi": "10.1002/tox.23722",
+          "pmid": "36478108",
+          "pub_year": 2023,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Illustrates standard OECD TG 451 GLP 2-year rodent carcinogenicity bioassay design with concurrent controls.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Stayner et al., 2024, Lancet Oncol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38976996/",
+          "doi": "10.1016/S1470-2045(24)00384-X",
+          "pmid": "38976996",
+          "pub_year": 2024,
+          "source_tier": "regulator_document",
+          "stance": "supports_phenomenon",
+          "notes": "IARC Monographs Vol. 136 Working Group evaluation upgrading talc to Group 2A ('probably carcinogenic to humans') based on limited human ovarian cancer evidence, sufficient animal evidence, and strong mechanistic inflammatory evidence.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Mirabelli & Terracini, 2024, Epidemiol Prev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38995135/",
+          "doi": "10.19191/EP24.3.A688.057",
+          "pmid": "38995135",
+          "pub_year": 2024,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Systematic review of post-2006 talc epidemiology: pooled cohort HR 1.13 (95% CI: 1.01–1.26) for ovarian cancer with perineal talcum powder use and dose-response trend (p=0.03).",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"foreign-body\"[tiab] OR \"solid-state\"[tiab]) AND (carcinogenesis[tiab] OR tumorigenesis[tiab]) AND (Oppenheimer[tiab] OR Brand[au] OR Moizhess[au] OR implant*[tiab])",
+          "result_count": 5,
+          "summary": "Retrieved Brand 1976, Brand 1988, Adel 2017, and Moizhess 2008 confirming rodent foreign-body sarcomas and human resistance."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Oppenheimer[au] AND sarcoma*[tiab] AND (1948[dp] OR 1953[dp] OR 1955[dp] OR 1958[dp])) OR (Grasso[au] AND Golberg[au] AND \"subcutaneous\"[tiab]) OR (\"subcutaneous\"[tiab] AND \"water\"[tiab] AND \"sarcoma\"[tiab] AND rat*[tiab])",
+          "result_count": 6,
+          "summary": "Retrieved Oppenheimer 1948 & 1958, Warabioka 1956 (cold distilled water rat sarcomas), and Grasso & Golberg 1966 subcutaneous sarcoma review."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(IARC[tiab] AND talc[tiab] AND \"2024\"[dp]) OR (talc[tiab] AND acrylonitrile[tiab] AND \"Lancet Oncol\"[ta] AND 2024[dp])",
+          "result_count": 2,
+          "summary": "Retrieved IARC Vol 136 Lancet Oncol 2024 evaluation (Group 2A) and Mirabelli & Terracini 2024 systematic review."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"S1B(R1)\" \"Testing for Carcinogenicity of Pharmaceuticals\" guidance fda.gov",
+          "result_count": 7,
+          "summary": "Verified canonical FDA ICH S1B(R1) regulatory guidance page and OECD TG 451 route/vehicle-control standards."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0983",
+      "proposed_mechanism": "Injury-induced clots and spasms trigger autonomic release of histamine and serotonin to drive cellular proliferation and neovascularization, whereas sympathetic/beta-adrenergic signaling elevates cAMP to inhibit pro-inflammatory TNF-alpha, nitric oxide/iNOS, and Th1 cytokines while arresting proliferation or inducing apoptosis in immature immune cells.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "animal_in_vivo",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat accurately captures specific cellular findings—that histamine and serotonin can promote cell proliferation and angiogenesis, and that beta2-adrenergic/cAMP signaling inhibits systemic Th1/TNF-alpha inflammation and triggers apoptosis in immature thymocytes—but his overarching autonomic dichotomy is refuted by modern neuroimmunology and cancer biology. Supporting the narrower pieces, mast-cell histamine and platelet/local serotonin do stimulate cell proliferation and angiogenesis in wound healing and tumors ([Elieh Ali Komi et al., 2020, Clin Rev Allergy Immunol](https://pubmed.ncbi.nlm.nih.gov/31828527/); [Liu et al., 2023, Front Immunol](https://pubmed.ncbi.nlm.nih.gov/37497234/); [Balakrishna et al., 2021, Int J Mol Sci](https://pubmed.ncbi.nlm.nih.gov/33525332/)), while sympathetic beta2-adrenoceptor/cAMP activation suppresses systemic TNF-alpha, IL-12, IFN-gamma, and LPS-induced iNOS/NO ([Elenkov et al., 2000, Pharmacol Rev](https://pubmed.ncbi.nlm.nih.gov/11121511/); [Wu et al., 2000, Shock](https://pubmed.ncbi.nlm.nih.gov/10909895/)) and triggers apoptosis in immature S49 T-lymphoma cells ([Yan et al., 2000, Am J Physiol Cell Physiol](https://pubmed.ncbi.nlm.nih.gov/11029315/)). However, Peat's broad autonomic framework fails on two decisive counts. First, histamine (mast cells/basophils) and serotonin (platelets/enterochromaffin cells) are **not** parasympathetic neurotransmitters, and true parasympathetic (vagal) cholinergic signaling is famously **anti-inflammatory** via the 'inflammatory reflex' suppressing macrophage TNF-alpha ([Tracey, 2002, Nature](https://pubmed.ncbi.nlm.nih.gov/12490958/); [Pavlov & Tracey, 2012, Nat Rev Endocrinol](https://pubmed.ncbi.nlm.nih.gov/23169440/))—inverting Peat's label of 'parasympathetic pro-inflammatory agents.' Second, far from universally 'restraining cell division,' sympathetic catecholamines acting through beta2-adrenergic receptors **stimulate solid-tumor proliferation, VEGF-mediated angiogenesis, inflammation, and metastasis** while suppressing antitumor cellular immunity ([Thaker et al., 2006, Nat Med](https://pubmed.ncbi.nlm.nih.gov/16862152/); [Cole et al., 2015, Nat Rev Cancer](https://pubmed.ncbi.nlm.nih.gov/26299593/))—a fact directly demonstrated by Peat's own embedded reference [Weddle et al., 2001, Carcinogenesis](https://pubmed.ncbi.nlm.nih.gov/11238189/), where beta2-adrenergic signaling promoted arachidonic acid release and DNA synthesis in human pancreatic ductal carcinoma cells.",
+      "mechanism_rationale": "Peat's mechanistic summary is partially right for the isolated signaling steps he cites, but wrong as a general autonomic principle. Beta2-adrenergic/cAMP/PKA signaling genuinely inhibits systemic Th1/TNF-alpha and LPS-induced iNOS/NO ([Elenkov et al., 2000, Pharmacol Rev](https://pubmed.ncbi.nlm.nih.gov/11121511/); [Wu et al., 2000, Shock](https://pubmed.ncbi.nlm.nih.gov/10909895/)) and induces apoptosis in immature S49 thymocytes ([Yan et al., 2000, Am J Physiol Cell Physiol](https://pubmed.ncbi.nlm.nih.gov/11029315/)), while mast-cell histamine and platelet serotonin promote neovascularization ([Elieh Ali Komi et al., 2020, Clin Rev Allergy Immunol](https://pubmed.ncbi.nlm.nih.gov/31828527/); [Balakrishna et al., 2021, Int J Mol Sci](https://pubmed.ncbi.nlm.nih.gov/33525332/)). Crucially, however, the *exact same* beta2-adrenergic–cAMP–PKA pathway drives VEGF-dependent tumor angiogenesis, MMP2/MMP9 invasion, and malignant growth in vivo ([Thaker et al., 2006, Nat Med](https://pubmed.ncbi.nlm.nih.gov/16862152/); [Cole et al., 2015, Nat Rev Cancer](https://pubmed.ncbi.nlm.nih.gov/26299593/)), beta2-AR signaling stimulates pro-inflammatory arachidonic acid release and DNA synthesis in pancreatic carcinoma ([Weddle et al., 2001, Carcinogenesis](https://pubmed.ncbi.nlm.nih.gov/11238189/)), local catecholamines can boost regional IL-1/TNF-alpha/IL-8 inflammation ([Elenkov et al., 2000, Pharmacol Rev](https://pubmed.ncbi.nlm.nih.gov/11121511/)), and vagal parasympathetic cholinergic nerves inhibit rather than promote inflammation ([Tracey, 2002, Nature](https://pubmed.ncbi.nlm.nih.gov/12490958/)).",
+      "field_first_primary_year": 2000,
+      "field_consensus_year": 2015,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Peat wrote this essay in 2006–2007—*after* the vagal cholinergic anti-inflammatory reflex was established ([Tracey, 2002, Nature](https://pubmed.ncbi.nlm.nih.gov/12490958/)), *after* his own reference showed beta2-adrenergic stimulation of pancreatic cancer proliferation ([Weddle et al., 2001, Carcinogenesis](https://pubmed.ncbi.nlm.nih.gov/11238189/)), and concurrently with the landmark demonstration that sympathetic beta2-AR/cAMP/PKA stress drives tumor angiogenesis and growth ([Thaker et al., 2006, Nat Med](https://pubmed.ncbi.nlm.nih.gov/16862152/)). Peat's idiosyncratic binary portraying parasympathetic nerves as proliferative/pro-inflammatory and sympathetic adrenaline as antiproliferative was never adopted by autonomic physiology or oncology ([Cole et al., 2015, Nat Rev Cancer](https://pubmed.ncbi.nlm.nih.gov/26299593/)).",
+      "own_source_contradiction_note": "[SRC-3686] Weddle et al. (2001), whose full abstract Peat embeds in his references without critique, directly contradicts both the phenomenon and mechanism of Peat's claim that adrenaline/sympathetic signaling restrains cell division and inflammation: in human pancreatic ductal carcinoma cells, beta2-adrenergic signaling drove pro-inflammatory arachidonic acid release and stimulated DNA synthesis, whereas the beta2-blocker ICI118,551 significantly reduced both.",
+      "evidence": [
+        {
+          "citation_label": "Elenkov et al., 2000, Pharmacol Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11121511/",
+          "doi": null,
+          "pmid": "11121511",
+          "pub_year": 2000,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Peat's cited review: beta2-AR/cAMP/PKA inhibits systemic Th1/TNF-alpha and raises IL-10, while qualifying that catecholamines can boost local IL-1/TNF-alpha/IL-8 inflammation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Wu et al., 2000, Shock",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10909895/",
+          "doi": "10.1097/00024382-200014010-00011",
+          "pmid": "10909895",
+          "pub_year": 2000,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Peat's cited study: beta2-agonist terbutaline suppresses LPS-induced TNF-alpha and iNOS/NO while raising IL-10 and survival in endotoxemic rodents.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Yan et al., 2000, Am J Physiol Cell Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11029315/",
+          "doi": "10.1152/ajpcell.2000.279.5.C1665",
+          "pmid": "11029315",
+          "pub_year": 2000,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Peat's cited study: beta-AR/Gs-alpha/cAMP/PKA induces growth arrest and apoptosis specifically in immature murine S49 T-lymphoma cells.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Weddle et al., 2001, Carcinogenesis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11238189/",
+          "doi": "10.1093/carcin/22.3.473",
+          "pmid": "11238189",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Peat's own embedded reference: beta2-adrenergic signaling promoted pro-inflammatory arachidonic acid release and stimulated DNA synthesis in human pancreatic ductal carcinoma cells, reduced by beta2-blockade.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Tracey, 2002, Nature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12490958/",
+          "doi": "10.1038/nature01321",
+          "pmid": "12490958",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Landmark Nature review establishing the parasympathetic vagal cholinergic anti-inflammatory reflex suppressing acute inflammation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Thaker et al., 2006, Nat Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16862152/",
+          "doi": "10.1038/nm1447",
+          "pmid": "16862152",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Landmark Nature Medicine paper showing chronic stress catecholamines act via tumor beta2-AR/cAMP/PKA signaling to drive VEGF angiogenesis and accelerate carcinoma growth.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Pavlov & Tracey, 2012, Nat Rev Endocrinol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23169440/",
+          "doi": "10.1038/nrendo.2012.189",
+          "pmid": "23169440",
+          "pub_year": 2012,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Reviews efferent vagal parasympathetic cholinergic signaling attenuating systemic and metabolic inflammation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Cole et al., 2015, Nat Rev Cancer",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26299593/",
+          "doi": "10.1038/nrc3978",
+          "pmid": "26299593",
+          "pub_year": 2015,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Authoritative cancer biology consensus showing sympathetic nervous system activation promotes solid-tumor macrophage infiltration, inflammation, angiogenesis, invasion, and metastasis while inhibiting apoptosis and cellular immunity.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Elieh Ali Komi et al., 2020, Clin Rev Allergy Immunol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31828527/",
+          "doi": "10.1007/s12016-019-08769-2",
+          "pmid": "31828527",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Reviews mast-cell histamine, tryptase, and VEGF roles in vascular permeability, wound healing, and angiogenesis (non-parasympathetic immune cells).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Balakrishna et al., 2021, Int J Mol Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33525332/",
+          "doi": "10.3390/ijms22031268",
+          "pmid": "33525332",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Reviews stimulatory effects of serotonin on cancer cell proliferation, invasion, and tumor angiogenesis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Liu et al., 2023, Front Immunol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37497234/",
+          "doi": "10.3389/fimmu.2023.1209056",
+          "pmid": "37497234",
+          "pub_year": 2023,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Reviews mast-cell histamine and angiogenic factors (VEGF-A, MMP-9) promoting colorectal tumor angiogenesis and growth.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Thaker[au] AND \"Nat Med\"[ta] AND 2006[dp]) OR (Cole[au] AND sympathetic[tiab] AND cancer[tiab] AND \"Nat Rev Cancer\"[ta]) OR ((histamine[tiab] OR serotonin[tiab]) AND angiogenesis[tiab] AND proliferation[tiab] AND review[pt])",
+          "result_count": 7,
+          "summary": "Retrieved Thaker 2006 Nat Med, Cole 2015 Nat Rev Cancer, Balakrishna 2021, and Liu 2023."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Tracey[au] AND \"inflammatory reflex\"[tiab] AND Nature[ta] AND 2002[dp]) OR ((\"cholinergic anti-inflammatory\"[tiab]) AND vagus[tiab] AND review[pt]) OR (histamine[tiab] AND angiogenesis[tiab] AND \"mast cell\"[tiab] AND review[pt])",
+          "result_count": 6,
+          "summary": "Retrieved Tracey 2002 Nature, Pavlov & Tracey 2012 Nat Rev Endocrinol, and Elieh Ali Komi 2020 mast-cell biology review."
+        }
+      ]
+    }
+  ]
+}

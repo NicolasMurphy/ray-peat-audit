@@ -1,0 +1,1723 @@
+{
+  "verdicts": [
+    {
+      "claim_id": "CLM-0335",
+      "proposed_mechanism": null,
+      "phenomenon_status": "refuted",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "animal_in_vivo",
+      "confidence": "high",
+      "phenomenon_rationale": "Neurophysiological and genetic evidence refutes Peat's characterization of L-proline as physiologically anti-excitatory like glycine. While voltage-clamp recordings in rat dorsal horn neurons show that very high millimolar L-proline (10 mM) weakly activates strychnine-sensitive glycine receptors—roughly 330-fold weaker than 30 μM glycine—the same concentrations simultaneously activate excitatory NMDA and non-NMDA (kainate/AMPA) glutamate receptors, driving intracellular Ca²⁺ influx and identifying L-proline as a potential endogenous excitotoxin ([Henzi et al., 1992, Mol Pharmacol](https://pubmed.ncbi.nlm.nih.gov/1349155/)). Anatomically, the mammalian brain-specific high-affinity L-proline transporter (PROT) is selectively localized to excitatory glutamatergic synaptic pathways in the hippocampus and striatum rather than inhibitory glycinergic circuits ([Nadler et al., 1992, Hippocampus](https://pubmed.ncbi.nlm.nih.gov/1308188/); [Velaz-Faircloth et al., 1995, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/7797577/)). Furthermore, in vivo accumulation of CNS L-proline in *Prodh*-deficient mice impairs inhibitory GABAergic transmission and gamma oscillations rather than enhancing neural inhibition ([Crabtree et al., 2016, Cell Rep](https://pubmed.ncbi.nlm.nih.gov/27705802/)). Clinically, inherited hyperprolinemia types I and II—marked by markedly elevated systemic and CNS proline—present with recurrent or drug-refractory seizures rather than anticonvulsant protection ([Shivananda et al., 2000, Indian J Pediatr](https://pubmed.ncbi.nlm.nih.gov/10957843/); [Kaur et al., 2021, Metab Brain Dis](https://pubmed.ncbi.nlm.nih.gov/34037900/)), and multi-omics human and murine studies link high dietary proline intake to disrupted prefrontal glutamate/GABA networks and exacerbated depression-like phenotypes ([Mayneris-Perxachs et al., 2022, Cell Metab](https://pubmed.ncbi.nlm.nih.gov/35508109/)).",
+      "mechanism_rationale": "Peat asserted proline's glycine-like anti-excitatory action bare without proposing a specific receptor or biochemical mechanism (`proposed_mechanism: null`). Modern neuropharmacology clarifies why proline's net CNS profile diverges from glycine: although L-proline exhibits very low-potency partial agonism at strychnine-sensitive glycine receptors in vitro, it concurrently activates excitatory NMDA and non-NMDA glutamate receptors to promote Ca²⁺ entry ([Henzi et al., 1992, Mol Pharmacol](https://pubmed.ncbi.nlm.nih.gov/1349155/)), undergoes presynaptic uptake via PROT specifically at excitatory glutamatergic terminals ([Velaz-Faircloth et al., 1995, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/7797577/)), and at elevated cytosolic concentrations competitively inhibits glutamate decarboxylase (GAD), depleting GABA synthesis and disrupting inhibitory synaptic transmission ([Crabtree et al., 2016, Cell Rep](https://pubmed.ncbi.nlm.nih.gov/27705802/)).",
+      "field_first_primary_year": 1992,
+      "field_consensus_year": 1995,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Nearly a decade before Peat's 2001–2006 essay, primary electrophysiological and neuroanatomical studies had already established that L-proline activates excitatory glutamate receptors as a putative excitotoxin ([Henzi et al., 1992, Mol Pharmacol](https://pubmed.ncbi.nlm.nih.gov/1349155/)) and is selectively handled by glutamatergic excitatory synapses via PROT ([Nadler et al., 1992, Hippocampus](https://pubmed.ncbi.nlm.nih.gov/1308188/); [Velaz-Faircloth et al., 1995, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/7797577/)), while clinical hyperprolinemia was already associated with seizures ([Shivananda et al., 2000, Indian J Pediatr](https://pubmed.ncbi.nlm.nih.gov/10957843/)). Later work demonstrating GAD blockade ([Crabtree et al., 2016, Cell Rep](https://pubmed.ncbi.nlm.nih.gov/27705802/)) further cemented the opposite of Peat's claim.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Henzi et al., 1992, Mol Pharmacol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1349155/",
+          "doi": null,
+          "pmid": "1349155",
+          "pub_year": 1992,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Voltage-clamp study in rat dorsal horn neurons showing 10 mM L-proline weakly activates glycine receptors (~330x weaker than glycine) while simultaneously activating excitatory NMDA and non-NMDA glutamate receptors, increasing intracellular Ca2+ as a potential endogenous excitotoxin.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Nadler et al., 1992, Hippocampus",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1308188/",
+          "doi": "10.1002/hipo.450020306",
+          "pmid": "1308188",
+          "pub_year": 1992,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Autoradiographic localization showing high-affinity Na+-dependent L-proline uptake resides in excitatory hippocampal glutamate pathways, reinforcing proline's neuroexcitatory and excitotoxic role.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Velaz-Faircloth et al., 1995, J Biol Chem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7797577/",
+          "doi": "10.1074/jbc.270.26.15755",
+          "pmid": "7797577",
+          "pub_year": 1995,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Characterized mammalian brain-specific high-affinity L-proline transporter (PROT) protein enriched in presynaptic membranes of glutamatergic pathways, supporting a regulatory role in excitatory transmission.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Shivananda et al., 2000, Indian J Pediatr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10957843/",
+          "doi": "10.1007/BF02760491",
+          "pmid": "10957843",
+          "pub_year": 2000,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Clinical report of siblings with Type I hyperprolinemia presenting with recurrent seizures.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Crabtree et al., 2016, Cell Rep",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27705802/",
+          "doi": "10.1016/j.celrep.2016.09.029",
+          "pmid": "27705802",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Demonstrated that elevated CNS L-proline in Prodh-deficient mice disrupts GABAergic inhibitory transmission and gamma oscillations via competitive blockade of glutamate decarboxylase (GAD).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kaur et al., 2021, Metab Brain Dis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34037900/",
+          "doi": "10.1007/s11011-021-00757-w",
+          "pmid": "34037900",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Case of hyperprolinemia type II (ALDH4A1 deficiency) presenting with severe refractory metabolic epilepsy.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Mayneris-Perxachs et al., 2022, Cell Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35508109/",
+          "doi": "10.1016/j.cmet.2022.04.001",
+          "pmid": "35508109",
+          "pub_year": 2022,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Human multi-omics cohorts and mouse feeding trials linking high dietary proline consumption to disrupted prefrontal glutamate/GABA gene networks and exacerbated depression.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "proline[ti] AND (glycine receptor OR NMDA OR glutamate OR excitotox* OR inhibitory OR seizure)",
+          "result_count": 8,
+          "summary": "Retrieved Mayneris-Perxachs et al. 2022 (Cell Metab, PMID 35508109) linking high proline intake to depression/GABA-glutamate disruption and metabolic reviews."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(proline[ti] AND (NMDA OR \"glycine receptor\" OR excitotox* OR glutamate OR synaptic OR inhibitory) AND (Nadler[au] OR Henzi[au] OR Crabtree[au] OR Takemoto[au] OR Wyse[au] OR Fremeau[au] OR Schmieden[au] OR Shigeri[au] OR Curtis[au])) OR (hyperprolinemia[ti] AND (seizure OR excitotox* OR glutamate))",
+          "result_count": 10,
+          "summary": "Retrieved Crabtree et al. 2016 (PMID 27705802), Velaz-Faircloth et al. 1995 (PMID 7797577), Shivananda et al. 2000 (PMID 10957843), and Kaur et al. 2021 (PMID 34037900)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Henzi[au] AND proline) OR (Nadler[au] AND proline AND (NMDA OR glutamate OR excit*))",
+          "result_count": 6,
+          "summary": "Retrieved landmark voltage-clamp study Henzi et al. 1992 (Mol Pharmacol, PMID 1349155) and autoradiography study Nadler et al. 1992 (Hippocampus, PMID 1308188)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0601",
+      "proposed_mechanism": "Acidity (e.g., in coffee) dissolves aluminum from aluminum pots, and nonmagnetic stainless steel leaches highly allergenic and carcinogenic nickel, whereas iron in magnetic stainless steel is relatively insoluble.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Analytical food-migration studies and regulatory toxicology partially confirm Peat's cookware concerns while refuting several major overstatements. First, acidic foods and beverages genuinely dissolve substantial aluminum from uncoated aluminum vessels: systematic testing against the EFSA tolerable weekly intake (TWI = 1 mg/kg body weight/week) demonstrated that acidic lemon-juice marinades (0.5% citric acid) in aluminum camping dishes migrated up to 638 mg/L (exceeding the TWI by 187% in adults and 871% in 15 kg children) and acidic apple juice or tea in aluminum bottles reached 86.6–145% of the TWI ([Stahl et al., 2017a, Environ Sci Eur](https://pubmed.ncbi.nlm.nih.gov/28458989/); [Stahl et al., 2017b, Environ Sci Eur](https://pubmed.ncbi.nlm.nih.gov/28458988/); [Stahl et al., 2017c, Environ Sci Eur](https://pubmed.ncbi.nlm.nih.gov/28458987/)). However, Peat's specific coffee alarm is largely contradicted: brewing coffee in aluminum moka pots contributed **at most 4% of the EFSA TWI** even when pots were improperly dishwasher-washed ([Stahl et al., 2017b, Environ Sci Eur](https://pubmed.ncbi.nlm.nih.gov/28458988/)). Second, nonmagnetic (austenitic, e.g., 304/316) stainless steel does contain ~8–10% nickel (unlike low-nickel ferritic magnetic grades) and leaches measurable nickel and chromium into acidic tomato sauce—up to 26–34-fold increases from new pans, stabilizing after ~6 cooking cycles at ~88 μg Ni per 126 g serving ([Kamerud et al., 2013, J Agric Food Chem](https://pubmed.ncbi.nlm.nih.gov/23984718/)). EFSA's 2020 risk assessment confirms that oral nickel can trigger acute eczematous flare-ups (systemic contact dermatitis) in nickel-sensitized humans (LOAEL 4.3 μg/kg bw; chronic TDI 13 μg/kg bw/day based on reproductive toxicity) ([EFSA CONTAM Panel, 2020, EFSA J](https://pubmed.ncbi.nlm.nih.gov/33193868/)). Crucially, however, IARC's Group 1 carcinogenicity classification for nickel compounds applies to **occupational inhalation** (lung and nasal cancers), whereas oral dietary nickel is not established as a human carcinogen ([IARC Monographs Vol. 100C, 2012](https://www.ncbi.nlm.nih.gov/books/NBK304378/); [Thiel et al., 2025, Chem Res Toxicol](https://pubmed.ncbi.nlm.nih.gov/40197021/)). Third, while glass and low-nickel ferritic stainless steel are safe, Peat's claim that unchipped Teflon (PTFE) pans are categorically safe overlooks that **overheating** even intact PTFE-coated cookware releases pyrolysis fumes causing acute polymer fume fever ([Greenberg & Vearrier, 2015, Clin Toxicol](https://pubmed.ncbi.nlm.nih.gov/25706449/)).",
+      "mechanism_rationale": "Peat's chemical dissolution mechanisms are partially accurate: low pH does accelerate aluminum release from uncoated aluminum surfaces ([Stahl et al., 2017c, Environ Sci Eur](https://pubmed.ncbi.nlm.nih.gov/28458987/)) and nickel-bearing austenitic (nonmagnetic) stainless steel leaches substantially more nickel into acidic sauces than low-nickel ferritic steel, especially during initial uses before surface passivation stabilizes ([Kamerud et al., 2013, J Agric Food Chem](https://pubmed.ncbi.nlm.nih.gov/23984718/)). However, three mechanistic claims misfire: (1) coffee brewing in aluminum pots produces minimal TWI exposure (≤4%) rather than a toxic aluminum load ([Stahl et al., 2017b, Environ Sci Eur](https://pubmed.ncbi.nlm.nih.gov/28458988/)); (2) nickel's proven human carcinogenicity operates via respiratory inhalation rather than cookware ingestion, whereas oral nickel's critical clinical risks are allergic systemic dermatitis in sensitized individuals and developmental toxicity at high exposures ([EFSA CONTAM Panel, 2020, EFSA J](https://pubmed.ncbi.nlm.nih.gov/33193868/); [IARC Monographs Vol. 100C, 2012](https://www.ncbi.nlm.nih.gov/books/NBK304378/)); and (3) PTFE cookware's primary acute hazard is thermal decomposition above normal cooking temperatures rather than mechanical chipping ([Greenberg & Vearrier, 2015, Clin Toxicol](https://pubmed.ncbi.nlm.nih.gov/25706449/)).",
+      "field_first_primary_year": 1985,
+      "field_consensus_year": 2012,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Acid-enhanced metal migration from uncoated aluminum and nickel-alloy stainless steel cookware, as well as nickel's allergenicity and occupational inhalation carcinogenicity, were already established food-contact toxicology before Peat's 1994–2007 essay, later quantified rigorously by [Kamerud et al., 2013, J Agric Food Chem](https://pubmed.ncbi.nlm.nih.gov/23984718/), [Stahl et al., 2017b, Environ Sci Eur](https://pubmed.ncbi.nlm.nih.gov/28458988/), [IARC Monographs Vol. 100C, 2012](https://www.ncbi.nlm.nih.gov/books/NBK304378/), and [EFSA CONTAM Panel, 2020, EFSA J](https://pubmed.ncbi.nlm.nih.gov/33193868/). His overstatements regarding coffee-pot aluminum toxicity and oral nickel carcinogenicity never became regulatory consensus.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "IARC Monographs Vol. 100C, 2012",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK304378/",
+          "doi": null,
+          "pmid": null,
+          "pub_year": 2012,
+          "source_tier": "regulator_document",
+          "stance": "qualifies_phenomenon",
+          "notes": "IARC evaluation classifying nickel compounds as Group 1 human carcinogens for lung and nasal cancers via occupational inhalation, rather than dietary oral exposure from cookware."
+        },
+        {
+          "citation_label": "Kamerud et al., 2013, J Agric Food Chem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23984718/",
+          "doi": "10.1021/jf402400v",
+          "pmid": "23984718",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "ICP-MS study demonstrating stainless steel leaches nickel and chromium into acidic tomato sauce (up to 26-34x increase in new pans, stabilizing after cycle 6 at ~88 ug Ni per 126 g serving).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Greenberg & Vearrier, 2015, Clin Toxicol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25706449/",
+          "doi": "10.3109/15563650.2015.1013548",
+          "pmid": "25706449",
+          "pub_year": 2015,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Clinical toxicology review establishing that overheating Teflon (PTFE) cookware—even when unchipped—is a common cause of acute polymer fume fever.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Stahl et al., 2017a, Environ Sci Eur",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28458989/",
+          "doi": "10.1186/s12302-017-0116-y",
+          "pmid": "28458989",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Part I of systematic German aluminum-migration study establishing neuro/hematopoietic/bone toxicity basis and EFSA 1 mg/kg bw/week TWI benchmark.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Stahl et al., 2017b, Environ Sci Eur",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28458988/",
+          "doi": "10.1186/s12302-017-0118-9",
+          "pmid": "28458988",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Part II showing acidic apple juice/tea in aluminum bottles can reach 86.6-145% of EFSA TWI, whereas coffee prepared in aluminum moka pots contributes at most 4% of TWI even after dishwashing.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Stahl et al., 2017c, Environ Sci Eur",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28458987/",
+          "doi": "10.1186/s12302-017-0117-x",
+          "pmid": "28458987",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Part III proving acidic 0.5% citric acid/lemon-juice marinades in uncoated aluminum camping cookware leach up to 638 mg/L Al, exceeding EFSA TWI by 187% in adults and 871% in children.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "EFSA CONTAM Panel, 2020, EFSA J",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33193868/",
+          "doi": "10.2903/j.efsa.2020.6268",
+          "pmid": "33193868",
+          "pub_year": 2020,
+          "source_tier": "regulator_document",
+          "stance": "qualifies_phenomenon",
+          "notes": "Updated EFSA food/water nickel risk assessment establishing chronic TDI of 13 ug/kg bw/day (reproductive endpoint) and acute systemic contact dermatitis LOAEL of 4.3 ug/kg bw in nickel-sensitized humans.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Thiel et al., 2025, Chem Res Toxicol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40197021/",
+          "doi": "10.1021/acs.chemrestox.4c00518",
+          "pmid": "40197021",
+          "pub_year": 2025,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Confirms IARC carcinogenicity classification of nickel focuses on inhalation exposure, with limited human evidence for oral carcinogenicity.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Stahl[au] AND aluminum AND cookware) OR (Kamerud[au] AND \"stainless steel\" AND nickel) OR (EFSA AND nickel AND food AND 2020[dp]) OR (aluminum[ti] AND coffee[ti] AND percolat*) OR (polytetrafluoroethylene[ti] AND cookware AND safety)",
+          "result_count": 5,
+          "summary": "Retrieved Kamerud et al. 2013 (PMID 23984718), EFSA CONTAM Panel 2020 (PMID 33193868), and Stahl et al. 2017 Part I (PMID 28458989)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Stahl[au] AND 2017[dp] AND \"Part II\" AND aluminum) OR (Stahl[au] AND 2017[dp] AND \"Part III\" AND aluminum) OR (\"polymer fume fever\" AND polytetrafluoroethylene AND review[pt])",
+          "result_count": 4,
+          "summary": "Retrieved Stahl et al. 2017 Part II (moka coffee pots <=4% TWI, PMID 28458988), Part III (acidic marinades 638 mg/L, PMID 28458987), and Greenberg & Vearrier 2015 (polymer fume fever, PMID 25706449)."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Nickel and Nickel Compounds\" \"100C\" \"oral\" OR \"inhalation\" site:ncbi.nlm.nih.gov/books OR site:iarc.who.int",
+          "result_count": 11,
+          "summary": "Verified IARC Monographs Volume 100C (NCBI Bookshelf NBK304378) establishing Group 1 carcinogenicity for occupational nickel inhalation (lung/nasal cancers)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0889",
+      "proposed_mechanism": null,
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "The two narrow descriptive facts in Peat's statement are confirmed, but the skeptical implication against the 1980s pediatric aspirin–Reye syndrome warning is decisively refuted by epidemiology and even by Orlowski's own subsequent re-audit. Confirmed: following 1980s public health warnings and the FDA's 1986 mandatory warning rule ([U.S. FDA, 21 CFR § 201.314](https://www.ecfr.gov/current/title-21/chapter-I/subchapter-C/part-201/subpart-G/section-201.314)), U.S. wholesale purchases and physician recommendations of pediatric 81-mg aspirin plunged sharply from 1980 to 1985 while pediatric acetaminophen use surged ([Arrowsmith et al., 1987, Pediatrics](https://pubmed.ncbi.nlm.nih.gov/3588140/)), and Orlowski et al. (1987) indeed reported 6/20 (30%) acetaminophen exposures versus 1/20 (5%) aspirin exposures among 1973–1982 Australian Reye syndrome cases ([Orlowski et al., 1987, Pediatrics](https://pubmed.ncbi.nlm.nih.gov/3670965/)). Refuted: presenting that raw 6:1 ratio as evidence undermining the aspirin–Reye link commits a classic base-rate fallacy and ignores subsequent diagnostic findings. Orlowski et al.'s own 1987 abstract explicitly documented that pediatric aspirin accounted for **<1%** of Australian analgesic dosage units sold while paracetamol dominated (>99%), meaning 5% aspirin exposure among cases was actually >5-fold above market share whereas 30% paracetamol exposure was far below market share ([Orlowski et al., 1987, Pediatrics](https://pubmed.ncbi.nlm.nih.gov/3670965/)). Crucially, a decade later **Orlowski himself re-audited the Australian cohort** and discovered that 18 of 26 survivors (69%) actually had inborn errors of metabolism (most commonly MCAD deficiency) mimicking Reye syndrome, and **zero of the original 49 Australian patients met strict diagnostic criteria for definite Reye syndrome** ([Orlowski, 1999, Crit Care Med](https://pubmed.ncbi.nlm.nih.gov/10470768/)). Meanwhile, the U.S. Public Health Service case-control main study confirmed an overwhelming salicylate association (OR = 40; aspirin OR = 26; ≥90% of confirmed cases exposed) ([Hurwitz et al., 1987, JAMA](https://pubmed.ncbi.nlm.nih.gov/3820509/)), and CDC national surveillance documented that U.S. Reye syndrome collapsed from 555 cases in 1980 to ≤36 cases/year after 1987 (with 82% of reported cases having detectable blood salicylates) ([Belay et al., 1999, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/10228187/)).",
+      "mechanism_rationale": "Peat did not propose a pathophysiological mechanism in this claim (`proposed_mechanism: null`). Modern pediatrics and toxicology attribute classic Reye syndrome to synergistic hepatic mitochondrial injury (impairment of fatty-acid β-oxidation and urea-cycle oxidative phosphorylation leading to hyperammonemia, microvesicular steatosis, and cerebral edema) triggered by salicylate exposure during antecedent influenza or varicella infection ([Belay et al., 1999, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/10228187/)), while noting that inherited mitochondrial β-oxidation disorders such as medium-chain acyl-CoA dehydrogenase (MCAD) deficiency closely mimic Reye syndrome and accounted for most cases in Orlowski's Australian series ([Orlowski, 1999, Crit Care Med](https://pubmed.ncbi.nlm.nih.gov/10470768/)).",
+      "field_first_primary_year": 1986,
+      "field_consensus_year": 1987,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Years before Peat's 2002–2007 essay, the pediatric aspirin–Reye syndrome consensus had already been cemented by the FDA's 1986 labeling mandate ([U.S. FDA, 21 CFR § 201.314](https://www.ecfr.gov/current/title-21/chapter-I/subchapter-C/part-201/subpart-G/section-201.314)), the PHS main case-control study ([Hurwitz et al., 1987, JAMA](https://pubmed.ncbi.nlm.nih.gov/3820509/)), CDC surveillance documenting the >93% collapse of U.S. cases ([Belay et al., 1999, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/10228187/)), and Orlowski's own 1999 re-evaluation showing that his 1987 Australian series consisted primarily of undiagnosed inborn metabolic disorders ([Orlowski, 1999, Crit Care Med](https://pubmed.ncbi.nlm.nih.gov/10470768/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "U.S. FDA, 21 CFR § 201.314 (1986)",
+          "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-C/part-201/subpart-G/section-201.314",
+          "doi": null,
+          "pmid": null,
+          "pub_year": 1986,
+          "source_tier": "regulator_document",
+          "stance": "establishes_timeline",
+          "notes": "Federal regulation finalized March 7, 1986 (51 FR 8180) mandating Reye syndrome warnings on OTC aspirin products for children and teenagers with chickenpox or flu-like symptoms."
+        },
+        {
+          "citation_label": "Arrowsmith et al., 1987, Pediatrics",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3588140/",
+          "doi": null,
+          "pmid": "3588140",
+          "pub_year": 1987,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Confirms sharp 1980-1985 decline in U.S. pediatric 81-mg aspirin purchases/recommendations and parallel rise in pediatric acetaminophen use, tracking the steep fall in Reye syndrome cases.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hurwitz et al., 1987, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3820509/",
+          "doi": null,
+          "pmid": "3820509",
+          "pub_year": 1987,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "U.S. PHS main case-control study showing strong association between antecedent salicylate/aspirin ingestion and confirmed Reye syndrome (salicylate OR = 40; aspirin OR = 26; >=90% cases exposed).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Orlowski et al., 1987, Pediatrics",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3670965/",
+          "doi": null,
+          "pmid": "3670965",
+          "pub_year": 1987,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's own cited Australian series (6/20 paracetamol vs. 1/20 aspirin), which explicitly disclosed pediatric aspirin was <1% of Australian analgesic sales over 25 years.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Belay et al., 1999, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10228187/",
+          "doi": "10.1056/NEJM199905063401801",
+          "pmid": "10228187",
+          "pub_year": 1999,
+          "source_tier": "regulator_document",
+          "stance": "refutes_phenomenon",
+          "notes": "CDC 1981-1997 national surveillance showing U.S. Reye syndrome dropped from 555 cases in 1980 to <=36/year after 1987, with 82% of cases having detectable blood salicylates.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Orlowski, 1999, Crit Care Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10470768/",
+          "doi": "10.1097/00003246-199908000-00032",
+          "pmid": "10470768",
+          "pub_year": 1999,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Orlowski's own 10-year re-audit of his Australian cohort showing 69% of survivors actually had inborn errors of metabolism (e.g., MCAD deficiency) and 0 of 49 original patients met definite Reye syndrome criteria.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Belay[au] AND \"Reye\" AND 1999[dp]) OR (Hurwitz[au] AND \"Reye\" AND 1987[dp]) OR (Arrowsmith[au] AND \"Reye\" AND 1987[dp]) OR (Orlowski[au] AND \"Reye\" AND 1999[dp])",
+          "result_count": 4,
+          "summary": "Retrieved Belay et al. 1999 (NEJM, PMID 10228187), Hurwitz et al. 1987 (JAMA, PMID 3820509), Arrowsmith et al. 1987 (Pediatrics, PMID 3588140), and Orlowski 1999 (Crit Care Med, PMID 10470768)."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"21 CFR 201.314\" Reye syndrome aspirin FDA 1986 site:ecfr.gov OR site:fda.gov",
+          "result_count": 10,
+          "summary": "Verified 21 CFR 201.314(h) final rule published March 7, 1986 (51 FR 8180) requiring OTC aspirin Reye syndrome warnings."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0996",
+      "proposed_mechanism": "Dry weight concentrates nitrogen in seeds compared with water-rich fruits, potatoes, and milk, while seed storage proteins pack nitrogen in forms deficient in essential amino acids alongside resistant antinutritive factors that processing cannot fully neutralize in beans.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat's thesis combines two sound nutritional observations with two refuted exaggerations. First, he correctly notes that raw wet-weight composition tables exaggerate dry-seed protein percentages relative to high-water foods (such as milk at ~87% water or potatoes at ~79% water), and modern FAO protein-quality metrics confirm that milk protein (DIAAS = 1.18) and potato protein (favorable essential amino acid balance, AAS ~65%+) outperform lysine-limited cereal grains on a per-gram-protein digestibility and indispensable-amino-acid basis ([Rutherfurd et al., 2015, J Nutr](https://pubmed.ncbi.nlm.nih.gov/25644361/); [Hussain et al., 2021, Food Res Int](https://pubmed.ncbi.nlm.nih.gov/34507729/)). Second, however, Peat's assertion that the protein value of grain is 'negligible' is refuted: while refined/extruded corn cereals can score very low (DIAAS 0.01), staple cooked grains (rice, rolled oats, wheat) and cooked pulses (kidney beans, peas) provide substantial bioavailable indispensable amino acids (DIAAS ~0.40–0.65), and comprehensive human dietary evaluations demonstrate that whole-food diets built on grains, legumes, nuts, and seeds readily achieve full adult protein and amino acid adequacy without deficiency ([Rutherfurd et al., 2015, J Nutr](https://pubmed.ncbi.nlm.nih.gov/25644361/); [Mariotti & Gardner, 2019, Nutrients](https://pubmed.ncbi.nlm.nih.gov/31690027/)). Third, his claim that special preparation methods are 'never very satisfactory' for detoxifying beans is refuted by food science: although raw kidney beans contain toxic lectins and trypsin inhibitors that acutely damage intestinal microvilli ([Weinman et al., 1989, Gastroenterology](https://pubmed.ncbi.nlm.nih.gov/2792657/)), standard culinary soaking, boiling, and autoclaving eliminate almost all trypsin inhibitor and lectin activity, rendering cooked legumes safe, well-tolerated, and associated with lower chronic disease risk ([González de Mejía et al., 1988, Arch Latinoam Nutr](https://pubmed.ncbi.nlm.nih.gov/3154299/); [Petroski & Minich, 2020, Nutrients](https://pubmed.ncbi.nlm.nih.gov/32987890/); [Alabi et al., 2022, Molecules](https://pubmed.ncbi.nlm.nih.gov/35889324/)).",
+      "mechanism_rationale": "Peat's mechanistic explanation is only half right. Moisture dilution genuinely accounts for the low as-is protein percentages of milk (~3%) and potatoes (~2%) compared with low-moisture seeds, and cereal seed storage proteins (prolamins/glutelins) genuinely contain lower proportions of limiting indispensable amino acids (especially lysine) than dairy or potato protein ([Rutherfurd et al., 2015, J Nutr](https://pubmed.ncbi.nlm.nih.gov/25644361/); [Hussain et al., 2021, Food Res Int](https://pubmed.ncbi.nlm.nih.gov/34507729/)). However, cereal nitrogen is still predominantly true protein supplying substantial essential amino acids—not nutritionally negligible non-essential nitrogen ([Mariotti & Gardner, 2019, Nutrients](https://pubmed.ncbi.nlm.nih.gov/31690027/))—and the major antinutritive proteins in edible beans (phytohaemagglutinin lectins and Kunitz/Bowman-Birk trypsin inhibitors) are thermally labile and readily inactivated by moist heat (boiling or autoclaving after soaking), contradicting Peat's claim that processing cannot satisfactorily neutralize them ([González de Mejía et al., 1988, Arch Latinoam Nutr](https://pubmed.ncbi.nlm.nih.gov/3154299/); [Petroski & Minich, 2020, Nutrients](https://pubmed.ncbi.nlm.nih.gov/32987890/); [Alabi et al., 2022, Molecules](https://pubmed.ncbi.nlm.nih.gov/35889324/)). Note that Peat's sole bibliography-inferred reference (Davidson 1977, SRC-3755) is metadata-only/unretrievable and examined raw field beans in poultry rather than human nutrition.",
+      "field_first_primary_year": 1988,
+      "field_consensus_year": 1991,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Both the moisture-basis normalization of protein tables and lysine limitation of cereals were decades-old nutrition textbook principles before Peat's 2000–2007 essay, while food science had already demonstrated by the 1980s that cooking almost completely destroys bean lectins and trypsin inhibitors ([González de Mejía et al., 1988, Arch Latinoam Nutr](https://pubmed.ncbi.nlm.nih.gov/3154299/)) and FAO/WHO protein-quality frameworks (PDCAAS 1991; DIAAS 2013, [Rutherfurd et al., 2015, J Nutr](https://pubmed.ncbi.nlm.nih.gov/25644361/)) established substantial—not negligible—protein value for grains and cooked legumes ([Mariotti & Gardner, 2019, Nutrients](https://pubmed.ncbi.nlm.nih.gov/31690027/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "González de Mejía et al., 1988, Arch Latinoam Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3154299/",
+          "doi": null,
+          "pmid": "3154299",
+          "pub_year": 1988,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Demonstrated that relatively high trypsin inhibitor and lectin contents in raw Phaseolus beans disappeared almost totally during cooking, yielding good biological protein quality.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Weinman et al., 1989, Gastroenterology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2792657/",
+          "doi": "10.1016/0016-5085(89)91690-9",
+          "pmid": "2792657",
+          "pub_year": 1989,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Showed raw red kidney bean lectins acutely disrupt rat intestinal microvilli (repaired within 20 h), with milder reversible shortening also seen after 300 mg boiled bean gavage.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Rutherfurd et al., 2015, J Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25644361/",
+          "doi": "10.3945/jn.114.195438",
+          "pmid": "25644361",
+          "pub_year": 2015,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Quantified FAO DIAAS across 14 human foods, confirming milk protein (DIAAS 1.18) exceeds cereal/legume proteins while showing cooked grains and pulses still deliver substantial digestible indispensable amino acids.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Mariotti & Gardner, 2019, Nutrients",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31690027/",
+          "doi": "10.3390/nu11112661",
+          "pmid": "31690027",
+          "pub_year": 2019,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Comprehensive review confirming grains, legumes, nuts, and seeds provide fully adequate protein and essential amino acids in adult diets, refuting the claim that grain protein is negligible.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Petroski & Minich, 2020, Nutrients",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32987890/",
+          "doi": "10.3390/nu12102929",
+          "pmid": "32987890",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Narrative review evaluating dietary lectins, phytates, and other plant 'anti-nutrients,' confirming culinary preparation/cooking neutralizes acute toxicity in beans and plant-based foods confer net health benefits.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hussain et al., 2021, Food Res Int",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34507729/",
+          "doi": "10.1016/j.foodres.2021.110583",
+          "pmid": "34507729",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Confirms potato protein has superior essential amino acid balance (AAS >=65%) and nutritional quality compared with many cereal proteins once separated from potato's high water content.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Alabi et al., 2022, Molecules",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35889324/",
+          "doi": "10.3390/molecules27144451",
+          "pmid": "35889324",
+          "pub_year": 2022,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Demonstrated boiling (100 C) and especially soaking plus steam autoclaving (110-121 C) strongly reduce bean trypsin inhibitor activity (p < 0.05).",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Rutherfurd[au] AND DIAAS AND 2015[dp]) OR (Mariotti[au] AND Gardner[au] AND \"dietary protein\")",
+          "result_count": 2,
+          "summary": "Retrieved Rutherfurd et al. 2015 (J Nutr, PMID 25644361) and Mariotti & Gardner 2019 (Nutrients, PMID 31690027)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"trypsin inhibitor\" AND (boiling OR cooking OR soaking) AND (beans OR legumes) AND review[pt]) OR (lectin[ti] AND (beans OR legumes) AND (cooking OR heat OR toxicity)) OR (potato[ti] AND \"protein quality\" AND (DIAAS OR \"essential amino\"))",
+          "result_count": 8,
+          "summary": "Retrieved Gonzalez de Mejia et al. 1988 (PMID 3154299) on cooking destruction of bean lectins and trypsin inhibitors."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"red kidney bean\" AND lectin AND boiling AND toxicity) OR (\"trypsin inhibitor\" AND beans AND cooking AND 2017:2024[dp]) OR (Petroski[au] AND Minich[au] AND \"anti-nutrients\") OR (potato[ti] AND protein AND \"essential amino acids\" AND review[pt])",
+          "result_count": 4,
+          "summary": "Retrieved Weinman et al. 1989 (PMID 2792657), Petroski & Minich 2020 (PMID 32987890), Hussain et al. 2021 (PMID 34507729), and Alabi et al. 2022 (PMID 35889324)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-1024",
+      "proposed_mechanism": "Animals store a large share of their vitamin E stably in the liver alongside functionally cooperative vitamins A and K, whereas commercial scares against natural vitamin A cleared market space for patented synthetic retinoid drugs.",
+      "phenomenon_status": "refuted",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Both central factual pillars of Peat's thesis—that liver is a rich source of vitamin E omitted from nutrition charts due to bias, and that natural vitamin A toxicity scares were fabricated in the 1970s by pharmaceutical companies promoting synthetic retinoids—are refuted by food-composition standards and medical history. First, beef liver is a **poor** dietary source of vitamin E: raw beef liver provides only ~0.38 mg α-tocopherol per 100 g (~2.5% of the 15 mg/day adult RDA), which is why authoritative dietary tables highlight vegetable oils, nuts, and seeds rather than liver as primary vitamin E sources ([NIH ODS Vitamin E Fact Sheet](https://ods.od.nih.gov/factsheets/VitaminE-HealthProfessional/); [Lobato et al., 2024, Foods](https://pubmed.ncbi.nlm.nih.gov/38890823/)). While liver is indeed an inexpensive, dense source of preformed vitamin A, B vitamins, and heme iron—as Peat's cited study noted for nutrient-marginal London mothers ([Ghebremeskel et al., 1994, Early Hum Dev](https://pubmed.ncbi.nlm.nih.gov/7712952/))—omitting it from top vitamin E lists reflects accurate analytical chemistry, not commercial bias. Second, natural vitamin A toxicity and teratogenicity were scientifically established **decades before** 1970s–1980s synthetic retinoids: polar-bear and seal-liver hypervitaminosis A was proved in 1943 ([Rodahl & Moore, 1943, Biochem J](https://pubmed.ncbi.nlm.nih.gov/16747610/)), congenital malformations from excessive natural vitamin A in pregnant rats were demonstrated in 1953 ([Cohlan, 1953, Science](https://pubmed.ncbi.nlm.nih.gov/13056604/)), and a landmark prospective cohort of 22,748 pregnant women later confirmed that >10,000–15,000 IU/day of preformed vitamin A increases cranial-neural-crest birth defects 3.5- to 4.8-fold ([Rothman et al., 1995, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/7477116/)), alongside chronic skeletal/hepatic hypervitaminosis A risks ([Penniston & Tanumihardjo, 2006, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/16469975/)). Although Peat is right that synthetic retinoids such as isotretinoin (approved 1982) turned out to be severe human teratogens (RR = 25.6; [Lammer et al., 1985, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/3162101/)), warnings about excess natural preformed vitamin A in liver were grounded in bona fide pre-existing toxicology, not a fabricated 1970s magazine campaign.",
+      "mechanism_rationale": "Both the physiological and historical-commercial mechanisms proposed by Peat are wrong. Physiologically, mammals do **not** stably stockpile the bulk of their vitamin E in the liver: rather, the liver functions as a dynamic sorting and catabolic hub—preferentially exporting *RRR*-α-tocopherol into plasma VLDLs via α-tocopherol transfer protein (α-TTP) while degrading excess/non-α tocopherols via cytochrome P450 ω-oxidation—whereas **adipose tissue** serves as the major long-term body reservoir ([Blatt et al., 2001, Nutrition](https://pubmed.ncbi.nlm.nih.gov/11684383/); [Traber, 2007, Annu Rev Nutr](https://pubmed.ncbi.nlm.nih.gov/17439363/)). Moreover, rather than simply acting synergistically, high-dose vitamin E actually **antagonizes** vitamin K-dependent coagulation and MK-4 metabolism ([Traber, 2008, Nutr Rev](https://pubmed.ncbi.nlm.nih.gov/19019024/)). Historically, cautions against high liver consumption in pregnancy stemmed from well-documented natural vitamin A hypervitaminosis and teratogenesis dating to 1943 and 1953 ([Rodahl & Moore, 1943, Biochem J](https://pubmed.ncbi.nlm.nih.gov/16747610/); [Cohlan, 1953, Science](https://pubmed.ncbi.nlm.nih.gov/13056604/)) and corroborated in humans by [Rothman et al., 1995, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/7477116/), refuting Peat's pharmaceutical-fabrication explanation.",
+      "field_first_primary_year": 1943,
+      "field_consensus_year": 1995,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Natural liver vitamin A toxicity ([Rodahl & Moore, 1943, Biochem J](https://pubmed.ncbi.nlm.nih.gov/16747610/)), natural vitamin A teratogenicity ([Cohlan, 1953, Science](https://pubmed.ncbi.nlm.nih.gov/13056604/); [Rothman et al., 1995, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/7477116/)), and liver's dynamic α-TTP export rather than bulk vitamin E storage ([Blatt et al., 2001, Nutrition](https://pubmed.ncbi.nlm.nih.gov/11684383/)) were all well established prior to Peat's 2001–2007 essay, contradicting both his nutrition-chart conspiracy narrative and his vitamin E storage model.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Rodahl & Moore, 1943, Biochem J",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16747610/",
+          "doi": "10.1042/bj0370166",
+          "pmid": "16747610",
+          "pub_year": 1943,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Classic biochemical study establishing natural preformed vitamin A toxicity of polar bear and seal liver 30 years prior to 1970s synthetic retinoids.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Cohlan, 1953, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/13056604/",
+          "doi": "10.1126/science.117.3046.535",
+          "pmid": "13056604",
+          "pub_year": 1953,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Landmark demonstration that excessive intake of natural vitamin A causes severe congenital anomalies in pregnant rats—two decades before 1970s synthetic retinoids.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lammer et al., 1985, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3162101/",
+          "doi": "10.1056/NEJM198510033131401",
+          "pmid": "3162101",
+          "pub_year": 1985,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Confirmed potent human teratogenicity of synthetic isotretinoin (RR = 25.6), validating only the narrow sub-point that synthetic retinoids are highly toxic in pregnancy.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ghebremeskel et al., 1994, Early Hum Dev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7712952/",
+          "doi": "10.1016/0378-3782(94)90196-1",
+          "pmid": "7712952",
+          "pub_year": 1994,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's own bibliography source: found no cord retinyl esters in low-income Hackney mothers and argued liver is a cheap source of vitamins A, E, heme iron, and B vitamins for marginal mothers.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Rothman et al., 1995, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7477116/",
+          "doi": "10.1056/NEJM199511233332101",
+          "pmid": "7477116",
+          "pub_year": 1995,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Prospective cohort of 22,748 pregnant women confirming high preformed vitamin A intake (>10,000-15,000 IU/day) significantly increases cranial-neural-crest birth defects (prevalence ratio 3.5-4.8).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Blatt et al., 2001, Nutrition",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11684383/",
+          "doi": "10.1016/s0899-9007(01)00637-2",
+          "pmid": "11684383",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Review of vitamin E pharmacokinetics showing redistribution and bulk storage occur in adipose tissue rather than stable accumulation in the liver.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Penniston & Tanumihardjo, 2006, Am J Clin Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16469975/",
+          "doi": "10.1093/ajcn/83.2.191",
+          "pmid": "16469975",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Authoritative review confirming acute, chronic, teratogenic, and skeletal (osteoporosis/hip fracture) toxicity of excess preformed vitamin A from liver or supplements.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Traber, 2007, Annu Rev Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17439363/",
+          "doi": "10.1146/annurev.nutr.27.061406.093819",
+          "pmid": "17439363",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Explains liver acts as a regulatory export/catabolic hub (via alpha-TTP and CYP4F2) tightly limiting hepatic vitamin E accumulation rather than stably storing a large fraction of body vitamin E.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Traber, 2008, Nutr Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19019024/",
+          "doi": "10.1111/j.1753-4887.2008.00123.x",
+          "pmid": "19019024",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Reviews how vitamin E actually interferes with and antagonizes vitamin K-dependent blood clotting and MK-4 conversion rather than simply acting cooperatively.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lobato et al., 2024, Foods",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38890823/",
+          "doi": "10.3390/foods13111595",
+          "pmid": "38890823",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Analytical study confirming bovine liver vitamin E concentrations vary substantially with cattle diet and production system.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "NIH ODS Vitamin E Fact Sheet",
+          "url": "https://ods.od.nih.gov/factsheets/VitaminE-HealthProfessional/",
+          "doi": null,
+          "pmid": null,
+          "pub_year": 2021,
+          "source_tier": "regulator_document",
+          "stance": "refutes_phenomenon",
+          "notes": "Official NIH Office of Dietary Supplements reference establishing 15 mg/day adult RDA for alpha-tocopherol and identifying vegetable oils, nuts, and seeds—not liver—as primary food sources."
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Rodahl[au] AND Moore[au] AND 1943[dp]) OR (Cohlan[au] AND \"vitamin A\" AND 1953[dp]) OR (Rothman[au] AND \"vitamin A\" AND 1995[dp] AND teratogenicity) OR (Penniston[au] AND Tanumihardjo[au] AND \"vitamin A\" AND toxicity)",
+          "result_count": 5,
+          "summary": "Retrieved Rodahl & Moore 1943 (PMID 16747610), Cohlan 1953 (PMID 13056604), Rothman et al. 1995 (PMID 7477116), and Penniston & Tanumihardjo 2006 (PMID 16469975)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Lammer[au] AND 1985[dp] AND \"retinoic acid\" AND embryopathy) OR (Traber[au] AND \"vitamin K\" AND \"vitamin E\" AND 2008[dp]) OR (\"vitamin E\"[ti] AND liver[ti] AND (beef OR cattle OR bovine) AND concentration)",
+          "result_count": 4,
+          "summary": "Retrieved Lammer et al. 1985 (PMID 3162101), Traber 2008 (PMID 19019024), and Lobato et al. 2024 (PMID 38890823)."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Vitamin E\" \"Fact Sheet for Health Professionals\" \"beef liver\" OR \"15 mg\" site:ods.od.nih.gov",
+          "result_count": 5,
+          "summary": "Verified NIH ODS Vitamin E Fact Sheet (15 mg adult RDA; beef liver provides ~0.38 mg/100 g raw and is not a primary dietary source of vitamin E)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0591",
+      "proposed_mechanism": "Because bacteria, parasites, and other cells strictly require iron to survive and multiply, host iron sequestration restricts pathogen growth while supplemental or excess dietary iron feeds infection.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "confirmed",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "The core biological principle—that vertebrate iron regulation evolved as a central pillar of innate immunity ('nutritional immunity') and that excess or untargeted iron can exacerbate severe infections such as malaria and bacterial sepsis—is robustly confirmed, whereas Peat's blanket generalization that anemia generally increases resistance to infection is overbroad and clinically misleading. Seminal work established host iron withholding as an antimicrobial defense ([Weinberg, 1974, Science](https://pubmed.ncbi.nlm.nih.gov/4596821/); [Ganz & Nemeth, 2024, Blood Cells Mol Dis](https://pubmed.ncbi.nlm.nih.gov/37391347/)). In African malaria-endemic populations, iron repletion in Somali nomads increased infectious reactivations including malaria, tuberculosis, and brucellosis (36 vs. 7 episodes; [Murray et al., 1978, Br Med J](https://pubmed.ncbi.nlm.nih.gov/361162/)), and the landmark Pemba, Zanzibar RCT (n = 24,076 children) was halted early because routine iron plus folic acid increased severe illness/hospitalization or death by 12% (p = 0.02) in a high-malaria setting lacking universal malaria management—especially harming **iron-replete** children ([Sazawal et al., 2006, Lancet](https://pubmed.ncbi.nlm.nih.gov/16413877/)). Crucially, however, a comprehensive Cochrane meta-analysis of 35 RCTs (31,955 children) clarified the boundary conditions: iron supplementation did **not** increase clinical malaria (RR 0.93) or death overall, slightly **reduced** clinical malaria where malaria prevention/management services were available (RR 0.91), and increased malaria incidence only where such services were absent (RR 1.16, 95% CI 1.02–1.31) ([Neuberger et al., 2016, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/26921618/)). Moreover, in non-malarious settings oral iron shows no consistent infectious harm, while chronic iron-deficiency anemia itself causes reversible immune impairments and delays infant motor development ([Oppenheimer, 2001, J Nutr](https://pubmed.ncbi.nlm.nih.gov/11160594/); [Olney et al., 2006, J Nutr](https://pubmed.ncbi.nlm.nih.gov/16920865/)). Note that Peat's two cited sources—Letendre 1985 (SRC-1028) and an unidentifiable '1960s WHO' study (SRC-1033)—were metadata-only/unretrievable, so this verdict rests on modern primary and Cochrane evidence.",
+      "mechanism_rationale": "Peat's causal mechanism is solidly confirmed by modern molecular immunology. Almost all bacterial pathogens and *Plasmodium* parasites require iron for replication, and vertebrates evolved an acute, cytokine-driven iron-withholding system—the **IL-6–hepcidin–ferroportin axis**—which rapidly degrades the cellular iron exporter ferroportin during infection to trap iron inside macrophages and enterocytes, inducing protective hypoferremia ([Nemeth et al., 2004, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/15124018/); [Nemeth & Ganz, 2021, Int J Mol Sci](https://pubmed.ncbi.nlm.nih.gov/34204327/); [Ganz & Nemeth, 2024, Blood Cells Mol Dis](https://pubmed.ncbi.nlm.nih.gov/37391347/)). Experimental sepsis models further prove that genetic or iatrogenic iron overload generating circulating non-transferrin-bound iron (NTBI) drives 60–100% lethal sepsis across clinical *E. coli* isolates, an effect completely prevented by hepcidin agonists that abolish NTBI ([Stefanova et al., 2018, Infect Immun](https://pubmed.ncbi.nlm.nih.gov/29735522/)).",
+      "field_first_primary_year": 1974,
+      "field_consensus_year": 2006,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Nutritional immunity and the iron-repletion/malaria hazard were established in primary literature during the 1970s ([Weinberg, 1974, Science](https://pubmed.ncbi.nlm.nih.gov/4596821/); [Murray et al., 1978, Br Med J](https://pubmed.ncbi.nlm.nih.gov/361162/))—two decades before Peat's 1994–2007 essay—and hepcidin's role plus the Pemba RCT ([Nemeth et al., 2004, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/15124018/); [Sazawal et al., 2006, Lancet](https://pubmed.ncbi.nlm.nih.gov/16413877/)) were published prior to Peat's earliest verified Wayback snapshot (December 2007). Peat was therefore synthesizing established nutritional-immunity biology rather than anticipating it.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Weinberg, 1974, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/4596821/",
+          "doi": "10.1126/science.184.4140.952",
+          "pmid": "4596821",
+          "pub_year": 1974,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Foundational Science review establishing host iron sequestration ('nutritional immunity') and pathogen iron requirement as a central defense against infectious disease.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Murray et al., 1978, Br Med J",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/361162/",
+          "doi": "10.1136/bmj.2.6145.1113",
+          "pmid": "361162",
+          "pub_year": 1978,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Controlled trial in 137 iron-deficient Somali nomads showing 36 infectious reactivations (malaria, brucellosis, TB) with iron repletion vs. 7 with placebo.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Oppenheimer, 2001, J Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11160594/",
+          "doi": "10.1093/jn/131.2.616S",
+          "pmid": "11160594",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Quantitative review confirming oral iron increased clinical malaria in 5/9 malarious-area studies, but caused no deleterious effects in non-malarious areas and noting iron deficiency impairs immune function.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Nemeth et al., 2004, J Clin Invest",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15124018/",
+          "doi": "10.1172/JCI20945",
+          "pmid": "15124018",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Proved the IL-6-hepcidin axis mediates the hypoferremia of inflammation in humans and mice.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Sazawal et al., 2006, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16413877/",
+          "doi": "10.1016/S0140-6736(06)67962-2",
+          "pmid": "16413877",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Landmark Pemba, Zanzibar RCT (n = 24,076 children) halted early after routine iron + folic acid increased hospitalization/death by 12% (p = 0.02) in a high-malaria setting, especially among iron-replete children.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Olney et al., 2006, J Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16920865/",
+          "doi": "10.1093/jn/136.9.2427",
+          "pmid": "16920865",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Zanzibar RCT showing iron-deficient anemic infants receiving iron achieved unassisted walking ~30 days sooner (p = 0.002), demonstrating real functional harm of untreated iron-deficiency anemia.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Neuberger et al., 2016, Cochrane Database Syst Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26921618/",
+          "doi": "10.1002/14651858.CD006589.pub4",
+          "pmid": "26921618",
+          "pub_year": 2016,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Cochrane meta-analysis of 35 RCTs (31,955 children) showing iron does not increase clinical malaria (RR 0.93) or death when malaria services exist, while raising malaria (RR 1.16) only where services are absent.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Stefanova et al., 2018, Infect Immun",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29735522/",
+          "doi": "10.1128/IAI.00253-18",
+          "pmid": "29735522",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Demonstrated iron overload / non-transferrin-bound iron (NTBI) causes 60-100% lethal E. coli sepsis in mice vs. 0% in wild-type controls, completely rescued by hepcidin agonist PR73.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Nemeth & Ganz, 2021, Int J Mol Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34204327/",
+          "doi": "10.3390/ijms22126493",
+          "pmid": "34204327",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Authoritative review of hepcidin-ferroportin control of systemic iron homeostasis and antimicrobial hypoferremia.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ganz & Nemeth, 2024, Blood Cells Mol Dis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37391347/",
+          "doi": "10.1016/j.bcmd.2023.102777",
+          "pmid": "37391347",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Evolutionary review confirming hypoferremia of inflammation is a conserved vertebrate innate immune defense against microbial iron acquisition.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Weinberg[au] AND \"nutritional immunity\" AND iron) OR (Murray[au] AND 1978[dp] AND iron AND infection) OR (Sazawal[au] AND 2006[dp] AND iron AND malaria) OR (Neuberger[au] AND 2016[dp] AND iron AND malaria) OR (Ganz[au] AND Nemeth[au] AND hepcidin AND infection)",
+          "result_count": 10,
+          "summary": "Retrieved Murray et al. 1978 (PMID 361162), Nemeth et al. 2004 (PMID 15124018), Stefanova et al. 2018 (PMID 29735522), Nemeth & Ganz 2021 (PMID 34204327), and Ganz & Nemeth 2024 (PMID 37391347)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Sazawal[au] AND 2006[dp] AND Pemba AND iron) OR (Neuberger[au] AND 2016[dp] AND iron AND malaria) OR (Oppenheimer[au] AND 2001[dp] AND iron AND infection) OR (Weinberg[au] AND 1974[dp] AND Science[ta] AND iron)",
+          "result_count": 5,
+          "summary": "Retrieved Weinberg 1974 (PMID 4596821), Oppenheimer 2001 (PMID 11160594), Sazawal et al. 2006 (PMID 16413877), Olney et al. 2006 (PMID 16920865), and Neuberger et al. 2016 Cochrane review (PMID 26921618)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-1013",
+      "proposed_mechanism": "Stressors and toxins activate the DNA-repair enzyme PARP, which rapidly drains cellular energy (NAD+/ATP) faster than cells can replenish it and triggers apoptosis; caffeine and niacin restrain PARP enough to preserve cellular energy and survival (alongside cAMP-dependent survival signaling in neurons) without blocking normal turnover of unneeded cells.",
+      "phenomenon_status": "mixed_or_contested",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "animal_in_vivo",
+      "confidence": "high",
+      "phenomenon_rationale": "Experimental pharmacology reveals mixed and frequently opposite results that fail to support Peat's broad claim that caffeine and niacin reliably prevent toxin- and stress-induced apoptosis across brain, nerve, liver, and immune cells via PARP inhibition. On the supportive side, methylxanthines and nicotinamide (a B3 vitamer) can inhibit nuclear PARP ([Claycomb, 1976, Biochem J](https://pubmed.ncbi.nlm.nih.gov/180977/)), the major human caffeine metabolite paraxanthine (1,7-dimethylxanthine) inhibits human PARP-1 at physiological concentrations and prevents H₂O₂-induced NAD⁺ depletion and **necrosis** in cultured epithelial and endothelial cells ([Geraets et al., 2006, Biochem Pharmacol](https://pubmed.ncbi.nlm.nih.gov/16870158/)), caffeine reduces hyperoxia-induced brain injury and PARP-1/caspase-3 activation in neonatal rats ([Endesfelder et al., 2017, Int J Mol Sci](https://pubmed.ncbi.nlm.nih.gov/28106777/)), and potent synthetic PARP inhibitors protect hearts against doxorubicin toxicity ([Pacher et al., 2002, J Pharmacol Exp Ther](https://pubmed.ncbi.nlm.nih.gov/11861791/)). However, major contradictions refute Peat's generalization: (1) **niacin (nicotinic acid) is NOT a PARP inhibitor** ([Nduka et al., 1980, Eur J Biochem](https://pubmed.ncbi.nlm.nih.gov/6245884/)); (2) caffeine itself is only a weak PARP-1 inhibitor ([Geraets et al., 2006, Biochem Pharmacol](https://pubmed.ncbi.nlm.nih.gov/16870158/)), and its survival rescue of NGF-deprived sympathetic neurons required lethal millimolar concentrations (EC₅₀ = 6 mM; 20 mM for cAMP; [Tanaka & Koike, 1992, Biochim Biophys Acta](https://pubmed.ncbi.nlm.nih.gov/1336398/)); (3) caffeine actually **potentiates** cytotoxicity of DNA-damaging alkylating agents and radiation ([Nduka et al., 1980, Eur J Biochem](https://pubmed.ncbi.nlm.nih.gov/6245884/)), augments alprazolam-induced necrosis/PARP activation in human cell lines ([Saha et al., 2009, Toxicol In Vitro](https://pubmed.ncbi.nlm.nih.gov/19490937/)), and **increases** acetaminophen hepatotoxicity in fasted rats and alcohol-primed hepatocytes via CYP3A bioactivation ([Sato et al., 1985, Toxicology](https://pubmed.ncbi.nlm.nih.gov/3969689/); [DiPetrillo et al., 2002, Toxicol Appl Pharmacol](https://pubmed.ncbi.nlm.nih.gov/12490133/)), whereas clinical analgesic combinations show neither protective nor harmful liver shifts at therapeutic human doses ([Palmer et al., 2010, Pain Med](https://pubmed.ncbi.nlm.nih.gov/20624245/)).",
+      "mechanism_rationale": "Peat's mechanistic model is only partially right and is directly contradicted by both modern PARP biology and his own cited mouse hepatotoxicity paper. Overactivation of PARP-1 by DNA strand breaks genuinely depletes intracellular NAD⁺ and ATP; however, landmark *PARP-/-* knockout experiments proved that PARP-1 energy depletion triggers **necrotic cell death (parthanatos)**—NOT classic apoptosis, from which *PARP-/-* cells are NOT protected ([Ha & Snyder, 1999, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/10570184/)). Second, **niacin (nicotinic acid) does not inhibit PARP**—only its amide vitamer nicotinamide does ([Nduka et al., 1980, Eur J Biochem](https://pubmed.ncbi.nlm.nih.gov/6245884/))—and caffeine itself is a weak PARP-1 inhibitor whose physiological PARP-1 activity depends on hepatic conversion to paraxanthine ([Geraets et al., 2006, Biochem Pharmacol](https://pubmed.ncbi.nlm.nih.gov/16870158/)). Third, acetaminophen hepatotoxicity is **independent of PARP-1**: genetic *PARP-1-/-* knockout mice suffer identical acetaminophen liver necrosis, and chemical agents like 3-aminobenzamide protect via metabolic/antioxidant interference rather than PARP inhibition ([Cover et al., 2005, Toxicol Sci](https://pubmed.ncbi.nlm.nih.gov/15601672/))—a fact foreshadowed by Peat's own cited paper, [Kröger et al., 1996, Gen Pharmacol](https://pubmed.ncbi.nlm.nih.gov/8742516/), which explicitly measured liver nuclear PARP activity and found it **'remained essentially unchanged'** despite 90–99% transaminase suppression. Finally, Tanaka & Koike's neuronal cAMP rescue operated via phosphodiesterase inhibition at lethal 6–20 mM caffeine without PARP involvement ([Tanaka & Koike, 1992, Biochim Biophys Acta](https://pubmed.ncbi.nlm.nih.gov/1336398/)).",
+      "field_first_primary_year": 1976,
+      "field_consensus_year": 2005,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Prior to Peat's 2000–2006 essay, enzymology had already shown that nicotinate (niacin) is not a PARP inhibitor and that PARP inhibitors potentiate genotoxin killing ([Nduka et al., 1980, Eur J Biochem](https://pubmed.ncbi.nlm.nih.gov/6245884/)), and [Ha & Snyder, 1999, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/10570184/) had already distinguished PARP-mediated necrosis from apoptosis. Although [Geraets et al., 2006, Biochem Pharmacol](https://pubmed.ncbi.nlm.nih.gov/16870158/) later confirmed physiological PARP-1 inhibition by caffeine's metabolite paraxanthine in vitro, [Cover et al., 2005, Toxicol Sci](https://pubmed.ncbi.nlm.nih.gov/15601672/) refuted PARP-1's causal role in acetaminophen liver injury, leaving Peat's broad anti-apoptotic caffeine/niacin PARP thesis unaccepted by mainstream pharmacology.",
+      "own_source_contradiction_note": "SRC-3810 (Kröger et al., 1996, PMID 8742516) directly contradicts Peat's causal mechanism: although Peat cites it to claim toxins activate PARP and caffeine/niacin prevent cell death by inhibiting PARP, Kröger et al.'s own direct measurement of liver nuclear PARP activity explicitly found that 'PARP-activity remained essentially unchanged' even while nicotinamide (not niacin) and caffeine reduced transaminase release by 90–99%.",
+      "evidence": [
+        {
+          "citation_label": "Claycomb, 1976, Biochem J",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/180977/",
+          "doi": "10.1042/bj1540387",
+          "pmid": "180977",
+          "pub_year": 1976,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Early biochemical demonstration that isolated nuclear PARP is inhibited by nicotinamide, theophylline, thymidine, and caffeine.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Nduka et al., 1980, Eur J Biochem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6245884/",
+          "doi": "10.1111/j.1432-1033.1980.tb04528.x",
+          "pmid": "6245884",
+          "pub_year": 1980,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Proved nicotinate (niacin) is NOT a PARP inhibitor and demonstrated that methylxanthine/nicotinamide PARP inhibitors potentiate cytotoxicity of DNA-damaging agents and radiation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Sato et al., 1985, Toxicology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3969689/",
+          "doi": "10.1016/0300-483x(85)90159-3",
+          "pmid": "3969689",
+          "pub_year": 1985,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Demonstrated concomitant caffeine (100 mg/kg) increased acetaminophen hepatotoxicity and hepatic necrosis in fasted rats.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Tanaka & Koike, 1992, Biochim Biophys Acta",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1336398/",
+          "doi": "10.1016/0167-4889(92)90017-6",
+          "pmid": "1336398",
+          "pub_year": 1992,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's own cited neuron study: showed NGF-deprived sympathetic neuron survival via sustained cAMP required lethal millimolar caffeine (EC50 = 6 mM; 20 mM cAMP assay) with no PARP involvement.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kröger et al., 1996, Gen Pharmacol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8742516/",
+          "doi": "10.1016/0306-3623(94)00293-2",
+          "pmid": "8742516",
+          "pub_year": 1996,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's own cited source (SRC-3810): explicitly reported liver nuclear 'PARP-activity remained essentially unchanged' even while nicotinamide (not niacin) and caffeine reduced mouse GOT/GPT release 90-99%.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ha & Snyder, 1999, Proc Natl Acad Sci U S A",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10570184/",
+          "doi": "10.1073/pnas.96.24.13978",
+          "pmid": "10570184",
+          "pub_year": 1999,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Landmark PARP-/- study proving PARP activation mediates necrotic cell death via NAD+/ATP depletion, NOT apoptotic cell death.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Pacher et al., 2002, J Pharmacol Exp Ther",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11861791/",
+          "doi": "10.1124/jpet.300.3.862",
+          "pmid": "11861791",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Demonstrated PARP-1 knockout or potent synthetic PARP inhibitor PJ34 protects mouse hearts from doxorubicin-induced oxidative cardiotoxicity.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "DiPetrillo et al., 2002, Toxicol Appl Pharmacol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12490133/",
+          "doi": "10.1006/taap.2002.9535",
+          "pmid": "12490133",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Showed caffeine enhanced acetaminophen hepatotoxicity in alcohol-pretreated cultured rat hepatocytes via CYP3A bioactivation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Cover et al., 2005, Toxicol Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15601672/",
+          "doi": "10.1093/toxsci/kfi065",
+          "pmid": "15601672",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Proved in PARP-1-/- knockout mice that PARP-1 activation is NOT a relevant causal event in acetaminophen liver necrosis and chemical 'PARP inhibitors' protect via PARP-independent pathways.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Geraets et al., 2006, Biochem Pharmacol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16870158/",
+          "doi": "10.1016/j.bcp.2006.06.023",
+          "pmid": "16870158",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Showed caffeine itself is a weak PARP-1 inhibitor, whereas its major metabolite paraxanthine (1,7-dimethylxanthine) inhibits PARP-1 at physiological concentrations and prevents H2O2-induced NAD+ depletion and necrosis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Saha et al., 2009, Toxicol In Vitro",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19490937/",
+          "doi": "10.1016/j.tiv.2009.05.018",
+          "pmid": "19490937",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Demonstrated caffeine augmented alprazolam cytotoxicity, ROS/GSH depletion, PARP activation, and necrosis in human HeLa and THP1 cell lines.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Palmer et al., 2010, Pain Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20624245/",
+          "doi": "10.1111/j.1526-4637.2010.00867.x",
+          "pmid": "20624245",
+          "pub_year": 2010,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Meta-analysis and risk assessment finding paracetamol/caffeine (1000/130 mg) neither increases nor clinically alters hepatotoxicity at therapeutic human analgesic doses.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Endesfelder et al., 2017, Int J Mol Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28106777/",
+          "doi": "10.3390/ijms18010187",
+          "pmid": "28106777",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Showed caffeine attenuated hyperoxia-induced neonatal rat brain injury, oxidative stress, inflammation, and PARP-1/AIF/caspase-3 activation.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(PARP[ti] OR \"poly(ADP-ribose)\"[ti]) AND acetaminophen AND hepatotoxicity",
+          "result_count": 4,
+          "summary": "Retrieved Kroger et al. 1996 (PMID 8742516) and Cover et al. 2005 (Toxicol Sci, PMID 15601672) refuting PARP-1's causal role in APAP hepatotoxicity."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "caffeine[ti] AND PARP OR (\"poly(ADP-ribose) polymerase\" AND caffeine AND (nicotinamide OR niacin))",
+          "result_count": 6,
+          "summary": "Retrieved Claycomb 1976 (PMID 180977), Nduka et al. 1980 (PMID 6245884), Geraets et al. 2006 (PMID 16870158), Saha et al. 2009 (PMID 19490937), and Endesfelder et al. 2017 (PMID 28106777)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Ha[au] AND Snyder[au] AND \"poly(ADP-ribose)\" AND necrosis) OR (caffeine[ti] AND acetaminophen[ti] AND hepatotoxicity) OR (Virag[au] AND Szabo[au] AND \"poly(ADP-ribose)\" AND 2002[dp])",
+          "result_count": 8,
+          "summary": "Retrieved Ha & Snyder 1999 (PNAS, PMID 10570184), Pacher et al. 2002 (PMID 11861791), Sato et al. 1985 (PMID 3969689), DiPetrillo et al. 2002 (PMID 12490133), and Palmer et al. 2010 (PMID 20624245)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0440",
+      "proposed_mechanism": "Positively charged food-derived polyamines cross into tissues and the brain, disturbing intracellular regulatory signaling and promoting stress-related pathology and neoplastic changes.",
+      "phenomenon_status": "refuted",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "Although recent animal data confirm that oral dietary polyamines such as spermidine can indeed reach peripheral tissues and cross the blood-brain barrier ([Schroeder et al., 2021, Cell Rep](https://pubmed.ncbi.nlm.nih.gov/33852843/)), Peat's central clinical thesis—that increasing total dietary polyamine intake causes cellular harm and increases stress-related diseases—is **directly contradicted** by major human prospective cohorts and in-vivo lifespan trials. In mice and salt-sensitive rats, oral spermidine supplementation **extended lifespan**, prevented cardiac hypertrophy and heart failure, and enhanced hippocampal mitochondrial respiration and cognitive performance; in humans, higher dietary spermidine intake correlated with lower blood pressure, lower cardiovascular disease incidence, reduced cognitive impairment, and significantly **lower all-cause mortality** (Bruneck cohort HR = 0.74–0.76 per SD, p < 0.001, independently validated in SAPHIR) ([Eisenberg et al., 2016, Nat Med](https://pubmed.ncbi.nlm.nih.gov/27841876/); [Kiechl et al., 2018, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/29955838/); [Schroeder et al., 2021, Cell Rep](https://pubmed.ncbi.nlm.nih.gov/33852843/)). In the Japanese Takayama cohort (n = 29,079), total dietary polyamines showed no significant association with all-cause or cardiovascular mortality ([Nagata et al., 2024, Br J Nutr](https://pubmed.ncbi.nlm.nih.gov/37964604/)). Even for neoplasia, evidence contradicts a general harmful effect of total dietary polyamines in healthy populations: in the Women's Health Initiative Observational Study (n = 87,602), total dietary polyamines had no positive association with colorectal cancer or CRC mortality and suggested protection (HR ~0.80–0.82; [Vargas et al., 2015, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/26135350/)), and a 5,040-subject case-control study linked higher total polyamine (OR 0.60), putrescine (OR 0.35), and spermidine (OR 0.79) intake to **lower** colorectal cancer risk (though higher spermine alone showed OR 1.58; [Huang et al., 2020, Nutrients](https://pubmed.ncbi.nlm.nih.gov/33266410/)). Only in high-risk patients with pre-existing colorectal adenomas ([Vargas et al., 2012, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/22648715/)) or carcinogen-initiated rodents (Peat's cited Paulsen et al. 1997) do exogenous polyamines accelerate growth of established preneoplastic lesions—consistent with the modern consensus that dietary polyamine intake does not cause cancer or stress disease in healthy individuals ([Hirano et al., 2021, Med Sci](https://pubmed.ncbi.nlm.nih.gov/33562765/)).",
+      "mechanism_rationale": "Peat's proposed mechanism—that positively charged food polyamines from stressed or aged meat transfer stress pathology (by analogy with discredited McConnell/Ungar memory-transfer studies) and disrupt an intracellular regulatory 'code' to induce disease—is refuted by modern polyamine biology. While oral spermidine crosses the blood-brain barrier ([Schroeder et al., 2021, Cell Rep](https://pubmed.ncbi.nlm.nih.gov/33852843/)) and acute intracarotid/intracerebroventricular polyamine boluses can transiently disrupt BBB permeability in brain-injury models ([Glantz et al., 1996, J Basic Clin Physiol Pharmacol](https://pubmed.ncbi.nlm.nih.gov/8983332/)), physiological dietary polyamines do not promote stress-related cellular injury; instead, spermidine acts via **eIF5A hypusination, autophagy/mitophagy induction, and enhancement of mitochondrial respiratory capacity** to protect cardiovascular, neuronal, and antitumor immune function ([Eisenberg et al., 2016, Nat Med](https://pubmed.ncbi.nlm.nih.gov/27841876/); [Hofer et al., 2021, Autophagy](https://pubmed.ncbi.nlm.nih.gov/34105442/)). Moreover, Peat's cited in-vitro apoptosis paper ([Dash et al., 2003, Hum Reprod](https://pubmed.ncbi.nlm.nih.gov/12721169/)) reflected extracellular spermine oxidation generating H₂O₂ in cell culture rather than physiological disruption of a cationic intracellular signaling code.",
+      "field_first_primary_year": 2012,
+      "field_consensus_year": 2021,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Peat's 2005–2014 claim that dietary polyamines from stressed/aged meat and cold-stored vegetables increase systemic stress-related diseases was an idiosyncratic extrapolation from in-vitro/carcinogen-rodent models and McConnell/Ungar analogies that mainstream nutrition science never adopted; subsequent landmark prospective cohorts and mechanistic studies ([Eisenberg et al., 2016, Nat Med](https://pubmed.ncbi.nlm.nih.gov/27841876/); [Kiechl et al., 2018, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/29955838/); [Hirano et al., 2021, Med Sci](https://pubmed.ncbi.nlm.nih.gov/33562765/)) instead demonstrated protective associations for higher dietary spermidine and total polyamine intake.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Glantz et al., 1996, J Basic Clin Physiol Pharmacol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8983332/",
+          "doi": "10.1515/jbcpp.1996.7.1.1",
+          "pmid": "8983332",
+          "pub_year": 1996,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Showed direct intracarotid or intracerebroventricular polyamine boluses acutely disrupt BBB integrity in rats—a pharmacological injury model distinct from dietary intake.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Dash et al., 2003, Hum Reprod",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12721169/",
+          "doi": "10.1093/humrep/deg211",
+          "pmid": "12721169",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's cited source (SRC-0441): showed spermine-induced apoptosis in cultured trophoblasts was driven by extracellular oxidation producing hydrogen peroxide.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Vargas et al., 2012, Am J Clin Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22648715/",
+          "doi": "10.3945/ajcn.111.030353",
+          "pmid": "22648715",
+          "pub_year": 2012,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Pooled analysis of 1,164 patients with prior colorectal adenomas finding above-median dietary polyamines associated with higher recurrent adenoma odds (OR 1.39).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Vargas et al., 2015, Am J Clin Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26135350/",
+          "doi": "10.3945/ajcn.114.103895",
+          "pmid": "26135350",
+          "pub_year": 2015,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Women's Health Initiative prospective cohort (n = 87,602) showing no positive association between total dietary polyamines and colorectal cancer incidence or mortality, suggesting modest protection.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Eisenberg et al., 2016, Nat Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27841876/",
+          "doi": "10.1038/nm.4222",
+          "pmid": "27841876",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Landmark study demonstrating oral spermidine extends mouse lifespan and protects against heart failure via autophagy/mitophagy, and higher human dietary spermidine correlates with lower blood pressure and CVD.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kiechl et al., 2018, Am J Clin Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29955838/",
+          "doi": "10.1093/ajcn/nqy102",
+          "pmid": "29955838",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Prospective Bruneck cohort (n = 829, validated in SAPHIR) showing higher dietary spermidine intake strongly predicts lower 20-year all-cause mortality (HR 0.74-0.76 per SD, p < 0.001).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Huang et al., 2020, Nutrients",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33266410/",
+          "doi": "10.3390/nu12113575",
+          "pmid": "33266410",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Case-control study (2,502 CRC cases, 2,538 controls) linking higher total dietary polyamines (OR 0.60), putrescine (OR 0.35), and spermidine (OR 0.79) to lower colorectal cancer risk (with spermine alone OR 1.58).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hirano et al., 2021, Med Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33562765/",
+          "doi": "10.3390/medsci9010008",
+          "pmid": "33562765",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Review summarizing consensus that dietary polyamine intake does not induce cancer in healthy individuals and generally promotes cardiometabolic, hepatic, renal, and cognitive health.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Schroeder et al., 2021, Cell Rep",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33852843/",
+          "doi": "10.1016/j.celrep.2021.108985",
+          "pmid": "33852843",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Confirmed dietary spermidine crosses the blood-brain barrier in mice—but enhances hippocampal eIF5A hypusination, mitochondrial respiration, and cognition, and predicts reduced cognitive impairment in humans.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hofer et al., 2021, Autophagy",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34105442/",
+          "doi": "10.1080/15548627.2021.1933299",
+          "pmid": "34105442",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Reviews how dietary spermidine replenishes aging tissue pools and promotes macroautophagy, eIF5A hypusination, and cerebral mitochondrial function.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Nagata et al., 2024, Br J Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37964604/",
+          "doi": "10.1017/S0007114523002465",
+          "pmid": "37964604",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Takayama cohort (n = 29,079 Japanese adults) finding no significant association between total dietary polyamine intake and all-cause or CVD mortality.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "((\"dietary spermidine\" OR \"dietary polyamines\"[ti]) AND (mortality OR cardiovascular OR longevity OR cancer)) OR (polyamines[ti] AND \"blood-brain barrier\")",
+          "result_count": 8,
+          "summary": "Retrieved Eisenberg et al. 2016 (Nat Med, PMID 27841876), Schroeder et al. 2021 (Cell Rep, PMID 33852843), Hirano et al. 2021 (PMID 33562765), and Hofer et al. 2021 (PMID 34105442)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Kiechl[au] AND spermidine AND mortality) OR (\"dietary polyamine*\"[ti] AND (colorectal OR cancer OR adenoma)) OR (polyamine*[ti] AND \"blood-brain barrier\" AND (Shin[au] OR Poduslo[au] OR permeability))",
+          "result_count": 10,
+          "summary": "Retrieved Kiechl et al. 2018 (PMID 29955838), Nagata et al. 2024 (PMID 37964604), Huang et al. 2020 (PMID 33266410), Vargas et al. 2015 (PMID 26135350), Vargas et al. 2012 (PMID 22648715), and Glantz et al. 1996 (PMID 8983332)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0644",
+      "proposed_mechanism": "Shared lipophilic carbon spacers (CH2, CH, or branched aliphatic side chains) separating acidic and amino groups confer direct cellular and neural inhibitory properties.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "animal_in_vivo",
+      "confidence": "high",
+      "phenomenon_rationale": "Only isolated pieces of Peat's sweeping chemical-class generalization hold true, while several of his named compounds act in the **exact opposite** direction. Confirmed subsets: β-alanine (β-aminopropanoic acid) and taurine genuinely activate inhibitory glycine and/or GABA_A receptors ([Schmieden et al., 1993, Science](https://pubmed.ncbi.nlm.nih.gov/8211147/); [Oja & Saransaari, 2017, Adv Exp Med Biol](https://pubmed.ncbi.nlm.nih.gov/28849446/); [Kilb & Fukuda, 2017, Front Cell Neurosci](https://pubmed.ncbi.nlm.nih.gov/29123472/)—note taurine can be depolarizing in immature cortex); in Peat's cited rodent experiments, individual branched-chain amino acids (valine, leucine, isoleucine) raised picrotoxin seizure latency whereas a balanced amino acid infusion (Vamin-Glucose) did not ([Skeie et al., 1994, Pharmacol Biochem Behav](https://pubmed.ncbi.nlm.nih.gov/8029279/)); and ε-aminocaproic acid (EACA) inhibits plasmin-dependent invasion ([Stie & Fox, 2012, Microbiology](https://pubmed.ncbi.nlm.nih.gov/21998162/)). Refuted class claims: (1) **EACA is NOT an inhibitory/antiseizure glycine analog**—it is a competitive **antagonist** of glycine receptors that promotes **convulsive seizures** ([Lecker et al., 2012, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/23187124/)); (2) **L-proline** activates excitatory NMDA/AMPA glutamate receptors, blocks GAD to impair GABAergic inhibition, and causes seizures in hyperprolinemia ([Henzi et al., 1992, Mol Pharmacol](https://pubmed.ncbi.nlm.nih.gov/1349155/); [Crabtree et al., 2016, Cell Rep](https://pubmed.ncbi.nlm.nih.gov/27705802/); [Kaur et al., 2021, Metab Brain Dis](https://pubmed.ncbi.nlm.nih.gov/34037900/)); and (3) a systematic review of all 11 preclinical and clinical BCAA-seizure studies found **contradictory** results—antiseizure in acute chemoconvulsant models like picrotoxin, but **pro-seizure and neurotoxic** in genetic absence epilepsy and methionine sulfoximine models ([Gruenbaum et al., 2019, CNS Drugs](https://pubmed.ncbi.nlm.nih.gov/31313139/))—and human intracranial microdialysis revealed 1.5–3-fold elevated extracellular BCAAs in seizure-onset zones with isoleucine rising 3 hours *before* spontaneous seizures ([Ong et al., 2021, Epilepsia](https://pubmed.ncbi.nlm.nih.gov/33949690/)).",
+      "mechanism_rationale": "Peat's proposed unifying structure-activity mechanism—that lipophilic aliphatic carbon spacers separating acid and amino groups confer shared neural/cellular inhibitory activity—is pharmacologically refuted. Inhibitory amino acid receptors rely on stringent steric and aromatic ligand-binding pockets (e.g., α1 GlyR positions 159–161 discriminate sharply between glycine, β-alanine, and GABA; [Schmieden et al., 1993, Science](https://pubmed.ncbi.nlm.nih.gov/8211147/)), which is why structurally adjacent ω-amino acids exert opposite actions: glycine, β-alanine, and taurine act as GlyR agonists ([Oja & Saransaari, 2017, Adv Exp Med Biol](https://pubmed.ncbi.nlm.nih.gov/28849446/)), whereas longer-chain ε-aminocaproic acid (EACA) acts as a competitive **GlyR antagonist** causing seizures ([Lecker et al., 2012, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/23187124/)) and exerts its anti-invasive/antifibrinolytic actions strictly by blocking lysine-binding sites on plasminogen/plasmin ([Stie & Fox, 2012, Microbiology](https://pubmed.ncbi.nlm.nih.gov/21998162/); [Ray et al., 2001, Blood Coagul Fibrinolysis](https://pubmed.ncbi.nlm.nih.gov/11302475/)). Likewise, BCAAs do not act as direct lipophilic glycine/GABA receptor agonists; their variable seizure effects involve glutamate-glutamine-ammonia transamination, mTOR signaling, and competitive blood-brain barrier transport against aromatic amino acids (which also explains why a balanced infusion containing competing large neutral amino acids lacked the acute picrotoxin effect in [Skeie et al., 1994, Pharmacol Biochem Behav](https://pubmed.ncbi.nlm.nih.gov/8029279/); [Gruenbaum et al., 2019, CNS Drugs](https://pubmed.ncbi.nlm.nih.gov/31313139/)).",
+      "field_first_primary_year": 1992,
+      "field_consensus_year": 2019,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Peat's 2003–2010 hypothesis uniting glycine, GABA, β-alanine, proline, EACA, taurine, and BCAAs under a single 'lipophilic carbon-spacer' inhibitory/anti-invasive/anti-angiogenic rule is an idiosyncratic synthesis never adopted by pharmacology, undermined prior to publication by glycine-receptor ligand specificity ([Schmieden et al., 1993, Science](https://pubmed.ncbi.nlm.nih.gov/8211147/)) and proline's excitatory pharmacology ([Henzi et al., 1992, Mol Pharmacol](https://pubmed.ncbi.nlm.nih.gov/1349155/)), and further refuted afterward by EACA's glycine-receptor antagonism ([Lecker et al., 2012, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/23187124/)) and mixed/pro-seizure BCAA evidence ([Gruenbaum et al., 2019, CNS Drugs](https://pubmed.ncbi.nlm.nih.gov/31313139/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Henzi et al., 1992, Mol Pharmacol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1349155/",
+          "doi": null,
+          "pmid": "1349155",
+          "pub_year": 1992,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Showed L-proline activates excitatory NMDA and non-NMDA glutamate receptors and drives Ca2+ influx, refuting its inclusion as an inhibitory anti-excitatory glycine analog.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Schmieden et al., 1993, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8211147/",
+          "doi": "10.1126/science.8211147",
+          "pmid": "8211147",
+          "pub_year": 1993,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Demonstrated strict aromatic pocket selectivity at alpha1 glycine receptors discriminating between glycine, beta-alanine (0.7 mM EC50), and GABA (inactive at wild-type alpha1 GlyR).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Skeie et al., 1994, Pharmacol Biochem Behav",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8029279/",
+          "doi": "10.1016/0091-3057(94)90504-5",
+          "pmid": "8029279",
+          "pub_year": 1994,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat's cited study (SRC-1219): individual BCAAs raised rat picrotoxin seizure latency whereas balanced Vamin-Glucose did not, though authors emphasized unknown mechanism specific to BCAAs.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ray et al., 2001, Blood Coagul Fibrinolysis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11302475/",
+          "doi": "10.1097/00001721-200103000-00007",
+          "pmid": "11302475",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Clinical RCT confirming EACA acts as an antifibrinolytic plasmin inhibitor/alpha2-antiplasmin releaser rather than via inhibitory amino acid receptors.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Stie & Fox, 2012, Microbiology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21998162/",
+          "doi": "10.1099/mic.0.051524-0",
+          "pmid": "21998162",
+          "pub_year": 2012,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Shows lysine analog EACA blocks plasmin-dependent endothelial barrier invasion specifically by inhibiting plasmin(ogen) lysine binding.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lecker et al., 2012, J Clin Invest",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23187124/",
+          "doi": "10.1172/JCI63375",
+          "pmid": "23187124",
+          "pub_year": 2012,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Proved EACA and tranexamic acid are competitive ANTAGONISTS of inhibitory glycine receptors, explaining antifibrinolytic-induced convulsive seizures—directly refuting Peat's inhibitory classification of EACA.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Crabtree et al., 2016, Cell Rep",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27705802/",
+          "doi": "10.1016/j.celrep.2016.09.029",
+          "pmid": "27705802",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Demonstrated elevated L-proline disrupts GABAergic inhibition via competitive GAD blockade.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kilb & Fukuda, 2017, Front Cell Neurosci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29123472/",
+          "doi": "10.3389/fncel.2017.00328",
+          "pmid": "29123472",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Reviews taurine's actions on glycine, GABA_A, and GABA_B receptors, noting context-dependent depolarizing/excitatory signaling in immature cortex.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Oja & Saransaari, 2017, Adv Exp Med Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28849446/",
+          "doi": "10.1007/978-94-024-1079-2_8",
+          "pmid": "28849446",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Confirms extracellular taurine inhibits neuronal firing via GABA and glycine receptors.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gruenbaum et al., 2019, CNS Drugs",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31313139/",
+          "doi": "10.1007/s40263-019-00650-2",
+          "pmid": "31313139",
+          "pub_year": 2019,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Systematic review of all 11 BCAA-seizure studies finding antiseizure effects in some models but pro-seizure and neurotoxic effects in genetic absence epilepsy and methionine sulfoximine models, mediated via glutamate/ammonia/mTOR/LAT1 transport.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ong et al., 2021, Epilepsia",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33949690/",
+          "doi": "10.1111/epi.16920",
+          "pmid": "33949690",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Human intracranial microdialysis in 30 refractory epilepsy patients showing extracellular BCAAs elevated 1.5-3-fold in seizure-onset zones and isoleucine rising 3 h before spontaneous seizures.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kaur et al., 2021, Metab Brain Dis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34037900/",
+          "doi": "10.1007/s11011-021-00757-w",
+          "pmid": "34037900",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Clinical hyperprolinemia presenting with refractory metabolic seizures.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"branched-chain amino acids\" AND (seizure OR epilepsy) AND (Yudkoff[au] OR Gruenbaum[au] OR mechanism)) OR (\"aminocaproic acid\"[ti] AND (seizure OR angiogen* OR GABA OR glycine)) OR (\"beta-alanine\"[ti] AND \"glycine receptor\")",
+          "result_count": 8,
+          "summary": "Retrieved Schmieden et al. 1993 (Science, PMID 8211147) and clinical EACA vs TXA cardiac seizure comparative studies."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Gruenbaum[au] AND \"branched-chain\" AND seizure) OR (Lecker[au] AND \"tranexamic acid\" AND (\"aminocaproic\" OR glycine OR GABA)) OR (taurine[ti] AND (\"glycine receptor\" OR GABA) AND review[pt])",
+          "result_count": 10,
+          "summary": "Retrieved Lecker et al. 2012 (JCI, PMID 23187124) proving EACA antagonizes glycine receptors, Gruenbaum et al. 2019 (PMID 31313139), Ong et al. 2021 (PMID 33949690), Kilb & Fukuda 2017 (PMID 29123472), Oja & Saransaari 2017 (PMID 28849446), and Stie & Fox 2012 (PMID 21998162)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "((\"aminocaproic acid\"[ti] AND (tumor OR invasion OR angiogenesis OR plasmin)) OR (\"L-alanine\" AND \"glycine receptor\" AND agonist)) AND 1980:2025[dp]",
+          "result_count": 6,
+          "summary": "Retrieved Ray et al. 2001 (PMID 11302475) on EACA plasmin inhibition."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0890",
+      "proposed_mechanism": "Aspirin rapidly hydrolyzes into acetic acid and salicylic acid, and the released salicylic acid directly protects gastric and intestinal mucosa against injury from other NSAIDs and irritants while the stomach adapts over several days.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat's primary assertion—that aspirin does not inherently cause gastrointestinal ulcers at realistic human doses and that ulcer evidence is merely a high-dose animal artifact—is **flatly refuted** by large human randomized controlled trials and regulatory safety mandates, whereas two secondary sub-claims (superficial gastric adaptation and cardiovascular harm from selective COX-2 inhibitors) are **confirmed**. First, a landmark meta-analysis of 24 RCTs (~66,000 participants) proved that long-term aspirin significantly increases GI hemorrhage (2.47% vs. 1.42%, OR = 1.68, 95% CI 1.51–1.88), persisting even at low doses <163 mg/day (OR = 1.59) and modified-release formulations (OR = 1.93) ([Derry & Loke, 2000, BMJ](https://pubmed.ncbi.nlm.nih.gov/11073508/)). A subsequent systematic review of 22 RCTs of low-dose aspirin (75–325 mg/day) confirmed a **doubling of major GI bleeding** (RR = 2.07, 95% CI 1.61–2.66; [McQuaid & Laine, 2006, Am J Med](https://pubmed.ncbi.nlm.nih.gov/16887404/)). Modern clinical syntheses identify aspirin and NSAIDs as etiologic drivers in ~36% of all human peptic ulcer disease ([Vakil, 2024, JAMA](https://pubmed.ncbi.nlm.nih.gov/39466269/); [Almadi et al., 2024, Lancet](https://pubmed.ncbi.nlm.nih.gov/38885678/)), and the FDA mandates a 'Stomach bleeding warning' even on 81-mg OTC aspirin ([U.S. FDA Aspirin Label](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=M013)). Second, while human endoscopic studies confirm superficial **gastric adaptation** via enhanced mucosal regeneration during continuous aspirin use, **gastric microbleeding remained elevated throughout administration** and superficial adaptation does not abolish chronic ulcer or hemorrhage risk ([Graham & Smith, 1986, Ann Intern Med](https://pubmed.ncbi.nlm.nih.gov/3511824/); [Graham et al., 1988, Gastroenterology](https://pubmed.ncbi.nlm.nih.gov/3260568/)). Third, Peat's warning that selective COX-2 inhibitors harm rather than protect the circulatory system is strongly **confirmed**: VIGOR and APPROVe demonstrated ~2–5-fold higher myocardial infarction/thrombotic cardiovascular events with rofecoxib ([Bombardier et al., 2000, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/11087881/); [Bresalier et al., 2005, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/15713943/)), and the 754-trial CNT individual-participant-data meta-analysis confirmed coxibs increase major vascular events by 37% (RR 1.37) and major coronary events by 76% (RR 1.76) ([CNT Collaboration, 2013, Lancet](https://pubmed.ncbi.nlm.nih.gov/23726390/)).",
+      "mechanism_rationale": "Peat's mechanistic narrative captures two genuine narrow phenomena while missing the decisive pharmacology of aspirin-induced GI injury. Aspirin indeed hydrolyzes to salicylic acid—which in rat models antagonizes acute indomethacin-induced gastric COX inhibition ([Ligumsky et al., 1985, Proc Soc Exp Biol Med](https://pubmed.ncbi.nlm.nih.gov/3918312/)) and prevents indomethacin-induced small-intestinal hypermotility/lesions when given subcutaneously ([Takeuchi et al., 2001, J Physiol Paris](https://pubmed.ncbi.nlm.nih.gov/11595418/))—and human gastric mucosa undergoes superficial cellular-regeneration adaptation ([Graham et al., 1988, Gastroenterology](https://pubmed.ncbi.nlm.nih.gov/3260568/)). However, Peat ignores the defining feature separating **acetylsalicylic acid (aspirin)** from non-acetylated salicylic acid: aspirin's acetyl group **irreversibly acetylates and inactivates COX-1** in both gastric mucosa (depleting cytoprotective prostaglandins) and circulating platelets (impairing hemostasis), driving systemic ulceration and GI hemorrhage even at 75–162 mg/day and regardless of tablet dissolution, enteric coating, or superficial mucosal adaptation ([Derry & Loke, 2000, BMJ](https://pubmed.ncbi.nlm.nih.gov/11073508/); [McQuaid & Laine, 2006, Am J Med](https://pubmed.ncbi.nlm.nih.gov/16887404/); [Vakil, 2024, JAMA](https://pubmed.ncbi.nlm.nih.gov/39466269/)). Conversely, selective COX-2 inhibitors suppress endothelial prostacyclin without inhibiting platelet COX-1 thromboxane, tipping hemostasis toward acute thrombosis ([CNT Collaboration, 2013, Lancet](https://pubmed.ncbi.nlm.nih.gov/23726390/)).",
+      "field_first_primary_year": 1986,
+      "field_consensus_year": 2000,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "On the primary thesis denying aspirin's realistic-dose GI ulcerogenicity, Peat was already refuted before his 2002–2007 essay by [Graham & Smith, 1986, Ann Intern Med](https://pubmed.ncbi.nlm.nih.gov/3511824/), [Graham et al., 1988, Gastroenterology](https://pubmed.ncbi.nlm.nih.gov/3260568/), and the 66,000-patient meta-analysis of [Derry & Loke, 2000, BMJ](https://pubmed.ncbi.nlm.nih.gov/11073508/) proving major GI hemorrhage even at <163 mg/day. On the secondary sub-claim regarding COX-2 inhibitor cardiovascular harm, Peat was concurrent with emerging warnings ([Bombardier et al., 2000, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/11087881/); [Bresalier et al., 2005, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/15713943/)), directly drawing on FitzGerald et al. (2000, SRC-2933).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Ligumsky et al., 1985, Proc Soc Exp Biol Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3918312/",
+          "doi": "10.3181/00379727-178-42007",
+          "pmid": "3918312",
+          "pub_year": 1985,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's cited source (SRC-2931): high-dose intragastric salicylic acid (200-400 mg/kg) protected rat stomach against indomethacin specifically because non-acetylated salicylic acid did not inhibit COX.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Graham & Smith, 1986, Ann Intern Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3511824/",
+          "doi": "10.7326/0003-4819-104-3-390",
+          "pmid": "3511824",
+          "pub_year": 1986,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Review establishing aspirin causes dose-related gastric mucosal injury, microbleeding, and chronic gastric ulcer risk in humans even when asymptomatic.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Graham et al., 1988, Gastroenterology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3260568/",
+          "doi": null,
+          "pmid": "3260568",
+          "pub_year": 1988,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Confirmed superficial endoscopic gastric adaptation to continuous aspirin via epithelial regeneration, while proving gastric microbleeding remained elevated throughout administration.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Derry & Loke, 2000, BMJ",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11073508/",
+          "doi": "10.1136/bmj.321.7270.1183",
+          "pmid": "11073508",
+          "pub_year": 2000,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Meta-analysis of 24 RCTs (~66,000 participants) proving long-term aspirin significantly increases GI hemorrhage (OR 1.68), including doses <163 mg/day (OR 1.59) and modified-release formulations (OR 1.93).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bombardier et al., 2000, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11087881/",
+          "doi": "10.1056/NEJM200011233432103",
+          "pmid": "11087881",
+          "pub_year": 2000,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "VIGOR RCT (n = 8,076) confirming higher myocardial infarction incidence with selective COX-2 inhibitor rofecoxib vs. naproxen (0.4% vs. 0.1%), while showing 2-4%/yr upper GI events with traditional NSAIDs.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Takeuchi et al., 2001, J Physiol Paris",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11595418/",
+          "doi": "10.1016/s0928-4257(01)00009-2",
+          "pmid": "11595418",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's cited source (SRC-2932): subcutaneous aspirin protected the rat small intestine (not human stomach) from indomethacin via salicylic acid.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bresalier et al., 2005, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15713943/",
+          "doi": "10.1056/NEJMoa050493",
+          "pmid": "15713943",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "APPROVe RCT (n = 2,586) confirming rofecoxib nearly doubled confirmed thrombotic cardiovascular events vs. placebo (RR 1.92, p = 0.008).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "McQuaid & Laine, 2006, Am J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16887404/",
+          "doi": "10.1016/j.amjmed.2005.10.039",
+          "pmid": "16887404",
+          "pub_year": 2006,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Systematic review of 22 RCTs proving low-dose aspirin (75-325 mg/day) doubles major GI bleeding (RR 2.07, 95% CI 1.61-2.66).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "CNT Collaboration, 2013, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23726390/",
+          "doi": "10.1016/S0140-6736(13)60900-9",
+          "pmid": "23726390",
+          "pub_year": 2013,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Individual-participant-data meta-analysis of 754 RCTs confirming coxibs increase major vascular events (RR 1.37) and major coronary events (RR 1.76) while also confirming upper GI complications across NSAIDs.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Almadi et al., 2024, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38885678/",
+          "doi": "10.1016/S0140-6736(24)00155-7",
+          "pmid": "38885678",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Lancet Seminar affirming aspirin and NSAIDs as major causes of human peptic ulcer disease and ulcer bleeding.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Vakil, 2024, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39466269/",
+          "doi": "10.1001/jama.2024.19094",
+          "pmid": "39466269",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "JAMA Clinical Review reporting aspirin or NSAID use is an etiologic factor in ~36% of peptic ulcer disease cases in the U.S.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "U.S. FDA Aspirin Label",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=M013",
+          "doi": null,
+          "pmid": null,
+          "pub_year": 2024,
+          "source_tier": "regulator_document",
+          "stance": "refutes_phenomenon",
+          "notes": "FDA OTC Monograph M013 labeling mandating explicit 'Stomach bleeding warning' even on 81 mg low-dose aspirin products."
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Derry[au] AND Loke[au] AND aspirin AND haemorrhage) OR (McQuaid[au] AND Laine[au] AND aspirin AND bleeding) OR (Graham[au] AND aspirin AND \"gastric adaptation\") OR (Bombardier[au] AND rofecoxib AND 2000[dp]) OR (Bresalier[au] AND rofecoxib AND 2005[dp]) OR (\"Coxib and traditional NSAID Trialists\"[cn] AND 2013[dp])",
+          "result_count": 10,
+          "summary": "Retrieved Derry & Loke 2000 (PMID 11073508), McQuaid & Laine 2006 (PMID 16887404), Graham 1986/1988 (PMIDs 3511824, 3260568), VIGOR 2000 (PMID 11087881), APPROVe 2005 (PMID 15713943), and CNT 2013 (PMID 23726390)."
+        },
+        {
+          "tool_or_db": "openfda_search.py",
+          "query": "label: openfda.generic_name:\"aspirin\"",
+          "result_count": 2,
+          "summary": "Confirmed FDA OTC Monograph M013 mandates explicit Reye's syndrome and severe stomach bleeding warnings on low-dose (81 mg) and regular-strength aspirin."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-1022",
+      "proposed_mechanism": "Gamma- and delta-tocopherols directly inhibit COX-2, suppress iNOS, and preserve superoxide dismutase better than isolated alpha-tocopherol alone, whereas vitamin E's full biological spectrum depends on its long saturated side chain (absent in unsaturated tocotrienols) and is altered by manufacturing impurities.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Preclinical biochemistry, toxicology, and large human RCTs confirm several core pieces of Peat's vitamin E thesis while refuting or qualifying others. Confirmed: (1) γ- and δ-tocopherols (and mixed-tocopherol preparations) exhibit markedly stronger COX-2 inhibition, iNOS suppression, reactive-nitrogen scavenging, and cultured-myocyte cytoprotection than isolated α-tocopherol alone ([Jiang et al., 2000, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/11005841/); [Chen et al., 2002, Biochem Biophys Res Commun](https://pubmed.ncbi.nlm.nih.gov/11846411/); [Jiang, 2014, Free Radic Biol Med](https://pubmed.ncbi.nlm.nih.gov/24704972/)); (2) large randomized clinical trials of isolated α-tocopherol (400 IU/day) failed to reduce cardiovascular events or cancer—and significantly increased heart failure in HOPE-TOO (RR 1.13, p = 0.03; [Lonn et al., 2005, JAMA](https://pubmed.ncbi.nlm.nih.gov/15769967/)) and prostate cancer in SELECT (HR 1.17, p = 0.008; [Klein et al., 2011, JAMA](https://pubmed.ncbi.nlm.nih.gov/21990298/)); and (3) high-dose dietary tocotrienols indeed caused liver enlargement (increased relative liver weight at 3% diet, slight hepatocellular hypertrophy at 0.75–3%, elevated ALT/AST/GGT at 3%) in a 13-week F344 rat toxicology study (NOAEL 0.19%, ~120–130 mg/kg/day; [Nakamura et al., 2001, Food Chem Toxicol](https://pubmed.ncbi.nlm.nih.gov/11434987/)). Qualified/refuted: (1) there is no clinical-trial evidence that commercial batch viscosity/color impurity drift confounded major vitamin E trials, nor have large human outcome RCTs yet proved mixed tocopherols reduce hard cardiovascular/cancer endpoints; and (2) human clinical safety trials of tocotrienols up to 600–3,200 mg/day showed **no liver or kidney toxicity** ([Mahipal et al., 2016, Cancer Chemother Pharmacol](https://pubmed.ncbi.nlm.nih.gov/27278668/); [Shen et al., 2018, BMC Complement Altern Med](https://pubmed.ncbi.nlm.nih.gov/29954374/)), and systematic reviews document distinct neuroprotective and anti-inflammatory bioactivities of tocotrienols ([Ismail et al., 2020, Nutrients](https://pubmed.ncbi.nlm.nih.gov/32085610/); [Jiang, 2014, Free Radic Biol Med](https://pubmed.ncbi.nlm.nih.gov/24704972/)).",
+      "mechanism_rationale": "Peat's mechanistic account is partially accurate. Biochemical research robustly confirms that γ- and δ-tocopherols (and their CYP-derived carboxychromanol metabolites) directly inhibit COX-2 and 5-LOX and suppress iNOS/NF-κB signaling far more effectively than α-tocopherol ([Jiang et al., 2000, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/11005841/); [Jiang, 2014, Free Radic Biol Med](https://pubmed.ncbi.nlm.nih.gov/24704972/)). Similarly, the saturated phytyl tail of *RRR*-α-tocopherol (absent in unsaturated tocotrienols) genuinely dictates preferential recognition by hepatic α-tocopherol transfer protein (α-TTP), which is why only α-tocopherol maintains plasma concentrations to prevent classic vitamin E deficiency ataxia ([Brigelius-Flohé & Traber, 1999, FASEB J](https://pubmed.ncbi.nlm.nih.gov/10385606/); [Mustacich et al., 2007, Vitam Horm](https://pubmed.ncbi.nlm.nih.gov/17628169/); [Traber & Head, 2021, Free Radic Biol Med](https://pubmed.ncbi.nlm.nih.gov/34699937/)). However, clinical trial failures of α-tocopherol are attributed to nutrient-replete populations, lack of non-α vitamers (and α-tocopherol-induced γ-tocopherol depletion), and xenobiotic/CYP induction—not undocumented manufacturing impurity drift—and tocotrienols' unsaturated tail confers unique cellular/anti-inflammatory/neuroprotective activities rather than rendering them toxic or devoid of vitamin E-family utility at physiological doses ([Jiang, 2014, Free Radic Biol Med](https://pubmed.ncbi.nlm.nih.gov/24704972/); [Ismail et al., 2020, Nutrients](https://pubmed.ncbi.nlm.nih.gov/32085610/)).",
+      "field_first_primary_year": 1999,
+      "field_consensus_year": 2014,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Peat's 2001–2007 essay directly cited [Jiang et al., 2000, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/11005841/) and [Chen et al., 2002, Biochem Biophys Res Commun](https://pubmed.ncbi.nlm.nih.gov/11846411/) and echoed the 13-week rat liver-enlargement study of [Nakamura et al., 2001, Food Chem Toxicol](https://pubmed.ncbi.nlm.nih.gov/11434987/) and α-TTP selectivity established in [Brigelius-Flohé & Traber, 1999, FASEB J](https://pubmed.ncbi.nlm.nih.gov/10385606/). He was thus citing contemporary established/emerging literature from 1999–2002, whereas his unproven commercial-impurity-drift hypothesis and blanket dismissal of tocotrienols did not become consensus.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Brigelius-Flohé & Traber, 1999, FASEB J",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10385606/",
+          "doi": null,
+          "pmid": "10385606",
+          "pub_year": 1999,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Established hepatic alpha-TTP selectivity for RRR-alpha-tocopherol and distinct non-antioxidant/electrophile-trapping functions of gamma-tocopherol.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Jiang et al., 2000, Proc Natl Acad Sci U S A",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11005841/",
+          "doi": "10.1073/pnas.200357097",
+          "pmid": "11005841",
+          "pub_year": 2000,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat's cited source (SRC-3842): proved gamma-tocopherol and gamma-CEHC inhibit COX-2 activity and suppress iNOS in macrophages/epithelial cells far better than alpha-tocopherol.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Nakamura et al., 2001, Food Chem Toxicol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11434987/",
+          "doi": "10.1016/s0278-6915(01)00025-4",
+          "pmid": "11434987",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "13-week F344 rat oral toxicity study confirming high dietary tocotrienol (0.75-3%) increased relative liver weight, caused slight hepatocellular hypertrophy, and elevated liver enzymes (NOAEL 0.19% = 120-130 mg/kg/day).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Chen et al., 2002, Biochem Biophys Res Commun",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11846411/",
+          "doi": "10.1006/bbrc.2002.6439",
+          "pmid": "11846411",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat's cited source (SRC-3876): mixed tocopherols outperformed alpha-tocopherol alone in preserving SOD, blunting iNOS, and protecting cultured rat cardiac myocytes from hypoxia-reoxygenation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lonn et al., 2005, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15769967/",
+          "doi": "10.1001/jama.293.11.1338",
+          "pmid": "15769967",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "HOPE-TOO RCT (n = 9,541) showing 400 IU/day natural-source alpha-tocopherol did not prevent CVD or cancer and increased heart failure (RR 1.13, p = 0.03).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Mustacich et al., 2007, Vitam Horm",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17628169/",
+          "doi": "10.1016/S0083-6729(07)76001-6",
+          "pmid": "17628169",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Explains human dietary vitamin E requirements are limited to alpha-tocopherol due to hepatic alpha-TTP selectivity.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Klein et al., 2011, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21990298/",
+          "doi": "10.1001/jama.2011.1437",
+          "pmid": "21990298",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "SELECT RCT (n = 35,533) showing 400 IU/day all-rac-alpha-tocopheryl acetate increased prostate cancer risk (HR 1.17, p = 0.008).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Jiang, 2014, Free Radic Biol Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24704972/",
+          "doi": "10.1016/j.freeradbiomed.2014.03.035",
+          "pmid": "24704972",
+          "pub_year": 2014,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Comprehensive review confirming superior anti-inflammatory/COX-2/5-LOX/NF-kB inhibition by gamma- and delta-tocopherols and tocotrienols (and their long-chain carboxychromanol metabolites) vs. alpha-tocopherol.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Mahipal et al., 2016, Cancer Chemother Pharmacol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27278668/",
+          "doi": "10.1007/s00280-016-3048-0",
+          "pmid": "27278668",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Phase I human study demonstrating oral delta-tocotrienol up to 1,600 mg twice daily for 14 days caused no drug-related adverse events or hepatotoxicity.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Shen et al., 2018, BMC Complement Altern Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29954374/",
+          "doi": "10.1186/s12906-018-2263-0",
+          "pmid": "29954374",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "12-week human RCT (n = 89) proving annatto tocotrienols up to 600 mg/day had zero adverse effects on liver enzymes (AST, ALT, ALP, bilirubin) or kidney function.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ismail et al., 2020, Nutrients",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32085610/",
+          "doi": "10.3390/nu12020521",
+          "pmid": "32085610",
+          "pub_year": 2020,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_mechanism",
+          "notes": "Systematic review of 18 studies demonstrating neuroprotective, antioxidant, anti-apoptotic, and cognitive benefits of palm tocotrienol-rich fraction and alpha-tocotrienol.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Traber & Head, 2021, Free Radic Biol Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34699937/",
+          "doi": "10.1016/j.freeradbiomed.2021.10.028",
+          "pmid": "34699937",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Modern synthesis confirming alpha-tocopherol's exclusive vitamin E requirement via TTPA and preferential catabolism of non-alpha forms.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Nakamura[au] AND tocotrienol AND \"13-week\") OR (Jiang Q[au] AND 2014[dp] AND \"Natural forms of vitamin E\") OR (Lonn[au] AND 2005[dp] AND \"HOPE-TOO\") OR (Klein[au] AND 2011[dp] AND \"vitamin E\" AND prostate)",
+          "result_count": 6,
+          "summary": "Retrieved Nakamura et al. 2001 (PMID 11434987), Jiang 2014 (PMID 24704972), Lonn et al. 2005 (PMID 15769967), and Klein et al. 2011 (PMID 21990298)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Traber[au] AND \"alpha-tocopherol transfer protein\" AND review[pt]) OR (tocotrienol*[ti] AND safety[ti] AND human)",
+          "result_count": 10,
+          "summary": "Retrieved Brigelius-Flohe & Traber 1999 (PMID 10385606), Mustacich et al. 2007 (PMID 17628169), Traber & Head 2021 (PMID 34699937), Mahipal et al. 2016 (PMID 27278668), Shen et al. 2018 (PMID 29954374), and Ismail et al. 2020 (PMID 32085610)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0652",
+      "proposed_mechanism": "Glycine protects the gastrointestinal mucosa against inflammatory, chemical, and stress-induced ulceration while gelatinous broth stimulates digestive secretions.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "animal_in_vivo",
+      "confidence": "high",
+      "phenomenon_rationale": "Preclinical animal models and human gastric-secretion physiology confirm narrow elements of Peat's claim, but human clinical efficacy of glycine or gelatinous beef broth for treating colitis, dysentery, peptic ulcers, or celiac disease remains **unproven** and diverges from established gastroenterology. Confirmed: (1) protein/meat peptones and broths genuinely stimulate human gastrin release and gastric acid secretion ([Feldman et al., 1981, JAMA](https://pubmed.ncbi.nlm.nih.gov/6894624/)); (2) in **rodents**, oral glycine protects against stress-, indomethacin-, and ethanol-induced gastric ulcers ([Tariq & Al Moutaery, 1997, Res Commun Mol Pathol Pharmacol](https://pubmed.ncbi.nlm.nih.gov/9344231/)) and 5% dietary glycine prevents and ameliorates TNBS- and DSS-induced chemical colitis ([Tsune et al., 2003, Gastroenterology](https://pubmed.ncbi.nlm.nih.gov/12949723/)); and (3) bone broth attenuates colonic inflammation in murine DSS colitis and is reviewed as a nutrient-dense adjunct meriting clinical study ([Mar-Solís et al., 2021, Medicina](https://pubmed.ncbi.nlm.nih.gov/34833355/); [Matar et al., 2025, Dig Dis Sci](https://pubmed.ncbi.nlm.nih.gov/40180691/)). Unsubstantiated in human clinical disease: no randomized human clinical trials establish glycine or gelatinous beef broth as effective treatment for human inflammatory bowel disease, infectious dysentery, peptic ulcer disease (caused primarily by *H. pylori* and NSAIDs/aspirin and healed in 80–100% of cases by acid suppression and *H. pylori* eradication; [Kamada et al., 2021, J Gastroenterol](https://pubmed.ncbi.nlm.nih.gov/33620586/); [Vakil, 2024, JAMA](https://pubmed.ncbi.nlm.nih.gov/39466269/); [Almadi et al., 2024, Lancet](https://pubmed.ncbi.nlm.nih.gov/38885678/)), or **celiac disease**—a permanent gluten-driven autoimmune enteropathy whose sole proven therapy is a strict lifelong gluten-free diet ([Rubio-Tapia et al., 2023, Am J Gastroenterol](https://pubmed.ncbi.nlm.nih.gov/36602836/)).",
+      "mechanism_rationale": "Peat's dual mechanism is partially supported in preclinical models yet contains an unacknowledged internal physiological contradiction. In rodents, L-glycine genuinely protects gastric and colonic mucosa by activating glycine-gated chloride channels on macrophages/inflammatory cells to blunt Ca²⁺ influx, ROS, TNF-α, IL-1β, and neutrophil infiltration while preserving gastric mucus and nonprotein sulfhydryls ([Tariq & Al Moutaery, 1997, Res Commun Mol Pathol Pharmacol](https://pubmed.ncbi.nlm.nih.gov/9344231/); [Zhong et al., 2003, Curr Opin Clin Nutr Metab Care](https://pubmed.ncbi.nlm.nih.gov/12589194/); [Tsune et al., 2003, Gastroenterology](https://pubmed.ncbi.nlm.nih.gov/12949723/)). Separately, meat/peptone broths genuinely stimulate gastrin and gastric acid secretion ([Feldman et al., 1981, JAMA](https://pubmed.ncbi.nlm.nih.gov/6894624/)). Crucially, however, Peat's own cited glycine review ([Zhong et al., 2003, Curr Opin Clin Nutr Metab Care](https://pubmed.ncbi.nlm.nih.gov/12589194/)) and [Tariq & Al Moutaery, 1997, Res Commun Mol Pathol Pharmacol](https://pubmed.ncbi.nlm.nih.gov/9344231/) explicitly report that L-glycine **inhibits** gastric secretion—the opposite direction of beef broth's secretagogue action—and stimulating gastric acid secretion works *against* rather than in favor of healing active human peptic ulcers ([Vakil, 2024, JAMA](https://pubmed.ncbi.nlm.nih.gov/39466269/)). Nor does mucosal glycine signaling eliminate *Shigella*/amebic dysentery pathogens or reverse HLA-restricted anti-gluten autoimmunity in celiac disease ([Rubio-Tapia et al., 2023, Am J Gastroenterol](https://pubmed.ncbi.nlm.nih.gov/36602836/)).",
+      "field_first_primary_year": 1981,
+      "field_consensus_year": 2023,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Although Peat's 2003–2010 essay drew on contemporary rodent studies showing glycine reduces experimental ulcers and colitis ([Tariq & Al Moutaery, 1997, Res Commun Mol Pathol Pharmacol](https://pubmed.ncbi.nlm.nih.gov/9344231/); [Tsune et al., 2003, Gastroenterology](https://pubmed.ncbi.nlm.nih.gov/12949723/)) and classic meat-broth gastric-secretion physiology ([Feldman et al., 1981, JAMA](https://pubmed.ncbi.nlm.nih.gov/6894624/)), mainstream clinical gastroenterology has never adopted glycine or gelatinous beef broth as clinical treatments for human colitis, dysentery, peptic ulcer disease ([Vakil, 2024, JAMA](https://pubmed.ncbi.nlm.nih.gov/39466269/)), or celiac disease ([Rubio-Tapia et al., 2023, Am J Gastroenterol](https://pubmed.ncbi.nlm.nih.gov/36602836/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Feldman et al., 1981, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6894624/",
+          "doi": null,
+          "pmid": "6894624",
+          "pub_year": 1981,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Human physiological trial proving protein/peptone meals robustly stimulate gastric acid output (55% of peak pentagastrin response) and serum gastrin release.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Tariq & Al Moutaery, 1997, Res Commun Mol Pathol Pharmacol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9344231/",
+          "doi": null,
+          "pmid": "9344231",
+          "pub_year": 1997,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Rat study showing glycine dose-dependently INHIBITS gastric secretion while protecting against stress-, indomethacin-, and ethanol-induced gastric mucosal lesions.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Zhong et al., 2003, Curr Opin Clin Nutr Metab Care",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12589194/",
+          "doi": "10.1097/00075197-200303000-00013",
+          "pmid": "12589194",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's cited review (SRC-1207/1208): reviews preclinical glycine cytoprotection against chemical/stress ulcers via macrophage chloride channels while explicitly reporting glycine inhibits gastric secretion.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Tsune et al., 2003, Gastroenterology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12949723/",
+          "doi": "10.1016/s0016-5085(03)01067-9",
+          "pmid": "12949723",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Rat study showing 5% dietary glycine prevented and ameliorated TNBS- and DSS-induced chemical colitis by inhibiting colonic TNF-alpha, IL-1beta, CINC, and MIP-2.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kamada et al., 2021, J Gastroenterol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33620586/",
+          "doi": "10.1007/s00535-021-01769-0",
+          "pmid": "33620586",
+          "pub_year": 2021,
+          "source_tier": "regulator_document",
+          "stance": "qualifies_phenomenon",
+          "notes": "JSGE evidence-based clinical practice guidelines establishing H. pylori eradication, NSAID withdrawal, and acid suppression (PPIs/vonoprazan) as standard peptic ulcer therapy, with no role for glycine/broth.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Mar-Solís et al., 2021, Medicina",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34833355/",
+          "doi": "10.3390/medicina57111138",
+          "pmid": "34833355",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Murine DSS ulcerative colitis model showing anti-inflammatory effects of bone broth in mice.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Rubio-Tapia et al., 2023, Am J Gastroenterol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36602836/",
+          "doi": "10.14309/ajg.0000000000002075",
+          "pmid": "36602836",
+          "pub_year": 2023,
+          "source_tier": "regulator_document",
+          "stance": "refutes_phenomenon",
+          "notes": "American College of Gastroenterology clinical guideline update establishing strict lifelong gluten-free diet as the required treatment for celiac disease, with no evidence supporting broth or glycine.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Almadi et al., 2024, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38885678/",
+          "doi": "10.1016/S0140-6736(24)00155-7",
+          "pmid": "38885678",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Lancet review affirming H. pylori eradication and acid suppression (PPIs) as standard management of peptic ulcer disease.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Vakil, 2024, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39466269/",
+          "doi": "10.1001/jama.2024.19094",
+          "pmid": "39466269",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "JAMA review showing acid suppression with PPIs heals 80-100% of human peptic ulcers—contrasting with Peat's framing of stimulating gastric acid secretion for ulcer disease.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Matar et al., 2025, Dig Dis Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40180691/",
+          "doi": "10.1007/s10620-025-08997-x",
+          "pmid": "40180691",
+          "pub_year": 2025,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Recent review highlighting preclinical gut-barrier and anti-inflammatory potential of bone broth amino acids (glutamine, glycine, proline) while calling for human clinical research.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(glycine[ti] AND (colitis[ti] OR ulcer[ti] OR gastric[ti])) OR (\"bone broth\"[ti] AND (colitis OR \"inflammatory bowel\" OR celiac))",
+          "result_count": 8,
+          "summary": "Retrieved Mar-Solis et al. 2021 (PMID 34833355) and Matar et al. 2025 (Dig Dis Sci, PMID 40180691)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Tsune[au] AND glycine AND colitis) OR (Tariq[au] AND glycine AND ulcer AND 1997[dp]) OR (Rubio-Tapia[au] AND \"celiac disease\" AND guideline) OR (peptone[ti] AND (gastrin OR \"gastric acid\"))",
+          "result_count": 10,
+          "summary": "Retrieved Tsune et al. 2003 (PMID 12949723), Tariq & Al Moutaery 1997 (PMID 9344231), Rubio-Tapia et al. 2023 ACG guideline (PMID 36602836), and Feldman et al. 1981 (JAMA, PMID 6894624)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"peptic ulcer\"[ti] AND (\"Helicobacter pylori\" OR NSAID) AND review[pt] AND 2015:2025[dp])",
+          "result_count": 6,
+          "summary": "Retrieved Almadi et al. 2024 (Lancet, PMID 38885678), Vakil 2024 (JAMA, PMID 39466269), and Kamada et al. 2021 JSGE guideline (PMID 33620586)."
+        }
+      ]
+    }
+  ]
+}

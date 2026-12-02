@@ -1,0 +1,495 @@
+{
+  "sources": [
+    {
+      "source_id": "SRC-0630",
+      "doi": null,
+      "pmid": "6018063",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/6018063/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Kelly PJ, Jowsey J, Riggs BL, Elveback LR (1967, J Lab Clin Med 69(1):110-115; PMID 6018063). Pre-abstract 1967 MEDLINE record on serum phosphate concentration and bone resorption in osteoporosis; no abstract or open full text is retrievable. NOTE: In sugar-issues ref_index 11, Peat concatenated six separate references into one block, ending with Macchioni L, Corazzi T, Davidescu M, Francescangeli E, Roberti R, Corazzi L (2010, Mol Cell Biochem 341(1-2):149-157; PMID 20352475; DOI 10.1007/s11010-010-0446-1), which is the paper Peat actually cited inline in CLM-0501. Independently retrieved PubMed abstract of Macchioni et al. (2010) shows that NaN3-induced Complex IV inhibition (not Complex I/III inhibition or fatty-acid oxidation) caused cytochrome c release in brain mitochondria, that oxidized cyt c exhibited stronger hydrophobic cardiolipin binding than reduced cyt c in liposomes, and that free fatty acids (palmitate < linoleate < oleate) complexed exclusively with reduced cyt c, hypothesized to promote dislocation from cardiolipin during Complex IV block or hypoxia.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 6018063",
+          "result_count": 1,
+          "summary": "Confirmed PubMed metadata for Kelly et al. (1967, J Lab Clin Med 69:110-115); abstract is null."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Relationship between serum phosphate concentration and bone resorption in osteoporosis\" Kelly Jowsey 1967",
+          "result_count": 5,
+          "summary": "Confirmed bibliographic indexing of Kelly et al. (1967) only; no digitized abstract or open full text available."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Macchioni[au] AND \"Cytochrome c redox state\" AND 2010[dp]",
+          "result_count": 1,
+          "summary": "Retrieved actual inline-cited paper Macchioni et al. (2010, Mol Cell Biochem 341:149-157; PMID 20352475, DOI 10.1007/s11010-010-0446-1) with full PubMed abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0501",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "DB source SRC-0630 (Kelly et al. 1967, PMID 6018063) is a metadata-only pre-abstract osteoporosis/phosphate paper linked to CLM-0501 solely due to a concatenated 6-reference paragraph in sugar-issues ref_index 11; no abstract or full text of Kelly (1967) is retrievable. Against Peat's actual inline citation in sugar-issues P1—Macchioni et al. (2010, PMID 20352475), located at the end of ref_index 11—Peat substantially extrapolates and misreads the paper: Macchioni et al. found oxidized cyt c binds cardiolipin more hydrophobically than reduced cyt c and that FFAs (palmitate < linoleate < oleate) bind reduced cyt c during pharmacological NaN3 Complex IV block or hypoxia, but did NOT show that fatty acid oxidation impairs Complex IV, causes mitochondrial dissolution, reduces whole-cell hydrophobicity via soap-like 'wetness,' or that released reduced cyt c triggers cellular apoptosis."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0640",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "unretrievable",
+      "source_findings_summary": "Inline author-only citation ('starting with Nasonov') in sugar-issues P1 without a specific publication title, year, or bibliography entry. Refers to Russian cytologist Dmitrii N. Nasonov's sorption/paranecrosis theory (e.g., Nasonov & Aleksandrov 1940; Nasonov 1959/1962 Local Reaction of Protoplasm and Gradual Excitation, NSF/IPST translation). Neither the original Russian texts nor the 1962 English monograph could be retrieved in open full text or PubMed; a peer-reviewed secondary summary (Matveev 2005, Cell Mol Biol 51(8):715-723; PMID 16359621) confirms Nasonov's Universal Cellular Reaction involved reversible protein structural shifts altering viscosity, vital-dye binding, and exposure of hydrophobic protein domains during excitation/injury.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Nasonov\" \"Local Reaction of Protoplasm\" OR \"paranecrosis\" hydrophobicity denaturation excitation",
+          "result_count": 6,
+          "summary": "Confirmed bibliographic details of Nasonov's 1959/1962 monograph and Matveev's secondary interpretation; no open primary full text retrieved."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Local Reaction of Protoplasm and Gradual Excitation\" Nasonov 1962 archive.org OR hathitrust",
+          "result_count": 3,
+          "summary": "Confirmed catalog records (NLM/university catalogs) for the 1962 NSF Jerusalem translation without openly retrievable full text."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Matveev[au] AND Nasonov",
+          "result_count": 1,
+          "summary": "Retrieved peer-reviewed secondary overview Matveev (2005, PMID 16359621) summarizing Nasonov's Universal Cellular Reaction and cell hydrophobicity concept."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0501",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Peat cites only the surname 'Nasonov' without specifying a publication, and Nasonov's original Russian monographs (1940, 1959/1962 translation) are not retrievable in full text or PubMed abstract. Secondary peer-reviewed summary (Matveev 2005, PMID 16359621) confirms Nasonov's school linked cellular excitation/injury to reversible protein conformational shifts altering vital-dye binding and cellular hydrophobicity, but provides no support for Peat's claim that soap-like fatty acids and fatty acid oxidation wet cells and trigger reduced-cytochrome-c apoptosis."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0918",
+      "doi": null,
+      "pmid": "9190222",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9190222/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Kogan AKh, Grachev SV, Eliseeva SV, Bolevich S (1997, Izv Akad Nauk Ser Biol (2):204-217; PMID 9190222). Russian experimental study with verified English PubMed abstract testing direct and whole-body CO2 exposure at physiological (37.0 mm Hg) and hypercapnic (60 or 146 mm Hg, i.e., ~5%-20% CO2) tensions on blood phagocytes and alveolar macrophages from 96 humans and visceral tissues/liver mitochondria from 186 mice. Reported potent inhibition of active oxygen forms (ROS) generation partially via NADPH-oxidase inhibition, ending with a brief speculative remark on evolutionary oxygen adaptation and analyzing the global bioecological problem of increasing atmospheric CO2.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 9190222",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata and full English abstract for Kogan et al. (1997)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1039",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Kogan et al. (1997) tested cellular/mitochondrial ROS inhibition at pCO2 37–146 mm Hg (~5%–20% CO2, roughly 100–500x ambient atmospheric levels) and added only a single passing sentence mentioning 'analysis of the global bioecological problem, such as ever increasing CO2 content in the atmosphere.' Peat massively extrapolates this laboratory ROS assay to claim global warming and atmospheric CO2 advance planetary biological metabolism toward new biological forms (Vernadsky's Noosphere), while Kogan et al. say nothing about ecosystem collapse or multi-generational sterility."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0932",
+      "doi": "10.1017/s0317167100119481",
+      "pmid": "487296",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/487296/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Karpati G, Klassen G, Tanser P (1979, Can J Neurol Sci 6(2):105-112; PMID 487296, DOI 10.1017/s0317167100119481). In vivo forearm arteriovenous metabolism study of 6 patients with chronic partial denervation (4 ALS, 1 Charcot-Marie-Tooth, 1 lower motor neuron disease) vs 6 controls. At rest, chronically denervated forearm muscles exhibited increased oxygen utilization, elevated lactate output (worsening further during exercise with elevated arterial lactate), a tendency toward increased arterial uptake of glucose and long-chain fatty acids per 100 mL tissue, and unimpaired fatty acid oxidation. Authors attributed the abnormally high lactate generation to concurrent regional muscle ischemia possibly caused by defective blood-flow autoregulation.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Karpati[au] AND \"partial chronic denervation\" AND 1979[dp]",
+          "result_count": 1,
+          "summary": "Resolved PMID 487296, DOI 10.1017/s0317167100119481, and full PubMed abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0570",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's narrow empirical observations that partially denervated human muscles display augmented resting substrate utilization, abnormally high lactate output (indicating incomplete glucose oxidation), and unimpaired fatty acid oxidation. However, Karpati et al. found increased resting oxygen utilization, did NOT measure CO2 production or toxic fatty-acid oxidative fragments, did NOT link fatty acid oxidation to muscle atrophy, and attributed excess lactate to regional ischemia from defective vascular autoregulation rather than loss of neural CO2 patterning."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0933",
+      "doi": "10.1152/ajpregu.00767.2006",
+      "pmid": "17584954",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/17584954/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Muller FL, Song W, Jang YC, Liu Y, Sabia M, Richardson A, Van Remmen H (2007, Am J Physiol Regul Integr Comp Physiol 293(3):R1159-R1168; PMID 17584954, DOI 10.1152/ajpregu.00767.2006). Demonstrated marked increases in skeletal muscle mitochondrial ROS generation across mouse models of muscle atrophy: aging (~3-fold), Sod1-/- (>2-fold), ALS mutant G93A (up to 12-fold) and H46R/H48Q (~4-fold), and surgical sciatic nerve transection (~30-fold increase 7 days post-denervation), strongly correlating with muscle mass loss and indicating mitochondrial ROS as a common factor in denervation-induced atrophy.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Muller FL[au] AND \"Denervation-induced skeletal muscle atrophy\" AND 2007[dp]",
+          "result_count": 1,
+          "summary": "Resolved PMID 17584954, DOI 10.1152/ajpregu.00767.2006, and full PubMed abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0570",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Strongly supports Peat's point that skeletal muscle denervation dramatically elevates mitochondrial ROS production (~30-fold by day 7) in strong correlation with muscle atrophy. However, Muller et al. did NOT examine CO2 production, glucose vs fatty-acid oxidation partitioning, 'toxic oxidative fragments of fatty acids,' or patterned cortical/nervous regulation of local CO2."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1333",
+      "doi": "10.1002/(sici)1096-9136(1998120)15:4+<s60::aid-dia736>3.3.co;2-a",
+      "pmid": "9868995",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9868995/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Muggeo M (1998, Diabet Med 15 Suppl 4:S60-S62; PMID 9868995). Clinical review stating that 'Persistent hyperglycaemia is the underlying pathogenic factor responsible for chronic diabetic complications in Type 1 and Type 2 diabetes mellitus,' noting that delayed diagnosis of Type 2 diabetes (5–12 years) permits hyperglycemia—interacting with dyslipidemia, obesity, insulin resistance, hypertension, and lifestyle factors—to drive high rates of retinopathy (15–20%), nephropathy (15–20%), cardiovascular disease (~10%), and neuropathy (~10%) already present at diagnosis.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 9868995",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI, and full abstract for Muggeo (1998)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0686",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Adversarial citation: Peat explicitly cites Muggeo (1998) solely to exemplify the mainstream medical thesis he disputes ('the argument is made (e.g., Muggeo, 1998) that it is the hyperglycemia that causes problems...'). Muggeo's abstract accurately matches this attribution by opening with 'Persistent hyperglycaemia is the underlying pathogenic factor responsible for chronic diabetic complications' and citing retinopathy, nephropathy, neuropathy, and cardiovascular disease (though Muggeo treats hypertension as an associated comorbidity and does not explicitly mention dementia or gangrene in the abstract). Per DEC-005, accurately cited adversarial references are not scored as own-source contradictions."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1334",
+      "doi": "10.1016/0306-3623(93)90016-q",
+      "pmid": "8482510",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8482510/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Uezu Y, Murakami K (1993, Gen Pharmacol 24(1):95-100; PMID 8482510, DOI 10.1016/0306-3623(93)90016-q). Experimental rat study showing cerebrovascular Evans blue extravasation significantly increased during insulin-induced hypoglycemia and during 2-deoxy-glucose-induced intracellular glycopenia in both diabetic and nondiabetic rats, whereas hyperinsulinemia with fixed (clamped) blood glucose caused no permeability increase. Concluded acute hypoglycemia and/or intracellular glycopenia drives acute cerebrovascular permeability increases.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 8482510",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI, and full abstract for Uezu & Murakami (1993)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0686",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Accurately supports Peat's narrow sub-observation that acute insulin-induced cerebrovascular permeability increases in rats are reproduced by 2-deoxy-glucose (intracellular glycopenia) and abolished when blood glucose is clamped during hyperinsulinemia. However, Uezu & Murakami studied only acute blood-brain barrier permeability during experimental hypoglycemia/2-DG in rats—not renal capillaries, chronic diabetic retinopathy/nephropathy/neuropathy, beta-cell failure, or in vitro lactic acid artifacts—and never argued that chronic diabetic complications stem from intracellular glycopenia rather than chronic hyperglycemia."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1336",
+      "doi": "10.1007/s002680020038",
+      "pmid": "11338013",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/11338013/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Kössi J, Vähä-Kreula M, Peltonen J, Risteli J, Laato M (2001, World J Surg 25(2):142-146; PMID 11338013, DOI 10.1007/s002680020038). Notes as clinical background that sucrose has been used on wounds with excellent results and minimal abnormal scarring, and tested 5.5, 15, and 25 mM sucrose in cultured normal granulation tissue, hypertrophic scar, and keloid fibroblasts. Sucrose reduced pro-alpha1(I) and pro-alpha1(III) collagen mRNA in keloid/hypertrophic scar fibroblasts and dose-dependently lowered type I collagen synthesis across all strains (while reducing type III synthesis only in normal granulation fibroblasts, where 5.5 mM raised and 15–25 mM lowered collagen mRNAs), shifting abnormal scar fibroblast collagen patterns toward normal.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 11338013",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI, and full abstract for Kössi et al. (2001)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0687",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports the background clinical observation that topical sucrose has been used in wounds with minimal abnormal scarring and demonstrates in vitro that sucrose selectively lowers type I collagen synthesis in keloid and hypertrophic scar fibroblasts toward a normal ratio. However, this cell-culture study did NOT test diabetic ulcers, post-cardiac-surgery sternal wounds, leprosy wounds, topical glucose+insulin, antibacterial efficacy vs antiseptics, or intercellular communication, and higher sucrose doses actually suppressed both type I and III collagen in normal granulation fibroblasts."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1337",
+      "doi": "10.1111/j.1524-475X.2008.00367.x",
+      "pmid": "18318812",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/18318812/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Velander P, Theopold C, Hirsch T, Bleiziffer O, Zuhaili B, Fossum M, Hoeller D, Gheerardyn R, Chen M, Visovatti S, Svensson H, Yao F, Eriksson E (2008, Wound Repair Regen 16(2):288-293; PMID 18318812, DOI 10.1111/j.1524-475X.2008.00367.x). Full-thickness chambered wound model in STZ-diabetic vs nondiabetic Yorkshire pigs. Wound-fluid glucose initially tracked serum glucose before dropping to undetectable by day 9; diabetic pigs had significantly delayed reepithelialization accompanied by marked wound IGF-1 reduction. Exposing nondiabetic wounds to a local hyperglycemic environment did not impair closure, indicating diabetic wound impairment is not caused by local hyperglycemia itself.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 18318812",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI, and full abstract for Velander et al. (2008)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0687",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports Peat's opening observation that local wound-fluid glucose decreases to undetectable levels (day 9) in diabetic wounds alongside delayed reepithelialization, and confirms local hyperglycemia does not impair nondiabetic wound closure. However, Velander et al. did NOT test topical glucose+insulin, honey, or granulated sugar, did not prove glucose disappearance halted healing, and highlighted marked local IGF-1 reduction rather than glucose depletion as the accompanying biochemical defect."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1879",
+      "doi": "10.1523/JNEUROSCI.17-23-09060.1997",
+      "pmid": "9364052",
+      "pmcid": "PMC6573585",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9364052/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Desagher S, Glowinski J, Prémont J (1997, J Neurosci 17(23):9060-9067; PMID 9364052, DOI 10.1523/JNEUROSCI.17-23-09060.1997, PMCID PMC6573585). Cultured striatal neuron study showing pyruvate (<=1 mM) strongly protected neurons from exogenous H2O2 and menadione-generated endogenous H2O2. Protection was replicated by other alpha-ketoacids including non-energy-substrate alpha-ketobutyrate, whereas neuronal energy substrate lactate failed, demonstrating that neuroprotection derived from nonenzymatic oxidative decarboxylation of alpha-ketoacids by H2O2 (stoichiometrically scavenging H2O2 into acetate, H2O, and CO2) rather than energy metabolism. At 10 mM, pyruvate lost efficacy because H+-pyruvate cotransport acidified cytosol, slowing H2O2 decarboxylation and worsening H2O2 neurotoxicity.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Desagher[au] AND pyruvate AND 1997[dp]",
+          "result_count": 1,
+          "summary": "Resolved PMID 9364052, DOI 10.1523/JNEUROSCI.17-23-09060.1997, PMCID PMC6573585, and full PubMed abstract."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Desagher\" \"Glowinski\" \"Premont\" 1997 \"J Neurosci\" \"pyruvate\" \"decarboxylation\" \"H2O2\" \"acetate\" \"CO2\"",
+          "result_count": 1,
+          "summary": "Confirmed nonenzymatic oxidative decarboxylation stoichiometrically scavenges H2O2 yielding acetate, CO2, and water, with no attribution of protection to CO2."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0743",
+          "citation_fidelity": "misrepresents",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's observation that pyruvate and non-energy-substrate alpha-ketoacids (such as alpha-ketobutyrate) protect neurons via nonenzymatic decarboxylation rather than serving as energy substrates (unlike lactate). However, Peat misrepresents the protective mechanism by omitting hydrogen peroxide altogether and inserting '(producing carbon dioxide)' as the operative protective step: in Desagher et al., nonenzymatic decarboxylation protects neurons because it directly scavenges and neutralizes toxic H2O2, NOT because liberated CO2 acts as a neuroprotectant (and high 10 mM pyruvate abolished protection via cytosolic acidification)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3656",
+      "doi": "10.1002/clc.4960170705",
+      "pmid": "8088022",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8088022/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Peat cites 'F. Z. Meerson's conception of the parasympathetic function as one of the \"stress limiting\" systems' inline without specifying a single article. Representative verified PubMed publications by F. Z. Meerson—including Meerson (1994, Clin Cardiol 17(7):362-371; PMID 8088022, DOI 10.1002/clc.4960170705), Meerson et al. (1991, Basic Res Cardiol 86(3):205-214; PMID 1877972, DOI 10.1007/BF02190541), and Meerson et al. (1991, Kosm Biol Aviakosm Med 25(2):49-53; PMID 1870315)—define the cholinergic (vagal/parasympathetic) system alongside GABAergic, opioidergic, and adenosinergic systems as 'stress-limiting systems' that protect the myocardium against catecholamine toxicity, stress-induced arrhythmias, and ischemic necrosis.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Meerson[au] AND \"stress-limiting\") OR (Meerson FZ[au] AND parasympathetic AND stress)",
+          "result_count": 6,
+          "summary": "Retrieved verified Meerson publications defining the cholinergic/vagal stress-limiting system (PMIDs 8088022, 1877972, 1870315, 3159399)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0978",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Accurately reflects F. Z. Meerson's published concept (e.g., Meerson 1994, PMID 8088022; Meerson et al. 1991, PMID 1877972) classifying the cholinergic/vagal system as a myocardial 'stress-limiting system' that opposes catecholamine injury and arrhythmias. However, Meerson did NOT propose Peat's isolated-mitochondria alpha-ketoglutarate/CO2 ATP-conservation mechanism, nor did Meerson argue Peat's second-tier organ-level thesis that parasympathetic mediators (ACh, histamine, serotonin) starve organs of blood flow and drive pathological lactic-acid glycolysis."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3829",
+      "doi": null,
+      "pmid": "2683762",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/2683762/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Wagner JC (1989, Am J Hosp Pharm 46(10):2059-2067; PMID 2683762). Sports-pharmacy review of ergogenic drug abuse in athletics (alcohol, amphetamines, anabolic steroids, beta-blockers, caffeine, cocaine, growth hormone, etc.). Contains the exact summary sentence: 'Caffeine improves the efficiency of fuel use and reduces fatigue; its use has been banned by several athletic organizations.'",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 2683762",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata and abstract for Wagner (1989)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1009",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Verbatim supports Peat's narrow P10 quotation ('Caffeine improves the efficiency of fuel use and reduces fatigue'), but provides zero evidence for Peat's central thesis in CLM-1009 that fasting caffeine drops blood glucose to provoke compensatory adrenaline causing anxiety and pressor spikes, that plain water spikes blood pressure while carbohydrate meals lower it, or that modest coffee with milk/cream relieves hypoglycemic symptoms in everyday activities."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3838",
+      "doi": null,
+      "pmid": "1204863",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/1204863/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Krasil'nikov VG (1975, Fiziol Zh SSSR Im I M Sechenova 61(10):1531-1538; PMID 1204863). Russian experimental study with verified English PubMed abstract evaluating intracarotid injections of vasoactive substances in hemodynamically isolated, constant-flow perfused cat brains. Adrenaline, serotonin, and angiotensin increased cerebrovascular resistance (CVR) and decreased cerebral blood volume (CBV); isoproterenol, acetylcholine, and histamine decreased both CVR and CBV; caffeine decreased CVR and increased CBV. Discussed active capacitance-vessel responses causing measurement artifacts in cerebral blood flow/metabolism assays.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 1204863",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata and full English abstract for Krasil'nikov (1975)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1017",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Accurately summarizes Krasil'nikov's specific experimental finding that direct intracarotid caffeine reduced CVR and expanded CBV in hemodynamically isolated cat brains. However, Krasil'nikov did NOT measure brain oxidative metabolism or CO2 and did NOT attribute caffeine's isolated-brain effect to metabolic CO2 vasodilation (Peat's own speculation), nor does this isolated intracarotid cat perfusion preparation generalize to intact systemic mammalian/human cerebrovascular physiology where caffeine is a potent vasoconstrictor."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-4052",
+      "doi": "10.1098/rspb.1924.0037",
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": "https://doi.org/10.1098/rspb.1924.0037",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Inline historical attribution to A. V. Hill's 1920s 'oxygen debt' hypothesis in altitude-mortality P14 without a bibliography entry. Corresponds to Hill AV & Lupton H (1923, Q J Med 16:135-171) and Hill AV, Long CNH & Lupton H (1924, Proc R Soc Lond B 96:438-475, DOI 10.1098/rspb.1924.0037; 97:155-176, DOI 10.1098/rspb.1924.0048), which proposed that excess post-exercise oxygen consumption oxidizes ~1/5 of accumulated lactic acid to reconvert the remaining ~4/5 to glycogen. Original 1923–1924 full texts were not directly read; bibliographic records and secondary verification via Gaesser & Brooks (1984, PMID 6369064) confirm Hill's hypothesis.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"A. V. Hill\" \"oxygen debt\" 1923 1924 Lupton Long \"QJM\" OR \"Proceedings of the Royal Society\"",
+          "result_count": 5,
+          "summary": "Confirmed canonical bibliographic records for Hill & Lupton (1923, QJM 16:135-171) and Hill, Long & Lupton (1924, Proc R Soc Lond B 96/97)."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Muscular exercise, lactic acid, and the supply and utilization of oxygen\" \"Hill\" \"Lupton\" 1923 doi OR \"Proceedings of the Royal Society\" 1924 full text",
+          "result_count": 6,
+          "summary": "Confirmed Royal Society DOIs 10.1098/rspb.1924.0037 and 10.1098/rspb.1924.0048; full text not directly inspected."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Gaesser[au] AND Brooks[au] AND 1984[dp]",
+          "result_count": 1,
+          "summary": "Independently verified Hill's 1920s oxygen-debt lactic-acid hypothesis via Gaesser & Brooks (1984, Med Sci Sports Exerc, PMID 6369064)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1035",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Adversarial citation: Peat invokes A. V. Hill's 1920s oxygen-debt hypothesis solely to critique its strict equation of post-exercise O2 consumption with lactic acid disposal. Original 1923–1924 primary full texts were not directly retrieved (metadata_only), though Gaesser & Brooks (1984, PMID 6369064) independently confirms Peat's summary of Hill's classical lactic-acid oxygen-debt model."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-4077",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "unretrievable",
+      "source_findings_summary": "Yandell Henderson, 'Carbon Dioxide,' Cyclopedia of Medicine (F. A. Davis Co., 1940), cited in genes-carbon-dioxide-adaptation ref_index 2. The original 1940 print encyclopedia chapter is not indexed in PubMed and is not openly digitized in full text online. Historical records confirm Henderson advocated CO2/carbogen resuscitation for CO poisoning, neonatal asphyxia, surgical shock, and anesthesia, and described CO2 as the 'chief hormone.' NOTE: Peat's ref_index 2 also concatenated a second distinct reference—Boljevic S, Kogan AH, Gracev SV, Jelisejeva SV, Daniljak IG (1996, Vojnosanit Pregl 53(4):261-274; PMID 9229940)—whose PubMed abstract was independently verified and reports CO2 (37.5–146 mm Hg, 5.1%–20%) inhibited cellular/mitochondrial active oxygen forms and improved liver mitochondrial oxidative phosphorylation, closing with a brief remark on atmospheric CO2.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Yandell Henderson\" \"Carbon Dioxide\" \"Cyclopedia of Medicine\" 1940 OR \"Adventures in Respiration\" 1938",
+          "result_count": 10,
+          "summary": "Confirmed historical existence of Henderson's 1940 Cyclopedia of Medicine entry and 1938 Adventures in Respiration, but no open full text of the 1940 chapter is retrievable."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Cyclopedia of Medicine\" \"Yandell Henderson\" 1940 full text",
+          "result_count": 7,
+          "summary": "No digitized full text or open repository copy of Henderson's 1940 Cyclopedia of Medicine chapter found."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Boljevic[au] AND \"Carbon dioxide\" AND 1996[dp]",
+          "result_count": 1,
+          "summary": "Independently verified the second reference concatenated inside ref_index 2: Boljevic et al. (1996, Vojnosanit Pregl 53:261-274; PMID 9229940) with full English abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1040",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Original 1940 Cyclopedia of Medicine print chapter by Yandell Henderson could not be independently retrieved in full text to verify Peat's pasted excerpts verbatim. Historical records corroborate that Henderson championed CO2/carbogen in anesthesia, surgical shock, newborn asphyxia, and resuscitation and cited Lovenhart's temporary catatonia awakenings, but Peat's claims regarding carbonated mineral springs, Priestley, and a post-1940 corporate-medical bias against 'mild, safe' therapies go beyond Henderson's quoted excerpts."
+        },
+        {
+          "claim_id": "CLM-1039",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Henderson's 1940 Cyclopedia chapter is unretrievable in full text and does not address Vernadsky's Noosphere, global warming, or ecosystem collapse. The second paper concatenated inside ref_index 2—Boljevic et al. (1996, PMID 9229940, independently verified via PubMed abstract)—tested cellular ROS inhibition at 5.1%–20% CO2 (37.5–146 mm Hg) and ended with one brief remark on analyzing rising atmospheric CO2, from which Peat greatly extrapolates his planetary-metabolism and new-biological-forms thesis."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-4104",
+      "doi": "10.1038/205328a0",
+      "pmid": "14243409",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/14243409/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Combined reference to two pre-abstract papers by Sidney W. Fox: (1) Fox SW (1965, Nature 205:328-340; PMID 14243409, DOI 10.1038/205328a0, 'A theory of macromolecular and cellular origins') and (2) Fox SW (1973, Naturwissenschaften 60(8):359-368; PMID 4745548, DOI 10.1007/BF00602509, 'Origin of the cell: experiments and premises'). Both records are confirmed on PubMed with DOIs, but neither carries an indexed abstract nor open-access full text. Secondary scholarly summaries confirm Fox reported thermal polycondensation of dry amino acids into non-random catalytic 'proteinoids' that self-assembled in water into double-boundary microspheres.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"A Theory of Macromolecular and Cellular Origins\"[ti]) OR (\"Origin of the Cell: Experiments and Premises\"[ti])",
+          "result_count": 2,
+          "summary": "Confirmed PubMed records and DOIs for both Fox (1965, PMID 14243409, DOI 10.1038/205328a0) and Fox (1973, PMID 4745548, DOI 10.1007/BF00602509); both have null abstracts."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"A Theory of Macromolecular and Cellular Origins\" \"Fox\" 1965 Nature abstract OR summary AND \"Origin of the cell: experiments and premises\" 1973",
+          "result_count": 8,
+          "summary": "Confirmed secondary summaries of Fox's thermal proteinoid and microsphere experiments; no open primary full text retrieved."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1042",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Both Fox (1965, PMID 14243409) and Fox (1973, PMID 4745548) are metadata-only pre-abstract records without open primary full text. Secondary scholarly summaries corroborate Peat's description of Fox's dry thermal amino-acid polymerization into catalytic proteinoids with double-layered microsphere boundaries, but Fox's work did not establish Peat's further claims about ATP synthesis disappearing in water-controlling environments or that modern organisms have never needed lipid membranes or essential fatty acids."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-4105",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": "https://archive.org/details/molecularevoluti0002foxs",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Fox SW & Dose K (1977). Molecular Evolution and the Origin of Life (Revised Edition), Marcel Dekker, New York & Basel, ISBN 0-8247-6619-9 (expanded edition of the 1972 W. H. Freeman textbook, with foreword by A. Oparin). Confirmed via bibliographic/library catalogs and Internet Archive borrow-only listing; full text could not be directly accessed or read.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Molecular Evolution and the Origin of Life\" \"Fox\" \"Dose\" \"Marcel Dekker\" 1977 ISBN worldcat OR archive.org",
+          "result_count": 2,
+          "summary": "Confirmed bibliographic record (Marcel Dekker 1977, ISBN 0-8247-6619-9) and Internet Archive borrow-restricted item; full text not openly retrievable."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1042",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Bibliographic metadata for Fox & Dose (1977, Marcel Dekker, ISBN 0-8247-6619-9) is confirmed, but the print monograph is borrow-restricted and full text was not retrieved to verify specific page-level claims."
+        }
+      ]
+    }
+  ]
+}
