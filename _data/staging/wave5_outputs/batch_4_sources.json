@@ -1,0 +1,1357 @@
+{
+  "sources": [
+    {
+      "source_id": "SRC-0292",
+      "doi": null,
+      "pmid": "1095026",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/1095026/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Ambanelli U, Manganelli P (1975, Ateneo Parmense Acta Biomed 46(1-2):5-19) reviewed anomalies of the oxidative (kynurenine) pathway of tryptophan degradation—influenced by steroid hormones and vitamin deficiencies—reported in malignant tumors (chiefly bladder cancer and Hodgkin's disease), psychiatric disorders, connective tissue diseases, and congenital errors. The abstract never implicates serotonin as a carcinogen and explicitly concludes that the physiopathogenetic meaning is unknown and 'it is not definite if these alterations are the cause of diseases, which they appear in, or if they are secondary alterations.'",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 1095026",
+          "result_count": 1,
+          "summary": "Retrieved full English PubMed abstract for Ambanelli & Manganelli (1975), PMID 1095026."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0313",
+          "citation_fidelity": "misrepresents",
+          "contradiction_axis": "none",
+          "fidelity_note": "Peat cites Ambanelli & Manganelli (1975) in thyroid-insanities (p33, ref 24) to support that tryptophan, SSRIs, and serotonin are carcinogenic/tumor promoters, quoting only the first portion of the abstract. The paper actually discusses oxidative (kynurenine-pathway) tryptophan catabolism anomalies rather than serotonin carcinogenesis and explicitly warns it is unknown whether these anomalies are causes or merely secondary consequences of disease."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0545",
+      "doi": "10.1016/0304-3940(86)90100-x",
+      "pmid": "2421206",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/2421206/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Endres W, Grafe P, Bostock H, ten Bruggencate G (1986, Neurosci Lett 64(2):201-205, PMID 2421206) measured EXTRACELLULAR pH during repetitive electrical stimulation of isolated rat vagus nerves, finding a small initial extracellular alkaline shift followed by prolonged ouabain-sensitive acidification—too small to materially alter vagal C-fiber conduction velocity. Notably, the same group's companion 1986 study directly measuring INTRACELLULAR pH during excitation (Endres W, Ballanyi K, Serve G, Grafe P, 1986, Neurosci Lett 72(1):54-58, PMID 2880318) found that excitatory amino acids (NMDA, quisqualate, kainate) produced concentration-dependent INTRACELLULAR ACIDIFICATION (the opposite of internal alkalinity).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Endres W[Author] AND pH AND (1985:1987[PDAT])",
+          "result_count": 6,
+          "summary": "Identified both 1986 Neurosci Lett nerve-pH papers by W. Endres & P. Grafe: PMID 2421206 (extracellular pH on electrical stimulation) and PMID 2880318 (intracellular acidification on excitatory amino acids)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0470",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "both",
+          "fidelity_note": "Direct own-source contradiction on both phenomenon and mechanism: Peat cites Endres et al. (1986) inline in cancer-disorder-energy (p0) for 'The electrical activation of a nerve causes a quick shift towards internal alkalinity (Endres, et al., 1986).' In fact, Endres et al. (1986, PMID 2421206) recorded a small initial EXTRACELLULAR (not internal) alkaline shift followed by prolonged acidification in rat vagus nerve, and the same authors' companion 1986 paper measuring intracellular pH during excitation (PMID 2880318) documented intracellular ACIDIFICATION rather than internal alkalinity."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0546",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "unretrievable",
+      "source_findings_summary": "No 1980 publication coauthored by Ichiji Tasaki and Paul M. Byrne exists in PubMed or CrossRef. Peat's inline citation 'Tasaki and Byrne, 1980' appears to conflate Tasaki's 1980 nerve-swelling papers with Kuni Iwasa and R. C. Gibbons (e.g., Tasaki, Iwasa & Gibbons 1980, Jpn J Physiol 30:897, PMID 7265561, which reported small cathodal-preceded swelling and opposite-sign anodal displacement in crab nerve; Iwasa, Tasaki & Gibbons 1980, Science 210:338, PMID 7423196) with Tasaki's later collaborations with P. M. Byrne (beginning 1982, PMID 7115411, and electric-pulse water-content shifts in 1992, PMID 1445300).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Tasaki[Author] AND Byrne[Author] AND (1979:1982[PDAT])",
+          "result_count": 1,
+          "summary": "Earliest Tasaki & Byrne coauthored PubMed record is 1982 (PMID 7115411); zero 1980 Tasaki & Byrne papers exist."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Tasaki I[Author] AND 1980[PDAT]",
+          "result_count": 5,
+          "summary": "All 1980 Tasaki nerve-swelling papers were coauthored with K. Iwasa (and R. C. Gibbons), not P. M. Byrne."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Tasaki\" \"Byrne\" 1980 OR \"Tasaki and Byrne, 1980\" nerve swelling cathodal anodal",
+          "result_count": 10,
+          "summary": "Confirmed no 1980 Tasaki & Byrne paper exists; cathodal/anodal nerve swelling was reported in Tasaki, Iwasa & Gibbons (1980) and Tasaki & Byrne (1992)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0470",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "No 1980 paper by Tasaki and Byrne exists in PubMed or web literature; Peat's inline reference conflates Tasaki & Iwasa (1980, e.g. PMID 7265561) with Tasaki & Byrne (1982–1992, e.g. PMID 1445300)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0547",
+      "doi": "10.1016/0006-8993(88)90214-4",
+      "pmid": "3265069",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/3265069/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Tasaki I, Byrne PM (1988, Brain Res 475(1):173-176) recorded rapid mechanical changes in isolated bullfrog olfactory bulb during olfactory nerve stimulation: (1) swelling during action potential firing in secondary neurons, (2) shrinkage closely linked to inhibitory postsynaptic potentials (IPSPs, modulated by bicuculline and Cl-free Ringer), and (3) swelling during repetitive firing. Companion solo paper Tasaki (1988, PMID 3076013) attributed excitation swelling to monovalent/divalent (Na+/Ca2+) cation exchange in membrane macromolecules rather than intracellular alkalinization.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Tasaki[Author] AND 1988[PDAT] AND (swelling OR mechanical OR nerve)",
+          "result_count": 2,
+          "summary": "Retrieved abstract for Tasaki & Byrne (1988), Brain Res, PMID 3265069 (and companion Tasaki 1988, PMID 3076013)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0470",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports the narrow observation in cancer-disorder-energy (p0) that excited neurons transiently swell and inhibited neurons shrink during IPSPs, but Peat extrapolates rapid synaptic mechanical transients in bullfrog olfactory bulb into intracellular alkalinization, pyruvate-to-lactate proton-consumption swelling, vascular hypoxia, shock edema, and cancer growth control."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0548",
+      "doi": "10.2170/jjphysiol.49.125",
+      "pmid": "10393347",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/10393347/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Tasaki I (1999, Jpn J Physiol 49(2):125-138) reviewed transient swelling and simultaneous heat production accompanying action potentials across excitable nerve tissues, modeling them via Ca2+-Na+ cation exchange in synthetic anionic gel beads/rods representing the cortical plasmalemma-ectoplasm gel layer. Neither intracellular alkalinization nor lactic acid metabolism, capillary narrowing, shock fluids, or cancer growth is proposed or studied.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 10393347",
+          "result_count": 1,
+          "summary": "Retrieved complete PubMed abstract and DOI 10.2170/jjphysiol.49.125 for Tasaki (1999)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0470",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports transient excitation-coupled nerve swelling and anionic cortical-gel phase transitions driven by Ca2+-Na+ exchange, but Peat extrapolates this axonal biophysics to pH-alkaline gel swelling, lactate-driven edema, capillary compression, and hyperosmotic anticancer therapy—none of which Tasaki (1999) investigates."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0549",
+      "doi": "10.1172/JCI102561",
+      "pmid": "14897911",
+      "pmcid": "PMC441323",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/14897911/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Bibliographic metadata confirmed for Weiss HV, Siler VE, Buechler PR (1951, J Clin Invest 30(12 Pt 2):1507-1511), 'A quantitative relationship between the water content of skin and inflammation produced by chemical irritants.' PubMed and PMC XML contain bibliographic metadata and scanned PDF reference only, with no digitized abstract or machine-readable full text available via NCBI E-utilities.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Weiss[Author] AND 1951[PDAT] AND (inflammation OR swelling OR water)",
+          "result_count": 1,
+          "summary": "Confirmed PMID 14897911, DOI 10.1172/JCI102561, PMCID PMC441323; no abstract in PubMed."
+        },
+        {
+          "tool_or_db": "NCBI PMC efetch",
+          "query": "db=pmc&id=PMC441323",
+          "result_count": 1,
+          "summary": "Returned metadata header only (scanned PDF-only archive; no full-text XML)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0470",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Only bibliographic metadata and title are available via PubMed/PMC (scanned 1951 JCI article without digitized abstract or XML text), so fidelity cannot be verified beyond the title indicating a quantitative skin-water/chemical-inflammation relationship."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0550",
+      "doi": null,
+      "pmid": "12384052",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/12384052/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Tasaki I (2002, J Theor Biol 218(4):497-505) showed that thin cross-linked synthetic polyacrylate gel fibers immersed in salt solutions with varying Ca2+/Na+ ratios undergo discontinuous volume transitions between swollen and shrunken states, and that the sharp boundary between swollen and shrunken zones can be displaced continuously by a weak electric current, proposing a cable-theory model of non-myelinated nerve conduction.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Tasaki I[Author] AND (2001:2003[PDAT])",
+          "result_count": 3,
+          "summary": "Retrieved full PubMed abstract for Tasaki (2002), J Theor Biol 218(4):497-505, PMID 12384052."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0470",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's specific observation that weak electric currents displace swelling/shrinking phase boundaries in synthetic polyacrylate gels (governed by Ca2+/Na+ exchange), but Peat extrapolates an axonal polymer-gel model to stress/inflammation edema, intracellular alkalinization, shock fluid osmolarity, and tumor restraint."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0554",
+      "doi": "10.1158/0008-5472.CAN-11-1457",
+      "pmid": "22084445",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/22084445/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Hirschhaeuser F, Sattler UG, Mueller-Klieser W (2011, Cancer Res 71(22):6921-6925) reviewed lactate as a pivotal metabolic signaling molecule in cancer: tumor lactate accumulates under normoxia (Warburg effect), predicts metastasis and poor survival, induces fibroblast hyaluronan secretion and cell migration, contributes to immune escape, bridges wound healing/chronic inflammation/cancer, stimulates VEGF secretion and tumor angiogenesis, and correlates with radioresistance (suggesting antioxidative capacity).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 22084445",
+          "result_count": 1,
+          "summary": "Retrieved complete PubMed abstract and DOI 10.1158/0008-5472.CAN-11-1457."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0471",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports the tumor-microenvironment claims for which Peat cites Hirschhaeuser et al. (2011) in cancer-disorder-energy (p0): lactate impairs anticancer immunity (immune escape), bridges chronic inflammation and cancer, stimulates VEGF-driven angiogenesis, and promotes tumor migration/metastasis (while not addressing nerve excitation or prostaglandin/FFA activation)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0556",
+      "doi": "10.1073/pnas.71.10.3976",
+      "pmid": "4530277",
+      "pmcid": "PMC434309",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/4530277/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Holley RW, Baldwin JH, Kiernan JA (1974, Proc Natl Acad Sci U S A 71(10):3976-3978) reported that mouse myeloma XS 63.5 cells cultured in serum-lipid-depleted medium arrest in G1/G0 and reinitiate DNA synthesis and growth upon addition of unsaturated fatty acids such as linoleic acid. The paper does not investigate lactic acid, inflammation, angiogenesis, or immune suppression.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 4530277",
+          "result_count": 1,
+          "summary": "Retrieved complete PubMed abstract, DOI 10.1073/pnas.71.10.3976, and PMCID PMC434309."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0471",
+          "citation_fidelity": "tangential",
+          "contradiction_axis": "none",
+          "fidelity_note": "Holley et al. (1974) examines linoleic acid rescuing growth of lipid-starved mouse myeloma cells in vitro and never addresses lactic acid signaling; it became linked to CLM-0471 only because Peat concatenated Jensen et al. (1990, lactic acidosis increasing TNF in vitro) inside the same reference block (cancer-disorder-energy ref 19)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0557",
+      "doi": "10.1074/jbc.M202487200",
+      "pmid": "11943784",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/11943784/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Lu H, Forbes RA, Verma A (2002, J Biol Chem 277(26):23111-23115) demonstrated that lactate and pyruvate activate hypoxia-inducible factor 1-alpha (HIF-1alpha) accumulation and HIF-1 target gene expression (VEGF, EPO, GLUT3, aldolase A) independently of hypoxia in human glioma and other cancer cell lines, specifically showing that aerobic HIF-1alpha stabilization requires glucose metabolism to pyruvate preventing aerobic HIF-1alpha degradation.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 11943784",
+          "result_count": 1,
+          "summary": "Retrieved complete PubMed abstract and DOI 10.1074/jbc.M202487200."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0471",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports Peat's sub-claim that aerobic glycolysis products (lactate and pyruvate) activate HIF-1alpha and downstream angiogenic VEGF signaling under normoxia in cancer cells, while noting the authors specify pyruvate as the direct stabilizing metabolite."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0558",
+      "doi": "10.1074/jbc.M801765200",
+      "pmid": "18541534",
+      "pmcid": "PMC2504897",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/18541534/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "McFate T, Mohyeldin A, Lu H, et al. (2008, J Biol Chem 283(33):22700-22708) showed that pyruvate dehydrogenase kinase-1 (PDK-1) inhibits the pyruvate dehydrogenase complex (PDC) in human head and neck squamous cell carcinoma, driving Warburg lactate production and normoxic HIF-1alpha stabilization via accumulated glycolytic metabolites in a feed-forward loop. ShRNA knockdown of PDK-1 restored PDC activity, reversed aerobic glycolysis, decreased normoxic HIF-1alpha, reduced invasiveness, and inhibited tumor growth.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 18541534",
+          "result_count": 1,
+          "summary": "Retrieved complete PubMed abstract, DOI 10.1074/jbc.M801765200, and PMCID PMC2504897."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0471",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports Peat's sub-claim linking Warburg aerobic glycolysis/lactate-pyruvate accumulation to normoxic HIF-1alpha activation and malignant invasiveness in a metabolic feed-forward loop."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0559",
+      "doi": "10.1007/BF01907926",
+      "pmid": "2730523",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/2730523/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Schoonderwoerd K, Broekhoven-Schokker S, Hulsmann WC, Stam H (1989, Basic Res Cardiol 84(2):165-173) studied isolated perfused rat hearts during ischemia/anoxia and showed that perfusion with 10 mM lactate or 10 mM malate increased glycerol release (~5-fold) via elevated NADH/NAD+ ratio, while total myocardial triglyceride content and tissue lipase activities remained unchanged—reflecting accelerated triglyceride-fatty acid-triglyceride cycling/reesterification rather than net free fatty acid or arachidonate release.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 2730523",
+          "result_count": 1,
+          "summary": "Retrieved complete PubMed abstract and DOI 10.1007/BF01907926."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0471",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Peat cites Schoonderwoerd et al. (1989) for lactic acid activating 'free fatty acids (including arachidonate, that forms prostaglandins).' While 10 mM lactate (like malate) raised glycerol release ~5-fold in isolated rat heart via NADH/NAD+ redox shift, total triglyceride mass and lipase activities were unchanged (indicating TG-FA reesterification cycling), and neither arachidonate, prostaglandins, nor inflammatory/tumor signaling was measured."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0560",
+      "doi": "10.1152/ajplegacy.1975.228.1.27",
+      "pmid": "1080016",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/1080016/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Uchida Y, Murao S (1975, Am J Physiol 228(1):27-33) applied unbuffered acid solutions (including lactic acid) to the left ventricular epicardium of anesthetized dogs, exciting unmyelinated sympathetic afferents at 7.5-75 ug/mL and myelinated fibers at 375-750 ug/mL. Pretreatment with sodium bicarbonate (500 mg/kg) suppressed coronary-occlusion-induced excitation of unmyelinated fibers but had little effect on myelinated fibers; authors concluded that ACIDOSIS plays a role in ischemic excitation of unmyelinated fibers, 'but not in excitation of the myelinated fibers.'",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 1080016",
+          "result_count": 1,
+          "summary": "Retrieved complete PubMed abstract and DOI 10.1152/ajplegacy.1975.228.1.27."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0471",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "mechanism",
+          "fidelity_note": "Direct own-source contradiction on mechanism: Peat cites Uchida & Murao (1975) for 'Apart from its acidity, lactic acid acts as an excitatory signal... [exciting] even stable cells such as myelinated nerves.' Yet Uchida & Murao explicitly tested acid-induced excitation, demonstrated suppression of ischemic unmyelinated firing by sodium bicarbonate (attributing the excitation specifically to ACIDOSIS rather than a non-acid lactate signal), and concluded acidosis does NOT mediate ischemia-induced excitation of myelinated fibers."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0579",
+      "doi": "10.1126/science.125.3239.158",
+      "pmid": "13390981",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/13390981/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Bibliographic records verified for Chester M. Southam's Sloan-Kettering human cancer-cell homotransplantation studies (begun mid-1950s, not 1951): Moore AE, Rhoads CP, Southam CM (1957, Science 125(3239):158-160, PMID 13390981); Southam CM (1958, Bull N Y Acad Med 34(6):416-423, PMID 13536658, PMC1805961); Levin AG, Custodio DB, Mandel EE, Southam CM (1964, Ann N Y Acad Sci 120:410-423, PMID 14233891, testing rejection in patients with debilitating non-neoplastic diseases). PubMed and PMC XML contain bibliographic metadata only (no abstract or machine-readable text).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Southam CM[Author] AND \"Homotransplantation of human cell lines\"",
+          "result_count": 2,
+          "summary": "Verified PMID 13390981 (Science 1957) and PMID 13536658 (Bull NY Acad Med 1958, PMC1805961 scanned PDF only); no abstracts in PubMed."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Southam[Author] AND cancer AND (1955:1966[PDAT]) AND (implant OR homotransplant OR rejection)",
+          "result_count": 5,
+          "summary": "Verified Levin, Custodio, Mandel & Southam (1964, PMID 14233891) and Brunschwig, Southam & Levin (1965, PMID 5318670); all metadata-only without PubMed abstracts."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0475",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Primary 1957–1964 Southam homotransplantation papers lack digitized PubMed abstracts or XML full text (scanned/paywalled archival records only), and Peat misdates the experiments to 1951. Note that historical bibliographic titles (e.g., Levin et al., 1964, PMID 14233891) indicate these experiments involved allogeneic human cell-line homografts rather than autologous tumor clearance."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0580",
+      "doi": "10.1016/S0140-6736(00)49915-0",
+      "pmid": "2673568",
+      "pmcid": null,
+      "canonical_url": "https://doi.org/10.1016/S0140-6736(00)49915-0",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Bibliographic metadata verified for Stephen Paget (1889), 'The distribution of secondary growths in cancer of the breast,' The Lancet 133(3421):571-573 (DOI 10.1016/S0140-6736(00)49915-0; reprinted in Cancer Metastasis Rev 1989, PMID 2673568). Neither PubMed nor open-access full text provides a digitized abstract or full text for the 1889/1989 record.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Paget S[Author] AND \"distribution of secondary growths\"",
+          "result_count": 1,
+          "summary": "Confirmed Cancer Metastasis Rev 1989 reprint record (PMID 2673568); no abstract in PubMed."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Stephen Paget\" 1889 \"The distribution of secondary growths in cancer of the breast\" Lancet DOI",
+          "result_count": 3,
+          "summary": "Verified canonical Lancet 1889 DOI 10.1016/S0140-6736(00)49915-0 (paywalled)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0475",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Only bibliographic metadata (Lancet 1889 DOI and 1989 reprint PMID 2673568) without digitized primary text or abstract was retrieved; historically, Paget's 'seed and soil' paper analyzed organ-specific metastatic tropism in breast cancer rather than universal occult-cancer regression."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0592",
+      "doi": "10.1002/mnfr.201100229",
+      "pmid": "21805621",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/21805621/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Al-Wadei HA, Ullah MF, Al-Wadei M (2011, Mol Nutr Food Res 55(12):1745-1758) reviewed in vitro and animal in vivo experiments indicating that beta-adrenergic receptor signaling promotes pancreatic cancer growth and that GABA acting via GABA(B) receptors opposes the beta-adrenergic/adenylyl cyclase oncogenic cascade, suggesting GABA-rich diets as an adjuvant to standard cancer therapies. It does not test intracellular alkalinization, cell swelling, or restoration of oxidative respiration over glycolysis.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 21805621",
+          "result_count": 1,
+          "summary": "Retrieved complete PubMed abstract and DOI 10.1002/mnfr.201100229."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0479",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports the preclinical sub-claim that GABA(B) signaling counters beta-adrenergic oncogenic cAMP signaling in experimental pancreatic cancer models (proposed as a dietary adjuvant), but Peat extrapolates this into a general anti-excitatory mechanism preventing intracellular alkalinization/swelling and restoring oxidative respiration over glycolysis across tumors."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0935",
+      "doi": "10.1111/j.1474-9726.2009.00535.x",
+      "pmid": "19895632",
+      "pmcid": "PMC2814091",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/19895632/",
+      "retrieval_status": "full_text",
+      "source_findings_summary": "Bork S, Pfister S, Witt H, Horn P, Korn B, Ho AD, Wagner W (2010; epub Nov 2009, Aging Cell 9(1):54-63, PMC2814091) profiled 27,578 CpG sites in human mesenchymal stromal cells (MSCs) during replicative senescence and across young (21-50 y) vs elderly (53-85 y) donors. Full text explicitly shows that overall methylation patterns were maintained and that MORE CpG sites were hypomethylated than hypermethylated in BOTH aging (349 CpGs hypomethylated vs 295 hypermethylated) and long-term culture (55 hypomethylated vs 29 hypermethylated), though specific developmental/tumor-suppressor loci (e.g., RUNX3, DLX5) were hypermethylated while others (e.g., CDKN2B) were hypomethylated.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 19895632",
+          "result_count": 1,
+          "summary": "Retrieved abstract, DOI 10.1111/j.1474-9726.2009.00535.x, and PMCID PMC2814091."
+        },
+        {
+          "tool_or_db": "NCBI PMC efetch",
+          "query": "db=pmc&id=PMC2814091",
+          "result_count": 1,
+          "summary": "Retrieved full text XML (53 KB) confirming 349 hypomethylated vs 295 hypermethylated CpGs in elderly vs young MSCs and 55 hypo vs 29 hyper in long-term culture."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0572",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "phenomenon",
+          "fidelity_note": "Direct own-source contradiction on phenomenon direction: Peat cites Bork et al. (2009) inline in co2 (p15) for the unqualified generalization 'With aging, DNA methylation is increased (Bork, et al., 2009).' Full-text microarray counts in Bork et al. (PMC2814091) explicitly demonstrate overall methylation stability with a net predominance of HYPOMETHYLATION in both donor aging (349 hypomethylated vs 295 hypermethylated CpGs) and culture senescence (55 hypomethylated vs 29 hypermethylated CpGs), nor does the study invoke CO2 deficiency or p53 silencing."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0936",
+      "doi": "10.1387/ijdb.082643pm",
+      "pmid": "19412897",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/19412897/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Morin P, Storey KB (2009, Int J Dev Biol 53(2-3):433-442) reviewed gene-expression suppression during mammalian hibernation torpor and proposed that epigenetic mechanisms—including DNA methylation, histone modification, SUMOylation, sirtuins, and microRNAs—help coordinate global transcriptional repression alongside selective upregulation of lipid-catabolism and cytoprotective genes.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Morin[Author] AND Storey[Author] AND 2009[PDAT]",
+          "result_count": 1,
+          "summary": "Retrieved complete PubMed abstract and DOI 10.1387/ijdb.082643pm for Morin & Storey (2009)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0572",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports Peat's specific inline statement in co2 (p15) that hibernation appears to use epigenetic methylation/chromatin suppression protectively during torpor, though Morin & Storey frame this as a reversible torpor hypothesis and never attribute methylation to CO2 unavailability or link it to p53 silencing or human psychiatric/imprinting syndromes."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0937",
+      "doi": "10.3109/10408419409113553",
+      "pmid": "8080626",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8080626/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Ruiz-Herrera J (1994, Crit Rev Microbiol 20(2):143-150) reviewed polyamines, DNA methylation, and fungal differentiation in Mucorales (Mucor and Phycomyces), reporting that DNA methylation levels are high in dormant fungal spores and decrease upon germination, with ornithine decarboxylase (polyamine) inhibition blocking demethylation and development in a manner reversed by putrescine or 5-azacytidine.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 8080626",
+          "result_count": 1,
+          "summary": "Retrieved complete PubMed abstract and DOI 10.3109/10408419409113553 for Ruiz-Herrera (1994)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0572",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports the narrow observation in co2 (p15) that fungal spores exhibit high DNA methylation during dormancy that decreases on germination; however, Peat extrapolates fungal spore methylation into a mammalian CO2-deficiency stabilization hypothesis (and notably Ruiz-Herrera linked germination demethylation positively to polyamines, which Peat opposes in CLM-0441)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0938",
+      "doi": "10.1093/nar/gkf573",
+      "pmid": "12384598",
+      "pmcid": "PMC137137",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/12384598/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Clancy MJ, Shambaugh ME, Timpte CS, Bokar JA (2002, Nucleic Acids Res 30(20):4509-4518) demonstrated that induction of sporulation in Saccharomyces cerevisiae (a yeast lacking cytosine DNA methylation) requires IME4-mediated formation of N6-methyladenosine (m6A) in mRNA; mutating catalytic residues of Ime4p caused severe sporulation defects.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Clancy[Author] AND 2002[PDAT] AND (methylation OR sporulation)",
+          "result_count": 1,
+          "summary": "Retrieved complete PubMed abstract, DOI 10.1093/nar/gkf573, and PMCID PMC137137."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0572",
+          "citation_fidelity": "misrepresents",
+          "contradiction_axis": "none",
+          "fidelity_note": "Peat cites Clancy et al. (2002) inside a paragraph about DNA methylation ('With aging, DNA methylation is increased... sporulation (Ruiz-Herrera, 1994; Clancy, et al., 2002) appear to use methylation protectively'). In fact, Clancy et al. studied mRNA N6-methyladenosine (m6A) modification by Ime4p actively required to initiate meiosis/sporulation in S. cerevisiae (which lacks DNA cytosine methylation)—not protective DNA/histone methylation silencing genes."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0939",
+      "doi": "10.3109/00207459908997465",
+      "pmid": "10995133",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/10995133/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Storfer M (1999, Int J Neurosci 98(3-4):153-276) presented a theoretical monograph arguing that behavioral use in language-driven societies drove rapid human neocortical expansion, rising myopia, and 20th-century intelligence gains, proposing Darwin-compatible adaptive mechanisms. The abstract does not cite DNA or histone methylation/acetylation or maternal-nutrition molecular imprinting.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 10995133",
+          "result_count": 1,
+          "summary": "Retrieved complete PubMed abstract and DOI 10.3109/00207459908997465 for Storfer (1999)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0572",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's narrower attribution in co2 (p12) that Miles Storfer (1999) reviewed/argued for environmental and behavioral influences on brain size and intelligence, but Storfer's monograph is a theoretical synthesis focused on neocortical use/myopia/IQ rather than empirical proof of maternal/stress DNA-histone methylation mechanisms."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0946",
+      "doi": "10.2307/1933906",
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": "https://doi.org/10.2307/1933906",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Bibliographic metadata verified for Studier EH, Fresquez AA (1969), 'Carbon Dioxide Retention: A Mechanism of Ammonia Tolerance in Mammals,' Ecology 50(3):492-494 (DOI 10.2307/1933906). Not indexed in PubMed; Wiley/JSTOR publisher full text and official abstract are paywalled and not openly retrievable.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Studier\" \"Fresquez\" 1969 Ecology \"492-494\" \"10.2307\" DOI",
+          "result_count": 2,
+          "summary": "Verified canonical DOI 10.2307/1933906 and bibliographic citation (Ecology 1969;50(3):492-494); official Wiley/JSTOR abstract/full text behind paywall."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "site:esajournals.onlinelibrary.wiley.com \"1933906\" OR \"Carbon Dioxide Retention: A Mechanism of Ammonia Tolerance\"",
+          "result_count": 5,
+          "summary": "Confirmed ESA/Wiley publication metadata only; no official peer-reviewed abstract openly retrievable."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0441",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Only bibliographic metadata and title (DOI 10.2307/1933906) were verified without direct access to the paywalled Ecology (1969) text or an official publisher abstract; per protocol, fidelity is scored unretrievable."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1003",
+      "doi": "10.1016/j.resuscitation.2007.07.030",
+      "pmid": "17822827",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/17822827/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Alam HB, Shults C, Ahuja N, et al. (2008, Resuscitation 76(2):299-310) studied cardiac histone acetylation in a Yorkshire swine 40%-blood-volume hemorrhagic shock resuscitation model comparing normal saline, dl-lactated Ringer's, l-lactated Ringer's, Ketone Ringer's (equimolar substitution of lactate with beta-hydroxybutyrate), and hetastarch. Resuscitation fluid altered cardiac histone acetylation codes, with Ketone Ringer's (non-lactate!) inducing the broadest acetylation (H3K9, H3K14, H4K5) and immediate-early gene expression (c-fos, c-myc, HSP70), while dl-LR also hyperacetylated H3K9. Tumors, stem cells, and differentiation failure were never studied.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Alam[Author] AND 2008[PDAT] AND \"acetylation status of cardiac histones\"",
+          "result_count": 1,
+          "summary": "Retrieved complete PubMed abstract and DOI 10.1016/j.resuscitation.2007.07.030."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0585",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Peat cites Alam et al. (2008) in lactate (p38) to argue abnormal tumor ECM/lactate metabolites trigger chromosomal histone acetylation disrupting recruited stem-cell differentiation. Alam et al. actually studied cardiac histone acetylation in swine hemorrhagic-shock resuscitation—unrelated to tumors or stem cells—and found Ketone Ringer's (replacing lactate with beta-hydroxybutyrate) produced the largest histone acetylation changes."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1004",
+      "doi": "10.1016/j.neuint.2006.05.001",
+      "pmid": "16797784",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/16797784/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Suuronen T, Huuskonen J, Nuutinen T, Salminen A (2006, Neurochem Int 49(6):610-618) showed in cultured N9 microglial cells that pharmacological histone deacetylase (HDAC) inhibitors (trichostatin A, SAHA) potentiated TLR-agonist (LPS, flagellin, CpG) IL-6 and nitric oxide secretion at 24 h via PI3K-dependent enhancement of NF-kappaB transactivation. Tumors, lactate, tumor ECM, and stem-cell differentiation were never examined.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 16797784",
+          "result_count": 1,
+          "summary": "Retrieved complete PubMed abstract and DOI 10.1016/j.neuint.2006.05.001."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0585",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports only that pharmacologic HDAC inhibition (increasing protein acetylation) can potentiate NF-kappaB-driven pro-inflammatory signaling in cultured microglia; Peat extrapolates this unrelated neuroinflammation in vitro study into tumor ECM/lactate-driven histone acetylation blocking stem-cell differentiation in tumors."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1034",
+      "doi": "10.1006/abbi.1994.1495",
+      "pmid": "7986063",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7986063/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Allen DR, Wallis GL, McCay PB (1994, Arch Biochem Biophys 315(2):235-243) demonstrated in cell-free xanthine oxidase systems containing ferritin that catechol adrenergic agents (including endogenous epinephrine and norepinephrine) mobilize iron from ferritin—significantly enhanced under anaerobic conditions—and interact with released iron and xanthine oxidase to generate highly reactive hydroxyl radicals, with implications for ischemia/reperfusion injury.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 7986063",
+          "result_count": 1,
+          "summary": "Retrieved complete PubMed abstract and DOI 10.1006/abbi.1994.1495."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0592",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports the mechanistic sub-claim that catecholamines under anaerobic/ischemic conditions release stored iron from ferritin to catalyze hydroxyl radical generation (though in a cell-free biochemical system that does not compare iron toxicity to X-rays/gamma rays or test aging/scleroderma)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1035",
+      "doi": null,
+      "pmid": "8083587",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8083587/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Chiao JJ, Kirschner RE, Fantini GA (1994, J Lab Clin Med 124(3):432-438) demonstrated in a rat infrarenal aortic-clamping hindlimb ischemia/reperfusion model that 120 min of ischemia significantly elevated transferrin iron saturation (35% vs 25% sham, p<0.05), persisting after 30 min of reperfusion (39% vs 27%, p<0.05), accompanying skeletal muscle membrane depolarization and supporting ischemia-induced iron delocalization.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Chiao[Author] AND 1994[PDAT] AND \"Iron delocalization occurs during ischemia\"",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract for Chiao et al. (1994), PMID 8083587."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0592",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports ischemia-reperfusion-induced iron delocalization in vivo in rat skeletal muscle (noting it does not test equivalence to ionizing radiation or experimental scleroderma)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1036",
+      "doi": "10.1016/0300-483x(94)90073-6",
+      "pmid": "7974509",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7974509/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Galleano M, Puntarulo S (1994, Toxicology 93(2-3):125-134) showed that a single iron-dextran injection in rats raised hepatic nuclear iron, rendered nuclear cytochrome P450 undetectable at 6 h, and depleted nuclear alpha-tocopherol (-40%) and beta-carotene (-83%) without changing nuclear glutathione. Paradoxically, enzyme-dependent generation of superoxide, H2O2, and hydroxyl-like radicals by isolated liver nuclei DECREASED by 50%, 40%, and 60% at 6 h due to CYP450 inactivation, suggesting catalytically active iron perturbs nuclear function.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Galleano[Author] AND Puntarulo[Author] AND 1994[PDAT]",
+          "result_count": 3,
+          "summary": "Retrieved complete PubMed abstract and DOI 10.1016/0300-483x(94)90073-6 for PMID 7974509."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0592",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports acute iron-dextran accumulation in rat liver nuclei depleting lipid-soluble antioxidants (alpha-tocopherol, beta-carotene) and inactivating nuclear CYP450, though enzyme-dependent nuclear ROS generation actually dropped 40–60% at 6 h and the study never compared iron toxicity to X-rays/gamma rays or tested aging/scleroderma."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1037",
+      "doi": null,
+      "pmid": "2334794",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/2334794/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Kainova GM, Markovska D, Staneva D, Kagan VE (1990 [Peat wrote 1989], Biull Eksp Biol Med 109(1):43-45) reported that 4-day intramuscular injection of iron complex (50 mg/kg/day; single dose had no effect) significantly increased primary (lipid peroxides) and final (fluorescent lipofuscin-like) lipid peroxidation products in rat brain as an experimental model of accelerated aging, and that alpha-tocopherol (vitamin E) pretreatment abolished this iron-induced lipid peroxidation.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Kainova[Author] AND (1989[PDAT] OR 1990[PDAT]) AND iron AND \"vitamin E\"",
+          "result_count": 1,
+          "summary": "Retrieved complete English PubMed abstract for Kainova et al. (1990), PMID 2334794."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0592",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports repeated high-dose iron inducing brain lipid peroxidation and fluorescent age-pigment-like products in rats and prevention by vitamin E (while not testing ionizing-radiation equivalence or scleroderma, and noting a single dose had no effect)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1038",
+      "doi": null,
+      "pmid": "2981578",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/2981578/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Kozlov AV, Shinkarenko LI, Vladimirov IuA, Azizova OA (1985 [Peat wrote 1984], Biull Eksp Biol Med 99(1):38-40) simulated 1-5 h ischemia in perfused rat liver and used ESR to show increasing cytoplasmic free iron alongside rising lipid peroxidation products (TBA and OD 232 nm), hypothesizing ferritin iron liberation under hypoxia activates ischemic lipid peroxidation.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 2981578",
+          "result_count": 1,
+          "summary": "Retrieved complete English PubMed abstract for Kozlov et al. (1985), PMID 2981578."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0592",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports cytoplasmic free-iron release (likely from ferritin during hypoxia/ischemia) accompanying lipid peroxidation in perfused rat liver."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1457",
+      "doi": "10.1126/science.143.3604.365",
+      "pmid": "14074852",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/14074852/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Hans Selye's calciphylaxis cutaneous-sclerosis experiments (e.g., Selye, Gentile & Prioreschi 1961, Science 134:1876, PMID 13910515; Selye, Gabbiani & Tuchweber 1964, Science 143:365, PMID 14074852) required PRIOR systemic sensitization with dihydrotachysterol (DHT, a vitamin D analog) or parathyroid hormone followed by a local challenger (such as ferric dextran, egg white, or mechanical trauma/epilation) to provoke cutaneous mineralization/molting/sclerosis. Moreover, in Selye's DHT progeria-like calcification model, BOTH vitamin E (Tuchweber, Gabbiani & Selye 1963, Am J Clin Nutr 13:238, PMID 14067448) AND ferric dextran itself (Selye, Strebel & Mikulaj 1963, J Am Geriatr Soc, PMID 13987861; Selye et al. 1962, PMID 13987859) prevented calcification/progeria.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Selye H[Author] AND (\"vitamin E\" OR tocopherol OR ferric OR epilation OR plucking OR \"cutis\")",
+          "result_count": 8,
+          "summary": "Retrieved Science abstracts PMID 13910515 (1961) & PMID 14074852 (1964) proving DHT sensitization was obligatory for ferric-dextran cutaneous calciphylaxis, plus MEDLINE records PMID 14067448 (vitamin E preventing DHT progeria) and PMID 13987861 (ferric dextran preventing DHT progeria)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0592",
+          "citation_fidelity": "misrepresents",
+          "contradiction_axis": "none",
+          "fidelity_note": "Peat asserts in iron-dangers (p6) and diabetes (p15) that Selye produced experimental scleroderma simply by giving large doses of iron/heavy metal plus minor stress/hair plucking and prevented it with vitamin E via antioxidant blockade of iron oxidation. Selye's primary Science papers (PMID 13910515, PMID 14074852) actually required systemic dihydrotachysterol (vitamin D analog) sensitization before local challenge (ferric dextran or trauma), and in Selye's DHT progeria/calcification studies vitamin E prevented DHT toxicity (PMID 14067448) alongside ferric dextran itself acting preventatively (PMID 13987861, PMID 13987859)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1622",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "unretrievable",
+      "source_findings_summary": "No published 1969 lecture by Harry Rubin or verifiable autopsy study by an unnamed pathologist showing diagnosable cancer in 100% of accident victims over age 50 could be located in PubMed or archival web searches; all online references to 'Harry Rubin 1969 pathologist over 50' trace exclusively back to Ray Peat's own essays.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Rubin H[Author] AND (1969:1975[PDAT]) AND cancer",
+          "result_count": 6,
+          "summary": "Zero publications by Harry Rubin on a 1969 autopsy study of accident victims over age 50."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Harry Rubin\" 1969 cancer autopsy \"over 50\" OR \"fifty\" OR \"pathologist\" -raypeat",
+          "result_count": 3,
+          "summary": "All retrieved references traced back solely to raypeat.com; no primary lecture transcript or named autopsy publication found."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0475",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Unpublished/unverified hearsay anecdote ('Harry Rubin 1969 lecture citing an unnamed pathologist') could not be retrieved from PubMed or external archives; all web occurrences originate from Ray Peat's articles."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1708",
+      "doi": "10.1016/0014-2999(95)00115-2",
+      "pmid": "7671999",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7671999/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Brent PJ, Pang GT (1995, Eur J Pharmacol 278(2):151-160) showed that sigma binding-site ligands (rimcazole, reduced haloperidol, haloperidol, pentazocine, DTG, SKF 10,047 at 6.25-100 uM) dose-dependently inhibited proliferation and induced cell detachment/death in human mammary, colon, and melanoma cell lines in vitro. Critically, the authors explicitly tested and ruled out excitatory/neurotransmitter receptor antagonism in MCF-7 and melanoma cells: 100 uM (+)-MK-801 (NMDA blocker), 100 uM propranolol (beta-adrenergic blocker), 100 uM mianserin (5-HT2 antagonist, ineffective in MCF-7), 100 uM SCH 23390/raclopride (D1/D2), and 1 uM naloxone (opioid antagonist) were all ineffective. Neither progesterone nor local anesthetics nor oxidative respiration/pH were tested.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 7671999",
+          "result_count": 1,
+          "summary": "Retrieved complete PubMed abstract and DOI 10.1016/0014-2999(95)00115-2."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0479",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "mechanism",
+          "fidelity_note": "Direct own-source contradiction on mechanism: While confirming that sigma ligands inhibit cancer cell proliferation in vitro (without testing progesterone or anesthetics), Brent & Pang (1995) explicitly proved in MCF-7 and melanoma cells that antiproliferation was NOT mediated by blockade of NMDA/excitatory amino-acid receptors (100 uM MK-801 ineffective), beta-adrenergic receptors (100 uM propranolol ineffective), 5-HT2 receptors (100 uM mianserin ineffective in MCF-7), dopamine receptors, or opioid receptors (naloxone ineffective)—directly refuting CLM-0479's proposed NMDA/beta-adrenergic/anti-excitatory blockade mechanism."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1717",
+      "doi": "10.1002/stem.187",
+      "pmid": "19650040",
+      "pmcid": "PMC4160730",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/19650040/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Kidd S, Spaeth E, Dembinski JL, et al. (2009, Stem Cells 27(10):2614-2623) used in vivo bioluminescent imaging in mice to demonstrate that systemically injected firefly-luciferase human mesenchymal stromal/stem cells (hMSCs) selectively and persistently engraft at cutaneous wound sites and syngeneic/xenogeneic breast and ovarian tumors regardless of immunocompetence or delivery route. The study did not test whether recruited MSCs convert into malignant cancer cells or replace clonal tumor proliferation.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 19650040",
+          "result_count": 1,
+          "summary": "Retrieved complete PubMed abstract, DOI 10.1002/stem.187, and PMCID PMC4160730."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0585",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports the specific observation that circulating mesenchymal stem cells home to wound and tumor microenvironments in mice, but Peat extrapolates stromal MSC homing into the unsupported claim that tumors are maintained and enlarged by recruited normal stem cells failing to differentiate (replacing clonal tumor/cancer stem-cell proliferation)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1718",
+      "doi": "10.1158/0008-5472.CAN-07-1406",
+      "pmid": "18089798",
+      "pmcid": "PMC4329784",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/18089798/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Klopp AH, Spaeth EL, Dembinski JL, et al. (2007, Cancer Res 67(24):11687-11695) showed in bilateral murine 4T1 breast tumors that 2 Gy unilateral tumor irradiation increased i.v.-injected MSC engraftment into tumor parenchyma by 34% (P=0.004) via irradiated tumor secretion of TGF-beta1, VEGF, and PDGF-BB and MSC CCR2 upregulation. It did not demonstrate that recruited MSCs become malignant cancer cells or drive post-radiation tumor recurrence in place of surviving tumor cells.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 18089798",
+          "result_count": 1,
+          "summary": "Retrieved complete PubMed abstract, DOI 10.1158/0008-5472.CAN-07-1406, and PMCID PMC4329784."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0585",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports that low-dose tumor irradiation enhances recruitment of circulating MSCs into the tumor microenvironment via cytokine/CCR2 signaling, but Peat extrapolates stromal MSC homing into claiming recruited normal stem cells replace clonal cancer cells/cancer stem cells as the source of post-radiation tumor regrowth."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1719",
+      "doi": "10.1088/0952-4746/29/2A/S02",
+      "pmid": "19454807",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/19454807/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Mothersill C, Seymour C (2009, J Radiol Prot 29(2A):A21-A28) reviewed non-targeted low-dose ionizing radiation and chemical multi-stressor effects, intercellular signaling, systems-biology hierarchies, and implications for ICRP linear-non-threshold (LNT) environmental radiation protection. It does not demonstrate that bystander signals convert normal repair stem cells into regrowing tumors after radiotherapy.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 19454807",
+          "result_count": 1,
+          "summary": "Retrieved complete PubMed abstract and DOI 10.1088/0952-4746/29/2A/S02."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0585",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports the existence of non-targeted intercellular signaling ('bystander effects') following radiation or chemical stressors, but Peat extrapolates environmental low-dose radiobiology into claiming bystander signals from irradiated tissue transform incoming normal repair stem cells into recurring tumors."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1720",
+      "doi": null,
+      "pmid": "10037180",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/10037180/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Vakkala M, Lahteenmaki K, Raunio H, Paakko P, Soini Y (1999, Clin Cancer Res 5(2):319-324) analyzed 53 paired primary and recurrent human breast carcinomas and found that BOTH apoptotic index (P=0.015) AND intrinsic tumor cell proliferation (MIB index, P=0.038) significantly increased in recurrent lesions, and both higher apoptosis (>0.50%, P=0.015; increase P=0.009) and higher proliferation (P=0.003) predicted significantly shorter patient survival. The study did not examine stem-cell recruitment.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Vakkala[Author] AND 1999[PDAT] AND \"Apoptosis during breast carcinoma progression\"",
+          "result_count": 2,
+          "summary": "Retrieved complete PubMed abstract for Vakkala et al. (1999), PMID 10037180."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0585",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's specific observation in the-cancer-matrix (p20) that higher apoptotic cell counts correlate with worse prognosis/aggressiveness in breast carcinoma, but Peat omits that Vakkala et al. simultaneously documented elevated intrinsic tumor-cell proliferation (MIB index, P=0.003) driving poor survival and extrapolates high turnover into external host stem-cell recruitment maintaining 'inert and dying' tumors."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1743",
+      "doi": "10.1152/japplphysiol.00610.2009",
+      "pmid": "20360436",
+      "pmcid": "PMC2904197",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/20360436/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Ryu J, Heldt GP, Nguyen M, Gavrialov O, Haddad GG (2010, J Appl Physiol 109(1):203-210) exposed neonatal mouse pups (P2-P17) or adult mice (~2 mo) to 8% CO2 for 2 weeks. In neonatal pups, 8% CO2 thinned alveolar walls, doubled lung volume, cut interstitial collagen I/III, elastin, and fibronectin by >50%, upregulated collagenase MMP-8, and lowered TIMP-1. Crucially, 'unlike pups, adult mice exposed to hypercapnia demonstrated only a mild increase in total lung volumes and did not exhibit similar molecular or histologic changes.'",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 20360436",
+          "result_count": 1,
+          "summary": "Retrieved complete PubMed abstract, DOI 10.1152/japplphysiol.00610.2009, and PMCID PMC2904197."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0441",
+          "citation_fidelity": "misrepresents",
+          "contradiction_axis": "none",
+          "fidelity_note": "Peat cites Ryu et al. (2010) in the-cancer-matrix (p18) as evidence that anti-inflammatory CO2 reduces tissue collagen content to restrain adult cancer-matrix fibrosis. He omits Ryu et al.'s explicit finding that adult mice exposed to 8% CO2 did NOT exhibit collagen reduction or molecular/histologic matrix changes, and that the neonatal pup effect involved MMP-8 collagenase upregulation and developmental alveolar-wall thinning rather than anti-inflammatory or urea/polyamine protection."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1746",
+      "doi": "10.1093/qjmed/hcr039",
+      "pmid": "21398662",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/21398662/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Goldstein MR, Mascitelli L (2011, QJM 104(9):811-815) is a commentary reviewing observational and animal evidence that perioperative surgical stress triggers catecholamine/beta2-adrenergic signaling that elevates VEGF angiogenesis and impairs cell-mediated immunity, potentially awakening dormant microscopic tumors; it contains verbatim the sentence Peat quotes ('Occult microscopic cancers are exceedingly common in the general population and are held in a dormant state by a balance between cell proliferation and cell death and also an intact host immune surveillance').",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 21398662",
+          "result_count": 1,
+          "summary": "Retrieved complete PubMed abstract and DOI 10.1093/qjmed/hcr039."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0475",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Accurately quotes Goldstein & Mascitelli (2011) verbatim on prevalent dormant microscopic cancers held in check by proliferation/death balance and immune surveillance (noting the source is a perspective commentary focused on perioperative beta-blockade rather than primary autopsy proof that everyone over 50 has cancer or that cancer biopsies lack scientific basis)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1747",
+      "doi": "10.1158/1078-0432.CCR-04-1110",
+      "pmid": "15623589",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/15623589/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Meng S, Tripathy D, Frenkel EP, Shete S, et al. (2004, Clin Cancer Res 10(24):8152-8162) detected circulating tumor cells (CTCs, half-life 1-2.4 h) in 13 of 36 (36.1%) breast cancer dormancy patients 7-22 years post-mastectomy with no clinical evidence of disease, compared with only 1 of 26 age-matched healthy controls having a possible CTC with no aneusomy (exact P=0.0043), concluding that persistent balance between tumor cell replication and death can maintain long-term cancer dormancy.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Meng[Author] AND Tripathy[Author] AND 2004[PDAT] AND \"Circulating Tumor Cells\"",
+          "result_count": 2,
+          "summary": "Retrieved complete PubMed abstract and DOI 10.1158/1078-0432.CCR-04-1110 for PMID 15623589."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0475",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Accurately reports Meng et al.'s finding that 36% of clinically disease-free post-mastectomy breast cancer patients (7–22 years later) harbor short-lived CTCs reflecting a replication/death dormancy balance, but Peat extrapolates dormancy in prior breast-cancer patients to universal occult cancer in healthy people over 50—whereas only 1 of 26 healthy age-matched controls in Meng et al. had even a possible CTC (without aneusomy)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1748",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "unretrievable",
+      "source_findings_summary": "Duplicate attribution to the same unverified 1969 Harry Rubin lecture/unnamed pathologist autopsy anecdote as SRC-1622 (asserted in the-cancer-matrix p21); no published 1969 Rubin paper or primary autopsy study finding cancer in 100% of adults over age 50 could be retrieved in PubMed or archival searches.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Rubin H[Author] AND (1969:1975[PDAT]) AND cancer",
+          "result_count": 6,
+          "summary": "No published 1969 Harry Rubin autopsy paper exists in PubMed."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Harry Rubin\" 1969 cancer autopsy over 50 lecture pathologist",
+          "result_count": 2,
+          "summary": "Only raypeat.com and derivative secondary mentions returned; no primary published source exists."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0475",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Duplicate unverified inline reference to Harry Rubin's 1969 lecture anecdote regarding an unnamed pathologist's autopsy study; no primary publication could be retrieved."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2371",
+      "doi": "10.1159/000211200",
+      "pmid": "14049499",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/14049499/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Bibliographic metadata verified for Hershey D (1963), 'Entropy, basal metabolism and life expectancy,' Gerontologia 7(4):245-250 (PMID 14049499, DOI 10.1159/000211200). PubMed provides bibliographic indexing only without abstract, and Karger full text is paywalled.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Hershey[Author] AND 1963[PDAT] AND \"Entropy\"",
+          "result_count": 1,
+          "summary": "Confirmed PMID 14049499 and DOI 10.1159/000211200; no abstract in PubMed."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Hershey\" 1963 \"Entropy, basal metabolism and life expectancy\" Gerontologia reversible heat",
+          "result_count": 8,
+          "summary": "Confirmed Karger bibliographic metadata; original 1963 full text paywalled."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0813",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Adversarial citation: Peat cites Hershey (1963) to critique its 'rate of living' lifetime-entropy-production calculation and alleged reversible-heat assumption, but because only bibliographic metadata (PMID 14049499) without an abstract or accessible full text was retrieved, Peat's characterization of Hershey's exact equations cannot be verified directly."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2372",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "unretrievable",
+      "source_findings_summary": "A. I. Zotin (1970), 'Aging and rejuvenation from the standpoint of the thermodynamics of irreversible processes,' Priroda No. 9, pp. 49-55 (Russian popular-science magazine article). Not indexed in PubMed/MEDLINE and no digitized primary Russian full text or official abstract was retrievable in open scholarly archives (though Zotin's peer-reviewed English summary is separately verified under SRC-3618, PMID 9449468).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Zotin[Author] AND (entropy OR thermodynamics OR aging)",
+          "result_count": 5,
+          "summary": "Found peer-reviewed Zotin papers (PMID 9449468, 4915713, 4576705), but Priroda 1970 No. 9 is not indexed in PubMed."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Aging and rejuvenation from the standpoint of the thermodynamics of irreversible processes\" Zotin 1970 Priroda",
+          "result_count": 9,
+          "summary": "Confirmed bibliographic existence of Zotin (1970) Priroda 9:49-55 via secondary citations, but no digitized original article or abstract retrieved."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0813",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Original 1970 Russian Priroda article (No. 9, pp. 49-55) is not indexed in PubMed and no digitized primary text/abstract could be retrieved; note that in Zotin's peer-reviewed English synthesis (PMID 9449468, audited under SRC-3618), Zotin specifies declining 'specific entropy production' (metabolic heat/respiration rate) rather than state entropy."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2373",
+      "doi": "10.1098/rspb.1958.0012",
+      "pmid": "13518134",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/13518134/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Bibliographic metadata verified for Abbott BC, Hill AV, Howarth JV (1958), 'The positive and negative heat production associated with a nerve impulse,' Proc R Soc Lond B Biol Sci 148(931):149-187 (PMID 13518134, DOI 10.1098/rspb.1958.0012). PubMed provides bibliographic record only without abstract and Royal Society full text is paywalled.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 13518134",
+          "result_count": 1,
+          "summary": "Verified PMID 13518134 and DOI 10.1098/rspb.1958.0012; no abstract available in PubMed."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0813",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Only bibliographic metadata and title (PMID 13518134) without abstract or accessible full text were retrieved; per protocol, fidelity is scored unretrievable."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2374",
+      "doi": null,
+      "pmid": "5500791",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/5500791/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Bibliographic metadata verified for Keynes RD, Ritchie JM (1970), 'The initial heat production of amphibian myelinated nerve fibres,' J Physiol 210(1):29P-30P (PMID 5500791). PubMed provides bibliographic metadata only with no abstract or open full text.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Keynes[Author] AND Ritchie[Author] AND 1970[PDAT] AND \"heat production\"",
+          "result_count": 1,
+          "summary": "Verified PMID 5500791 (J Physiol 1970); no abstract in PubMed."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Keynes\" \"Ritchie\" 1970 \"initial heat production of amphibian myelinated nerve\" \"80%\" OR \"reabsorbed\"",
+          "result_count": 2,
+          "summary": "Confirmed bibliographic citation (J Physiol 210:29P-30P); full text not openly accessible."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0813",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Only bibliographic metadata (PMID 5500791) without abstract or accessible full text was retrieved, so Peat's verbatim quote attributed to Keynes & Ritchie (1970) could not be directly verified (though the underlying Howarth et al. 1968 finding is verified under SRC-2375)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2375",
+      "doi": "10.1113/jphysiol.1968.sp008434",
+      "pmid": "5636997",
+      "pmcid": "PMC1365662",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/5636997/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Howarth JV, Keynes RD, Ritchie JM (1968, J Physiol 194(3):745-793) measured single-impulse temperature changes in rabbit vagus non-myelinated fibers, documenting positive initial heat (24.5 ucal/g corrected) during action-potential depolarization followed by negative heat/reabsorption (22.2 ucal/g, ~90% of positive heat) during repolarization (briefly cooling ~2 udegC below baseline in K-free Locke). Authors attributed the greater part of this reversible initial heat to transient membrane entropy changes during depolarization and repolarization (plus condenser energy), not net anti-entropic heat harvesting.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 5636997",
+          "result_count": 1,
+          "summary": "Retrieved full 18-point PubMed abstract, DOI 10.1113/jphysiol.1968.sp008434, and PMCID PMC1365662."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0813",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports the narrow biophysical observation quoted in alzheimers (p27) that mammalian non-myelinated nerve fibers exhibit initial positive heat followed by rapid reabsorption ('negative heat') of most of it during an action potential; note however that Howarth et al. attributed this to reversible depolarization/repolarization membrane entropy exchange rather than anti-entropic aging/cancer dynamics."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2613",
+      "doi": null,
+      "pmid": "517285",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/517285/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Bibliographic metadata verified for McNamara JO (1979), 'Human hypoxia and seizures: effects and interactions,' Adv Neurol 26:137-143 (PMID 517285, Raven Press book chapter). PubMed provides metadata/title only without an abstract, and the 1979 Raven Press chapter is not openly digitized.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "McNamara[Author] AND 1979[PDAT] AND hypoxia AND seizures",
+          "result_count": 1,
+          "summary": "Confirmed PMID 517285 (Adv Neurol 1979;26:137-143); no abstract in PubMed."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"McNamara\" \"Human hypoxia and seizures: Effects and interactions\" \"Advances in Neurology\" 1979",
+          "result_count": 6,
+          "summary": "Confirmed book chapter bibliographic metadata; no open full text or official abstract available."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0441",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Only bibliographic metadata (PMID 517285) without abstract or digitized chapter text was retrieved; per protocol, fidelity is scored unretrievable."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2617",
+      "doi": "10.1016/s0022-3476(73)80529-3",
+      "pmid": "4757534",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/4757534/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Bibliographic metadata verified for Zimmerman AW, Holden KR, Reiter EO, Dekaban AS (1973), 'Medroxyprogesterone acetate in the treatment of seizures associated with menstruation,' J Pediatr 83(6):959-963 (PMID 4757534, DOI 10.1016/s0022-3476(73)80529-3). PubMed lacks an abstract and Elsevier full text is paywalled; even by title it addresses medroxyprogesterone acetate for catamenial epilepsy rather than CO2/urea/polyamines (linked to CLM-0441 via Peat's concatenated reference #17 in epilepsy-progesterone).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Zimmerman[Author] AND 1973[PDAT] AND \"Medroxyprogesterone\" AND seizures",
+          "result_count": 1,
+          "summary": "Confirmed PMID 4757534 and DOI 10.1016/s0022-3476(73)80529-3; no abstract in PubMed."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0441",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Only bibliographic metadata/title (PMID 4757534) without abstract or accessible full text was retrieved, so fidelity is scored unretrievable (note that by title it concerns medroxyprogesterone acetate in catamenial seizures rather than CO2, bicarbonate, or polyamines, linked via concatenated bibliography entry #17)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2626",
+      "doi": "10.1111/j.1528-1157.1987.tb03690.x",
+      "pmid": "3653063",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/3653063/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Jacono JJ, Robertson JM (1987, Epilepsia 28(5):571-577) studied serum estrogen, progesterone, ionized calcium, and seizure frequency across the menstrual cycle in 15 institutionalized women with primary generalized epilepsy. Although the opening sentence noted prior research had suggested a positive estrogen-seizure link and negative Ca2+-seizure link, the authors' ACTUAL finding was the opposite: FEWER seizures occurred at midcycle when serum estrogen was elevated and Ca2+ was decreased. The paper does not address CO2, bicarbonate, altitude, urea, or polyamines.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 3653063",
+          "result_count": 1,
+          "summary": "Retrieved complete PubMed abstract and DOI 10.1111/j.1528-1157.1987.tb03690.x for Jacono & Robertson (1987)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0441",
+          "citation_fidelity": "tangential",
+          "contradiction_axis": "none",
+          "fidelity_note": "Jacono & Robertson (1987) examines menstrual-cycle estrogen/progesterone/ionized-calcium relations to seizures and never tests CO2, bicarbonate, altitude, urea, or polyamines (it was linked to CLM-0441 because Peat concatenated Jensen et al. 1991 and Wirrell et al. 1996 inside epilepsy-progesterone ref #40). Remarkably, in Peat's own raw reference #40 annotation, he quotes Jacono & Robertson's background sentence ('positive relation of serum estrogen and seizures') while omitting their actual empirical finding of FEWER seizures at midcycle when estrogen was high."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2767",
+      "doi": "10.1093/oxfordjournals.aje.a113632",
+      "pmid": "6603790",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/6603790/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Brilliant LB, Grasset NC, Pokhrel RP, et al. (1983, Am J Epidemiol 118(2):250-264) surveyed 30,565 lifelong Nepal residents across 105 sites (873 senile/unknown cataracts). Cataract prevalence correlated negatively with altitude (r = -0.533, p<0.0001; 2.7x higher at <=185 m vs >1000 m), BUT correlated even more strongly POSITIVELY with daily sunlight hours (r = +0.563, p<0.0001; 3.8x higher at 12 h vs 7 h sunlight), explicitly noting 'Sunlight was blocked from reaching certain high altitude sites by tall neighboring mountains.' CO2 was neither measured nor proposed.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 6603790",
+          "result_count": 1,
+          "summary": "Retrieved complete PubMed abstract and DOI 10.1093/oxfordjournals.aje.a113632."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0441",
+          "citation_fidelity": "misrepresents",
+          "contradiction_axis": "none",
+          "fidelity_note": "Peat cites Brilliant et al. (1983) in transparency-cataracts (p17, ref 22) as impressive epidemiological proof that high-altitude CO2 retention prevents cataracts. Brilliant et al. never measured CO2 and instead showed that cataract prevalence correlated more strongly positively with daily sunlight hours (r = +0.563; 3.8x higher at 12 h vs 7 h) than negatively with altitude (r = -0.533), explicitly explaining that neighboring Himalayan peaks blocked sunlight from reaching high-altitude valley sites."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3611",
+      "doi": "10.1038/30764",
+      "pmid": "9620804",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9620804/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Nan X, Ng HH, Johnson CA, Laherty CD, Turner BM, Eisenman RN, Bird A (1998, Nature 393(6683):386-389) demonstrated that the methyl-CpG-binding protein MeCP2 binds methylated DNA and recruits a corepressor complex containing mSin3A and histone deacetylases (HDACs), with repression relieved by trichostatin A—linking DNA methylation to histone DEACETYLATION and repressive chromatin structure.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 9620804",
+          "result_count": 1,
+          "summary": "Retrieved complete PubMed abstract and DOI 10.1038/30764 for Nan et al. (1998)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0572",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Broadly supports Peat's citation in stemcells (p37) that DNA methylation guides histone modifications and chromatin compaction, with a minor biochemical slip: Nan et al. (1998) linked DNA methylation via MeCP2 to histone DEACETYLATION (HDACs) rather than histone methylation, and did not study stress, aging, p53, or CO2."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3618",
+      "doi": null,
+      "pmid": "9449468",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9449468/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Zotin AA, Zotin AI (1997, Int J Dev Biol 41(6):917-921, 'Phenomenological theory of ontogenesis') summarizes A. I. Zotin's Prigogine-Wiame thermodynamic theory of development and aging: a continuous decrease in SPECIFIC ENTROPY PRODUCTION (measured by the intensity of heat production or respiration, i.e., rate of dissipation) occurs during development, growth, and aging, while reverse processes (increasing specific entropy production) occur during initial oogenesis, regeneration, and malignant growth.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Zotin[Author] AND (entropy OR thermodynamics OR aging)",
+          "result_count": 5,
+          "summary": "Retrieved peer-reviewed English abstract for Zotin & Zotin (1997), Int J Dev Biol, PMID 9449468, summarizing A. I. Zotin's ontogenesis/aging thermodynamic theory."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0813",
+          "citation_fidelity": "misrepresents",
+          "contradiction_axis": "none",
+          "fidelity_note": "While accurately echoing Zotin's Prigogine-Wiame observation that metabolic heat production declines during development/aging and reverses during oogenesis, regeneration, and malignant growth, Peat repeatedly conflates Zotin's declining rate of SPECIFIC ENTROPY PRODUCTION (heat/respiration dissipation rate, d_iS/dt) with declining thermodynamic state ENTROPY (S, 'progressive freezing/crystallization' in fatigue-aging-recuperation p35 and stemcells p40)—two distinct physical quantities."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1562 @@
+{
+  "verdicts": [
+    {
+      "claim_id": "CLM-0673",
+      "proposed_mechanism": null,
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Several historical and pharmacological elements of this bare claim are confirmed: pregnenolone was isolated and characterized in 1934, tested in 1940s human stress/fatigue studies of aviators and industrial workers ([Pincus & Hoagland, 1945, Psychosom Med](https://pubmed.ncbi.nlm.nih.gov/21005001/)), and modern neuroendocrinology recognizes endogenous pregnenolone and pregnenolone sulfate as active neurosteroids ([Vallée, 2016, J Steroid Biochem Mol Biol](https://pubmed.ncbi.nlm.nih.gov/26433186/)). Likewise, chronic systemic glucocorticoid therapy (including synthetic analogs such as prednisone) genuinely causes immunosuppression/infection vulnerability, osteoporosis, hyperglycemia/diabetes, and cutaneous thinning/atrophy, as documented in FDA labeling ([FDA Prednisone Labeling, 2023](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=A080352)) and pharmacological reviews ([Schäcke et al., 2002, Pharmacol Ther](https://pubmed.ncbi.nlm.nih.gov/12441176/); [Coelho et al., 2015, Eur J Endocrinol](https://pubmed.ncbi.nlm.nih.gov/25971647/)). However, Peat's central institutional explanation—that pregnenolone demonstrated broad clinical efficacy in the 1940s and was ignored by pharmaceutical companies solely because it could not be patented—is refuted by primary clinical history. Immediately after cortisone's 1949 breakthrough, multiple independent 1950–1951 clinical trials evaluated pregnenolone in rheumatoid arthritis and found it clinically ineffective or markedly inferior to cortisone and ACTH ([Guest et al., 1950, JAMA](https://pubmed.ncbi.nlm.nih.gov/15415262/); [Stock & McClure, 1950, Lancet](https://pubmed.ncbi.nlm.nih.gov/15437904/); [Dordick et al., 1951, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/14806757/); [Higgins et al., 1951, U S Armed Forces Med J](https://pubmed.ncbi.nlm.nih.gov/14876845/)). Furthermore, naturally occurring cortisone and hydrocortisone were themselves successfully commercialized via manufacturing-process and formulation patents, and systemic hair/skin depigmentation is not a standard systemic glucocorticoid adverse effect (hypopigmentation is primarily a local reaction to topical or intralesional injection).",
+      "mechanism_rationale": "No canonical causal mechanism was proposed on this historical-institutional claim (mechanism_status='none_proposed'). Note that Peat's passing local comment in three-hormones#p11 that early animal assays judged pregnenolone inert solely because young healthy animals already produced abundant endogenous pregnenolone lacks primary historical verification; early endocrinology classified pregnenolone as weakly active because it lacks potent direct classical glucocorticoid or sex-steroid receptor agonism, whereas its non-genomic CNS neurosteroid modulation was elucidated decades later ([Vallée, 2016, J Steroid Biochem Mol Biol](https://pubmed.ncbi.nlm.nih.gov/26433186/)). Systemic glucocorticoid toxicities arise from transactivation and transrepression via the glucocorticoid receptor across bone, immune, dermal, and metabolic tissues ([Schäcke et al., 2002, Pharmacol Ther](https://pubmed.ncbi.nlm.nih.gov/12441176/)).",
+      "field_first_primary_year": 1945,
+      "field_consensus_year": 1951,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Controlled clinical trials refuting pregnenolone's efficacy for rheumatoid arthritis were published in 1950–1951 ([Guest et al., 1950, JAMA](https://pubmed.ncbi.nlm.nih.gov/15415262/); [Stock & McClure, 1950, Lancet](https://pubmed.ncbi.nlm.nih.gov/15437904/); [Dordick et al., 1951, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/14806757/)), and the adverse-effect profile of systemic glucocorticoids was established in clinical pharmacology and FDA drug labeling decades before Peat's 2006–2007 assertions ([Schäcke et al., 2002, Pharmacol Ther](https://pubmed.ncbi.nlm.nih.gov/12441176/)). Attributing pregnenolone's clinical abandonment in 2006–2007 to patent inability while omitting the negative 1950–1951 trials is behind the established clinical record.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Pincus & Hoagland, 1945, Psychosom Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21005001/",
+          "doi": "10.1097/00006842-194511000-00004",
+          "pmid": "21005001",
+          "pub_year": 1945,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Landmark 1940s human study evaluating delta-5-pregnenolone in factory workers under industrial stress/fatigue.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Guest et al., 1950, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15415262/",
+          "doi": "10.1001/jama.1950.02910390010003",
+          "pmid": "15415262",
+          "pub_year": 1950,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "JAMA clinical trial finding pregnenolone ineffective/disappointing compared to cortisone in rheumatoid arthritis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Stock & McClure, 1950, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15437904/",
+          "doi": "10.1016/s0140-6736(50)91077-4",
+          "pmid": "15437904",
+          "pub_year": 1950,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Lancet clinical evaluation of pregnenolone in rheumatoid arthritis contributing to its abandonment for lack of efficacy.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Dordick et al., 1951, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14806757/",
+          "doi": "10.1056/NEJM195103012440903",
+          "pmid": "14806757",
+          "pub_year": 1951,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "NEJM clinical study evaluating pregnenolone in rheumatoid arthritis during the 1950-1951 wave of negative/disappointing trials.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Higgins et al., 1951, U S Armed Forces Med J",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14876845/",
+          "doi": null,
+          "pmid": "14876845",
+          "pub_year": 1951,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "1951 clinical evaluation of delta-5-pregnenolone in rheumatoid arthritis demonstrating active mid-century investigation prior to clinical abandonment.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Schäcke et al., 2002, Pharmacol Ther",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12441176/",
+          "doi": "10.1016/s0163-7258(02)00297-8",
+          "pmid": "12441176",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Reviews molecular mechanisms of glucocorticoid adverse effects including osteoporosis, diabetes, immunosuppression, and skin atrophy.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Coelho et al., 2015, Eur J Endocrinol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25971647/",
+          "doi": "10.1530/EJE-15-0198",
+          "pmid": "25971647",
+          "pub_year": 2015,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Confirms systemic hypercortisolism/glucocorticoid manifestations including osteoporosis, glucose intolerance/diabetes, and infection susceptibility.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Vallée, 2016, J Steroid Biochem Mol Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26433186/",
+          "doi": "10.1016/j.jsbmb.2015.09.030",
+          "pmid": "26433186",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Modern neurosteroid review characterizing pregnenolone's endogenous CNS signaling and emerging therapeutic research.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "FDA Prednisone Labeling, 2023",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=A080352",
+          "doi": null,
+          "pmid": null,
+          "pub_year": 2023,
+          "source_tier": "regulator_document",
+          "stance": "supports_phenomenon",
+          "notes": "FDA-approved systemic glucocorticoid labeling warning of decreased infection resistance, immunosuppression, and systemic corticosteroid hazards."
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "pregnenolone[ti] AND \"rheumatoid arthritis\" AND (1950[dp] OR 1951[dp])",
+          "result_count": 4,
+          "summary": "Retrieved 1950-1951 clinical trials (Guest 1950 JAMA, Stock & McClure 1950 Lancet, Dordick 1951 NEJM, Higgins 1951) showing pregnenolone was widely tested and failed to match cortisone."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Pincus[Author] AND Hoagland[Author] AND pregnenolone",
+          "result_count": 1,
+          "summary": "Retrieved Pincus & Hoagland (1945, Psychosom Med, PMID 21005001) on pregnenolone in stressed factory workers."
+        },
+        {
+          "tool_or_db": "openfda_search.py",
+          "query": "--endpoint label --search 'openfda.generic_name:\"prednisone\"'",
+          "result_count": 1,
+          "summary": "Verified official FDA prednisone drug label warnings on infection susceptibility and corticosteroid toxicity."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0394",
+      "proposed_mechanism": null,
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "The two concrete historical pillars of this claim are confirmed by primary psychiatric literature and medical history. First, the famous 69% versus 2% transatlantic diagnostic disparity is real: in the landmark US-UK Diagnostic Project, when videotaped diagnostic interviews were shown to British and American psychiatrists, 69% of American psychiatrists diagnosed a videotaped patient ('Patient F') as schizophrenic compared with only 2% of British psychiatrists, demonstrating that U.S. clinical definitions of schizophrenia in the late 1960s were far broader and unstandardized ([Kendell et al., 1971, Arch Gen Psychiatry](https://pubmed.ncbi.nlm.nih.gov/5569450/)). Second, the modern nosology of psychotic disorders did originate ~100 years earlier with Emil Kraepelin's 1896 unification of hebephrenia, catatonia, and dementia paranoides into 'dementia praecox' (renamed 'schizophrenia' by Eugen Bleuler in 1908) distinct from manic-depressive illness ([Klosterkötter et al., 2008, Eur Arch Psychiatry Clin Neurosci](https://pubmed.ncbi.nlm.nih.gov/18516519/)), within an era permeated by eugenic hereditary-degeneration ideology advocated by Kraepelin ([Yamamura & Murai, 2024, Hist Psychiatry](https://pubmed.ncbi.nlm.nih.gov/38379314/)) and Ernst Rüdin's psychiatric genetics ([Kendler & Klee, 2022, Schizophr Bull](https://pubmed.ncbi.nlm.nih.gov/36260542/)), which directly fueled 20th-century compulsory sterilization and National Socialist 'Aktion T4' euthanasia of psychiatric patients ([Keller et al., 2016, Nervenarzt](https://pubmed.ncbi.nlm.nih.gov/26785844/)). However, Peat's overarching assertion that contemporary DSM/ICD psychiatric diagnosis remains scientifically unobjective omits the decisive post-1971 reform catalyzed by Kendell et al.'s very study: operationalized criteria (DSM-III in 1980 through DSM-5 and ICD-10/11) eliminated the gross transatlantic chasm and achieved 'good' test-retest reliability for schizophrenia in DSM-5 clinical field trials (intraclass kappa 0.46; [Regier et al., 2013, Am J Psychiatry](https://pubmed.ncbi.nlm.nih.gov/23111466/)), even while the field acknowledges biological heterogeneity and the lack of single pathognomonic laboratory biomarkers.",
+      "mechanism_rationale": "No causal physiological mechanism was proposed for this historical-institutional claim (mechanism_status='none_proposed'). The 1971 transatlantic diagnostic divergence stemmed from unstandardized, broadly psychoanalytic U.S. clinical criteria versus narrower European Kraepelinian/Schneiderian criteria ([Kendell et al., 1971, Arch Gen Psychiatry](https://pubmed.ncbi.nlm.nih.gov/5569450/)), which operationalized criteria in DSM-III through DSM-5 substantially improved ([Regier et al., 2013, Am J Psychiatry](https://pubmed.ncbi.nlm.nih.gov/23111466/)).",
+      "field_first_primary_year": 1971,
+      "field_consensus_year": 1980,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Both the 69%-vs-2% US-UK videotape diagnostic study ([Kendell et al., 1971, Arch Gen Psychiatry](https://pubmed.ncbi.nlm.nih.gov/5569450/)) and the Kraepelinian/eugenic history of dementia praecox, forced sterilization, and Nazi psychiatric euthanasia were well-established psychiatric history decades before Peat's 2000–2012 essay. Notably, Peat's presentation relies on the pre-1980 diagnostic crisis without incorporating the post-DSM-III operationalization reforms that had already reshaped diagnostic reliability ([Regier et al., 2013, Am J Psychiatry](https://pubmed.ncbi.nlm.nih.gov/23111466/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Kendell et al., 1971, Arch Gen Psychiatry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/5569450/",
+          "doi": "10.1001/archpsyc.1971.01750140027006",
+          "pmid": "5569450",
+          "pub_year": 1971,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "US-UK Diagnostic Project videotape study documenting 69% US vs 2% UK schizophrenia diagnosis on the same videotaped patient interview.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Regier et al., 2013, Am J Psychiatry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23111466/",
+          "doi": "10.1176/appi.ajp.2012.12070999",
+          "pmid": "23111466",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "DSM-5 multi-site clinical field trials demonstrating good test-retest reliability (intraclass kappa 0.40-0.59, specifically 0.46 for schizophrenia) under operationalized criteria.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Klosterkötter et al., 2008, Eur Arch Psychiatry Clin Neurosci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18516519/",
+          "doi": "10.1007/s00406-008-2010-5",
+          "pmid": "18516519",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Documents Kraepelin's 1896 unification of dementia praecox and Bleuler's 1908 coining of schizophrenia.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kendler & Klee, 2022, Schizophr Bull",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36260542/",
+          "doi": "10.1093/schbul/sbac107",
+          "pmid": "36260542",
+          "pub_year": 2022,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Historical analysis of Ernst Rüdin's 1916 hereditary monograph on Kraepelinian dementia praecox.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Yamamura & Murai, 2024, Hist Psychiatry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38379314/",
+          "doi": "10.1177/0957154X241230273",
+          "pmid": "38379314",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Examines Emil Kraepelin's explicit eugenic and hereditary-degeneration arguments in his 1909 8th-edition textbook.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Keller et al., 2016, Nervenarzt",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26785844/",
+          "doi": "10.1007/s00115-015-0059-8",
+          "pmid": "26785844",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Documents compulsory sterilization and National Socialist 'euthanasia' (Aktion T4) of psychiatric patients under eugenic health policies.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Kendell RE[Author] AND Cooper JE[Author] AND \"Diagnostic criteria\" AND 1971[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Kendell et al. (1971, Arch Gen Psychiatry, PMID 5569450) documenting the US-UK videotape diagnostic study."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Regier DA[Author] AND Narrow WE[Author] AND \"DSM-5 field trials\" AND 2013[dp]",
+          "result_count": 3,
+          "summary": "Retrieved DSM-5 clinical reliability field trials (PMID 23111466) quantifying post-DSM-III inter-rater reliability."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Kraepelin[ti] OR \"dementia praecox\"[ti]) AND (eugenics OR sterilization OR euthanasia OR \"T4\")",
+          "result_count": 4,
+          "summary": "Retrieved peer-reviewed historical scholarship on Kraepelin's eugenic views, Rüdin's 1916 monograph, and Nazi sterilization/euthanasia."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0705",
+      "proposed_mechanism": null,
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Historical evidence partially confirms Peat's institutional observation that commercial food, agricultural, and industry interests actively promoted vegetable-oil shortenings and shaped mid-20th-century cardiovascular nutrition discourse: early 20th-century industrial hydrogenation (e.g., Crisco from cottonseed oil) expanded seed-oil consumption, archival analyses document industry sponsorship biasing coronary heart disease literature ([Kearns et al., 2016, JAMA Intern Med](https://pubmed.ncbi.nlm.nih.gov/27617709/)), historical critiques have scrutinised conflicts of interest and trial selection in the early diet-heart consensus ([Teicholz, 2023, Curr Opin Endocrinol Diabetes Obes](https://pubmed.ncbi.nlm.nih.gov/36477384/)), recovered data from the 1968–1973 Minnesota Coronary Experiment showed linoleic-acid corn oil lowered serum cholesterol without reducing mortality ([Ramsden et al., 2016, BMJ](https://pubmed.ncbi.nlm.nih.gov/27071971/)), and modern Cochrane reviews show omega-3 supplements confer little or no reduction in all-cause or cardiovascular mortality ([Abdelhamid et al., 2020, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/32114706/)). However, Peat's overarching claim that polyunsaturated fatty acid (PUFA) essentiality and cardiovascular dietary guidelines were purely commercial paint-oil/livestock propaganda 'rather than sound scientific evidence'—and that unsaturated oils 'were proven to cause heart disease as well as cancer'—is refuted by primary clinical science. Mammalian and human essentiality of both linoleic acid (omega-6) and alpha-linolenic acid (omega-3) is biochemically established independent of industry marketing, proven from Burr & Burr (1929) through adult and pediatric fat-free total parenteral nutrition deficiency cases cured by linoleic and linolenic acids ([Spector & Kim, 2015, J Lipid Res](https://pubmed.ncbi.nlm.nih.gov/25339684/); [Collins et al., 1971, Nutr Metab](https://pubmed.ncbi.nlm.nih.gov/5001758/); [Holman et al., 1982, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/6801965/)). Moreover, long-term RCT meta-analyses demonstrate that reducing saturated fat reduces combined cardiovascular events by 17% (RR 0.83, 95% CI 0.70–0.98; [Hooper et al., 2020, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/32827219/); [Sacks et al., 2017, Circulation](https://pubmed.ncbi.nlm.nih.gov/28620111/)), while across 47 RCTs (108,194 participants) increasing omega-3 or PUFA does not establish a major cancer hazard (LCn3 cancer diagnosis RR 1.02, 95% CI 0.98–1.07; total PUFA RR 1.19, 95% CI 0.99–1.42, offset by cardiovascular reductions; [Hanson et al., 2020, Br J Cancer](https://pubmed.ncbi.nlm.nih.gov/32114592/)).",
+      "mechanism_rationale": "No canonical physiological mechanism was proposed on this historical-institutional thesis (mechanism_status='none_proposed'). Biochemically, mammals lack delta-12 and delta-15 desaturases required to synthesize linoleic and alpha-linolenic acids de novo, rendering these PUFAs true essential nutrients ([Spector & Kim, 2015, J Lipid Res](https://pubmed.ncbi.nlm.nih.gov/25339684/)), while replacing saturated fatty acids with unsaturated fatty acids lowers LDL cholesterol via hepatic LDL-receptor upregulation ([Sacks et al., 2017, Circulation](https://pubmed.ncbi.nlm.nih.gov/28620111/)).",
+      "field_first_primary_year": 1929,
+      "field_consensus_year": 1982,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Human biochemical essentiality of linoleic acid ([Collins et al., 1971, Nutr Metab](https://pubmed.ncbi.nlm.nih.gov/5001758/)) and alpha-linolenic acid ([Holman et al., 1982, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/6801965/)) was already confirmed prior to Peat's 1986–2006 essays. While historians and re-analyses ([Ramsden et al., 2016, BMJ](https://pubmed.ncbi.nlm.nih.gov/27071971/); [Kearns et al., 2016, JAMA Intern Med](https://pubmed.ncbi.nlm.nih.gov/27617709/)) later documented genuine industry influence and nuance in single-oil linoleic trials, Peat's overarching thesis rejecting PUFA essentiality and characterizing seed-oil nutrition science as paint-industry fraud remains a contrarian position outside mainstream biomedical and historical consensus.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Spector & Kim, 2015, J Lipid Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25339684/",
+          "doi": "10.1194/jlr.R055095",
+          "pmid": "25339684",
+          "pub_year": 2015,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Historical/biochemical review documenting Burr & Burr (1929) and establishing why mammals strictly require dietary linoleic and linolenic acids.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Collins et al., 1971, Nutr Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/5001758/",
+          "doi": "10.1159/000175332",
+          "pmid": "5001758",
+          "pub_year": 1971,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Direct clinical demonstration of adult human linoleic acid deficiency on fat-free parenteral nutrition.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Holman et al., 1982, Am J Clin Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6801965/",
+          "doi": "10.1093/ajcn/35.3.617",
+          "pmid": "6801965",
+          "pub_year": 1982,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Documented human alpha-linolenic acid (omega-3) deficiency causing neuropathy and visual blurring during TPN, reversed by linolenic acid.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hooper et al., 2020, Cochrane Database Syst Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32827219/",
+          "doi": "10.1002/14651858.CD011737.pub3",
+          "pmid": "32827219",
+          "pub_year": 2020,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Cochrane meta-analysis of 15 RCTs (56,675 adults): reducing saturated fat lowers combined CVD events by 17% (RR 0.83) with no evidence of harm.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Sacks et al., 2017, Circulation",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28620111/",
+          "doi": "10.1161/CIR.0000000000000510",
+          "pmid": "28620111",
+          "pub_year": 2017,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "AHA Presidential Advisory synthesizing controlled clinical trials supporting replacement of saturated fat with PUFA to lower LDL and CVD risk.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hanson et al., 2020, Br J Cancer",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32114592/",
+          "doi": "10.1038/s41416-020-0761-6",
+          "pmid": "32114592",
+          "pub_year": 2020,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Meta-analysis of 47 RCTs (108,194 participants): LCn3 has little/no effect on cancer (RR 1.02) and total PUFA shows at most a borderline/very small signal (RR 1.19, 95% CI 0.99-1.42) offset by CVD benefit.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Abdelhamid et al., 2020, Cochrane Database Syst Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32114706/",
+          "doi": "10.1002/14651858.CD003177.pub5",
+          "pmid": "32114706",
+          "pub_year": 2020,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Cochrane meta-analysis showing increased omega-3 supplements produce little or no effect on all-cause or cardiovascular mortality, qualifying aggressive fish-oil marketing.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ramsden et al., 2016, BMJ",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27071971/",
+          "doi": "10.1136/bmj.i1246",
+          "pmid": "27071971",
+          "pub_year": 2016,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Recovered Minnesota Coronary Experiment data showing linoleic-acid corn oil lowered serum cholesterol without reducing mortality, highlighting incomplete publication in early diet-heart trials.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kearns et al., 2016, JAMA Intern Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27617709/",
+          "doi": "10.1001/jamainternmed.2016.5394",
+          "pmid": "27617709",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Archival document analysis confirming food-industry sponsorship (Sugar Research Foundation, 1965-1967) actively shaped mid-century CHD dietary fat debates.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Teicholz, 2023, Curr Opin Endocrinol Diabetes Obes",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36477384/",
+          "doi": "10.1097/MED.0000000000000791",
+          "pmid": "36477384",
+          "pub_year": 2023,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Historical review examining AHA institutional conflicts and early diet-heart guideline formation.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Spector AA[Author] AND Kim HY[Author] AND \"essential fatty acids\" AND 2015[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Spector & Kim (2015, J Lipid Res, PMID 25339684) plus Collins (1971) and Holman (1982) documenting human essentiality of LA and ALA."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Hooper L[Author] AND \"polyunsaturated\" AND Cochrane AND (2018[dp] OR 2020[dp])",
+          "result_count": 4,
+          "summary": "Retrieved Cochrane 2020 meta-analyses on saturated fat replacement (PMID 32827219) and omega-3 CVD prevention (PMID 32114706), plus Hanson et al. (2020) on PUFA and cancer (PMID 32114592)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Kearns CE[Author] AND \"Sugar Industry and Coronary Heart Disease\" AND 2016[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Kearns et al. (2016, JAMA Intern Med) and Ramsden et al. (2016, BMJ) on mid-century nutrition industry influence and trial publication bias."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0879",
+      "proposed_mechanism": null,
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "Historians of biology and evolutionary developmental biologists confirm Peat's descriptive premise that the classical embryological morphogenetic/gradient field concept (pioneered by Gurwitsch, Child, Spemann, Weiss, and Needham) genuinely declined and was marginalized in Anglo-American biology between the late 1930s and 1970s during the rise of transmission genetics, the Modern Synthesis, and molecular biology ([Opitz, 1985, Am J Med Genet](https://pubmed.ncbi.nlm.nih.gov/4003434/); [Gilbert et al., 1996, Dev Biol](https://pubmed.ncbi.nlm.nih.gov/8605997/)). Historians also confirm that August Weismann's 19th-century germ-plasm theory promoted a strict germ-soma barrier and erroneously posited somatic nuclear determinant loss during differentiation, concepts now qualified by modern epigenetic and developmental biology ([Bline et al., 2020, J Dev Biol](https://pubmed.ncbi.nlm.nih.gov/33339122/); [Nilsson et al., 2020, J Dev Biol](https://pubmed.ncbi.nlm.nih.gov/33291540/)). However, Peat's causal conspiracy narrative—that field biology and mammalian regeneration were deliberately 'disappeared in a massive undertaking of social engineering' and that T.H. Morgan waged a 'strictly mechanistic neo-Darwinist campaign' preventing students like C.M. Child from publishing—is directly refuted by history-of-science scholarship. First, T.H. Morgan began his career as a leading experimental embryologist and regeneration specialist who authored Regeneration (1901) ([Sunderland, 2010, J Hist Biol](https://pubmed.ncbi.nlm.nih.gov/20665231/); [Maienschein, 2016, J Hist Biol](https://pubmed.ncbi.nlm.nih.gov/26486645/)). Second, Morgan was famously skeptical of Darwinian natural selection rather than a dogmatic neo-Darwinist crusader—a fact noted in Sturtevant's reminiscences that Peat himself quotes ([Sturtevant, 2001, Genetics](https://pubmed.ncbi.nlm.nih.gov/11560882/)). Third, C.M. Child was never Morgan's student (Child earned his PhD under Rudolf Leuckart in Leipzig, led the Chicago physiological-gradient school, and founded Physiological Zoology in 1928). Finally, genetics eclipsed classical embryology primarily because Drosophila chromosomal genetics offered tractable experimental methods while pre-molecular biochemical organizer assays stalled ([Frezza & Capocci, 2018, Hist Philos Life Sci](https://pubmed.ncbi.nlm.nih.gov/29691669/)), and morphogenetic fields subsequently returned into mainstream evo-devo via molecular morphogens and gene regulatory networks rather than against genetics ([Gilbert et al., 1996, Dev Biol](https://pubmed.ncbi.nlm.nih.gov/8605997/)).",
+      "mechanism_rationale": "No canonical physiological mechanism was proposed on this historical-institutional claim (mechanism_status='none_proposed'). Modern evolutionary developmental biology explains morphogenetic fields not as non-genetic supracellular forces opposed to molecular biology, but as spatially organized signaling gradients (e.g., Bicoid, BMP, Wnt, Hedgehog) integrated with genetically encoded regulatory networks ([Opitz, 1985, Am J Med Genet](https://pubmed.ncbi.nlm.nih.gov/4003434/); [Gilbert et al., 1996, Dev Biol](https://pubmed.ncbi.nlm.nih.gov/8605997/)).",
+      "field_first_primary_year": 1985,
+      "field_consensus_year": 1996,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "The mid-century marginalization of classical embryological fields by the Modern Synthesis was already articulated in mainstream developmental biology by [Opitz (1985, Am J Med Genet)](https://pubmed.ncbi.nlm.nih.gov/4003434/) and [Gilbert et al. (1996, Dev Biol)](https://pubmed.ncbi.nlm.nih.gov/8605997/) before Peat's 1998–2008 essays. However, Peat's overarching thesis attributing this shift to an ideological social-engineering purge by Morgan, Weismann, and postwar molecular biologists—and claiming Morgan blocked C.M. Child from publishing—is a divergent narrative rejected by historians of biology ([Maienschein, 2016, J Hist Biol](https://pubmed.ncbi.nlm.nih.gov/26486645/); [Frezza & Capocci, 2018, Hist Philos Life Sci](https://pubmed.ncbi.nlm.nih.gov/29691669/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Opitz, 1985, Am J Med Genet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/4003434/",
+          "doi": "10.1002/ajmg.1320210102",
+          "pmid": "4003434",
+          "pub_year": 1985,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Noted the mid-century disappearance of the classical gradient/epimorphic field concept in Western biology while explicitly integrating fields with genetically coded developmental information.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gilbert et al., 1996, Dev Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8605997/",
+          "doi": "10.1006/dbio.1996.0032",
+          "pmid": "8605997",
+          "pub_year": 1996,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Landmark evo-devo synthesis showing the Modern Synthesis marginalized embryology and morphogenetic fields, which were reintegrated through developmental genetics.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Sturtevant, 2001, Genetics",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11560882/",
+          "doi": "10.1093/genetics/159.1.1",
+          "pmid": "11560882",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Historical reminiscences of T. H. Morgan noting both his mechanistic preference and his persistent reservations toward natural selection.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Sunderland, 2010, J Hist Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20665231/",
+          "doi": "10.1007/s10739-009-9203-2",
+          "pmid": "20665231",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Documents that T. H. Morgan was a foremost regeneration researcher who authored Regeneration (1901) rather than a suppressor of regeneration biology.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Maienschein, 2016, J Hist Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26486645/",
+          "doi": "10.1007/s10739-015-9426-3",
+          "pmid": "26486645",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Historiographical review demonstrating Morgan's deep lifelong engagement with experimental development and regeneration alongside genetics.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Frezza & Capocci, 2018, Hist Philos Life Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29691669/",
+          "doi": "10.1007/s40656-018-0196-z",
+          "pmid": "29691669",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Shows Morgan's transition from embryology to transmission genetics reflected methodological tractability ('the right tool for the job') rather than ideological censorship.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bline et al., 2020, J Dev Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33339122/",
+          "doi": "10.3390/jdb8040035",
+          "pmid": "33339122",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Critically re-examines the historical origins and limitations of August Weismann's germ-soma barrier.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Nilsson et al., 2020, J Dev Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33291540/",
+          "doi": "10.3390/jdb8040028",
+          "pmid": "33291540",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Reviews how epigenetic transgenerational inheritance qualifies rigid interpretations of the Weismann barrier.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Gilbert SF[Author] AND Opitz JM[Author] AND Raff RA[Author] AND \"Resynthesizing\" AND 1996[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Gilbert, Opitz & Raff (1996, Dev Biol, PMID 8605997) documenting marginalization and genetic reintegration of morphogenetic fields."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"Thomas Hunt Morgan\" AND (regeneration OR embryology) AND (genetics OR Darwin) AND history",
+          "result_count": 3,
+          "summary": "Retrieved Sunderland (2010), Maienschein (2016), and Frezza & Capocci (2018) on Morgan's regeneration career and methodological shift to genetics."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"C. M. Child\" \"T. H. Morgan\" student OR \"prevented\" publishing Columbia University Chicago",
+          "result_count": 5,
+          "summary": "Confirmed C. M. Child was a University of Chicago embryologist who founded Physiological Zoology (1928) and was not Morgan's student."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0754",
+      "proposed_mechanism": "Persistent xenoestrogens accumulate in living tissues at concentrations far exceeding natural hormones, perturb endocrine signaling during narrow developmental windows of the nervous system, and interact synergistically to amplify weak estrogens hundreds of times.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "The environmental health core of this claim is well supported by wildlife field studies, toxicology, and international consensus reviews: persistent endocrine-disrupting chemicals (EDCs)—including organochlorines, PCBs, dioxins, PAHs, alkylphenols, and excreted pharmaceutical estrogens in sewage—accumulate globally in wildlife and humans, induce widespread gonadal intersexuality and reduced fertility in wild river fish exposed to treated sewage effluent ([Jobling et al., 2002, Biol Reprod (a)](https://pubmed.ncbi.nlm.nih.gov/11804939/); [Jobling et al., 2002, Biol Reprod (b)](https://pubmed.ncbi.nlm.nih.gov/12135890/)), impair immune and thyroid function in marine mammals and laboratory rodents ([Ross et al., 1996, Arch Toxicol](https://pubmed.ncbi.nlm.nih.gov/8870960/)), and pose substantiated developmental reproductive, neurobehavioral, metabolic, and hormone-sensitive cancer risks ([Bergman et al., 2013, Environ Health Perspect](https://pubmed.ncbi.nlm.nih.gov/23548368/); [Gore et al., 2015, Endocr Rev](https://pubmed.ncbi.nlm.nih.gov/26544531/)). However, Peat's headline assertion that mixtures of weak environmental estrogens amplify estrogenic potency 'hundreds of times' via synergy is decisively refuted: its cited source ([Arnold et al., 1996, Science [RETRACTED]](https://pubmed.ncbi.nlm.nih.gov/8633243/)) failed independent replication across multiple laboratories ([Ramamoorthy et al., 1997, Science](https://pubmed.ncbi.nlm.nih.gov/9005556/); [Ashby et al., 1997, Nature](https://pubmed.ncbi.nlm.nih.gov/9020355/)), was formally withdrawn in July 1997 ([McLachlan, 1997, Science](https://pubmed.ncbi.nlm.nih.gov/9254413/)), and was adjudicated as intentional data falsification by the U.S. HHS Office of Research Integrity ([HHS ORI Federal Register Notice, 2001](https://www.federalregister.gov/documents/2001/10/12/01-25608/findings-of-scientific-misconduct)). In addition, causal links between background environmental estrogens and human prostate cancer or human immunodeficiency remain far more qualified than Peat's sweeping statements.",
+      "mechanism_rationale": "Peat's proposed mechanism is partially right on developmental windows and mixture risk, but explicitly wrong on hundredfold synergy and overly estrogen-centric. Mainstream endocrinology confirms that narrow developmental windows of neural and reproductive differentiation exhibit heightened permanent sensitivity to low-dose EDC perturbation ([Gore et al., 2015, Endocr Rev](https://pubmed.ncbi.nlm.nih.gov/26544531/); [Bergman et al., 2013, Environ Health Perspect](https://pubmed.ncbi.nlm.nih.gov/23548368/)). Crucially, however, rigorous mixture toxicology refuted hundredfold/thousandfold synergy ([Ramamoorthy et al., 1997, Science](https://pubmed.ncbi.nlm.nih.gov/9005556/); [Ashby et al., 1997, Nature](https://pubmed.ncbi.nlm.nih.gov/9020355/); [McLachlan, 1997, Science](https://pubmed.ncbi.nlm.nih.gov/9254413/)) and established instead that multi-component xenoestrogen mixtures act predominantly via **concentration addition**—producing measurable combined effects even when each constituent is below its individual no-observed-effect concentration ('something from nothing'; [Silva et al., 2002, Environ Sci Technol](https://pubmed.ncbi.nlm.nih.gov/11993873/); [Kortenkamp et al., 2007, Environ Health Perspect](https://pubmed.ncbi.nlm.nih.gov/18174958/)). Furthermore, dioxin/PCB immunotoxicity in seals and rats is mediated mainly through the aryl hydrocarbon receptor (AhR, often anti-estrogenic) rather than classical estrogen receptor agonism ([Ross et al., 1996, Arch Toxicol](https://pubmed.ncbi.nlm.nih.gov/8870960/)).",
+      "field_first_primary_year": 1995,
+      "field_consensus_year": 1997,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "While Peat echoed concurrent 1995–1996 environmental endocrine-disruptor concerns from the Erice work session ([Erice Work Session Statement, 1998](https://pubmed.ncbi.nlm.nih.gov/9460166/)), his essay estriol-des-ddt (Wayback-verified August 2006) continued relying on the retracted June 1996 Arnold/McLachlan paper ([Arnold et al., 1996, Science [RETRACTED]](https://pubmed.ncbi.nlm.nih.gov/8633243/)) for hundredfold xenoestrogen synergy—nine years after its July 1997 retraction ([McLachlan, 1997, Science](https://pubmed.ncbi.nlm.nih.gov/9254413/)), five years after the 2001 HHS ORI misconduct finding ([HHS ORI Federal Register Notice, 2001](https://www.federalregister.gov/documents/2001/10/12/01-25608/findings-of-scientific-misconduct)), and four years after concentration-addition mixture toxicology had superseded the synergy claim ([Silva et al., 2002, Environ Sci Technol](https://pubmed.ncbi.nlm.nih.gov/11993873/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Arnold et al., 1996, Science [RETRACTED]",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8633243/",
+          "doi": "10.1126/science.272.5267.1489",
+          "pmid": "8633243",
+          "pub_year": 1996,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Peat's cited paper claiming 1000-fold xenoestrogen synergy in yeast; formally retracted in 1997 for irreproducibility and falsified data.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "McLachlan, 1997, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9254413/",
+          "doi": "10.1126/science.277.5325.459d",
+          "pmid": "9254413",
+          "pub_year": 1997,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Official July 25, 1997 withdrawal/retraction of Arnold et al. (1996) by senior author John A. McLachlan.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "HHS ORI Federal Register Notice, 2001",
+          "url": "https://www.federalregister.gov/documents/2001/10/12/01-25608/findings-of-scientific-misconduct",
+          "doi": null,
+          "pmid": null,
+          "pub_year": 2001,
+          "source_tier": "regulator_document",
+          "stance": "refutes_mechanism",
+          "notes": "U.S. HHS Office of Research Integrity determination (66 FR 52137) finding first author Steven F. Arnold guilty of falsifying data in Arnold et al. (1996)."
+        },
+        {
+          "citation_label": "Ramamoorthy et al., 1997, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9005556/",
+          "doi": "10.1126/science.275.5298.405",
+          "pmid": "9005556",
+          "pub_year": 1997,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Independent replication failure refuting synergistic potency of combined estrogenic pesticides reported in Arnold et al. (1996).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ashby et al., 1997, Nature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9020355/",
+          "doi": "10.1038/385494a0",
+          "pmid": "9020355",
+          "pub_year": 1997,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Independent Nature study finding no synergy between synthetic environmental estrogens.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Silva et al., 2002, Environ Sci Technol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11993873/",
+          "doi": "10.1021/es0101227",
+          "pmid": "11993873",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Demonstrated eight weak xenoestrogens combined below individual NOECs produce significant effects via concentration addition (not hundredfold synergy).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kortenkamp et al., 2007, Environ Health Perspect",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18174958/",
+          "doi": "10.1289/ehp.9358",
+          "pmid": "18174958",
+          "pub_year": 2007,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_mechanism",
+          "notes": "Systematic review confirming additive low-dose mixture effects of endocrine disruptors.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Jobling et al., 2002, Biol Reprod (a)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11804939/",
+          "doi": "10.1095/biolreprod66.2.272",
+          "pmid": "11804939",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Documented gonadal malformation, intersexuality, and elevated vitellogenin in wild UK river roach exposed to treated sewage effluent.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Jobling et al., 2002, Biol Reprod (b)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12135890/",
+          "doi": "10.1095/biolreprod67.2.515",
+          "pmid": "12135890",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Demonstrated reduced gamete quality and fertility in wild intersex roach from estrogen-contaminated UK rivers.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ross et al., 1996, Arch Toxicol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8870960/",
+          "doi": "10.1007/s002040050326",
+          "pmid": "8870960",
+          "pub_year": 1996,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Confirmed immunotoxicity and thyroid suppression from Baltic herring contaminated with AhR-binding dioxins/PCBs in seals and rats (AhR pathway rather than estrogen agonism).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bergman et al., 2013, Environ Health Perspect",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23548368/",
+          "doi": "10.1289/ehp.1205448",
+          "pmid": "23548368",
+          "pub_year": 2013,
+          "source_tier": "regulator_document",
+          "stance": "supports_phenomenon",
+          "notes": "WHO/UNEP State of the Science consensus statement affirming global EDC persistence, wildlife disruption, and developmental human health risks.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gore et al., 2015, Endocr Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26544531/",
+          "doi": "10.1210/er.2015-1010",
+          "pmid": "26544531",
+          "pub_year": 2015,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_mechanism",
+          "notes": "Endocrine Society EDC-2 Scientific Statement confirming mechanistic and epidemiological evidence for developmental-window neuroendocrine disruption.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Erice Work Session Statement, 1998",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9460166/",
+          "doi": "10.1177/074823379801400103",
+          "pmid": "9460166",
+          "pub_year": 1998,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Published Nov 1995 Erice international consensus statement on neural, endocrine, and behavioral effects of EDCs.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "McLachlan[Author] AND Science[ta] AND (1996[dp] OR 1997[dp])",
+          "result_count": 2,
+          "summary": "Retrieved Arnold/McLachlan (1996, PMID 8633243, flagged RETRACTED) and McLachlan retraction notice (1997, PMID 9254413)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Ramamoorthy K[Author] OR Ashby J[Author]) AND (synergy OR estrogen) AND 1997[dp]",
+          "result_count": 2,
+          "summary": "Retrieved Ramamoorthy et al. (1997, Science) and Ashby et al. (1997, Nature) refuting 1000-fold xenoestrogen synergy, plus Silva et al. (2002) & Kortenkamp et al. (2007) establishing concentration addition."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Gore AC[Author] AND \"EDC-2\" AND 2015[dp]",
+          "result_count": 2,
+          "summary": "Retrieved Endocrine Society EDC-2 Statement (PMID 26544531), WHO/UNEP consensus (PMID 23548368), and Jobling et al. (2002) UK intersex roach studies."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Steven F. Arnold\" \"Office of Research Integrity\" Federal Register 2001 McLachlan Science 1996 retraction",
+          "result_count": 3,
+          "summary": "Verified Oct 12, 2001 Federal Register notice (66 FR 52137) adjudicating data falsification in Arnold et al. (1996)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0580",
+      "proposed_mechanism": null,
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Two historical facts in this thesis are confirmed: first, postwar U.S. cancer research funding (particularly following viral-oncogene discoveries and the 1971 National Cancer Act) heavily prioritized somatic genetics and viral oncogenesis, eclipsing cancer metabolism for several decades before the 2000s renaissance of Warburg-effect research ([Vander Heiden et al., 2009, Science](https://pubmed.ncbi.nlm.nih.gov/19460998/); [Koppenol et al., 2011, Nat Rev Cancer](https://pubmed.ncbi.nlm.nih.gov/21508971/)); second, U.S. regulatory agencies (FDA in 1943/1946 criminal trials and FTC in a cease-and-desist order upheld in Koch v. FTC, 1953) actively pursued William F. Koch over his cancer remedy 'Glyoxylide.' However, Peat's overarching claim that Warburg, Koch, and Albert Szent-Gyorgyi were politically suppressed in the United States to conceal valid metabolic therapies is refuted by primary records. Otto Warburg was not silenced in postwar America ('nothing positive could be said in the US'): he visited U.S. research centers in 1948–1949 and published his landmark English manifesto 'On the Origin of Cancer Cells' in Science ([Warburg, 1956, Science](https://pubmed.ncbi.nlm.nih.gov/13298683/)), where it was challenged on experimental biochemical grounds—not political grounds—by Sidney Weinhouse ([Weinhouse, 1956, Science](https://pubmed.ncbi.nlm.nih.gov/13351638/)) and others showing that most tumors retain functional mitochondrial respiration alongside aerobic glycolysis ([Koppenol et al., 2011, Nat Rev Cancer](https://pubmed.ncbi.nlm.nih.gov/21508971/)). Regulatory enforcement against W.F. Koch targeted an unproven 10^-12 dilution chemically indistinguishable from distilled water that had already failed independent Canadian government commission scrutiny ([Ontario Commission for Investigation of Cancer Remedies, 1942, Can Med Assoc J](https://pubmed.ncbi.nlm.nih.gov/20322504/)), rather than suppressing quinone bioenergetics (coenzyme Q10/ubiquinone entered mainstream biochemistry immediately upon its 1957 discovery). Likewise, Albert Szent-Gyorgyi won the 1954 Lasker Award and led the Institute for Muscle Research at Woods Hole after arriving in 1947; skepticism toward his late-career submolecular/methylglyoxal cancer hypotheses reflected lack of reproducible clinical or experimental support rather than covert continuation of Koch's Glyoxylide ([Holden, 1979, Science](https://pubmed.ncbi.nlm.nih.gov/366748/); [Bendiner, 1982, Hosp Pract](https://pubmed.ncbi.nlm.nih.gov/7044943/)).",
+      "mechanism_rationale": "No canonical biological mechanism was proposed on this historical-institutional claim (mechanism_status='none_proposed'). Modern cancer-metabolism biology reconciles somatic oncogene/tumor-suppressor signaling with aerobic glycolysis, demonstrating that proliferating tumor cells generally retain intact mitochondrial oxidative phosphorylation while upregulating glycolytic flux to supply biosynthetic precursors ([Vander Heiden et al., 2009, Science](https://pubmed.ncbi.nlm.nih.gov/19460998/); [Koppenol et al., 2011, Nat Rev Cancer](https://pubmed.ncbi.nlm.nih.gov/21508971/)).",
+      "field_first_primary_year": 1942,
+      "field_consensus_year": 1956,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Independent evaluations of Koch's Glyoxylide ([Ontario Commission for Investigation of Cancer Remedies, 1942, Can Med Assoc J](https://pubmed.ncbi.nlm.nih.gov/20322504/)), the substantive Science debate between [Warburg (1956, Science)](https://pubmed.ncbi.nlm.nih.gov/13298683/) and [Weinhouse (1956, Science)](https://pubmed.ncbi.nlm.nih.gov/13351638/), and critical scientific coverage of Szent-Gyorgyi's late electron-cancer theories ([Holden, 1979, Science](https://pubmed.ncbi.nlm.nih.gov/366748/)) all predated Peat's 2004–2007 assertions by decades. Peat's synthesis portraying Warburg, Koch, and Szent-Gyorgyi as a unified metabolic lineage suppressed by U.S. political/regulatory campaigns remains a divergent narrative unaccepted by oncology historians.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Warburg, 1956, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/13298683/",
+          "doi": "10.1126/science.123.3191.309",
+          "pmid": "13298683",
+          "pub_year": 1956,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Warburg's prominent U.S. Science publication directly refutes Peat's claim that Warburg's cancer work was silenced in postwar America.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Weinhouse, 1956, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/13351638/",
+          "doi": "10.1126/science.124.3215.267",
+          "pmid": "13351638",
+          "pub_year": 1956,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Landmark biochemical rebuttal in Science showing intact respiratory capacity in cancer cells, demonstrating scientific rather than political rejection of Warburg's damaged-respiration thesis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Vander Heiden et al., 2009, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19460998/",
+          "doi": "10.1126/science.1160809",
+          "pmid": "19460998",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Modern synthesis showing how oncogene signaling drives aerobic glycolysis for biosynthesis rather than reflecting respiratory failure.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Koppenol et al., 2011, Nat Rev Cancer",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21508971/",
+          "doi": "10.1038/nrc3038",
+          "pmid": "21508971",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Authoritative historical/scientific review explaining both the mid-century eclipse of cancer metabolism by oncogene genetics and the flaws in Warburg's respiratory-damage hypothesis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ontario Commission for Investigation of Cancer Remedies, 1942, Can Med Assoc J",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20322504/",
+          "doi": null,
+          "pmid": "20322504",
+          "pub_year": 1942,
+          "source_tier": "regulator_document",
+          "stance": "refutes_phenomenon",
+          "notes": "Independent Canadian commission investigation of W. F. Koch's 'Glyoxylide' preceding U.S. FDA/FTC enforcement against unsubstantiated cancer cure claims.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Holden, 1979, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/366748/",
+          "doi": "10.1126/science.366748",
+          "pmid": "366748",
+          "pub_year": 1979,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Science profile documenting the scientific basis for peer-review skepticism toward Szent-Gyorgyi's late submolecular/methylglyoxal cancer theories.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bendiner, 1982, Hosp Pract",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7044943/",
+          "doi": "10.1080/21548331.1982.11702318",
+          "pmid": "7044943",
+          "pub_year": 1982,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Biographical profile reviewing Szent-Gyorgyi's celebrated U.S. career (Woods Hole, 1954 Lasker Award) alongside his unconfirmed late-career cancer hypotheses.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Warburg O[Author] OR Weinhouse S[Author]) AND 1956[dp] AND Science[ta]",
+          "result_count": 2,
+          "summary": "Retrieved Warburg (1956, PMID 13298683) and Weinhouse (1956, PMID 13351638) Science debate, plus Koppenol et al. (2011) and Vander Heiden et al. (2009)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Glyoxylide OR \"Koch treatment\") AND cancer",
+          "result_count": 3,
+          "summary": "Retrieved 1942 Ontario Commission report on Glyoxylide (PMID 20322504) and corroborated FDA 1943/1946 and FTC 1953 enforcement records via web search."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"Szent-Gyorgyi\"[ti] AND (cancer OR methylglyoxal OR \"Woods Hole\") AND (history OR biography)",
+          "result_count": 3,
+          "summary": "Retrieved Holden (1979, Science, PMID 366748) and Bendiner (1982, PMID 7044943) documenting Szent-Gyorgyi's U.S. reception and late cancer hypotheses."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0276",
+      "proposed_mechanism": null,
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat accurately identifies two genuine historical and biological points: (1) early essential amino acid classification began with growth assays in weanling rats, and the term 'ideal protein' literally originated in livestock (swine and poultry) nutrition to maximize juvenile lean-tissue growth and nitrogen efficiency ([Baker, 2009, Amino Acids](https://pubmed.ncbi.nlm.nih.gov/19009229/)); and (2) biogerontology confirms that maximal early-life growth does not optimize longevity, as both smaller early adult body weight ([Miller et al., 2002, Aging Cell](https://pubmed.ncbi.nlm.nih.gov/12882350/)) and lifelong restriction of specific amino acids such as methionine ([Orentreich et al., 1993, J Nutr](https://pubmed.ncbi.nlm.nih.gov/8429371/)) extend rodent lifespan. However, Peat's central historical claim—that published *human* dietary amino acid requirements were derived from juvenile maximal-growth criteria in farm and laboratory animals rather than adult maintenance—is refuted by nutritional science history. William C. Rose directly measured indispensable amino acid requirements in *adult humans* via nitrogen balance as early as 1949–1957 ([Rose, 1949/1976, Nutr Rev](https://pubmed.ncbi.nlm.nih.gov/794768/); [Rose, 1957, Nutr Abstr Rev](https://pubmed.ncbi.nlm.nih.gov/13465065/)). Subsequent international standards (FAO/WHO/UNU) were grounded in adult human maintenance nitrogen balance and then revised substantially *upward*—not downward—using direct adult human stable-isotope carbon oxidation and indicator amino acid oxidation (IAAO) methods ([Young, 1994, J Nutr](https://pubmed.ncbi.nlm.nih.gov/8064412/); [Young & Borgonha, 2000, J Nutr](https://pubmed.ncbi.nlm.nih.gov/10867061/); [Pencharz & Ball, 2003, Annu Rev Nutr](https://pubmed.ncbi.nlm.nih.gov/12626690/); [Joint WHO/FAO/UNU Expert Consultation, 2007, WHO Tech Rep Ser](https://pubmed.ncbi.nlm.nih.gov/18330140/)). Moreover, contrary to Peat's assertion that adult/aging requirements become 'very low,' clinical gerontology demonstrates that older adults need equal or *higher* dietary protein and essential amino acids (1.0–1.2 g/kg/day) to overcome anabolic resistance and prevent sarcopenia ([Volpi et al., 2013, J Gerontol A Biol Sci Med Sci](https://pubmed.ncbi.nlm.nih.gov/23183903/); [Bauer et al., 2013, J Am Med Dir Assoc](https://pubmed.ncbi.nlm.nih.gov/23867520/)).",
+      "mechanism_rationale": "No canonical causal mechanism was proposed on this historical-institutional thesis (mechanism_status='none_proposed'). Modern human amino acid requirements are determined physiologically from obligatory adult amino acid oxidation and protein turnover equilibrium (via IAAO/24-h carbon balance) rather than juvenile farm-animal growth curves ([Pencharz & Ball, 2003, Annu Rev Nutr](https://pubmed.ncbi.nlm.nih.gov/12626690/); [Joint WHO/FAO/UNU Expert Consultation, 2007, WHO Tech Rep Ser](https://pubmed.ncbi.nlm.nih.gov/18330140/)).",
+      "field_first_primary_year": 1949,
+      "field_consensus_year": 2003,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Direct adult human amino acid requirement studies began in 1949–1957 ([Rose, 1949/1976, Nutr Rev](https://pubmed.ncbi.nlm.nih.gov/794768/); [Rose, 1957, Nutr Abstr Rev](https://pubmed.ncbi.nlm.nih.gov/13465065/)), and stable-isotope adult human maintenance measurements (IAAO/DAAO) had already reshaped international standards by 1994–2003 ([Young, 1994, J Nutr](https://pubmed.ncbi.nlm.nih.gov/8064412/); [Pencharz & Ball, 2003, Annu Rev Nutr](https://pubmed.ncbi.nlm.nih.gov/12626690/))—well before Peat's 2003–2006 assertion that published human amino acid requirements were merely extrapolated from juvenile livestock/rat maximal-growth experiments.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Rose, 1949/1976, Nutr Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/794768/",
+          "doi": "10.1111/j.1753-4887.1976.tb05679.x",
+          "pmid": "794768",
+          "pub_year": 1976,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Classic 1949 Federation Proceedings report (reprinted 1976) presenting direct adult human amino acid nitrogen-balance requirements.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Rose, 1957, Nutr Abstr Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/13465065/",
+          "doi": null,
+          "pmid": "13465065",
+          "pub_year": 1957,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Definitive summary of W. C. Rose's direct experimental determinations of adult human indispensable amino acid requirements.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Young, 1994, J Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8064412/",
+          "doi": "10.1093/jn/124.suppl_8.1517S",
+          "pmid": "8064412",
+          "pub_year": 1994,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Stable-isotope tracer studies in healthy human adults demonstrating adult indispensable amino acid needs were higher than earlier nitrogen-balance estimates.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Young & Borgonha, 2000, J Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10867061/",
+          "doi": "10.1093/jn/130.7.1841S",
+          "pmid": "10867061",
+          "pub_year": 2000,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "MIT adult human amino acid requirement pattern derived from adult tracer oxidation studies rather than juvenile livestock growth.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Pencharz & Ball, 2003, Annu Rev Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12626690/",
+          "doi": "10.1146/annurev.nutr.23.011702.073247",
+          "pmid": "12626690",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Reviews indicator amino acid oxidation (IAAO) and 24-h carbon-balance methodologies defining indispensable amino acid needs directly in human adults.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Joint WHO/FAO/UNU Expert Consultation, 2007, WHO Tech Rep Ser",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18330140/",
+          "doi": null,
+          "pmid": "18330140",
+          "pub_year": 2007,
+          "source_tier": "regulator_document",
+          "stance": "refutes_phenomenon",
+          "notes": "Authoritative global human protein and amino acid standards (TRS 935) explicitly derived from adult human nitrogen balance and stable-isotope oxidation studies.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Baker, 2009, Amino Acids",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19009229/",
+          "doi": "10.1007/s00726-008-0198-3",
+          "pmid": "19009229",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Confirms that the agricultural 'ideal protein' concept was developed specifically to optimize juvenile growth in farm animals (poultry/swine).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Orentreich et al., 1993, J Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8429371/",
+          "doi": "10.1093/jn/123.2.269",
+          "pmid": "8429371",
+          "pub_year": 1993,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Demonstrated lifelong dietary methionine restriction halted rapid growth and extended rat lifespan by 30%, confirming growth and longevity optima diverge.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Miller et al., 2002, Aging Cell",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12882350/",
+          "doi": "10.1046/j.1474-9728.2002.00006.x",
+          "pmid": "12882350",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat's own cited study showing smaller early-life body weight predicts longer lifespan in genetically heterogeneous mice.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Volpi et al., 2013, J Gerontol A Biol Sci Med Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23183903/",
+          "doi": "10.1093/gerona/gls229",
+          "pmid": "23183903",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Clinical gerontology review showing older adults require protein intakes above the standard RDA to preserve muscle mass and function.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bauer et al., 2013, J Am Med Dir Assoc",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23867520/",
+          "doi": "10.1016/j.jamda.2013.05.021",
+          "pmid": "23867520",
+          "pub_year": 2013,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "PROT-AGE Study Group consensus establishing higher protein needs (1.0-1.2 g/kg/day) in older adults due to anabolic resistance.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "WHO[Corporate Author] AND \"Protein and amino acid requirements\" AND 2007[dp]",
+          "result_count": 1,
+          "summary": "Retrieved WHO/FAO/UNU TRS 935 (2007, PMID 18330140) alongside Rose (1949/1957), Young (1994/2000), and Pencharz & Ball (2003) establishing adult human methods."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"ideal protein\"[tiab] AND (pig OR swine OR broiler)",
+          "result_count": 3,
+          "summary": "Confirmed agricultural origin of 'ideal protein' for juvenile poultry/swine growth (Baker 2009, PMID 19009229) plus Orentreich (1993) methionine restriction."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Volpi E[Author] AND \"protein intake\" AND \"older adults\" AND 2013[dp]",
+          "result_count": 2,
+          "summary": "Retrieved Volpi et al. (2013) and Bauer et al. (2013, PROT-AGE) refuting Peat's suggestion that aging lowers protein/amino acid needs."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-1050",
+      "proposed_mechanism": "Mutual respect and empathic solidarity preserve the individual's self-regulating exploratory guidance system and counteract social-isolation stress, fostering psychological and developmental plasticity even in adulthood.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Quantitative meta-analyses strongly corroborate the positive half of Peat's claim based on Carl Rogers' framework ([Rogers, 1957, J Consult Psychol](https://pubmed.ncbi.nlm.nih.gov/13416422/)): therapist empathy ([Elliott et al., 2018, Psychotherapy](https://pubmed.ncbi.nlm.nih.gov/30335453/)), positive regard/affirmation ([Farber et al., 2018, Psychotherapy](https://pubmed.ncbi.nlm.nih.gov/30335454/)), and congruence/genuineness ([Kolden et al., 2018, Psychotherapy](https://pubmed.ncbi.nlm.nih.gov/30335455/))—alongside the broader therapeutic alliance—are reliable, statistically significant predictors of psychotherapy improvement across orientations ([Norcross & Lambert, 2018, Psychotherapy](https://pubmed.ncbi.nlm.nih.gov/30335448/); [Wampold, 2015, World Psychiatry](https://pubmed.ncbi.nlm.nih.gov/26407772/)). Similarly, in education, a landmark meta-analysis of 119 studies found that learner-centered teacher empathy, warmth, and nondirectivity correlate positively with both cognitive and affective student outcomes ([Cornelius-White, 2007, Rev Educ Res](https://doi.org/10.3102/003465430298563)). However, Peat's negative extensions—that diagnosis and specific treatments 'didn't have anything to do with helping the client' and that 'medical psychiatry had no evidence to support many of its diagnostic concepts or their therapeutic usefulness'—are contradicted by large-scale RCT meta-analyses. Structured, diagnosis-informed psychotherapies such as CBT and exposure therapies outperform alternative or nondirective therapies for anxiety and depressive disorders ([Tolin, 2010, Clin Psychol Rev](https://pubmed.ncbi.nlm.nih.gov/20547435/)), and psychiatric pharmacotherapies show substantial, replicated placebo-controlled efficacy in acute schizophrenia across six decades of RCTs ([Leucht et al., 2017, Am J Psychiatry](https://pubmed.ncbi.nlm.nih.gov/28541090/)) and across 522 RCTs of major depressive disorder ([Cipriani et al., 2018, Lancet](https://pubmed.ncbi.nlm.nih.gov/29477251/)). Rogers' conditions are empirically valuable facilitators (explaining ~5–9% of outcome variance) rather than sufficient replacements for specific clinical treatments.",
+      "mechanism_rationale": "Peat's proposed mechanism—that empathic solidarity and mutual respect counteract social-isolation stress and support the client's or student's self-directed engagement—is partially consistent with the contextual model of psychotherapy, where real human connection, alliance, expectations, and safe emotional processing drive measurable clinical change ([Wampold, 2015, World Psychiatry](https://pubmed.ncbi.nlm.nih.gov/26407772/); [Norcross & Lambert, 2018, Psychotherapy](https://pubmed.ncbi.nlm.nih.gov/30335448/)). However, attributing all therapeutic and educational improvement solely to preserving an internal 'exploratory guidance system' fails to account for empirically validated disorder-specific mechanisms—including fear-extinction learning in exposure therapy, cognitive restructuring ([Tolin, 2010, Clin Psychol Rev](https://pubmed.ncbi.nlm.nih.gov/20547435/)), and neuroreceptor modulation in severe psychotic and mood disorders ([Leucht et al., 2017, Am J Psychiatry](https://pubmed.ncbi.nlm.nih.gov/28541090/); [Cipriani et al., 2018, Lancet](https://pubmed.ncbi.nlm.nih.gov/29477251/)).",
+      "field_first_primary_year": 1957,
+      "field_consensus_year": 2001,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Peat explicitly drew on Carl Rogers' classic 1951–1957 client-centered formulation ([Rogers, 1957, J Consult Psychol](https://pubmed.ncbi.nlm.nih.gov/13416422/)), whose relational factors were already incorporated into mainstream evidence-based psychotherapy consensus (APA Division 29 Task Force, 2001–2018; [Norcross & Lambert, 2018, Psychotherapy](https://pubmed.ncbi.nlm.nih.gov/30335448/)) before Peat's 2000–2010 essays, while his blanket dismissal of diagnostic specificity and psychiatric efficacy lagged decades of controlled trials.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Rogers, 1957, J Consult Psychol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/13416422/",
+          "doi": "10.1037/h0045357",
+          "pmid": "13416422",
+          "pub_year": 1957,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Foundational statement of Carl Rogers' necessary and sufficient conditions (empathy, unconditional positive regard, congruence).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Norcross & Lambert, 2018, Psychotherapy",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30335448/",
+          "doi": "10.1037/pst0000193",
+          "pmid": "30335448",
+          "pub_year": 2018,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Third APA Interdivisional Task Force synthesis confirming therapeutic relationship factors strongly contribute to clinical outcomes.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Elliott et al., 2018, Psychotherapy",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30335453/",
+          "doi": "10.1037/pst0000175",
+          "pmid": "30335453",
+          "pub_year": 2018,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Updated meta-analysis confirming therapist empathy is a medium-sized, statistically robust predictor of psychotherapy outcome.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Farber et al., 2018, Psychotherapy",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30335454/",
+          "doi": "10.1037/pst0000171",
+          "pmid": "30335454",
+          "pub_year": 2018,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Meta-analysis (k=64) confirming therapist positive regard/affirmation significantly correlates with positive psychotherapy outcomes.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kolden et al., 2018, Psychotherapy",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30335455/",
+          "doi": "10.1037/pst0000162",
+          "pmid": "30335455",
+          "pub_year": 2018,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Meta-analysis confirming therapist congruence/genuineness positively predicts therapeutic outcomes.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Wampold, 2015, World Psychiatry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26407772/",
+          "doi": "10.1002/wps.20238",
+          "pmid": "26407772",
+          "pub_year": 2015,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_mechanism",
+          "notes": "Contextual-model synthesis demonstrating how alliance, empathy, and expectations drive substantial psychotherapy benefits.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Cornelius-White, 2007, Rev Educ Res",
+          "url": "https://doi.org/10.3102/003465430298563",
+          "doi": "10.3102/003465430298563",
+          "pmid": null,
+          "pub_year": 2007,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Meta-analysis of 119 educational studies confirming person-centered teacher empathy and warmth positively correlate with student achievement and engagement.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Tolin, 2010, Clin Psychol Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20547435/",
+          "doi": "10.1016/j.cpr.2010.05.003",
+          "pmid": "20547435",
+          "pub_year": 2010,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Meta-analysis showing structured CBT yields superior outcomes to alternative psychotherapies for anxiety and depressive disorders, contradicting the claim that specific treatments are irrelevant.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Leucht et al., 2017, Am J Psychiatry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28541090/",
+          "doi": "10.1176/appi.ajp.2017.16121358",
+          "pmid": "28541090",
+          "pub_year": 2017,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Sixty-year systematic review and Bayesian meta-analysis of placebo-controlled RCTs demonstrating clear antipsychotic efficacy in acute schizophrenia.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Cipriani et al., 2018, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29477251/",
+          "doi": "10.1016/S0140-6736(17)32802-7",
+          "pmid": "29477251",
+          "pub_year": 2018,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Network meta-analysis of 522 RCTs establishing significant efficacy of all 21 evaluated antidepressants over placebo in major depressive disorder.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Elliott R[Author] OR Farber BA[Author] OR Kolden GG[Author] OR Norcross JC[Author]) AND Psychotherapy[ta] AND 2018[dp]",
+          "result_count": 4,
+          "summary": "Retrieved 2018 APA Task Force meta-analyses confirming significant effect sizes for empathy, positive regard, and congruence."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Tolin DF[Author] AND 2010[dp]) OR (Leucht S[Author] AND 2017[dp]) OR (Cipriani A[Author] AND 2018[dp])",
+          "result_count": 3,
+          "summary": "Retrieved meta-analyses of CBT superiority in anxiety/depression, antipsychotic RCTs in schizophrenia, and antidepressant RCTs in MDD."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Cornelius-White\" 2007 \"Learner-Centered Teacher-Student Relationships Are Effective: A Meta-Analysis\" Review of Educational Research DOI",
+          "result_count": 2,
+          "summary": "Verified Cornelius-White (2007, Rev Educ Res, DOI 10.3102/003465430298563) educational meta-analysis of Rogerian teacher empathy/warmth."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-1063",
+      "proposed_mechanism": "Analogical and metaphorical procedures bypass stereotyped conventions and dogmatic expert frameworks to restore exploratory, flexible problem-solving.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Cognitive psychology and creativity-training meta-analyses partially confirm the core practical claim: structured creativity training programs incorporating analogical reasoning, problem construction, and conceptual combination produce substantial improvements in creative problem-solving across 70 quantitative evaluations ([Scott et al., 2004, Creat Res J](https://doi.org/10.1080/10400410409534549)), analogical reasoning facilitates transfer to novel problems ([Richland & Simms, 2015, Wiley Interdiscip Rev Cogn Sci](https://pubmed.ncbi.nlm.nih.gov/26263071/); [Parsons & Davies, 2022, Cogn Sci](https://pubmed.ncbi.nlm.nih.gov/35297092/)), and controlled studies of domain experts confirm that familiar expert frameworks truly induce cognitive inflexibility via the Einstellung (mental-set) effect ([Bilalić et al., 2008, Cogn Psychol](https://pubmed.ncbi.nlm.nih.gov/17418112/); [Bilalić et al., 2008, Cognition](https://pubmed.ncbi.nlm.nih.gov/18565505/)). However, attributing controlled 'empirical demonstration' to W.J.J. Gordon's 1940s–1950s Synectics group overstates Gordon's methodology: Gordon's 1961 book relied on qualitative case transcripts from industrial invention workshops rather than randomized controlled trials, and subsequent controlled laboratory tests of Synectics personal-analogy instructions versus brainstorming showed modest, task-dependent effects rather than uniform dramatic gains ([Bouchard, 1972, J Appl Psychol](https://doi.org/10.1037/h0033028)). Moreover, analogical transfer frequently fails spontaneously unless structural correspondences are explicitly recognized ([Westerberg et al., 2025, J Sleep Res](https://pubmed.ncbi.nlm.nih.gov/39604048/)), and domain expertise remains a major asset overall even though experts remain vulnerable to Einstellung fixation ([Bilalić et al., 2008, Cogn Psychol](https://pubmed.ncbi.nlm.nih.gov/17418112/)).",
+      "mechanism_rationale": "Peat's proposed cognitive mechanism is partially right: analogical mapping genuinely helps solvers reframe unfamiliar targets by aligning structured relational patterns across domains ([Richland & Simms, 2015, Wiley Interdiscip Rev Cogn Sci](https://pubmed.ncbi.nlm.nih.gov/26263071/); [Parsons & Davies, 2022, Cogn Sci](https://pubmed.ncbi.nlm.nih.gov/35297092/)), and eye-tracking/experimental evidence confirms that expert mental-set fixation (Einstellung) operates by biasing visual and cognitive attention toward familiar solution features at the expense of superior alternatives ([Bilalić et al., 2008, Cognition](https://pubmed.ncbi.nlm.nih.gov/18565505/)). However, quantitative meta-analysis shows creativity training works most effectively through explicit, structured cognitive heuristics (problem definition, information gathering, conceptual combination, and analytical evaluation) rather than merely setting aside expert knowledge or relying on unstructured fantasy/childlike imagery ([Scott et al., 2004, Creat Res J](https://doi.org/10.1080/10400410409534549)).",
+      "field_first_primary_year": 1972,
+      "field_consensus_year": 2004,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Peat cited W.J.J. Gordon's 1961 Synectics book 45 years after publication (2006–2007), after controlled behavioral evaluations of Synectics analogies ([Bouchard, 1972, J Appl Psychol](https://doi.org/10.1037/h0033028)) and the comprehensive 70-study creativity-training meta-analysis ([Scott et al., 2004, Creat Res J](https://doi.org/10.1080/10400410409534549)) had already established both the real utility and the structured cognitive limits of analogical creativity techniques.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Scott et al., 2004, Creat Res J",
+          "url": "https://doi.org/10.1080/10400410409534549",
+          "doi": "10.1080/10400410409534549",
+          "pmid": null,
+          "pub_year": 2004,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Quantitative meta-analysis of 70 creativity-training studies showing substantial efficacy of cognitive/analogical training, especially structured heuristics over purely expressive/fantasy approaches.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bouchard, 1972, J Appl Psychol",
+          "url": "https://doi.org/10.1037/h0033028",
+          "doi": "10.1037/h0033028",
+          "pmid": null,
+          "pub_year": 1972,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Early controlled experimental evaluation comparing Synectics-style personal-analogy training and brainstorming in groups and individuals, finding contingent/task-specific gains.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bilalić et al., 2008, Cogn Psychol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17418112/",
+          "doi": "10.1016/j.cogpsych.2007.02.001",
+          "pmid": "17418112",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Quantified the Einstellung effect in chess masters, demonstrating domain expertise induces fixation while experts still outperform weaker players overall.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bilalić et al., 2008, Cognition",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18565505/",
+          "doi": "10.1016/j.cognition.2008.05.005",
+          "pmid": "18565505",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Demonstrated the attentional mechanism of Einstellung whereby a familiar first solution biases attention away from better novel solutions.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Richland & Simms, 2015, Wiley Interdiscip Rev Cogn Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26263071/",
+          "doi": "10.1002/wcs.1336",
+          "pmid": "26263071",
+          "pub_year": 2015,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Reviews how relational alignment and structural mapping in analogical reasoning enable flexible problem solving and education.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Parsons & Davies, 2022, Cogn Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35297092/",
+          "doi": "10.1111/cogs.13116",
+          "pmid": "35297092",
+          "pub_year": 2022,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Cognitive neuroscience review of analogical component processes enabling reframing of novel problems via relationally similar contexts.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Westerberg et al., 2025, J Sleep Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39604048/",
+          "doi": "10.1111/jsr.14419",
+          "pmid": "39604048",
+          "pub_year": 2025,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Notes that spontaneous analogical transfer in creative problem solving frequently fails without explicit recognition of structural commonalities.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Scott\" \"Leritz\" \"Mumford\" 2004 \"The effectiveness of creativity training\" meta-analysis Synectics DOI",
+          "result_count": 3,
+          "summary": "Verified Scott, Leritz & Mumford (2004, Creat Res J, DOI 10.1080/10400410409534549) and Bouchard (1972, J Appl Psychol, DOI 10.1037/h0033028)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Bilalic M[Author] AND \"Einstellung\" AND (2008[dp] OR 2010[dp])",
+          "result_count": 2,
+          "summary": "Retrieved Bilalić et al. (2008, Cogn Psychol, PMID 17418112; Cognition, PMID 18565505) on expert mental-set inflexibility."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"analogical reasoning\" OR \"functional fixedness\") AND (\"problem solving\" OR \"creativity\") AND review[pt]",
+          "result_count": 3,
+          "summary": "Retrieved Richland & Simms (2015), Parsons & Davies (2022), and Westerberg et al. (2025) on analogical reasoning and transfer."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-1068",
+      "proposed_mechanism": "Long-range space-filling surface adsorption potentials and long-range migration of bond energy through solid lattices govern multilayer gas adsorption, crystal fatigue, and water-immersion crystal weakening—contrary to short-range local atomic-force models.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "in_vitro_only",
+      "confidence": "high",
+      "phenomenon_rationale": "Several historical milestones regarding Michael Polanyi's physical-chemistry career are genuinely confirmed: Polanyi proposed his multilayer potential theory of gas adsorption in 1914–1916 (~16–18 years before Langmuir's 1932 Nobel lecture), and it was indeed initially rejected by leading authorities including Albert Einstein and Fritz Haber because pre-quantum electrostatic theory could not reconcile multilayer physisorption—until Fritz London's 1930 quantum dispersion-force derivation vindicated it ([Polanyi, 1963, Science](https://pubmed.ncbi.nlm.nih.gov/17739484/)). Polanyi also made pioneering 1921 X-ray fiber diffraction contributions to cellulose crystallography, independently co-discovered crystal edge dislocations in 1934 alongside G.I. Taylor and Egon Orowan ([Polanyi, 1934, Z Phys](https://doi.org/10.1007/BF01341481)), and investigated the altered mechanical properties of rock salt crystals immersed in water ([Ewald & Polanyi, 1924, Z Phys](https://doi.org/10.1007/BF01327165)). However, Peat's account contains four major factual and physical errors: (1) Irving Langmuir's monolayer isotherm ([Langmuir, 1918, J Am Chem Soc](https://doi.org/10.1021/ja02242a004)) is neither 'inferior' nor superseded—it remains standard for chemisorption and monolayer binding alongside BET multilayer theory ([Brunauer et al., 1938, J Am Chem Soc](https://doi.org/10.1021/ja01269a023)) and Dubinin-Polanyi micropore filling—and in his 1932 Nobel lecture Langmuir did NOT argue gases can 'only' form one layer, instead explicitly analyzing second-layer adsorption and conditions (v2 < v1) producing multilayer/3D crystal growth ([Langmuir, 1932, Nobel Lecture](https://www.nobelprize.org/prizes/chemistry/1932/langmuir/lecture/)); (2) immersing rock salt crystals in water (the Joffe effect studied by [Ewald & Polanyi, 1924, Z Phys](https://doi.org/10.1007/BF01327165)) dramatically *increases* apparent fracture strength and plastic ductility rather than causing 'crystal weakening'; (3) Polanyi published crystal dislocation theory in 1934 rather than 1920–1926; and (4) J.C. Bose's 1900–1902 metal studies measured transient galvanometric electrical response decay/recovery rather than mechanical structural metal fatigue.",
+      "mechanism_rationale": "Peat's unifying physical mechanism—that 'long-range space-filling surface adsorption potentials and long-range migration of bond energy through solid lattices' explain multilayer adsorption, crystal fatigue, and water-immersion crystal changes contrary to short-range atomic forces—is directly contradicted by solid-state physics and surface chemistry. First, Polanyi's physical adsorption potential was theoretically vindicated by **short-range quantum-mechanical London dispersion (van der Waals, 1/r^6) forces** ([Polanyi, 1963, Science](https://pubmed.ncbi.nlm.nih.gov/17739484/)), and multilayer physisorption is quantitatively described by localized layer-by-layer adsorption kinetics in BET theory ([Brunauer et al., 1938, J Am Chem Soc](https://doi.org/10.1021/ja01269a023)). Second, Polanyi's own 1934 explanation of low crystal yield strength and plasticity invoked **topological line defects (edge dislocations)** gliding locally along slip planes under shear stress—not 'long-range migration of bond energy' ([Polanyi, 1934, Z Phys](https://doi.org/10.1007/BF01341481)). Third, the Joffe water-immersion effect investigated by [Ewald & Polanyi (1924, Z Phys)](https://doi.org/10.1007/BF01327165) strengthens and plasticizes NaCl crystals via **local surface dissolution of microscopic Griffith cracks**, preventing brittle crack initiation rather than altering bulk crystal bonding via long-range surface forces.",
+      "field_first_primary_year": 1918,
+      "field_consensus_year": 1938,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "All three physical mechanisms—Langmuir chemisorption ([Langmuir, 1918, J Am Chem Soc](https://doi.org/10.1021/ja02242a004)) complemented by BET multilayer physisorption ([Brunauer et al., 1938, J Am Chem Soc](https://doi.org/10.1021/ja01269a023)), surface crack-dissolution in the Joffe effect ([Ewald & Polanyi, 1924, Z Phys](https://doi.org/10.1007/BF01327165)), and crystal dislocation glide ([Polanyi, 1934, Z Phys](https://doi.org/10.1007/BF01341481))—along with Polanyi's own historical retrospective ([Polanyi, 1963, Science](https://pubmed.ncbi.nlm.nih.gov/17739484/)) were established 40–70 years before Peat's 2006–2012 essays, which misstate Langmuir's 1932 lecture, invert the direction of the water-immersion effect, and replace dislocation/dispersion physics with non-local bond-energy migration.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Polanyi, 1963, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17739484/",
+          "doi": "10.1126/science.141.3585.1010",
+          "pmid": "17739484",
+          "pub_year": 1963,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Polanyi's retrospective recounting early resistance by Einstein/Haber to his 1914-1916 adsorption potential theory and its vindication via Fritz London's 1930 quantum dispersion forces.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Langmuir, 1918, J Am Chem Soc",
+          "url": "https://doi.org/10.1021/ja02242a004",
+          "doi": "10.1021/ja02242a004",
+          "pmid": null,
+          "pub_year": 1918,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Foundational monolayer adsorption isotherm still standard in modern surface chemistry for chemisorption and sub-monolayer adsorption.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Langmuir, 1932, Nobel Lecture",
+          "url": "https://www.nobelprize.org/prizes/chemistry/1932/langmuir/lecture/",
+          "doi": null,
+          "pmid": null,
+          "pub_year": 1932,
+          "source_tier": "authoritative_monograph",
+          "stance": "refutes_phenomenon",
+          "notes": "Official Nobel Lecture ('Surface Chemistry') explicitly analyzing second-layer adsorbed atoms and conditions (v2 < v1) producing multilayer/3D crystal growth, directly refuting Peat's claim that Langmuir argued gases form only one layer."
+        },
+        {
+          "citation_label": "Brunauer et al., 1938, J Am Chem Soc",
+          "url": "https://doi.org/10.1021/ja01269a023",
+          "doi": "10.1021/ja01269a023",
+          "pmid": null,
+          "pub_year": 1938,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Classic BET theory generalizing Langmuir kinetics to multimolecular physical adsorption layers without invoking non-local bond-energy migration.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ewald & Polanyi, 1924, Z Phys",
+          "url": "https://doi.org/10.1007/BF01327165",
+          "doi": "10.1007/BF01327165",
+          "pmid": null,
+          "pub_year": 1924,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Documented increased fracture strength and plasticity (not weakening) of NaCl crystals immersed in water via dissolution of surface microcracks (Joffe effect).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Polanyi, 1934, Z Phys",
+          "url": "https://doi.org/10.1007/BF01341481",
+          "doi": "10.1007/BF01341481",
+          "pmid": null,
+          "pub_year": 1934,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Introduced crystal edge dislocations (1934, not 1920-1926) explaining plastic deformation via local slip of topological lattice defects rather than long-range bond-energy migration.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 17739484",
+          "result_count": 1,
+          "summary": "Verified Polanyi (1963, Science, PMID 17739484) 'The Potential Theory of Adsorption'."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "site:nobelprize.org \"Irving Langmuir\" \"Surface Chemistry\" \"second layer\" OR \"monomolecular\" OR \"multilayer\" 1932",
+          "result_count": 4,
+          "summary": "Verified Langmuir's 1932 Nobel Lecture explicitly addressed second-layer adsorption and multilayer/3D crystal growth."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Polanyi\" 1934 \"Über eine Art von Gitterstörung\" DOI AND \"Ewald\" \"Polanyi\" 1924 \"Steinsalz unter Wasser\" DOI",
+          "result_count": 4,
+          "summary": "Verified DOIs for Polanyi (1934, dislocation theory), Ewald & Polanyi (1924, Joffe water-immersion strengthening/plasticity), Langmuir (1918), and Brunauer-Emmett-Teller (1938)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0638",
+      "proposed_mechanism": "Industrial harvesting of forage fish for fish meal and fish oil depletes marine food supplies, causing seabird colony breeding failure and starvation.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "animal_in_vivo",
+      "confidence": "high",
+      "phenomenon_rationale": "Marine ecology strongly confirms both core factual elements of this claim: (1) 2004 was indeed a catastrophic breeding failure for UK North Sea seabirds—particularly across Shetland, Orkney, and eastern Scotland—accompanied by widespread chick starvation and adult mortality caused by severe shortages and low caloric quality of lesser sandeels (Ammodytes marinus) ([Wanless et al., 2005, Mar Ecol Prog Ser](https://doi.org/10.3354/meps294001); [Frederiksen et al., 2006, J Anim Ecol](https://pubmed.ncbi.nlm.nih.gov/17032358/)); and (2) industrial reduction fisheries targeting forage fish for fish meal and fish oil genuinely threaten marine food webs and depress seabird breeding success both in the North Sea—where the sandeel fishery significantly reduced east-coast Scottish kittiwake productivity until its 2000 closure ([Frederiksen et al., 2004, J Appl Ecol](https://doi.org/10.1111/j.0021-8901.2004.00966.x); [Jiménez-Mena et al., 2020, Evol Appl](https://pubmed.ncbi.nlm.nih.gov/31993083/))—and globally across seven major marine ecosystems ([Smith et al., 2011, Science](https://pubmed.ncbi.nlm.nih.gov/21778363/); [Cury et al., 2011, Science](https://pubmed.ncbi.nlm.nih.gov/22194577/)). The key scientific qualification is attribution for the acute 2004 Shetland/Orkney crash specifically: because local Shetland sandeel fisheries had already been heavily restricted prior to 2004, peer-reviewed ecological analyses determined that the acute 2004 crash was driven primarily by ocean warming and bottom-up zooplankton regime shifts that collapsed sandeel recruitment and lowered fish lipid/energy density, acting alongside—rather than being caused exclusively by—broader North Sea industrial fishing pressure ([Wanless et al., 2005, Mar Ecol Prog Ser](https://doi.org/10.3354/meps294001); [Frederiksen et al., 2006, J Anim Ecol](https://pubmed.ncbi.nlm.nih.gov/17032358/)).",
+      "mechanism_rationale": "Peat's proposed mechanism—that industrial forage-fish harvesting depletes seabird prey and causes colony breeding failure and starvation—is empirically confirmed as a major ecosystem driver: global synthesis across 14 seabird species in 7 ecosystems proved that when forage-fish biomass falls below roughly one-third of maximum ('one-third for the birds'), seabird breeding productivity collapses ([Cury et al., 2011, Science](https://pubmed.ncbi.nlm.nih.gov/22194577/)), and ecosystem models confirm conventional maximum-sustainable-yield fishing of low-trophic species harms dependent predators ([Smith et al., 2011, Science](https://pubmed.ncbi.nlm.nih.gov/21778363/)). In the North Sea specifically, however, the causal pathway is dual-factor (mechanism_status='partially_right'): industrial sandeel harvesting directly reduced kittiwake breeding success in fished areas ([Frederiksen et al., 2004, J Appl Ecol](https://doi.org/10.1111/j.0021-8901.2004.00966.x)), while climate-driven ocean warming and copepod shifts independently degraded both sandeel abundance and per-fish energetic value in 2004 ([Wanless et al., 2005, Mar Ecol Prog Ser](https://doi.org/10.3354/meps294001); [Frederiksen et al., 2006, J Anim Ecol](https://pubmed.ncbi.nlm.nih.gov/17032358/)).",
+      "field_first_primary_year": 2004,
+      "field_consensus_year": 2011,
+      "timing_vs_field": "concurrent",
+      "timing_rationale": "Peat directly quoted the 2004 RSPB/Poseidon/Newcastle report in his 2005–2008 essay fishoil, contemporaneous with the primary 2004–2006 marine-ecology papers investigating the North Sea sandeel-seabird crash ([Frederiksen et al., 2004, J Appl Ecol](https://doi.org/10.1111/j.0021-8901.2004.00966.x); [Wanless et al., 2005, Mar Ecol Prog Ser](https://doi.org/10.3354/meps294001); [Frederiksen et al., 2006, J Anim Ecol](https://pubmed.ncbi.nlm.nih.gov/17032358/)) and just ahead of the 2011 global Science ecosystem syntheses ([Smith et al., 2011, Science](https://pubmed.ncbi.nlm.nih.gov/21778363/); [Cury et al., 2011, Science](https://pubmed.ncbi.nlm.nih.gov/22194577/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Frederiksen et al., 2004, J Appl Ecol",
+          "url": "https://doi.org/10.1111/j.0021-8901.2004.00966.x",
+          "doi": "10.1111/j.0021-8901.2004.00966.x",
+          "pmid": null,
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Demonstrated both industrial sandeel fishing and oceanographic warming depressed North Sea black-legged kittiwake breeding success.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Wanless et al., 2005, Mar Ecol Prog Ser",
+          "url": "https://doi.org/10.3354/meps294001",
+          "doi": "10.3354/meps294001",
+          "pmid": null,
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Documented the severe 2004 UK seabird breeding failure and showed exceptionally low lipid/energy density of sandeels and sprats drove chick starvation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Frederiksen et al., 2006, J Anim Ecol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17032358/",
+          "doi": "10.1111/j.1365-2656.2006.01148.x",
+          "pmid": "17032358",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Showed bottom-up climate/plankton forcing across four trophic levels drove >50% decline in North Sea sandeel landings since 2003 and seabird breeding failures.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Smith et al., 2011, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21778363/",
+          "doi": "10.1126/science.1209395",
+          "pmid": "21778363",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Multi-ecosystem modeling demonstrating that conventional industrial fishing of low-trophic forage fish severely impacts seabirds and marine mammals.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Cury et al., 2011, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22194577/",
+          "doi": "10.1126/science.1212928",
+          "pmid": "22194577",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Global database analysis proving seabird breeding productivity consistently collapses when forage fish abundance drops below one-third of maximum.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Jiménez-Mena et al., 2020, Evol Appl",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31993083/",
+          "doi": "10.1111/eva.12875",
+          "pmid": "31993083",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Confirms Ammodytes marinus's keystone ecological role in the North Sea food web and ongoing ecosystem concerns over industrial sandeel fishing.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Smith AD[Author] AND \"low-trophic level\" AND 2011[dp]) OR (Cury PM[Author] AND \"one-third for the birds\" AND 2011[dp])",
+          "result_count": 2,
+          "summary": "Retrieved Smith et al. (2011, Science, PMID 21778363) and Cury et al. (2011, Science, PMID 22194577) establishing global forage-fishery impacts on seabirds."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(sandeel OR \"Ammodytes marinus\") AND (seabird OR kittiwake) AND \"North Sea\"",
+          "result_count": 2,
+          "summary": "Retrieved Frederiksen et al. (2006, J Anim Ecol, PMID 17032358) and Jiménez-Mena et al. (2020, PMID 31993083)."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Wanless\" 2005 \"Low energy values of fish\" DOI AND \"Frederiksen\" 2004 \"industrial fisheries and oceanographic change\" DOI",
+          "result_count": 3,
+          "summary": "Verified DOIs for Wanless et al. (2005, Mar Ecol Prog Ser) and Frederiksen et al. (2004, J Appl Ecol) documenting the 2004 UK seabird crash."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0829",
+      "proposed_mechanism": null,
+      "phenomenon_status": "refuted",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat's thesis—that Gajdusek's transmissible/endocannibalism explanation of kuru is 'scientific junk' fabricated for U.S. military interests to cover up Pacific nuclear-test fallout—is decisively refuted by four independent pillars of biomedical, epidemiological, anthropological, and genomic science. First, Gajdusek, Gibbs, and Alpers proved experimental transmissibility by reproducing a kuru-like spongiform encephalopathy in chimpanzees inoculated with human Fore brain homogenates ([Gajdusek et al., 1966, Nature](https://pubmed.ncbi.nlm.nih.gov/5922150/)). Second, while Stanley Prusiner later replaced Gajdusek's tentative 'unconventional/slow virus' terminology by identifying the infectious proteinaceous agent (prion, PrPSc; [Prusiner, 1982, Science](https://pubmed.ncbi.nlm.nih.gov/6801762/)), this validated rather than invalidated Gajdusek's core discovery of transmissibility. Third, Peat's assertion that kuru was 'already in rapid decline when he arrived' (1957) is factually false: field surveillance shows kuru was at its epidemic peak in 1957–1961 (~1,000 deaths in the first five years) and declined only afterward as cohorts born following the late-1950s cessation of mortuary endocannibalism remained completely unaffected ([Collinge et al., 2006, Lancet](https://pubmed.ncbi.nlm.nih.gov/16798390/); [Alpers, 2008, Philos Trans R Soc Lond B Biol Sci](https://pubmed.ncbi.nlm.nih.gov/18849286/)). Fourth, human population genetics provided decisive biological proof incompatible with nuclear fallout: strong evolutionary selection for the unique protective prion-protein mutation PRNP G127V colocalizes precisely with the kuru-exposed Fore region of Papua New Guinea ([Mead et al., 2009, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/19923577/)). Finally, although Peat weaves in two minor real historical footnotes—veterinary pathologist William Hadlow first suggested the scrapie-kuru parallel in 1959 and chimpanzee inoculations took four years to begin in 1963 due to primate acquisition logistics ([Hadlow, 2008, Philos Trans R Soc Lond B Biol Sci](https://pubmed.ncbi.nlm.nih.gov/18849258/)), and Western scientists relied on extensive Fore oral testimony and ethnographic documentation rather than directly photographing an active mortuary feast ([Lindenbaum, 2008, Philos Trans R Soc Lond B Biol Sci](https://pubmed.ncbi.nlm.nih.gov/18849287/))—neither footnote supports a military nuclear-fallout cover-up, which is geographically and demographically impossible given kuru's strict confinement to the Fore linguistic group (predominantly adult women and children) ~2,000 miles from Pacific test atolls.",
+      "mechanism_rationale": "No canonical physiological mechanism was proposed on this historical-institutional claim (mechanism_status='none_proposed'). Kuru is caused by dietary/mucocutaneous transmission of misfolded infectious prion protein (PrPSc) during Fore mortuary endocannibalism, with incubation periods extending up to >50 years and strong host susceptibility modulation by PRNP codon 129 and G127V polymorphisms ([Prusiner, 1982, Science](https://pubmed.ncbi.nlm.nih.gov/6801762/); [Collinge et al., 2006, Lancet](https://pubmed.ncbi.nlm.nih.gov/16798390/); [Mead et al., 2009, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/19923577/)).",
+      "field_first_primary_year": 1966,
+      "field_consensus_year": 1982,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Experimental transmission of kuru to primates ([Gajdusek et al., 1966, Nature](https://pubmed.ncbi.nlm.nih.gov/5922150/)), the epidemiological disappearance following cessation of endocannibalism ([Gajdusek, 1977, Science](https://pubmed.ncbi.nlm.nih.gov/142303/)), and the prion molecular mechanism ([Prusiner, 1982, Science](https://pubmed.ncbi.nlm.nih.gov/6801762/)) were firmly established more than two decades before Peat's 2004–2007 madcow essay dismissing Gajdusek's work as 'scientific junk' and speculating about Pacific nuclear fallout—a hypothesis further refuted by subsequent clinical and genomic studies ([Collinge et al., 2006, Lancet](https://pubmed.ncbi.nlm.nih.gov/16798390/); [Mead et al., 2009, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/19923577/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Gajdusek et al., 1966, Nature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/5922150/",
+          "doi": "10.1038/209794a0",
+          "pmid": "5922150",
+          "pub_year": 1966,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Landmark Nature report demonstrating experimental transmission of kuru from human brain tissue to chimpanzees.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gajdusek, 1977, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/142303/",
+          "doi": "10.1126/science.142303",
+          "pmid": "142303",
+          "pub_year": 1977,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Gajdusek's Nobel lecture review documenting kuru epidemiology, endocannibalism transmission, and experimental primate transmission.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Prusiner, 1982, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6801762/",
+          "doi": "10.1126/science.6801762",
+          "pmid": "6801762",
+          "pub_year": 1982,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Identified infectious proteinaceous particles (prions) as the causative agent of transmissible spongiform encephalopathies, refining Gajdusek's 'slow virus' label while confirming transmissibility.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Collinge et al., 2006, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16798390/",
+          "doi": "10.1016/S0140-6736(06)68930-7",
+          "pmid": "16798390",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Confirmed kuru's steady decline after late-1950s cessation of endocannibalism and documented >50-year prion incubation periods.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Alpers, 2008, Philos Trans R Soc Lond B Biol Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18849286/",
+          "doi": "10.1098/rstb.2008.0071",
+          "pmid": "18849286",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Comprehensive epidemiological record showing kuru peaked in 1957-1961 (~1,000 deaths) when Gajdusek arrived, directly refuting Peat's claim that it was already rapidly declining.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lindenbaum, 2008, Philos Trans R Soc Lond B Biol Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18849287/",
+          "doi": "10.1098/rstb.2008.0072",
+          "pmid": "18849287",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Anthropological synthesis documenting Fore mortuary endocannibalism testimony and explaining why adult women and children bore the overwhelming disease burden.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hadlow, 2008, Philos Trans R Soc Lond B Biol Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18849258/",
+          "doi": "10.1098/rstb.2008.4013",
+          "pmid": "18849258",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "William Hadlow's retrospective confirming his 1959 Lancet letter linking scrapie and kuru catalyzed Gajdusek's 1963 chimpanzee transmission experiments.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Mead et al., 2009, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19923577/",
+          "doi": "10.1056/NEJMoa0809716",
+          "pmid": "19923577",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Genetic study of >3,000 Eastern Highlanders proving positive evolutionary selection for the protective prion mutation PRNP G127V colocalized specifically with kuru exposure.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Gajdusek DC[Author] AND 1966[dp]) OR (Prusiner SB[Author] AND 1982[dp]) OR (Collinge J[Author] AND 2006[dp])",
+          "result_count": 3,
+          "summary": "Retrieved Gajdusek et al. (1966, Nature), Prusiner (1982, Science), and Collinge et al. (2006, Lancet) proving prion transmissibility and endocannibalism epidemiology."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Alpers MP[Author] OR Lindenbaum S[Author] OR Hadlow WJ[Author]) AND kuru AND 2008[dp]",
+          "result_count": 3,
+          "summary": "Retrieved Royal Society 2008 kuru retrospectives (PMIDs 18849286, 18849287, 18849258) verifying epidemic peak in 1957-1961 and ethnographic evidence."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Mead S[Author] AND \"novel protective prion protein variant\" AND 2009[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Mead et al. (2009, NEJM, PMID 19923577) proving Fore population selection at PRNP G127V."
+        }
+      ]
+    }
+  ]
+}

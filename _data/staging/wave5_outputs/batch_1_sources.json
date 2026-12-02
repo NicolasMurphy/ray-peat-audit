@@ -1,0 +1,1537 @@
+{
+  "sources": [
+    {
+      "source_id": "SRC-0556",
+      "doi": "10.1073/pnas.71.10.3976",
+      "pmid": "4530277",
+      "pmcid": "PMC434309",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/4530277/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Concatenated bibliography entry (cancer-disorder-energy#19) merging three distinct papers: (1) canonical-parsed Holley RW, Baldwin JH, Kiernan JA (1974, PNAS 71(10):3976-8, PMID 4530277), showing unsaturated fatty acids/linoleic acid replace the serum lipid fraction to reinitiate DNA synthesis in quiescent mouse myeloma XS 63.5 cells; (2) Huang Q et al. (2011, Nat Med 17(7):860-6, PMID 21725296, DOI 10.1038/nm.2385), showing dying tumor cells undergoing radiotherapy activate caspase-3 to release PGE2 that stimulates repopulation of surviving tumor cells, with higher tumor activated caspase-3 correlating with recurrence and death in human cancer patients; and (3) Jensen JC et al. (1990, J Surg Res 49(4):350-3).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 4530277",
+          "result_count": 1,
+          "summary": "Retrieved complete PubMed abstract for Holley et al. (1974)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Huang[Author] AND \"Caspase 3\" AND repopulation AND 2011[dp]",
+          "result_count": 1,
+          "summary": "Retrieved complete PubMed abstract for concatenated Huang et al. (2011, Nat Med, PMID 21725296)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0473",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Peat explicitly cites the concatenated Huang et al. (2011, PMID 21725296) paper inside ref #19, which genuinely supports that apoptotic dying tumor cells during radiotherapy emit caspase-3-dependent PGE2 growth signals driving tumor repopulation. However, Peat extrapolates this radiotherapy apoptosis/PGE2 mechanism to single dental X-rays, MRI contrast, serotonin/NO/local estrogen-cortisol cascades, and blanket rejection of cytotoxic therapy (while the canonical-parsed Holley 1974 entry is an unrelated myeloma linoleic-acid cell-culture study)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0573",
+      "doi": "10.1074/jbc.M110.188268",
+      "pmid": "21239489",
+      "pmcid": "PMC3060481",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/21239489/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Vukelic S, Stojadinovic O, Pastar I, et al. (2011, J Biol Chem 286(12):10265-75) showed that human keratinocytes in vitro and epidermis in vivo express CYP11B1 and synthesize cortisol locally in response to ACTH, IL-1beta, and skin wounding; inhibiting local glucocorticoid synthesis increased IL-1beta and accelerated wound closure, indicating local epidermal cortisol serves as negative feedback limiting excessive post-injury inflammation.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 21239489",
+          "result_count": 1,
+          "summary": "Retrieved complete PubMed abstract and PMC3060481 metadata."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0473",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports that tissue injury and IL-1beta induce local epidermal cortisol synthesis, but Vukelic et al. studied skin wound healing—where local cortisol acts as anti-inflammatory negative feedback—and did not examine ionizing radiation, cancer recurrence/metastasis, local estrogen synthesis, or serotonin/NO cascades."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0574",
+      "doi": null,
+      "pmid": "8628449",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8628449/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Lemon HM & Rodriguez-Sierra JF (1996, Nebr Med J 81(4):110-5) performed a meta-analysis of retrospective reports (5,353 premenopausal breast cancer patients) reporting a 5% overall 5-15 yr disease-free survival benefit (34% in node-positive patients) for surgery in the luteal vs follicular phase, attributing this to maximal luteal cell-mediated immunity (NK cell activity) and calling for prospective RCTs. (Raw ref #27 also concatenates Li B et al., 2012, Oncogene.)",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 8628449",
+          "result_count": 1,
+          "summary": "Retrieved complete PubMed abstract for Lemon & Rodriguez-Sierra (1996)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0473",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Accurately summarizes Lemon & Rodriguez-Sierra's (1996) retrospective conclusion that menstrual-phase timing of breast cancer surgery might influence long-term survival, though the authors stressed the need for prospective RCTs (which later refuted the effect) and invoked luteal NK-cell surveillance rather than Peat's broad injury-induced estrogen/serotonin/NO/radiation-repopulation framework."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0575",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Unspecified inline mention of Soviet developmental biologist Lev V. Polezhaev's tissue-regeneration and induction-differentiation work (no specific paper, book, or year cited). Related indexed works include Polezhaev LV (1975, Sov J Dev Biol, PMID 1124421, 'Methods of regeneration', discussing morphallaxis, epimorphosis, and regeneration by induction) and Polezhaev LV (1975, Ontogenez, PMID 768857, heart muscle regeneration), none of which address cancer recurrence or radiation/surgery metastasis.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Polezhaev[Author] AND (regeneration OR differentiation)",
+          "result_count": 5,
+          "summary": "Indexed Polezhaev reviews (PMIDs 1124421, 768857, 6004426, 7009969) on developmental regeneration/induction; Peat cites no specific work."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0473",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Unspecified bare author reference ('Polezhaev') with no title, year, or bibliographic entry; exact cited experiment cannot be verified against a specific text."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0826",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Unspecified inline attribution to American obstetrician Thomas H. ('Tom') Brewer (1925-2005), proponent of a high-protein, adequate-calorie, unrestricted-salt prenatal diet against preeclampsia ('metabolic toxemia of late pregnancy'). Indexed papers by Brewer TH (1962 Am J Obstet Gynecol PMID 14015361; 1966 Postgrad Med PMID 5903656; 1972 Obstet Gynecol PMID 4629166; 1974 J Reprod Med PMID 4427321; 1977 Am J Obstet Gynecol PMID 835651) have bibliographic metadata only on PubMed without retrievable abstracts or open full text.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Brewer TH[Author] AND (toxemia OR preeclampsia OR pregnancy OR nutrition)",
+          "result_count": 5,
+          "summary": "Indexed 5 Brewer TH papers (1962-1977), all lacking PubMed abstracts."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Tom Brewer\" preeclampsia salt protein \"Shanklin\" \"Hodin\" \"Maternal Nutrition and Child Health\" 1979",
+          "result_count": 6,
+          "summary": "Confirmed historical context of Brewer's prenatal nutrition advocacy; no specific peer-reviewed clinical trial text retrieved."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0556",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Bare author attribution ('Tom Brewer') with no specific citation; Brewer's indexed 1962-1977 articles lack PubMed abstracts or open-access full text."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0829",
+      "doi": "10.1161/01.res.38.6.73",
+      "pmid": "773571",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/773571/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Tarazi RC (1976, Circ Res 38(6 Suppl 2):73-83) reviewed extracellular fluid hemodynamics in essential hypertension. Plasma volume is usually lower and the plasma-to-interstitial-fluid ratio (PV/IF) is shifted toward the interstitium in essential hypertensives—which Tarazi attributed to altered capillary filtration pressure from increased venous resistance. However, a hypervolemic hypertensive subset had higher exchangeable sodium and greater ECF volume responding well to diuretics, cardiac output did not differ between hypovolemic and hypervolemic hypertensives, and total peripheral resistance was actually higher in hypervolemic patients, leading Tarazi to warn against forcing hypertension hemodynamics under any single volume hypothesis.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 773571",
+          "result_count": 1,
+          "summary": "Retrieved complete PubMed abstract and DOI 10.1161/01.res.38.6.73."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0556",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's quoted observation that plasma volume and PV/IF ratio are usually lower in essential hypertension. However, Tarazi attributed the PV/IF shift to increased venous resistance rather than sodium deficiency impairing albumin oncotic pressure, documented hypervolemic hypertensives with higher exchangeable sodium responding to diuretics, found higher total peripheral resistance in hypervolemic than hypovolemic hypertensives, and never studied dietary salt lowering blood pressure or pregnancy toxemia."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0830",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Monograph: Douglas R. Shanklin and Jay Hodin, Maternal Nutrition and Child Health (Springfield, IL: Charles C. Thomas, 1979). Bibliographic existence verified via web search; book examines maternal nutrition, placental pathology, and nutritional theories of toxemia aligned with Tom Brewer, but full text is not openly accessible in peer-reviewed repositories.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Tom Brewer\" preeclampsia salt protein \"Shanklin\" \"Hodin\" \"Maternal Nutrition and Child Health\" 1979",
+          "result_count": 6,
+          "summary": "Verified 1979 Charles C. Thomas monograph bibliographic details; full text not publicly retrievable."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0556",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "1979 monograph lacking retrievable open full text or peer-reviewed abstract; exact clinical data cited by Peat cannot be independently verified."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0831",
+      "doi": "10.1177/1933719106298214",
+      "pmid": "17636218",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/17636218/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Courtar DA, Spaanderman ME, Janssen BJ, Peeters LL (2007, Reprod Sci 14(1):66-72) compared autonomic cardiovascular responses to standing and menstrual-cycle phase (follicular vs luteal) in 11 formerly preeclamptic women with subnormal plasma volume vs 7 parous controls. While noting plasma volume varies with the menstrual cycle, basal BP and autonomic responses to acute and gradual orthostatic stress were comparable between groups and unaltered across cycle phases.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 17636218",
+          "result_count": 1,
+          "summary": "Retrieved complete PubMed abstract and DOI 10.1177/1933719106298214."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0557",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports only the background premise that plasma volume varies across the menstrual cycle; Courtar et al. did not measure blood osmolarity, estrogen-induced fluid extravasation, interstitial edema, or dietary salt effects on premenstrual water retention."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0832",
+      "doi": "10.1152/jappl.1999.87.3.1016",
+      "pmid": "10484572",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/10484572/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Stachenfeld NS, Silva C, Keefe DL, Kokoszka CA, Nadel ER (1999, J Appl Physiol 87(3):1016-25) conducted a randomized crossover trial in 9 women across early-follicular, midluteal, combined estradiol-norethindrone OC (OC E+P), and progestin-only norethindrone OC (OC P) phases during dehydrating exercise and rehydration. Basal plasma osmolality (Posm) was significantly lower during midluteal (281), OC E+P (281), AND progestin-only OC P (282) vs early-follicular (286 mosmol/kgH2O). High estradiol lowered osmotic thresholds for AVP release and thirst WITHOUT affecting body fluid balance: plasma AVP, thirst, and body fluid retention were explicitly unchanged, demonstrating a downward reset of the osmotic operating point rather than fluid retention/edema.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 10484572",
+          "result_count": 1,
+          "summary": "Retrieved complete PubMed abstract and DOI 10.1152/jappl.1999.87.3.1016."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0557",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "both",
+          "fidelity_note": "Directly contradicts CLM-0557's phenomenon and mechanism: although Stachenfeld et al. confirm lower basal plasma osmolality when estradiol is elevated, they explicitly demonstrated that 'body fluid retention [was] unchanged' and estradiol lowered osmotic AVP/thirst thresholds 'without affecting body fluid balance'—refuting Peat's claim that estrogen-lowered plasma osmolarity shifts water into tissues to cause edema. Moreover, progestin-only administration (OC P) lowered basal Posm almost identically (282 vs 281 mosmol/kgH2O), contradicting Peat's attribution of hypo-osmolality specifically to estrogen."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1039",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Unspecified bare author reference ('Hans Selye') cited without title, year, journal, or page. Hans Selye (1907-1982) published >1,700 papers and 39 monographs on the General Adaptation Syndrome, steroid pharmacology, and stress pathology; without a specific citation, exact experimental claims cannot be verified against a primary source.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Selye[Author] AND progesterone AND (adrenalectomy OR adrenalectomized OR sodium OR life)",
+          "result_count": 5,
+          "summary": "Confirmed extensive Selye corpus lacking abstracts; no specific estrogen-shock work is identified by Peat."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0737",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Unspecified bare author reference ('Hans Selye') with no publication details; exact estrogen-shock experiment cannot be retrieved or verified."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1118",
+      "doi": "10.1093/qjmed/hcr118",
+      "pmid": "21768167",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/21768167/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Duthie A, Chew D, Soiza RL (2011, QJM 104(11):913-920; Epub Jul 18) reviewed non-psychiatric medical comorbidities associated with Alzheimer's disease, noting elevated prevalence of vascular disease alongside described associations with thyroid disorders, sleep apnea, osteoporosis, and glaucoma.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Duthie[Author] AND \"Non-psychiatric comorbidity\" AND Alzheimer AND 2011[dp]",
+          "result_count": 1,
+          "summary": "Resolved to PMID 21768167 (DOI 10.1093/qjmed/hcr118) with complete abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0621",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports the epidemiological comorbidity between osteoporosis and Alzheimer's disease, but does not claim osteoporosis is a lifelong mitochondrial respiratory-energy failure or deny menopausal/calcification-related bone loss."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1119",
+      "doi": "10.1177/0898264307299274",
+      "pmid": "17413136",
+      "pmcid": "PMC2642646",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/17413136/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Morton DJ, Kritz-Silverstein D, Riley DJ, Barrett-Connor EL, Wingard DL (2007, J Aging Health 19(2):275-85) analyzed balding, graying, and BMD in 1,207 older adults (Rancho Bernardo Study). Graying was unassociated with BMD in both sexes; balding men had 5% lower total body BMD (p <= 0.05), whereas balding women had ~24% HIGHER mean hip BMD (p <= 0.05), which authors attributed to higher current estrogen use among balding women.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 17413136",
+          "result_count": 1,
+          "summary": "Retrieved complete PubMed abstract and PMC2642646 metadata."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0621",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports the modest cross-sectional finding that balding men averaged 5% lower total body BMD, but Peat omits the striking opposite sex finding in the same study—balding women had ~24% higher hip BMD, attributed by the authors to higher estrogen use—and extrapolates this correlation into lifelong systemic mitochondrial tissue-renewal failure."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1120",
+      "doi": "10.3233/JAD-2010-101467",
+      "pmid": "21187587",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/21187587/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Zhou R, Deng J, Zhang M, Zhou HD, Wang YJ (2011, J Alzheimers Dis 24(1):101-8; correcting an input DB mislink to PMID 22357525 Yu 2011) followed 2,019 Chinese community elders (>=65 yr) for 5 years (132 incident AD cases). Lower baseline DEXA BMD and higher bone loss rate predicted increased AD risk in both men and women, alongside smoking, daily alcohol intake, and lower baseline plasma leptin.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Zhou[Author] AND \"Association between bone mineral density and the risk of Alzheimer\" AND 2011[dp]",
+          "result_count": 1,
+          "summary": "Resolved raw ref #83 to true PMID 21187587 (DOI 10.3233/JAD-2010-101467) with complete abstract, correcting DB mislink to PMID 22357525."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0621",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports a prospective epidemiological association between low BMD / faster bone loss and incident Alzheimer's disease in both sexes, but Zhou et al. highlight low plasma leptin, smoking, and alcohol rather than lifelong mitochondrial respiratory inhibition or low bone collagen content."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1746",
+      "doi": "10.1093/qjmed/hcr039",
+      "pmid": "21398662",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/21398662/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Goldstein MR & Mascitelli L (2011, QJM 104(9):811-815) published a commentary proposing that surgical stress—including cosmetic surgery in ostensibly cancer-free patients—may awaken dormant microscopic cancers via catecholamine-driven beta2-adrenergic signaling that boosts VEGF angiogenesis and impairs cell-mediated immunity, citing animal beta-blocker studies and calling for prospective human trials.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Goldstein[Author] AND Mascitelli[Author] AND \"Surgery and cancer promotion\"",
+          "result_count": 1,
+          "summary": "Resolved to PMID 21398662 (DOI 10.1093/qjmed/hcr039) with complete abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0473",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Accurately reflects Goldstein & Mascitelli's commentary hypothesis that surgical stress might promote dormant tumor growth, though it is an unverified hypothesis article centered on catecholamine/beta2-adrenergic VEGF signaling rather than radiation, chemotherapy, imaging, serotonin/NO, or local estrogen/cortisol synthesis."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1749",
+      "doi": "10.1111/j.2164-0947.1956.tb00453.x",
+      "pmid": "13312067",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/13312067/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Jones HB (1956, Trans N Y Acad Sci 18(4):298-333, 'Demographic consideration of the cancer problem', PMID 13312067, DOI 10.1111/j.2164-0947.1956.tb00453.x). Bibliographic indexing verified in PubMed and OpenAlex, but no abstract or open-access full text is retrievable.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Hardin Jones\" 1956 \"Demographic consideration of the cancer problem\" Trans N Y Acad Sci",
+          "result_count": 1,
+          "summary": "Resolved Hardin Jones (1956) to PMID 13312067 and DOI 10.1111/j.2164-0947.1956.tb00453.x."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 13312067",
+          "result_count": 1,
+          "summary": "Confirmed PubMed metadata; abstract is absent (also absent in OpenAlex)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0473",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "PubMed and OpenAlex index metadata only for Jones (1956, PMID 13312067) with no abstract or open full text to verify Peat's attribution."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1781",
+      "doi": "10.1152/ajpheart.1999.276.2.H563",
+      "pmid": "9950858",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9950858/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Sakai H, Hara H, Tsai AG, Tsuchida E, Johnson PC, Intaglietta M (1999, Am J Physiol 276(2 Pt 2):H563-71) measured microvessel diameters in unanesthetized hamster dorsal skinfold during 45-min hemorrhagic shock (40 mmHg MAP) and resuscitation. Both small resistance arteries (A0) and small capacitance veins (V0) constricted significantly (to 52% and 70% of basal diameter, respectively), whereas precapillary arterioles (A1-A4) and collecting venules did not change or tended to dilate. Authors concluded A0 constriction sustains MAP and V0 constriction redistributes blood from skin to vital organs.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 9950858",
+          "result_count": 1,
+          "summary": "Retrieved complete PubMed abstract and DOI 10.1152/ajpheart.1999.276.2.H563."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0737",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports constriction of small resistance arteries (A0 to 52%) in hemorrhagic shock, but Sakai et al. actually found small cutaneous capacitance veins (V0) also CONSTRICTED to 70% (rather than losing tone), attributed constriction to compensatory MAP/redistribution rather than hypoxic cellular water/calcium swelling, and did not study estrogen, cardiac stiffening, or adrenaline worsening shock."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1782",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "unretrievable",
+      "source_findings_summary": "Unverifiable inline-only citation 'Lin, et al., 1998' in aging-estrogen-progesterone para 31 (absent from bottom bibliography), invoked for small resistance-artery constriction in shock. The input DB's automated resolver mislinked this to PMID 9849003 (Lin CL 1998, 'Anorectal malformations--update 1998', Changgeng Yi Xue Za Zhi), which is wholly unrelated. Targeted PubMed and web searches for a 1998 Lin et al. paper on hemorrhagic shock, microcirculation, or resistance arteries found no matching publication.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Lin[Author] AND 1998[dp] AND (\"resistance arteries\" OR \"hemorrhagic shock\" OR arterioles OR shock)",
+          "result_count": 3,
+          "summary": "No matching resistance-artery shock paper found (hits were organophosphate poisoning and heat shock protein studies)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Lin[Author] AND 1998[dp] AND (arteriole OR microvascular OR vasoconstriction OR \"small arteries\" OR \"hemorrhagic shock\")",
+          "result_count": 5,
+          "summary": "No matching hemorrhagic-shock resistance-artery study by Lin et al. (1998)."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Lin, et al., 1998\" \"resistance arteries\" shock OR \"Sakai\" \"hemorrhagic shock\"",
+          "result_count": 5,
+          "summary": "No verifiable Lin et al. (1998) resistance-artery shock paper identified; DB PMID 9849003 is a false resolver match on anorectal malformations."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0737",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Inline-only 'Lin, et al., 1998' is absent from the bibliography and could not be matched to any 1998 resistance-artery/shock paper in PubMed or web searches (DB auto-link PMID 9849003 on anorectal malformations is a resolution error)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1783",
+      "doi": null,
+      "pmid": "262081",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/262081/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Abel FL & Longnecker DE (1978, Adv Shock Res 1:19-27) placed 9 dogs and 1 primate on total cardiopulmonary bypass during simulated hemorrhagic shock. Venous compliance increased in both SVC and IVC beds during hypotension; after reinfusion, IVC arteriolar resistance increased while venous tone decreased.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 262081",
+          "result_count": 1,
+          "summary": "Retrieved complete PubMed abstract for Abel & Longnecker (1978)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0737",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports increased IVC arteriolar resistance and decreased venous tone in an acute canine/primate cardiopulmonary-bypass hemorrhagic-shock model, but did not investigate estrogen, cellular ATP/oxygen depletion driving venous relaxation, intracellular water/calcium uptake, varicose veins, or orthostatic hypotension."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1784",
+      "doi": null,
+      "pmid": "8575408",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8575408/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Streeten DH (1995, Endocrinol Metab Clin North Am 24(3):531-47) reviewed idiopathic edema, noting it is usually orthostatic, occurs almost exclusively in post-pubertal women, and manifests with dependent fluid accumulation and excessive diurnal weight gain.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Streeten[Author] AND \"Idiopathic edema\" AND 1995[dp]",
+          "result_count": 1,
+          "summary": "Resolved to PMID 8575408 with complete PubMed abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0737",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports that idiopathic edema is orthostatic and occurs almost exclusively in post-pubertal women, but the retrieved abstract does not support estrogen mimicking hemorrhagic shock, cellular hypoxia/calcium swelling, or de-energized venous pooling."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1785",
+      "doi": "10.1067/mva.2000.107768",
+      "pmid": "10957662",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/10957662/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Ciardullo AV, Panico S, Bellati C, Rubba P, Rinaldi S, et al. (2000, J Vasc Surg 32(3):544-9) studied 90 healthy untreated menopausal women (aged 48-65) via physical exam and venous plethysmography. Upper-tertile endogenous serum estradiol was significantly associated with clinical varicose veins (OR 3.6, 95% CI 1.1-11.6) and increased lower-limb venous distensibility (OR 4.4, 95% CI 1.2-15.5), with no association for SHBG or testosterone.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Ciardullo[Author] AND 2000[dp]",
+          "result_count": 3,
+          "summary": "Resolved to PMID 10957662 (DOI 10.1067/mva.2000.107768) with complete abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0737",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports an observational association between higher endogenous estradiol, increased lower-limb venous distensibility, and varicose veins in menopausal women, but does not test cellular energy failure, hypoxic shock, arterial water/calcium uptake, or orthostatic hypotension."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1794",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "unretrievable",
+      "source_findings_summary": "Unverifiable inline-only citation 'Walker, et al., 1988' in estrogen-age-stress para 3 (absent from bottom bibliography), invoked alongside Smith et al. 1992 for early-adulthood origins of Alzheimer's disease (letters) and osteoporosis (small bones). PubMed and web searches for 1988 Walker papers on bone density, osteoporosis, or Alzheimer's letters returned no matching clinical/epidemiological study.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Walker[Author] AND 1988[dp] AND (bone[ti] OR osteoporosis[ti] OR metacarpal[tiab] OR skeletal[ti])",
+          "result_count": 5,
+          "summary": "No matching young-women bone-size osteoporosis paper (only bioarchaeology PMID 3046371 and unrelated orthopedics)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Walker[Author] AND 1988[dp] AND (\"Alzheimer\" OR \"dementia\" OR \"letters\" OR \"bone mineral\" OR \"peak bone\")",
+          "result_count": 5,
+          "summary": "Only monkey senile plaque neurite paper (PMID 2828554) and unrelated items."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Walker, et al., 1988\" \"Smith, et al., 1992\" osteoporosis OR Alzheimer OR aging OR bone",
+          "result_count": 5,
+          "summary": "No matching Walker et al. (1988) osteoporosis/Alzheimer clinical paper identified."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0621",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Inline-only 'Walker, et al., 1988' is absent from the bibliography and could not be matched to a specific study in PubMed or web searches."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1795",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "unretrievable",
+      "source_findings_summary": "Unverifiable inline-only citation 'Smith, et al., 1992' in estrogen-age-stress para 3 (absent from bottom bibliography), invoked alongside Walker et al. 1988 for early-life predictors of Alzheimer's disease and osteoporosis. PubMed and web searches for 1992 Smith papers on early bone size, peak bone mass, osteoporosis, or Alzheimer's letters returned no unambiguous match.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Smith[Author] AND 1992[dp] AND (osteoporosis[ti] OR \"bone mass\"[ti] OR \"bone density\"[ti] OR \"bone mineral\"[ti])",
+          "result_count": 5,
+          "summary": "No matching study on young women's bone size predicting later osteoporosis."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Smith[Author] AND 1992[dp] AND (\"Alzheimer\" OR \"dementia\" OR \"osteoporosis\" OR \"peak bone\")",
+          "result_count": 5,
+          "summary": "No unambiguous match found."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Walker, et al., 1988\" \"Smith, et al., 1992\" osteoporosis OR Alzheimer OR aging OR bone",
+          "result_count": 5,
+          "summary": "No matching Smith et al. (1992) publication identified."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0621",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Inline-only 'Smith, et al., 1992' is absent from the bibliography and could not be resolved to an identifiable primary paper."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1796",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Self-citation to Ray Peat's non-peer-reviewed 1979 essay/chapter 'The Biological Generality of Progesterone' (featured in Peat's self-published monographs such as Progesterone in Orthomolecular Medicine and From PMS to Menopause). Not indexed in PubMed or peer-reviewed literature.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Ray Peat\" \"The Biological Generality of Progesterone\" 1979",
+          "result_count": 11,
+          "summary": "Confirmed as Peat's own non-peer-reviewed essay/book chapter rather than peer-reviewed primary research."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0738",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Non-peer-reviewed self-citation to Peat's own 1979 essay; no peer-reviewed text or independent data retrievable."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1797",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Monograph: Marian C. Diamond, Enriching Heredity: The Impact of the Environment on the Anatomy of the Brain (Free Press, New York, 1988). Bibliographic details verified; full book text is not openly accessible. Diamond's indexed peer-reviewed articles (e.g., Sandhu, Cook & Diamond 1986 Exp Neurol PMID 3956648; Diamond 1991 Psychoneuroendocrinology PMID 1961835; Diamond 2001 An Acad Bras Cienc PMID 11404783) confirm environmental enrichment thickens rat cerebral cortex and discuss cortical estrogen receptors/lateralization and reported cortical growth-inhibiting effects of estrogen, but do not report transgenerational progesterone cortical enlargement.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Marian Diamond\" progesterone estrogen \"cerebral cortex\" rats 1960s 1970s \"Enriching Heredity\"",
+          "result_count": 12,
+          "summary": "Verified 1988 Free Press monograph bibliographic details; full book text unavailable."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Diamond MC[Author] AND (progesterone OR estrogen OR cortex OR ovariectomy)",
+          "result_count": 5,
+          "summary": "Retrieved abstracts of Diamond's related cortical hormone/enrichment papers (PMIDs 3956648, 1961835, 11404783)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0738",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Full text of Diamond's 1988 monograph Enriching Heredity is not openly retrievable to verify specific pages cited by Peat (though her related PubMed papers confirm cortical estrogen growth-inhibition/lateralization and environmental enrichment rather than transgenerational progesterone brain enlargement)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1798",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Unspecified bare author reference ('Leonell Strong') with no specific paper or year cited. Leonell C. Strong's actual indexed mouse mammary-tumor studies (Strong & Matsunaga 1975 J Surg Oncol PMID 1177469; 1975 Cytobios PMID 1175391; Strong 1980 Cytobios PMID 6260434) injected tumor-bearing C3H/ST mice with alcohol-soluble liver extract and nucleosides (5-methylcytidine, adenosine, 6-methyladenosine)—not an estrogen-lowering metabolic treatment—and concluded cancer originates from a somatic-mutation-like genetic change modulated by nucleoside chromatid stabilization.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Strong[Author] AND (\"5-methylcytidine\" OR \"5-methyl cytidine\" OR \"liver extract\" OR \"transmissible\")",
+          "result_count": 5,
+          "summary": "Retrieved abstracts for Strong LC (1980, PMID 6260434) and Strong & Matsunaga (1975, PMIDs 1177469, 1175391)."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Leonell Strong\" nucleosides OR \"liver extract\" mouse cancer transgenerational 5-methylcytidine",
+          "result_count": 3,
+          "summary": "Confirmed Strong's C3H/ST liver-extract and 5-methylcytidine transmissible-entity studies."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0738",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Bare author attribution ('Leonell Strong') with no specific citation; notably, Strong's indexed 1975-1980 studies (PMIDs 6260434, 1177469, 1175391) used liver extract and nucleosides (5-methylcytidine) rather than an estrogen-lowering treatment and endorsed a somatic-mutation model of cancer."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1799",
+      "doi": "10.1095/biolreprod49.2.387",
+      "pmid": "8373965",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8373965/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Rodriguez P, Fernández-Galaz C, Tejero A (1993, Biol Reprod 49(2):387-392) implanted estradiol benzoate (EB) Silastic capsules (1 or 5 days) or injected 100 ug EB s.c. into 5-day-old female Wistar rats. All EB groups showed premature vaginal opening; 24-h implants cycled normally at 75 days but lost regular cyclicity early (at 5 months), while 5-day implants and 100 ug EB caused delayed first estrus, persistent estrous phases, fewer corpora lutea, lower ovarian progesterone, and elevated E2:P ratios mimicking reproductive aging.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Rodriguez[Author] AND Tejero[Author] AND \"Controlled neonatal exposure to estrogens\"",
+          "result_count": 1,
+          "summary": "Resolved to PMID 8373965 (DOI 10.1095/biolreprod49.2.387) with complete abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0738",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports that pharmacologic neonatal estradiol benzoate exposure disrupts ovarian cyclicity and accelerates reproductive aging in female rats, but does not measure cerebral cortex size, longevity, prenatal progesterone/nutrition, or transgenerational cancer reversal."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1800",
+      "doi": "10.1111/j.1749-6632.1994.tb55787.x",
+      "pmid": "7802419",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7802419/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Leedom L, Lewis C, Garcia-Segura LM, Naftolin F (1994, Ann N Y Acad Sci 743:61-71) reviewed estrogen's regulation of rat hypothalamic arcuate nucleus synaptology: perinatal aromatized estrogen defeminizes the male hypothalamus (preventing adult LH surges), while adult preovulatory estrogen surges cause reversible 30-50% axosomatic synapse loss whose cumulative repetition may contribute to loss of LH surges and constant estrus in aging female rats.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 7802419",
+          "result_count": 1,
+          "summary": "Retrieved complete PubMed abstract and DOI 10.1111/j.1749-6632.1994.tb55787.x."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0738",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports perinatal estrogen programming of rat hypothalamic arcuate synaptology and cumulative estrogen remodeling in rodent reproductive aging, but does not examine cerebral cortex size, prenatal progesterone/nutrition, longevity, or transgenerational cancer reversal."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1801",
+      "doi": "10.1002/(SICI)1520-6300(1996)8:6<751::AID-AJHB7>3.0.CO;2-W",
+      "pmid": "28561458",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/28561458/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "O'Rourke MT, Lipson SF, Ellison PT (1996, Am J Hum Biol 8(6):751-759) analyzed age-related ovarian steroid trajectories in women: daily progesterone and follicular/luteal estradiol decline after age 40, while preovulatory peak estradiol and pulsatile progesterone remain stable or rise slightly in late luteal phase; authors conclude ovarian endocrine aging proceeds on tracks partly separable from continual lifetime oocyte depletion.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "O'Rourke[Author] AND Ellison[Author] AND \"Ovarian function in the latter half\"",
+          "result_count": 1,
+          "summary": "Resolved to PMID 28561458 with complete PubMed abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0738",
+          "citation_fidelity": "tangential",
+          "contradiction_axis": "none",
+          "fidelity_note": "Investigates midlife (>40 yr) human ovarian hormone trajectories and affirms lifetime oocyte depletion; does not address prenatal progesterone/nutrition, cerebral cortex size, developmental estrogen toxicity, or transgenerational cancer reversal."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1812",
+      "doi": "10.1210/endo.131.5.1425446",
+      "pmid": "1425446",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/1425446/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Desjardins GC, Beaudet A, Schipper HM, Brawer JR (1992, Endocrinology 131(5):2482-4) showed that pharmacologic estradiol valerate (EV) destroys 60% of hypothalamic arcuate beta-endorphin neurons in rats via catechol-estrogen free-radical oxidation in peroxidase-positive astrocytes, causing persistent vaginal cornification and polycystic ovaries; chronic vitamin E prevented both hypothalamic beta-endorphin loss and ovarian acyclicity.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 1425446",
+          "result_count": 1,
+          "summary": "Retrieved complete PubMed abstract and DOI 10.1210/endo.131.5.1425446."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0752",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports the specific rodent mechanism that pharmacologic estradiol valerate destroys arcuate beta-endorphin neurons via catechol-estrogen free radicals (prevented by vitamin E) and induces rat anovulatory/PCOS-like acyclicity. However, Peat extrapolates a pharmacologic EV-injection rat model into human menopause, denying ovarian oocyte depletion and claiming unopposed postmenopausal tissue-bound estrogen causes progressive harm—none of which Desjardins et al. tested."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1875",
+      "doi": "10.1089/neu.1993.10.373",
+      "pmid": "8145261",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8145261/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "McIntosh TK, Fernyak S, Hayes RL, Faden AI (1993, J Neurotrauma 10(4):373-84) tested post-injury IV naloxone (2.0 mg/kg bolus + 1.7 mg/kg/h) vs TRH analog YM-14673 vs saline (n=8/group) 30 min after moderate fluid-percussion TBI in rats. Both naloxone and YM-14673 significantly improved 4-week neurobehavioral motor recovery (only YM-14673 significantly raised MAP).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "McIntosh[Author] AND Faden[Author] AND naloxone AND 1993[dp]",
+          "result_count": 1,
+          "summary": "Resolved to PMID 8145261 (DOI 10.1089/neu.1993.10.373) with complete abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0741",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports that high-dose IV naloxone improves neurobehavioral motor recovery in an acute rat fluid-percussion TBI model, but does not test cumulative stress reversal, pituitary/ovarian restoration, estrogen toxicity, or human clinical efficacy."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1876",
+      "doi": "10.1523/JNEUROSCI.10-11-03524.1990",
+      "pmid": "2230942",
+      "pmcid": "PMC6570099",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/2230942/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Vink R, McIntosh TK, Rhomhanyi R, Faden AI (1990, J Neurosci 10(11):3524-30) administered a single IV dose of the kappa-preferring opiate antagonist nalmefene (100 ug/kg) 30 min after fluid-percussion TBI in rats, demonstrating via 31P MRS significant improvements in intracellular free Mg2+, ADP, cytosolic phosphorylation potential (bioenergetic state), and 4-week neurologic outcome.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 2230942",
+          "result_count": 1,
+          "summary": "Retrieved complete PubMed abstract and PMC6570099 metadata."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0741",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports the rodent TBI intracellular Mg2+ and bioenergetic-state recovery mechanism for the opiate antagonist nalmefene (referencing naloxone's experimental trauma benefits), but evaluated nalmefene rather than naloxone and did not investigate stress accumulation, pituitary/ovarian function, or estrogen toxicity."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1877",
+      "doi": null,
+      "pmid": "2830771",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/2830771/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Faden AI (1988, Adv Neurol 47:531-46) reviewed preclinical CNS injury studies showing opiate antagonists (naloxone, nalmefene) and TRH improve spinal cord blood flow, conduction, and motor recovery in experimental cat/rabbit SCI and cat head injury (with TRH superior to naloxone and experimental stroke results more controversial), noting controlled human clinical trials were planned or underway.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Faden[Author] AND \"Opiate receptor antagonists\" AND 1988[dp]",
+          "result_count": 2,
+          "summary": "Resolved to PMID 2830771 with complete PubMed abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0741",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports preclinical animal-model benefits of opiate antagonists on blood flow and motor recovery after CNS trauma, while noting experimental stroke findings were controversial and human clinical trials were not yet completed; does not address stress, pituitary/ovarian function, or estrogen toxicity."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1942",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Unspecified inline attribution to 'Lipshutz (1940s)' (Alexander Lipschütz, University of Chile), who studied estrogen-induced abdominal/uterine fibroids in guinea pigs and their prevention by progesterone or intermittent dosing (synthesized in his 1950 monograph Steroid Hormones and Tumors). Indexed 1940s-1950s papers (e.g., PMIDs 17758729, 14806441, 14892569) lack PubMed abstracts and open full text.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Lipschutz[Author] AND 1940:1952[dp]",
+          "result_count": 5,
+          "summary": "Indexed Lipschutz 1945-1951 papers (PMIDs 17758729, 14806441, 14892569), all metadata-only."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Alexander Lipschutz\" \"Steroid Hormones and Tumors\" 1950 fibroids continuous intermittent estrogen",
+          "result_count": 4,
+          "summary": "Confirmed historical context of Lipschütz's guinea-pig continuous vs intermittent estrogen fibroid studies; primary peer-reviewed text paywalled/unretrievable."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0751",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Bare decade attribution ('Lipshutz (1940s)') with no specific paper; Lipschütz's indexed 1940s-1950s articles lack abstracts or open full text."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1955",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Unspecified inline attribution to 'Alexander Lipshuts (1940s)' (Alexander Lipschütz). Same corpus as SRC-1942/SRC-3148; indexed 1940s-1950s papers (PMIDs 17758729, 14806441) have metadata only without retrievable abstracts or open full text.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Lipschutz[Author] AND 1940:1952[dp]",
+          "result_count": 5,
+          "summary": "Indexed Lipschutz papers lack PubMed abstracts."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Alexander Lipschutz\" \"Steroid Hormones and Tumors\" 1950 fibroids continuous intermittent estrogen",
+          "result_count": 4,
+          "summary": "Verified historical summary of continuous vs intermittent estrogen fibroid induction in guinea pigs; full text not openly accessible."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0751",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Bare decade attribution ('Alexander Lipshuts (1940s)') without a retrievable primary abstract or full text."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1982",
+      "doi": null,
+      "pmid": "2690143",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/2690143/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Wise PM (1989, Prog Clin Biol Res 320:53-70, 'Influence of estrogen on aging of the central nervous system: its role in declining female reproductive function', PMID 2690143). Book-series chapter indexed in PubMed and OpenAlex with bibliographic metadata only (no abstract or open full text).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Wise[Author] AND \"Influence of estrogen on aging of the central nervous system\" AND 1989[dp]",
+          "result_count": 1,
+          "summary": "Resolved to PMID 2690143; PubMed and OpenAlex carry metadata only with no abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0752",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "PMID 2690143 has bibliographic metadata only in PubMed and OpenAlex without an abstract or open full text; exact arguments cannot be verified (note also Peat misgenders Phyllis M. Wise as 'he')."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2028",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Unspecified bare author mention ('Meerson') referring to Soviet pathophysiologist Felix Z. Meerson (no title, year, or bibliographic entry). Meerson's indexed stress-adaptation reviews (e.g., 1980 Basic Res Cardiol PMID 7002149; 1989 J Mol Cell Cardiol PMID 2746655; 1994 Clin Cardiol PMID 8088022) describe catecholamine lipid-peroxidation cardiac injury and protective 'stress-limiting systems' (opioidergic, GABAergic, cholinergic, adenosinergic) activated by adaptation to repeated stress, not osteoporosis or cancer respiration.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Meerson[Author] AND (stress OR adaptation OR heart OR myocardial)",
+          "result_count": 5,
+          "summary": "Retrieved abstracts of Meerson FZ cardiac stress-adaptation papers (PMIDs 7967334, 8088022, 2746655, 7002149); no specific paper cited by Peat."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0621",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Bare author mention ('Meerson') with no specific work cited; exact passage cannot be verified against a primary source."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2377",
+      "doi": "10.1093/oxfordjournals.aje.a117245",
+      "pmid": "8030629",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8030629/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Brenner DE, Kukull WA, Stergachis A, van Belle G, Bowen JD, et al. (1994, Am J Epidemiol 140(3):262-267) conducted a population-based case-control study (107 female AD cases vs 120 controls, Puget Sound) using pharmacy records. Ever-use of postmenopausal estrogen replacement therapy showed no association with AD (adjusted OR 1.1, 95% CI 0.6-1.8; similar for oral and vaginal routes); subgroup ORs for former vs current use were statistically nonsignificant. Authors concluded the study provides no evidence that ERT impacts AD risk in women.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Brenner[Author] AND \"Postmenopausal estrogen replacement therapy and the risk of Alzheimer\" AND 1994[dp]",
+          "result_count": 1,
+          "summary": "Resolved to PMID 8030629 (DOI 10.1093/oxfordjournals.aje.a117245) with complete abstract."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Brenner\" 1994 \"Postmenopausal estrogen replacement therapy and the risk of Alzheimer's disease\" former current hysterectomy odds ratio",
+          "result_count": 4,
+          "summary": "Confirmed former-user adjusted OR (~1.70, 95% CI 0.90-3.20) was statistically non-significant and hysterectomy was controlled as a confounder."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0816",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Adversarial citation: Peat explicitly quotes Brenner et al.'s null conclusion ('no evidence that estrogen replacement therapy has an effect on the risk of Alzheimer's disease') in order to argue against it, reinterpreting statistically non-significant former-use/current-use estimates and unadjusted hysterectomy/progestogen proportions as causal evidence that midlife estrogen promotes AD while current estrogen acts like cocaine."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2378",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Monograph: Anthony F. Jorm, The Epidemiology of Alzheimer's Disease and Related Disorders (Chapman and Hall, London, 1990). Bibliographic record verified; book reviews global AD prevalence/incidence sex ratios (highlighting female longevity alongside higher late-life prevalence in several surveys), but full book text is not openly retrievable.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Jorm\" 1990 \"The Epidemiology of Alzheimer's disease and related disorders\" women prevalence incidence",
+          "result_count": 4,
+          "summary": "Verified 1990 Chapman & Hall book metadata and topic; full text not publicly retrievable."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0816",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "1990 monograph lacking retrievable open full text or peer-reviewed abstract to verify Peat's quoted passage verbatim."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2379",
+      "doi": "10.1002/ana.410300310",
+      "pmid": "1952826",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/1952826/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Rocca WA, Hofman A, Brayne C, Breteler MM, Clarke M, et al. (1991, Ann Neurol 30(3):381-390; EURODEM-Prevalence Research Group) reanalyzed 6 European dementia surveys, finding AD prevalence rose exponentially from 0.02% (ages 30-59) to 10.8% (ages 80-89) and 'in some populations, was consistently higher in women.'",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Rocca[Author] AND 1991[dp] AND \"Ann Neurol\"[ta] AND Alzheimer",
+          "result_count": 2,
+          "summary": "Resolved to PMID 1952826 (DOI 10.1002/ana.410300310) with complete abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0816",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Partially supports that AD prevalence was higher in women in some European surveys (note Rocca et al. analyzed prevalence, not incidence, and qualified the female excess as 'in some populations'); provides no evidence that midlife estrogen excess, progesterone loss, or metabolic shifts cause AD."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2390",
+      "doi": "10.1016/s0140-6736(81)90524-9",
+      "pmid": "6114322",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/6114322/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Baskin DS & Hosobuchi Y (1981, Lancet 2(8241):272-275, 'Naloxone reversal of ischaemic neurological deficits in man', PMID 6114322). Indexed in PubMed and OpenAlex with bibliographic metadata only (no retrievable abstract or open full text).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Baskin[Author] AND Hosobuchi[Author] AND naloxone AND 1981[dp]",
+          "result_count": 1,
+          "summary": "Resolved to PMID 6114322 (DOI 10.1016/s0140-6736(81)90524-9); abstract absent in both PubMed and OpenAlex."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0741",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "PubMed and OpenAlex carry bibliographic metadata only for Baskin & Hosobuchi (1981, PMID 6114322) without an abstract or open full text."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2391",
+      "doi": "10.1111/j.1749-6632.1982.tb26851.x",
+      "pmid": "6960799",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/6960799/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Roberts E (1982, Ann N Y Acad Sci 396:165-178, 'Potential therapies in aging and senile dementias', PMID 6960799). Indexed in PubMed and OpenAlex with bibliographic metadata only (no retrievable abstract or open full text).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Roberts[Author] AND 1982[dp] AND \"Ann N Y Acad Sci\"[ta]",
+          "result_count": 2,
+          "summary": "Resolved to PMID 6960799 (DOI 10.1111/j.1749-6632.1982.tb26851.x); abstract absent in PubMed and OpenAlex."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0741",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "PubMed and OpenAlex carry metadata only for Roberts (1982, PMID 6960799) without an abstract or open full text."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2392",
+      "doi": "10.1056/NEJM198303243081213",
+      "pmid": "6338389",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/6338389/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Reisberg B, Ferris SH, Anand R, Mir P, Geibel V, De Leon MJ, Roberts E (1983, N Engl J Med 308(12):721-722, 'Effects of naloxone in senile dementia: a double-blind trial', PMID 6338389). Brief NEJM correspondence/trial report indexed in PubMed and OpenAlex with bibliographic metadata only (no retrievable abstract or open full text).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Reisberg[Author] AND 1983[dp] AND \"N Engl J Med\"[ta] AND naloxone",
+          "result_count": 1,
+          "summary": "Resolved to PMID 6338389 (DOI 10.1056/NEJM198303243081213); abstract absent in PubMed and OpenAlex."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0741",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "PubMed and OpenAlex carry metadata only for Reisberg et al. (1983, PMID 6338389) without an abstract or open full text."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2439",
+      "doi": "10.1152/jn.1995.74.3.1095",
+      "pmid": "7500135",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7500135/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Smith SS (1995, J Neurophysiol 74(3):1095-1108) recorded cerebellar Purkinje cell ensembles in adult female rats across estrous cycles and after exogenous 17beta-estradiol (30 ng IV). Endogenous proestrus/estrus E2 elevations increased locomotor-correlated discharge by 47-67%, and exogenous E2 enhanced Purkinje responses to glutamate/quisqualate fourfold and forepaw stimulation by 150%.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 7500135",
+          "result_count": 1,
+          "summary": "Retrieved complete PubMed abstract and DOI 10.1152/jn.1995.74.3.1095."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0816",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports that 17beta-estradiol augments glutamate-evoked excitatory responses in rat cerebellar Purkinje cells, but does not test memory impairment, excitotoxic neurodegeneration, Alzheimer's disease, glucose oxidation, or a cocaine-like cognitive masking artifact."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2442",
+      "doi": "10.1006/nlme.1995.1046",
+      "pmid": "7582815",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7582815/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Frye CA & Sturgis JD (1995, Neurobiol Learn Mem 64(1):83-96) investigated why 'Female rats take longer to acquire a spatial task during behavioral estrus, when GABA-active progesterone and metabolites are elevated.' Testing six neuroactive steroids in ovariectomized rats (s.c. and icv), icv implants of THP (allopregnanolone, the primary GABA-active progesterone metabolite) IMPAIRED spatial and working memory (longer latencies/distances in Morris water maze and lower percent correct in Y-maze), whereas DHEAS improved spatial/working memory; estrogen was not tested. (Raw ref #18 also concatenates Warner & Gustafsson 1995, Front Neuroendocrinol 16(3):224-236, PMID 7556851, reviewing brain P450 neurosteroid synthesis.)",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Frye[Author] AND Sturgis[Author] AND \"Neurosteroids affect spatial\"",
+          "result_count": 1,
+          "summary": "Resolved to PMID 7582815 (DOI 10.1006/nlme.1995.1046) with complete abstract."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Warner[Author] AND Gustafsson[Author] AND \"Cytochrome P450 in the brain\" AND 1995[dp]",
+          "result_count": 2,
+          "summary": "Retrieved concatenated Warner & Gustafsson (1995, PMID 7556851) abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0816",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "both",
+          "fidelity_note": "Directly contradicts CLM-0816 on both phenomenon and mechanism: Peat truncates the first sentence right before 'when GABA-active progesterone and metabolites are elevated' to cite Frye & Sturgis as evidence that 'Memory is impaired by an excess of estrogen' while progesterone is protective. In fact, Frye & Sturgis never tested estrogen, explicitly attributed behavioral-estrus spatial impairment to elevated GABA-active progesterone and its metabolites, and demonstrated that central implants of the progesterone metabolite allopregnanolone (THP) directly impaired spatial and working memory."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2507",
+      "doi": "10.1161/01.ATV.0000115383.49802.0c",
+      "pmid": "14699021",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/14699021/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Wakatsuki A, Ikenoue N, Shinohara K, Watanabe K, Fukaya T (2004 [Epub 2003 Dec 29], Arterioscler Thromb Vasc Biol 24(3):571-6) randomized 44 healthy postmenopausal women to no treatment, oral conjugated equine estrogen (CEE) 0.625 mg/d, or oral CEE 0.3125 mg/d for 3 months. Standard 0.625 mg/d CEE significantly raised plasma CRP, SAA, and IL-6, whereas 0.3125 mg/d CEE had NO effect on any inflammatory marker; BOTH dosages lowered E-selectin and significantly improved brachial-artery flow-mediated vasodilation.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Wakatsuki[Author] AND \"Effect of Lower Dosage of Oral Conjugated Equine Estrogen\"",
+          "result_count": 2,
+          "summary": "Resolved to PMID 14699021 (DOI 10.1161/01.ATV.0000115383.49802.0c) with complete abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0816",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports that standard-dose (0.625 mg/d) oral CEE increases plasma CRP, SAA, and IL-6, but Peat quotes only the Objective background sentence while omitting the study's central conclusion that low-dose oral CEE (0.3125 mg/d) eliminated inflammatory increases and both doses improved endothelial function; the paper did not examine Alzheimer's disease, glucose oxidation, or vascular leakiness."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2602",
+      "doi": "10.1016/0006-8993(87)90538-5",
+      "pmid": "2890417",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/2890417/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Compound citation ('P. M. Wise, Menopause, 1984; S. S. Smith, et al., Brain Res. 422, 40-51, 1987'). Smith SS, Waterhouse BD, Woodward DJ (1987, Brain Res 422(1):40-51, PMID 2890417) demonstrated rapid non-genomic 17beta-estradiol potentiation of cerebellar Purkinje-cell excitatory responses to iontophoretic glutamate in OVX rats (companion Part II, PMID 2890418, showed progesterone suppressed glutamate and enhanced GABA responses). The companion 'P. M. Wise, Menopause, 1984' lacks specific publication metadata (Wise's 1984 papers include Wise & Parsons 1984 Endocrinology PMID 6745182 on middle-aged rat hypothalamic nuclear E2 receptors and Barraclough, Wise & Selmanoff 1984 Recent Prog Horm Res PMID 6435218).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Smith[Author] AND 1987[dp] AND \"Brain Res\"[ta] AND 422[vi]",
+          "result_count": 2,
+          "summary": "Resolved Smith et al. (1987) to PMID 2890417 (and Part II PMID 2890418) with complete abstracts."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Wise PM[Author] AND 1983:1985[dp] AND (estrous OR reproductive OR aging OR menopause)",
+          "result_count": 5,
+          "summary": "No 1984 journal article titled 'Menopause'; retrieved Wise & Parsons (1984, PMID 6745182)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0752",
+          "citation_fidelity": "tangential",
+          "contradiction_axis": "none",
+          "fidelity_note": "The verifiable component (Smith et al. 1987, PMID 2890417) studied rapid estradiol enhancement of glutamate responses in cerebellar Purkinje neurons—unrelated to hypothalamic ovarian regulation or menopause—while the incomplete companion citation 'P. M. Wise, Menopause, 1984' cannot be matched to a specific 1984 work."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3008",
+      "doi": "10.4314/eamj.v79i4.8874",
+      "pmid": "12625671",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/12625671/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Dapper DV & Didia BC (2002, East Afr Med J 79(4):181-3) measured hemorheological parameters across menstrual cycle phases in 350 healthy Nigerian female undergraduates. Hematocrit and whole blood relative viscosity peaked during the ovulatory phase and were lowest during menstruation, whereas ESR and fibrinogen peaked during menstruation.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 12625671",
+          "result_count": 1,
+          "summary": "Retrieved complete PubMed abstract and DOI 10.4314/eamj.v79i4.8874."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0556",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's incidental statement that whole blood viscosity peaks during ovulation, but did not measure estrogen, plasma volume, sodium, albumin, capillary leakage, preeclampsia, or blood pressure."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3009",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Unspecified inline attribution to 'Tom Brewer and his associates' (preeclampsia blood volume, sodium, and high-protein diet). Same Brewer TH indexed corpus as SRC-0826 (PMIDs 835651, 4629166, 4427321, 5903656, 14015361), all metadata-only in PubMed without retrievable abstracts or open full text.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Brewer TH[Author] AND (toxemia OR preeclampsia OR pregnancy OR nutrition)",
+          "result_count": 5,
+          "summary": "Indexed 5 Brewer TH articles (1962-1977), all lacking PubMed abstracts."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0556",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Unspecified bare attribution to Tom Brewer and associates with no specific paper cited; indexed Brewer articles lack abstracts or open full text."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3010",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Unspecified inline attribution to 'Tom Brewer' (high-protein prevention/cure of pregnancy toxemia). Same indexed Brewer TH corpus as SRC-0826/SRC-3009, metadata-only in PubMed.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Brewer TH[Author] AND (toxemia OR preeclampsia OR pregnancy OR nutrition)",
+          "result_count": 5,
+          "summary": "Indexed 5 Brewer TH articles (1962-1977), all lacking PubMed abstracts."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0556",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Unspecified bare author reference to Tom Brewer; indexed Brewer articles lack abstracts or open full text."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3148",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Monograph: Alexander Lipschütz, Steroid Hormones and Tumors: Tumorigenic and Antitumorigenic Actions of Steroid Hormones and the Steroid Homeostasis (Williams & Wilkins, Baltimore, 1950). Bibliographic record verified; book synthesizes Lipschütz's guinea-pig experiments on continuous vs intermittent estrogen induction of benign subserous/uterine fibroids and antagonism by progesterone/androgens, but full text is not openly accessible in peer-reviewed repositories.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Alexander Lipschutz\" \"Steroid Hormones and Tumors\" 1950 fibroids continuous intermittent estrogen",
+          "result_count": 4,
+          "summary": "Verified 1950 Williams & Wilkins monograph bibliographic details; peer-reviewed primary text not openly retrievable."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0751",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "1950 monograph lacking openly retrievable full text or peer-reviewed abstract; note historically Lipschütz's guinea-pig model produced benign abdominal/uterine fibroids (fibromyomas) rather than malignant cancers across brain/lung/liver/kidney."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3188",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Inline reference to Alexander Lipschütz (spelled 'Lipshutz'), Steroid Hormones and Tumors (1950). Same monograph as SRC-3148; bibliographic details verified, full text not openly accessible.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Alexander Lipschutz\" \"Steroid Hormones and Tumors\" 1950 fibroids continuous intermittent estrogen",
+          "result_count": 4,
+          "summary": "Verified 1950 monograph details; full text not openly accessible."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0751",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "1950 monograph lacking openly retrievable full text or peer-reviewed abstract."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3190",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Book chapter: Pierre Aschheim (1983), 'Relation of neuroendocrine system to reproductive decline in female rats,' in Neuroendocrinology of Aging (J. Meites, ed.), pp. 73-101, Plenum Press, New York. Bibliographic record verified via web search (reviews heterochronic ovarian transplants and hypothalamic-pituitary senescence in rats), but full text and abstract are not openly retrievable.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Ascheim\" 1983 \"Relation of neuroendocrine system to reproductive decline in female rats\" \"Neuroendocrinology of Aging\" Meites",
+          "result_count": 6,
+          "summary": "Verified 1983 Plenum Press book chapter metadata; full text/abstract not openly accessible."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0752",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "1983 Plenum book chapter lacking retrievable open full text or peer-reviewed abstract."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3191",
+      "doi": "10.1095/biolreprod27.1.29",
+      "pmid": "6810966",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/6810966/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Sopelak VM & Butcher RL (1982, Biol Reprod 27(1):29-37; full verbatim peer-reviewed abstract retrieved via OpenAlex) performed orthotopic ovarian transplants (OvTr) between young and old rats and unilateral ovariectomy in old rats. Seventy-five percent of BOTH young and old OvTr recipients became acyclic by Day 80; old ovaries in EITHER old OR young recipients had limited ability to maintain cyclicity compared to young/prepuberal ovaries; cycling recipients had more ovarian tissue and oocytes than acyclic ones; and unilateral ovariectomy accelerated irregular cycles. Authors explicitly concluded that 'a reduced amount of ovarian tissue and number of follicles plays a major role in the decline in reproductive function, probably through a reduction in inhibin,' while hypothalamic-pituitary aging contributed specifically to the higher incidence of constant estrus in older rats.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 6810966",
+          "result_count": 1,
+          "summary": "Confirmed PMID 6810966 and DOI 10.1095/biolreprod27.1.29 (PubMed lacked abstract)."
+        },
+        {
+          "tool_or_db": "openalex_api",
+          "query": "https://api.openalex.org/works/pmid:6810966",
+          "result_count": 1,
+          "summary": "Retrieved complete verbatim peer-reviewed abstract for Sopelak & Butcher (1982)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0752",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "both",
+          "fidelity_note": "Directly contradicts CLM-0752 on both phenomenon and mechanism: Peat cites Sopelak & Butcher (1982) to argue menopause is not caused by follicle depletion and that old ovaries function normally when transplanted into young hosts while young ovaries fail in old hosts. In reality, Sopelak & Butcher found 75% of BOTH young and old recipients became acyclic, old ovaries had limited capacity to cycle in EITHER young OR old hosts compared to young ovaries, cycling required more oocytes/ovarian tissue, and the authors explicitly concluded that reduced ovarian follicle number plays a major role in reproductive decline (likely via lower inhibin), with hypothalamic-pituitary changes specifically driving constant estrus rather than replacing follicular depletion."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3192",
+      "doi": "10.1152/ajpendo.1999.277.6.E965",
+      "pmid": "10600782",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/10600782/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Wise PM (1999, Am J Physiol 277(6 Pt 1):E965-70) reviewed neuroendocrine contributions to menopause, proposing that menopause cannot be explained 'simply' by exhaustion of ovarian follicles alone, and that 'multiple pacemakers'—including age-related dampening and desynchronization of hypothalamic-pituitary neural signals interacting with the ovary—contribute to irregular cycles and menopausal transition.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Wise[Author] AND \"Neuroendocrine modulation of the\" AND 1999[dp]",
+          "result_count": 1,
+          "summary": "Resolved to PMID 10600782 (DOI 10.1152/ajpendo.1999.277.6.E965) with complete abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0752",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports that hypothalamic-pituitary neural aging acts as a co-pacemaker alongside ovarian aging during menopausal transition, but Peat turns Wise's 'multiple pacemakers' model into an absolute denial of ovarian follicle exhaustion and attributes menopause exclusively to cumulative estrogen neurotoxicity."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3345",
+      "doi": null,
+      "pmid": "7291159",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7291159/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Bekker VI & Svechnikova NV (1981, Probl Endokrinol (Mosk) 27(5):42-5) measured peripheral plasma aldosterone by RIA across age and sex, finding 20.7% higher aldosterone in adult women than men and an increase in early menopause attributed by authors to a hyperestrogenic phase and estrogen-stimulated aldosterone synthesis; aldosterone fell and sex differences disappeared after age 80.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 7291159",
+          "result_count": 1,
+          "summary": "Retrieved complete English PubMed abstract for Bekker & Svechnikova (1981)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0557",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports higher aldosterone in women and early menopause attributed to estrogen-stimulated aldosterone synthesis, but does not measure blood osmolarity, PMS edema, or dietary salt effects—and aldosterone promotes renal sodium retention rather than Peat's claimed estrogen-induced sodium loss."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3410",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Unspecified inline attribution to Hans Selye's adrenalectomized-animal progesterone sodium-retention study, corresponding historically to Selye H & Dosne C (1941, Am J Physiol 132(2):522-528, 'The Action of Desoxycorticosterone Acetate and Progesterone on the Blood and Tissue Chlorides of Normal and Adrenalectomized Animals'). Pre-MEDLINE article with no retrievable PubMed/OpenAlex abstract or open full text.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Selye[Author] AND Dosne[Author] AND progesterone",
+          "result_count": 0,
+          "summary": "Pre-MEDLINE paper not indexed in PubMed."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Selye\" \"Dosne\" 1941 \"The action of desoxycorticosterone acetate and progesterone\" \"American Journal of Physiology\"",
+          "result_count": 1,
+          "summary": "Verified 1941 Am J Physiol citation metadata; full text behind paywall."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0557",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Bare inline attribution to Selye's 1941 pre-MEDLINE study lacking retrievable abstract or open full text."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3411",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Unspecified inline attribution to Tom Brewer (preeclampsia salt prevention/cure). Same indexed Brewer TH corpus as SRC-0826/SRC-3009/SRC-3010 (PMIDs 835651, 4427321, 5903656, 14015361), metadata-only in PubMed without abstracts or open full text.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Brewer TH[Author] AND (toxemia OR preeclampsia OR pregnancy OR nutrition)",
+          "result_count": 5,
+          "summary": "Indexed 5 Brewer TH articles (1962-1977), all lacking PubMed abstracts."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0557",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Unspecified bare attribution to Tom Brewer; indexed Brewer articles lack abstracts or open full text (and did not study premenstrual edema)."
+        }
+      ]
+    }
+  ]
+}

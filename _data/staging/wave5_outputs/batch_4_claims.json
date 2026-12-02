@@ -1,0 +1,1845 @@
+{
+  "verdicts": [
+    {
+      "claim_id": "CLM-1036",
+      "proposed_mechanism": "Rather than stemming from inherited abnormal proteins (which account for only ~2% of diseases), major chronic disorders emerge rapidly in response to environmental and dietary shifts such as adopting a European-style diet.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "The claim accurately captures three major epidemiological realities while substantially overstating its anti-genetic and curability conclusions. First, classic single-gene Mendelian disorders account for only a small share of major chronic disease burden, and rapid dietary/environmental transitions strongly drive cardiometabolic disease—exemplified by Yemenite Jewish immigrants to Israel rapidly developing diabetes and ischemic heart disease after adopting a Westernized diet ([Cohen et al., 1961, Lancet](https://pubmed.ncbi.nlm.nih.gov/13880218/); [Cohen, 1963, Am Heart J](https://pubmed.ncbi.nlm.nih.gov/14022002/)) and by the landmark Diabetes Prevention Program randomized controlled trial (n=3,234), where lifestyle intervention cut type 2 diabetes incidence by 58% vs 31% for metformin ([Knowler et al., 2002, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/11832527/)). Similarly, large Nordic twin cohorts confirm that nongenetic/environmental factors account for the majority of sporadic cancer variance (~67% overall; [Lichtenstein et al., 2000, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/10891514/); [Mucci et al., 2016, JAMA](https://pubmed.ncbi.nlm.nih.gov/26746459/)). However, dismissing genetic causation of major chronic and congenital diseases as 'arbitrary and crazy' is refuted by massive twin meta-analyses and clinical genomics: across 17,804 human traits and 14.5 million twin pairs, mean heritability is 49% ([Polderman et al., 2015, Nat Genet](https://pubmed.ncbi.nlm.nih.gov/25985137/)); Swedish Twin Registry analyses (11,884 pairs) place Alzheimer's disease heritability at 58–79% ([Gatz et al., 2006, Arch Gen Psychiatry](https://pubmed.ncbi.nlm.nih.gov/16461860/)); overall cancer heritability is 33%, reaching 57% for prostate cancer, 58% for melanoma, and 31% for breast cancer ([Mucci et al., 2016, JAMA](https://pubmed.ncbi.nlm.nih.gov/26746459/)); and structural/chromosomal/monogenic variants underlie a large share of congenital malformations such as 22q11.2 deletion syndrome (~1 in 1,000 fetuses; [McDonald-McGinn et al., 2015, Nat Rev Dis Primers](https://pubmed.ncbi.nlm.nih.gov/27189754/)) and congenital kidney/urinary tract anomalies ([Kolvenbach et al., 2023, Nat Rev Nephrol](https://pubmed.ncbi.nlm.nih.gov/37524861/)). Finally, while lifestyle/nutritional interventions prevent many cardiometabolic cases, established Alzheimer's disease, advanced malignancies, and structural genetic congenital disorders are not broadly 'correctable' by diet or environment alone.",
+      "mechanism_rationale": "Peat's mechanism is partially right in recognizing that abrupt environmental and dietary transitions (e.g., adopting an energy-dense Western diet) rapidly precipitate chronic metabolic disease within a single generation without changes in population allele frequencies ([Cohen et al., 1961, Lancet](https://pubmed.ncbi.nlm.nih.gov/13880218/); [Knowler et al., 2002, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/11832527/)). However, contrasting a '~2% inherited abnormal protein' (monogenic Mendelian) bucket against purely environmental causation erases the primary genetic mechanism governing common complex disorders: polygenic liability (hundreds to thousands of regulatory and coding variants) interacting with environmental exposures ([Polderman et al., 2015, Nat Genet](https://pubmed.ncbi.nlm.nih.gov/25985137/); [Mucci et al., 2016, JAMA](https://pubmed.ncbi.nlm.nih.gov/26746459/); [Gatz et al., 2006, Arch Gen Psychiatry](https://pubmed.ncbi.nlm.nih.gov/16461860/)).",
+      "field_first_primary_year": 1961,
+      "field_consensus_year": 2000,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "The Yemenite migrant diabetes diet transition was published in 1961 ([Cohen et al., 1961, Lancet](https://pubmed.ncbi.nlm.nih.gov/13880218/)), dominant environmental variance in sporadic cancer was quantified in Nordic twins in 2000 ([Lichtenstein et al., 2000, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/10891514/)), and lifestyle prevention of type 2 diabetes was proven by RCT in 2002 ([Knowler et al., 2002, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/11832527/))—all well before Peat's earliest verified Wayback date (2009-11-16; date range 1997–2009). Meanwhile, his sweeping dismissal of polygenic heritability was already contradicted by quantitative genetics (e.g., [Gatz et al., 2006, Arch Gen Psychiatry](https://pubmed.ncbi.nlm.nih.gov/16461860/)) and later 50-year twin syntheses ([Polderman et al., 2015, Nat Genet](https://pubmed.ncbi.nlm.nih.gov/25985137/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Cohen et al., 1961, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/13880218/",
+          "doi": "10.1016/s0140-6736(61)91215-6",
+          "pmid": "13880218",
+          "pub_year": 1961,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Classic epidemiological study documenting rapid increases in diabetes and ischemic heart disease in Yemenite Jewish immigrants after dietary transition in Israel.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Cohen, 1963, Am Heart J",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14022002/",
+          "doi": "10.1016/0002-8703(63)90001-2",
+          "pmid": "14022002",
+          "pub_year": 1963,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Follow-up analysis linking dietary carbohydrate/fat shifts to atherosclerosis and diabetes emergence in Yemenite immigrants.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Knowler et al., 2002, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11832527/",
+          "doi": "10.1056/NEJMoa012512",
+          "pmid": "11832527",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Diabetes Prevention Program RCT (n=3,234) demonstrating intensive lifestyle modification reduced type 2 diabetes incidence by 58% vs placebo.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lichtenstein et al., 2000, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10891514/",
+          "doi": "10.1056/NEJM200007133430201",
+          "pmid": "10891514",
+          "pub_year": 2000,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Twin study of 44,788 Nordic pairs showing environmental factors predominate in sporadic cancer overall while inherited heritability reaches 42% (prostate), 35% (colorectal), and 27% (breast).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Mucci et al., 2016, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26746459/",
+          "doi": "10.1001/jama.2015.17703",
+          "pmid": "26746459",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Prospective Nordic Twin Study of Cancer (n=203,691) establishing 33% overall cancer heritability and high heritability for melanoma (58%), prostate (57%), ovary (39%), kidney (38%), and breast (31%).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Polderman et al., 2015, Nat Genet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25985137/",
+          "doi": "10.1038/ng.3285",
+          "pmid": "25985137",
+          "pub_year": 2015,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_mechanism",
+          "notes": "50-year meta-analysis of 2,748 twin studies (17,804 traits, 14.5M pairs) finding 49% average heritability across human traits/diseases, refuting purely environmental causation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gatz et al., 2006, Arch Gen Psychiatry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16461860/",
+          "doi": "10.1001/archpsyc.63.2.168",
+          "pmid": "16461860",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Swedish Twin Registry study (11,884 pairs) establishing 58–79% heritability for Alzheimer's disease alongside nongenetic modifiers.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "McDonald-McGinn et al., 2015, Nat Rev Dis Primers",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27189754/",
+          "doi": "10.1038/nrdp.2015.71",
+          "pmid": "27189754",
+          "pub_year": 2015,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Primer detailing 22q11.2 chromosomal microdeletion (~1 in 1,000 fetuses) as a major genetic cause of congenital heart, immune, and endocrine defects.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kolvenbach et al., 2023, Nat Rev Nephrol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37524861/",
+          "doi": "10.1038/s41581-023-00742-9",
+          "pmid": "37524861",
+          "pub_year": 2023,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Reviews substantial monogenic and copy-number genetic etiology of congenital anomalies of the kidney and urinary tract (CAKUT).",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Polderman[Author] AND \"Meta-analysis of the heritability of human traits\"",
+          "result_count": 5,
+          "summary": "Retrieved Polderman et al. (2015, Nat Genet, PMID 25985137) 50-year twin heritability meta-analysis (49% mean heritability)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Lichtenstein[Author] AND 2000[PDAT] AND cancer AND twins) OR (Mucci[Author] AND 2016[PDAT] AND \"Familial Risk and Heritability of Cancer\")",
+          "result_count": 5,
+          "summary": "Retrieved Lichtenstein et al. (2000, NEJM, PMID 10891514) and Mucci et al. (2016, JAMA, PMID 26746459) Nordic twin cancer heritability studies."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Cohen AM[Author] AND Yemenite AND diabetes) OR (\"Diabetes Prevention Program\" AND 2002[PDAT] AND \"Reduction in the incidence of type 2 diabetes\")",
+          "result_count": 5,
+          "summary": "Retrieved Cohen et al. (1961, Lancet, PMID 13880218), Cohen (1963, PMID 14022002), and Knowler et al. (2002, NEJM, PMID 11832527)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Gatz M[Author] AND 2006[PDAT] AND \"Alzheimer\" AND twins",
+          "result_count": 5,
+          "summary": "Retrieved Gatz et al. (2006, Arch Gen Psychiatry, PMID 16461860) showing 58–79% Alzheimer's heritability."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-1066",
+      "proposed_mechanism": null,
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "The central biological link—that chronic inflammation and cancer are deeply intertwined and involve systemic host-tumor pathology—is firmly confirmed by modern oncology, whereas Peat's claims that they are 'aspects of a single process' and that mainstream medical texts treated inflammation as purely localized antimicrobial defense are overstated strawmen. Landmark synthesis papers established that tumor stroma resembles 'wounds that do not heal' ([Dvorak, 1986, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/3537791/)), that chronic inflammatory microenvironments actively foster neoplastic proliferation, survival, angiogenesis, and immune escape ([Balkwill & Mantovani, 2001, Lancet](https://pubmed.ncbi.nlm.nih.gov/11229684/); [Coussens & Werb, 2002, Nature](https://pubmed.ncbi.nlm.nih.gov/12490959/); [Mantovani et al., 2008, Nature](https://pubmed.ncbi.nlm.nih.gov/18650914/)), and codified tumor-promoting inflammation as an enabling characteristic of cancer ([Hanahan & Weinberg, 2011, Cell](https://pubmed.ncbi.nlm.nih.gov/21376230/)). Likewise, sterile (non-microbial) inflammation triggered by endogenous damage-associated molecular patterns (DAMPs) is a foundational concept of innate immunology ([Chen & Nuñez, 2010, Nat Rev Immunol](https://pubmed.ncbi.nlm.nih.gov/21088683/)), and tumors are recognized to instigate systemic endocrine, myeloid, and inflammatory alterations affecting distant organs and metastasis ([McAllister & Weinberg, 2014, Nat Cell Biol](https://pubmed.ncbi.nlm.nih.gov/25082194/)). However, cancer and inflammation are distinct rather than 'a single process': malignant transformation requires clonal somatic genetic/epigenetic driver alterations conferring autonomous growth and invasion ([Hanahan & Weinberg, 2011, Cell](https://pubmed.ncbi.nlm.nih.gov/21376230/)), and acute inflammation genuinely serves an indispensable protective antimicrobial and tissue-repair function. Moreover, mainstream pathology and oncology had already abandoned any purely microbial/localized view of inflammation and tumors well before Peat's 2006–2010 essays.",
+      "mechanism_rationale": "No canonical mechanism was proposed on CLM-1066 (mechanism_status='none_proposed'). In modern cancer immunology, cancer-related inflammation operates via two converging pathways—an extrinsic pathway (chronic infectious or sterile DAMP-driven inflammation activating NF-κB, STAT3, ROS/RNS mutagenesis, and myeloid recruitment) and an intrinsic pathway (oncogenes such as RAS/MYC/RET inducing inflammatory cytokines, chemokines, and COX-2/prostaglandins)—which together remodel both the local tumor microenvironment and systemic bone-marrow/metabolic physiology ([Mantovani et al., 2008, Nature](https://pubmed.ncbi.nlm.nih.gov/18650914/); [Chen & Nuñez, 2010, Nat Rev Immunol](https://pubmed.ncbi.nlm.nih.gov/21088683/); [McAllister & Weinberg, 2014, Nat Cell Biol](https://pubmed.ncbi.nlm.nih.gov/25082194/)).",
+      "field_first_primary_year": 1986,
+      "field_consensus_year": 2002,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "The parallel between tumor stroma and chronic non-healing inflammation was articulated by Virchow (1863) and modernized in 1986 ([Dvorak, 1986, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/3537791/)), while mainstream oncology consensus recognizing chronic inflammation as a major driver of tumorigenesis consolidated in 2001–2002 ([Balkwill & Mantovani, 2001, Lancet](https://pubmed.ncbi.nlm.nih.gov/11229684/); [Coussens & Werb, 2002, Nature](https://pubmed.ncbi.nlm.nih.gov/12490959/)) and 2008 ([Mantovani et al., 2008, Nature](https://pubmed.ncbi.nlm.nih.gov/18650914/))—well before Peat's earliest verified Wayback date (2010-01-12; date range 2006–2010), before later codification in [Hanahan & Weinberg, 2011, Cell](https://pubmed.ncbi.nlm.nih.gov/21376230/) and [McAllister & Weinberg, 2014, Nat Cell Biol](https://pubmed.ncbi.nlm.nih.gov/25082194/).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Dvorak, 1986, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3537791/",
+          "doi": "10.1056/NEJM198612253152606",
+          "pmid": "3537791",
+          "pub_year": 1986,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "establishes_timeline",
+          "notes": "Seminal NEJM review characterizing tumors as 'wounds that do not heal' sharing fibrin/angiogenic/inflammatory mechanisms.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Balkwill & Mantovani, 2001, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11229684/",
+          "doi": "10.1016/S0140-6736(00)04046-0",
+          "pmid": "11229684",
+          "pub_year": 2001,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Landmark Lancet review re-establishing the Virchow link showing tumor-associated inflammatory cells/cytokines promote progression and immunosuppression.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Coussens & Werb, 2002, Nature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12490959/",
+          "doi": "10.1038/nature01322",
+          "pmid": "12490959",
+          "pub_year": 2002,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Major Nature review establishing chronic inflammation and innate immune signaling as indispensable drivers of neoplastic progression.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Mantovani et al., 2008, Nature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18650914/",
+          "doi": "10.1038/nature07205",
+          "pmid": "18650914",
+          "pub_year": 2008,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Details extrinsic and intrinsic pathways of cancer-related 'smouldering' inflammation driving proliferation, angiogenesis, and metastasis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Chen & Nuñez, 2010, Nat Rev Immunol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21088683/",
+          "doi": "10.1038/nri2873",
+          "pmid": "21088683",
+          "pub_year": 2010,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Reviews sterile (non-microbial DAMP-driven) inflammation via PRRs, confirming sterile pathology is mainstream immunology rather than excluded by 'textbook dogma.'",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hanahan & Weinberg, 2011, Cell",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21376230/",
+          "doi": "10.1016/j.cell.2011.02.013",
+          "pmid": "21376230",
+          "pub_year": 2011,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Codifies tumor-promoting inflammation as an enabling characteristic alongside genome instability and six acquired neoplastic hallmarks, distinguishing cancer from inflammation alone.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "McAllister & Weinberg, 2014, Nat Cell Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25082194/",
+          "doi": "10.1038/ncb3015",
+          "pmid": "25082194",
+          "pub_year": 2014,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Reviews how primary tumors remodel the systemic host macroenvironment (bone marrow, cytokines, distant stroma) to regulate cancer progression and metastasis.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 21376230,12490959,18650914,11229684,3537791",
+          "result_count": 5,
+          "summary": "Retrieved landmark oncology-inflammation syntheses (Dvorak 1986, Balkwill & Mantovani 2001, Coussens & Werb 2002, Mantovani 2008, Hanahan & Weinberg 2011)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Chen GY[Author] AND Nunez[Author] AND 2010[PDAT] AND \"Sterile inflammation\") OR (McAllister SS[Author] AND Weinberg RA[Author] AND 2014[PDAT] AND systemic)",
+          "result_count": 2,
+          "summary": "Retrieved Chen & Nuñez (2010, Nat Rev Immunol, PMID 21088683) and McAllister & Weinberg (2014, Nat Cell Biol, PMID 25082194)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0441",
+      "proposed_mechanism": "Carbon dioxide channels ammonia into urea synthesis instead of polyamine synthesis and spontaneously forms carbamino/chemical adducts with amino groups to neutralize exogenous polyamines.",
+      "phenomenon_status": "mixed_or_contested",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "The composite claim bundles two genuinely corroborated phenomena with multiple claims directly refuted by respiratory and clinical physiology. On the supported side: (1) preventing respiratory alkalosis or inhaling 5% CO2 is a potent, fast-acting anticonvulsant that suppresses hyperthermia-induced febrile seizures, post-asphyxia seizures, and cortical epileptiform discharges in rodents, nonhuman primates, and preliminary human tests ([Schuchmann et al., 2006, Nat Med](https://pubmed.ncbi.nlm.nih.gov/16819552/); [Tolner et al., 2011, Epilepsia](https://pubmed.ncbi.nlm.nih.gov/20887367/); [Helmy et al., 2011, Ann Neurol](https://pubmed.ncbi.nlm.nih.gov/21337602/)); and (2) epidemiological reviews report lower mortality from cardiovascular disease, stroke, and certain cancers among moderate-to-high-altitude residents—though mortality from COPD and lower respiratory infections is elevated and confounding by ethnicity/lifestyle remains substantial ([Burtscher, 2014, Aging Dis](https://pubmed.ncbi.nlm.nih.gov/25110611/); [Thiersch & Swenson, 2018, High Alt Med Biol](https://pubmed.ncbi.nlm.nih.gov/29389240/)). Directly refuting Peat's core premises, however: (1) high altitude causes **chronic hyperventilation and HYPOCAPNIA (lower, not higher, CO2)**—with alveolar PCO2 falling drastically with elevation (down to 7.5 mmHg and arterial pH >7.7 on Mt. Everest; [West, 1984, Aviat Space Environ Med](https://pubmed.ncbi.nlm.nih.gov/6439182/); [West, 2006, Integr Comp Biol](https://pubmed.ncbi.nlm.nih.gov/21672720/)); (2) hypercapnia (high CO2) actually **impairs alveolar epithelial fluid clearance and worsens lung edema resolution** via AMPK-driven Na+,K+-ATPase endocytosis independently of pH ([Briva et al., 2007, PLoS One](https://pubmed.ncbi.nlm.nih.gov/18043745/); [Vadász et al., 2008, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/18188452/)); and (3) Peat's own cited sources undercut his cataract and antifibrotic generalizations: [Brilliant et al., 1983, Am J Epidemiol](https://pubmed.ncbi.nlm.nih.gov/6603790/) showed Himalayan cataract reduction at high-altitude valleys was driven by mountain-blocked sunlight rather than CO2, and [Ryu et al., 2010, J Appl Physiol](https://pubmed.ncbi.nlm.nih.gov/20360436/) showed 8% CO2 did not reduce lung collagen in adult mice.",
+      "mechanism_rationale": "Peat's proposed mechanism is biochemically and physiologically wrong across three distinct axes. First, although hepatic mitochondrial carbamoyl phosphate synthetase I condenses bicarbonate (HCO3-) and ammonium to initiate the urea cycle ([Adeva et al., 2012, Metabolism](https://pubmed.ncbi.nlm.nih.gov/22921946/)), the **brain lacks an effective urea cycle** and detoxifies ammonia primarily via astrocytic glutamine synthetase rather than CO2-driven neuronal urea synthesis ([Felipo & Butterworth, 2002, Prog Neurobiol](https://pubmed.ncbi.nlm.nih.gov/12207972/)). Second, inhaled CO2 suppresses seizures by rapidly reversing cerebral alkalosis (brain acidification inhibiting excitatory ion channels/NMDA activity; [Schuchmann et al., 2006, Nat Med](https://pubmed.ncbi.nlm.nih.gov/16819552/); [Tolner et al., 2011, Epilepsia](https://pubmed.ncbi.nlm.nih.gov/20887367/)), not by channeling ammonia away from polyamines or spontaneously neutralizing exogenous polyamines via carbamino adducts—a mechanism lacking physiological in-vivo demonstration against cancer, edema, or fatigue. Third, attributing high-altitude cancer-mortality reductions to 'increased CO2 retention' is inverted by basic high-altitude physiology, since altitude adaptation occurs under chronic **hypocapnic hypoxia** involving HIF, redox, and metabolic adaptations ([West, 1984, Aviat Space Environ Med](https://pubmed.ncbi.nlm.nih.gov/6439182/); [Thiersch & Swenson, 2018, High Alt Med Biol](https://pubmed.ncbi.nlm.nih.gov/29389240/)).",
+      "field_first_primary_year": 1984,
+      "field_consensus_year": 2006,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "High-altitude hypocapnia ([West, 1984, Aviat Space Environ Med](https://pubmed.ncbi.nlm.nih.gov/6439182/)), absence of a cerebral urea cycle ([Felipo & Butterworth, 2002, Prog Neurobiol](https://pubmed.ncbi.nlm.nih.gov/12207972/)), and acid-base CO2 suppression of respiratory-alkalosis seizures ([Schuchmann et al., 2006, Nat Med](https://pubmed.ncbi.nlm.nih.gov/16819552/)) were already established before Peat's 2007 Wayback date (date range 1996–2007), while hypercapnia's impairment of alveolar edema clearance was demonstrated in 2007–2008 ([Briva et al., 2007, PLoS One](https://pubmed.ncbi.nlm.nih.gov/18043745/); [Vadász et al., 2008, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/18188452/)). Mainstream physiology and oncology never adopted Peat's idiosyncratic unifying thesis that abundant CO2/high-altitude CO2 retention prevents cancer, edema, and stress via urea/polyamine carbamylation.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Schuchmann et al., 2006, Nat Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16819552/",
+          "doi": "10.1038/nm1422",
+          "pmid": "16819552",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Demonstrated hyperthermia-induced respiratory alkalosis triggers experimental febrile seizures, rapidly prevented by 5% CO2 reversing brain alkalosis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Tolner et al., 2011, Epilepsia",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20887367/",
+          "doi": "10.1111/j.1528-1167.2010.02731.x",
+          "pmid": "20887367",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Showed 5% inhaled CO2 is a potent, fast-acting anticonvulsant across rats, macaques, and preliminary human epilepsy tests via brain acidification.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Helmy et al., 2011, Ann Neurol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21337602/",
+          "doi": "10.1002/ana.22223",
+          "pmid": "21337602",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Showed post-asphyxia brain alkalosis precipitates neonatal seizures that are suppressed by graded CO2 restoration.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "West, 1984, Aviat Space Environ Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6439182/",
+          "doi": null,
+          "pmid": "6439182",
+          "pub_year": 1984,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "AMREE Everest physiological measurements proving high-altitude hypoxia triggers profound hyperventilation and severe hypocapnia (alveolar PCO2 7.5 mmHg on summit), refuting high-altitude CO2 retention.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "West, 2006, Integr Comp Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21672720/",
+          "doi": "10.1093/icb/icj005",
+          "pmid": "21672720",
+          "pub_year": 2006,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_mechanism",
+          "notes": "Reviews human high-altitude acclimatization and adaptation driven by hypobaric hypoxia and hyperventilatory hypocapnia.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Briva et al., 2007, PLoS One",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18043745/",
+          "doi": "10.1371/journal.pone.0001238",
+          "pmid": "18043745",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Demonstrated high CO2 impairs alveolar epithelial fluid reabsorption independently of pH, worsening pulmonary edema clearance.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Vadász et al., 2008, J Clin Invest",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18188452/",
+          "doi": "10.1172/JCI29723",
+          "pmid": "18188452",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Identified AMPK-mediated Na,K-ATPase endocytosis as the mechanism whereby elevated CO2 causes alveolar epithelial dysfunction and impairs edema clearance.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Burtscher, 2014, Aging Dis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25110611/",
+          "doi": "10.14336/AD.2014.0500274",
+          "pmid": "25110611",
+          "pub_year": 2014,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Reviews mixed altitude epidemiology: lower CVD, stroke, and certain cancer mortality at moderate-high altitude, but elevated COPD/respiratory mortality and confounding.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Thiersch & Swenson, 2018, High Alt Med Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29389240/",
+          "doi": "10.1089/ham.2017.0061",
+          "pmid": "29389240",
+          "pub_year": 2018,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Reviews reduced cancer mortality at high altitude and attributes candidate mechanisms to chronic hypoxic/HIF/ROS/immune adaptations rather than CO2 retention.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Felipo & Butterworth, 2002, Prog Neurobiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12207972/",
+          "doi": "10.1016/s0301-0082(02)00019-9",
+          "pmid": "12207972",
+          "pub_year": 2002,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_mechanism",
+          "notes": "Establishes that the brain lacks a complete urea cycle and relies on astrocytic glutamine synthetase for ammonia detoxification.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Adeva et al., 2012, Metabolism",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22921946/",
+          "doi": "10.1016/j.metabol.2012.07.007",
+          "pmid": "22921946",
+          "pub_year": 2012,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "context",
+          "notes": "Reviews human ammonium metabolism, noting hepatic mitochondrial bicarbonate + ammonia condensation in the urea cycle vs extrahepatic glutamine synthesis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Brilliant et al., 1983, Am J Epidemiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6603790/",
+          "doi": "10.1093/oxfordjournals.aje.a113632",
+          "pmid": "6603790",
+          "pub_year": 1983,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's own cited Nepal survey showed sunlight duration correlated strongly positively with cataract (r=+0.563) and explained lower cataract at shaded high-altitude sites.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ryu et al., 2010, J Appl Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20360436/",
+          "doi": "10.1152/japplphysiol.00610.2009",
+          "pmid": "20360436",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's own cited study found 8% CO2 thinned neonatal pup lung walls via MMP-8 collagenase but produced NO collagen reduction or molecular change in adult mice.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Schuchmann[Author] AND 2006[PDAT] AND \"respiratory alkalosis\" AND seizures) OR (Tolner[Author] AND 2011[PDAT] AND \"Carbon dioxide\" AND seizures)",
+          "result_count": 3,
+          "summary": "Retrieved Schuchmann et al. (2006, Nat Med), Tolner et al. (2011, Epilepsia), and Helmy et al. (2011, Ann Neurol)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Burtscher[Author] AND 2014[PDAT] AND altitude AND mortality) OR (Thiersch[Author] AND Swenson[Author] AND 2018[PDAT] AND altitude AND cancer)",
+          "result_count": 2,
+          "summary": "Retrieved Burtscher (2014, Aging Dis) and Thiersch & Swenson (2018, High Alt Med Biol)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Briva A[Author] AND 2007[PDAT] AND hypercapnia AND alveolar) OR (Vadasz I[Author] AND 2008[PDAT] AND hypercapnia AND alveolar) OR (West JB[Author] AND \"Everest\" AND \"PCO2\" AND alveolar)",
+          "result_count": 8,
+          "summary": "Retrieved Briva et al. (2007), Vadász et al. (2008), and West (1984, 2006) establishing hypercapnic edema impairment and high-altitude hypocapnia."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"urea cycle\" AND brain AND \"glutamine synthetase\" AND ammonia AND Review[PT])",
+          "result_count": 5,
+          "summary": "Retrieved Felipo & Butterworth (2002, Prog Neurobiol) and Adeva et al. (2012, Metabolism) on absent cerebral urea cycle."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0470",
+      "proposed_mechanism": "Electrical activation shifts cytoplasmic protein gels toward internal alkalinity (reinforced by pyruvate-to-lactate conversion consuming protons intracellularly), causing non-osmotic gel swelling that narrows capillaries and deepens hypoxia; hyperosmotic fluids withdraw water directly from swollen cells.",
+      "phenomenon_status": "refuted",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Every core causal and clinical pillar of this unified thesis is refuted by primary neurophysiology, exercise/cancer biochemistry, and multicenter human clinical trials—even though two isolated background facts are real (inflammation increases tissue water/edema, hyperosmolar solutions osmotically shrink swollen cells, and cancer cells maintain an elevated intracellular pH relative to extracellular pH). First, neuronal electrical excitation and excitatory amino acids cause **intracellular ACIDIFICATION**—not internal alkalinization—as documented across brain physiology ([Chesler, 2003, Physiol Rev](https://pubmed.ncbi.nlm.nih.gov/14506304/)) and directly in Peat's own cited authors' 1986 studies, where electrical stimulation caused a small initial *extracellular* alkaline shift followed by acidification ([Endres et al., 1986, Neurosci Lett](https://pubmed.ncbi.nlm.nih.gov/2421206/)) and excitatory amino acids produced concentration-dependent *intracellular acidification* ([Endres et al., 1986, Neurosci Lett (motoneurons)](https://pubmed.ncbi.nlm.nih.gov/2880318/)). Second, hypoxic/exercising muscle and ischemic tissues experience **net intracellular acidosis**—not alkalinization—because proton generation from coupled non-mitochondrial ATP hydrolysis exceeds proton consumption by lactate dehydrogenase ([Robergs et al., 2004, Am J Physiol Regul Integr Comp Physiol](https://pubmed.ncbi.nlm.nih.gov/15308499/)). Third, Peat's clinical shock claim—that isotonic fluids worsen shock edema whereas hyperosmotic resuscitation is superior—was directly refuted by the North American Resuscitation Outcomes Consortium multicenter, randomized, blinded trial in 853 traumatic hypovolemic shock patients ([Bulger et al., 2011, Ann Surg](https://pubmed.ncbi.nlm.nih.gov/21178763/)): stopped early for futility and safety concerns, neither 7.5% hypertonic saline (73.0%) nor 7.5% hypertonic saline/6% dextran 70 (74.5%) improved 28-day survival over isotonic 0.9% saline (74.4%, P=0.91), and hypertonic fluids were associated with significantly higher mortality in non-transfused patients (12.2% and 10.0% vs 4.8%, P<0.01). Fourth, hyperosmotic fluid administration has no established clinical efficacy to restrain human tumor growth.",
+      "mechanism_rationale": "Peat's biophysical mechanism is fundamentally incorrect. Vertebrate cell volume is governed by classical transmembrane osmotic equilibria and active/passive ion and organic-osmolyte transport (Na+,K+-ATPase, NKCC1, KCl cotransporters, volume-regulated anion channels, and aquaporins—regulatory volume decrease/increase), NOT non-osmotic cytoplasmic protein-gel alkaline swelling ([Hoffmann et al., 2009, Physiol Rev](https://pubmed.ncbi.nlm.nih.gov/19126758/)). Likewise, while cancer cells do maintain a constitutively elevated intracellular pH (pHi > pHe, 'reversed pH gradient') that promotes proliferation and invasion, this is NOT caused by pyruvate-to-lactate proton consumption or alkaline electrical fields—fermentative glycolysis generates excessive acid loads that cancer cells actively extrude via upregulated membrane proton transporters and carbonic anhydrases (NHE1, MCT1/4, V-ATPase, CAIX; [Webb et al., 2011, Nat Rev Cancer](https://pubmed.ncbi.nlm.nih.gov/21833026/); [Parks et al., 2013, Nat Rev Cancer](https://pubmed.ncbi.nlm.nih.gov/23969692/)). Finally, nanometer-scale axonal mechanical transients during action potentials reflect rapid membrane Ca2+/Na+ exchange or electrostriction ([Tasaki, 1999, Jpn J Physiol](https://pubmed.ncbi.nlm.nih.gov/10393347/)), not sustained alkaline gel swelling.",
+      "field_first_primary_year": 1986,
+      "field_consensus_year": 2003,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Excitation-induced intracellular acidification was directly documented by Peat's own cited group in 1986 ([Endres et al., 1986, Neurosci Lett (motoneurons)](https://pubmed.ncbi.nlm.nih.gov/2880318/)) and synthesized as mainstream consensus in 2003 ([Chesler, 2003, Physiol Rev](https://pubmed.ncbi.nlm.nih.gov/14506304/)), while glycolytic/ATP-hydrolysis intracellular acidosis was clarified in 2004 ([Robergs et al., 2004, Am J Physiol Regul Integr Comp Physiol](https://pubmed.ncbi.nlm.nih.gov/15308499/))—all predating Peat's earliest verified Wayback date (2007-10-18; date range 1997–2007). Subsequent cell-volume reviews ([Hoffmann et al., 2009, Physiol Rev](https://pubmed.ncbi.nlm.nih.gov/19126758/)), cancer proton-transporter syntheses ([Webb et al., 2011, Nat Rev Cancer](https://pubmed.ncbi.nlm.nih.gov/21833026/)), and the ROC shock RCT ([Bulger et al., 2011, Ann Surg](https://pubmed.ncbi.nlm.nih.gov/21178763/)) further confirmed the thesis was superseded and refuted.",
+      "own_source_contradiction_note": "[SRC-0545] Endres et al. (1986, PMID 2421206) measured a small initial EXTRACELLULAR (not internal) alkaline shift during vagal nerve stimulation followed by metabolic acidification, and the same group's companion 1986 study (PMID 2880318) documented concentration-dependent INTRACELLULAR ACIDIFICATION during neuronal excitation—directly inverting both the phenomenon and mechanism of CLM-0470.",
+      "evidence": [
+        {
+          "citation_label": "Endres et al., 1986, Neurosci Lett",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2421206/",
+          "doi": "10.1016/0304-3940(86)90100-x",
+          "pmid": "2421206",
+          "pub_year": 1986,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Peat's own cited source: measured EXTRACELLULAR (not internal) pH during rat vagus nerve stimulation, finding a small transient extracellular alkaline shift followed by prolonged acidification.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Endres et al., 1986, Neurosci Lett (motoneurons)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2880318/",
+          "doi": "10.1016/0304-3940(86)90617-8",
+          "pmid": "2880318",
+          "pub_year": 1986,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Companion 1986 study by the same authors proving excitatory amino acids cause concentration-dependent INTRACELLULAR ACIDIFICATION in frog spinal motoneurons.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Chesler, 2003, Physiol Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14506304/",
+          "doi": "10.1152/physrev.00010.2003",
+          "pmid": "14506304",
+          "pub_year": 2003,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_mechanism",
+          "notes": "Authoritative Physiological Reviews synthesis establishing that electrical/synaptic activity acidifies neuronal cytoplasm while regulated by Na+/H+ and HCO3- transporters.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Robergs et al., 2004, Am J Physiol Regul Integr Comp Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15308499/",
+          "doi": "10.1152/ajpregu.00114.2004",
+          "pmid": "15308499",
+          "pub_year": 2004,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_mechanism",
+          "notes": "Demonstrates that while LDH consumes a proton per pyruvate reduced to lactate, coupled non-mitochondrial ATP hydrolysis produces net intracellular metabolic acidosis during intense glycolytic work.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hoffmann et al., 2009, Physiol Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19126758/",
+          "doi": "10.1152/physrev.00037.2007",
+          "pmid": "19126758",
+          "pub_year": 2009,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_mechanism",
+          "notes": "Comprehensive Physiological Reviews synthesis establishing transmembrane ion/osmolyte transport (not alkaline gel phase transitions) as the basis of vertebrate cell volume regulation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bulger et al., 2011, Ann Surg",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21178763/",
+          "doi": "10.1097/SLA.0b013e3181fcdb22",
+          "pmid": "21178763",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Multicenter randomized blinded shock trial (n=853) stopped early for futility/safety: hypertonic saline and hypertonic saline-dextran failed to improve 28-day survival over isotonic 0.9% saline (P=0.91).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Webb et al., 2011, Nat Rev Cancer",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21833026/",
+          "doi": "10.1038/nrc3110",
+          "pmid": "21833026",
+          "pub_year": 2011,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Documents the real 'reversed pH gradient' (higher pHi than pHe) in cancer cells, proving it is actively maintained by plasma-membrane ion/proton extruders rather than LDH alkalinization.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Parks et al., 2013, Nat Rev Cancer",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23969692/",
+          "doi": "10.1038/nrc3579",
+          "pmid": "23969692",
+          "pub_year": 2013,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_mechanism",
+          "notes": "Reviews how glycolytic cancer cells must upregulate MCTs, NHE1, V-ATPase, and carbonic anhydrases to expel excess lactic/carbonic acid loads.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Tasaki, 1999, Jpn J Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10393347/",
+          "doi": "10.2170/jjphysiol.49.125",
+          "pmid": "10393347",
+          "pub_year": 1999,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "context",
+          "notes": "Peat's cited nerve-swelling review attributing transient axonal swelling to Ca2+-Na+ exchange in the cortical ectoplasm rather than intracellular alkalinization.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Chesler M[Author] AND 2003[PDAT] AND \"Regulation and modulation of pH in the brain\") OR (Webb BA[Author] AND 2011[PDAT] AND \"Dysregulated pH\")",
+          "result_count": 2,
+          "summary": "Retrieved Chesler (2003, Physiol Rev, PMID 14506304) and Webb et al. (2011, Nat Rev Cancer, PMID 21833026)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Robergs[Author] AND 2004[PDAT] AND \"Biochemistry of exercise-induced metabolic acidosis\") OR (Parks SK[Author] AND 2013[PDAT] AND \"Disrupting proton dynamics\")",
+          "result_count": 2,
+          "summary": "Retrieved Robergs et al. (2004, PMID 15308499) and Parks et al. (2013, Nat Rev Cancer, PMID 23969692)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Hoffmann EK[Author] AND 2009[PDAT] AND \"Physiology of cell volume regulation\") OR (Bulger EM[Author] AND 2011[PDAT] AND \"Out-of-hospital hypertonic resuscitation\")",
+          "result_count": 3,
+          "summary": "Retrieved Hoffmann et al. (2009, Physiol Rev, PMID 19126758) and Bulger et al. (2011, Ann Surg, PMID 21178763)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0471",
+      "proposed_mechanism": "Lactate directly excites nerves and signals immune/stromal/tumor cells to upregulate arachidonate/prostaglandins, TNF, HIF, matrix-degrading enzymes, chemoattractants, and angiogenic factors while suppressing anticancer immunity, reinforced reciprocally by arachidonic acid, TNF-alpha, and IFN-gamma.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "animal_in_vivo",
+      "confidence": "high",
+      "phenomenon_rationale": "Modern cancer immunometabolism strongly confirms the tumor-microenvironment core of Peat's thesis—that lactate acts beyond mere acidity as an angiogenic, pro-migratory, and immunosuppressive oncogenic signal—while directly refuting his sweeping claims that lactate broadly acts as an 'excitatory' nerve/metabolic signal activating free fatty acids, TNF, and interferon. Confirmed oncology biology: glycolytic pyruvate/lactate stabilizes HIF-1alpha under normoxia to induce VEGF and tumor angiogenesis ([Lu et al., 2002, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/11943784/); [McFate et al., 2008, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/18541534/); [Hirschhaeuser et al., 2011, Cancer Res](https://pubmed.ncbi.nlm.nih.gov/22084445/)); tumor-derived lactic acid polarizes macrophages into a pro-tumor M2-like state via HIF-1alpha and epigenetic histone lysine lactylation ([Colegio et al., 2014, Nature](https://pubmed.ncbi.nlm.nih.gov/25043024/); [Zhang et al., 2019, Nature](https://pubmed.ncbi.nlm.nih.gov/31645732/)); and tumor lactic acid potently suppresses human cytotoxic T-cell and NK-cell antitumor immunosurveillance ([Fischer et al., 2007, Blood](https://pubmed.ncbi.nlm.nih.gov/17255361/); [Brand et al., 2016, Cell Metab](https://pubmed.ncbi.nlm.nih.gov/27641098/); [Certo et al., 2021, Nat Rev Immunol](https://pubmed.ncbi.nlm.nih.gov/32839570/)). Refuted sub-claims: (1) rather than activating free fatty acids, lactate activates its physiological Gi-coupled receptor GPR81 (HCAR1) at 1–20 mM to **inhibit adipocyte lipolysis and suppress FFA release** ([Liu et al., 2009, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/19047060/)); (2) rather than universally exciting nerves independently of acidity, lactate via GPR81 **decreases cortical neuronal firing** (IC50 ~4.2 mM; [Bozzo et al., 2013, PLoS One](https://pubmed.ncbi.nlm.nih.gov/23951229/)), while in cardiac ischemia-sensing afferents it potentiates **acid-gated ASIC channels** only in the presence of acidosis ([Immke & McCleskey, 2001, Nat Neurosci](https://pubmed.ncbi.nlm.nih.gov/11528414/)); and (3) rather than broadly activating interferon and TNF, tumor lactic acid **suppresses T- and NK-cell IFN-gamma production** ([Fischer et al., 2007, Blood](https://pubmed.ncbi.nlm.nih.gov/17255361/); [Brand et al., 2016, Cell Metab](https://pubmed.ncbi.nlm.nih.gov/27641098/)) and via GPR81 **suppresses TLR/NLRP3 inflammasome-mediated innate inflammation** in liver and pancreatic injury ([Hoque et al., 2014, Gastroenterology](https://pubmed.ncbi.nlm.nih.gov/24657625/)).",
+      "mechanism_rationale": "Peat's mechanistic synthesis is partially right in identifying lactate as a bona fide signaling molecule that stabilizes HIF-1alpha, drives VEGF/stromal remodeling, and impairs antitumor immunity in the tumor microenvironment ([Lu et al., 2002, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/11943784/); [Colegio et al., 2014, Nature](https://pubmed.ncbi.nlm.nih.gov/25043024/); [Zhang et al., 2019, Nature](https://pubmed.ncbi.nlm.nih.gov/31645732/); [Certo et al., 2021, Nat Rev Immunol](https://pubmed.ncbi.nlm.nih.gov/32839570/)). However, several specific causal arrows in his mechanism are inverted: canonical lactate receptor signaling (GPR81/HCAR1) is Gi-inhibitory—suppressing lipolysis/FFAs ([Liu et al., 2009, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/19047060/)), neuronal spiking ([Bozzo et al., 2013, PLoS One](https://pubmed.ncbi.nlm.nih.gov/23951229/)), and inflammasome-driven acute inflammation ([Hoque et al., 2014, Gastroenterology](https://pubmed.ncbi.nlm.nih.gov/24657625/)); cardiac sensory excitation depends on proton-gated ASICs ([Immke & McCleskey, 2001, Nat Neurosci](https://pubmed.ncbi.nlm.nih.gov/11528414/)) and bicarbonate-sensitive acidosis in Peat's own cited dog study ([Uchida & Murao, 1975, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/1080016/)); and lactic acid suppresses rather than activates lymphocyte IFN-gamma ([Brand et al., 2016, Cell Metab](https://pubmed.ncbi.nlm.nih.gov/27641098/)).",
+      "field_first_primary_year": 2001,
+      "field_consensus_year": 2014,
+      "timing_vs_field": "concurrent",
+      "timing_rationale": "Key primary demonstrations of lactate signaling in cardiac ASIC potentiation ([Immke & McCleskey, 2001, Nat Neurosci](https://pubmed.ncbi.nlm.nih.gov/11528414/)), normoxic HIF-1/VEGF activation ([Lu et al., 2002, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/11943784/)), and human cytotoxic T-cell immunosuppression ([Fischer et al., 2007, Blood](https://pubmed.ncbi.nlm.nih.gov/17255361/)) emerged concurrently with Peat's earliest verified Wayback assertion (2007-12-29; date range 2006–2007), while his fuller signaling synthesis in cancer-disorder-energy drew directly on 2008–2011 oncology reviews ([McFate et al., 2008, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/18541534/); [Hirschhaeuser et al., 2011, Cancer Res](https://pubmed.ncbi.nlm.nih.gov/22084445/)). Broader consensus on tumor-lactate immunometabolism and histone lactylation consolidated in 2014–2021 ([Colegio et al., 2014, Nature](https://pubmed.ncbi.nlm.nih.gov/25043024/); [Zhang et al., 2019, Nature](https://pubmed.ncbi.nlm.nih.gov/31645732/); [Certo et al., 2021, Nat Rev Immunol](https://pubmed.ncbi.nlm.nih.gov/32839570/)), placing Peat squarely concurrent with the emerging field.",
+      "own_source_contradiction_note": "[SRC-0560] Uchida & Murao (1975, PMID 1080016) directly contradict Peat's 'apart from its acidity' nerve-excitation mechanism: they tested unbuffered acid solutions, showed sodium bicarbonate suppressed ischemic excitation of unmyelinated fibers (attributing it to acidosis), and concluded acidosis did NOT mediate ischemia-induced excitation of myelinated fibers.",
+      "evidence": [
+        {
+          "citation_label": "Lu et al., 2002, J Biol Chem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11943784/",
+          "doi": "10.1074/jbc.M202487200",
+          "pmid": "11943784",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Demonstrated aerobic glycolysis products (lactate/pyruvate) stabilize HIF-1alpha and upregulate VEGF independently of hypoxia.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "McFate et al., 2008, J Biol Chem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18541534/",
+          "doi": "10.1074/jbc.M801765200",
+          "pmid": "18541534",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Showed PDK-1-driven Warburg glycolysis stabilizes normoxic HIF-1alpha and promotes invasiveness and tumor growth.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hirschhaeuser et al., 2011, Cancer Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22084445/",
+          "doi": "10.1158/0008-5472.CAN-11-1457",
+          "pmid": "22084445",
+          "pub_year": 2011,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Reviews tumor lactate driving VEGF angiogenesis, migration/hyaluronan, immune escape, and poor clinical prognosis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Fischer et al., 2007, Blood",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17255361/",
+          "doi": "10.1182/blood-2006-07-035972",
+          "pmid": "17255361",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Proved tumor-derived lactic acid suppresses human CTL proliferation, cytokine (IFN-gamma) production up to 95%, and cytotoxicity by 50%.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Colegio et al., 2014, Nature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25043024/",
+          "doi": "10.1038/nature13490",
+          "pmid": "25043024",
+          "pub_year": 2014,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Landmark Nature study proving tumor-derived lactic acid induces VEGF and M2-like macrophage polarization via HIF-1alpha.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Brand et al., 2016, Cell Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27641098/",
+          "doi": "10.1016/j.cmet.2016.08.011",
+          "pmid": "27641098",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Showed LDHA-driven lactic acid blunts T/NK-cell tumor immunosurveillance specifically by SUPPRESSING IFN-gamma (inverting Peat's claim that lactate activates interferon).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Zhang et al., 2019, Nature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31645732/",
+          "doi": "10.1038/s41586-019-1678-1",
+          "pmid": "31645732",
+          "pub_year": 2019,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Discovered lactate-derived histone lysine lactylation directly regulating macrophage gene expression.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Certo et al., 2021, Nat Rev Immunol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32839570/",
+          "doi": "10.1038/s41577-020-0406-2",
+          "pmid": "32839570",
+          "pub_year": 2021,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Contrasts lactate's immunosuppressive pro-tumor actions in cancer vs context-dependent pro-/anti-inflammatory actions in chronic inflammatory diseases.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Liu et al., 2009, J Biol Chem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19047060/",
+          "doi": "10.1074/jbc.M806409200",
+          "pmid": "19047060",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Identified GPR81 as the endogenous lactate receptor mediating INHIBITION of adipocyte lipolysis (suppressing FFA release, opposite to Peat's claim).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bozzo et al., 2013, PLoS One",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23951229/",
+          "doi": "10.1371/journal.pone.0071721",
+          "pmid": "23951229",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Proved lactate via Gi-coupled HCA1/GPR81 REDUCES spontaneous cortical neuronal firing (IC50 ~4.2 mM), refuting universal non-acidic neuronal excitation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hoque et al., 2014, Gastroenterology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24657625/",
+          "doi": "10.1053/j.gastro.2014.03.014",
+          "pmid": "24657625",
+          "pub_year": 2014,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Demonstrated lactate acting via GPR81 SUPPRESSES TLR4/NLRP3 inflammasome activation and macrophage pro-inflammatory injury in liver/pancreas.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Immke & McCleskey, 2001, Nat Neurosci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11528414/",
+          "doi": "10.1038/nn0901-869",
+          "pmid": "11528414",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Showed lactate enhances cardiac ischemia-sensing sensory afferents specifically by chelating divalent cations to potentiate proton-gated ASIC channels under acidosis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Uchida & Murao, 1975, Am J Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1080016/",
+          "doi": "10.1152/ajplegacy.1975.228.1.27",
+          "pmid": "1080016",
+          "pub_year": 1975,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's own cited paper: attributed unmyelinated cardiac sympathetic excitation to bicarbonate-sensitive acidosis and found acidosis did NOT mediate myelinated fiber ischemic excitation.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Colegio OR[Author] AND 2014[PDAT] AND lactate AND macrophages) OR (Zhang D[Author] AND 2019[PDAT] AND \"lactylation\") OR (Certo M[Author] AND 2021[PDAT] AND lactate AND immune)",
+          "result_count": 5,
+          "summary": "Retrieved Colegio et al. (2014, Nature), Zhang et al. (2019, Nature), and Certo et al. (2021, Nat Rev Immunol)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Liu C[Author] AND 2009[PDAT] AND GPR81 AND lactate AND lipolysis) OR (Bozzo L[Author] AND 2013[PDAT] AND lactate AND \"neuronal activity\") OR (Immke DC[Author] AND McCleskey EW[Author] AND 2001[PDAT])",
+          "result_count": 3,
+          "summary": "Retrieved Liu et al. (2009, J Biol Chem), Bozzo et al. (2013, PLoS One), and Immke & McCleskey (2001, Nat Neurosci)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Brand A[Author] AND 2016[PDAT] AND \"LDHA-Associated Lactic Acid\") OR (Hoque R[Author] AND 2014[PDAT] AND lactate AND GPR81) OR (Fischer K[Author] AND 2007[PDAT] AND \"Inhibitory effect of tumor cell-derived lactic acid\")",
+          "result_count": 3,
+          "summary": "Retrieved Brand et al. (2016, Cell Metab), Hoque et al. (2014, Gastroenterology), and Fischer et al. (2007, Blood)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0475",
+      "proposed_mechanism": "Healthy systemic vitality and immune clearance eliminate implanted or emergent tumors via localized resolving inflammation, whereas impaired host vitality allows tumor persistence.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "Modern oncology confirms that host immune surveillance and tumor dormancy play major roles in restraining occult neoplasms and that substantial organ-specific reservoirs of indolent microscopic cancers exist at autopsy—but refutes Peat's assertions that occult cancers are near-universal (100%) after age 50, that clinically established cancers routinely undergo spontaneous regression, and that biopsy-based diagnosis or treatment lacks scientific basis. Confirmed biology: immune surveillance and cancer immunoediting (elimination, equilibrium, escape) actively suppress emergent malignancies ([Schreiber et al., 2011, Science](https://pubmed.ncbi.nlm.nih.gov/21436444/)), disseminated tumor cells can persist in decades-long dormancy ([Aguirre-Ghiso, 2007, Nat Rev Cancer](https://pubmed.ncbi.nlm.nih.gov/17957189/); [Meng et al., 2004, Clin Cancer Res](https://pubmed.ncbi.nlm.nih.gov/15623589/)), and systematic reviews of autopsy studies confirm large silent reservoirs in specific organs—driving clinically important screening overdiagnosis ([Welch & Black, 2010, J Natl Cancer Inst](https://pubmed.ncbi.nlm.nih.gov/20413742/)). However, systematic autopsy meta-analyses refute Peat's unverified 'Harry Rubin 1969 / 100% over age 50' claim: incidental prostate cancer rises from 5% (<30 y) to 59% only by age >79 y across 29 studies ([Bell et al., 2015, Int J Cancer](https://pubmed.ncbi.nlm.nih.gov/25821151/)), pooled incidental differentiated thyroid cancer across 12,834 autopsies is 4.1% (partial) to 11.2% (whole-gland exam; [Furuya-Kanamori et al., 2016, J Clin Oncol](https://pubmed.ncbi.nlm.nih.gov/27601555/)), and pooled incidental invasive breast cancer across 2,363 autopsies is only 0.85% (with 8.9% in situ; [Thomas et al., 2017, BMC Cancer](https://pubmed.ncbi.nlm.nih.gov/29197354/)). Furthermore, spontaneous regression of clinically diagnosed invasive cancer is exceedingly rare—only 741 documented cases across the entire world literature from 1900 to 1987 ([Challis & Stam, 1990, Acta Oncol](https://pubmed.ncbi.nlm.nih.gov/2206563/))—whereas historical untreated invasive breast cancer progressed to severe mortality (median survival ~2.7 years, 5-year survival ~18%; [Bloom et al., 1962, Br Med J](https://pubmed.ncbi.nlm.nih.gov/13870135/)).",
+      "mechanism_rationale": "Peat's mechanism is partially right in recognizing that intact host immune surveillance eliminates nascent tumors and maintains dormant equilibrium ([Schreiber et al., 2011, Science](https://pubmed.ncbi.nlm.nih.gov/21436444/); [Aguirre-Ghiso, 2007, Nat Rev Cancer](https://pubmed.ncbi.nlm.nih.gov/17957189/)). However, framing persistence primarily around generalized 'systemic vitality' and citing Chester Southam's human homotransplantation experiments ([Moore et al., 1957, Science](https://pubmed.ncbi.nlm.nih.gov/13390981/); [Levin et al., 1964, Ann N Y Acad Sci](https://pubmed.ncbi.nlm.nih.gov/14233891/)) is mechanistically flawed: Southam injected **MHC-mismatched foreign allogeneic cell lines** (e.g., HeLa) rejected via classical transplant alloimmunity—not autologous tumor clearance—and modern cancer immunoediting demonstrates that clinical tumor escape depends critically on **tumor-intrinsic genetic evolution, antigen/MHC loss, and active immunosuppressive checkpoints** (e.g., PD-1/PD-L1, CTLA-4, Treg/myeloid suppression) even in otherwise vital hosts ([Schreiber et al., 2011, Science](https://pubmed.ncbi.nlm.nih.gov/21436444/)).",
+      "field_first_primary_year": 1962,
+      "field_consensus_year": 2010,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Autopsy studies documenting substantial silent reservoirs of prostate and thyroid cancer date back to 1948–1997 (meta-analyzed in [Bell et al., 2015, Int J Cancer](https://pubmed.ncbi.nlm.nih.gov/25821151/) and [Furuya-Kanamori et al., 2016, J Clin Oncol](https://pubmed.ncbi.nlm.nih.gov/27601555/)), untreated breast cancer mortality ([Bloom et al., 1962, Br Med J](https://pubmed.ncbi.nlm.nih.gov/13870135/)) and extreme rarity of spontaneous regression ([Challis & Stam, 1990, Acta Oncol](https://pubmed.ncbi.nlm.nih.gov/2206563/)) were long established before Peat's earliest verified Wayback date (2006-06-07; range 1998–2006), and active surveillance/overdiagnosis/immunoediting frameworks matured across the 1990s–2011 ([Welch & Black, 2010, J Natl Cancer Inst](https://pubmed.ncbi.nlm.nih.gov/20413742/); [Schreiber et al., 2011, Science](https://pubmed.ncbi.nlm.nih.gov/21436444/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Schreiber et al., 2011, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21436444/",
+          "doi": "10.1126/science.1203486",
+          "pmid": "21436444",
+          "pub_year": 2011,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_mechanism",
+          "notes": "Authoritative Science review of cancer immunoediting (elimination, equilibrium, escape), confirming host immune control alongside tumor-intrinsic escape mechanisms.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Aguirre-Ghiso, 2007, Nat Rev Cancer",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17957189/",
+          "doi": "10.1038/nrc2256",
+          "pmid": "17957189",
+          "pub_year": 2007,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Reviews cellular, angiogenic, and immune-mediated mechanisms maintaining long-term clinical cancer dormancy.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Meng et al., 2004, Clin Cancer Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15623589/",
+          "doi": "10.1158/1078-0432.CCR-04-1110",
+          "pmid": "15623589",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Demonstrated circulating tumor cells in 36% (13/36) of clinically disease-free post-mastectomy breast cancer patients 7–22 years later vs 1/26 healthy controls.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Welch & Black, 2010, J Natl Cancer Inst",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20413742/",
+          "doi": "10.1093/jnci/djq099",
+          "pmid": "20413742",
+          "pub_year": 2010,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Quantifies silent cancer reservoirs and screening overdiagnosis (~25% breast, ~60% PSA prostate), while distinguishing specific indolent reservoirs from universal malignancy.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bell et al., 2015, Int J Cancer",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25821151/",
+          "doi": "10.1002/ijc.29538",
+          "pmid": "25821151",
+          "pub_year": 2015,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Systematic review of 29 prostate autopsy studies (1948–2013): incidental prostate cancer rises from 5% (<30 y) to 59% by age >79 y—common in elderly men, not 100% by age 50.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Furuya-Kanamori et al., 2016, J Clin Oncol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27601555/",
+          "doi": "10.1200/JCO.2016.67.7419",
+          "pmid": "27601555",
+          "pub_year": 2016,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Meta-analysis of 35 thyroid autopsy studies (12,834 autopsies): pooled incidental thyroid cancer prevalence is 4.1% (partial) to 11.2% (whole-gland), refuting universal occult cancer.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Thomas et al., 2017, BMC Cancer",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29197354/",
+          "doi": "10.1186/s12885-017-3808-1",
+          "pmid": "29197354",
+          "pub_year": 2017,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Meta-analysis of 13 breast autopsy studies (2,363 women): incidental invasive breast cancer prevalence is only 0.85% (8.9% in situ), refuting universal post-50 occult cancer.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Challis & Stam, 1990, Acta Oncol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2206563/",
+          "doi": "10.3109/02841869009090048",
+          "pmid": "2206563",
+          "pub_year": 1990,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Comprehensive 1900–1987 review documenting extreme rarity of spontaneous regression of clinically established malignancies.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bloom et al., 1962, Br Med J",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/13870135/",
+          "doi": "10.1136/bmj.2.5299.213",
+          "pmid": "13870135",
+          "pub_year": 1962,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Landmark untreated breast cancer natural-history series showing high mortality without treatment, refuting claims that leaving most invasive cancers untreated is safe.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Moore et al., 1957, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/13390981/",
+          "doi": "10.1126/science.125.3239.158",
+          "pmid": "13390981",
+          "pub_year": 1957,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Original Sloan-Kettering allogeneic cancer cell-line homotransplantation report (1957, not 1951).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Levin et al., 1964, Ann N Y Acad Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14233891/",
+          "doi": "10.1111/j.1749-6632.1964.tb34740.x",
+          "pmid": "14233891",
+          "pub_year": 1964,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Southam group's subsequent homotransplantation study in patients with debilitating non-neoplastic diseases.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Schreiber RD[Author] AND Old LJ[Author] AND 2011[PDAT] AND immunoediting) OR (Aguirre-Ghiso JA[Author] AND 2007[PDAT] AND dormancy)",
+          "result_count": 3,
+          "summary": "Retrieved Schreiber et al. (2011, Science) and Aguirre-Ghiso (2007, Nat Rev Cancer)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Welch HG[Author] AND Black WC[Author] AND 2010[PDAT] AND Overdiagnosis) OR (Bell KJ[Author] AND 2015[PDAT] AND prostate AND autopsy) OR (Furuya-Kanamori L[Author] AND 2016[PDAT] AND thyroid AND autopsy) OR (Thomas ET[Author] AND 2017[PDAT] AND breast AND autopsy)",
+          "result_count": 4,
+          "summary": "Retrieved Welch & Black (2010) and three systematic autopsy meta-analyses (Bell 2015, Furuya-Kanamori 2016, Thomas 2017)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Bloom HJ[Author] AND 1962[PDAT] AND \"Natural history of untreated breast cancer\") OR (Challis GB[Author] AND Stam HJ[Author] AND 1990[PDAT] AND \"spontaneous regression\")",
+          "result_count": 2,
+          "summary": "Retrieved Bloom et al. (1962, BMJ) and Challis & Stam (1990, Acta Oncol)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0313",
+      "proposed_mechanism": null,
+      "phenomenon_status": "mixed_or_contested",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Preclinical tumor biology shows genuine, context-dependent tumor-promoting effects of peripheral serotonin in several experimental cancer models, but human clinical epidemiology and regulatory toxicology refute Peat's broad assertion that serotonin, its precursor tryptophan, and SSRI medications are human carcinogens. On the preclinical side, in vivo genetic serotonin deficiency (Tph1-/- mice) markedly slowed subcutaneous colon cancer allograft growth by increasing tumor-associated macrophage MMP-12 and endogenous anti-angiogenic angiostatin, fully reversed by serotonin reconstitution ([Nocito et al., 2008, Cancer Res](https://pubmed.ncbi.nlm.nih.gov/18593914/)); broader oncology reviews document serotonin receptor (5-HT1/2/7) stimulation of proliferation, invasion, or angiogenesis across subsets of hepatocellular, colorectal, pancreatic, prostate, and breast tumor models—alongside opposing growth-inhibitory or dual effects depending on receptor subtype and tumor stage ([Balakrishna et al., 2021, Int J Mol Sci](https://pubmed.ncbi.nlm.nih.gov/33525332/); [Karmakar & Lal, 2021, Theranostics](https://pubmed.ncbi.nlm.nih.gov/33859748/)). In sharp contrast, Peat's explicit human pharmacological claims (in thyroid-insanities p33: that tryptophan and SSRIs are carcinogenic/tumor promoters) are refuted by regulatory bioassays and large human cohorts: the NCI/NTP 2-year rodent feeding bioassay (TR-71) found **no evidence of carcinogenicity for L-tryptophan** in male or female rats and mice ([National Toxicology Program, 1978, NCI Carcinog Tech Rep Ser](https://pubmed.ncbi.nlm.nih.gov/12830226/)); FDA prescribing information for fluoxetine (Prozac, NDA 018936) documents **no carcinogenicity or genotoxicity** in 2-year rat and mouse bioassays ([FDA Label: Fluoxetine NDA 018936](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=018936)); meta-analysis of 18 observational studies found **no increased breast cancer risk with SSRIs or antidepressants** (aOR 1.02, 95% CI 0.96–1.08; [Eom et al., 2012, Breast Cancer Res Treat](https://pubmed.ncbi.nlm.nih.gov/23139055/)); and in a UK cohort of 23,669 breast cancer patients, apparent mortality differences in SSRI users were largely explained by confounding by indication when compared against other antidepressants (HR 1.06, 95% CI 0.93–1.20; [Busby et al., 2018, Breast Cancer Res](https://pubmed.ncbi.nlm.nih.gov/29351761/)). Moreover, tryptophan's well-established tumor-promoting pathway in human immuno-oncology runs through **IDO1/TDO2-mediated kynurenine catabolism**, not serotonin synthesis ([Platten et al., 2019, Nat Rev Drug Discov](https://pubmed.ncbi.nlm.nih.gov/30760888/); [Opitz et al., 2020, Br J Cancer](https://pubmed.ncbi.nlm.nih.gov/31819194/)).",
+      "mechanism_rationale": "No canonical mechanism was posited on CLM-0313 (mechanism_status='none_proposed'). In modern experimental oncology, peripheral serotonin modulates tumors via specific 5-HT receptors (5-HT1B/1D, 5-HT2B, 5-HT7), macrophage MMP-12/angiostatin suppression ([Nocito et al., 2008, Cancer Res](https://pubmed.ncbi.nlm.nih.gov/18593914/)), and immune-cell crosstalk ([Karmakar & Lal, 2021, Theranostics](https://pubmed.ncbi.nlm.nih.gov/33859748/)), whereas tryptophan's major immunosuppressive role in human tumors is driven by IDO1/TDO2 degradation to kynurenine/AhR signaling rather than conversion to serotonin or carcinogenic serotonin metabolites ([Platten et al., 2019, Nat Rev Drug Discov](https://pubmed.ncbi.nlm.nih.gov/30760888/)).",
+      "field_first_primary_year": 1978,
+      "field_consensus_year": 2012,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "NTP bioassays already ruled out L-tryptophan carcinogenicity in 1978 ([National Toxicology Program, 1978, NCI Carcinog Tech Rep Ser](https://pubmed.ncbi.nlm.nih.gov/12830226/)) and FDA fluoxetine NDA 018936 carcinogenicity bioassays were negative decades before Peat's earliest verified Wayback date (2006-06-07; range 2000–2006). Although subsequent mouse models demonstrated pro-angiogenic/proliferative effects of peripheral 5-HT in specific experimental tumors ([Nocito et al., 2008, Cancer Res](https://pubmed.ncbi.nlm.nih.gov/18593914/); [Balakrishna et al., 2021, Int J Mol Sci](https://pubmed.ncbi.nlm.nih.gov/33525332/)), human epidemiology refuted SSRI carcinogenicity ([Eom et al., 2012, Breast Cancer Res Treat](https://pubmed.ncbi.nlm.nih.gov/23139055/)) and mainstream oncology never adopted Peat's broad claim that excess serotonin, tryptophan, and SSRIs cause human cancer.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Nocito et al., 2008, Cancer Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18593914/",
+          "doi": "10.1158/0008-5472.CAN-08-0202",
+          "pmid": "18593914",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Demonstrated genetic peripheral serotonin deficiency (Tph1-/-) slows murine colon cancer allograft growth by increasing macrophage MMP-12 and anti-angiogenic angiostatin.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Balakrishna et al., 2021, Int J Mol Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33525332/",
+          "doi": "10.3390/ijms22031268",
+          "pmid": "33525332",
+          "pub_year": 2021,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Reviews context- and receptor-dependent stimulatory and inhibitory roles of the serotonin pathway across preclinical tumor models.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Karmakar & Lal, 2021, Theranostics",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33859748/",
+          "doi": "10.7150/thno.55986",
+          "pmid": "33859748",
+          "pub_year": 2021,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Reviews 5-HT receptor signaling in cancer cells and antitumor immunity, emphasizing dual context-dependent effects.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "National Toxicology Program, 1978, NCI Carcinog Tech Rep Ser",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12830226/",
+          "doi": null,
+          "pmid": "12830226",
+          "pub_year": 1978,
+          "source_tier": "regulator_document",
+          "stance": "refutes_phenomenon",
+          "notes": "NCI/NTP TR-71 2-year rodent bioassay concluding L-tryptophan was NOT carcinogenic in male/female Fischer 344 rats or B6C3F1 mice.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "FDA Label: Fluoxetine NDA 018936",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=018936",
+          "doi": null,
+          "pmid": null,
+          "pub_year": 2019,
+          "source_tier": "regulator_document",
+          "stance": "refutes_phenomenon",
+          "notes": "Section 13.1 of FDA prescribing information for fluoxetine (NDA 018936) documents 2-year rat and mouse bioassays showing no evidence of carcinogenicity and negative genotoxicity assays."
+        },
+        {
+          "citation_label": "Eom et al., 2012, Breast Cancer Res Treat",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23139055/",
+          "doi": "10.1007/s10549-012-2307-y",
+          "pmid": "23139055",
+          "pub_year": 2012,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Meta-analysis of 18 observational studies finding no increased breast cancer risk among antidepressant or SSRI users (aOR 1.02, 95% CI 0.96–1.08).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Busby et al., 2018, Breast Cancer Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29351761/",
+          "doi": "10.1186/s13058-017-0928-0",
+          "pmid": "29351761",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "UK population cohort (n=23,669 breast cancer patients) finding SSRI-mortality association attenuated to null vs other antidepressants (HR 1.06, 95% CI 0.93–1.20), pointing to confounding by indication.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Platten et al., 2019, Nat Rev Drug Discov",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30760888/",
+          "doi": "10.1038/s41573-019-0016-5",
+          "pmid": "30760888",
+          "pub_year": 2019,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "context",
+          "notes": "Reviews tryptophan catabolism in cancer immunosuppression via the IDO1/TDO2-kynurenine pathway rather than serotonin.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Opitz et al., 2020, Br J Cancer",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31819194/",
+          "doi": "10.1038/s41416-019-0664-6",
+          "pmid": "31819194",
+          "pub_year": 2020,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "context",
+          "notes": "Reviews targeting kynurenine-pathway tryptophan degradation (IDO1/2, TDO2) in immuno-oncology.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Nocito A[Author] AND 2008[PDAT] AND serotonin AND angiogenesis) OR (Balakrishna P[Author] AND 2021[PDAT] AND serotonin AND cancer) OR (Karmakar S[Author] AND Lal G[Author] AND 2021[PDAT])",
+          "result_count": 3,
+          "summary": "Retrieved Nocito et al. (2008, Cancer Res), Balakrishna et al. (2021), and Karmakar & Lal (2021)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Eom CS[Author] AND 2012[PDAT] AND \"selective serotonin reuptake\" AND cancer) OR (Busby J[Author] AND 2018[PDAT] AND breast cancer) OR (Platten M[Author] AND 2019[PDAT] AND tryptophan)",
+          "result_count": 5,
+          "summary": "Retrieved Eom et al. (2012), Busby et al. (2018), Platten et al. (2019), and Opitz et al. (2020)."
+        },
+        {
+          "tool_or_db": "openFDA API",
+          "query": "openfda.application_number:NDA018936 (Section 13.1 Carcinogenesis)",
+          "result_count": 1,
+          "summary": "Verified negative 2-year rodent carcinogenicity and genotoxicity assays on FDA fluoxetine (Prozac) label."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 12830226",
+          "result_count": 1,
+          "summary": "Retrieved NCI/NTP TR-71 (1978) negative carcinogenicity bioassay for L-tryptophan."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0479",
+      "proposed_mechanism": "Blocking excitatory signaling (e.g., AMPA/NMDA blockade by xenon or beta-adrenergic/excitatory antagonism by GABA and antihistamines) prevents intracellular alkalinization and swelling, allowing oxidative respiration to re-dominate over glycolysis.",
+      "phenomenon_status": "mixed_or_contested",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Evidence across the heterogeneous drug classes Peat groups as 'safe anti-excitatory anticancer agents' is sharply divided, with promising agent-specific clinical or translational signals directly offset by major null/harmful randomized clinical trials and direct biological inversions (especially for GABA). 1) **Anti-inflammatory agents (aspirin)**: Pooled individual-patient data from older vascular RCTs showed daily aspirin reduced cancer mortality (OR 0.85 overall; OR 0.63 after ≥5 years; [Rothwell et al., 2012, Lancet](https://pubmed.ncbi.nlm.nih.gov/22440946/)). However, the landmark ASPREE RCT (n=19,114 healthy older adults ≥70 y) unexpectedly found **higher cancer mortality with daily aspirin** (3.1% vs 2.3%; HR 1.31, 95% CI 1.10–1.56; [McNeil et al., 2018, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/30221595/)), and the **2022 USPSTF** concluded RCT evidence for primary colorectal cancer prevention is limited/variable and withdrew CRC prevention from its aspirin recommendation while noting major bleeding increases (OR 1.44; [USPSTF, 2022, JAMA](https://pubmed.ncbi.nlm.nih.gov/35471505/); [Guirguis-Blake et al., 2022, JAMA](https://pubmed.ncbi.nlm.nih.gov/35471507/)). 2) **Local anesthetics**: One open-label multicenter RCT (n=1,583) found presurgical peritumoral 0.5% lidocaine infiltration improved 5-year disease-free (86.6% vs 82.6%; HR 0.74, P=0.017) and overall survival (90.1% vs 86.4%; HR 0.71, P=0.019) in early breast cancer ([Badwe et al., 2023, J Clin Oncol](https://pubmed.ncbi.nlm.nih.gov/37023374/)), whereas the larger multicenter blinded RCT of regional paravertebral/propofol anesthesia (n=2,132) found **no reduction in breast cancer recurrence** (HR 0.97, P=0.84; [Sessler et al., 2019, Lancet](https://pubmed.ncbi.nlm.nih.gov/31645288/)). 3) **Antihistamines**: Retrospective patient analyses and murine studies indicate H1 antihistamines improve immune-checkpoint-blockade outcomes ([Li et al., 2022, Cancer Cell](https://pubmed.ncbi.nlm.nih.gov/34822775/)), though prospective confirmatory RCTs are lacking. 4) **GABA and xenon**: Directly contradicting Peat's antitumor GABA claim, landmark studies proved that **B-cell-derived and cancer-cell-derived GABA PROMOTES tumor growth and suppresses CD8+ T-cell antitumor immunity** across multiple cancers ([Zhang et al., 2021, Nature](https://pubmed.ncbi.nlm.nih.gov/34732892/); [Huang et al., 2022, Nat Cell Biol](https://pubmed.ncbi.nlm.nih.gov/35145222/)); xenon lacks human oncology RCT efficacy.",
+      "mechanism_rationale": "Peat's unifying mechanism—that blocking excitatory signaling (NMDA/AMPA, beta-adrenergic, histamine) prevents intracellular alkalinization and gel swelling so oxidative respiration re-dominates over glycolysis—is contradicted by modern pharmacology and by his own cited source. Each active class acts via distinct, non-Peatian pathways: peritumoral lidocaine targets voltage-gated sodium channels (Nav1.5) to inhibit prometastatic invasion/shedding ([Badwe et al., 2023, J Clin Oncol](https://pubmed.ncbi.nlm.nih.gov/37023374/)); H1 antihistamines reverse macrophage HRH1/VISTA-mediated T-cell immunosuppression ([Li et al., 2022, Cancer Cell](https://pubmed.ncbi.nlm.nih.gov/34822775/)); aspirin acts via COX/platelet/PGE2 pathways (yet increases bleeding and showed excess elderly cancer death in ASPREE; [McNeil et al., 2018, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/30221595/)); and GABA actively **promotes** β-catenin oncogenic signaling and IL-10+ immunosuppressive macrophages ([Zhang et al., 2021, Nature](https://pubmed.ncbi.nlm.nih.gov/34732892/); [Huang et al., 2022, Nat Cell Biol](https://pubmed.ncbi.nlm.nih.gov/35145222/)). Moreover, Peat's own cited paper ([Brent & Pang, 1995, Eur J Pharmacol](https://pubmed.ncbi.nlm.nih.gov/7671999/)) explicitly proved that NMDA blockade (MK-801), beta-adrenergic blockade (propranolol), 5-HT2 antagonism (mianserin in MCF-7), and opioid antagonism (naloxone) failed to inhibit mammary and melanoma tumor proliferation.",
+      "field_first_primary_year": 1995,
+      "field_consensus_year": 2022,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Individual drug-repurposing hypotheses (sigma ligands [Brent & Pang, 1995, Eur J Pharmacol](https://pubmed.ncbi.nlm.nih.gov/7671999/), aspirin chemoprevention [Rothwell et al., 2012, Lancet](https://pubmed.ncbi.nlm.nih.gov/22440946/), H1 antihistamine immunotherapy synergy [Li et al., 2022, Cancer Cell](https://pubmed.ncbi.nlm.nih.gov/34822775/), peritumoral lidocaine [Badwe et al., 2023, J Clin Oncol](https://pubmed.ncbi.nlm.nih.gov/37023374/)) have yielded mixed or conflicting clinical trial results ([McNeil et al., 2018, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/30221595/); [Sessler et al., 2019, Lancet](https://pubmed.ncbi.nlm.nih.gov/31645288/); [USPSTF, 2022, JAMA](https://pubmed.ncbi.nlm.nih.gov/35471505/)), while GABA has been shown to promote rather than suppress many tumors ([Zhang et al., 2021, Nature](https://pubmed.ncbi.nlm.nih.gov/34732892/); [Huang et al., 2022, Nat Cell Biol](https://pubmed.ncbi.nlm.nih.gov/35145222/)). Oncology never adopted Peat's 2006–2007 unifying 'anti-excitatory / anti-alkalinization / oxidative-restoration' anticancer paradigm.",
+      "own_source_contradiction_note": "[SRC-1708] Brent & Pang (1995, PMID 7671999) directly contradict CLM-0479's excitatory-receptor-blockade mechanism: in MCF-7 breast cancer and melanoma cells, NMDA blockade (100 uM MK-801), beta-adrenergic blockade (100 uM propranolol), 5-HT2 antagonism (100 uM mianserin in MCF-7), dopamine blockade, and opioid antagonism (naloxone) were all ineffective.",
+      "evidence": [
+        {
+          "citation_label": "Rothwell et al., 2012, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22440946/",
+          "doi": "10.1016/S0140-6736(11)61720-0",
+          "pmid": "22440946",
+          "pub_year": 2012,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "IPD meta-analysis of 51 vascular RCTs showing daily aspirin reduced cancer deaths (OR 0.85; OR 0.63 from ≥5 y) and primary-prevention cancer incidence from 3 y.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "McNeil et al., 2018, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30221595/",
+          "doi": "10.1056/NEJMoa1803955",
+          "pmid": "30221595",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "ASPREE RCT (n=19,114 healthy elderly ≥70 y): daily aspirin increased all-cause mortality (HR 1.14) driven by HIGHER cancer mortality (3.1% vs 2.3%; HR 1.31).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "USPSTF, 2022, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35471505/",
+          "doi": "10.1001/jama.2022.4983",
+          "pmid": "35471505",
+          "pub_year": 2022,
+          "source_tier": "regulator_document",
+          "stance": "qualifies_phenomenon",
+          "notes": "2022 USPSTF recommendation withdrew colorectal cancer primary prevention from aspirin guidance and recommended against initiating aspirin at age ≥60 y.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Guirguis-Blake et al., 2022, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35471507/",
+          "doi": "10.1001/jama.2022.3337",
+          "pmid": "35471507",
+          "pub_year": 2022,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "USPSTF systematic review (11 RCTs, n=134,470): aspirin CRC evidence is limited/variable across trials while major bleeding increases significantly (OR 1.44).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Sessler et al., 2019, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31645288/",
+          "doi": "10.1016/S0140-6736(19)32313-X",
+          "pmid": "31645288",
+          "pub_year": 2019,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Multicenter RCT (n=2,132): regional anesthesia-analgesia (paravertebral block + propofol) did NOT reduce breast cancer recurrence vs general anesthesia/opioids (HR 0.97, P=0.84).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Badwe et al., 2023, J Clin Oncol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37023374/",
+          "doi": "10.1200/JCO.22.01966",
+          "pmid": "37023374",
+          "pub_year": 2023,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Multicenter open-label RCT (n=1,583): presurgical peritumoral 0.5% lidocaine significantly improved 5-year DFS (HR 0.74, P=0.017) and OS (HR 0.71, P=0.019) via voltage-gated Na+ channel blockade.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Li et al., 2022, Cancer Cell",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34822775/",
+          "doi": "10.1016/j.ccell.2021.11.002",
+          "pmid": "34822775",
+          "pub_year": 2022,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Showed H1 antihistamines improved patient immunotherapy survival retrospectively and reversed macrophage HRH1/VISTA T-cell immunosuppression in mice.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Zhang et al., 2021, Nature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34732892/",
+          "doi": "10.1038/s41586-021-04082-1",
+          "pmid": "34732892",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Proved B-cell-derived GABA promotes IL-10+ immunosuppressive macrophages and inhibits CD8+ T-cell antitumor immunity, directly contradicting universal anticancer GABA claims.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Huang et al., 2022, Nat Cell Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35145222/",
+          "doi": "10.1038/s41556-021-00820-9",
+          "pmid": "35145222",
+          "pub_year": 2022,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Demonstrated cancer-cell-derived GABA promotes beta-catenin-mediated tumor growth and immunosuppression and predicts poor clinical prognosis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Brent & Pang, 1995, Eur J Pharmacol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7671999/",
+          "doi": "10.1016/0014-2999(95)00115-2",
+          "pmid": "7671999",
+          "pub_year": 1995,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's own cited paper proving sigma-ligand antiproliferation was NOT mediated by NMDA, beta-adrenergic, 5-HT2 (in MCF-7), dopamine, or opioid receptor blockade.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Rothwell PM[Author] AND 2012[PDAT] AND aspirin AND cancer) OR (McNeil JJ[Author] AND 2018[PDAT] AND ASPREE) OR (--pmids 35471505,35471507)",
+          "result_count": 4,
+          "summary": "Retrieved Rothwell et al. (2012, Lancet), McNeil et al. (2018, NEJM), and USPSTF 2022 JAMA statement/systematic review."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Sessler DI[Author] AND 2019[PDAT] AND \"Recurrence of breast cancer\") OR (Badwe RA[Author] AND 2023[PDAT] AND lidocaine) OR (Li H[Author] AND 2022[PDAT] AND histamine AND immunotherapy)",
+          "result_count": 3,
+          "summary": "Retrieved Sessler et al. (2019, Lancet), Badwe et al. (2023, JCO), and Li et al. (2022, Cancer Cell)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Huang D[Author] AND 2022[PDAT] AND GABA AND \"beta-catenin\") OR (Zhang B[Author] AND 2021[PDAT] AND \"B cell-derived GABA\")",
+          "result_count": 2,
+          "summary": "Retrieved Zhang et al. (2021, Nature) and Huang et al. (2022, Nat Cell Biol) showing GABA promotes tumor growth and immunosuppression."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0592",
+      "proposed_mechanism": "Like other heavy metals, stored excess iron catalyzes uncontrolled free-radical reactions (amplified by catecholamines and ischemia) that oxidize cellular lipids and nuclear structures and convert stress into fibrotic/oxidative tissue damage.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "Excess catalytically active (labile) iron is firmly confirmed as a potent generator of destructive reactive oxygen species driving lipid peroxidation, cellular death, age-pigment accumulation, and organ fibrosis—yet Peat's claims that stored ferritin iron acts just like toxic non-essential heavy metals, that its tissue damage is 'practically indistinguishable from X-rays and gamma rays,' and that it explains scleroderma are scientifically inaccurate. Confirmed biology: catalytic transition-metal iron reacts with H2O2 via Fenton/Haber-Weiss chemistry to generate hydroxyl radicals and lipid peroxidation ([Halliwell & Gutteridge, 1984, Biochem J](https://pubmed.ncbi.nlm.nih.gov/6326753/)); iron-dependent lipid peroxidation executes a regulated non-apoptotic cell death program—**ferroptosis**—that is inhibited by lipophilic antioxidants including vitamin E ([Dixon et al., 2012, Cell](https://pubmed.ncbi.nlm.nih.gov/22632970/)); intralysosomal iron-catalyzed oxidation drives non-degradable lipofuscin ('age pigment') accumulation in postmitotic cells ([Terman & Brunk, 2004, Int J Biochem Cell Biol](https://pubmed.ncbi.nlm.nih.gov/15147719/)); and systemic iron overload in hereditary hemochromatosis causes hepatic fibrosis/cirrhosis, cardiomyopathy, diabetes, and hepatocellular carcinoma ([Brissot et al., 2018, Nat Rev Dis Primers](https://pubmed.ncbi.nlm.nih.gov/29620054/)). Refuted exaggerations: (1) physiologically **stored iron inside ferritin is cytoprotective**, because ferritin's H-chain ferroxidase consumes Fe(II) and peroxides to prevent Fenton damage unless storage is overwhelmed or iron is delocalized ([Arosio & Levi, 2002, Free Radic Biol Med](https://pubmed.ncbi.nlm.nih.gov/12160928/); [Arosio & Levi, 2010, Biochim Biophys Acta](https://pubmed.ncbi.nlm.nih.gov/20176086/)); (2) iron-driven Fenton radicals are **NOT indistinguishable from ionizing radiation**—X-rays and gamma rays deposit energy along dense tracks producing **clustered DNA lesions and complex double-strand breaks (DSBs)** within 1–2 DNA helical turns that resist repair and cause distinctive chromosomal aberrations absent from diffuse endogenous oxidative chemistry ([Ward, 1988, Prog Nucleic Acid Res Mol Biol](https://pubmed.ncbi.nlm.nih.gov/3065826/); [Eccles et al., 2011, Mutat Res](https://pubmed.ncbi.nlm.nih.gov/21130102/); [Mavragani et al., 2019, Cancers](https://pubmed.ncbi.nlm.nih.gov/31739493/)); and (3) human systemic sclerosis (scleroderma) is an autoimmune/microvascular fibrotic disorder rather than an iron-overload disease ([Allanore et al., 2015, Nat Rev Dis Primers](https://pubmed.ncbi.nlm.nih.gov/27189141/)), while Selye's experimental calciphylaxis required systemic dihydrotachysterol (vitamin D analog) sensitization rather than iron alone.",
+      "mechanism_rationale": "Peat's mechanism is partially right: excess **labile/delocalized** iron—mobilized from ferritin during ischemia, hypoxia, or catecholamine stress ([Allen et al., 1994, Arch Biochem Biophys](https://pubmed.ncbi.nlm.nih.gov/7986063/); [Chiao et al., 1994, J Lab Clin Med](https://pubmed.ncbi.nlm.nih.gov/8083587/))—genuinely catalyzes Fenton hydroxyl-radical generation and lipid peroxidation/ferroptosis, driving lipofuscinogenesis and organ fibrosis in iron-overload states ([Halliwell & Gutteridge, 1984, Biochem J](https://pubmed.ncbi.nlm.nih.gov/6326753/); [Dixon et al., 2012, Cell](https://pubmed.ncbi.nlm.nih.gov/22632970/); [Brissot et al., 2018, Nat Rev Dis Primers](https://pubmed.ncbi.nlm.nih.gov/29620054/)). However, conflating properly sequestered **stored ferritin iron** with non-essential heavy-metal poisons (lead, mercury, cadmium) overlooks ferritin's essential antioxidant ferroxidase role ([Arosio & Levi, 2010, Biochim Biophys Acta](https://pubmed.ncbi.nlm.nih.gov/20176086/)), and equating diffuse Fenton chemistry with track-structured ionizing-radiation clustered DNA DSBs is radiobiologically incorrect ([Ward, 1988, Prog Nucleic Acid Res Mol Biol](https://pubmed.ncbi.nlm.nih.gov/3065826/); [Eccles et al., 2011, Mutat Res](https://pubmed.ncbi.nlm.nih.gov/21130102/)).",
+      "field_first_primary_year": 1984,
+      "field_consensus_year": 2002,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Iron-catalyzed Fenton oxidative damage in human disease and ischemia-reperfusion was already mainstream free-radical biochemistry by 1984 ([Halliwell & Gutteridge, 1984, Biochem J](https://pubmed.ncbi.nlm.nih.gov/6326753/)) and Peat's own cited 1984–1994 papers ([Allen et al., 1994, Arch Biochem Biophys](https://pubmed.ncbi.nlm.nih.gov/7986063/); [Chiao et al., 1994, J Lab Clin Med](https://pubmed.ncbi.nlm.nih.gov/8083587/)), while ferritin's antioxidant role ([Arosio & Levi, 2002, Free Radic Biol Med](https://pubmed.ncbi.nlm.nih.gov/12160928/)), iron-catalyzed lipofuscinogenesis ([Terman & Brunk, 2004, Int J Biochem Cell Biol](https://pubmed.ncbi.nlm.nih.gov/15147719/)), and radiation-specific clustered DNA damage ([Ward, 1988, Prog Nucleic Acid Res Mol Biol](https://pubmed.ncbi.nlm.nih.gov/3065826/)) all preceded Peat's earliest verified Wayback date (2007-12-29; range 1994–2007), with ferroptosis formalized later ([Dixon et al., 2012, Cell](https://pubmed.ncbi.nlm.nih.gov/22632970/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Halliwell & Gutteridge, 1984, Biochem J",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6326753/",
+          "doi": "10.1042/bj2190001",
+          "pmid": "6326753",
+          "pub_year": 1984,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_mechanism",
+          "notes": "Foundational review establishing transition-metal (iron) catalysis of hydroxyl radical generation and lipid peroxidation in biological tissue injury.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Dixon et al., 2012, Cell",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22632970/",
+          "doi": "10.1016/j.cell.2012.03.042",
+          "pmid": "22632970",
+          "pub_year": 2012,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Defined ferroptosis as iron-dependent lethal lipid peroxidation prevented by iron chelation and lipophilic antioxidants.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Terman & Brunk, 2004, Int J Biochem Cell Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15147719/",
+          "doi": "10.1016/j.biocel.2003.08.009",
+          "pmid": "15147719",
+          "pub_year": 2004,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Documents intralysosomal iron-catalyzed lipid/protein oxidation as the mechanism of lipofuscin ('age pigment') accumulation in aging postmitotic cells.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Brissot et al., 2018, Nat Rev Dis Primers",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29620054/",
+          "doi": "10.1038/nrdp.2018.16",
+          "pmid": "29620054",
+          "pub_year": 2018,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Authoritative clinical review of systemic iron overload (hemochromatosis) causing oxidative organ fibrosis, cirrhosis, cardiomyopathy, and liver cancer.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Arosio & Levi, 2002, Free Radic Biol Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12160928/",
+          "doi": "10.1016/s0891-5849(02)00842-0",
+          "pmid": "12160928",
+          "pub_year": 2002,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Establishes that H-chain ferritin ferroxidase activity regulates iron availability and protects cells against oxidative injury.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Arosio & Levi, 2010, Biochim Biophys Acta",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20176086/",
+          "doi": "10.1016/j.bbagen.2010.02.005",
+          "pmid": "20176086",
+          "pub_year": 2010,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_mechanism",
+          "notes": "Demonstrates via conditional H-ferritin knockouts that stored ferritin iron serves primarily an antioxidant protective role by consuming Fe(II) and peroxides.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ward, 1988, Prog Nucleic Acid Res Mol Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3065826/",
+          "doi": "10.1016/s0079-6603(08)60611-x",
+          "pmid": "3065826",
+          "pub_year": 1988,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Foundational radiobiology synthesis proving ionizing radiation produces spatially clustered DNA damage ('locally multiply damaged sites') distinct from diffuse chemical oxidants.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Eccles et al., 2011, Mutat Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21130102/",
+          "doi": "10.1016/j.mrfmmm.2010.11.003",
+          "pmid": "21130102",
+          "pub_year": 2011,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Details how single ionizing-radiation tracks induce signature clustered DNA lesions and DSBs within 1–2 helical turns with delayed/error-prone repair.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Mavragani et al., 2019, Cancers",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31739493/",
+          "doi": "10.3390/cancers11111789",
+          "pmid": "31739493",
+          "pub_year": 2019,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Modern review of ionizing-radiation-induced complex/clustered DNA damage as the hallmark biophysical determinant of radiobiological lethality and mutagenesis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Allanore et al., 2015, Nat Rev Dis Primers",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27189141/",
+          "doi": "10.1038/nrdp.2015.2",
+          "pmid": "27189141",
+          "pub_year": 2015,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Establishes human systemic sclerosis (scleroderma) as an autoimmune, microvascular, and fibrotic disorder rather than iron-induced oxidative calcification.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Allen et al., 1994, Arch Biochem Biophys",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7986063/",
+          "doi": "10.1006/abbi.1994.1495",
+          "pmid": "7986063",
+          "pub_year": 1994,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Peat's cited study showing catecholamines mobilize ferritin iron anaerobically to amplify xanthine-oxidase hydroxyl radical generation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Chiao et al., 1994, J Lab Clin Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8083587/",
+          "doi": null,
+          "pmid": "8083587",
+          "pub_year": 1994,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Peat's cited study documenting ischemia-reperfusion iron delocalization in rat skeletal muscle.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Dixon SJ[Author] AND 2012[PDAT] AND Ferroptosis) OR (Halliwell B[Author] AND Gutteridge JM[Author] AND 1984[PDAT]) OR (Brissot P[Author] AND 2018[PDAT] AND Haemochromatosis)",
+          "result_count": 4,
+          "summary": "Retrieved Halliwell & Gutteridge (1984), Dixon et al. (2012), and Brissot et al. (2018)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Ward JF[Author] AND 1988[PDAT] AND \"DNA damage produced by ionizing radiation\") OR (Eccles LJ[Author] AND 2011[PDAT] AND \"Clustered DNA damage\") OR (Mavragani IV[Author] AND 2019[PDAT])",
+          "result_count": 3,
+          "summary": "Retrieved Ward (1988), Eccles et al. (2011), and Mavragani et al. (2019) on radiation-specific clustered DNA damage."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Terman A[Author] AND Brunk UT[Author] AND 2004[PDAT] AND Lipofuscin) OR (Arosio P[Author] AND Levi S[Author] AND ferritin) OR (Allanore Y[Author] AND 2015[PDAT] AND \"Systemic sclerosis\")",
+          "result_count": 6,
+          "summary": "Retrieved Terman & Brunk (2004), Arosio & Levi (2002, 2010), and Allanore et al. (2015)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0585",
+      "proposed_mechanism": "Rather than immortal clonal proliferation, tumors turn over rapidly and recruit stem cells intended for tissue repair; abnormal tumor ECM, lactate metabolites, and protein/histone acetylation deprive recruited stem cells of normal differentiating cues.",
+      "phenomenon_status": "refuted",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "The central thesis—that tumors are not maintained by clonal proliferation of mutated cancer cells/cancer stem cells, but instead by continuous recruitment of normal host reparative stem cells failing to differentiate—is overwhelmingly refuted by modern cancer genomics and lineage-tracing studies, even though two subsidiary observations Peat cites are real. On the real subsidiary phenomena: (1) aggressive solid tumors often exhibit high apoptotic cell turnover alongside elevated intrinsic proliferation, and dying irradiated tumor cells can release caspase-3/PGE2 signals that stimulate repopulation of *surviving tumor cells* ([Vakkala et al., 1999, Clin Cancer Res](https://pubmed.ncbi.nlm.nih.gov/10037180/); [Huang et al., 2011, Nat Med](https://pubmed.ncbi.nlm.nih.gov/21725296/)); and (2) tumors and irradiated tumor beds recruit circulating bone-marrow mesenchymal stem cells (MSCs) into the **tumor-associated stroma** where they promote metastasis and matrix remodeling ([Karnoub et al., 2007, Nature](https://pubmed.ncbi.nlm.nih.gov/17914389/); [Klopp et al., 2007, Cancer Res](https://pubmed.ncbi.nlm.nih.gov/18089798/); [Kidd et al., 2009, Stem Cells](https://pubmed.ncbi.nlm.nih.gov/19650040/)). However, whole-genome phylogenetic reconstruction of 2,658 human cancers across 38 tumor types (PCAWG; [Gerstung et al., 2020, Nature](https://pubmed.ncbi.nlm.nih.gov/32025013/)) and comprehensive cancer genome landscapes ([Vogelstein et al., 2013, Science](https://pubmed.ncbi.nlm.nih.gov/23539594/); building on [Nowell, 1976, Science](https://pubmed.ncbi.nlm.nih.gov/959840/)) prove beyond doubt that malignant parenchyma expands through **clonal somatic evolution from mutated founder cells** carrying shared driver mutations and copy-number alterations acquired years to decades before diagnosis—not by continual influx of genetically normal repair cells turning malignant. Recruited host MSCs differentiate into **non-malignant stromal fibroblasts/microenvironment cells** rather than replacing the neoplastic clone ([Karnoub et al., 2007, Nature](https://pubmed.ncbi.nlm.nih.gov/17914389/)); even the exceptional mouse *Helicobacter*-induced chronic gastric-erosion model where bone-marrow-derived cells engrafted gastric mucosa prior to malignant transformation ([Houghton et al., 2004, Science](https://pubmed.ncbi.nlm.nih.gov/15567866/)) involved chronic carcinogen-driven clonal progression, not general tumor maintenance replacing clonal proliferation.",
+      "mechanism_rationale": "Peat's non-clonal recruitment and histone-acetylation mechanism is wrong on both counts. First, malignant tumors are maintained by clonal proliferation of genetically altered tumor/cancer-stem-cell lineages (carrying 2–8 clonal driver mutations and evolving subclonal hierarchies; [Vogelstein et al., 2013, Science](https://pubmed.ncbi.nlm.nih.gov/23539594/); [Gerstung et al., 2020, Nature](https://pubmed.ncbi.nlm.nih.gov/32025013/)), and post-radiotherapy 'Phoenix Rising' regrowth reflects dying tumor cells stimulating *surviving malignant cells* via caspase-3/PGE2 ([Huang et al., 2011, Nat Med](https://pubmed.ncbi.nlm.nih.gov/21725296/)), not normal host repair stem cells replacing an inert dying tumor mass. Second, Peat's assertion that **chromosomal histone acetylation** deprives recruited cells of differentiating cues to sustain tumors is inverted by cancer epigenetics: **histone deacetylase (HDAC) inhibitors**—which *increase* histone acetylation—induce tumor-cell differentiation, growth arrest, and apoptosis and are clinically approved anticancer agents ([Bolden et al., 2006, Nat Rev Drug Discov](https://pubmed.ncbi.nlm.nih.gov/16955068/); [Marks & Xu, 2009, J Cell Biochem](https://pubmed.ncbi.nlm.nih.gov/19459166/)).",
+      "field_first_primary_year": 1976,
+      "field_consensus_year": 2006,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "The clonal somatic evolution of tumors was established as mainstream oncology consensus decades before Peat's earliest verified Wayback date (2008-03-16; range 2007–2008; [Nowell, 1976, Science](https://pubmed.ncbi.nlm.nih.gov/959840/)), HDAC inhibitors (increasing histone acetylation) were already established differentiating anticancer drugs by 2006 ([Bolden et al., 2006, Nat Rev Drug Discov](https://pubmed.ncbi.nlm.nih.gov/16955068/)), and recruited MSCs were already demonstrated to function as supportive tumor *stroma* rather than malignant cells by 2007 ([Karnoub et al., 2007, Nature](https://pubmed.ncbi.nlm.nih.gov/17914389/))—later sealed by pan-cancer genome phylogenies ([Vogelstein et al., 2013, Science](https://pubmed.ncbi.nlm.nih.gov/23539594/); [Gerstung et al., 2020, Nature](https://pubmed.ncbi.nlm.nih.gov/32025013/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Nowell, 1976, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/959840/",
+          "doi": "10.1126/science.959840",
+          "pmid": "959840",
+          "pub_year": 1976,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Foundational paper establishing clonal somatic origin and stepwise genetic evolution of tumor cell populations.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Vogelstein et al., 2013, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23539594/",
+          "doi": "10.1126/science.1235122",
+          "pmid": "23539594",
+          "pub_year": 2013,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Synthesizes cancer genome sequencing establishing ~140 driver genes and 2–8 clonal driver mutations per solid tumor.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gerstung et al., 2020, Nature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32025013/",
+          "doi": "10.1038/s41586-019-1907-7",
+          "pmid": "32025013",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "PCAWG whole-genome sequencing of 2,658 cancers across 38 types reconstructing clonal somatic driver-mutation evolutionary histories preceding diagnosis by years/decades.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Karnoub et al., 2007, Nature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17914389/",
+          "doi": "10.1038/nature06188",
+          "pmid": "17914389",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Demonstrated bone-marrow MSCs integrate into tumor-associated STROMA to enhance breast cancer metastasis via paracrine CCL5 signaling rather than becoming the malignant clone.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Huang et al., 2011, Nat Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21725296/",
+          "doi": "10.1038/nm.2385",
+          "pmid": "21725296",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Proved dying irradiated tumor cells stimulate repopulation of SURVIVING TUMOR CELLS via caspase-3/PGE2 signaling, not recruitment of normal host cells replacing the tumor.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Houghton et al., 2004, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15567866/",
+          "doi": "10.1126/science.1099513",
+          "pmid": "15567866",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Showed in chronic murine Helicobacter gastritis that bone-marrow cells can engraft eroded gastric mucosa and undergo carcinogenic progression—a chronic-infection initiation exception, not general non-clonal tumor maintenance.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bolden et al., 2006, Nat Rev Drug Discov",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16955068/",
+          "doi": "10.1038/nrd2133",
+          "pmid": "16955068",
+          "pub_year": 2006,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_mechanism",
+          "notes": "Reviews how HDAC inhibitors (which INCREASE histone acetylation) promote cancer differentiation and apoptosis, inverting Peat's histone-acetylation claim.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Marks & Xu, 2009, J Cell Biochem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19459166/",
+          "doi": "10.1002/jcb.22185",
+          "pmid": "19459166",
+          "pub_year": 2009,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_mechanism",
+          "notes": "Reviews clinical anticancer efficacy of HDAC inhibitors (e.g., vorinostat) promoting hyperacetylation-induced differentiation and tumor cell death.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Vakkala et al., 1999, Clin Cancer Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10037180/",
+          "doi": null,
+          "pmid": "10037180",
+          "pub_year": 1999,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's own cited breast cancer study showing recurrent tumors have BOTH increased apoptosis AND increased intrinsic tumor-cell proliferation (MIB index).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Klopp et al., 2007, Cancer Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18089798/",
+          "doi": "10.1158/0008-5472.CAN-07-1406",
+          "pmid": "18089798",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's cited study showing 2 Gy tumor irradiation increases circulating MSC stromal engraftment by 34% without demonstrating malignant conversion.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kidd et al., 2009, Stem Cells",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19650040/",
+          "doi": "10.1002/stem.187",
+          "pmid": "19650040",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's cited bioluminescence study confirming MSC tropism to wounds and tumors without showing MSCs replace clonal cancer parenchyma.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Nowell PC[Author] AND 1976[PDAT] AND \"clonal evolution\") OR (Vogelstein B[Author] AND 2013[PDAT] AND \"Cancer genome landscapes\") OR (Gerstung[Author] AND \"evolutionary history of\" AND 2020[PDAT])",
+          "result_count": 3,
+          "summary": "Retrieved Nowell (1976, Science), Vogelstein et al. (2013, Science), and Gerstung et al. (2020, Nature PCAWG)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Karnoub AE[Author] AND 2007[PDAT] AND \"Mesenchymal stem cells\") OR (Huang Q[Author] AND 2011[PDAT] AND \"Caspase 3-mediated\") OR (Houghton J[Author] AND 2004[PDAT] AND \"Gastric cancer\")",
+          "result_count": 3,
+          "summary": "Retrieved Karnoub et al. (2007, Nature), Huang et al. (2011, Nat Med), and Houghton et al. (2004, Science)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Marks PA[Author] AND Xu WS[Author] AND 2009[PDAT]) OR (Bolden JE[Author] AND 2006[PDAT] AND \"histone deacetylase inhibitors\")",
+          "result_count": 2,
+          "summary": "Retrieved Bolden et al. (2006, Nat Rev Drug Discov) and Marks & Xu (2009, J Cell Biochem)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0813",
+      "proposed_mechanism": "Directed energy flow builds ordered biological structures in open systems; aging reflects declining metabolic heat production and entropy, whereas egg and cancer cells contain more abundant, less rigidly ordered (more mobile) intracellular water measurable by NMR.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "Several individual biophysical and physiological components of this thesis are confirmed, while Peat's central thermodynamic claim about aging ('decreasing entropy') and his water-structuring interpretation of cancer NMR are refuted. Confirmed components: (1) living organisms are open non-equilibrium thermodynamic systems; (2) Raymond Pearl's 1928 'rate of living' hypothesis has indeed been refuted as a universal law by modern comparative biology—birds, bats, and other taxa sustain high mass-specific metabolic rates alongside long lifespans, and phylogenetic analyses break the fixed lifetime-energy-expenditure rule ([Speakman, 2005, J Exp Biol](https://pubmed.ncbi.nlm.nih.gov/15855403/); [Hulbert et al., 2007, Physiol Rev](https://pubmed.ncbi.nlm.nih.gov/17928583/)); (3) human fat-free-mass-adjusted metabolic energy expenditure declines after infancy to age ~20, stabilizes across adulthood (20–60 y), and declines again in older adults (>60 y; [Pontzer et al., 2021, Science](https://pubmed.ncbi.nlm.nih.gov/34385400/)); and (4) malignant tumors typically exhibit higher water content and prolonged proton NMR T1 and T2 relaxation times relative to many normal adult tissues ([Damadian, 1971, Science](https://pubmed.ncbi.nlm.nih.gov/5544870/); [Kiricuta & Simplăceanu, 1975, Cancer Res](https://pubmed.ncbi.nlm.nih.gov/1120306/)). Refuted components: (1) aging does **NOT** involve a decrease in thermodynamic or molecular entropy ('progressive freezing/crystallization')—Peat conflates Zotin's declining **specific rate of entropy production** (metabolic heat/respiration intensity, d_iS/dt; [Zotin & Zotin, 1997, Int J Dev Biol](https://pubmed.ncbi.nlm.nih.gov/9449468/)) with thermodynamic state entropy (S), whereas biological aging is overwhelmingly characterized by **increasing molecular, genomic, proteomic, and epigenetic entropy/disorder** ([Hayflick, 2007, PLoS Genet](https://pubmed.ncbi.nlm.nih.gov/18085826/); [Hannum et al., 2013, Mol Cell](https://pubmed.ncbi.nlm.nih.gov/23177740/); [López-Otín et al., 2023, Cell](https://pubmed.ncbi.nlm.nih.gov/36599349/)); and (2) prolonged tumor T1/T2 relaxation times are not cancer-specific or proof of an undifferentiated intracellular 'mobile water phase' ([Bottomley et al., 1987, Med Phys](https://pubmed.ncbi.nlm.nih.gov/3031439/)).",
+      "mechanism_rationale": "Peat's mechanism is partially right in recognizing open-system dissipative energy flow, declining mass-specific energy expenditure in development and late adulthood ([Pontzer et al., 2021, Science](https://pubmed.ncbi.nlm.nih.gov/34385400/)), and elevated tissue water content contributing to longer NMR relaxation times in tumors and embryos ([Damadian, 1971, Science](https://pubmed.ncbi.nlm.nih.gov/5544870/); [Kiricuta & Simplăceanu, 1975, Cancer Res](https://pubmed.ncbi.nlm.nih.gov/1120306/)). However, two core physical claims are mistaken: (1) conflating Zotin's Prigogine-Wiame decline in **specific entropy production rate** (heat output per gram; [Zotin & Zotin, 1997, Int J Dev Biol](https://pubmed.ncbi.nlm.nih.gov/9449468/)) with a decrease in structural **entropy** directly contradicts modern aging biology, which documents progressive loss of molecular fidelity and rising entropy across all hallmarks of aging ([Hayflick, 2007, PLoS Genet](https://pubmed.ncbi.nlm.nih.gov/18085826/); [López-Otín et al., 2023, Cell](https://pubmed.ncbi.nlm.nih.gov/36599349/)); and (2) standard MRI biophysics shows pathological T1/T2 prolongation reflects total water fraction, extracellular edema, necrosis, vascularity, and lower macromolecular concentration—overlapping non-malignant edema and inflammation—rather than Ling/Szent-Györgyi-style loss of intracellular bulk water ordering ([Bottomley et al., 1987, Med Phys](https://pubmed.ncbi.nlm.nih.gov/3031439/)).",
+      "field_first_primary_year": 1971,
+      "field_consensus_year": 2005,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Tumor NMR T1/T2 prolongation and water-content correlations were published in 1971–1975 ([Damadian, 1971, Science](https://pubmed.ncbi.nlm.nih.gov/5544870/); [Kiricuta & Simplăceanu, 1975, Cancer Res](https://pubmed.ncbi.nlm.nih.gov/1120306/)), comprehensive MRI relaxation pathology reviews appeared in 1987 ([Bottomley et al., 1987, Med Phys](https://pubmed.ncbi.nlm.nih.gov/3031439/)), Zotin's Prigogine-Wiame ontogenesis framework dated to 1969–1997 ([Zotin & Zotin, 1997, Int J Dev Biol](https://pubmed.ncbi.nlm.nih.gov/9449468/)), and modern refutation of Pearl's rate-of-living theory consolidated by 2005–2007 ([Speakman, 2005, J Exp Biol](https://pubmed.ncbi.nlm.nih.gov/15855403/); [Hulbert et al., 2007, Physiol Rev](https://pubmed.ncbi.nlm.nih.gov/17928583/))—all prior to or concurrent with Peat's earliest verified Wayback date (2007-12-29; range 1995–2007).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Speakman, 2005, J Exp Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15855403/",
+          "doi": "10.1242/jeb.01556",
+          "pmid": "15855403",
+          "pub_year": 2005,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Landmark comparative energetics synthesis dismantling Raymond Pearl's universal rate-of-living theory of aging.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hulbert et al., 2007, Physiol Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17928583/",
+          "doi": "10.1152/physrev.00047.2006",
+          "pmid": "17928583",
+          "pub_year": 2007,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Physiological Reviews synthesis showing rate-of-living fails across birds, bats, and mammals, highlighting membrane peroxidation/oxidative mechanisms.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Pontzer et al., 2021, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34385400/",
+          "doi": "10.1126/science.abe5017",
+          "pmid": "34385400",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Doubly-labeled-water life-course study (age 8 d to 95 y): fat-free-mass-adjusted expenditure declines from infancy to age 20, plateaus from 20–60 y (NOT continuous decline across adulthood), and declines after age 60.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Zotin & Zotin, 1997, Int J Dev Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9449468/",
+          "doi": null,
+          "pmid": "9449468",
+          "pub_year": 1997,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_mechanism",
+          "notes": "Zotin's own English summary proving his theory describes declining specific ENTROPY PRODUCTION (heat/respiration rate), NOT declining thermodynamic state entropy.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hayflick, 2007, PLoS Genet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18085826/",
+          "doi": "10.1371/journal.pgen.0030220",
+          "pmid": "18085826",
+          "pub_year": 2007,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Articulates the biogerontological consensus that aging results from progressive loss of molecular fidelity (INCREASING molecular entropy) once repair falls short.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hannum et al., 2013, Mol Cell",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23177740/",
+          "doi": "10.1016/j.molcel.2012.10.016",
+          "pmid": "23177740",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Demonstrated human blood DNA methylomes undergo quantitative age-related drift and rising epigenetic entropy across 656 individuals aged 19–101.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "López-Otín et al., 2023, Cell",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36599349/",
+          "doi": "10.1016/j.cell.2022.11.001",
+          "pmid": "36599349",
+          "pub_year": 2023,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_mechanism",
+          "notes": "Modern consensus of 12 hallmarks of aging (genomic instability, epigenetic drift, loss of proteostasis, mitochondrial dysfunction), refuting 'decreasing entropy / crystallization' models.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Damadian, 1971, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/5544870/",
+          "doi": "10.1126/science.171.3976.1151",
+          "pmid": "5544870",
+          "pub_year": 1971,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Seminal Science report showing malignant rat tumors have significantly longer proton NMR T1 and T2 relaxation times than normal adult organs.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kiricuta & Simplăceanu, 1975, Cancer Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1120306/",
+          "doi": null,
+          "pmid": "1120306",
+          "pub_year": 1975,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Confirmed strong correlation between elevated tissue water content (80–93%) and prolonged NMR T1/T2 in both tumors and embryonic/neonatal rat tissues.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bottomley et al., 1987, Med Phys",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3031439/",
+          "doi": "10.1118/1.596111",
+          "pmid": "3031439",
+          "pub_year": 1987,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Comprehensive review of pathological 1H NMR relaxation showing tumor T1/T2 overlaps non-malignant edema/inflammation and reflects tissue water content/compartmentalization rather than cancer-specific water ordering.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Speakman JR[Author] AND 2005[PDAT]) OR (Hulbert AJ[Author] AND 2007[PDAT]) OR (Pontzer H[Author] AND 2021[PDAT] AND \"Daily energy expenditure\")",
+          "result_count": 3,
+          "summary": "Retrieved Speakman (2005), Hulbert et al. (2007), and Pontzer et al. (2021, Science)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Hayflick L[Author] AND 2007[PDAT] AND Entropy) OR (Lopez-Otin C[Author] AND 2023[PDAT] AND \"Hallmarks of aging\") OR (Hannum G[Author] AND 2013[PDAT])",
+          "result_count": 3,
+          "summary": "Retrieved Hayflick (2007), Hannum et al. (2013), and López-Otín et al. (2023, Cell)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Damadian R[Author] AND 1971[PDAT] AND \"Tumor detection\") OR (Bottomley PA[Author] AND 1987[PDAT]) OR (Kiricuta IC[Author] AND 1975[PDAT])",
+          "result_count": 3,
+          "summary": "Retrieved Damadian (1971, Science), Kiricuta & Simplăceanu (1975, Cancer Res), and Bottomley et al. (1987, Med Phys)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0572",
+      "proposed_mechanism": "Environmental stress, aging, and insufficient CO2 increase methylation (and altered acetylation) of DNA and histones, stabilizing non-regenerating cells while silencing genes such as p53 and locking in restrictive epigenetic imprints.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "Modern epigenetics confirms that prenatal nutrition, early-life/adult stress, and aging produce durable DNA methylation and histone modifications linked to metabolic, psychiatric, and neoplastic risk—but directly refutes Peat's unidirectional claim that aging/stress simply 'increase DNA methylation,' his claim that p53 silencing and Prader-Willi/Angelman syndromes are chiefly driven by stress-induced hypermethylation, and his broad claims of mammalian transgenerational inheritance of acquired brain size/intelligence. Confirmed biology: maternal care and prenatal famine leave persistent epigenetic marks in offspring ([Weaver et al., 2004, Nat Neurosci](https://pubmed.ncbi.nlm.nih.gov/15220929/); [Heijmans et al., 2008, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/18955703/)), childhood trauma alters stress-gene methylation influencing PTSD risk ([Klengel et al., 2013, Nat Neurosci](https://pubmed.ncbi.nlm.nih.gov/23201972/)), monozygotic twins diverge epigenetically across life ([Fraga et al., 2005, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/16009939/)), predictable CpG-methylation clocks track human aging ([Horvath, 2013, Genome Biol](https://pubmed.ncbi.nlm.nih.gov/24138928/)), and aberrant promoter hypermethylation silences selected tumor suppressors in cancer ([Esteller, 2008, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/18337604/)). Refuted specifics: (1) human aging causes **GLOBAL DNA HYPOMETHYLATION** (centenarian whole-genome bisulfite sequencing shows significantly *lower* DNA methylation than newborns across all genomic compartments, alongside focal CpG-island hypermethylation; [Heyn et al., 2012, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/22689993/))—and Peat's own cited paper ([Bork et al., 2010, Aging Cell](https://pubmed.ncbi.nlm.nih.gov/19895632/)) likewise found MORE hypomethylated than hypermethylated CpGs with aging (349 hypo vs 295 hyper), while prenatal Dutch Hunger Winter famine caused *hypo*methylation of *IGF2* ([Heijmans et al., 2008, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/18955703/)) and trauma caused *de*methylation of *FKBP5* ([Klengel et al., 2013, Nat Neurosci](https://pubmed.ncbi.nlm.nih.gov/23201972/)); (2) **Prader-Willi and Angelman syndromes** stem predominantly from 15q11.2–q13 chromosomal deletions (65–75%) or uniparental disomy (20–30%), with primary imprinting-center methylation defects accounting for only 1–3% ([Cassidy et al., 2012, Genet Med](https://pubmed.ncbi.nlm.nih.gov/22237428/)); (3) **TP53** is inactivated in human cancers overwhelmingly by **somatic coding mutations/deletions**, not promoter methylation ([Olivier et al., 2010, Cold Spring Harb Perspect Biol](https://pubmed.ncbi.nlm.nih.gov/20182602/)); and (4) true **transgenerational** (multigenerational germline) epigenetic inheritance of acquired adaptations in mammals remains largely unestablished due to extensive embryonic/germline epigenetic reprogramming ([Heard & Martienssen, 2014, Cell](https://pubmed.ncbi.nlm.nih.gov/24679529/)).",
+      "mechanism_rationale": "Peat's causal mechanism—that environmental stress, aging, and **insufficient CO2** unidirectionally increase DNA/histone methylation to stabilize non-regenerating cells while silencing p53 and locking in transgenerational imprints—is wrong. First, aging, famine, and psychological trauma drive complex bidirectional remodeling dominated globally by **hypomethylation/demethylation** (as seen in centenarian WGBS [Heyn et al., 2012, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/22689993/), *IGF2* famine exposure [Heijmans et al., 2008, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/18955703/), *FKBP5* trauma [Klengel et al., 2013, Nat Neurosci](https://pubmed.ncbi.nlm.nih.gov/23201972/), and Peat's own cited MSC aging study [Bork et al., 2010, Aging Cell](https://pubmed.ncbi.nlm.nih.gov/19895632/)), not a unidirectional protective methylation increase. Second, TP53 loss in cancer is overwhelmingly driven by somatic point mutations/deletions rather than DNA hypermethylation ([Olivier et al., 2010, Cold Spring Harb Perspect Biol](https://pubmed.ncbi.nlm.nih.gov/20182602/)). Third, there is no primary molecular evidence that CO2 unavailability triggers defensive mammalian DNA methylation (nor do mammalian oocytes broadly escape germline reprogramming to transmit acquired intelligence/brain-size methylation; [Heard & Martienssen, 2014, Cell](https://pubmed.ncbi.nlm.nih.gov/24679529/)).",
+      "field_first_primary_year": 1998,
+      "field_consensus_year": 2008,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "DNA-methylation-guided chromatin repression ([Nan et al., 1998, Nature](https://pubmed.ncbi.nlm.nih.gov/9620804/)), maternal-behavior epigenetic programming ([Weaver et al., 2004, Nat Neurosci](https://pubmed.ncbi.nlm.nih.gov/15220929/)), twin lifetime epigenetic drift ([Fraga et al., 2005, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/16009939/)), cancer epigenetics ([Esteller, 2008, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/18337604/)), and prenatal-famine epigenetic persistence ([Heijmans et al., 2008, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/18955703/)) were already established or emerging concurrently by Peat's earliest verified Wayback date (2008-03-16; range 1998–2008). Conversely, his idiosyncratic CO2-deficiency and unidirectional aging-hypermethylation hypotheses were contradicted both by subsequent centenarian WGBS ([Heyn et al., 2012, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/22689993/)) and by his own cited 2009/2010 aging study ([Bork et al., 2010, Aging Cell](https://pubmed.ncbi.nlm.nih.gov/19895632/)).",
+      "own_source_contradiction_note": "[SRC-0935] Bork et al. (2010/epub Nov 2009, PMID 19895632, PMC2814091) directly contradict Peat's claim that 'With aging, DNA methylation is increased': full-text microarray profiling of human MSCs showed overall methylation patterns were maintained with MORE CpG sites hypomethylated than hypermethylated in both elderly vs young donors (349 hypomethylated vs 295 hypermethylated) and replicative senescence (55 hypomethylated vs 29 hypermethylated).",
+      "evidence": [
+        {
+          "citation_label": "Nan et al., 1998, Nature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9620804/",
+          "doi": "10.1038/30764",
+          "pmid": "9620804",
+          "pub_year": 1998,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Demonstrated MeCP2 recruits an mSin3A/HDAC complex to methylated DNA, linking DNA methylation to histone deacetylation and transcriptional silencing.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Weaver et al., 2004, Nat Neurosci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15220929/",
+          "doi": "10.1038/nn1276",
+          "pmid": "15220929",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Landmark study proving maternal care alters offspring hippocampal glucocorticoid receptor promoter DNA methylation and histone acetylation persistently into adulthood.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Fraga et al., 2005, Proc Natl Acad Sci U S A",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16009939/",
+          "doi": "10.1073/pnas.0500398102",
+          "pmid": "16009939",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Demonstrated monozygotic twins are epigenetically nearly indistinguishable in youth but diverge progressively in DNA methylation and histone acetylation with aging and different environments.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Heijmans et al., 2008, Proc Natl Acad Sci U S A",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18955703/",
+          "doi": "10.1073/pnas.0806560105",
+          "pmid": "18955703",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Dutch Hunger Winter sibling study proving prenatal famine leaves epigenetic marks 60 years later—specifically LESS (hypo)methylation at IGF2, contradicting unidirectional hypermethylation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Klengel et al., 2013, Nat Neurosci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23201972/",
+          "doi": "10.1038/nn.3275",
+          "pmid": "23201972",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Proved childhood trauma induces allele-specific FKBP5 DNA DEMETHYLATION mediating long-term stress-axis dysregulation and PTSD/psychiatric risk.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Heyn et al., 2012, Proc Natl Acad Sci U S A",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22689993/",
+          "doi": "10.1073/pnas.1120658109",
+          "pmid": "22689993",
+          "pub_year": 2012,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Whole-genome bisulfite sequencing proving centenarians have LOWER global DNA methylation than newborns across all genomic compartments (with focal CpG-island hypermethylation).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bork et al., 2010, Aging Cell",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19895632/",
+          "doi": "10.1111/j.1474-9726.2009.00535.x",
+          "pmid": "19895632",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Peat's own cited MSC aging study (epub Nov 2009): overall methylation patterns were maintained, with MORE CpGs hypomethylated than hypermethylated in aging (349 vs 295) and senescence (55 vs 29).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Horvath, 2013, Genome Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24138928/",
+          "doi": "10.1186/gb-2013-14-10-r115",
+          "pmid": "24138928",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Multi-tissue DNA methylation age predictor across 8,000 samples showing bidirectional site-specific methylation trajectories during aging.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Esteller, 2008, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18337604/",
+          "doi": "10.1056/NEJMra072067",
+          "pmid": "18337604",
+          "pub_year": 2008,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Reviews cancer epigenetics characterized by global DNA hypomethylation alongside promoter CpG-island hypermethylation of selected tumor-suppressor genes.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Olivier et al., 2010, Cold Spring Harb Perspect Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20182602/",
+          "doi": "10.1101/cshperspect.a001008",
+          "pmid": "20182602",
+          "pub_year": 2010,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_mechanism",
+          "notes": "Establishes that TP53 inactivation in human cancers occurs overwhelmingly via somatic coding mutations and deletions rather than promoter DNA hypermethylation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Cassidy et al., 2012, Genet Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22237428/",
+          "doi": "10.1038/gim.0b013e31822bead0",
+          "pmid": "22237428",
+          "pub_year": 2012,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Clinical genetics review showing Prader-Willi syndrome is caused by 15q11.2-q13 paternal deletion (65–75%), maternal UPD (20–30%), and primary imprinting defects in only 1–3%.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Heard & Martienssen, 2014, Cell",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24679529/",
+          "doi": "10.1016/j.cell.2014.02.045",
+          "pmid": "24679529",
+          "pub_year": 2014,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_mechanism",
+          "notes": "Authoritative Cell review concluding mammalian germline epigenetic reprogramming severely limits true transgenerational inheritance of environmentally acquired traits.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Heijmans BT[Author] AND 2008[PDAT] AND famine) OR (Weaver IC[Author] AND 2004[PDAT] AND \"maternal behavior\") OR (Klengel T[Author] AND 2013[PDAT] AND FKBP5)",
+          "result_count": 3,
+          "summary": "Retrieved Weaver et al. (2004), Heijmans et al. (2008), and Klengel et al. (2013)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Heyn H[Author] AND 2012[PDAT] AND centenarians) OR (Horvath S[Author] AND 2013[PDAT]) OR (Fraga MF[Author] AND 2005[PDAT] AND twins)",
+          "result_count": 3,
+          "summary": "Retrieved Fraga et al. (2005), Heyn et al. (2012, PNAS), and Horvath (2013, Genome Biol)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Olivier M[Author] AND 2010[PDAT] AND TP53) OR (Esteller M[Author] AND 2008[PDAT] AND \"N Engl J Med\") OR (Cassidy SB[Author] AND 2012[PDAT] AND \"Prader-Willi\") OR (Heard E[Author] AND 2014[PDAT])",
+          "result_count": 4,
+          "summary": "Retrieved Esteller (2008, NEJM), Olivier et al. (2010), Cassidy et al. (2012), and Heard & Martienssen (2014, Cell)."
+        }
+      ]
+    }
+  ]
+}

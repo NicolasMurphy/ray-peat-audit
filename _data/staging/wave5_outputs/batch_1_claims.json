@@ -1,0 +1,2114 @@
+{
+  "verdicts": [
+    {
+      "claim_id": "CLM-0589",
+      "proposed_mechanism": "Suppressing gut bacterial endotoxin relieves hepatic endotoxin stress, restoring liver estrogen inactivation (glucuronidation) and blood glucose maintenance so cortisol falls and progesterone rises.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "One component of this bare claim is supported by human clinical pharmacology: oral broad-spectrum beta-lactam antibiotics (specifically ampicillin) transiently lower urinary and plasma *conjugated* estrogen concentrations in pregnant women ([Tikkanen et al., 1973, Br Med J](https://pubmed.ncbi.nlm.nih.gov/4704532/); [Adlercreutz et al., 1975, Acta Endocrinol](https://pubmed.ncbi.nlm.nih.gov/1242569/); [Adlercreutz et al., 1977, Am J Obstet Gynecol](https://pubmed.ncbi.nlm.nih.gov/324286/)), and gut microbiota perturbation can reduce circulating estrogens ([Baker et al., 2017, Maturitas](https://pubmed.ncbi.nlm.nih.gov/28778332/)). However, the remaining hormonal claims are unsupported or contradicted by human data: in the controlled pregnancy trial measuring both estrogens and progesterone simultaneously, ampicillin reduced plasma conjugated estrogens but produced no consistent change in unconjugated estrone, estradiol, estriol, or plasma progesterone ([Adlercreutz et al., 1977, Am J Obstet Gynecol](https://pubmed.ncbi.nlm.nih.gov/324286/)). Similarly, no clinical evidence shows that penicillin or broad-spectrum antibiotics reliably lower blood cortisol while raising progesterone in women or rats; while gut bacteria can generate glucocorticoid metabolites that inhibit 11beta-HSD and influence blood pressure in rodent hypertension models ([Morris & Brem, 2019, Physiol Genomics](https://pubmed.ncbi.nlm.nih.gov/30681907/)), antibiotics do not induce a generalized cortisol-lowering, progesterone-elevating endocrine shift.",
+      "mechanism_rationale": "Peat's proposed mechanism—that antibiotics lower intestinal endotoxin to relieve hepatic stress and restore liver estrogen glucuronidation and blood-glucose maintenance—is directly contradicted by established enterohepatic physiology. Ampicillin reduces urinary and plasma conjugated estrogens not by increasing hepatic glucuronidation, but by depleting gut bacteria that secrete beta-glucuronidase, thereby blocking *intestinal* deconjugation and enterohepatic reabsorption of biliary estrogen conjugates and causing a sharp increase in fecal estrogen excretion ([Adlercreutz et al., 1976, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/956337/); [Adlercreutz et al., 1979, Contraception](https://pubmed.ncbi.nlm.nih.gov/389544/)). Modern estrobolome research confirms that gut microbial beta-glucuronidase deconjugation—not relief of hepatic endotoxin suppression of glucuronidation—is the primary microbial mechanism governing circulating estrogen bioavailability ([Baker et al., 2017, Maturitas](https://pubmed.ncbi.nlm.nih.gov/28778332/); [Hu et al., 2023, Gut Microbes](https://pubmed.ncbi.nlm.nih.gov/37559394/)).",
+      "field_first_primary_year": 1973,
+      "field_consensus_year": 1979,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Antibiotic-induced reductions in conjugated estrogens were discovered in 1973–1977, and both the true mechanism (suppression of intestinal microbial deconjugation and enterohepatic recycling) and the absence of any consistent rise in plasma progesterone were already established by 1976–1979 ([Tikkanen et al., 1973, Br Med J](https://pubmed.ncbi.nlm.nih.gov/4704532/); [Adlercreutz et al., 1976, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/956337/); [Adlercreutz et al., 1977, Am J Obstet Gynecol](https://pubmed.ncbi.nlm.nih.gov/324286/); [Adlercreutz et al., 1979, Contraception](https://pubmed.ncbi.nlm.nih.gov/389544/))—roughly two decades before Peat's 1995–2007 bare assertions attributing the phenomenon to hepatic endotoxin relief and claiming progesterone rises while cortisol falls.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Tikkanen et al., 1973, Br Med J",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/4704532/",
+          "doi": "10.1136/bmj.2.5862.369",
+          "pmid": "4704532",
+          "pub_year": 1973,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Early human report documenting antibiotic effects on estrogen metabolism.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Adlercreutz et al., 1975, Acta Endocrinol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1242569/",
+          "doi": "10.1530/acta.0.0800551",
+          "pmid": "1242569",
+          "pub_year": 1975,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Ampicillin (2 g/day) transiently lowered urinary excretion of 12 estrogens in pregnant women via disrupted enterohepatic circulation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Adlercreutz et al., 1976, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/956337/",
+          "doi": "10.1210/jcem-43-3-497",
+          "pmid": "956337",
+          "pub_year": 1976,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Demonstrated ampicillin suppresses intestinal bacterial estrogen deconjugation and sharply increases fecal estrogen excretion.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Adlercreutz et al., 1977, Am J Obstet Gynecol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/324286/",
+          "doi": "10.1016/0002-9378(77)90620-2",
+          "pmid": "324286",
+          "pub_year": 1977,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Ampicillin transiently lowered plasma conjugated estrogens in pregnant women but caused no consistent change in unconjugated estrogens or plasma progesterone.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Adlercreutz et al., 1979, Contraception",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/389544/",
+          "doi": "10.1016/0010-7824(79)90094-5",
+          "pmid": "389544",
+          "pub_year": 1979,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Review establishing enterohepatic microbial deconjugation as the mechanism of antimicrobial effects on steroid levels.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Baker et al., 2017, Maturitas",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28778332/",
+          "doi": "10.1016/j.maturitas.2017.06.025",
+          "pmid": "28778332",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Modern review confirming gut microbial beta-glucuronidase deconjugation governs circulating estrogen availability.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hu et al., 2023, Gut Microbes",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37559394/",
+          "doi": "10.1080/19490976.2023.2236749",
+          "pmid": "37559394",
+          "pub_year": 2023,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Review detailing gut microbial beta-glucuronidase regulation of female estrogen homeostasis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Morris & Brem, 2019, Physiol Genomics",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30681907/",
+          "doi": "10.1152/physiolgenomics.00115.2018",
+          "pmid": "30681907",
+          "pub_year": 2019,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Reviews gut bacterial metabolism of glucocorticoids into 11beta-HSD inhibitors affecting rodent blood pressure; does not show systemic cortisol fall and progesterone rise.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Adlercreutz[Author] OR Martin F[Author] OR Willman[Author]) AND ampicillin AND (estrogen OR estriol OR progesterone)",
+          "result_count": 5,
+          "summary": "Retrieved Adlercreutz 1973-1979 human ampicillin trials proving enterohepatic deconjugation mechanism and no consistent progesterone change."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "estrobolome[tiab] AND estrogen[tiab] AND review[pt]",
+          "result_count": 4,
+          "summary": "Retrieved Baker et al. (2017) and Hu et al. (2023) confirming gut microbial beta-glucuronidase mechanism."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(penicillin OR ampicillin OR antibiotics) AND (cortisol OR corticosterone) AND progesterone AND (rat OR women)",
+          "result_count": 3,
+          "summary": "Retrieved Morris & Brem (2019); no human or rat trials confirm penicillin reliably lowers cortisol while raising progesterone."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0615",
+      "proposed_mechanism": "High progesterone and other pregnancy hormones reverse estrogen-induced collagen stiffening and connective-tissue aging.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "Large-scale demographic meta-analyses partially support one narrow element of this vague/bare thesis: compared with nulliparity, moderate parity is associated with lower all-cause and cardiovascular mortality. Across 18 prospective cohort studies (2,813,418 participants), nulliparous individuals had higher all-cause mortality than parous individuals (RR 1.19, 95% CI 1.03–1.38; [Zeng et al., 2016, Sci Rep](https://pubmed.ncbi.nlm.nih.gov/26758416/)). However, the claim that women's lifespan increases *in proportion to the number of pregnancies* is directly refuted: both all-cause mortality ([Zeng et al., 2016, Sci Rep](https://pubmed.ncbi.nlm.nih.gov/26758416/)) and cardiovascular mortality (994,810 participants; [Lv et al., 2015, Sci Rep](https://pubmed.ncbi.nlm.nih.gov/26299306/)) exhibit a highly significant *nonlinear* (J-/U-shaped, P for nonlinearity < 0.0001) relationship, with lowest risk at moderate parity (peaking around 3–4 births) rather than rising linearly with frequent pregnancies. Furthermore, Zeng et al. (2016) observed the inverse moderate-parity mortality association in *both women and men*, pointing strongly to health selection and socioeconomic confounding rather than pregnancy hormones. On connective tissue, repeated childbirth weakens rather than rejuvenates pelvic-floor collagen ([Weintraub et al., 2020, Int Braz J Urol](https://pubmed.ncbi.nlm.nih.gov/31851453/)), and classic 1960s Hungarian collagen-aging experiments (Árvay & Takács) actually reported pregnancy *accelerated* collagen aging rather than reversing it; no modern clinical or animal evidence validates Peat's unnamed continual-breeding anti-rigidity claim or linear Hungarian longevity records.",
+      "mechanism_rationale": "Peat's mechanistic premise—that estrogen causes collagen/connective-tissue aging and pregnancy progesterone reverses estrogen-induced stiffening—is contradicted by human dermatological and endocrine physiology. Postmenopausal *estrogen deficiency* accelerates dermal collagen loss, skin thinning, and loss of elasticity, whereas postmenopausal estrogen replacement *increases* dermal collagen content, thickness, and elasticity ([Calleja-Agius et al., 2007, Menopause Int](https://pubmed.ncbi.nlm.nih.gov/17540135/); [Thornton, 2013, Dermatoendocrinol](https://pubmed.ncbi.nlm.nih.gov/24194966/); [Viscomi et al., 2025, J Cosmet Dermatol](https://pubmed.ncbi.nlm.nih.gov/40847905/)). Similarly, estrogen preserves collagen-rich intervertebral disc homeostasis after menopause ([Calleja-Agius et al., 2009, Menopause Int](https://pubmed.ncbi.nlm.nih.gov/19723683/)). Moreover, because the moderate-parity survival advantage occurs in men as well as women ([Zeng et al., 2016, Sci Rep](https://pubmed.ncbi.nlm.nih.gov/26758416/)), gestational progesterone reversing estrogen-driven collagen aging cannot explain the demographic pattern.",
+      "field_first_primary_year": 1964,
+      "field_consensus_year": null,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Classic collagen-aging research began in the 1950s–1960s ([Verzár, 1964, Int Rev Connect Tissue Res](https://pubmed.ncbi.nlm.nih.gov/5334763/)), and subsequent large cohort meta-analyses confirmed a nonlinear (moderate-parity) survival curve affecting both sexes ([Lv et al., 2015, Sci Rep](https://pubmed.ncbi.nlm.nih.gov/26299306/); [Zeng et al., 2016, Sci Rep](https://pubmed.ncbi.nlm.nih.gov/26758416/)). Peat's 2000–2008 thesis that repeated pregnancies linearly extend lifespan by allowing progesterone to reverse estrogen-induced collagen aging remains an idiosyncratic hypothesis never adopted by gerontology, demography, or dermatology.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Verzár, 1964, Int Rev Connect Tissue Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/5334763/",
+          "doi": "10.1016/b978-1-4831-6751-0.50012-4",
+          "pmid": "5334763",
+          "pub_year": 1964,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Foundational review on collagen fiber cross-linking and aging.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Zeng et al., 2016, Sci Rep",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26758416/",
+          "doi": "10.1038/srep19351",
+          "pmid": "26758416",
+          "pub_year": 2016,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Dose-response meta-analysis of 18 cohorts (2.81M men and women) finding a nonlinear (P<0.0001) mortality curve favoring moderate parity in both sexes, refuting linear pregnancy-proportional longevity.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lv et al., 2015, Sci Rep",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26299306/",
+          "doi": "10.1038/srep13411",
+          "pmid": "26299306",
+          "pub_year": 2015,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Dose-response meta-analysis (994,810 participants) showing nonlinear CVD mortality reduction peaking at parity 4 rather than increasing linearly.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Calleja-Agius et al., 2007, Menopause Int",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17540135/",
+          "doi": "10.1258/175404507780796325",
+          "pmid": "17540135",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Shows menopausal estrogen deficiency causes skin collagen atrophy while postmenopausal estrogen increases collagen content, thickness, and elasticity.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Thornton, 2013, Dermatoendocrinol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24194966/",
+          "doi": "10.4161/derm.23872",
+          "pmid": "24194966",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Establishes that estrogen insufficiency decreases skin collagen and elasticity, whereas estrogen replacement delays skin aging.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Viscomi et al., 2025, J Cosmet Dermatol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40847905/",
+          "doi": "10.1111/jocd.70393",
+          "pmid": "40847905",
+          "pub_year": 2025,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Confirms menopausal estrogen decline reduces collagen production and HRT restores dermal collagen synthesis and elasticity.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Calleja-Agius et al., 2009, Menopause Int",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19723683/",
+          "doi": "10.1258/mi.2009.009016",
+          "pmid": "19723683",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Documents estrogen's protective maintenance of collagen-rich intervertebral discs after menopause.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Weintraub et al., 2020, Int Braz J Urol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31851453/",
+          "doi": "10.1590/S1677-5538.IBJU.2018.0581",
+          "pmid": "31851453",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Notes childbirth and menopause weaken pelvic floor connective-tissue collagen.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(parity[ti] OR \"number of children\"[ti] OR \"number of pregnancies\") AND (mortality[ti] OR longevity[ti] OR lifespan[ti]) AND (\"meta-analysis\"[pt] OR \"systematic review\"[pt] OR review[pt])",
+          "result_count": 5,
+          "summary": "Retrieved Zeng et al. (2016) and Lv et al. (2015) dose-response meta-analyses showing nonlinear U/J-shaped parity-mortality curves."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(estrogen OR estradiol) AND \"collagen\"[tiab] AND (postmenopausal OR menopause) AND (skin OR connective) AND (review[pt] OR trial)",
+          "result_count": 5,
+          "summary": "Retrieved Thornton (2013), Calleja-Agius et al. (2007), and Viscomi et al. (2025) showing estrogen prevents menopausal collagen loss."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Hungarian\" parity longevity women \"number of pregnancies\" lifespan demographic study OR \"Arvay\" \"Takacs\" pregnancy collagen aging",
+          "result_count": 5,
+          "summary": "Confirmed 1960s Hungarian researchers Árvay & Takács actually hypothesized pregnancy accelerated collagen aging; no modern confirmation of linear Hungarian longevity records."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0752",
+      "proposed_mechanism": "Prolonged cumulative estrogen exposure from puberty onward produces menopause (in bottom bibliography, via free-radical-mediated catechol-estrogen destruction of hypothalamic arcuate beta-endorphin neurons and impaired LH/pituitary-hypothalamic regulation), with unopposed postmenopausal tissue-bound estrogen causing even greater harm.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "This thesis conflates rodent neuroendocrine reproductive senescence with human menopause and directly contradicts one of its own key cited sources. In rodents, age-related disruption of the hypothalamic-pituitary axis genuinely acts as a major pacemaker alongside ovarian aging: cumulative cyclic or pharmacologic estradiol exposure alters arcuate-nucleus synaptology and beta-endorphin neurons, contributing to attenuated LH surges and constant estrus ([Desjardins et al., 1992, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/1425446/); [Leedom et al., 1994, Ann N Y Acad Sci](https://pubmed.ncbi.nlm.nih.gov/7802419/); [Wise, 1999, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/10600782/)). However, Peat's categorical denial that menopause is caused by the ovaries running out of eggs or by estrogen deficiency is decisively refuted in humans—and even contradicted in rats by Peat's own cited ovarian-transplant experiment: [Sopelak & Butcher (1982, Biol Reprod)](https://pubmed.ncbi.nlm.nih.gov/6810966/) explicitly found that old rat ovaries had limited capacity to cycle in *either* young or old hosts and concluded that reduced ovarian follicle number plays a major role in reproductive decline (likely via reduced inhibin). In women, human menopause is fundamentally driven by exhaustion of the finite primordial ovarian follicle pool established in fetal life ([McGee & Hsueh, 2000, Endocr Rev](https://pubmed.ncbi.nlm.nih.gov/10782364/); [Hall, 2015, Endocrinol Metab Clin North Am](https://pubmed.ncbi.nlm.nih.gov/26316238/); [Robinson et al., 2024, Fertil Steril](https://pubmed.ncbi.nlm.nih.gov/37993053/)). Progressive loss of granulosa-cell inhibin-B and estradiol removes negative feedback, driving elevated FSH and LH—a sequence immediately reproduced by premature ovarian failure before age 40, where oocyte donation remains the sole successful fertility treatment ([van Kasteren, 2000, Ned Tijdschr Geneeskd](https://pubmed.ncbi.nlm.nih.gov/11086487/); [Dasgupta & Rehman, 2006, Minerva Ginecol](https://pubmed.ncbi.nlm.nih.gov/16498368/)). Even neuroendocrine researchers whom Peat cites describe menopause as 'multiple pacemakers' interacting with ovarian follicle depletion, never denying egg depletion ([Wise et al., 1996, Science](https://pubmed.ncbi.nlm.nih.gov/8658198/); [Balough et al., 2024, Nat Aging](https://pubmed.ncbi.nlm.nih.gov/39672896/)).",
+      "mechanism_rationale": "Peat's mechanism is partially right for a specific pharmacologic rodent model: high-dose estradiol valerate destroys ~60% of rat hypothalamic arcuate beta-endorphin neurons via catechol-estrogen free-radical oxidation in local peroxidase-positive astrocytes, preventable by vitamin E ([Desjardins et al., 1992, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/1425446/)), and repeated preovulatory estrogen surges remodel rat arcuate synapses ([Leedom et al., 1994, Ann N Y Acad Sci](https://pubmed.ncbi.nlm.nih.gov/7802419/)). However, extrapolating this pharmacologic rodent model as the sole cause of human menopause is mechanistically invalid: human postmenopausal gonadotropin elevation results primarily from ovarian follicular exhaustion and falling inhibin-B and estradiol negative feedback ([Dasgupta & Rehman, 2006, Minerva Ginecol](https://pubmed.ncbi.nlm.nih.gov/16498368/); [Hall, 2015, Endocrinol Metab Clin North Am](https://pubmed.ncbi.nlm.nih.gov/26316238/)). Furthermore, Peat's claim of persistent unopposed 'tissue-bound estrogen' causing progressive postmenopausal harm contradicts modern human intracrinology showing ovarian estradiol cessation lowers circulating E2 below active thresholds while peripheral tissues locally synthesize small intracellular amounts from declining adrenal DHEA ([Labrie et al., 2017, Menopause](https://pubmed.ncbi.nlm.nih.gov/28098598/)).",
+      "field_first_primary_year": 1982,
+      "field_consensus_year": null,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Dual ovarian-follicle and hypothalamic-pituitary contributions to rodent reproductive senescence were already characterized in the 1980s–1990s ([Sopelak & Butcher, 1982, Biol Reprod](https://pubmed.ncbi.nlm.nih.gov/6810966/); [Wise et al., 1996, Science](https://pubmed.ncbi.nlm.nih.gov/8658198/)). Peat's 1993–2007 thesis denying ovarian oocyte/follicle depletion in human menopause and attributing menopause exclusively to lifelong hypothalamic estrogen neurotoxicity remains a contrarian position never accepted by reproductive endocrinology.",
+      "own_source_contradiction_note": "[SRC-3191] Peat cites Sopelak & Butcher (1982, Biol Reprod, PMID 6810966) to deny follicle depletion and claim old ovaries cycle normally in young hosts while young ovaries fail in old hosts; in fact, Sopelak & Butcher found 75% of both young and old transplant recipients became acyclic, old ovaries had limited cycling capacity in either young or old hosts compared to young ovaries, and the authors explicitly concluded that reduced ovarian follicle/oocyte count plays a major role in reproductive decline (contradicting both phenomenon and mechanism).",
+      "evidence": [
+        {
+          "citation_label": "Sopelak & Butcher, 1982, Biol Reprod",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6810966/",
+          "doi": "10.1095/biolreprod27.1.29",
+          "pmid": "6810966",
+          "pub_year": 1982,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Peat's own cited ovarian-transplant rat study concluding reduced ovarian follicle/oocyte count plays a major role in reproductive senescence alongside hypothalamic-pituitary changes.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Desjardins et al., 1992, Endocrinology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1425446/",
+          "doi": "10.1210/endo.131.5.1425446",
+          "pmid": "1425446",
+          "pub_year": 1992,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Demonstrated pharmacologic estradiol valerate destroys 60% of rat arcuate beta-endorphin neurons via free radicals, prevented by vitamin E.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Leedom et al., 1994, Ann N Y Acad Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7802419/",
+          "doi": "10.1111/j.1749-6632.1994.tb55787.x",
+          "pmid": "7802419",
+          "pub_year": 1994,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Reviewed cumulative estrogen-driven synaptic remodeling in the aging rat hypothalamic arcuate nucleus.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Wise et al., 1996, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8658198/",
+          "doi": "10.1126/science.273.5271.67",
+          "pmid": "8658198",
+          "pub_year": 1996,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Framed menopause as 'multiple pacemakers' integrating ovarian and neuroendocrine aging rather than denying follicular depletion.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Wise, 1999, Am J Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10600782/",
+          "doi": "10.1152/ajpendo.1999.277.6.E965",
+          "pmid": "10600782",
+          "pub_year": 1999,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Reviewed neuroendocrine co-pacemaker desynchronization interacting with the ovary during menopausal transition.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "McGee & Hsueh, 2000, Endocr Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10782364/",
+          "doi": "10.1210/edrv.21.2.0394",
+          "pmid": "10782364",
+          "pub_year": 2000,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Establishes that depletion of the finite primordial ovarian follicle pool established early in life drives mammalian reproductive senescence.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "van Kasteren, 2000, Ned Tijdschr Geneeskd",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11086487/",
+          "doi": null,
+          "pmid": "11086487",
+          "pub_year": 2000,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Documents premature ovarian failure (FSH > 40 IU/L before age 40) and fertility restoration only via oocyte donation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Dasgupta & Rehman, 2006, Minerva Ginecol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16498368/",
+          "doi": null,
+          "pmid": "16498368",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Details early perimenopausal decline in ovarian inhibin-B followed by falling estradiol and marked FSH elevation alongside neuroendocrine interplay.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hall, 2015, Endocrinol Metab Clin North Am",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26316238/",
+          "doi": "10.1016/j.ecl.2015.05.010",
+          "pmid": "26316238",
+          "pub_year": 2015,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Authoritative review confirming human menopause stems from a waning ovarian follicle pool followed by cessation of ovarian estradiol secretion.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Labrie et al., 2017, Menopause",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28098598/",
+          "doi": "10.1097/GME.0000000000000808",
+          "pmid": "28098598",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Demonstrates postmenopausal ovarian estradiol cessation lowers circulating E2 while local intracellular steroids derive from declining adrenal DHEA.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Robinson et al., 2024, Fertil Steril",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37993053/",
+          "doi": "10.1016/j.fertnstert.2023.11.012",
+          "pmid": "37993053",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Confirms the long-lived postmitotic oocyte established in fetal life is the primary locus of female reproductive aging in women.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Balough et al., 2024, Nat Aging",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39672896/",
+          "doi": "10.1038/s43587-024-00769-y",
+          "pmid": "39672896",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Reviews physiological mouse reproductive aging involving both HPO-axis dysregulation and ovarian stroma/egg quantity-quality decline.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "menopause[ti] AND (\"ovarian\" OR \"follicle\" OR \"oocyte\") AND (\"hypothalamus\" OR \"neuroendocrine\") AND review[pt]",
+          "result_count": 5,
+          "summary": "Retrieved Hall (2015), Dasgupta & Rehman (2006), and Wise et al. (1996) defining follicular depletion with neuroendocrine co-pacemakers."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"reproductive aging\" OR \"reproductive senescence\") AND (rodent OR rat) AND (human OR primate) AND (hypothalamic OR ovarian) AND review[pt]",
+          "result_count": 5,
+          "summary": "Retrieved McGee & Hsueh (2000), Robinson et al. (2024), and Balough et al. (2024)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"oocyte donation\" OR \"egg donation\") AND postmenopausal AND (pregnancy OR fertility OR age)",
+          "result_count": 5,
+          "summary": "Retrieved van Kasteren (2000) on premature ovarian failure and oocyte donation."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0556",
+      "proposed_mechanism": "Without adequate sodium, serum albumin cannot retain water inside blood vessels, so fluid leaks into tissues (causing edema) while plasma volume shrinks; reduced renal perfusion then stimulates renin secretion to raise blood pressure, and reduced maternal blood volume starves the fetus of oxygen and nutrients.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Several background clinical observations in this compound thesis are real: preeclampsia involves contracted plasma volume (hypovolemia), vascular permeability, and proteinuria ([Saleh et al., 2016, Ther Adv Cardiovasc Dis](https://pubmed.ncbi.nlm.nih.gov/26755746/)), many essential hypertensives exhibit lower plasma volume and plasma-to-interstitial-fluid ratios ([Tarazi, 1976, Circ Res](https://pubmed.ncbi.nlm.nih.gov/773571/)), historical routine salt restriction during pregnancy does not prevent preeclampsia and has been abandoned ([Duley et al., 2005, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/16235411/)), and balanced energy/protein supplementation reduces stillbirth and small-for-gestational-age (SGA) births ([Ota et al., 2015, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/26031211/)). However, Peat's core therapeutic claims are directly refuted by gold-standard randomized clinical trial meta-analyses: (1) supplementing dietary salt does *not* lower blood pressure—across 85 RCTs spanning 0.4–7.6 g/d sodium ([Filippini et al., 2021, Circulation](https://pubmed.ncbi.nlm.nih.gov/33586450/)) and 133 RCTs in 12,197 adults ([Huang et al., 2020, BMJ](https://pubmed.ncbi.nlm.nih.gov/32094151/)), dietary sodium exhibits a direct, approximately linear dose-response relationship with systolic and diastolic BP (reducing sodium lowers BP, especially in hypertensives; increasing sodium raises it); (2) no RCT evidence shows increased salt prevents or cures preeclampsia ([Duley et al., 2005, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/16235411/)); and (3) high-protein supplementation alone does *not* prevent preeclampsia and actually *increases* SGA risk (RR 1.58, 95% CI 1.03–2.41; [Kramer & Kakuma, 2003, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/14583907/); [Ota et al., 2015, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/26031211/)).",
+      "mechanism_rationale": "Peat's mechanistic pathway is doubly refuted by modern renal and obstetric pathophysiology. First, despite maternal hypovolemia, circulating *renin-angiotensin-aldosterone system (RAAS) activity is markedly SUPPRESSED* in preeclampsia compared with normal pregnancy, proving compensatory renal renin secretion is *not* the cause of preeclamptic hypertension ([Saleh et al., 2016, Ther Adv Cardiovasc Dis](https://pubmed.ncbi.nlm.nih.gov/26755746/); [Kametas et al., 2022, Am J Obstet Gynecol](https://pubmed.ncbi.nlm.nih.gov/35177217/)). Instead, preeclampsia is initiated by defective trophoblastic remodeling of uterine spiral arteries causing placental ischemia and release of anti-angiogenic sFlt-1 (inactivating VEGF/PlGF), leading to widespread maternal endothelial injury, endothelin-1 vasoconstriction, and capillary leak ([Friedman et al., 1991, Clin Perinatol](https://pubmed.ncbi.nlm.nih.gov/1764879/); [Granger et al., 2001, Am J Hypertens](https://pubmed.ncbi.nlm.nih.gov/11411754/); [Sane et al., 2004, Angiogenesis](https://pubmed.ncbi.nlm.nih.gov/15609074/)). Second, in essential hypertension, even Peat's cited source ([Tarazi, 1976, Circ Res](https://pubmed.ncbi.nlm.nih.gov/773571/)) attributed low PV/IF ratios to increased venous resistance rather than sodium-deficient albumin failure, and showed hypervolemic hypertensives had higher exchangeable sodium and even higher peripheral resistance than hypovolemic patients.",
+      "field_first_primary_year": 1976,
+      "field_consensus_year": 1991,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "By 1991—well before Peat's 1996–2007 writings—obstetric medicine had already established abnormal spiral-artery placentation and endothelial injury as the core pathophysiology of preeclampsia ([Friedman et al., 1991, Clin Perinatol](https://pubmed.ncbi.nlm.nih.gov/1764879/)), abandoned routine pregnancy salt restriction without adopting high-salt therapy ([Duley et al., 2005, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/16235411/)), and demonstrated that dietary sodium reduction lowers—whereas excess sodium raises—adult blood pressure ([Huang et al., 2020, BMJ](https://pubmed.ncbi.nlm.nih.gov/32094151/); [Filippini et al., 2021, Circulation](https://pubmed.ncbi.nlm.nih.gov/33586450/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Tarazi, 1976, Circ Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/773571/",
+          "doi": "10.1161/01.res.38.6.73",
+          "pmid": "773571",
+          "pub_year": 1976,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Documents low plasma volume and PV/IF ratio in many essential hypertensives (attributed to venous resistance), but also hypervolemic hypertensives with high exchangeable sodium and higher peripheral resistance.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Friedman et al., 1991, Clin Perinatol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1764879/",
+          "doi": null,
+          "pmid": "1764879",
+          "pub_year": 1991,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Establishes incomplete spiral-artery trophoblast invasion, uteroplacental hypoperfusion, and maternal endothelial injury in preeclampsia.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Granger et al., 2001, Am J Hypertens",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11411754/",
+          "doi": "10.1016/s0895-7061(01)02086-6",
+          "pmid": "11411754",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Reviews placental ischemia-driven endothelial dysfunction, endothelin, thromboxane, and reduced NO in pregnancy-induced hypertension.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kramer & Kakuma, 2003, Cochrane Database Syst Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14583907/",
+          "doi": "10.1002/14651858.CD000032",
+          "pmid": "14583907",
+          "pub_year": 2003,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Cochrane review finding balanced energy/protein improves fetal growth, whereas high-protein supplementation alone is not beneficial and increases SGA risk.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Sane et al., 2004, Angiogenesis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15609074/",
+          "doi": "10.1007/s10456-004-2699-3",
+          "pmid": "15609074",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Documents elevated soluble VEGFR-1 (sFlt-1) neutralizing VEGF/PlGF in preeclampsia pathophysiology.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Duley et al., 2005, Cochrane Database Syst Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16235411/",
+          "doi": "10.1002/14651858.CD005548",
+          "pmid": "16235411",
+          "pub_year": 2005,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Cochrane review finding no benefit of salt restriction (RR 1.11, 95% CI 0.46–2.66) and no evidence supporting altered dietary salt to prevent preeclampsia.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ota et al., 2015, Cochrane Database Syst Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26031211/",
+          "doi": "10.1002/14651858.CD000032.pub3",
+          "pmid": "26031211",
+          "pub_year": 2015,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Updated Cochrane review (17 trials, 9,030 women): balanced energy/protein reduces stillbirth and SGA, while high-protein supplementation significantly increases SGA (RR 1.58, 95% CI 1.03–2.41).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Saleh et al., 2016, Ther Adv Cardiovasc Dis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26755746/",
+          "doi": "10.1177/1753944715624853",
+          "pmid": "26755746",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Confirms hypovolemia and proteinuria in preeclampsia, but proves plasma renin and aldosterone are SUPPRESSED despite hypovolemia, ruling out RAAS as the hypertensive driver.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Huang et al., 2020, BMJ",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32094151/",
+          "doi": "10.1136/bmj.m315",
+          "pmid": "32094151",
+          "pub_year": 2020,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Meta-analysis of 133 RCTs (12,197 adults): dietary sodium reduction lowers SBP (-4.26 mmHg) and DBP (-2.07 mmHg) in a dose-response manner.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Filippini et al., 2021, Circulation",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33586450/",
+          "doi": "10.1161/CIRCULATIONAHA.120.050371",
+          "pmid": "33586450",
+          "pub_year": 2021,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Dose-response meta-analysis of 85 RCTs (0.4–7.6 g/d sodium) demonstrating an approximately linear direct relationship between sodium intake and BP.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kametas et al., 2022, Am J Obstet Gynecol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35177217/",
+          "doi": "10.1016/j.ajog.2020.11.029",
+          "pmid": "35177217",
+          "pub_year": 2022,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Confirms suppression of the renin-angiotensin-aldosterone system in preeclampsia.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"altered dietary salt\" OR \"salt\" OR \"sodium\") AND (\"pre-eclampsia\" OR \"preeclampsia\") AND (\"Cochrane Database Syst Rev\"[ta] OR \"meta-analysis\"[pt])",
+          "result_count": 5,
+          "summary": "Retrieved Duley et al. (2005) Cochrane review on altered dietary salt in pregnancy."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"sodium reduction\" OR \"dietary sodium\" OR \"salt reduction\") AND \"blood pressure\"[ti] AND (\"meta-analysis\"[pt] OR \"Cochrane Database Syst Rev\"[ta]) AND 2015:2026[dp]",
+          "result_count": 5,
+          "summary": "Retrieved Filippini et al. (2021, Circulation) and Huang et al. (2020, BMJ) RCT dose-response meta-analyses."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "preeclampsia[ti] AND (\"renin-angiotensin\"[tiab] OR \"plasma renin\"[tiab]) AND (suppressed OR reduced OR lower) AND review[pt]",
+          "result_count": 5,
+          "summary": "Retrieved Saleh et al. (2016) and Kametas et al. (2022) showing suppressed RAAS in preeclampsia."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Ota[Author] AND \"Antenatal dietary education and supplementation\" AND \"Cochrane Database Syst Rev\"[ta]",
+          "result_count": 2,
+          "summary": "Retrieved Ota et al. (2015) Cochrane review showing high-protein supplementation increases SGA."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0621",
+      "proposed_mechanism": "Accumulating inhibitors of mitochondrial oxidative respiration prevent youthful energetic tissue renewal, forcing chronic reliance on short-term survival stress mediators that progressively reshape the organism and worsen the underlying energy deficit across bone, muscle, hair follicles, and brain.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Several structural and epidemiological elements of this thesis are well supported by modern bone biology: (1) osteoporosis risk is indeed shaped across the lifespan—achieving peak bone mass in childhood and young adulthood strongly predicts later-life fracture risk (a 10% gain in peak bone mass lowers later fracture risk by ~50%; [Bonjour et al., 1994, Osteoporos Int](https://pubmed.ncbi.nlm.nih.gov/8081064/); [Weaver et al., 2016, Osteoporos Int](https://pubmed.ncbi.nlm.nih.gov/26856587/); [Zhu & Zheng, 2021, Front Med](https://pubmed.ncbi.nlm.nih.gov/32519297/)); (2) unlike osteomalacia (defective mineralization), osteoporosis represents loss of *whole* bone mass (both mineral and organic type-I collagen matrix) with microarchitectural deterioration ([Lane et al., 2000, Clin Orthop Relat Res](https://pubmed.ncbi.nlm.nih.gov/10738423/)); and (3) osteoporosis frequently co-occurs with sarcopenia ('osteosarcopenia'; [Huang et al., 2023, BMC Geriatr](https://pubmed.ncbi.nlm.nih.gov/37322416/); [Chen et al., 2024, J Cachexia Sarcopenia Muscle](https://pubmed.ncbi.nlm.nih.gov/38086772/)) and Alzheimer's disease (AD patients have lower hip BMD and ~1.8–2.6x higher hip fracture risk; [Zhou et al., 2011, J Alzheimers Dis](https://pubmed.ncbi.nlm.nih.gov/21187587/); [Zhao et al., 2012, ScientificWorldJournal](https://pubmed.ncbi.nlm.nih.gov/22629218/)). However, Peat's dismissal of menopausal onset and estrogen deficiency is decisively refuted: menopause triggers an abrupt, accelerated phase of osteoclast-driven bone resorption that accounts for the majority of postmenopausal osteoporosis and is prevented by estrogen replacement (e.g., WHI RCT CEE-alone hip fracture HR 0.61, 95% CI 0.41–0.91; [Anderson et al., 2004, JAMA](https://pubmed.ncbi.nlm.nih.gov/15082697/); [Tella & Gallagher, 2014, J Steroid Biochem Mol Biol](https://pubmed.ncbi.nlm.nih.gov/24176761/); [Cheng et al., 2022, Int J Mol Sci](https://pubmed.ncbi.nlm.nih.gov/35163300/)). Furthermore, Peat's cited balding study actually found the *opposite* direction in women—balding women had ~24% *higher* hip BMD, attributed to estrogen use ([Morton et al., 2007, J Aging Health](https://pubmed.ncbi.nlm.nih.gov/17413136/)).",
+      "mechanism_rationale": "Peat's mechanism is partially right in noting that oxidative stress, chronic inflammation, glucocorticoid excess, and cellular senescence impair bone and muscle renewal with age ([Cheng et al., 2022, Int J Mol Sci](https://pubmed.ncbi.nlm.nih.gov/35163300/); [Luo et al., 2025, Front Immunol](https://pubmed.ncbi.nlm.nih.gov/40873591/)). However, attributing primary osteoporosis mainly to systemic mitochondrial respiratory inhibition / lactic acidosis rather than endocrine remodeling fails to account for the dominant molecular driver of postmenopausal bone loss: estrogen withdrawal decreases osteoprotegerin (OPG) and upregulates RANKL and T-cell inflammatory cytokines, uncoupling osteoclast resorption from osteoblast formation ([Wu et al., 2021, Front Immunol](https://pubmed.ncbi.nlm.nih.gov/34276675/); [Cheng et al., 2022, Int J Mol Sci](https://pubmed.ncbi.nlm.nih.gov/35163300/)). Nor does a unified mitochondrial energy-deficit mechanism explain sex-divergent androgenetic alopecia/BMD patterns ([Morton et al., 2007, J Aging Health](https://pubmed.ncbi.nlm.nih.gov/17413136/)) or bone-quality changes assessed by Raman spectroscopy (where aging alters collagen cross-linking and often increases rather than decreases mineral-to-matrix ratio; [Morris & Mandair, 2011, Clin Orthop Relat Res](https://pubmed.ncbi.nlm.nih.gov/21116756/)).",
+      "field_first_primary_year": 1994,
+      "field_consensus_year": null,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "The importance of youth peak bone mass ([Bonjour et al., 1994, Osteoporos Int](https://pubmed.ncbi.nlm.nih.gov/8081064/)) and whole-tissue matrix/mineral loss in osteoporosis ([Lane et al., 2000, Clin Orthop Relat Res](https://pubmed.ncbi.nlm.nih.gov/10738423/)) were established before Peat's 1997–2007 writings. However, Peat's contrarian synthesis rejecting menopausal estrogen-deficiency osteoporosis in favor of lifelong mitochondrial respiratory failure driving bone loss, baldness, sarcopenia, and Alzheimer's disease has never been adopted by skeletal endocrinology.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Bonjour et al., 1994, Osteoporos Int",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8081064/",
+          "doi": "10.1007/BF01623429",
+          "pmid": "8081064",
+          "pub_year": 1994,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Establishes youth peak bone mass as a major determinant of later osteoporotic fracture risk.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lane et al., 2000, Clin Orthop Relat Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10738423/",
+          "doi": "10.1097/00003086-200003000-00016",
+          "pmid": "10738423",
+          "pub_year": 2000,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Confirms both peak bone mass accrual and accelerated bone loss at menopause.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Anderson et al., 2004, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15082697/",
+          "doi": "10.1001/jama.291.14.1701",
+          "pmid": "15082697",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "WHI estrogen-alone RCT (10,739 women) proving conjugated equine estrogen reduces hip fractures (HR 0.61) and total fractures (HR 0.70).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Morton et al., 2007, J Aging Health",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17413136/",
+          "doi": "10.1177/0898264307299274",
+          "pmid": "17413136",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Rancho Bernardo Study: balding men had 5% lower BMD, whereas balding women had ~24% HIGHER hip BMD attributed to estrogen use.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Zhou et al., 2011, J Alzheimers Dis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21187587/",
+          "doi": "10.3233/JAD-2010-101467",
+          "pmid": "21187587",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "5-year Chinese cohort (n=2,019) linking low baseline BMD and faster bone loss to higher Alzheimer's risk alongside low leptin.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Morris & Mandair, 2011, Clin Orthop Relat Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21116756/",
+          "doi": "10.1007/s11999-010-1692-y",
+          "pmid": "21116756",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Reviews Raman compositional bone quality (mineral-to-matrix ratio and collagen cross-linking) in aging and fragility.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Zhao et al., 2012, ScientificWorldJournal",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22629218/",
+          "doi": "10.1100/2012/872173",
+          "pmid": "22629218",
+          "pub_year": 2012,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Meta-analysis confirming lower hip BMD and elevated hip fracture risk (OR 1.80–2.58) in Alzheimer's disease.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Tella & Gallagher, 2014, J Steroid Biochem Mol Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24176761/",
+          "doi": "10.1016/j.jsbmb.2013.09.008",
+          "pmid": "24176761",
+          "pub_year": 2014,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Reviews postmenopausal osteoporosis pathophysiology and RCT fracture protection by estrogen.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Weaver et al., 2016, Osteoporos Int",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26856587/",
+          "doi": "10.1007/s00198-015-3440-3",
+          "pmid": "26856587",
+          "pub_year": 2016,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "National Osteoporosis Foundation position statement on early-life peak bone mass development.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Wu et al., 2021, Front Immunol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34276675/",
+          "doi": "10.3389/fimmu.2021.687551",
+          "pmid": "34276675",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Reviews estrogen-deficiency and T-cell inflammatory uncoupling of bone resorption at menopause.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Zhu & Zheng, 2021, Front Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32519297/",
+          "doi": "10.1007/s11684-020-0748-y",
+          "pmid": "32519297",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Reviews peak bone mass accrual noting a 10% PBM increase cuts later fracture risk by 50%.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Cheng et al., 2022, Int J Mol Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35163300/",
+          "doi": "10.3390/ijms23031376",
+          "pmid": "35163300",
+          "pub_year": 2022,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Details ER-mediated OPG promotion and RANKL suppression as the central mechanism of estrogen-deficiency osteoporosis, alongside glucocorticoid bone loss.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Huang et al., 2023, BMC Geriatr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37322416/",
+          "doi": "10.1186/s12877-023-04085-9",
+          "pmid": "37322416",
+          "pub_year": 2023,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Systematic review and meta-analysis establishing the concurrent syndrome of osteosarcopenia.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Chen et al., 2024, J Cachexia Sarcopenia Muscle",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38086772/",
+          "doi": "10.1002/jcsm.13392",
+          "pmid": "38086772",
+          "pub_year": 2024,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Global meta-analysis confirming epidemiological co-occurrence and clinical impact of osteosarcopenia.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Luo et al., 2025, Front Immunol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40873591/",
+          "doi": "10.3389/fimmu.2025.1611932",
+          "pmid": "40873591",
+          "pub_year": 2025,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Reviews roles of oxidative stress, inflammation, and cellular senescence alongside estrogen deficiency in osteoporosis.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "osteoporosis[ti] AND (\"estrogen deficiency\" OR menopause) AND (\"peak bone mass\" OR \"bone remodeling\" OR pathophysiology) AND review[pt] AND 2010:2026[dp]",
+          "result_count": 5,
+          "summary": "Retrieved Cheng et al. (2022), Wu et al. (2021), Tella & Gallagher (2014), and Luo et al. (2025)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "osteoporosis AND (sarcopenia OR \"Alzheimer's disease\" OR \"osteosarcopenia\") AND (\"meta-analysis\"[pt] OR \"systematic review\"[pt]) AND 2015:2026[dp]",
+          "result_count": 5,
+          "summary": "Retrieved Huang et al. (2023) and Chen et al. (2024) osteosarcopenia meta-analyses."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(osteoporosis OR \"bone mineral density\") AND \"Alzheimer\"[ti] AND (\"meta-analysis\"[pt] OR \"systematic review\"[pt])",
+          "result_count": 4,
+          "summary": "Retrieved Zhao et al. (2012) AD/hip fracture/BMD meta-analysis."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"peak bone mass\"[ti] AND osteoporosis AND (adolescence OR childhood OR review[pt])",
+          "result_count": 5,
+          "summary": "Retrieved Bonjour et al. (1994), Weaver et al. (2016, NOF), and Zhu & Zheng (2021)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0737",
+      "proposed_mechanism": "Cellular energy failure and poor oxygenation cause tissues, small resistance arteries, and heart muscle to take up water and calcium (swelling, stiffening, and contracting plasma volume) while nutrient-depleted veins lose tone and pool blood (and hyperventilation/CO2 loss drives further vasoconstriction).",
+      "phenomenon_status": "refuted",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "The central physiological thesis—that estrogen imitates hemorrhagic/circulatory shock by constricting and stiffening small resistance arteries and the myocardium while contracting plasma volume—is directly inverted by modern vascular and trauma-shock biology. First, rather than mimicking or worsening circulatory shock, endogenous proestrus estrogen and exogenous estrogens (17beta-estradiol and 17alpha-ethinyl estradiol-3-sulfate) *protect* against traumatic hemorrhagic shock—improving cardiac inotropy, organ perfusion, immune recovery, and 6-hour survival in rodent and swine shock models ([Chaudry et al., 2003, J Trauma](https://pubmed.ncbi.nlm.nih.gov/12768113/); [Weniger et al., 2016, Shock](https://pubmed.ncbi.nlm.nih.gov/27380534/); [Xie et al., 2020, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/31837219/); [Abdou et al., 2022, J Trauma Acute Care Surg](https://pubmed.ncbi.nlm.nih.gov/34670961/)). Second, rather than constricting resistance arteries and stiffening the heart, 17beta-estradiol acts as a vasodilator that *attenuates* vasoconstriction via estrogen receptors (ERbeta-knockout mice develop sustained hypertension; [Mendelsohn & Karas, 1999, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/10362825/); [Zhu et al., 2002, Science](https://pubmed.ncbi.nlm.nih.gov/11799247/)). Third, controlled human physiology trials prove estradiol *expands* rather than contracts plasma volume and *reduces* transcapillary albumin escape ([Stachenfeld & Taylor, 2005, J Appl Physiol](https://pubmed.ncbi.nlm.nih.gov/15718411/); [Stachenfeld, 2008, Exerc Sport Sci Rev](https://pubmed.ncbi.nlm.nih.gov/18580296/)). While higher endogenous estradiol does correlate cross-sectionally with increased lower-limb venous distensibility and varicose veins in menopausal women ([Ciardullo et al., 2000, J Vasc Surg](https://pubmed.ncbi.nlm.nih.gov/10957662/)) and oral estrogen raises venous thromboembolism risk ([Abou-Ismail et al., 2020, Thromb Res](https://pubmed.ncbi.nlm.nih.gov/32450447/)), these venous effects reflect vasorelaxation, remodeling, and procoagulant hepatic signaling—not 'shock mimicry.' Even Peat's cited hemorrhagic-shock paper ([Sakai et al., 1999, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/9950858/)) observed small cutaneous veins (V0) *constricting* to 70% rather than relaxing.",
+      "mechanism_rationale": "Peat's mechanism—cellular energy/oxygen failure driving arterial and myocardial water/calcium uptake, plasma volume contraction, and 'de-energized' venous pooling—is mechanistically wrong. In vascular physiology, estradiol activates endothelial nitric oxide synthase (eNOS/NO), prostacyclin, and endothelial hydrogen sulfide (H2S), relaxing vascular smooth muscle and opposing vasoconstriction rather than inducing hypoxic Ca2+ stiffening ([Lüscher & Barton, 1997, Clin Cardiol](https://pubmed.ncbi.nlm.nih.gov/9422846/); [Zhu et al., 2002, Science](https://pubmed.ncbi.nlm.nih.gov/11799247/); [Michel & Vanhoutte, 2010, Pflugers Arch](https://pubmed.ncbi.nlm.nih.gov/20082095/); [Bełtowski & Jamroz-Wiśniewska, 2014, Molecules](https://pubmed.ncbi.nlm.nih.gov/25521118/)). In the myocardium during hemorrhagic shock, estrogen improves rather than impairs ventricular inotropy ([Abdou et al., 2022, J Trauma Acute Care Surg](https://pubmed.ncbi.nlm.nih.gov/34670961/)). Likewise, in human fluid trials estradiol expands plasma volume and *decreases* transcapillary albumin escape ([Stachenfeld & Taylor, 2005, J Appl Physiol](https://pubmed.ncbi.nlm.nih.gov/15718411/)), directly contradicting hypoxic capillary-leak hypovolemia.",
+      "field_first_primary_year": 1997,
+      "field_consensus_year": 1999,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Well before Peat's earliest verified Wayback capture (2006), cardiovascular biology had established that estrogen promotes endothelium-dependent vasodilation via eNOS/NO ([Lüscher & Barton, 1997, Clin Cardiol](https://pubmed.ncbi.nlm.nih.gov/9422846/); [Mendelsohn & Karas, 1999, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/10362825/); [Zhu et al., 2002, Science](https://pubmed.ncbi.nlm.nih.gov/11799247/)), protects cardiac/immune function in experimental hemorrhagic shock ([Chaudry et al., 2003, J Trauma](https://pubmed.ncbi.nlm.nih.gov/12768113/)), and expands plasma volume while reducing albumin transcapillary escape ([Stachenfeld & Taylor, 2005, J Appl Physiol](https://pubmed.ncbi.nlm.nih.gov/15718411/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Lüscher & Barton, 1997, Clin Cardiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9422846/",
+          "doi": "10.1002/j.1932-8737.1997.tb00006.x",
+          "pmid": "9422846",
+          "pub_year": 1997,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Establishes that estrogen deficiency—not excess—contributes to endothelial dysfunction and impaired NO-mediated vasorelaxation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Mendelsohn & Karas, 1999, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10362825/",
+          "doi": "10.1056/NEJM199906103402306",
+          "pmid": "10362825",
+          "pub_year": 1999,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Landmark NEJM review synthesizing estrogen's vasodilatory and cardiovascular protective actions.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Sakai et al., 1999, Am J Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9950858/",
+          "doi": "10.1152/ajpheart.1999.276.2.H563",
+          "pmid": "9950858",
+          "pub_year": 1999,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Demonstrated both small arteries (A0 to 52%) AND small veins (V0 to 70%) constricted during hamster hemorrhagic shock.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ciardullo et al., 2000, J Vasc Surg",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10957662/",
+          "doi": "10.1067/mva.2000.107768",
+          "pmid": "10957662",
+          "pub_year": 2000,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Cross-sectional study linking upper-tertile serum estradiol to increased venous distensibility (OR 4.4) and varicose veins (OR 3.6) in menopausal women.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Zhu et al., 2002, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11799247/",
+          "doi": "10.1126/science.1065250",
+          "pmid": "11799247",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Showed estrogen attenuates vasoconstriction via ERbeta/NO, whereas ERbeta-deficient mice develop abnormal vascular ion-channel function and sustained hypertension.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Chaudry et al., 2003, J Trauma",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12768113/",
+          "doi": "10.1097/01.TA.0000064511.14322.F1",
+          "pmid": "12768113",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Demonstrates 17beta-estradiol restores depressed cardiovascular and immune responses after trauma-hemorrhagic shock.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Stachenfeld & Taylor, 2005, J Appl Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15718411/",
+          "doi": "10.1152/japplphysiol.00031.2005",
+          "pmid": "15718411",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Human trial showing estradiol+progesterone expands plasma volume and reduces transcapillary escape rate of albumin.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Stachenfeld, 2008, Exerc Sport Sci Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18580296/",
+          "doi": "10.1097/JES.0b013e31817be928",
+          "pmid": "18580296",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Confirms estradiol increases plasma volume in women rather than contracting blood volume.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Michel & Vanhoutte, 2010, Pflugers Arch",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20082095/",
+          "doi": "10.1007/s00424-009-0765-9",
+          "pmid": "20082095",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Reviews estrogen upregulation of endothelial NO release causing vascular smooth-muscle relaxation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bełtowski & Jamroz-Wiśniewska, 2014, Molecules",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25521118/",
+          "doi": "10.3390/molecules191221183",
+          "pmid": "25521118",
+          "pub_year": 2014,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Documents estrogen stimulation of endothelial H2S-mediated vasorelaxation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Weniger et al., 2016, Shock",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27380534/",
+          "doi": "10.1097/SHK.0000000000000670",
+          "pmid": "27380534",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Reviews consistent survival and cardiac/hepatic/pulmonary benefits of estrogens in experimental hemorrhagic shock.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Xie et al., 2020, Endocrinology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31837219/",
+          "doi": "10.1210/endocr/bqz031",
+          "pmid": "31837219",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Inhibiting hepatic estrogen sulfotransferase increased circulating/lung estrogen and protected female mice from hemorrhagic-shock acute lung injury and interstitial edema.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Abou-Ismail et al., 2020, Thromb Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32450447/",
+          "doi": "10.1016/j.thromres.2020.05.008",
+          "pmid": "32450447",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Reviews estrogen's prothrombotic risk for venous thromboembolism.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Abdou et al., 2022, J Trauma Acute Care Surg",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34670961/",
+          "doi": "10.1097/TA.0000000000003434",
+          "pmid": "34670961",
+          "pub_year": 2022,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "GLP swine multiple-injury hemorrhagic-shock trial proving estrogen (EES 0.3–1 mg/kg) improves cardiac inotropy and cuts 6-hour mortality even without fluid resuscitation.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Mendelsohn[Author] AND Karas[Author] AND estrogen AND vascular",
+          "result_count": 4,
+          "summary": "Retrieved Mendelsohn & Karas (1999, NEJM) and Zhu et al. (2002, Science) on ER-mediated vasodilation."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Chaudry[Author] AND (estradiol OR estrogen) AND \"hemorrhagic shock\"",
+          "result_count": 4,
+          "summary": "Retrieved Chaudry et al. (2003), Weniger et al. (2016), and Abdou et al. (2022) proving estrogen protects against hemorrhagic shock."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(estradiol OR estrogen) AND (\"vascular smooth muscle\" OR \"vasodilation\" OR \"calcium channels\") AND (\"nitric oxide\" OR \"vascular tone\") AND review[pt]",
+          "result_count": 5,
+          "summary": "Retrieved Lüscher & Barton (1997), Michel & Vanhoutte (2010), and Bełtowski & Jamroz-Wiśniewska (2014)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0473",
+      "proposed_mechanism": "Injured and dying cells release serotonin, nitric oxide, apoptotic growth signals, and inflammatory mediators while locally synthesizing estrogen and cortisol and stimulating systemic endocrine glands, activating cell-replacement and invasion pathways that cause recurrence and spread unless organismal recuperative capacity is improved.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Modern oncology confirms several real biological stress responses within this claim: (1) ionizing radiation triggers genuine *radiation-induced bystander effects* in non-irradiated cells via cytokines, reactive species, and exosomes ([Nagasawa & Little, 1992, Cancer Res](https://pubmed.ncbi.nlm.nih.gov/1423287/); [Marín et al., 2015, Rep Pract Oncol Radiother](https://pubmed.ncbi.nlm.nih.gov/25535579/); [Ni et al., 2019, Front Oncol](https://pubmed.ncbi.nlm.nih.gov/31555599/)); (2) apoptotic tumor cells during radiotherapy can stimulate repopulation of surviving tumor cells via caspase-3/PGE2 ([Huang et al., 2011, Nat Med](https://pubmed.ncbi.nlm.nih.gov/21725296/)); (3) surgical stress can transiently enhance pro-angiogenic/metastatic pathways in preclinical models ([Goldstein & Mascitelli, 2011, QJM](https://pubmed.ncbi.nlm.nih.gov/21398662/)); and (4) *repeated/cumulative* diagnostic and dental X-ray exposures show modest case-control associations with thyroid cancer, though certainty is low/very low due to recall bias and falling modern doses ([Han & Kim, 2018, Thyroid](https://pubmed.ncbi.nlm.nih.gov/29160170/); [Memon et al., 2019, Thyroid](https://pubmed.ncbi.nlm.nih.gov/31502516/); [Chadli et al., 2026, BMC Oral Health](https://pubmed.ncbi.nlm.nih.gov/42071202/)). However, Peat's overarching clinical claims are decisively refuted: (a) large individual-patient RCT meta-analyses (EBCTCG) prove radiotherapy after breast-conserving surgery cuts 10-year recurrence from 35.0% to 19.3% and reduces 15-year breast cancer death ([EBCTCG, 2011, Lancet](https://pubmed.ncbi.nlm.nih.gov/22019144/)), postmastectomy radiotherapy reduces recurrence and 20-year mortality ([EBCTCG, 2014, Lancet](https://pubmed.ncbi.nlm.nih.gov/24656685/)), and adjuvant polychemotherapy cuts annual breast cancer mortality by 20–38% ([EBCTCG, 2005, Lancet](https://pubmed.ncbi.nlm.nih.gov/15894097/)); (b) no clinical evidence shows a *single* dental X-ray (~0.001–0.005 mSv) drives systemic tumor recurrence or metastasis ([Chadli et al., 2026, BMC Oral Health](https://pubmed.ncbi.nlm.nih.gov/42071202/)); (c) MRI gadolinium-based contrast agents are non-ionizing with no established carcinogenic or metastasis-promoting effect (modern Group II GBCAs carry <0.07% NSF risk even in stage 4–5 CKD and trace deposition shows no clinical harm in normal kidney function; [Woolen et al., 2020, JAMA Intern Med](https://pubmed.ncbi.nlm.nih.gov/31816007/); [Starekova et al., 2024, AJR Am J Roentgenol](https://pubmed.ncbi.nlm.nih.gov/37850581/)); and (d) menstrual-phase timing of breast cancer surgery (cited via Lemon 1996) proved inconclusive across 58 studies ([Klonoff-Cohen et al., 2016, Crit Rev Oncol Hematol](https://pubmed.ncbi.nlm.nih.gov/27066938/)).",
+      "mechanism_rationale": "Peat's mechanistic account is partially right on specific molecular steps: caspase-3 activation in dying irradiated tumor cells drives PGE2 release to stimulate tumor repopulation ([Huang et al., 2011, Nat Med](https://pubmed.ncbi.nlm.nih.gov/21725296/)), exosomes/inflammatory cytokines mediate radiation bystander effects ([Marín et al., 2015, Rep Pract Oncol Radiother](https://pubmed.ncbi.nlm.nih.gov/25535579/); [Ni et al., 2019, Front Oncol](https://pubmed.ncbi.nlm.nih.gov/31555599/)), and skin injury/IL-1beta locally induces epidermal CYP11B1 cortisol synthesis ([Vukelic et al., 2011, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/21239489/)). However, three mechanistic extrapolations fail: (1) local epidermal cortisol in Vukelic et al. acts as anti-inflammatory negative feedback during skin wound healing rather than driving tumor metastasis; (2) surgical-stress tumor promotion operates primarily through catecholamine/beta2-adrenergic VEGF angiogenesis and NK-cell suppression rather than local estrogen/serotonin cascades ([Goldstein & Mascitelli, 2011, QJM](https://pubmed.ncbi.nlm.nih.gov/21398662/)); and (3) clinically, net cytoreduction by surgery, radiotherapy, and chemotherapy overwhelmingly outweighs repopulation signaling in randomized trials ([EBCTCG, 2011, Lancet](https://pubmed.ncbi.nlm.nih.gov/22019144/)).",
+      "field_first_primary_year": 1992,
+      "field_consensus_year": null,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Radiation-induced bystander effects were first demonstrated in 1992 ([Nagasawa & Little, 1992, Cancer Res](https://pubmed.ncbi.nlm.nih.gov/1423287/)), and Peat's later articles directly cited 2011 primary studies ([Huang et al., 2011, Nat Med](https://pubmed.ncbi.nlm.nih.gov/21725296/); [Vukelic et al., 2011, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/21239489/); [Goldstein & Mascitelli, 2011, QJM](https://pubmed.ncbi.nlm.nih.gov/21398662/)) after publication. Meanwhile, Peat's broader clinical thesis—equating a single dental X-ray, MRI contrast, and curative surgery/radiotherapy/chemotherapy with net cancer-promoting hormonal cascades—remains divergent from oncology and radiation-protection consensus.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Nagasawa & Little, 1992, Cancer Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1423287/",
+          "doi": null,
+          "pmid": "1423287",
+          "pub_year": 1992,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Foundational demonstration of the radiation-induced bystander effect in unirradiated cells.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "EBCTCG, 2005, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15894097/",
+          "doi": "10.1016/S0140-6736(05)66544-0",
+          "pmid": "15894097",
+          "pub_year": 2005,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Meta-analysis of 194 RCTs proving adjuvant polychemotherapy cuts annual breast cancer mortality by 20–38%.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "EBCTCG, 2011, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22019144/",
+          "doi": "10.1016/S0140-6736(11)61629-2",
+          "pmid": "22019144",
+          "pub_year": 2011,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Individual-patient meta-analysis of 17 RCTs (10,801 women): radiotherapy cuts 10-yr recurrence from 35.0% to 19.3% and lowers 15-yr breast cancer death.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Huang et al., 2011, Nat Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21725296/",
+          "doi": "10.1038/nm.2385",
+          "pmid": "21725296",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Proved apoptotic tumor cells during radiotherapy activate caspase-3 and release PGE2 to stimulate repopulation of surviving tumor cells.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Vukelic et al., 2011, J Biol Chem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21239489/",
+          "doi": "10.1074/jbc.M110.188268",
+          "pmid": "21239489",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Showed IL-1beta and skin wounding induce local epidermal cortisol via CYP11B1 as negative feedback limiting excessive inflammation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Goldstein & Mascitelli, 2011, QJM",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21398662/",
+          "doi": "10.1093/qjmed/hcr039",
+          "pmid": "21398662",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Commentary reviewing preclinical evidence that surgical catecholamine/beta2-adrenergic surges upregulate VEGF and impair immunity.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "EBCTCG, 2014, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24656685/",
+          "doi": "10.1016/S0140-6736(14)60488-8",
+          "pmid": "24656685",
+          "pub_year": 2014,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Meta-analysis of 22 RCTs (8,135 women) confirming postmastectomy radiotherapy reduces recurrence and 20-year breast cancer mortality.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Marín et al., 2015, Rep Pract Oncol Radiother",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25535579/",
+          "doi": "10.1016/j.rpor.2014.08.004",
+          "pmid": "25535579",
+          "pub_year": 2015,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Reviews radiation-induced bystander signaling in radiotherapy.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Klonoff-Cohen et al., 2016, Crit Rev Oncol Hematol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27066938/",
+          "doi": "10.1016/j.critrevonc.2016.02.004",
+          "pmid": "27066938",
+          "pub_year": 2016,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Systematic review of 58 studies finding inconclusive evidence for menstrual-cycle timing of breast cancer surgery.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Han & Kim, 2018, Thyroid",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29160170/",
+          "doi": "10.1089/thy.2017.0159",
+          "pmid": "29160170",
+          "pub_year": 2018,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Meta-analysis finding observational association between diagnostic X-rays/dental X-rays and thyroid cancer (OR 1.69).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Memon et al., 2019, Thyroid",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31502516/",
+          "doi": "10.1089/thy.2019.0105",
+          "pmid": "31502516",
+          "pub_year": 2019,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Meta-analysis of retrospective case-control studies noting multiple/repeated dental X-rays associate with thyroid cancer (RR 1.87) with recall-bias caveats and very low individual modern risk.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ni et al., 2019, Front Oncol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31555599/",
+          "doi": "10.3389/fonc.2019.00869",
+          "pmid": "31555599",
+          "pub_year": 2019,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Reviews radiation-derived exosomes mediating bystander effects and radioresistance.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Woolen et al., 2020, JAMA Intern Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31816007/",
+          "doi": "10.1001/jamainternmed.2019.5284",
+          "pmid": "31816007",
+          "pub_year": 2020,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Meta-analysis of 4,931 CKD stage 4–5 patients showing 0% (<0.07% upper CI) NSF risk with Group II gadolinium MRI contrast agents.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Starekova et al., 2024, AJR Am J Roentgenol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37850581/",
+          "doi": "10.2214/AJR.23.30036",
+          "pmid": "37850581",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Modern GBCA safety review finding no evidence of adverse biological/clinical harm or cancer promotion from gadolinium retention in normal kidney function.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Chadli et al., 2026, BMC Oral Health",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42071202/",
+          "doi": "10.1186/s12903-026-08522-0",
+          "pmid": "42071202",
+          "pub_year": 2026,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "PRISMA/GRADE meta-analysis (19 studies, 415,887 participants): low/very low certainty; concludes current evidence is insufficient to confirm cancer risk from low-dose dental radiography.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"radiation-induced bystander\" OR \"caspase-3\" OR \"tumor repopulation\") AND (radiotherapy OR PGE2) AND cancer AND review[pt]",
+          "result_count": 5,
+          "summary": "Retrieved Marín et al. (2015) and Ni et al. (2019) on radiation bystander effects and exosomes."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "EBCTCG AND (radiotherapy OR chemotherapy) AND \"breast cancer\" AND (\"recurrence\" OR \"mortality\") AND \"Lancet\"[ta]",
+          "result_count": 5,
+          "summary": "Retrieved EBCTCG 2005, 2011, and 2014 Lancet individual-patient RCT meta-analyses proving survival and recurrence reductions."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"dental radiography\" OR \"dental X-ray\" OR \"dental x-rays\") AND (\"cancer risk\" OR \"thyroid cancer\" OR \"effective dose\") AND (review[pt] OR \"meta-analysis\"[pt])",
+          "result_count": 5,
+          "summary": "Retrieved Han & Kim (2018), Memon et al. (2019), and Chadli et al. (2026) meta-analyses on dental X-ray cancer risk."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "gadolinium[ti] AND (\"retention\" OR \"safety\" OR \"nephrogenic systemic fibrosis\") AND (FDA OR review[pt]) AND 2017:2026[dp]",
+          "result_count": 3,
+          "summary": "Retrieved Woolen et al. (2020) and Starekova et al. (2024) on MRI gadolinium safety."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"menstrual cycle\" OR \"luteal\") AND \"breast cancer surgery\"[tiab] AND (\"randomized\" OR \"prospective\" OR \"meta-analysis\"[pt])",
+          "result_count": 5,
+          "summary": "Retrieved Klonoff-Cohen et al. (2016) systematic review of 58 studies finding menstrual-phase surgery timing inconclusive."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0738",
+      "proposed_mechanism": "Prenatal progesterone and adequate nutrition support cortical brain growth and lasting energetic capacity, whereas excess estrogen impairs neural/reproductive development and heredity in ways correctable by estrogen-lowering metabolic intervention.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Two specific premises in this thesis are confirmed by primary literature: (1) adequate maternal/prenatal nutrition (balanced energy and protein) genuinely supports fetal growth, increasing birthweight and neonatal head circumference and reducing stillbirth and SGA births ([Ota et al., 2015, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/26031211/)); and (2) *pharmacologic* prenatal or neonatal exposure to exogenous estrogens exerts established developmental and multi-generational toxicity—most notably human in-utero diethylstilbestrol (DES) causing reproductive-tract anomalies, vaginal/cervical clear-cell adenocarcinoma, and elevated multigenerational reproductive/psychiatric risks ([Schrager & Potter, 2004, Am Fam Physician](https://pubmed.ncbi.nlm.nih.gov/15168959/); [La Merrill et al., 2020, Nat Rev Endocrinol](https://pubmed.ncbi.nlm.nih.gov/31719706/); [Soyer-Gobillard et al., 2022, Front Endocrinol](https://pubmed.ncbi.nlm.nih.gov/36479217/)), and high-dose neonatal estradiol benzoate accelerating rodent reproductive senescence ([Rodriguez et al., 1993, Biol Reprod](https://pubmed.ncbi.nlm.nih.gov/8373965/)). In rats, Diamond's lab also documented sex-specific cortical estrogen-receptor asymmetries linked to regional cortical thickness ([Sandhu et al., 1986, Exp Neurol](https://pubmed.ncbi.nlm.nih.gov/3956648/)). However, the remaining signature claims are directly refuted: (a) prenatal progesterone does *not* boost human child IQ (Katherina Dalton's 'IQ 130' claim was refuted on reappraisal: [Lynch & Mychalkiw, 1978, Early Hum Dev](https://pubmed.ncbi.nlm.nih.gov/750192/); sibling-controlled progestin studies showed zero IQ gain: [Reinisch, 1981, Science](https://pubmed.ncbi.nlm.nih.gov/7466388/); and the multicenter double-blind OPPTIMUM RCT of 1,228 women proved 200 mg/d vaginal progesterone had *no effect* on 2-year child cognitive scores [97.3 vs 97.7; difference -0.48, 95% CI -2.77 to 1.81; [Norman et al., 2016, Lancet](https://pubmed.ncbi.nlm.nih.gov/26921136/)]); and (b) transgenerational reversal of 'bred-in' murine cancer strains by 'estrogen-lowering metabolic treatments' mischaracterizes Leonell Strong's unreplicated liver-extract/5-methylcytidine studies and ignores retroviral/genetic causation of C3H mouse mammary cancer ([Strong & Matsunaga, 1975, J Surg Oncol](https://pubmed.ncbi.nlm.nih.gov/1177469/); [Strong, 1980, Cytobios](https://pubmed.ncbi.nlm.nih.gov/6260434/); [Acha-Orbea & MacDonald, 1995, Annu Rev Immunol](https://pubmed.ncbi.nlm.nih.gov/7612231/)).",
+      "mechanism_rationale": "Peat's causal mechanism fails on both developmental neuroscience and hereditary oncology. In humans, randomized trial and sibling-controlled data show supplemental prenatal progesterone neither enhances cortical intelligence nor establishes higher lifelong energetic capacity ([Lynch & Mychalkiw, 1978, Early Hum Dev](https://pubmed.ncbi.nlm.nih.gov/750192/); [Norman et al., 2016, Lancet](https://pubmed.ncbi.nlm.nih.gov/26921136/)). In high-cancer C3H mice, hereditary mammary tumorigenesis is caused by milk-transmitted Mouse Mammary Tumor Virus (MMTV) retroviral superantigen amplification and insertional oncogenesis interacting with host genetics—not a metabolically reversible 'estrogen-linked' hereditary defect ([Acha-Orbea & MacDonald, 1995, Annu Rev Immunol](https://pubmed.ncbi.nlm.nih.gov/7612231/); [Chen et al., 2021, Front Cell Infect Microbiol](https://pubmed.ncbi.nlm.nih.gov/35096654/)). Even Leonell Strong himself used alcohol-soluble liver extracts and nucleosides (5-methylcytidine, adenosine, 6-methyladenosine)—not estrogen-lowering therapy—and attributed cancer control to chromatid stabilization of a somatic-mutation-like genetic change ([Strong, 1980, Cytobios](https://pubmed.ncbi.nlm.nih.gov/6260434/)).",
+      "field_first_primary_year": 1978,
+      "field_consensus_year": 1995,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Before Peat's 1996–2007 writings, Dalton's prenatal-progesterone IQ claims had already been reappraised and refuted ([Lynch & Mychalkiw, 1978, Early Hum Dev](https://pubmed.ncbi.nlm.nih.gov/750192/); [Reinisch, 1981, Science](https://pubmed.ncbi.nlm.nih.gov/7466388/)), Leonell Strong had already published his somatic-mutation/nucleoside interpretation ([Strong, 1980, Cytobios](https://pubmed.ncbi.nlm.nih.gov/6260434/)), and the retroviral MMTV biology of C3H murine mammary cancer was well established ([Acha-Orbea & MacDonald, 1995, Annu Rev Immunol](https://pubmed.ncbi.nlm.nih.gov/7612231/)); later, the OPPTIMUM RCT definitively confirmed no cognitive benefit of prenatal progesterone ([Norman et al., 2016, Lancet](https://pubmed.ncbi.nlm.nih.gov/26921136/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Strong & Matsunaga, 1975, J Surg Oncol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1177469/",
+          "doi": "10.1002/jso.2930070507",
+          "pmid": "1177469",
+          "pub_year": 1975,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Strong's actual C3H/ST mouse experiments used alcohol-soluble liver extract and nucleosides (5-methylcytidine, adenosine, 6-methyladenosine), not estrogen-lowering treatment.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lynch & Mychalkiw, 1978, Early Hum Dev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/750192/",
+          "doi": "10.1016/0378-3782(78)90060-9",
+          "pmid": "750192",
+          "pub_year": 1978,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Reappraisal of Katherina Dalton's data finding no convincing evidence prenatal progesterone prevented preeclampsia or enhanced infant development, age 9–10 attainment, or school exams.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Strong, 1980, Cytobios",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6260434/",
+          "doi": null,
+          "pmid": "6260434",
+          "pub_year": 1980,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Strong's 60-year review concluding cancer involves a somatic-mutation-like genetic change modulated by nucleoside chromatid stabilization.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Reinisch, 1981, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7466388/",
+          "doi": "10.1126/science.7466388",
+          "pmid": "7466388",
+          "pub_year": 1981,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Sibling-controlled human study finding no IQ differences following prenatal progestin exposure.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Sandhu et al., 1986, Exp Neurol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3956648/",
+          "doi": "10.1016/0014-4886(86)90133-0",
+          "pmid": "3956648",
+          "pub_year": 1986,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Diamond's lab documented asymmetric neonatal rat cortical estrogen receptors linked to cortical lateralization and reported cortical growth inhibition by estrogen.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Rodriguez et al., 1993, Biol Reprod",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8373965/",
+          "doi": "10.1095/biolreprod49.2.387",
+          "pmid": "8373965",
+          "pub_year": 1993,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Showed pharmacologic neonatal estradiol benzoate accelerates reproductive aging in female rats.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Acha-Orbea & MacDonald, 1995, Annu Rev Immunol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7612231/",
+          "doi": "10.1146/annurev.iy.13.040195.002331",
+          "pmid": "7612231",
+          "pub_year": 1995,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Establishes milk-transmitted MMTV retroviral superantigen biology driving mouse mammary tumorigenesis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Schrager & Potter, 2004, Am Fam Physician",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15168959/",
+          "doi": null,
+          "pmid": "15168959",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Reviews in-utero DES reproductive-tract malformations, infertility, and clear-cell vaginal/cervical adenocarcinoma.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ota et al., 2015, Cochrane Database Syst Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26031211/",
+          "doi": "10.1002/14651858.CD000032.pub3",
+          "pmid": "26031211",
+          "pub_year": 2015,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Cochrane review confirming antenatal nutrition education and balanced energy/protein improve fetal growth and head circumference and reduce stillbirth/SGA.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Norman et al., 2016, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26921136/",
+          "doi": "10.1016/S0140-6736(16)00350-0",
+          "pmid": "26921136",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "OPPTIMUM double-blind multicenter RCT (n=1,228): prenatal vaginal progesterone (200 mg/d) produced no improvement in 2-year child cognitive scores (97.3 vs 97.7).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "La Merrill et al., 2020, Nat Rev Endocrinol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31719706/",
+          "doi": "10.1038/s41574-019-0273-8",
+          "pmid": "31719706",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Expert consensus confirming endocrine-disrupting developmental hazards of exogenous estrogens like DES.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Chen et al., 2021, Front Cell Infect Microbiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35096654/",
+          "doi": "10.3389/fcimb.2021.807462",
+          "pmid": "35096654",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Modern review of milk-transmitted MMTV intestinal amplification and proviral insertion causing mouse mammary cancer.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Soyer-Gobillard et al., 2022, Front Endocrinol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36479217/",
+          "doi": "10.3389/fendo.2022.1034959",
+          "pmid": "36479217",
+          "pub_year": 2022,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Reviews multigenerational reproductive and neuropsychiatric risks of in-utero DES exposure.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Lynch A[Author] OR Ehrhardt[Author] OR Reinisch[Author]) AND progesterone AND (intelligence OR IQ) AND prenatal",
+          "result_count": 4,
+          "summary": "Retrieved Lynch & Mychalkiw (1978) refuting Dalton's IQ claim and Reinisch (1981) showing no IQ gain."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "OPPTIMUM[tiab] AND progesterone AND Lancet[ta]",
+          "result_count": 1,
+          "summary": "Retrieved Norman et al. (2016, Lancet) OPPTIMUM RCT showing no childhood cognitive improvement with prenatal progesterone."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"diethylstilbestrol\" OR \"prenatal estrogen\") AND (\"transgenerational\" OR \"neurodevelopment\" OR \"reproductive\") AND review[pt]",
+          "result_count": 4,
+          "summary": "Retrieved Schrager & Potter (2004), La Merrill et al. (2020), and Soyer-Gobillard et al. (2022)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"mouse mammary tumor virus\" OR MMTV) AND (\"C3H\" OR \"milk\" OR Bittner) AND (\"mammary\" OR \"breast cancer\") AND review[pt]",
+          "result_count": 5,
+          "summary": "Retrieved Acha-Orbea & MacDonald (1995) and Chen et al. (2021) on MMTV retroviral causation of mouse mammary cancer."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0751",
+      "proposed_mechanism": "After menopause, cessation of cyclic progesterone stops monthly displacement of estrogen from tissues, exposing tissues continuously to retained estrogen without interruption.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "For the *endometrium*, Peat's core phenomenon is strongly confirmed and a cornerstone of clinical gynecology: chronic uninterrupted (unopposed) estrogen exposure—whether from unopposed estrogen therapy, anovulatory cycles/PCOS, or obesity—is the primary driver of endometrial hyperplasia and endometrioid endometrial cancer, and adding cyclic or continuous progestogen reliably prevents it ([Ziel & Finkle, 1975, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/171569/); [Smith et al., 1975, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/1186789/); [Gompel, 2020, Best Pract Res Clin Obstet Gynaecol](https://pubmed.ncbi.nlm.nih.gov/32732107/); [Nees et al., 2022, Arch Gynecol Obstet](https://pubmed.ncbi.nlm.nih.gov/35001185/)). Unopposed menopausal estrogen is also classified as an IARC Group 1 carcinogen for endometrium and ovary. However, Peat's broad generalization to *breast cancer* and *non-reproductive organs* fails sharply: (1) in the Women's Health Initiative (WHI) 20-year randomized trial follow-up (27,347 women), continuous *unopposed* CEE alone significantly *decreased* breast cancer incidence (HR 0.78, 95% CI 0.65–0.93, P=0.005) and breast cancer mortality (HR 0.60, 95% CI 0.37–0.97, P=0.04), whereas adding progestin (CEE + MPA) significantly *increased* breast cancer incidence (HR 1.28, P<0.001; [Chlebowski et al., 2020, JAMA](https://pubmed.ncbi.nlm.nih.gov/32721007/); [Manson et al., 2024, JAMA](https://pubmed.ncbi.nlm.nih.gov/38691368/)); even in the 2019 worldwide observational meta-analysis (108,647 cases), estrogen + progestagen carried *substantially higher* breast cancer risk than estrogen alone (5–14 yr RR 2.08 vs 1.33; [CGHFBC, 2019, Lancet](https://pubmed.ncbi.nlm.nih.gov/31474332/)); and (2) human epidemiology does *not* show continuous estrogen causing a progressive fibroma-to-cancer sequence across non-reproductive organs such as lung, liver, kidney, and brain (IARC Vol. 100A even notes an inverse association for colorectal cancer; Lipschütz's 1940s guinea-pig model produced species-specific benign subserous fibromyomas).",
+      "mechanism_rationale": "Peat's postmenopausal mechanism—that cessation of cyclic progesterone stops 'monthly displacement' of retained premenopausal estrogen from tissues—is refuted by human endocrinology and intracrinology. After menopause, ovarian estradiol secretion ceases and circulating estradiol falls below endometrial-stimulating thresholds ([Hall, 2015, Endocrinol Metab Clin North Am](https://pubmed.ncbi.nlm.nih.gov/26316238/); [Labrie & Labrie, 2013, Climacteric](https://pubmed.ncbi.nlm.nih.gov/23126249/)). Postmenopausal local tissue estrogens are *not* passively retained premenopausal estrogen awaiting monthly progesterone displacement; rather, they are synthesized *de novo* locally via intracrine **aromatase** from circulating adrenal androgen precursors (DHEA/androstenedione)—the exact target of aromatase inhibitors like letrozole and anastrozole in postmenopausal ER+ breast cancer ([Dellapasqua & Colleoni, 2010, Expert Opin Drug Metab Toxicol](https://pubmed.ncbi.nlm.nih.gov/20095792/); [Labrie et al., 2017, Menopause](https://pubmed.ncbi.nlm.nih.gov/28098598/)). Moreover, progesterone protects the endometrium via progesterone-receptor-mediated differentiation and anti-proliferative gene regulation (not passive estrogen 'displacement'), while progestogens fail to protect—and synthetic progestins increase risk in—the breast ([Chlebowski et al., 2020, JAMA](https://pubmed.ncbi.nlm.nih.gov/32721007/); [CGHFBC, 2019, Lancet](https://pubmed.ncbi.nlm.nih.gov/31474332/)).",
+      "field_first_primary_year": 1975,
+      "field_consensus_year": null,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Unopposed estrogen carcinogenesis in the human endometrium (and endometrial protection by progestogens) was already established in 1975 ([Ziel & Finkle, 1975, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/171569/); [Smith et al., 1975, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/1186789/)), over two decades before Peat's 1997–2006 articles. Conversely, Peat's extrapolation of Lipschütz's guinea-pig fibroids to multi-organ human cancer progression and his 'unopposed retained postmenopausal tissue-bound estrogen' mechanism have never been adopted by oncology, and his breast-cancer progestogen-protection inference was contradicted by WHI ([Chlebowski et al., 2020, JAMA](https://pubmed.ncbi.nlm.nih.gov/32721007/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Ziel & Finkle, 1975, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/171569/",
+          "doi": "10.1056/NEJM197512042932303",
+          "pmid": "171569",
+          "pub_year": 1975,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Landmark case-control study demonstrating strongly elevated endometrial carcinoma risk with unopposed conjugated estrogens.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Smith et al., 1975, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1186789/",
+          "doi": "10.1056/NEJM197512042932302",
+          "pmid": "1186789",
+          "pub_year": 1975,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Companion NEJM landmark confirming exogenous estrogen association with endometrial carcinoma.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Dellapasqua & Colleoni, 2010, Expert Opin Drug Metab Toxicol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20095792/",
+          "doi": "10.1517/17425250903540246",
+          "pmid": "20095792",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Establishes that postmenopausal estrogens in breast tissue derive from local aromatase conversion of adrenal androgens, inhibited by letrozole.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Labrie & Labrie, 2013, Climacteric",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23126249/",
+          "doi": "10.3109/13697137.2012.733983",
+          "pmid": "23126249",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Shows menopausal arrest of ovarian estrogen secretion drops circulating E2 below endometrial-stimulating thresholds while local steroids derive intracrinely from DHEA.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hall, 2015, Endocrinol Metab Clin North Am",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26316238/",
+          "doi": "10.1016/j.ecl.2015.05.010",
+          "pmid": "26316238",
+          "pub_year": 2015,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Confirms consistent absence of ovarian estradiol secretion after menopause.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Labrie et al., 2017, Menopause",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28098598/",
+          "doi": "10.1097/GME.0000000000000808",
+          "pmid": "28098598",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Demonstrates peripheral tissues locally synthesize and locally inactivate steroids from adrenal DHEA after menopause.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "CGHFBC, 2019, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31474332/",
+          "doi": "10.1016/S0140-6736(19)31709-X",
+          "pmid": "31474332",
+          "pub_year": 2019,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Individual-participant meta-analysis (108,647 breast cancer cases): estrogen+progestagen (RR 2.08 at 5–14 yr) carried much higher breast cancer risk than estrogen-only (RR 1.33).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Chlebowski et al., 2020, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32721007/",
+          "doi": "10.1001/jama.2020.9482",
+          "pmid": "32721007",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "WHI 20-year RCT follow-up (27,347 women): unopposed CEE alone significantly LOWERED breast cancer incidence (HR 0.78) and mortality (HR 0.60), whereas CEE+MPA raised incidence (HR 1.28).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gompel, 2020, Best Pract Res Clin Obstet Gynaecol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32732107/",
+          "doi": "10.1016/j.bpobgyn.2020.05.003",
+          "pmid": "32732107",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Confirms unopposed estrogen drives endometrial hyperplasia/cancer and progestogens protect the endometrium.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Nees et al., 2022, Arch Gynecol Obstet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35001185/",
+          "doi": "10.1007/s00404-021-06380-5",
+          "pmid": "35001185",
+          "pub_year": 2022,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Confirms chronic unopposed estrogen is the most important risk factor for endometrial hyperplasia and endometrioid endometrial cancer.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Manson et al., 2024, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38691368/",
+          "doi": "10.1001/jama.2024.6542",
+          "pmid": "38691368",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "20-year WHI synthesis confirming divergent breast cancer outcomes between CEE alone and CEE+MPA.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"conjugated equine estrogens\" OR \"estrogen alone\" OR \"unopposed estrogen\") AND (\"breast cancer\" OR \"endometrial cancer\") AND (\"Women's Health Initiative\" OR WHI) AND (JAMA[ta] OR Lancet[ta])",
+          "result_count": 5,
+          "summary": "Retrieved Chlebowski et al. (2020, JAMA) and Manson et al. (2024, JAMA) WHI 20-year results."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"Type and timing of menopausal hormone therapy and breast cancer risk\" AND Lancet[ta]",
+          "result_count": 1,
+          "summary": "Retrieved CGHFBC (2019, Lancet) worldwide individual-participant meta-analysis."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Labrie[Author] AND intracrinology AND postmenopausal AND (estradiol OR estrogen)",
+          "result_count": 4,
+          "summary": "Retrieved Labrie et al. (2013, 2017) defining postmenopausal intracrinology."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Ziel[Author] AND Finkle[Author] AND 1975[dp] AND endometrial",
+          "result_count": 1,
+          "summary": "Retrieved Ziel & Finkle (1975, NEJM) and Smith et al. (1975, NEJM) landmark endometrial cancer studies."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "IARC Monographs Volume 100A \"Estrogen-only menopausal therapy\" endometrial breast ovarian colorectal cancer",
+          "result_count": 5,
+          "summary": "Verified IARC Vol. 100A evaluations: causal for endometrium and ovary, positive association for breast, inverse relationship for colorectal cancer."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0557",
+      "proposed_mechanism": "High estrogen reduces blood osmolarity so water moves from plasma into tissues; eating more salt restores blood osmolarity and intravascular volume, preventing tissue fluid accumulation.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Only one narrow physiological piece of this claim is confirmed: elevated plasma estradiol (e.g., midluteal phase or estrogen-containing oral contraceptives) genuinely lowers basal plasma osmolality by ~4–5 mOsm/kg ([Stachenfeld et al., 1999, J Appl Physiol](https://pubmed.ncbi.nlm.nih.gov/10484572/); [Calzone et al., 2001, Am J Physiol Regul Integr Comp Physiol](https://pubmed.ncbi.nlm.nih.gov/11705788/); [Stachenfeld, 2008, Exerc Sport Sci Rev](https://pubmed.ncbi.nlm.nih.gov/18580296/)). Every remaining claim is refuted by human clinical physiology—including by Peat's *own* cited crossover trial: (1) [Stachenfeld et al. (1999, J Appl Physiol)](https://pubmed.ncbi.nlm.nih.gov/10484572/) explicitly demonstrated that high estradiol lowered plasma osmolality *without affecting body fluid balance or fluid retention*, and progestin-only OC lowered basal plasma osmolality nearly identically (282 vs 281 mOsm/kg); (2) estradiol *increases* rather than contracts plasma volume and *decreases* transcapillary albumin escape ([Stachenfeld & Taylor, 2005, J Appl Physiol](https://pubmed.ncbi.nlm.nih.gov/15718411/); [Stachenfeld, 2008, Exerc Sport Sci Rev](https://pubmed.ncbi.nlm.nih.gov/18580296/)); (3) estrogen does not cause 'dangerous sodium loss' while progesterone retains sodium—in fact, progesterone is an endogenous *mineralocorticoid receptor antagonist* (promoting natriuresis and compensatory RAAS activation), which explains why antimineralocorticoid diuretics (spironolactone) and the antimineralocorticoid progestin drospirenone relieve PMS bloating/fluid symptoms ([Vellacott & O'Brien, 1987, J Reprod Med](https://pubmed.ncbi.nlm.nih.gov/3302250/); [Foidart, 2005, Climacteric](https://pubmed.ncbi.nlm.nih.gov/16203653/); [Rapkin & Winer, 2007, Expert Opin Pharmacother](https://pubmed.ncbi.nlm.nih.gov/17472544/); [Forestiero et al., 2023, Rev Endocr Metab Disord](https://pubmed.ncbi.nlm.nih.gov/35536535/)); and (4) no randomized clinical trials show that eating extra salt prevents premenstrual water retention (note also that premenstrually, estradiol is falling rather than peaking).",
+      "mechanism_rationale": "Peat's osmotic fluid-shift mechanism—that estrogen lowers plasma osmolarity so water passively moves from plasma into tissues, contracting blood volume and causing edema until extra salt restores osmolarity—is directly refuted by human osmoregulation trials. Estradiol lowers plasma osmolality by resetting the central hypothalamic *osmotic operating point* for arginine vasopressin (AVP) release and thirst downward while simultaneously attenuating renal concentrating sensitivity to AVP, thereby maintaining overall body water and sodium balance without causing interstitial edema ([Stachenfeld et al., 1999, J Appl Physiol](https://pubmed.ncbi.nlm.nih.gov/10484572/); [Calzone et al., 2001, Am J Physiol Regul Integr Comp Physiol](https://pubmed.ncbi.nlm.nih.gov/11705788/); [Stachenfeld et al., 2003, J Physiol](https://pubmed.ncbi.nlm.nih.gov/12923212/)). Directly contrary to Peat's intravascular-depletion mechanism, estradiol *expands* plasma volume and reduces transcapillary albumin escape ([Stachenfeld & Taylor, 2005, J Appl Physiol](https://pubmed.ncbi.nlm.nih.gov/15718411/); [Stachenfeld, 2008, Exerc Sport Sci Rev](https://pubmed.ncbi.nlm.nih.gov/18580296/)).",
+      "field_first_primary_year": 1999,
+      "field_consensus_year": null,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Estradiol's downward reset of the osmotic AVP/thirst operating point—explicitly *without* causing edema or fluid retention—was established in 1999–2005 ([Stachenfeld et al., 1999, J Appl Physiol](https://pubmed.ncbi.nlm.nih.gov/10484572/); [Stachenfeld & Taylor, 2005, J Appl Physiol](https://pubmed.ncbi.nlm.nih.gov/15718411/)). Peat's 1997–2007 clinical recommendation to prevent premenstrual edema by increasing dietary salt intake remains an idiosyncratic hypothesis never adopted by gynecology or renal endocrinology.",
+      "own_source_contradiction_note": "[SRC-0832] Peat cites Stachenfeld et al. (1999, J Appl Physiol, PMID 10484572) to support estrogen lowering blood osmolarity and shifting fluid into tissues to cause edema; in fact, Stachenfeld et al. explicitly found that when estradiol was high, plasma AVP, thirst, and body fluid retention were UNCHANGED ('without affecting body fluid balance'), reflecting a reset osmotic operating point rather than edema—and progestin-only OC lowered basal plasma osmolality almost identically (282 vs 281 mOsm/kg), contradicting both phenomenon and mechanism.",
+      "evidence": [
+        {
+          "citation_label": "Vellacott & O'Brien, 1987, J Reprod Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3302250/",
+          "doi": null,
+          "pmid": "3302250",
+          "pub_year": 1987,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Reviews PMS fluid-retention studies noting objective balance data are contradictory while the antimineralocorticoid diuretic spironolactone shows clinical efficacy for PMS bloating.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Stachenfeld et al., 1999, J Appl Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10484572/",
+          "doi": "10.1152/jappl.1999.87.3.1016",
+          "pmid": "10484572",
+          "pub_year": 1999,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's own cited crossover RCT: high estradiol lowered Posm and AVP/thirst thresholds WITHOUT changing body fluid retention or balance; progestin-only OC also lowered basal Posm.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Calzone et al., 2001, Am J Physiol Regul Integr Comp Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11705788/",
+          "doi": "10.1152/ajpregu.2001.281.6.R2011",
+          "pmid": "11705788",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Randomized crossover trial confirming estrogen-containing OC/luteal phase lower osmotic AVP threshold while fluid balance, free water clearance, and Na+ regulation remain unaffected.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Stachenfeld et al., 2003, J Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12923212/",
+          "doi": "10.1113/jphysiol.2003.046920",
+          "pmid": "12923212",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Demonstrates estradiol lowers osmotic AVP threshold alongside blunted renal AVP sensitivity, explaining preserved water balance.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Stachenfeld & Taylor, 2005, J Appl Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15718411/",
+          "doi": "10.1152/japplphysiol.00031.2005",
+          "pmid": "15718411",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Human trial showing both progesterone and combined E2+P4 INCREASE plasma volume and REDUCE transcapillary albumin escape rate (lowest during P4+E2).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Foidart, 2005, Climacteric",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16203653/",
+          "doi": "10.1080/13697130500330309",
+          "pmid": "16203653",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Reviews antimineralocorticoid progestin drospirenone reducing estrogen-associated fluid symptoms and body weight.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Rapkin & Winer, 2007, Expert Opin Pharmacother",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17472544/",
+          "doi": "10.1517/14656566.8.7.989",
+          "pmid": "17472544",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Confirms antimineralocorticoid activity of drospirenone improves PMDD/PMS fluid symptoms and lowers postmenopausal BP.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Stachenfeld, 2008, Exerc Sport Sci Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18580296/",
+          "doi": "10.1097/JES.0b013e31817be928",
+          "pmid": "18580296",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Synthesis confirming estradiol lowers the osmotic operating point and INCREASES plasma volume with minimal net change in total body water or sodium.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Forestiero et al., 2023, Rev Endocr Metab Disord",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35536535/",
+          "doi": "10.1007/s11154-022-09729-6",
+          "pmid": "35536535",
+          "pub_year": 2023,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Documents progesterone's antimineralocorticoid action ameliorating blood pressure in pregnancy-associated primary aldosteronism.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Stachenfeld[Author] AND (estradiol OR estrogen) AND (osmolality OR \"plasma volume\" OR \"fluid retention\" OR \"body fluid\")",
+          "result_count": 5,
+          "summary": "Retrieved Stachenfeld 2001, 2003, 2005, 2008, and 2014 proving estradiol increases plasma volume and resets the osmotic set-point without edema."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"premenstrual\" OR \"PMS\") AND (\"sodium\" OR \"salt\") AND (\"edema\" OR \"water retention\" OR \"fluid retention\" OR \"bloating\")",
+          "result_count": 5,
+          "summary": "Retrieved Vellacott & O'Brien (1987) and Foidart (2005); zero clinical trials support extra salt preventing PMS water retention."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "progesterone AND \"mineralocorticoid receptor\" AND (natriuresis OR antagonist OR aldosterone) AND review[pt]",
+          "result_count": 5,
+          "summary": "Retrieved Rapkin & Winer (2007) and Forestiero et al. (2023) on progesterone/drospirenone antimineralocorticoid physiology."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0816",
+      "proposed_mechanism": "Because Alzheimer's develops over decades, cumulative midlife estrogen excess and loss of natural progesterone (e.g., via hysterectomy) promote brain degeneration, whereas current estrogen use transiently masks cognitive deficits via cocaine-like acute neural excitation.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Three clinical observations overlap with this thesis: (1) in postmenopausal women aged >=65 years, the Women's Health Initiative Memory Study (WHIMS) RCTs proved that oral conjugated equine estrogens (CEE) + medroxyprogesterone acetate (MPA) doubled probable dementia risk (HR 2.05, 95% CI 1.21–3.48, P=0.01; [Shumaker et al., 2003, JAMA](https://pubmed.ncbi.nlm.nih.gov/12771112/)), while CEE alone yielded a non-significant trend for dementia (HR 1.49, 95% CI 0.83–2.66; pooled hormone therapy HR 1.76, P=0.005) and modestly lower global cognitive scores ([Shumaker et al., 2004, JAMA](https://pubmed.ncbi.nlm.nih.gov/15213206/); [Espeland et al., 2004, JAMA](https://pubmed.ncbi.nlm.nih.gov/15213207/)); (2) standard-dose oral CEE (0.625 mg/d, though not 0.3125 mg/d) raises CRP and IL-6 ([Wakatsuki et al., 2004, Arterioscler Thromb Vasc Biol](https://pubmed.ncbi.nlm.nih.gov/14699021/)); and (3) women face higher lifetime Alzheimer's disease prevalence/risk (~41.9% vs 33.6% in biomarker-positive elders; [Tahami Monfared et al., 2022, Neurol Ther](https://pubmed.ncbi.nlm.nih.gov/35286590/)), heavily influenced by female longevity and survival bias ([Aggarwal & Mielke, 2023, Neurol Clin](https://pubmed.ncbi.nlm.nih.gov/37030962/)). However, Peat's core causal claims are decisively refuted: (a) *progestogens did NOT protect*—adding MPA in WHIMS resulted in higher dementia risk (HR 2.05) than CEE alone (HR 1.49; [Shumaker et al., 2003, JAMA](https://pubmed.ncbi.nlm.nih.gov/12771112/); [Shumaker et al., 2004, JAMA](https://pubmed.ncbi.nlm.nih.gov/15213206/)); (b) midlife/early-postmenopausal estrogen did *not* impair cognition or accelerate dementia over 4–10 years in either KEEPS-Cog/Continuation ([Gleason et al., 2015, PLoS Med](https://pubmed.ncbi.nlm.nih.gov/26035291/); [Gleason et al., 2024, PLoS Med](https://pubmed.ncbi.nlm.nih.gov/39570992/)) or ELITE-cog ([Henderson et al., 2016, Neurology](https://pubmed.ncbi.nlm.nih.gov/27421538/)), nor did active estrogen produce any 'cocaine-like' acute cognitive boost; and (c) premenopausal surgical menopause (bilateral oophorectomy) increases later-life white-matter degeneration and dementia precisely because of abrupt *estrogen deficiency*, and estrogen replacement helps mitigate that risk ([Shuster et al., 2010, Maturitas](https://pubmed.ncbi.nlm.nih.gov/19733988/); [Rocca et al., 2014, Mol Cell Endocrinol](https://pubmed.ncbi.nlm.nih.gov/24508665/); [Mielke et al., 2024, Alzheimers Dement](https://pubmed.ncbi.nlm.nih.gov/38899634/)).",
+      "mechanism_rationale": "Peat's core bioenergetic mechanism—that estrogen shifts brain metabolism *away* from glucose oxidation and CO2 production, while current estrogen transiently masks decline like cocaine—is inverted by modern neuroendocrinology. In the female brain, 17beta-estradiol is a master *positive* regulator of glucose transport, aerobic glycolysis, pyruvate dehydrogenase, and mitochondrial oxidative phosphorylation; it is the *perimenopausal/menopausal loss of estrogen* that uncouples brain bioenergetics and produces the cerebral glucose-hypometabolic transition linked to AD risk ([Rettberg et al., 2014, Front Neuroendocrinol](https://pubmed.ncbi.nlm.nih.gov/23994581/); [Brinton et al., 2015, Nat Rev Endocrinol](https://pubmed.ncbi.nlm.nih.gov/26007613/); [Scheyer et al., 2018, J Prev Alzheimers Dis](https://pubmed.ncbi.nlm.nih.gov/30298180/)). Similarly, active oral estrogen in WHIMS lowered rather than acutely boosted 3MSE scores ([Espeland et al., 2004, JAMA](https://pubmed.ncbi.nlm.nih.gov/15213207/)), and active estradiol in KEEPS-Cog and ELITE-cog produced zero stimulant/masking effect ([Henderson et al., 2016, Neurology](https://pubmed.ncbi.nlm.nih.gov/27421538/)). Finally, Peat's own cited memory paper ([Frye & Sturgis, 1995, Neurobiol Learn Mem](https://pubmed.ncbi.nlm.nih.gov/7582815/)) attributed rat estrus spatial-learning deficits to elevated *progesterone and its GABA-active metabolite allopregnanolone (THP)*, not estrogen.",
+      "field_first_primary_year": 2003,
+      "field_consensus_year": null,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "WHIMS established in 2003–2004—prior to Peat's earliest verified Wayback capture (2006-10-31)—that initiating oral CEE/MPA at age >=65 increases probable dementia risk ([Shumaker et al., 2003, JAMA](https://pubmed.ncbi.nlm.nih.gov/12771112/); [Shumaker et al., 2004, JAMA](https://pubmed.ncbi.nlm.nih.gov/15213206/)). However, Peat's overarching theory—blaming cumulative midlife estrogen excess and estrogen blockade of brain glucose oxidation for Alzheimer's while claiming progestogens protect and current estrogen acts like cocaine—was contradicted by WHIMS, KEEPS, ELITE, oophorectomy cohorts, and brain bioenergetic research, and has never been adopted by neurology.",
+      "own_source_contradiction_note": "[SRC-2442] Peat truncates the opening sentence of Frye & Sturgis (1995, Neurobiol Learn Mem, PMID 7582815) right before 'when GABA-active progesterone and metabolites are elevated' to cite it as proof that estrogen impairs memory while progesterone protects; in fact, Frye & Sturgis never tested estrogen, attributed estrus spatial deficits to progesterone/metabolites, and showed central allopregnanolone (THP, a progesterone metabolite) directly impaired spatial and working memory (contradicting both phenomenon and mechanism). Note: SRC-2377 (Brenner et al., 1994) is cited adversarially.",
+      "evidence": [
+        {
+          "citation_label": "Frye & Sturgis, 1995, Neurobiol Learn Mem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7582815/",
+          "doi": "10.1006/nlme.1995.1046",
+          "pmid": "7582815",
+          "pub_year": 1995,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's own cited source: attributes behavioral-estrus spatial impairment to GABA-active progesterone/metabolites and shows central THP (allopregnanolone) impairs spatial and working memory.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Shumaker et al., 2003, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12771112/",
+          "doi": "10.1001/jama.289.20.2651",
+          "pmid": "12771112",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "WHIMS E+P RCT (n=4,532 aged >=65): CEE + MPA doubled probable dementia risk (HR 2.05, 95% CI 1.21–3.48), refuting progestogen protection.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Shumaker et al., 2004, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15213206/",
+          "doi": "10.1001/jama.291.24.2947",
+          "pmid": "15213206",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "WHIMS CEE-alone RCT (n=2,947 aged >=65): HR 1.49 (0.83–2.66) for probable dementia; pooled CEE/CEE+MPA HR 1.76 (P=0.005).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Espeland et al., 2004, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15213207/",
+          "doi": "10.1001/jama.291.24.2959",
+          "pmid": "15213207",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "WHIMS global cognition RCT: active CEE slightly lowered 3MSE scores (-0.26 units, P=0.04) rather than producing an acute stimulant boost.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Wakatsuki et al., 2004, Arterioscler Thromb Vasc Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14699021/",
+          "doi": "10.1161/01.ATV.0000115383.49802.0c",
+          "pmid": "14699021",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Standard-dose (0.625 mg/d) oral CEE raised CRP/SAA/IL-6, whereas low-dose (0.3125 mg/d) did not, and both doses improved endothelial vasodilation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Shuster et al., 2010, Maturitas",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19733988/",
+          "doi": "10.1016/j.maturitas.2009.08.003",
+          "pmid": "19733988",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Early/premature menopause raises neurological/dementia and mortality risks, partially preventable by estrogen therapy.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Rettberg et al., 2014, Front Neuroendocrinol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23994581/",
+          "doi": "10.1016/j.yfrne.2013.08.001",
+          "pmid": "23994581",
+          "pub_year": 2014,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Establishes estrogen as a master positive regulator of brain glucose transport, aerobic glycolysis, and mitochondrial ATP generation; estrogen loss drives hypometabolism.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Rocca et al., 2014, Mol Cell Endocrinol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24508665/",
+          "doi": "10.1016/j.mce.2014.01.020",
+          "pmid": "24508665",
+          "pub_year": 2014,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Synthesizes 3 cohort studies showing premenopausal bilateral oophorectomy increases cognitive decline/dementia via loss of endogenous ovarian estrogen.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Brinton et al., 2015, Nat Rev Endocrinol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26007613/",
+          "doi": "10.1038/nrendo.2015.82",
+          "pmid": "26007613",
+          "pub_year": 2015,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Reviews perimenopausal uncoupling of estrogen signaling from cerebral glucose bioenergetics.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gleason et al., 2015, PLoS Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26035291/",
+          "doi": "10.1371/journal.pmed.1001833",
+          "pmid": "26035291",
+          "pub_year": 2015,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "KEEPS-Cog RCT (n=693 recently postmenopausal women): 4 yr of oral CEE or transdermal E2 (+ cyclic micronized progesterone) showed no cognitive harm or acute excitant boost.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Henderson et al., 2016, Neurology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27421538/",
+          "doi": "10.1212/WNL.0000000000002980",
+          "pmid": "27421538",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "ELITE-cog RCT (n=567): 5 yr of oral 17beta-estradiol neither harmed nor acutely boosted verbal memory, executive function, or global cognition in early or late postmenopause.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Scheyer et al., 2018, J Prev Alzheimers Dis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30298180/",
+          "doi": "10.14283/jpad.2018.34",
+          "pmid": "30298180",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Connects female AD vulnerability to menopausal loss of estrogen-regulated brain glucose bioenergetics.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Tahami Monfared et al., 2022, Neurol Ther",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35286590/",
+          "doi": "10.1007/s40120-022-00338-8",
+          "pmid": "35286590",
+          "pub_year": 2022,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Reviews AD epidemiology showing higher lifetime AD risk in biomarker-positive women (41.9%) vs men (33.6%).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Aggarwal & Mielke, 2023, Neurol Clin",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37030962/",
+          "doi": "10.1016/j.ncl.2023.01.001",
+          "pmid": "37030962",
+          "pub_year": 2023,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Reviews sex differences in AD emphasizing longevity, survival bias, comorbidities, genetics, and hormonal transitions.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gleason et al., 2024, PLoS Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39570992/",
+          "doi": "10.1371/journal.pmed.1004435",
+          "pmid": "39570992",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "KEEPS Continuation 10-year follow-up confirming early postmenopausal hormone therapy causes no long-term cognitive harm.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Mielke et al., 2024, Alzheimers Dement",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38899634/",
+          "doi": "10.1002/alz.13852",
+          "pmid": "38899634",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Neuroimaging study showing premenopausal bilateral oophorectomy (<40 yr) reduces later-life brain white-matter integrity across multiple tracts.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Shumaker[Author] AND \"Women's Health Initiative Memory Study\" AND JAMA[ta]",
+          "result_count": 4,
+          "summary": "Retrieved Shumaker 2003/2004 and Espeland 2004 JAMA WHIMS trials."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(KEEPS OR ELITE) AND (estradiol OR \"hormone therapy\") AND (cognition OR cognitive) AND (randomized OR trial)",
+          "result_count": 5,
+          "summary": "Retrieved Gleason et al. (2015, 2024) KEEPS-Cog/Continuation trials."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Henderson VW[Author] AND estradiol AND cognition AND (ELITE[tiab] OR 2016[dp])",
+          "result_count": 4,
+          "summary": "Retrieved Henderson et al. (2016, Neurology) ELITE-cog RCT."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(oophorectomy OR hysterectomy) AND (dementia OR \"Alzheimer\") AND (estrogen OR \"hormone therapy\") AND (Rocca[Author] OR \"meta-analysis\"[pt])",
+          "result_count": 5,
+          "summary": "Retrieved Rocca et al. (2014), Shuster et al. (2010), and Mielke et al. (2024)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(estradiol OR estrogen) AND (\"glucose metabolism\" OR \"mitochondrial\" OR \"bioenergetic\") AND brain AND (\"Alzheimer\" OR menopause) AND review[pt]",
+          "result_count": 5,
+          "summary": "Retrieved Rettberg et al. (2014), Brinton et al. (2015), and Scheyer et al. (2018) proving estradiol promotes brain glucose oxidation."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0741",
+      "proposed_mechanism": "Antagonizing endogenous opiate/endorphin signaling relieves stress- and estrogen-induced neuroendocrine suppression and improves bioenergetic state, intracellular magnesium, and blood flow after CNS trauma.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "One specific neuroendocrine component of this thesis is genuinely confirmed in humans: endogenous opioids mediate stress- and sex-steroid-related suppression of hypothalamic GnRH pulsatility, and opioid antagonists (naloxone and oral naltrexone) increase LH pulse frequency and restore ovulatory cycles in women with functional hypothalamic amenorrhea (FHA) ([Remorgida et al., 1990, Obstet Gynecol](https://pubmed.ncbi.nlm.nih.gov/2122343/); [Genazzani et al., 1992, Psychoneuroendocrinology](https://pubmed.ncbi.nlm.nih.gov/1359605/); [Perkins et al., 1999, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/10372685/); [Böttcher et al., 2017, Fertil Steril](https://pubmed.ncbi.nlm.nih.gov/28669481/); [Seeber et al., 2019, Vitam Horm](https://pubmed.ncbi.nlm.nih.gov/31421703/)). Similarly, preclinical rodent/cat trauma models reported motor recovery after opiate antagonists ([Vink et al., 1990, J Neurosci](https://pubmed.ncbi.nlm.nih.gov/2230942/); [McIntosh et al., 1993, J Neurotrauma](https://pubmed.ncbi.nlm.nih.gov/8145261/)). However, every major human neurological clinical claim was *refuted* by double-blind randomized controlled trials: (1) in the landmark multicenter **NASCIS II RCT** (487 patients with acute spinal cord injury), high-dose IV naloxone (5.4 mg/kg bolus + 4.0 mg/kg/h for 23 h) produced *no neurological improvement over placebo* at 6 weeks or 6 months ([Bracken et al., 1990, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/2278545/)); (2) double-blind RCTs in acute ischemic stroke found no clinical benefit of naloxone over placebo ([Fallis et al., 1984, Stroke](https://pubmed.ncbi.nlm.nih.gov/6087500/); [Federico et al., 1991, Ital J Neurol Sci](https://pubmed.ncbi.nlm.nih.gov/1783533/)), nor any benefit in central post-stroke pain ([Bainton et al., 1992, Pain](https://pubmed.ncbi.nlm.nih.gov/1589232/)); (3) double-blind trials of oral opioid antagonism (naltrexone) in Alzheimer's dementia failed to replicate Reisberg's 1983 preliminary letter ([Hyman et al., 1985, J Neurol Neurosurg Psychiatry](https://pubmed.ncbi.nlm.nih.gov/3001233/); [Serby et al., 1986, Prog Neuropsychopharmacol Biol Psychiatry](https://pubmed.ncbi.nlm.nih.gov/3541052/)); and (4) no clinical evidence supports naloxone broadly reversing cumulative stress aging, treating hot flashes, or counteracting systemic estrogen toxicity.",
+      "mechanism_rationale": "Peat's mechanism is partially right for two bounded domains: opioid-receptor antagonism genuinely disinhibits hypothalamic GnRH/LH pulses in stress-related hypothalamic amenorrhea ([Perkins et al., 1999, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/10372685/); [Böttcher et al., 2017, Fertil Steril](https://pubmed.ncbi.nlm.nih.gov/28669481/)), and the kappa-preferring opiate antagonist nalmefene improved intracellular free Mg2+ and cytosolic phosphorylation potential in a rat fluid-percussion TBI model ([Vink et al., 1990, J Neurosci](https://pubmed.ncbi.nlm.nih.gov/2230942/)). However, this preclinical CNS-trauma bioenergetic mechanism failed to yield clinical neurological recovery in human spinal-cord injury or stroke RCTs ([Bracken et al., 1990, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/2278545/); [Federico et al., 1991, Ital J Neurol Sci](https://pubmed.ncbi.nlm.nih.gov/1783533/)), and in menopausal vasomotor thermoregulation (which Peat speculated naloxone might treat), modern neuroendocrinology indicates *loss* of inhibitory dynorphin kappa-opioid signaling in hypothalamic KNDy neurons drives hot flashes, so kappa-opioid *agonists*—not antagonists—reduced hot-flash frequency in pilot RCT data ([Oakley et al., 2015, Menopause](https://pubmed.ncbi.nlm.nih.gov/25988798/)).",
+      "field_first_primary_year": 1984,
+      "field_consensus_year": 1991,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "By 1984–1991—four to fifteen years *before* Peat's 1995–2006 writings—human double-blind RCTs had already refuted opiate antagonists for acute ischemic stroke ([Fallis et al., 1984, Stroke](https://pubmed.ncbi.nlm.nih.gov/6087500/); [Federico et al., 1991, Ital J Neurol Sci](https://pubmed.ncbi.nlm.nih.gov/1783533/)), Alzheimer's dementia ([Hyman et al., 1985, J Neurol Neurosurg Psychiatry](https://pubmed.ncbi.nlm.nih.gov/3001233/); [Serby et al., 1986, Prog Neuropsychopharmacol Biol Psychiatry](https://pubmed.ncbi.nlm.nih.gov/3541052/)), and acute spinal cord injury (NASCIS II: [Bracken et al., 1990, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/2278545/)), while already establishing naltrexone's narrow efficacy for functional hypothalamic amenorrhea ([Remorgida et al., 1990, Obstet Gynecol](https://pubmed.ncbi.nlm.nih.gov/2122343/)). Peat relied on earlier preliminary and rodent-trauma citations while omitting these decisive negative human RCTs.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Fallis et al., 1984, Stroke",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6087500/",
+          "doi": "10.1161/01.str.15.4.627",
+          "pmid": "6087500",
+          "pub_year": 1984,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Double-blind acute stroke trial (n=15): naloxone showed no superiority over saline and plasma beta-endorphin was not elevated.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hyman et al., 1985, J Neurol Neurosurg Psychiatry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3001233/",
+          "doi": "10.1136/jnnp.48.11.1169",
+          "pmid": "3001233",
+          "pub_year": 1985,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Double-blind crossover trial of naltrexone in 17 Alzheimer's dementia patients: zero improvement in daily living or neuropsychological testing.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Serby et al., 1986, Prog Neuropsychopharmacol Biol Psychiatry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3541052/",
+          "doi": "10.1016/0278-5846(86)90028-x",
+          "pmid": "3541052",
+          "pub_year": 1986,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Controlled trial concluding oral opiate antagonist naltrexone (5–100 mg/d) is not efficacious in Alzheimer's-type dementia.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bracken et al., 1990, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2278545/",
+          "doi": "10.1056/NEJM199005173222001",
+          "pmid": "2278545",
+          "pub_year": 1990,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "NASCIS II multicenter RCT (n=487 acute SCI): high-dose IV naloxone did not improve neurological recovery compared with placebo.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Vink et al., 1990, J Neurosci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2230942/",
+          "doi": "10.1523/JNEUROSCI.10-11-03524.1990",
+          "pmid": "2230942",
+          "pub_year": 1990,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Preclinical rat TBI study showing kappa-preferring antagonist nalmefene improved intracellular free Mg2+, phosphorylation potential, and motor recovery.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Remorgida et al., 1990, Obstet Gynecol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2122343/",
+          "doi": null,
+          "pmid": "2122343",
+          "pub_year": 1990,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Randomized double-blind crossover trial (n=15) proving naltrexone significantly increased ovulatory cycles (75% vs 33%, P<0.05) in functional hypothalamic amenorrhea.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Federico et al., 1991, Ital J Neurol Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1783533/",
+          "doi": "10.1007/BF02336951",
+          "pmid": "1783533",
+          "pub_year": 1991,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Double-blind randomized acute ischemic stroke trial (n=24): high-dose IV naloxone showed no significant benefit over placebo.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bainton et al., 1992, Pain",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1589232/",
+          "doi": "10.1016/0304-3959(92)90052-D",
+          "pmid": "1589232",
+          "pub_year": 1992,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Double-blind crossover trial (n=20) finding IV naloxone ineffective for central post-stroke pain.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Genazzani et al., 1992, Psychoneuroendocrinology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1359605/",
+          "doi": "10.1016/0306-4530(92)90043-7",
+          "pmid": "1359605",
+          "pub_year": 1992,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Reviews steroid-dependent endogenous opioid inhibition of GnRH/LH pulses and naloxone-induced LH release in luteal-phase women.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "McIntosh et al., 1993, J Neurotrauma",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8145261/",
+          "doi": "10.1089/neu.1993.10.373",
+          "pmid": "8145261",
+          "pub_year": 1993,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Preclinical rat TBI study showing high-dose IV naloxone improved 4-week motor scores.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Perkins et al., 1999, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10372685/",
+          "doi": "10.1210/jcem.84.6.5823",
+          "pmid": "10372685",
+          "pub_year": 1999,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Clinical study showing naloxone increased LH pulse frequency in 12 of 15 women with hypothalamic amenorrhea.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Oakley et al., 2015, Menopause",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25988798/",
+          "doi": "10.1097/GME.0000000000000476",
+          "pmid": "25988798",
+          "pub_year": 2015,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Double-blind crossover pilot RCT showing a kappa-opioid AGONIST targeting KNDy dynorphin neurons—not an antagonist—reduced menopausal hot flash frequency (P=0.025).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Böttcher et al., 2017, Fertil Steril",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28669481/",
+          "doi": "10.1016/j.fertnstert.2017.06.009",
+          "pmid": "28669481",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Reviews restoration of normal menstrual cycles in hypothalamic amenorrhea via opioid receptor antagonists like naltrexone.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Seeber et al., 2019, Vitam Horm",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31421703/",
+          "doi": "10.1016/bs.vh.2019.07.001",
+          "pmid": "31421703",
+          "pub_year": 2019,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Reviews endogenous opioid suppression of stress-axis GnRH pulsatility and clinical naltrexone restoration of cyclicity in FHA.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Bracken[Author] AND naloxone AND \"spinal cord injury\" AND 1990[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Bracken et al. (1990, NEJM) NASCIS II RCT proving naloxone failed in human acute SCI."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "naloxone[ti] AND (stroke[ti] OR \"cerebral ischemia\"[ti]) AND (trial[tiab] OR randomized[tiab] OR \"double-blind\"[tiab])",
+          "result_count": 4,
+          "summary": "Retrieved Fallis et al. (1984), Federico et al. (1991), and Bainton et al. (1992) negative stroke RCTs."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(naloxone OR naltrexone) AND \"hypothalamic amenorrhea\"[tiab]",
+          "result_count": 4,
+          "summary": "Retrieved Remorgida et al. (1990), Perkins et al. (1999), Böttcher et al. (2017), and Seeber et al. (2019)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "naloxone AND (\"Alzheimer\" OR \"senile dementia\") AND (\"double-blind\" OR \"randomized\" OR placebo)",
+          "result_count": 5,
+          "summary": "Retrieved Hyman et al. (1985) and Serby et al. (1986) negative Alzheimer's trials."
+        }
+      ]
+    }
+  ]
+}
