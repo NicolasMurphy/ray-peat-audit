@@ -1,0 +1,1678 @@
+{
+  "verdicts": [
+    {
+      "claim_id": "CLM-0511",
+      "proposed_mechanism": null,
+      "phenomenon_status": "confirmed",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Both halves of the canonical physiological statement are confirmed by controlled human hyperinsulinemic clamp experiments. First, experimental hypoglycemia (2.5–2.9 mmol/L) acutely and reproducibly amplifies systemic inflammation in both healthy volunteers and people with type 1 diabetes—raising serum IL-6 ([Dotson et al., 2008, Diabetes Care](https://pubmed.ncbi.nlm.nih.gov/18332163/)), increasing vascular adhesion molecules (ICAM, VCAM, E-selectin), PAI-1, VEGF, CD40/sCD40L, hs-CRP, and platelet-monocyte aggregation ([Wright et al., 2010, Diabetes Care](https://pubmed.ncbi.nlm.nih.gov/20587725/); [Gogitidze Joy et al., 2010, Diabetes Care](https://pubmed.ncbi.nlm.nih.gov/20587723/)), and inducing leukocytosis, heightened monocyte TNF-α/IL-1β reactivity, and elevated circulating inflammatory proteins sustained for up to one week ([Ratter et al., 2017, Diabetes](https://pubmed.ncbi.nlm.nih.gov/28115398/); [Verhulst et al., 2023, Diabetes Obes Metab](https://pubmed.ncbi.nlm.nih.gov/37485887/)). Second, insulin infused under euglycemic conditions (maintaining adequate glucose) exerts direct acute anti-inflammatory effects in humans, suppressing intranuclear NF-κB, reactive oxygen species, p47phox, sICAM-1, MCP-1, and PAI-1 in mononuclear cells and aortic endothelial cells, and lowering sCD40L, P-selectin, and vWF ([Dandona et al., 2001, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/11443198/); [Aljada et al., 2001, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/11232040/); [Wright et al., 2010, Diabetes Care](https://pubmed.ncbi.nlm.nih.gov/20587725/)). An important caveat to Peat's broader rhetoric in ms (p17)—where he suggests keeping blood glucose 'very high' suppresses antigenic lethality—is refuted by human clamp trials showing that acute hyperglycemia (15 mmol/L) itself acutely increases IL-6, TNF-α, and IL-18 via oxidative stress ([Esposito et al., 2002, Circulation](https://pubmed.ncbi.nlm.nih.gov/12379575/)).",
+      "mechanism_rationale": "No canonical mechanism was posited on CLM-0511 (mechanism_status='none_proposed'). In modern human physiology, hypoglycemia-driven inflammation is mediated substantially by counter-regulatory epinephrine and stress-hormone surges mobilizing marginal-pool leukocytes and priming monocyte cytokine output ([Ratter et al., 2017, Diabetes](https://pubmed.ncbi.nlm.nih.gov/28115398/); [Verhulst et al., 2023, Diabetes Obes Metab](https://pubmed.ncbi.nlm.nih.gov/37485887/))—partially aligning with Peat's local remark in ms p17–19 on adrenaline—whereas euglycemic insulin suppresses inflammation directly via stimulating IκB, inhibiting intranuclear NF-κB binding, and downregulating NADPH-oxidase ROS generation ([Dandona et al., 2001, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/11443198/); [Dandona et al., 2007, Curr Opin Clin Nutr Metab Care](https://pubmed.ncbi.nlm.nih.gov/17563472/)).",
+      "field_first_primary_year": 2001,
+      "field_consensus_year": 2010,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Insulin's direct anti-inflammatory suppression of NF-κB and chemokines under euglycemic conditions in humans was established in 2001 ([Dandona et al., 2001, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/11443198/); [Aljada et al., 2001, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/11232040/)), and controlled human clamp demonstration that hypoglycemia elevates serum IL-6 appeared in 2008 ([Dotson et al., 2008, Diabetes Care](https://pubmed.ncbi.nlm.nih.gov/18332163/))—both preceding Peat's earliest verified Wayback date (2009-10-08; date range 2000–2009)—with broader consensus on sustained hypoglycemia-induced vascular and immune inflammation consolidating in 2010–2023 ([Wright et al., 2010, Diabetes Care](https://pubmed.ncbi.nlm.nih.gov/20587725/); [Verhulst et al., 2023, Diabetes Obes Metab](https://pubmed.ncbi.nlm.nih.gov/37485887/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Dotson et al., 2008, Diabetes Care",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18332163/",
+          "doi": "10.2337/dc07-2243",
+          "pmid": "18332163",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Human clamp crossover study (n=17) proving acute hypoglycemia (2.7 mmol/L) significantly increases serum IL-6 (1.0 to 2.6 pg/mL, P<0.0001) whereas euglycemic hyperinsulinemia does not.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Wright et al., 2010, Diabetes Care",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20587725/",
+          "doi": "10.2337/dc10-0013",
+          "pmid": "20587725",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Human clamp study showing acute hypoglycemia elevates CD40, sCD40L, hs-CRP, and platelet-monocyte aggregation while euglycemic hyperinsulinemia reduces sCD40L, tPA, P-selectin, and vWF.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gogitidze Joy et al., 2010, Diabetes Care",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20587723/",
+          "doi": "10.2337/dc09-0354",
+          "pmid": "20587723",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Controlled clamp study (35 healthy, 24 T1D) showing moderate hypoglycemia increases IL-6, PAI-1, VCAM, ICAM, E-selectin, P-selectin, and VEGF compared with euglycemic hyperinsulinemia.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ratter et al., 2017, Diabetes",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28115398/",
+          "doi": "10.2337/db16-1091",
+          "pmid": "28115398",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Demonstrated hypoglycemia induces leukocytosis and proinflammatory PBMC/monocyte priming correlated with the counter-regulatory adrenaline surge.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Verhulst et al., 2023, Diabetes Obes Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37485887/",
+          "doi": "10.1111/dom.15205",
+          "pmid": "37485887",
+          "pub_year": 2023,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Clamp study (47 T1D, 16 controls) showing hypoglycemia induces sustained 1-week elevations of 19 inflammatory proteins including hs-CRP and increased monocyte TNF-alpha/IL-1beta.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Dandona et al., 2001, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11443198/",
+          "doi": "10.1210/jcem.86.7.7623",
+          "pmid": "11443198",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Euglycemic insulin infusion in humans inhibited mononuclear intranuclear NF-kappaB, ROS, p47phox, sICAM-1, MCP-1, and PAI-1 while increasing IkappaB.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Aljada et al., 2001, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11232040/",
+          "doi": "10.1210/jcem.86.1.7278",
+          "pmid": "11232040",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Physiological insulin inhibited NF-kappaB binding (45-60%) and MCP-1 expression (47-79%) in human aortic endothelial cells.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Dandona et al., 2007, Curr Opin Clin Nutr Metab Care",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17563472/",
+          "doi": "10.1097/MCO.0b013e3281e38774",
+          "pmid": "17563472",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Reviews molecular anti-inflammatory actions of insulin countering macronutrient- and glucose-induced oxidative stress.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Esposito et al., 2002, Circulation",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12379575/",
+          "doi": "10.1161/01.cir.0000034509.14906.ae",
+          "pmid": "12379575",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Demonstrated acute hyperglycemia (15 mmol/L) in humans acutely increases circulating IL-6, TNF-alpha, and IL-18 via oxidative stress, refuting Peat's ms p17 suggestion that very high blood glucose is anti-inflammatory.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(hypoglycemia[ti] OR hypoglycaemia[ti]) AND (proinflammatory OR \"IL-6\" OR \"TNF\" OR inflammatory[ti]) AND clamp",
+          "result_count": 4,
+          "summary": "Retrieved Ratter et al. (2017) and Verhulst et al. (2023) human clamp trials proving sustained proinflammatory effects of hypoglycemia."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(hypoglycemia[ti] OR hypoglycaemia[ti]) AND (\"interleukin-6\"[tiab] OR \"C-reactive protein\"[tiab] OR \"inflammatory\"[ti]) AND (2008[dp] OR 2009[dp] OR 2010[dp])",
+          "result_count": 4,
+          "summary": "Retrieved Dotson et al. (2008), Wright et al. (2010), and Gogitidze Joy et al. (2010) establishing early human clamp evidence of hypoglycemia-induced inflammation."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Dandona[Author] AND \"Insulin inhibits intranuclear nuclear factor kappaB\" AND 2001[dp]",
+          "result_count": 2,
+          "summary": "Retrieved Dandona et al. (2001) euglycemic insulin clamp study proving acute anti-inflammatory NF-kappaB suppression in humans."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Esposito[Author] AND hyperglycemia[ti] AND cytokines AND 2002[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Esposito et al. (2002) proving acute hyperglycemia elevates IL-6, TNF-alpha, and IL-18 in humans."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0689",
+      "proposed_mechanism": "Serum potassium and local electrical, nervous, chemical, or mechanical cellular activation directly stimulate glucose uptake and oxidation independently of insulin, with insulin acting mainly as a stress-period facilitator.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Two specific physiological facts embedded in this bare thesis are real, whereas its central conclusion is refuted. First, in classical 1960s rat-adipose-tissue bioassays, antibody-suppressible immunoreactive insulin indeed represented only ~7–10% of serum's in vitro 'insulin-like activity,' with ~90% termed nonsuppressible insulin-like activity (NSILA) ([Froesch et al., 1963, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/14083170/)). Second, mechanical and electrical muscle contraction genuinely drives GLUT4 translocation to the plasma membrane and stimulates cellular glucose uptake independently of insulin, even in insulin-resistant individuals with type 2 diabetes ([Kennedy et al., 1999, Diabetes](https://pubmed.ncbi.nlm.nih.gov/10331428/); [Richter & Hargreaves, 2013, Physiol Rev](https://pubmed.ncbi.nlm.nih.gov/23899560/)). However, Peat's claim that potassium accounts for the remaining ~92% of serum insulin-like activity and that insulin's role in blood-sugar regulation has been 'greatly exaggerated' is refuted: NSILA was biochemically identified in the 1970s as insulin-like growth factors IGF-1 and IGF-2 (acting through distinct IGF receptors and largely sequestered by binding proteins in vivo, not mediating acute glycemic clearance) ([Megyesi et al., 1974, Biochem Biophys Res Commun](https://pubmed.ncbi.nlm.nih.gov/4364007/); [Rinderknecht & Humbel, 1978, FEBS Lett](https://pubmed.ncbi.nlm.nih.gov/658418/)), and insulin remains indispensable for whole-body glucose homeostasis (as demonstrated by lethal hyperglycemia and ketoacidosis in untreated absolute insulin deficiency).",
+      "mechanism_rationale": "Peat's proposed mechanism—that serum potassium accounts for ~92% of serum insulin-like glucose disposal while insulin acts merely as a secondary 'stress-period facilitator'—is biochemically wrong. The ~90% non-immunoreactive serum insulin-like bioassay fraction (NSILA-s) was purified and sequenced as IGF-1 and IGF-2 acting on separate receptors, not potassium ([Megyesi et al., 1974, Biochem Biophys Res Commun](https://pubmed.ncbi.nlm.nih.gov/4364007/); [Rinderknecht & Humbel, 1978, FEBS Lett](https://pubmed.ncbi.nlm.nih.gov/658418/)). Potassium's established link to diabetes risk operates primarily through regulating pancreatic beta-cell membrane potential and insulin secretion (hypokalemia impairs insulin release and associates with incident T2D; [Chatterjee et al., 2011, Expert Rev Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/22025927/)), while extrarenal potassium disposal is itself regulated by insulin and beta-adrenergic catecholamines ([Rosa et al., 1980, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/6101508/)). Meanwhile, insulin-independent contraction-stimulated glucose uptake operates via intracellular AMPK, Ca2+/CaMKII, NOS, and Rab/SNARE signaling driving GLUT4 translocation—complementing rather than replacing insulin's primary endocrine control of postprandial glucose disposal and hepatic glucose suppression ([Richter & Hargreaves, 2013, Physiol Rev](https://pubmed.ncbi.nlm.nih.gov/23899560/)).",
+      "field_first_primary_year": 1963,
+      "field_consensus_year": 1978,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "The ~8–10% immunoreactive fraction of in vitro serum insulin-like activity was discovered in 1963 ([Froesch et al., 1963, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/14083170/)), and the identity of the remaining NSILA fraction as IGF-1/IGF-2—not potassium—was fully resolved by 1974–1978 ([Megyesi et al., 1974, Biochem Biophys Res Commun](https://pubmed.ncbi.nlm.nih.gov/4364007/); [Rinderknecht & Humbel, 1978, FEBS Lett](https://pubmed.ncbi.nlm.nih.gov/658418/)), more than two decades before Peat's 2002–2009 assertions (earliest Wayback 2009-09-02). Likewise, insulin-independent exercise GLUT4 translocation in T2D was established by 1999 ([Kennedy et al., 1999, Diabetes](https://pubmed.ncbi.nlm.nih.gov/10331428/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Froesch et al., 1963, J Clin Invest",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14083170/",
+          "doi": "10.1172/JCI104866",
+          "pmid": "14083170",
+          "pub_year": 1963,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Landmark discovery distinguishing antibody-suppressible immunoreactive insulin (~7-10% of in vitro fat-pad ILA) from nonsuppressible insulin-like activity (NSILA).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Megyesi et al., 1974, Biochem Biophys Res Commun",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/4364007/",
+          "doi": "10.1016/s0006-291x(74)80391-8",
+          "pmid": "4364007",
+          "pub_year": 1974,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Demonstrated NSILA-s binds distinct peptide hormone membrane receptor sites separate from the insulin receptor (refuting a potassium attribution).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Rinderknecht & Humbel, 1978, FEBS Lett",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/658418/",
+          "doi": "10.1016/0014-5793(78)80237-3",
+          "pmid": "658418",
+          "pub_year": 1978,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Solved the primary structure of human IGF-II (alongside IGF-I), definitively identifying serum NSILA as peptide growth factors rather than potassium.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kennedy et al., 1999, Diabetes",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10331428/",
+          "doi": "10.2337/diabetes.48.5.1192",
+          "pmid": "10331428",
+          "pub_year": 1999,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Direct human biopsy evidence that acute exercise increases plasma membrane GLUT4 by 74% in type 2 diabetes patients despite insulin resistance.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Richter & Hargreaves, 2013, Physiol Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23899560/",
+          "doi": "10.1152/physrev.00038.2012",
+          "pmid": "23899560",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Comprehensive review of contraction-induced insulin-independent GLUT4 translocation via AMPK, Ca2+, NOS, and Rab/SNARE pathways.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Chatterjee et al., 2011, Expert Rev Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22025927/",
+          "doi": "10.1586/eem.11.60",
+          "pmid": "22025927",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Reviews epidemiological and physiological links between lower serum potassium and elevated T2D risk (mediated via impaired insulin secretion rather than direct serum insulin-like activity).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Rosa et al., 1980, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6101508/",
+          "doi": "10.1056/NEJM198002213020803",
+          "pmid": "6101508",
+          "pub_year": 1980,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Demonstrated adrenergic and hormonal control of extrarenal potassium disposal in humans.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Froesch AND \"antibody-suppressible\" AND 1963[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Froesch et al. (1963, JCI) discovering antibody-suppressible insulin vs NSILA."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Rinderknecht[Author] AND Humbel[Author] AND \"insulin-like growth factor\"",
+          "result_count": 3,
+          "summary": "Retrieved Rinderknecht & Humbel (1978) solving IGF-II structure from NSILA."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Kennedy[Author] AND GLUT4 AND \"type 2 diabetes\" AND 1999[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Kennedy et al. (1999) showing exercise-induced GLUT4 translocation in T2D humans."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Chatterjee[Author] AND potassium[ti] AND diabetes[ti]",
+          "result_count": 3,
+          "summary": "Retrieved Chatterjee et al. (2011) review on potassium and T2D risk."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0416",
+      "proposed_mechanism": "Light activates cytochrome oxidase to maintain oxidative glucose metabolism, whereas darkness removes this activation and induces a glycolytic shift toward lactic acid production.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "The light-activation half of this thesis has real, bounded empirical support, whereas the darkness-as-antirespiratory-toxin half is inverted by human clinical sleep and circadian physiology. In cellular and animal models, red and near-infrared light (670–830 nm photobiomodulation) stimulates mitochondrial cytochrome c oxidase (Complex IV) and ATP synthesis, rescuing toxin-inhibited neurons ([Wong-Riley et al., 2005, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/15557336/); [de Freitas & Hamblin, 2016, IEEE J Sel Top Quantum Electron](https://pubmed.ncbi.nlm.nih.gov/28070154/)); bright light therapy is an RCT-validated treatment for seasonal affective disorder (SMD −0.37, RR 1.42 across 19 RCTs; [Pjrek et al., 2020, Psychother Psychosom](https://pubmed.ncbi.nlm.nih.gov/31574513/)); and a small 2024 human proof-of-concept study reported that 15 min of 670 nm red light exposure reduced 2-h OGTT blood glucose elevation by 27.7% ([Powner & Jeffery, 2024, J Biophotonics](https://pubmed.ncbi.nlm.nih.gov/38378043/)). Conversely, Peat's core claim that physiological darkness damages mitochondria and shifts nighttime metabolism toward antirespiratory lactic acid, lethargy, and weight gain is refuted: in controlled human sleep trials, it is LIGHT exposure during sleep (100 lx vs dim <3 lx darkness)—not darkness—that elevates nocturnal heart rate, increases sympathetic tone, and induces next-morning insulin resistance ([Mason et al., 2022, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/35286195/)), and darkness-regulated melatonin functions as a mitochondrial antioxidant and cardioprotective regulator rather than a mitochondrial toxin ([Baltatu et al., 2017, Cell Mol Life Sci](https://pubmed.ncbi.nlm.nih.gov/28791422/)).",
+      "mechanism_rationale": "Peat's mechanism is partially right on red/NIR photon absorption by mitochondrial cytochrome c oxidase (Complex IV heme/copper centers, hypothesized to photodissociate inhibitory nitric oxide and boost electron transport; [Wong-Riley et al., 2005, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/15557336/); [de Freitas & Hamblin, 2016, IEEE J Sel Top Quantum Electron](https://pubmed.ncbi.nlm.nih.gov/28070154/)). However, the converse mechanistic claim—that darkness strips systemic tissues of CCO activation to induce nocturnal lactic acid fermentation, hypothyroid blockade, and adrenal-like melatonin stress—is biochemically unsupported and directly contradicted by Peat's own cited study ([Lynch et al., 1977, J Neural Transm](https://pubmed.ncbi.nlm.nih.gov/192851/)), which proved that darkness-induced pineal melatonin synthesis operates through a trans-synaptic circadian superior cervical ganglion pathway independent of the adrenal medulla, distinct from stress-induced melatonin. Likewise, his cited human thyroid circadian paper reported only minor within-normal-range diurnal T4/T3 fluctuations of no clinical consequence, not nocturnal thyroid blockade ([Lucke et al., 1977, Acta Endocrinol (Copenh)](https://pubmed.ncbi.nlm.nih.gov/578614/)).",
+      "field_first_primary_year": 1984,
+      "field_consensus_year": null,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Red/NIR photobiomodulation of mitochondrial enzymes and bright light therapy for SAD originated in the 1980s–2005 ([Wong-Riley et al., 2005, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/15557336/)), concurrent with or preceding Peat's earliest verified Wayback date (2006-08-10; range 1993–2006), and a small 2024 human pilot later linked 670 nm light to reduced OGTT glycemic spikes ([Powner & Jeffery, 2024, J Biophotonics](https://pubmed.ncbi.nlm.nih.gov/38378043/)). However, Peat's central bioenergetic doctrine—that physiological darkness itself is a major catabolic stressor causing nocturnal mitochondrial damage and lactic acid accumulation—has never been adopted by circadian or metabolic physiology and runs directly opposite to human light-at-night cardiometabolic evidence ([Mason et al., 2022, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/35286195/)).",
+      "own_source_contradiction_note": "[SRC-2678] Lynch et al. (1977, PMID 192851) directly contradicts Peat's mechanistic equation of darkness with a sympathetic-adrenal stress response: its title and adrenalectomy/ganglionectomy data prove darkness-induced melatonin is mediated via trans-synaptic SCG circadian nerves, NOT the adrenal-medullary stress pathway.",
+      "evidence": [
+        {
+          "citation_label": "Wong-Riley et al., 2005, J Biol Chem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15557336/",
+          "doi": "10.1074/jbc.M409650200",
+          "pmid": "15557336",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Demonstrated 670/830 nm LED photobiomodulation parallels oxidized cytochrome c oxidase absorption and partially restores neuronal CCO activity and ATP after KCN/TTX inhibition.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "de Freitas & Hamblin, 2016, IEEE J Sel Top Quantum Electron",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28070154/",
+          "doi": "10.1109/JSTQE.2016.2561201",
+          "pmid": "28070154",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Reviews photobiomodulation mechanisms centered on red/NIR photon absorption by Complex IV (cytochrome c oxidase) and NO photodissociation, while noting ongoing mechanistic uncertainty.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Powner & Jeffery, 2024, J Biophotonics",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38378043/",
+          "doi": "10.1002/jbio.202300521",
+          "pmid": "38378043",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Small human proof-of-concept study showing 15 min of 670 nm red light exposure reduced 2-h post-OGTT blood glucose AUC by 27.7%.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Pjrek et al., 2020, Psychother Psychosom",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31574513/",
+          "doi": "10.1159/000502891",
+          "pmid": "31574513",
+          "pub_year": 2020,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Meta-analysis of 19 RCTs showing bright light therapy is effective for seasonal affective disorder (SMD -0.37, RR 1.42).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Mason et al., 2022, Proc Natl Acad Sci U S A",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35286195/",
+          "doi": "10.1073/pnas.2113290119",
+          "pmid": "35286195",
+          "pub_year": 2022,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Controlled human sleep study proving light exposure during sleep (100 lx vs <3 lx darkness) elevates heart rate and induces next-morning insulin resistance.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Baltatu et al., 2017, Cell Mol Life Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28791422/",
+          "doi": "10.1007/s00018-017-2613-y",
+          "pmid": "28791422",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Reviews nocturnal melatonin's antioxidant and mitochondrial-protective actions in cardiovascular physiology, contradicting Peat's framing of darkness/melatonin as mitochondrial stress.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lynch et al., 1977, J Neural Transm",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/192851/",
+          "doi": "10.1007/BF01250561",
+          "pmid": "192851",
+          "pub_year": 1977,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's own cited source (SRC-2678), demonstrating adrenalectomy blocks stress-induced but NOT darkness-induced pineal melatonin synthesis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lucke et al., 1977, Acta Endocrinol (Copenh)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/578614/",
+          "doi": "10.1530/acta.0.0860081",
+          "pmid": "578614",
+          "pub_year": 1977,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's own cited source (SRC-3364), concluding diurnal T4/T3 fluctuations are minor, remain within the normal range, and are not present in all individuals.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Wong-Riley AND \"Photobiomodulation directly benefits\" AND 2005[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Wong-Riley et al. (2005, JBC) linking 670/830 nm photobiomodulation directly to cytochrome c oxidase."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Powner[Author] AND \"670 nm\" AND glucose",
+          "result_count": 2,
+          "summary": "Retrieved Powner & Jeffery (2024) showing 670 nm red light lowered human OGTT blood glucose AUC by 27.7%."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Mason[Author] AND Zee[Author] AND \"light exposure\" AND sleep AND 2022[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Mason et al. (2022, PNAS) showing nighttime light during sleep impairs insulin sensitivity relative to dim darkness."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"seasonal affective disorder\"[ti] AND \"light therapy\"[ti] AND (meta-analysis[pt] OR systematic review[pt])",
+          "result_count": 3,
+          "summary": "Retrieved Pjrek et al. (2020) meta-analysis of 19 RCTs confirming bright light therapy efficacy for SAD."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0500",
+      "proposed_mechanism": "Niacinamide lowers circulating free fatty acids and regulates the cellular redox system, thereby supporting mitochondrial sugar oxidation.",
+      "phenomenon_status": "refuted",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Clinical trial and pharmacological evidence refutes the thesis that niacinamide (nicotinamide) lowers free fatty acids or provides broad therapeutic efficacy across metabolic degenerative diseases such as diabetes and cardiovascular disease. First, in the landmark 5-year European Nicotinamide Diabetes Intervention Trial (ENDIT; n=552 at-risk relatives), high-dose oral nicotinamide (1.2 g/m2/day) failed entirely to prevent or delay type 1 diabetes (adjusted HR 1.01, 95% CI 0.73–1.38, P=0.97; [Gale et al., 2004, Lancet](https://pubmed.ncbi.nlm.nih.gov/15043959/)). Second, in a controlled metabolic study in humans, 2 g/day oral nicotinamide for 2 weeks actually REDUCED insulin sensitivity by 23.6% (P=0.02) and decreased glucose disappearance (Kg) ([Greenbaum et al., 1996, Diabetes](https://pubmed.ncbi.nlm.nih.gov/8866571/)). Third, even nicotinic acid (niacin)—the chemically distinct vitamin B3 vitamer that DOES acutely suppress lipolysis and lower triglycerides—failed to reduce major cardiovascular events in both AIM-HIGH (n=3,414; HR 1.02, P=0.79; [AIM-HIGH Investigators, 2011, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/22085343/)) and HPS2-THRIVE (n=25,673; RR 0.96, P=0.29), while significantly increasing new-onset diabetes (+1.3 percentage points) and serious diabetes-control disturbances (+3.7 percentage points, P<0.001; [HPS2-THRIVE Collaborative Group, 2014, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/25014686/)). While oral nicotinamide has verified Phase 3 RCT efficacy in nonmelanoma skin cancer chemoprevention (ONTRAC, −23% new skin cancers via UV DNA repair; [Chen et al., 2015, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/26488693/)) and the distinct downstream NAD+ precursor NMN modestly improved muscle insulin sensitivity in a small 10-week trial ([Yoshino et al., 2021, Science](https://pubmed.ncbi.nlm.nih.gov/33888596/)), neither validates niacinamide as an FFA-lowering treatment across metabolic degenerative diseases.",
+      "mechanism_rationale": "Peat's central pharmacological mechanism—that niacinamide lowers circulating free fatty acids by inhibiting adipose lipolysis—is based on a classic vitamer conflation between NICOTINIC ACID (niacin) and NICOTINAMIDE (niacinamide). Antilipolytic suppression of adipocyte cAMP and hormone-sensitive lipase requires high-affinity agonist binding to the Gi-coupled receptor GPR109A/HCA2 (HM74A/PUMA-G), which is activated by nicotinic acid and acipimox ([Tunaru et al., 2003, Nat Med](https://pubmed.ncbi.nlm.nih.gov/12563315/); [Wise et al., 2003, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/12522134/); [Soga et al., 2003, Biochem Biophys Res Commun](https://pubmed.ncbi.nlm.nih.gov/12646212/); [Offermanns, 2017, Trends Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/28087125/)). Nicotinamide lacks GPR109A agonist activity and does not inhibit adipose lipolysis or lower plasma lipids, and at pharmacological doses acts as a feedback inhibitor of NAD+-dependent sirtuins while impairing insulin sensitivity ([Belenky et al., 2007, Trends Biochem Sci](https://pubmed.ncbi.nlm.nih.gov/17161604/); [Bogan & Brenner, 2008, Annu Rev Nutr](https://pubmed.ncbi.nlm.nih.gov/18429699/); [Greenbaum et al., 1996, Diabetes](https://pubmed.ncbi.nlm.nih.gov/8866571/)). Indeed, Peat's own cited case report (SRC-1407, Smith 1981) used nicotinic acid plus carbohydrate restriction—not niacinamide.",
+      "field_first_primary_year": 1955,
+      "field_consensus_year": 2004,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "The pharmacological distinction between lipid-lowering nicotinic acid and non-lipid-lowering niacinamide dates to the 1950s–1960s, the specific nicotinic acid antilipolytic receptor GPR109A/HM74A was cloned in 2003 ([Tunaru et al., 2003, Nat Med](https://pubmed.ncbi.nlm.nih.gov/12563315/); [Wise et al., 2003, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/12522134/)), nicotinamide's insulin-sensitizing failure (−23.6% sensitivity) was published in 1996 ([Greenbaum et al., 1996, Diabetes](https://pubmed.ncbi.nlm.nih.gov/8866571/)), and the negative Phase 3 ENDIT diabetes prevention trial appeared in 2004 ([Gale et al., 2004, Lancet](https://pubmed.ncbi.nlm.nih.gov/15043959/))—all before Peat's earliest verified Wayback date (2007-03-12; date range 2002–2007). Later megatrials AIM-HIGH (2011) and HPS2-THRIVE (2014) further refuted even nicotinic acid's clinical cardiovascular benefit.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Tunaru et al., 2003, Nat Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12563315/",
+          "doi": "10.1038/nm824",
+          "pmid": "12563315",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Identified PUMA-G/HM74 (GPR109A) as the adipocyte receptor mediating nicotinic acid's Gi-coupled antilipolytic FFA lowering in vivo.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Wise et al., 2003, J Biol Chem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12522134/",
+          "doi": "10.1074/jbc.M210695200",
+          "pmid": "12522134",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Cloned high-affinity nicotinic acid receptor HM74A (GPR109A), establishing the receptor specificity underlying nicotinic acid's antilipolytic pharmacology.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Soga et al., 2003, Biochem Biophys Res Commun",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12646212/",
+          "doi": "10.1016/s0006-291x(03)00342-5",
+          "pmid": "12646212",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Independently identified the adipocyte nicotinic acid/acipimox receptor mediating intracellular cAMP inhibition.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Offermanns, 2017, Trends Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28087125/",
+          "doi": "10.1016/j.tem.2016.11.007",
+          "pmid": "28087125",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Reviews HCA2/GPR109A metabolic signaling as the antilipolytic target of nicotinic acid and beta-hydroxybutyrate.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Belenky et al., 2007, Trends Biochem Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17161604/",
+          "doi": "10.1016/j.tibs.2006.11.006",
+          "pmid": "17161604",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Distinguishes NAD+ precursor vitamers and highlights that high-dose nicotinamide inhibits sirtuins rather than mimicking nicotinic acid receptor pharmacology.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bogan & Brenner, 2008, Annu Rev Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18429699/",
+          "doi": "10.1146/annurev.nutr.28.061807.155443",
+          "pmid": "18429699",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Molecular evaluation of vitamin B3 vitamers establishing distinct biosynthetic and receptor-ligand activities of nicotinic acid vs nicotinamide.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Greenbaum et al., 1996, Diabetes",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8866571/",
+          "doi": "10.2337/diab.45.11.1631",
+          "pmid": "8866571",
+          "pub_year": 1996,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Human interventional study demonstrating 2 g/day oral nicotinamide for 2 weeks caused a 23.6% reduction in insulin sensitivity (P=0.02).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gale et al., 2004, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15043959/",
+          "doi": "10.1016/S0140-6736(04)15786-3",
+          "pmid": "15043959",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Phase 3 randomized controlled ENDIT trial (n=552, 5 years): oral nicotinamide 1.2 g/m2/day completely failed to prevent or delay type 1 diabetes (HR 1.01, P=0.97).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "AIM-HIGH Investigators, 2011, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22085343/",
+          "doi": "10.1056/NEJMoa1107579",
+          "pmid": "22085343",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Phase 3 RCT (n=3,414) stopped early for futility: even extended-release nicotinic acid added to statins produced no cardiovascular benefit (HR 1.02, P=0.79).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "HPS2-THRIVE Collaborative Group, 2014, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25014686/",
+          "doi": "10.1056/NEJMoa1300955",
+          "pmid": "25014686",
+          "pub_year": 2014,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Megatrial (n=25,673): extended-release niacin-laropiprant did not reduce major vascular events (RR 0.96, P=0.29) and significantly increased new-onset diabetes (+1.3%) and serious diabetes disturbances (+3.7%).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Chen et al., 2015, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26488693/",
+          "doi": "10.1056/NEJMoa1506197",
+          "pmid": "26488693",
+          "pub_year": 2015,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "ONTRAC Phase 3 RCT showing oral nicotinamide (500 mg bid) safely reduces nonmelanoma skin cancer incidence by 23% via UV DNA-repair support, distinct from metabolic disease.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Yoshino et al., 2021, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33888596/",
+          "doi": "10.1126/science.abe9985",
+          "pmid": "33888596",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Small 10-week RCT showing NMN (a distinct downstream NAD+ precursor, not plain niacinamide) increased skeletal muscle insulin sensitivity in prediabetic women.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Tunaru[Author] OR Wise[Author]) AND \"nicotinic acid\" AND \"G-protein\" AND 2003[dp]",
+          "result_count": 2,
+          "summary": "Retrieved Tunaru et al. (2003) and Wise et al. (2003) identifying GPR109A/HM74A as the antilipolytic nicotinic acid receptor."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Bogan[Author] AND Brenner[Author] AND \"Nicotinic acid, nicotinamide\"",
+          "result_count": 2,
+          "summary": "Retrieved Bogan & Brenner (2008) and Belenky et al. (2007) contrasting nicotinic acid vs nicotinamide receptor and sirtuin biology."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"European Nicotinamide Diabetes Intervention Trial\" AND Lancet[ta] AND 2004[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Gale et al. (2004, Lancet) showing high-dose nicotinamide failed to prevent type 1 diabetes."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Greenbaum[Author] AND nicotinamide AND \"insulin sensitivity\"",
+          "result_count": 1,
+          "summary": "Retrieved Greenbaum et al. (1996, Diabetes) showing 2 g/d nicotinamide decreased human insulin sensitivity by 23.6%."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Landray[Author] AND laropiprant AND 2014[dp] AND \"N Engl J Med\"[ta]",
+          "result_count": 1,
+          "summary": "Retrieved HPS2-THRIVE (2014, NEJM) proving niacin failed to lower vascular events and worsened diabetes outcomes."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0487",
+      "proposed_mechanism": "Stress, starvation, maturation, and aging mobilize circulating free fatty acids that suppress cellular glucose oxidation and lower metabolic rate and respiratory quotient, replacing youthful sugar oxidation with fat oxidation.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Specific tissue-level elements of this claim are confirmed, but Peat's universal synthesis across aging, obesity, diabetes, metabolic rate, and respiratory quotient (RQ) is contradicted by modern human metabolic physiology. In the diabetic and ischemic myocardium, cardiomyocytes genuinely exhibit excessive fatty acid uptake and beta-oxidation alongside suppressed glucose oxidation, reducing mechanical efficiency per unit oxygen—making partial fatty-acid oxidation inhibition an established anti-ischemic strategy ([Lopaschuk et al., 2010, Physiol Rev](https://pubmed.ncbi.nlm.nih.gov/20086077/); [Grynberg, 2001, Diabetes Metab](https://pubmed.ncbi.nlm.nih.gov/11910980/); [Chandler et al., 2003, Cardiovasc Res](https://pubmed.ncbi.nlm.nih.gov/12829185/)). Likewise, insulin-stimulated glucose disposal declines in obesity, type 2 diabetes, and aging ([Meneilly et al., 1995, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/7775638/); [Goodpaster & Sparks, 2017, Cell Metab](https://pubmed.ncbi.nlm.nih.gov/28467922/)). However, three major generalizations fail: (1) human skeletal muscle in obesity and type 2 diabetes does NOT show a blanket shift to fat oxidation with lower RQ—instead, basal fasting muscle exhibits INCREASED glucose oxidation and IMPAIRED fat oxidation (higher fasting RQ), coupled with blunted postprandial switching ('metabolic inflexibility'; [Kelley & Mandarino, 2000, Diabetes](https://pubmed.ncbi.nlm.nih.gov/10905472/)); (2) fat-free-mass-adjusted total daily energy expenditure does NOT progressively fall from puberty through midlife, remaining remarkably stable from age 20 to 60 before declining in older adults ([Pontzer et al., 2021, Science](https://pubmed.ncbi.nlm.nih.gov/34385400/)); and (3) obesity raises rather than lowers absolute resting metabolic rate.",
+      "mechanism_rationale": "Peat's Randle-cycle mechanism—elevated circulating free fatty acids competing with and suppressing cellular glucose oxidation—is partially right for acute experimental lipid elevation and diabetic cardiomyopathy ([Randle et al., 1963, Lancet](https://pubmed.ncbi.nlm.nih.gov/13990765/); [Lopaschuk et al., 2010, Physiol Rev](https://pubmed.ncbi.nlm.nih.gov/20086077/)). However, it fails as the unifying mechanism of insulin resistance, cardiac hypertrophy, and aging: (1) in human skeletal muscle insulin resistance, intramyocellular lipid accumulation (diacylglycerols/ceramides) impairs insulin receptor signaling and produces metabolic inflexibility rather than classical Randle-cycle excess fat oxidation ([Kelley & Mandarino, 2000, Diabetes](https://pubmed.ncbi.nlm.nih.gov/10905472/); [Goodpaster & Sparks, 2017, Cell Metab](https://pubmed.ncbi.nlm.nih.gov/28467922/)); (2) Peat's own cited hypertrophy study ([Mori et al., 2012, Circ Heart Fail](https://pubmed.ncbi.nlm.nih.gov/22705769/)) directly disproved the FFA-shift mechanism in Ang II/phenylephrine cardiac hypertrophy, finding reduced glucose oxidation with NO change in fatty acid beta-oxidation (driven instead by CDK-Rb-E2F upregulation of PDK4) and showing AT1R blockade restored glucose oxidation while INCREASING fatty acid oxidation; and (3) Peat's own cited aging clamp study ([Meneilly et al., 1995, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/7775638/)) attributed age-related insulin resistance in part to impaired insulin-mediated microvascular blood flow.",
+      "field_first_primary_year": 1963,
+      "field_consensus_year": null,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Randle's glucose-fatty acid cycle was established in 1963 ([Randle et al., 1963, Lancet](https://pubmed.ncbi.nlm.nih.gov/13990765/)), decades before Peat's 1995–2007 assertions (earliest Wayback 2007-12-29), and by 2000 human skeletal-muscle physiology had already replaced the pure excess-fat-oxidation model of insulin resistance with metabolic inflexibility and lipotoxic signaling ([Kelley & Mandarino, 2000, Diabetes](https://pubmed.ncbi.nlm.nih.gov/10905472/)). Peat's unified thesis that puberty, aging, obesity, and all degenerative diseases share a uniform FFA-driven shift from sugar to fat oxidation lowering metabolic rate and RQ remains an idiosyncratic hypothesis never adopted by mainstream metabolism research.",
+      "own_source_contradiction_note": "[SRC-2152] Mori et al. (2012, PMID 22705769) directly contradicts Peat's fatty-acid-shift mechanism (heart-hormones p16): Ang II/PE reduced cardiac glucose oxidation via cyclin/CDK-Rb-E2F -> PDK4 with NO change in fatty acid beta-oxidation, and therapeutic AT1R blockade restored glucose oxidation while INCREASING fatty acid oxidation.",
+      "evidence": [
+        {
+          "citation_label": "Randle et al., 1963, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/13990765/",
+          "doi": "10.1016/s0140-6736(63)91500-9",
+          "pmid": "13990765",
+          "pub_year": 1963,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Foundational glucose-fatty acid cycle establishing reciprocal substrate competition between fatty acid and glucose oxidation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kelley & Mandarino, 2000, Diabetes",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10905472/",
+          "doi": "10.2337/diabetes.49.5.677",
+          "pmid": "10905472",
+          "pub_year": 2000,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Demonstrated insulin-resistant human skeletal muscle exhibits INCREASED basal glucose oxidation and impaired fat oxidation ('metabolic inflexibility'), concluding the Randle cycle does not explain skeletal muscle insulin resistance.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Goodpaster & Sparks, 2017, Cell Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28467922/",
+          "doi": "10.1016/j.cmet.2017.04.015",
+          "pmid": "28467922",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Modern synthesis defining obesity/T2D fuel pathology as impaired conditional switching (metabolic inflexibility) rather than uniformly elevated fat oxidation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lopaschuk et al., 2010, Physiol Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20086077/",
+          "doi": "10.1152/physrev.00015.2009",
+          "pmid": "20086077",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Establishes that diabetic and ischemic hearts over-oxidize fatty acids at the expense of glucose oxidation, impairing cardiac efficiency.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Pontzer et al., 2021, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34385400/",
+          "doi": "10.1126/science.abe5017",
+          "pmid": "34385400",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Doubly labeled water analysis across ages 8 days to 95 years proving fat-free-mass-adjusted energy expenditure stays stable from age 20 to 60 rather than declining steadily from puberty.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Mori et al., 2012, Circ Heart Fail",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22705769/",
+          "doi": "10.1161/CIRCHEARTFAILURE.112.966705",
+          "pmid": "22705769",
+          "pub_year": 2012,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's own cited source (SRC-2152) showing Ang II/PE reduced cardiac glucose oxidation via CDK-Rb-E2F/PDK4 with NO change in fatty acid beta-oxidation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Chandler et al., 2003, Cardiovasc Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12829185/",
+          "doi": "10.1016/s0008-6363(03)00327-4",
+          "pmid": "12829185",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat's own cited source (SRC-1335) confirming partial FAO inhibition increases glucose oxidation and myocardial contractile efficiency during acute swine demand ischemia.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Grynberg, 2001, Diabetes Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11910980/",
+          "doi": null,
+          "pmid": "11910980",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat's own cited source (SRC-1377) documenting cardiac FA over-consumption in diabetes while also recommending dietary DHA.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Meneilly et al., 1995, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7775638/",
+          "doi": "10.1210/jcem.80.6.7775638",
+          "pmid": "7775638",
+          "pub_year": 1995,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's own cited source (SRC-1421) linking age-related insulin resistance in healthy elderly adults to impaired insulin-mediated vasodilation.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Kelley DE[Author] AND Mandarino LJ[Author] AND 2000[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Kelley & Mandarino (2000, Diabetes) demonstrating metabolic inflexibility and elevated basal muscle glucose oxidation in insulin resistance."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Goodpaster[Author] AND Sparks[Author] AND \"Metabolic Flexibility\"",
+          "result_count": 2,
+          "summary": "Retrieved Goodpaster & Sparks (2017, Cell Metab) review on metabolic flexibility in obesity and diabetes."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Lopaschuk[Author] AND \"Myocardial fatty acid metabolism\" AND 2010[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Lopaschuk et al. (2010, Physiol Rev) on myocardial fatty acid over-oxidation in diabetes and heart disease."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Pontzer H[Author] AND Science[ta] AND 2021[dp] AND \"energy expenditure\"",
+          "result_count": 1,
+          "summary": "Retrieved Pontzer et al. (2021, Science) life-course human total energy expenditure trajectory."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0561",
+      "proposed_mechanism": "Uncoupled mitochondrial respiration consumes substantial fuel and oxygen even at rest to produce more carbon dioxide without proportionate ATP generation, lowering reactive cellular damage and supporting longer lifespan.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "Modern comparative and experimental biogerontology supports half of this thesis while contradicting its sweeping generalization to mammals and humans. First, strict universal versions of Pearl's 1928 'rate of living' theory are indeed widely rejected across taxonomic classes (e.g., birds and bats have high mass-specific metabolic rates and long lifespans; [Speakman, 2005, J Exp Biol](https://pubmed.ncbi.nlm.nih.gov/15855403/); [Hulbert, 2003, J Exp Biol](https://pubmed.ncbi.nlm.nih.gov/12796449/)). Second, in specific rodent and intraspecific models, higher resting respiration accompanied by mild mitochondrial uncoupling DOES correlate with or causally extend lifespan: outbred mice in the top metabolic-intensity quartile had 17% higher resting O2 consumption, greater skeletal-muscle proton leak, and 36% longer lifespan ([Speakman et al., 2004, Aging Cell](https://pubmed.ncbi.nlm.nih.gov/15153176/)), low-dose 2,4-dinitrophenol uncoupling increased tissue respiration, lowered oxidative damage, and extended mouse lifespan ([Caldeira da Silva et al., 2008, Aging Cell](https://pubmed.ncbi.nlm.nih.gov/18505478/)), and homozygous tau-mutant hamsters with ~20% higher mass-specific metabolic rate lived 14–16% longer ([Oklejewicz & Daan, 2002, J Biol Rhythms](https://pubmed.ncbi.nlm.nih.gov/12054192/)). HOWEVER, higher metabolic rate does NOT universally predict longevity across mammals or humans: Peat's own cited review ([Speakman, 2005, J Exp Biol](https://pubmed.ncbi.nlm.nih.gov/15855403/)) reported a significant NEGATIVE interspecific correlation between residual lifespan and residual daily energy expenditure in mammals; two landmark human prospective cohorts—the Baltimore Longitudinal Study of Aging (HR 1.53 for top BMR tier; [Ruggiero et al., 2008, J Gerontol A Biol Sci Med Sci](https://pubmed.ncbi.nlm.nih.gov/18693224/)) and Pima Indians (HR 1.25–1.29 per +100 kcal/24 h; [Jumpertz et al., 2011, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/21450984/))—found HIGHER resting/24-h metabolic rate predicts HIGHER human mortality; and the 2-year human CALERIE caloric-restriction RCT showed sustained metabolic SLOWING (−80 to −120 kcal/day), lower thyroid axis activity, and REDUCED oxidative stress (F2-isoprostanes) ([Redman et al., 2018, Cell Metab](https://pubmed.ncbi.nlm.nih.gov/29576535/)).",
+      "mechanism_rationale": "Peat's mechanism is partially right in identifying mild mitochondrial uncoupling (proton leak) as a real physiological pathway capable of lowering mitochondrial reactive oxygen species (ROS) and extending lifespan in rodents ([Brand, 2000, Exp Gerontol](https://pubmed.ncbi.nlm.nih.gov/11053672/); [Speakman et al., 2004, Aging Cell](https://pubmed.ncbi.nlm.nih.gov/15153176/); [Caldeira da Silva et al., 2008, Aging Cell](https://pubmed.ncbi.nlm.nih.gov/18505478/)). However, Brand's 'uncoupling to survive' mechanism works by dissipating inner-membrane proton-motive force (oxidizing ubiquinone and suppressing superoxide production at Complexes I/III)—NOT because uncoupling 'produces more carbon dioxide' as a protective longevity mediator. Moreover, Peat's accompanying claim that calorie restriction operates by maintaining a higher metabolic rate is contradicted by human CALERIE data showing persistent metabolic slowing with lower thyroid activity and reduced oxidative damage ([Redman et al., 2018, Cell Metab](https://pubmed.ncbi.nlm.nih.gov/29576535/)), and membrane acyl unsaturation/peroxidizability is a separate major correlate of comparative longevity ([Hulbert, 2003, J Exp Biol](https://pubmed.ncbi.nlm.nih.gov/12796449/)).",
+      "field_first_primary_year": 2000,
+      "field_consensus_year": null,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Brand's 'uncoupling to survive' hypothesis (2000; [Brand, 2000, Exp Gerontol](https://pubmed.ncbi.nlm.nih.gov/11053672/)) and Speakman's mouse uncoupling study (2004; [Speakman et al., 2004, Aging Cell](https://pubmed.ncbi.nlm.nih.gov/15153176/)) preceded Peat's earliest verified Wayback date (2008-01-19; date range 2005–2008), and low-dose DNP lifespan extension in mice appeared concurrently in 2008 ([Caldeira da Silva et al., 2008, Aging Cell](https://pubmed.ncbi.nlm.nih.gov/18505478/)). However, biogerontology has never reached consensus that higher metabolic rate generally extends mammalian lifespan—and subsequent human longitudinal cohorts and CALERIE RCT evidence (2008–2018) point in the opposite direction for human BMR and mortality ([Ruggiero et al., 2008, J Gerontol A Biol Sci Med Sci](https://pubmed.ncbi.nlm.nih.gov/18693224/); [Redman et al., 2018, Cell Metab](https://pubmed.ncbi.nlm.nih.gov/29576535/)).",
+      "own_source_contradiction_note": "[SRC-1499] Northrop (1926, PMID 19872254/PMC2140822) and Loeb & Northrop (1916, PMID 16586628) directly contradict Peat's claim (unsaturatedfats p18) that 'around 1916, Northrup observed that fruit flies that metabolized at the highest rate lived the longest': colder, slower-metabolizing flies lived much longer, and Northrop (1926) explicitly showed light-accelerated CO2 production did not extend lifespan.",
+      "evidence": [
+        {
+          "citation_label": "Brand, 2000, Exp Gerontol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11053672/",
+          "doi": "10.1016/s0531-5565(00)00135-2",
+          "pmid": "11053672",
+          "pub_year": 2000,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Originating 'uncoupling to survive' paper proposing mitochondrial proton leak lowers ubiquinone reduction state and superoxide ROS generation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Speakman et al., 2004, Aging Cell",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15153176/",
+          "doi": "10.1111/j.1474-9728.2004.00097.x",
+          "pmid": "15153176",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Outbred mice in the highest metabolic-intensity quartile had 17% higher resting O2 consumption, higher muscle proton conductance (ANT/UCP3), and 36% longer lifespan.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Caldeira da Silva et al., 2008, Aging Cell",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18505478/",
+          "doi": "10.1111/j.1474-9726.2008.00407.x",
+          "pmid": "18505478",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Low-dose 2,4-dinitrophenol mild mitochondrial uncoupling enhanced tissue respiration, lowered ROS and DNA/protein oxidation, improved metabolic markers, and extended mouse lifespan.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Speakman, 2005, J Exp Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15855403/",
+          "doi": "10.1242/jeb.01556",
+          "pmid": "15855403",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's own cited review (SRC-0869): notes cross-class failure of rate-of-living and intraspecific uncoupling, while reporting a significant NEGATIVE correlation between residual lifespan and residual DEE in mammals.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Oklejewicz & Daan, 2002, J Biol Rhythms",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12054192/",
+          "doi": "10.1177/07430402017003004",
+          "pmid": "12054192",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat's own cited source (SRC-0872) showing homozygous tau-mutant hamsters (+20% mass-specific MR) lived 14-16% longer, though cause remained unresolved.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ruggiero et al., 2008, J Gerontol A Biol Sci Med Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18693224/",
+          "doi": "10.1093/gerona/63.7.698",
+          "pmid": "18693224",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "40-year Baltimore Longitudinal Study of Aging (n=1,227): higher BMR was an independent risk factor for human mortality (HR 1.28 and 1.53 in upper tiers).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Jumpertz et al., 2011, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21450984/",
+          "doi": "10.1210/jc.2010-2944",
+          "pmid": "21450984",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Longitudinal study in 652 nondiabetic Pima Indians showing higher 24-h energy expenditure (HR 1.29) and RMR (HR 1.25 per +100 kcal/d) predict higher natural mortality.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Redman et al., 2018, Cell Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29576535/",
+          "doi": "10.1016/j.cmet.2018.02.019",
+          "pmid": "29576535",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "2-year human CALERIE RCT showing 15% caloric restriction produced sustained metabolic slowing (-80 to -120 kcal/d), reduced thyroid axis activity, and lower oxidative damage.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hulbert, 2003, J Exp Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12796449/",
+          "doi": "10.1242/jeb.00399",
+          "pmid": "12796449",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Membrane-pacemaker hypothesis linking comparative longevity across birds and mammals to membrane fatty-acyl peroxidation resistance rather than metabolic rate alone.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"Uncoupling to survive? The role of mitochondrial inefficiency in ageing\"",
+          "result_count": 2,
+          "summary": "Retrieved Brand (2000) proposing proton-leak uncoupling reduces mitochondrial ROS."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"Mild mitochondrial uncoupling in mice affects energy metabolism\"",
+          "result_count": 3,
+          "summary": "Retrieved Caldeira da Silva et al. (2008) proving low-dose DNP extends mouse lifespan."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Ruggiero[Author] AND \"basal metabolic rate\" AND mortality AND 2008[dp]",
+          "result_count": 1,
+          "summary": "Retrieved BLSA 40-year cohort showing high BMR increases human mortality risk."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Jumpertz[Author] AND \"energy expenditure\" AND mortality AND 2011[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Pima Indian cohort showing higher 24-h EE and RMR predict natural mortality."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"Metabolic Slowing and Reduced Oxidative Damage with Sustained Caloric Restriction\"",
+          "result_count": 2,
+          "summary": "Retrieved Redman et al. (2018, Cell Metab) CALERIE 2-year human CR trial."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0409",
+      "proposed_mechanism": "Glucose yields more carbon dioxide per unit oxygen consumed than fat, and hypoxia/CO2 adaptation suppresses inefficient glycolytic lactic acid production.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Two classical bioenergetic observations in this thesis are confirmed, whereas the claimed universal altitude lactate paradox, 50% muscular efficiency jump, and enhanced hypoxic endurance are refuted or strongly contested. Confirmed: (1) complete oxidation of glucose is stoichiometrically more oxygen-efficient (~10–12% more ATP per O2 consumed) and generates more CO2 per O2 (RQ = 1.0 vs ~0.70) than fatty acid beta-oxidation ([Hochachka et al., 1991, J Appl Physiol](https://pubmed.ncbi.nlm.nih.gov/2055851/); [Brand, 2005, Biochem Soc Trans](https://pubmed.ncbi.nlm.nih.gov/16246006/); [Lopaschuk et al., 2010, Physiol Rev](https://pubmed.ncbi.nlm.nih.gov/20086077/)); and (2) inspiring elevated CO2 (hypercapnia, e.g., 4% CO2) acutely depresses exercise blood lactate accumulation in humans (peak 6.99 vs 9.59 mM) and hypoxic rats, though WITHOUT reducing the oxygen cost of work ([Graham et al., 1980, Med Sci Sports Exerc](https://pubmed.ncbi.nlm.nih.gov/6775167/); [Quatrini & Licciardi, 1986, Rev Pneumol Clin](https://pubmed.ncbi.nlm.nih.gov/3809871/)). Contested/refuted: Hochachka et al.'s (1991) reported ~1.5x submaximal efficiency and 'lactate paradox' in Quechua natives did NOT replicate as a general hypoxia-adaptation phenomenon in controlled prospective re-investigations—lowlanders acclimatizing for 2–8 weeks at 4,100 m showed NO lactate paradox (arterial and muscle lactate remained elevated), and Andean high-altitude natives actually showed HIGHER muscle lactate and adenine nucleotide breakdown at exhaustion ([van Hall et al., 2009, J Physiol](https://pubmed.ncbi.nlm.nih.gov/19139048/)). Similarly, 28 days at 3,454 m diminished skeletal-muscle mitochondrial oxidative capacity despite modestly improving leak-control coupling ([Jacobs et al., 2012, FASEB J](https://pubmed.ncbi.nlm.nih.gov/22968913/)), and Peat's own cited altitude/hypoxia sources found reduced or unchanged endurance and higher fatigability ([Burse et al., 1987, Aviat Space Environ Med](https://pubmed.ncbi.nlm.nih.gov/3814031/); [Dousset et al., 2001, Am J Respir Crit Care Med](https://pubmed.ncbi.nlm.nih.gov/11704599/)).",
+      "mechanism_rationale": "While the stoichiometric CO2/O2 advantage of glucose over fat is textbook biochemistry, Peat's unifying physiological mechanism for altitude/hypoxia adaptation—that mild high-altitude hypoxia retains tissue CO2 via the Haldane effect to inhibit excitation and drive oxidative efficiency—is inverted. High-altitude hypoxia triggers hypoxic hyperventilation that LOWERS arterial and tissue PCO2, producing hypocapnia and RESPIRATORY ALKALOSIS—the exact opposite of CO2 retention. Indeed, Peat's own cited handgrip study ([Burse et al., 1987, Aviat Space Environ Med](https://pubmed.ncbi.nlm.nih.gov/3814031/)) explicitly attributed altitude grip-strength gains to respiratory alkalosis. Conversely, when exogenous hypercapnia (4% inspired CO2) lowers blood lactate during exercise, it acts via respiratory acidosis inhibiting glycolysis (PFK) and does not improve O2 efficiency—and authors hypothesized enhanced fat metabolism rather than enhanced glucose oxidation ([Graham et al., 1980, Med Sci Sports Exerc](https://pubmed.ncbi.nlm.nih.gov/6775167/)). Nor did Hochachka et al. (1991) or Matheson et al. (1991) invoke CO2 retention.",
+      "field_first_primary_year": 1980,
+      "field_consensus_year": null,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Glucose-versus-fat ATP/O2 and RQ stoichiometry was textbook biochemistry decades before Peat's 1999–2007 assertions (earliest Wayback 2007-10-18), hypercapnia-blunted blood lactate without improved O2 economy was published in 1980 ([Graham et al., 1980, Med Sci Sports Exerc](https://pubmed.ncbi.nlm.nih.gov/6775167/)), and high-altitude hypocapnic respiratory alkalosis—contradicting Peat's CO2-retention mechanism—was already long-established respiratory physiology (explicitly noted in Peat's own 1987 source [Burse et al., 1987, Aviat Space Environ Med](https://pubmed.ncbi.nlm.nih.gov/3814031/)). Subsequent high-altitude studies further overturned the universality of the lactate paradox ([van Hall et al., 2009, J Physiol](https://pubmed.ncbi.nlm.nih.gov/19139048/)).",
+      "own_source_contradiction_note": "[SRC-4012] Burse et al. (1987, PMID 3814031) contradicts BOTH phenomenon and mechanism: isometric endurance times to fatigue were reduced/unchanged at 4,300 m (not increased) and increased grip strength was attributed to altitude-induced RESPIRATORY ALKALOSIS (low CO2, opposite of CO2 retention). [SRC-4013] Dousset et al. (2001, PMID 11704599) contradicts the endurance phenomenon: chronic hypoxemia abolished protective group III-IV muscle afferent chemosensitivity, explaining HIGHER fatigability.",
+      "evidence": [
+        {
+          "citation_label": "Hochachka et al., 1991, J Appl Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2055851/",
+          "doi": "10.1152/jappl.1991.70.4.1720",
+          "pmid": "2055851",
+          "pub_year": 1991,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat's cited source (SRC-0370) documenting ~1.5x submaximal efficiency, lower lactate, and preferential carbohydrate ATP/O2 efficiency in Quechua highlanders via unexplained mechanisms.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Brand, 2005, Biochem Soc Trans",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16246006/",
+          "doi": "10.1042/BST0330897",
+          "pmid": "16246006",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Reviews mitochondrial P/O coupling efficiency underpinning higher ATP yield per O2 from NADH-rich carbohydrate oxidation vs FADH2-rich fatty acid oxidation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lopaschuk et al., 2010, Physiol Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20086077/",
+          "doi": "10.1152/physrev.00015.2009",
+          "pmid": "20086077",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Documents the higher O2 cost per ATP of fatty acid beta-oxidation compared with glucose oxidation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Graham et al., 1980, Med Sci Sports Exerc",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6775167/",
+          "doi": null,
+          "pmid": "6775167",
+          "pub_year": 1980,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "4% inspired CO2 depressed human exercise blood lactate (6.99 vs 9.59 mM) WITHOUT improving O2 cost of work, hypothesized to reflect acidosis-mediated glycolytic inhibition and enhanced fat metabolism.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Quatrini & Licciardi, 1986, Rev Pneumol Clin",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3809871/",
+          "doi": null,
+          "pmid": "3809871",
+          "pub_year": 1986,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat's cited source (SRC-0368) showing hypoxia-bred rats and added 2% CO2 exhibited attenuated blood lactate increases after hypoxic forced march.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "van Hall et al., 2009, J Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19139048/",
+          "doi": "10.1113/jphysiol.2008.160846",
+          "pmid": "19139048",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Prospective altitude study at 4,100 m finding NO lactate paradox in acclimatizing lowlanders (2–8 weeks) and HIGHER exhaustive muscle lactate in Andean natives.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Jacobs et al., 2012, FASEB J",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22968913/",
+          "doi": "10.1096/fj.12-218206",
+          "pmid": "22968913",
+          "pub_year": 2012,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "28 days at 3,454 m diminished human skeletal-muscle mitochondrial oxidative capacity while modestly improving leak-control coupling efficiency.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Burse et al., 1987, Aviat Space Environ Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3814031/",
+          "doi": null,
+          "pmid": "3814031",
+          "pub_year": 1987,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's own cited source (SRC-4012) reporting reduced/unchanged handgrip endurance at 4,300 m and attributing grip-strength gain to altitude respiratory alkalosis (low CO2).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Dousset et al., 2001, Am J Respir Crit Care Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11704599/",
+          "doi": "10.1164/ajrccm.164.8.2010135",
+          "pmid": "11704599",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Peat's own cited source (SRC-4013) concluding chronic hypoxemia impairs protective muscle afferent chemosensitivity and explains higher fatigability.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "van Hall G[Author] AND \"lactate paradox\" AND 2009[dp]",
+          "result_count": 1,
+          "summary": "Retrieved van Hall et al. (2009, J Physiol) failing to confirm the lactate paradox in acclimatizing lowlanders or Andean natives at 4,100 m."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Lundby[Author] AND (economy[ti] OR efficiency[ti]) AND altitude",
+          "result_count": 2,
+          "summary": "Retrieved Jacobs et al. (2012, FASEB J) showing 28 days at 3,454 m reduces respiratory capacity while improving mitochondrial coupling."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Graham[Author] AND hypercapnia AND lactate AND exercise) OR (Spriet[Author] AND acidosis AND glycolysis AND 1985[dp])",
+          "result_count": 3,
+          "summary": "Retrieved Graham et al. (1980) proving 4% CO2 reduces blood lactate without lowering O2 cost of exercise."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Brand[Author] AND \"efficiency and plasticity of mitochondrial energy transduction\"",
+          "result_count": 1,
+          "summary": "Retrieved Brand (2005) on mitochondrial P/O coupling efficiency."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0486",
+      "proposed_mechanism": "Fructose bypasses fatty-acid-inhibited steps in glycolysis and shifts cellular redox balance toward oxidation, catalyzing net hepatic glucose uptake and oxidation even when insulin secretion is compromised.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Modern controlled human trials sharply separate catalytic/isocaloric fructose physiology from Peat's overarching clinical thesis that large sucrose/fructose supplementation treats diabetes. Confirmed at low/isocaloric doses: small 'catalytic' doses of fructose (7.5 g co-ingested with 75 g glucose) reduce postprandial OGTT glucose AUC by 19% in healthy adults and 14% in adults with type 2 diabetes ([Moore et al., 2000, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/11134101/); [Moore et al., 2001, Diabetes Care](https://pubmed.ncbi.nlm.nih.gov/11679451/)); meta-analyses show catalytic doses (<=36 g/d) or energy-matched substitutions of fructose-containing foods (especially whole fruit) for other carbohydrates modestly lower HbA1c (−0.22% to −0.40%) without worsening fasting glucose ([Sievenpiper et al., 2012, Br J Nutr](https://pubmed.ncbi.nlm.nih.gov/22354959/); [Choo et al., 2018, BMJ](https://pubmed.ncbi.nlm.nih.gov/30463844/)). HOWEVER, Peat's clinical extrapolations are refuted: (1) adding excess/high-dose fructose or sucrose to diets worsens fasting insulin ([Choo et al., 2018, BMJ](https://pubmed.ncbi.nlm.nih.gov/30463844/)), drives hepatic de novo lipogenesis, visceral adiposity, dyslipidemia, and hepatic insulin resistance in controlled human trials ([Stanhope et al., 2009, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/19381015/); [Tappy & Le, 2010, Physiol Rev](https://pubmed.ncbi.nlm.nih.gov/20086073/)), and raises T2D risk by 26% in SSB cohort meta-analyses (310,819 participants; [Malik et al., 2010, Diabetes Care](https://pubmed.ncbi.nlm.nih.gov/20693348/)); (2) contrary to Peat's citation of Osuagwu & Madumere (2008), GC-MS quantification proves diabetics have SIGNIFICANTLY ELEVATED (not depleted) serum and urinary fructose (12.0 vs 8.1 umol/L, P<0.001) that falls when glycemia improves ([Kawasaki et al., 2002, Diabetes Care](https://pubmed.ncbi.nlm.nih.gov/11815509/)); and (3) both WHO ([WHO, 2015, Sugars Guideline](https://www.who.int/publications/i/item/9789241549028)) and the ADA ([Evert et al., 2019, Diabetes Care](https://pubmed.ncbi.nlm.nih.gov/31000505/)) recommend restricting free/added sugars and sugar-sweetened beverages rather than supplementing sucrose to treat diabetes.",
+      "mechanism_rationale": "Peat's mechanism is partially right on the acute catalytic hepatic-uptake step but wrong on redox/oxidative fate and dose scaling. In hepatocytes, small catalytic quantities of fructose bypass insulin-dependent hexokinase and phosphofructokinase-1 via fructokinase to generate fructose-1-phosphate, which dissociates glucokinase from glucokinase regulatory protein (GKRP) and acutely increases net hepatic glucose uptake and glycogen synthesis even without extra insulin secretion ([Moore et al., 2000, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/11134101/); [Moore et al., 2001, Diabetes Care](https://pubmed.ncbi.nlm.nih.gov/11679451/)). However, fructose does NOT shift hepatic metabolism cleanly toward protective oxidative respiration: even catalytic 7.5 g doses in Moore et al. (2000, 2001) increased blood LACTATE responses by ~50% (P<0.05), and high dietary doses overwhelm unregulated hepatic fructolysis, driving de novo lipogenesis, hypertriglyceridemia, hyperuricemia, and hepatic insulin resistance ([Stanhope et al., 2009, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/19381015/); [Tappy & Le, 2010, Physiol Rev](https://pubmed.ncbi.nlm.nih.gov/20086073/)).",
+      "field_first_primary_year": 2000,
+      "field_consensus_year": null,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Catalytic low-dose fructose enhancement of human OGTT glucose tolerance was published in 2000–2001 ([Moore et al., 2000, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/11134101/); [Moore et al., 2001, Diabetes Care](https://pubmed.ncbi.nlm.nih.gov/11679451/)) before Peat's earliest verified Wayback date (2007-12-29; range 1995–2007), while elevated diabetic serum fructose was already established by GC-MS in 2002 ([Kawasaki et al., 2002, Diabetes Care](https://pubmed.ncbi.nlm.nih.gov/11815509/)). Peat's contrarian clinical doctrine advocating substantial sucrose/fructose supplementation to alleviate diabetes and glycosuria has never been adopted by clinical endocrinology and directly conflicts with WHO (2015) and ADA (2019) dietary guidelines ([WHO, 2015, Sugars Guideline](https://www.who.int/publications/i/item/9789241549028); [Evert et al., 2019, Diabetes Care](https://pubmed.ncbi.nlm.nih.gov/31000505/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Moore et al., 2000, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11134101/",
+          "doi": "10.1210/jcem.85.12.7053",
+          "pmid": "11134101",
+          "pub_year": 2000,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "7.5 g catalytic fructose lowered 75-g OGTT glucose AUC by 19% in healthy adults (31% in poorest tolerance) without raising insulin, while raising blood lactate ~50%.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Moore et al., 2001, Diabetes Care",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11679451/",
+          "doi": "10.2337/diacare.24.11.1882",
+          "pmid": "11679451",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "7.5 g catalytic fructose reduced OGTT glucose AUC by 14% in adults with type 2 diabetes without increasing insulin, while doubling incremental blood lactate AUC.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Sievenpiper et al., 2012, Br J Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22354959/",
+          "doi": "10.1017/S000711451200013X",
+          "pmid": "22354959",
+          "pub_year": 2012,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Meta-analysis of 6 short controlled trials (n=118) showing isoenergetic catalytic fructose (<=36 g/d) reduced HbA1c (-0.40%) and fasting glucose (-0.25 mmol/L) without harming lipids or uric acid.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Choo et al., 2018, BMJ",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30463844/",
+          "doi": "10.1136/bmj.k4644",
+          "pmid": "30463844",
+          "pub_year": 2018,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Meta-analysis of 155 intervention comparisons (n=5,086): isocaloric substitution (especially fruit) reduced HbA1c (-0.22%), whereas excess-energy addition and ad libitum SSB/sugar arms worsened fasting insulin.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Stanhope et al., 2009, J Clin Invest",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19381015/",
+          "doi": "10.1172/JCI37385",
+          "pmid": "19381015",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "10-week controlled human trial: 25%-energy fructose beverages (unlike glucose) increased visceral adiposity, hepatic DNL, atherogenic lipids, and fasting glycemia while decreasing insulin sensitivity.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Tappy & Le, 2010, Physiol Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20086073/",
+          "doi": "10.1152/physrev.00019.2009",
+          "pmid": "20086073",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Reviews hepatic fructose metabolism, concluding moderate intakes show no unequivocal harm whereas high fructose intakes induce dyslipidemia and impair hepatic insulin sensitivity via DNL/lipotoxicity.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kawasaki et al., 2002, Diabetes Care",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11815509/",
+          "doi": "10.2337/diacare.25.2.353",
+          "pmid": "11815509",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "GC-MS isotope-dilution study proving diabetic patients have significantly HIGHER (12.0 vs 8.1 umol/L, P<0.001) serum and urinary fructose than controls, directly refuting depleted diabetic blood fructose.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Malik et al., 2010, Diabetes Care",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20693348/",
+          "doi": "10.2337/dc10-1079",
+          "pmid": "20693348",
+          "pub_year": 2010,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Meta-analysis of 310,819 participants linking high SSB consumption to 26% higher T2D risk (RR 1.26) and 20% higher metabolic syndrome risk.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Evert et al., 2019, Diabetes Care",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31000505/",
+          "doi": "10.2337/dci19-0014",
+          "pmid": "31000505",
+          "pub_year": 2019,
+          "source_tier": "regulator_document",
+          "stance": "refutes_phenomenon",
+          "notes": "American Diabetes Association Nutrition Therapy Consensus Report recommending minimizing added sugars and avoiding sugar-sweetened beverages in diabetes management.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "WHO, 2015, Sugars Guideline",
+          "url": "https://www.who.int/publications/i/item/9789241549028",
+          "doi": null,
+          "pmid": null,
+          "pub_year": 2015,
+          "source_tier": "regulator_document",
+          "stance": "refutes_phenomenon",
+          "notes": "World Health Organization Guideline: Sugars Intake for Adults and Children strongly recommending limiting free sugars to <10% of total energy intake.",
+          "doi_pmid_validated": false
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Sievenpiper[Author] AND \"catalytic doses of fructose\" AND 2012[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Sievenpiper et al. (2012) meta-analysis of catalytic fructose doses."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Choo[Author] AND Sievenpiper[Author] AND fructose AND BMJ[ta] AND 2018[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Choo et al. (2018, BMJ) meta-analysis separating isocaloric substitution from excess-energy addition."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Stanhope[Author] AND Havel[Author] AND fructose AND \"visceral adiposity\" AND 2009[dp]",
+          "result_count": 2,
+          "summary": "Retrieved Stanhope et al. (2009, JCI) human 25%-fructose beverage RCT."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Kawasaki[Author] AND \"serum fructose\" AND diabetes AND 2002[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Kawasaki et al. (2002, Diabetes Care) proving serum fructose is elevated in diabetics by GC-MS."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"WHO\" 2015 \"Guideline: Sugars intake for adults and children\" site:who.int",
+          "result_count": 3,
+          "summary": "Verified canonical WHO 2015 Sugars Guideline URL and <10% / <5% free sugars recommendations."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0006",
+      "proposed_mechanism": null,
+      "phenomenon_status": "mixed_or_contested",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "animal_in_vivo",
+      "confidence": "medium",
+      "phenomenon_rationale": "Peripheral serotonin (5-HT) exerts strong, bidirectional, tissue- and receptor-specific effects on glucose metabolism rather than uniformly impairing cellular glucose utilization and oxidation. Supporting an impairing or diabetogenic role in specific beds: (1) gut-derived serotonin acting via Htr2b during fasting promotes adipocyte lipolysis, stimulates hepatic gluconeogenesis (FBPase/G6Pase), and prevents Glut2-dependent hepatocyte glucose uptake, such that inhibiting peripheral serotonin synthesis improves high-fat-diet glucose intolerance in mice ([Sumara et al., 2012, Cell Metab](https://pubmed.ncbi.nlm.nih.gov/23085101/)); (2) peripheral 5-HT cell-autonomously suppresses UCP1-mediated brown/beige adipose tissue thermogenesis and energy expenditure, whereas Tph1 inhibition protects mice against obesity and insulin resistance ([Crane et al., 2015, Nat Med](https://pubmed.ncbi.nlm.nih.gov/25485911/)); and (3) intraportal 5-HT blunts nonhepatic peripheral glucose uptake in dogs ([Moore et al., 2004, Diabetes](https://pubmed.ncbi.nlm.nih.gov/14693692/)). Directly opposing a blanket impairment claim: (1) in Peat's own cited canine study, intraportal 5-HT simultaneously ENHANCED net hepatic glucose uptake (22.0 vs 15.1 umol/kg/min, P<0.05; [Moore et al., 2004, Diabetes](https://pubmed.ncbi.nlm.nih.gov/14693692/)); (2) 5-HT acting via 5-HT2A receptors rapidly STIMULATES glucose uptake by ~50% in rat skeletal muscle and myotubes via GLUT1/3/4 translocation ([Hajduch et al., 1999, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/10224126/)); (3) pancreatic islet 5-HT via Htr2b is essential for maternal beta-cell expansion and preventing gestational glucose intolerance ([Kim et al., 2010, Nat Med](https://pubmed.ncbi.nlm.nih.gov/20581837/)); and (4) peripheral 5-HT injection in fasted mice increased hepatic glycogen synthesis and lowered triglycerides and NEFAs while transiently elevating plasma glucose ([Watanabe et al., 2010, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/20685881/)).",
+      "mechanism_rationale": "No canonical mechanism was posited on CLM-0006 (mechanism_status='none_proposed'). Modern experimental endocrinology establishes that peripheral 5-HT acts through distinct GPCR subtypes with opposing metabolic outcomes—Htr2b promoting fasting lipolysis and gluconeogenesis in adipocytes/hepatocytes ([Sumara et al., 2012, Cell Metab](https://pubmed.ncbi.nlm.nih.gov/23085101/)) and beta-cell proliferation in pregnancy ([Kim et al., 2010, Nat Med](https://pubmed.ncbi.nlm.nih.gov/20581837/)), 5-HT2A stimulating insulin-independent skeletal muscle GLUT translocation ([Hajduch et al., 1999, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/10224126/)), and adipocyte serotonin signaling blunting beta-adrenergic UCP1 thermogenesis ([Crane et al., 2015, Nat Med](https://pubmed.ncbi.nlm.nih.gov/25485911/))—precluding a single unidirectional anti-oxidative effect.",
+      "field_first_primary_year": 1999,
+      "field_consensus_year": null,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Before Peat's earliest verified Wayback date (2006-07-16; date range 2002–2006), primary literature already showed divergent tissue actions—5-HT2A stimulation of muscle glucose uptake ([Hajduch et al., 1999, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/10224126/)) and opposing hepatic (increased) vs nonhepatic (blunted) glucose uptake in dogs ([Moore et al., 2004, Diabetes](https://pubmed.ncbi.nlm.nih.gov/14693692/)). Subsequent landmark rodent studies in 2012–2015 later confirmed adverse peripheral-serotonin effects on fasting gluconeogenesis, BAT thermogenesis, and diet-induced insulin resistance ([Sumara et al., 2012, Cell Metab](https://pubmed.ncbi.nlm.nih.gov/23085101/); [Crane et al., 2015, Nat Med](https://pubmed.ncbi.nlm.nih.gov/25485911/)), yet mainstream endocrinology recognizes receptor- and tissue-specific bidirectional roles rather than uniform inhibition of cellular glucose oxidation.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Moore et al., 2004, Diabetes",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14693692/",
+          "doi": "10.2337/diabetes.53.1.14",
+          "pmid": "14693692",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's own cited study (SRC-0081): intraportal 5-HT blunted nonhepatic glucose uptake but significantly ENHANCED net hepatic glucose uptake in conscious dogs.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Sumara et al., 2012, Cell Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23085101/",
+          "doi": "10.1016/j.cmet.2012.09.014",
+          "pmid": "23085101",
+          "pub_year": 2012,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Gut-derived serotonin via Htr2b promotes fasting lipolysis and gluconeogenesis and prevents hepatocyte Glut2-dependent glucose uptake; inhibiting GDS improves HFD glucose intolerance.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Crane et al., 2015, Nat Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25485911/",
+          "doi": "10.1038/nm.3766",
+          "pmid": "25485911",
+          "pub_year": 2015,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peripheral serotonin suppresses UCP1-mediated brown/beige adipose thermogenesis; genetic or chemical Tph1 inhibition protects mice against obesity and insulin resistance.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hajduch et al., 1999, J Biol Chem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10224126/",
+          "doi": "10.1074/jbc.274.19.13563",
+          "pmid": "10224126",
+          "pub_year": 1999,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "5-HT acting via 5-HT2A receptors rapidly stimulates skeletal muscle glucose uptake by ~50% through GLUT1/3/4 membrane recruitment.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kim et al., 2010, Nat Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20581837/",
+          "doi": "10.1038/nm.2173",
+          "pmid": "20581837",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Islet serotonin via Htr2b drives gestational beta-cell proliferation; inhibiting serotonin synthesis causes glucose intolerance in pregnant mice.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Watanabe et al., 2010, Endocrinology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20685881/",
+          "doi": "10.1210/en.2009-1349",
+          "pmid": "20685881",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peripheral 5-HT elevated plasma glucose transiently while increasing hepatic glycogen synthesis and lowering plasma triglycerides and NEFAs in fasted mice.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Crane[Author] AND Steinberg[Author] AND serotonin AND \"brown adipose\" AND 2015[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Crane et al. (2015, Nat Med) proving peripheral 5-HT suppresses BAT thermogenesis and promotes insulin resistance."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Sumara[Author] AND Karsenty[Author] AND serotonin AND gluconeogenesis AND 2012[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Sumara et al. (2012, Cell Metab) on gut-derived serotonin driving lipolysis, gluconeogenesis, and blocking hepatocyte glucose uptake."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Hajduch[Author] AND serotonin AND \"glucose uptake\" AND \"skeletal muscle\" AND 1999[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Hajduch et al. (1999, JBC) showing 5-HT stimulates muscle glucose transport by ~50% via 5-HT2A."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Kim[Author] AND German[Author] AND serotonin AND \"beta cell\" AND 2010[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Kim et al. (2010, Nat Med) proving pancreatic islet serotonin protects against gestational glucose intolerance."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0418",
+      "proposed_mechanism": "Bacterial-isomer lactic acid exerts greater toxicity toward mitochondria than the endogenous lactate formed under stress.",
+      "phenomenon_status": "refuted",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "The dietary claim that bacterial D-lactate in ordinary fermented foods such as yogurt and sauerkraut causes mitochondrial stress and should be avoided by healthy people is refuted by human metabolic, epidemiological, and regulatory evidence. First, contrary to older assumptions that humans cannot metabolize D-lactate, normal humans possess substantial D-lactate oxidative capacity via mitochondrial D-lactate dehydrogenase (LDHD) ([Uribarri et al., 1998, Medicine (Baltimore)](https://pubmed.ncbi.nlm.nih.gov/9556700/); [Ewaschuk et al., 2005, J Nutr](https://pubmed.ncbi.nlm.nih.gov/15987839/); [Monroe et al., 2019, Nat Commun](https://pubmed.ncbi.nlm.nih.gov/30931947/)). Clinical D-lactic acidosis (metabolic acidosis with encephalopathy) occurs almost exclusively in patients with short bowel syndrome/severe carbohydrate malabsorption (massive colonic bacterial fermentation) or rare homozygous LDHD loss-of-function mutations—not from consuming yogurt or sauerkraut in individuals with intact bowel and LDHD activity ([Uribarri et al., 1998, Medicine (Baltimore)](https://pubmed.ncbi.nlm.nih.gov/9556700/); [Monroe et al., 2019, Nat Commun](https://pubmed.ncbi.nlm.nih.gov/30931947/)). Second, far from provoking metabolic stress, habitual yogurt intake is consistently associated with a LOWER risk of type 2 diabetes across three large U.S. cohorts (HR 0.83 per serving/day) and a 14-cohort meta-analysis of 459,790 adults (RR 0.82; [Chen et al., 2014, BMC Med](https://pubmed.ncbi.nlm.nih.gov/25420418/)). On March 1, 2024, the U.S. FDA issued a Qualified Health Claim recognizing limited credible evidence that consuming >=2 cups (3 servings) of yogurt weekly may reduce type 2 diabetes risk ([FDA, 2024, Yogurt QHC](https://www.fda.gov/news-events/press-announcements/fda-announces-qualified-health-claim-yogurt-and-reduced-risk-type-2-diabetes); [Lordan, 2024, Diabetes Metab Syndr](https://pubmed.ncbi.nlm.nih.gov/38615571/)).",
+      "mechanism_rationale": "Peat's mechanism—that dietary bacterial D-lactate poisons mitochondria and (in lactate p18) 'generates protein-glycating methylglyoxal'—is biochemically inverted. Normal human mitochondria express LDHD, which oxidizes D-lactate to pyruvate for entry into the tricarboxylic acid cycle rather than suffering mitochondrial toxicity at dietary intakes ([Ewaschuk et al., 2005, J Nutr](https://pubmed.ncbi.nlm.nih.gov/15987839/); [Monroe et al., 2019, Nat Commun](https://pubmed.ncbi.nlm.nih.gov/30931947/)). Furthermore, D-lactate does NOT generate methylglyoxal; rather, toxic glycating methylglyoxal is detoxified INTO D-lactate by the cytoplasmic glyoxalase I/II defense system ([Masania et al., 2016, Glycoconj J](https://pubmed.ncbi.nlm.nih.gov/27338619/); [Ewaschuk et al., 2005, J Nutr](https://pubmed.ncbi.nlm.nih.gov/15987839/)). (Both Peat's cited historical sources—Hartmann & Senn 1932 [SRC-0979] and Stevens 1964 [SRC-3801]—yielded metadata only and did not demonstrate dietary fermented-food D-lactate toxicity.)",
+      "field_first_primary_year": 1998,
+      "field_consensus_year": 2019,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "By 1998—seven years before Peat's earliest verified Wayback date (2005-12-16; range 1997–2005)—clinical reviews had already overturned the assumption that humans cannot metabolize D-lactate and established that D-lactic acidosis requires short-bowel malabsorption and impaired clearance rather than ordinary fermented food intake ([Uribarri et al., 1998, Medicine (Baltimore)](https://pubmed.ncbi.nlm.nih.gov/9556700/); [Ewaschuk et al., 2005, J Nutr](https://pubmed.ncbi.nlm.nih.gov/15987839/)). Human genetic confirmation of mitochondrial LDHD (2019), prospective yogurt-T2D meta-analyses (2014), and the 2024 FDA Qualified Health Claim further refuted avoiding yogurt for metabolic health ([Monroe et al., 2019, Nat Commun](https://pubmed.ncbi.nlm.nih.gov/30931947/); [FDA, 2024, Yogurt QHC](https://www.fda.gov/news-events/press-announcements/fda-announces-qualified-health-claim-yogurt-and-reduced-risk-type-2-diabetes)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Uribarri et al., 1998, Medicine (Baltimore)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9556700/",
+          "doi": "10.1097/00005792-199803000-00001",
+          "pmid": "9556700",
+          "pub_year": 1998,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Comprehensive clinical review establishing substantial human D-lactate metabolism and demonstrating D-lactic acidosis requires short-bowel carbohydrate malabsorption and impaired clearance.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ewaschuk et al., 2005, J Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15987839/",
+          "doi": "10.1093/jn/135.7.1619",
+          "pmid": "15987839",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Documents high mammalian capacity for D-lactate metabolism and clarifies D-lactate is the downstream product of methylglyoxal detoxification.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Monroe et al., 2019, Nat Commun",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30931947/",
+          "doi": "10.1038/s41467-019-09458-6",
+          "pmid": "30931947",
+          "pub_year": 2019,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Provides direct in vivo human genetic proof that mitochondrial LDHD mediates human D-lactate metabolism.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Masania et al., 2016, Glycoconj J",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27338619/",
+          "doi": "10.1007/s10719-016-9692-0",
+          "pmid": "27338619",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Establishes the glyoxalase pathway detoxifies glycating methylglyoxal INTO D-lactate (opposite of Peat's claim that D-lactate generates methylglyoxal).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Chen et al., 2014, BMC Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25420418/",
+          "doi": "10.1186/s12916-014-0215-1",
+          "pmid": "25420418",
+          "pub_year": 2014,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Three U.S. cohorts and 14-cohort meta-analysis (n=459,790) linking habitual yogurt intake to 18% lower risk of type 2 diabetes (RR 0.82 per serving/day).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "FDA, 2024, Yogurt QHC",
+          "url": "https://www.fda.gov/news-events/press-announcements/fda-announces-qualified-health-claim-yogurt-and-reduced-risk-type-2-diabetes",
+          "doi": null,
+          "pmid": null,
+          "pub_year": 2024,
+          "source_tier": "regulator_document",
+          "stance": "refutes_phenomenon",
+          "notes": "U.S. FDA March 1, 2024 announcement granting a Qualified Health Claim for regular yogurt intake (>=2 cups/week) and reduced risk of type 2 diabetes.",
+          "doi_pmid_validated": false
+        },
+        {
+          "citation_label": "Lordan, 2024, Diabetes Metab Syndr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38615571/",
+          "doi": "10.1016/j.dsx.2024.103006",
+          "pmid": "38615571",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Peer-reviewed analysis of the March 1, 2024 FDA Qualified Health Claim linking >=3 servings/week of yogurt to reduced T2D incidence.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Uribarri[Author] AND \"D-lactic acidosis\" AND 1998[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Uribarri et al. (1998) establishing human D-lactate metabolism and SBS prerequisite for D-lactic acidosis."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Monroe[Author] AND \"D-lactate dehydrogenase\" AND 2019[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Monroe et al. (2019, Nat Commun) confirming human LDHD gene function."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Chen[Author] AND Hu[Author] AND yogurt AND \"type 2 diabetes\" AND 2014[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Chen et al. (2014, BMC Med) cohort and meta-analysis showing yogurt inversely associates with T2D."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "yogurt[ti] AND \"qualified health claim\"[tiab] AND FDA[tiab]",
+          "result_count": 2,
+          "summary": "Retrieved Lordan (2024) documenting the March 1, 2024 FDA Yogurt-T2D Qualified Health Claim."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"fda-announces-qualified-health-claim-yogurt\" OR \"yogurt-and-reduced-risk-type-2-diabetes\" fda.gov exact url",
+          "result_count": 1,
+          "summary": "Verified canonical fda.gov press-announcement URL for the 2024 Yogurt Qualified Health Claim."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0648",
+      "proposed_mechanism": "Glycine exerts an anti-excitatory, antiestrogenic inhibition of lipolysis, lowering circulating free fatty acids and triglycerides and thereby enhancing insulin effectiveness to prevent hyperglycemia.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "medium",
+      "phenomenon_rationale": "Small human trials and metabolic biomarker research support modest glycemic, anti-inflammatory, and lipid benefits of oral glycine and gelatin, whereas the claim that gelatin has been validated as an effective diabetes therapy for over a century is overstated. In healthy humans, co-ingesting oral glycine (1 mmol/kg lean body mass) with 25 g glucose attenuated the 2-h plasma glucose area response by >50% compared with glucose alone (the authors also noted gelatin, ~30% glycine, is the most insulinotropic dietary protein; [Gannon et al., 2002, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/12450897/)). In a 3-month randomized placebo-controlled trial in 74 patients with type 2 diabetes, oral glycine (5 g three times daily) significantly lowered HbA1c and proinflammatory TNF-RI while raising IFN-gamma ([Cruz et al., 2008, J Endocrinol Invest](https://pubmed.ncbi.nlm.nih.gov/18852529/)). Consistently, circulating glycine is reliably depleted in obesity, insulin resistance, and T2D and correlates positively with glucose disposal ([Yan-Do & MacDonald, 2017, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/28323968/); [Alves et al., 2019, Nutrients](https://pubmed.ncbi.nlm.nih.gov/31208147/)), and dietary gelatin lowered serum triglycerides and cholesterol vs casein in rats ([Ratnayake et al., 1997, Br J Nutr](https://pubmed.ncbi.nlm.nih.gov/9306886/)). However, Peat's century-old clinical references (Guerard 1871 [SRC-1222] and Brat 1902 [SRC-1223]) are unretrievable historical citations, large long-term Phase 3 clinical trials of gelatin or glycine in diabetes are lacking, and neither is an established clinical diabetes treatment ([Yan-Do & MacDonald, 2017, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/28323968/)).",
+      "mechanism_rationale": "Peat's mechanism is partially right insofar as glycine acts as an inhibitory (anti-excitatory) glycine-receptor neurotransmitter and exhibits anti-inflammatory and modest FFA/triglyceride-lowering effects in metabolic studies ([Aguayo-Ceron et al., 2023, Int J Mol Sci](https://pubmed.ncbi.nlm.nih.gov/37510995/); [Ratnayake et al., 1997, Br J Nutr](https://pubmed.ncbi.nlm.nih.gov/9306886/)). However, the documented primary pathways for glycine's glycemic benefits are NOT 'antiestrogenic inhibition of lipolysis': acute >50% attenuation of postprandial glycemia is attributed to oral glycine stimulating a gut incretin hormone that potentiates insulin-mediated glucose clearance (notwithstanding simultaneous glucagon elevation; [Gannon et al., 2002, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/12450897/)), while broader glucose-homeostatic mechanisms involve direct pancreatic beta-cell glycine receptors, central NMDA-receptor suppression of hepatic glucose output, glutathione synthesis, and NF-kappaB inhibition ([Yan-Do & MacDonald, 2017, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/28323968/); [Alves et al., 2019, Nutrients](https://pubmed.ncbi.nlm.nih.gov/31208147/); [Aguayo-Ceron et al., 2023, Int J Mol Sci](https://pubmed.ncbi.nlm.nih.gov/37510995/)).",
+      "field_first_primary_year": 1997,
+      "field_consensus_year": null,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Gelatin's triglyceride-lowering effect in rats ([Ratnayake et al., 1997, Br J Nutr](https://pubmed.ncbi.nlm.nih.gov/9306886/)), oral glycine's >50% attenuation of human postprandial glycemia ([Gannon et al., 2002, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/12450897/)), and the 3-month human T2D glycine RCT ([Cruz et al., 2008, J Endocrinol Invest](https://pubmed.ncbi.nlm.nih.gov/18852529/)) were all published prior to Peat's earliest verified Wayback date (2009-09-02; range 2002–2009)—with Peat explicitly writing that gelatin and glycine had 'recently been reported' to facilitate insulin action. Later reviews confirmed low circulating glycine as a T2D biomarker while noting clinical efficacy still lacks large definitive trials ([Yan-Do & MacDonald, 2017, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/28323968/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Gannon et al., 2002, Am J Clin Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12450897/",
+          "doi": "10.1093/ajcn/76.6.1302",
+          "pmid": "12450897",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Controlled human crossover study (n=9): oral glycine co-ingested with 25 g glucose attenuated plasma glucose AUC by >50%, attributed to a gut incretin potentiating insulin action.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Cruz et al., 2008, J Endocrinol Invest",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18852529/",
+          "doi": "10.1007/BF03346417",
+          "pmid": "18852529",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "3-month RCT in 74 T2D patients: oral glycine (5 g tid) significantly reduced HbA1c and TNF-RI compared with placebo.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Yan-Do & MacDonald, 2017, Endocrinology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28323968/",
+          "doi": "10.1210/en.2017-00148",
+          "pmid": "28323968",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Reviews consistently low plasma glycine in T2D and pancreatic GlyR / central NMDA-R mechanisms while noting a causal clinical role beyond biomarker status remains under study.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Alves et al., 2019, Nutrients",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31208147/",
+          "doi": "10.3390/nu11061356",
+          "pmid": "31208147",
+          "pub_year": 2019,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Synthesizes glycine depletion in obesity/T2D/NAFLD and highlights glutathione and one-carbon metabolic pathways.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Aguayo-Ceron et al., 2023, Int J Mol Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37510995/",
+          "doi": "10.3390/ijms241411236",
+          "pmid": "37510995",
+          "pub_year": 2023,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Reviews glycine's NF-kappaB anti-inflammatory mechanism, insulin-response improvement, and reductions in FFAs while noting exact mechanisms remain under investigation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ratnayake et al., 1997, Br J Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9306886/",
+          "doi": "10.1079/bjn19970163",
+          "pmid": "9306886",
+          "pub_year": 1997,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat's own cited source (SRC-1408) demonstrating gelatin lowered serum triglycerides and total cholesterol relative to casein in rats.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Gannon[Author] AND Nuttall[Author] AND glycine AND glucose AND 2002[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Gannon et al. (2002, AJCN) showing >50% postprandial glucose attenuation with oral glycine."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Cruz M[Author] AND glycine AND \"type 2\" AND 2008[dp]",
+          "result_count": 2,
+          "summary": "Retrieved Cruz et al. (2008) 3-month T2D RCT showing glycine lowered HbA1c and TNF-RI."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Yan-Do AND glycine AND insulin AND 2017[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Yan-Do & MacDonald (2017) review on impaired glycemia/glycinemia and GlyR/NMDA mechanisms in T2D."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Alves[Author] AND Bassot[Author] AND glycine AND obesity AND 2019[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Alves et al. (2019, Nutrients) reviewing glycine deficiency and supplementation in metabolic diseases."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0410",
+      "proposed_mechanism": "Intense stressful exercise elevates lactate and free fatty acids and causes oxidative/mtDNA damage, whereas integrated and concentric muscular activity increases carbon dioxide, circulation, and selective mitochondrial restoration without age-related decline.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Two narrow boundary phenomena cited by Peat exist, but the overarching thesis that intense exercise rapidly lowers glucose-oxidizing enzymes and cumulatively impairs oxidative metabolism—while only concentric/cardiac-style work restores mitochondria—is refuted by exercise physiology. Confirmed narrow phenomena: (1) EXTREME excessive overtraining (4-week escalating overload in healthy volunteers) CAN acutely depress intrinsic mitochondrial function and impair glucose tolerance ([Flockhart et al., 2021, Cell Metab](https://pubmed.ncbi.nlm.nih.gov/33740420/)), and forced rat exhaustion produced nested-PCR mtDNA deletions ([Sakai et al., 1999, Muscle Nerve](https://pubmed.ncbi.nlm.nih.gov/10024140/)); and (2) resistance exercise training (including concentric loading) improves mitochondrial respiratory-chain genotype in mitochondrial myopathy via satellite-cell 'gene shifting' ([Taivassalo et al., 1999, Hum Mol Genet](https://pubmed.ncbi.nlm.nih.gov/10332036/)) and reverses age-related mitochondrial transcriptional decline in older adults ([Melov et al., 2007, PLoS One](https://pubmed.ncbi.nlm.nih.gov/17520024/)). Refuted core claims: (1) regular vigorous endurance and high-intensity interval training (HIIT/SIT) are the MOST potent physiological stimuli for mitochondrial biogenesis, oxidative enzyme content, and aerobic capacity—not cumulative metabolic impairment ([Holloszy, 1967, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/4290225/); [MacInnis & Gibala, 2017, J Physiol](https://pubmed.ncbi.nlm.nih.gov/27748956/)); (2) acute exercise does NOT lower glucose-oxidizing enzymes within 5 minutes—it rapidly ACTIVATES pyruvate dehydrogenase (PDH) proportionally to relative exercise intensity (%VO2max) ([Spriet & Heigenhauser, 2002, Exerc Sport Sci Rev](https://pubmed.ncbi.nlm.nih.gov/11991544/)); (3) moderate-load ECCENTRIC training requires ~4-fold LESS metabolic energy than concentric work at the same load and benefits sarcopenia, cardiorespiratory disease, and T2D ([Hoppeler, 2016, Front Physiol](https://pubmed.ncbi.nlm.nih.gov/27899894/)); and (4) contrary to Peat's generalization from Manzelmann & Harmon (1987), aged cardiac interfibrillar mitochondria DO exhibit marked declines in Complex III/IV oxidative phosphorylation and higher ROS ([Hoppel et al., 2017, Adv Exp Med Biol](https://pubmed.ncbi.nlm.nih.gov/28551802/)).",
+      "mechanism_rationale": "Peat's mechanistic dichotomy—intense/eccentric exercise driving lactate, free fatty acids, and cumulative mtDNA destruction vs concentric/unloaded-relaxation exercise restoring mitochondria via CO2 and circulation—is mechanistically wrong on multiple axes. First, the cellular signaling stress of intense interval/endurance exercise (AMPK, Ca2+, PGC-1alpha) is the direct driver of mitochondrial biogenesis and higher oxidative capacity ([MacInnis & Gibala, 2017, J Physiol](https://pubmed.ncbi.nlm.nih.gov/27748956/)), while acute exercise activates PDH via Ca2+, free ADP, and pyruvate rather than suppressing glucose oxidation ([Spriet & Heigenhauser, 2002, Exerc Sport Sci Rev](https://pubmed.ncbi.nlm.nih.gov/11991544/)). Second, Peat's own cited liver-mitochondria study ([Tate et al., 1982, Biochem J](https://pubmed.ncbi.nlm.nih.gov/7165727/)) found 100 min of exhaustive swimming INCREASED mitochondrial respiration across all substrates and was not caused by non-specific stress. Third, satellite-cell 'gene shifting' in Taivassalo et al. (1999) operates by myoblast fusion diluting heteroplasmic mutant mtDNA and can be triggered by EITHER eccentric or concentric training ([Taivassalo et al., 1999, Hum Mol Genet](https://pubmed.ncbi.nlm.nih.gov/10332036/)). Fourth, eccentric exercise imposes ~4-fold LOWER (not higher) metabolic/O2 demand at matched mechanical load ([Hoppeler, 2016, Front Physiol](https://pubmed.ncbi.nlm.nih.gov/27899894/)), and heart interfibrillar mitochondria are not immune to aging ([Hoppel et al., 2017, Adv Exp Med Biol](https://pubmed.ncbi.nlm.nih.gov/28551802/)).",
+      "field_first_primary_year": 1967,
+      "field_consensus_year": 2002,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Exercise-induced mitochondrial biogenesis and oxidative enzyme upregulation were established in 1967 ([Holloszy, 1967, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/4290225/)), and intensity-proportional activation of skeletal-muscle pyruvate dehydrogenase during exercise was already established by 2002 ([Spriet & Heigenhauser, 2002, Exerc Sport Sci Rev](https://pubmed.ncbi.nlm.nih.gov/11991544/))—well before Peat's earliest verified Wayback date (2008-01-19; range 1999–2008). While Flockhart et al. (2021) later confirmed an upper overtraining threshold where excessive HIIT transiently impairs mitochondrial respiration ([Flockhart et al., 2021, Cell Metab](https://pubmed.ncbi.nlm.nih.gov/33740420/)), Peat's blanket claim that intense exercise rapidly depresses glucose-oxidizing enzymes and cumulatively impairs metabolism was already refuted decades earlier.",
+      "own_source_contradiction_note": "[SRC-0372] Tate et al. (1982, PMID 7165727) directly contradicts CLM-0410's phenomenon: 100 min of exhaustive weighted swimming INCREASED hepatic mitochondrial ADP-stimulated and uncoupled respiration regardless of substrate and was explicitly 'not related to non-specific stress.'",
+      "evidence": [
+        {
+          "citation_label": "Holloszy, 1967, J Biol Chem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/4290225/",
+          "doi": null,
+          "pmid": "4290225",
+          "pub_year": 1967,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Foundational paper proving vigorous endurance exercise training doubles skeletal-muscle mitochondrial oxidative enzyme capacity.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Spriet & Heigenhauser, 2002, Exerc Sport Sci Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11991544/",
+          "doi": "10.1097/00003677-200204000-00009",
+          "pmid": "11991544",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Establishes that exercise rapidly ACTIVATES pyruvate dehydrogenase (the rate-limiting glucose-oxidizing complex) proportionally to %VO2max via Ca2+, ADP, and pyruvate.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "MacInnis & Gibala, 2017, J Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27748956/",
+          "doi": "10.1113/JP273196",
+          "pmid": "27748956",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Shows high-intensity and sprint interval training are potent intensity-dependent stimuli for human mitochondrial biogenesis and VO2max gains.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Flockhart et al., 2021, Cell Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33740420/",
+          "doi": "10.1016/j.cmet.2021.02.017",
+          "pmid": "33740420",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Demonstrated an upper overtraining threshold where excessive weekly HIIT overload transiently impaired intrinsic mitochondrial function and glucose tolerance.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Melov et al., 2007, PLoS One",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17520024/",
+          "doi": "10.1371/journal.pone.0000465",
+          "pmid": "17520024",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "6 months of resistance exercise training reversed age-related mitochondrial transcriptional impairment and improved strength in healthy older adults.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hoppeler, 2016, Front Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27899894/",
+          "doi": "10.3389/fphys.2016.00483",
+          "pmid": "27899894",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Reviews moderate-load eccentric training, showing ~4-fold LOWER metabolic energy requirements than concentric work at matched load and clinical benefits in sarcopenia and T2D.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hoppel et al., 2017, Adv Exp Med Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28551802/",
+          "doi": "10.1007/978-3-319-55330-6_24",
+          "pmid": "28551802",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Establishes that aged cardiac interfibrillar mitochondria suffer marked Complex III/IV oxidative phosphorylation defects and increased ROS, refuting universal cardiac mitochondrial agelessness.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Tate et al., 1982, Biochem J",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7165727/",
+          "doi": "10.1042/bj2080695",
+          "pmid": "7165727",
+          "pub_year": 1982,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Peat's own cited source (SRC-0372), finding exhaustive weighted swimming INCREASED hepatic mitochondrial respiration across all substrates and ruled out non-specific stress.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Sakai et al., 1999, Muscle Nerve",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10024140/",
+          "doi": "10.1002/(sici)1097-4598(199902)22:2<258::aid-mus15>3.0.co;2-1",
+          "pmid": "10024140",
+          "pub_year": 1999,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat's cited source (SRC-0363) detecting 7052-bp mtDNA deletion by nested PCR in rat soleus after acute forced exhaustive running.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Taivassalo et al., 1999, Hum Mol Genet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10332036/",
+          "doi": "10.1093/hmg/8.6.1047",
+          "pmid": "10332036",
+          "pub_year": 1999,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's cited source (SRC-0364) demonstrating concentric-training satellite-cell gene shifting in a mitochondrial myopathy patient while noting either eccentric or concentric training can recruit satellite cells.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Holloszy[Author] AND \"Biochemical adaptations in muscle\" AND 1967[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Holloszy (1967, JBC) establishing endurance exercise mitochondrial biogenesis."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Spriet[Author] AND \"pyruvate dehydrogenase\"[ti] AND review[pt]",
+          "result_count": 1,
+          "summary": "Retrieved Spriet & Heigenhauser (2002) proving exercise activates PDH proportionally to %VO2max."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "MacInnis[Author] AND Gibala[Author] AND \"mitochondrial content\" AND 2017[dp]",
+          "result_count": 3,
+          "summary": "Retrieved MacInnis & Gibala (2017, J Physiol) on HIIT/SIT mitochondrial adaptations."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Flockhart[Author] AND Larsen[Author] AND \"Excessive exercise training\" AND 2021[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Flockhart et al. (2021, Cell Metab) identifying extreme overtraining mitochondrial impairment."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Hoppeler[Author] AND \"Moderate Load Eccentric Exercise\" AND 2016[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Hoppeler (2016, Front Physiol) proving eccentric training has 4-fold lower energy cost and clinical benefits."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Lesnefsky EJ[Author] AND \"aging\" AND \"cardiac\" AND mitochondria AND review[pt]",
+          "result_count": 3,
+          "summary": "Retrieved Hoppel et al. (2017) proving age-related Complex III/IV decline in cardiac interfibrillar mitochondria."
+        }
+      ]
+    }
+  ]
+}
