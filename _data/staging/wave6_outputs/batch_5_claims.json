@@ -1,0 +1,1457 @@
+{
+  "verdicts": [
+    {
+      "claim_id": "CLM-0603",
+      "proposed_mechanism": "Coffee strongly blocks gastrointestinal absorption of dietary iron when consumed concurrently with food, whereas vitamin C enhances iron absorption.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Controlled human dual-radioisotope feeding studies confirm the core meal-level effects of coffee and orange juice on **non-heme** iron absorption: serving a cup of coffee with a hamburger meal reduced non-heme iron absorption by 35%–39% ([Hallberg & Rossander, 1982, Hum Nutr Appl Nutr](https://pubmed.ncbi.nlm.nih.gov/6896705/); [Morck et al., 1983, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/6402915/)), with concentration-dependent inhibition by polyphenol-rich beverages confirmed in later radioiron studies ([Hurrell et al., 1999, Br J Nutr](https://pubmed.ncbi.nlm.nih.gov/10999016/)), whereas orange juice increased single-meal non-heme iron absorption by 85% ([Hallberg & Rossander, 1982, Hum Nutr Appl Nutr](https://pubmed.ncbi.nlm.nih.gov/6896705/)). However, three major physiological and clinical qualifications prevent full confirmation. First, meat derives a substantial fraction of its absorbed iron from **heme iron** (hemoglobin and myoglobin), which is absorbed via an independent intestinal pathway that is relatively unaffected by coffee polyphenols or ascorbic acid ([Lynch & Cook, 1980, Ann N Y Acad Sci](https://pubmed.ncbi.nlm.nih.gov/6940487/); [Zijp et al., 2000, Crit Rev Food Sci Nutr](https://pubmed.ncbi.nlm.nih.gov/11029010/)), so drinking coffee with meat does not strongly block total meat-iron absorption. Second, in multi-day complete diets rather than isolated test meals, varying dietary vitamin C intake across 51–247 mg/day produced no significant difference in mean total non-heme iron absorption, showing that single-meal studies substantially exaggerate vitamin C's whole-diet impact ([Cook & Reddy, 2001, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/11124756/)). Third, avoiding vitamin C with iron-rich meals to prevent 'iron toxicity' is clinically relevant primarily in iron-overload disorders such as hereditary hemochromatosis—where polyphenols may modestly lower iron absorption and high-dose vitamin C supplements are avoided ([Omena et al., 2021, Eur J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/33712721/))—rather than as general dietary advice for healthy populations in whom hepcidin regulates absorption and iron deficiency is far more common.",
+      "mechanism_rationale": "Peat's gastrointestinal luminal mechanism is right for non-heme iron: chlorogenic acid and other polyphenols in coffee form insoluble complexes with luminal non-heme iron, inhibiting mucosal uptake in a concentration-dependent manner when consumed with or up to 1 hour after a meal ([Morck et al., 1983, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/6402915/); [Hurrell et al., 1999, Br J Nutr](https://pubmed.ncbi.nlm.nih.gov/10999016/)), while ascorbic acid reduces ferric iron and forms a soluble chelate stable at alkaline duodenal pH ([Lynch & Cook, 1980, Ann N Y Acad Sci](https://pubmed.ncbi.nlm.nih.gov/6940487/)). However, the proposed mechanism omits the separate heme-iron absorption pathway in meat—which bypasses polyphenol chelation—as well as systemic hepcidin feedback that downregulates absorption when body iron stores rise ([Lynch & Cook, 1980, Ann N Y Acad Sci](https://pubmed.ncbi.nlm.nih.gov/6940487/); [Omena et al., 2021, Eur J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/33712721/)).",
+      "field_first_primary_year": 1980,
+      "field_consensus_year": 1983,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Both ascorbic acid enhancement of non-heme iron absorption ([Lynch & Cook, 1980, Ann N Y Acad Sci](https://pubmed.ncbi.nlm.nih.gov/6940487/)) and coffee/orange juice meal effects on non-heme iron uptake ([Hallberg & Rossander, 1982, Hum Nutr Appl Nutr](https://pubmed.ncbi.nlm.nih.gov/6896705/); [Morck et al., 1983, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/6402915/)) were well-established nutrition physiology more than a decade before Peat's 1994–2006 articles, and complete-diet attenuation of vitamin C's effect was already published by 2001 ([Cook & Reddy, 2001, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/11124756/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Lynch & Cook, 1980, Ann N Y Acad Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6940487/",
+          "doi": "10.1111/j.1749-6632.1980.tb21325.x",
+          "pmid": "6940487",
+          "pub_year": 1980,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Establishes separate heme vs non-heme dietary iron pools: heme iron from meat is relatively unaffected by meal modifiers, whereas ascorbic acid enhances non-heme iron via soluble ferric chelation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hallberg & Rossander, 1982, Hum Nutr Appl Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6896705/",
+          "doi": null,
+          "pmid": "6896705",
+          "pub_year": 1982,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Dual-radioisotope human study with hamburger composite meals showing coffee reduced non-heme iron absorption by 35% (tea 62%) while orange juice increased it by 85%.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Morck et al., 1983, Am J Clin Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6402915/",
+          "doi": "10.1093/ajcn/37.3.416",
+          "pmid": "6402915",
+          "pub_year": 1983,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Landmark dual-isotope human study showing a cup of coffee with a hamburger meal reduced non-heme iron absorption by 39% in a concentration-dependent manner (also effective 1 h post-meal).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hurrell et al., 1999, Br J Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10999016/",
+          "doi": null,
+          "pmid": "10999016",
+          "pub_year": 1999,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Demonstrated dose-dependent inhibition of human non-heme iron absorption by polyphenol-containing beverages, including chlorogenic acid in coffee.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Zijp et al., 2000, Crit Rev Food Sci Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11029010/",
+          "doi": "10.1080/10408690091189194",
+          "pmid": "11029010",
+          "pub_year": 2000,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Review and dietary modeling showing sufficient enhancers (meat, fish, poultry, ascorbic acid) and heme iron in industrialized diets largely overcome polyphenol inhibition.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Cook & Reddy, 2001, Am J Clin Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11124756/",
+          "doi": "10.1093/ajcn/73.1.93",
+          "pmid": "11124756",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Complete-diet radioiron study (n=12, 51-247 mg/d vitamin C) showing no significant difference in mean non-heme iron absorption across 3 dietary periods, far weaker than single-meal tests.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Omena et al., 2021, Eur J Clin Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33712721/",
+          "doi": "10.1038/s41430-021-00887-5",
+          "pmid": "33712721",
+          "pub_year": 2021,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Scoping review of dietary management in iron-overload disorders showing polyphenols can lower iron absorption/ferritin and vitamin C supplements are avoided specifically in iron overload, alongside endogenous hepcidin regulation.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Morck[Author] AND Lynch[Author] AND Cook[Author] AND coffee AND iron",
+          "result_count": 1,
+          "summary": "Retrieved Morck, Lynch & Cook (1983, Am J Clin Nutr, PMID 6402915) showing 39% reduction in non-heme iron absorption from hamburger meal with coffee."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Cook[Author] AND Reddy[Author] AND \"vitamin C\" AND iron AND 2001[dp]) OR (Hallberg[Author] AND Rossander[Author] AND coffee AND iron)",
+          "result_count": 4,
+          "summary": "Retrieved Hallberg & Rossander (1982, PMID 6896705) on coffee (-35%) and orange juice (+85%) and Cook & Reddy (2001, PMID 11124756) on complete-diet attenuation of vitamin C effect."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"heme iron\" AND (coffee OR tea OR polyphenol OR ascorbic)) AND absorption AND (human OR clinical OR review[pt])",
+          "result_count": 5,
+          "summary": "Retrieved Lynch & Cook (1980, PMID 6940487) and Zijp et al. (2000, PMID 11029010) confirming heme vs non-heme absorption distinction; also retrieved Hurrell et al. (1999, PMID 10999016) and Omena et al. (2021, PMID 33712721)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0240",
+      "proposed_mechanism": "Ketoacids in raw potato juice provide alternative energy substrates or undergo transamination into amino acids when not oxidized for energy.",
+      "phenomenon_status": "refuted",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Centrifugally extracted raw potato juice is **not** a meaningful dietary source of ketone bodies or essential-amino-acid alpha-ketoacids, and unrefined raw potato juice carries toxic steroidal glycoalkaloids rather than being reliably benign for severely debilitated patients. What is biochemically true about potato juice is that its soluble protein fraction (chiefly patatin, which coagulates on heating) has high nutritional quality rich in lysine and threonine ([Kowalczewski et al., 2019, Nutrients](https://pubmed.ncbi.nlm.nih.gov/31277482/)), and a systematic review of five small clinical studies noted preliminary signals for processed potato juice concentrate in mild dyspepsia requiring confirmatory trials ([Vlachojannis et al., 2010, Phytother Res](https://pubmed.ncbi.nlm.nih.gov/19441069/)). However, food-chemistry analyses show that potato organic acids are overwhelmingly citric and malic acids rather than nutritionally significant alpha-ketoacids, and PubMed contains zero human or biochemical evidence that potato juice supplies convertible dietary ketoacids or ketone substrates. Instead, clinical ketoacid therapy—originally proven in severe chronic uremia to reduce urea nitrogen appearance via transamination—requires 6–14 g/day of purified synthetic alpha-ketoanalogues of essential amino acids (valine, leucine, isoleucine, methionine, phenylalanine) ([Walser et al., 1973, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/4685089/)); Peat's claim appears to conflate synthetic ketoanalogue therapy with the classic renal low-protein 'potato-egg diet' ([Kluthe et al., 1967, Med Klin](https://pubmed.ncbi.nlm.nih.gov/5593581/)). Moreover, raw potato juice concentrates toxic steroidal glycoalkaloids (alpha-solanine and alpha-chaconine), which food-science literature explicitly flags as harmful constituents requiring enzymatic or industrial detoxification before potato juice protein is suitable for human nutrition ([Hennessy et al., 2020, J Agric Food Chem](https://pubmed.ncbi.nlm.nih.gov/31935098/)).",
+      "mechanism_rationale": "While human tissues can indeed transaminate purified essential-amino-acid alpha-ketoanalogues into their corresponding amino acids (demonstrated clinically in uremia by [Walser et al., 1973, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/4685089/)), that mechanism does not explain the nutritional effects of cooked raw potato juice. Potato juice supplies heat-coagulable intact proteins (patatin/protease inhibitors), free amino acids, and minerals ([Kowalczewski et al., 2019, Nutrients](https://pubmed.ncbi.nlm.nih.gov/31277482/))—along with toxic glycoalkaloids unless detoxified ([Hennessy et al., 2020, J Agric Food Chem](https://pubmed.ncbi.nlm.nih.gov/31935098/))—not gram-scale essential-amino-acid ketoacids or ketogenic substrates.",
+      "field_first_primary_year": 1973,
+      "field_consensus_year": 2019,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Clinical nutrition has used purified synthetic alpha-ketoanalogues in chronic kidney disease since [Walser et al., 1973, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/4685089/) and evaluated potato protein concentrates and glycoalkaloid detoxification in food science ([Kowalczewski et al., 2019, Nutrients](https://pubmed.ncbi.nlm.nih.gov/31277482/); [Hennessy et al., 2020, J Agric Food Chem](https://pubmed.ncbi.nlm.nih.gov/31935098/)), but mainstream biomedical literature never adopted raw potato juice as a dietary source of ketoacids or ketones, rendering Peat's 2011–2015 assertion an idiosyncratic, unestablished hypothesis.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Kluthe et al., 1967, Med Klin",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/5593581/",
+          "doi": null,
+          "pmid": "5593581",
+          "pub_year": 1967,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Classic clinical report on the high-biological-value low-protein 'potato-egg diet' in progressive renal insufficiency, illustrating the historical origin of potato protein use in uremia.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Walser et al., 1973, J Clin Invest",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/4685089/",
+          "doi": "10.1172/JCI107229",
+          "pmid": "4685089",
+          "pub_year": 1973,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Landmark clinical study showing transamination of ketoacids to amino acids in severe uremia required 6-14 g/day of purified synthetic alpha-ketoanalogues of essential amino acids.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Vlachojannis et al., 2010, Phytother Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19441069/",
+          "doi": "10.1002/ptr.2829",
+          "pmid": "19441069",
+          "pub_year": 2010,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Systematic review of medicinal potato products finding only 5 small trials (mostly open-label) for dyspepsia/weight/dermatitis and zero clinical trials of potato juice as a ketoacid source.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kowalczewski et al., 2019, Nutrients",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31277482/",
+          "doi": "10.3390/nu11071523",
+          "pmid": "31277482",
+          "pub_year": 2019,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Characterizes potato juice nutritional value as concentrated intact protein (rich in lysine and threonine, AAS 65%) and minerals, not ketoacids or ketones.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hennessy et al., 2020, J Agric Food Chem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31935098/",
+          "doi": "10.1021/acs.jafc.9b07632",
+          "pmid": "31935098",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Documents that raw potato juice contains toxic steroidal glycoalkaloids (alpha-chaconine and alpha-solanine) that must be detoxified to make potato juice proteins suitable for human nutrition.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"potato juice\" AND (ketoacid OR ketoacids OR ketone OR ketones OR \"amino acids\" OR patatin)",
+          "result_count": 5,
+          "summary": "Zero studies identified potato juice as a dietary ketoacid/ketone source; retrieved Kowalczewski et al. (2019, PMID 31277482) on potato juice protein value."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"potato juice\" AND (human OR clinical OR ulcer OR dyspepsia OR glycoalkaloids OR solanine)",
+          "result_count": 5,
+          "summary": "Retrieved Vlachojannis et al. (2010, PMID 19441069) systematic review and Hennessy et al. (2020, PMID 31935098) on toxic glycoalkaloids in potato juice."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Walser[Author] AND ketoacids AND uremia AND 1973[dp]) OR (Kluthe[Author] AND \"potato-egg\")",
+          "result_count": 5,
+          "summary": "Retrieved Kluthe et al. (1967, PMID 5593581) on renal potato-egg diet and Walser et al. (1973, PMID 4685089) on synthetic alpha-ketoanalogue therapy in uremia."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0244",
+      "proposed_mechanism": "Intact proteins support superior assimilation and endogenous protein synthesis compared with free/hydrolyzed amino acids, which also carry industrial contaminants.",
+      "phenomenon_status": "refuted",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Controlled human stable-isotope trials directly refute Peat's central claim that adult humans assimilate intact whole proteins more effectively than free or hydrolyzed amino acids. In a double-blind randomized controlled trial in healthy adults, ingesting 30 g of free amino acids compared with an identical amount of intact milk protein resulted in **more rapid amino acid absorption** and **greater** 6-hour exogenous plasma phenylalanine availability (76 ± 9% vs 59 ± 10%, p<0.001), with **identical postprandial muscle protein synthesis rates** (0.053 vs 0.051%/h, p=0.629) ([Weijzen et al., 2022, J Nutr](https://pubmed.ncbi.nlm.nih.gov/34642762/)). Similarly, in older men, hydrolyzed casein accelerated digestion/absorption (+27% exogenous phenylalanine appearance, p<0.001), reduced splanchnic extraction (p<0.01), and tended toward higher muscle protein synthesis (0.068 vs 0.054%/h, p=0.10) compared with intact casein ([Koopman et al., 2009, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/19474134/)). Peat's assertion that free amino acids are nutritionally unsuitable and invariably contaminated is also refuted by decades of clinical nutrition: pharmaceutical-grade free amino acid mixtures are the life-saving mainstay of phenylketonuria management ([MacDonald et al., 2019, Nutr Res Rev](https://pubmed.ncbi.nlm.nih.gov/30284526/)) and specialized infant formulas for severe cow's milk allergy ([Bognanni et al., 2024, World Allergy Organ J](https://pubmed.ncbi.nlm.nih.gov/39310372/)). In pediatric RCTs, partially hydrolyzed formulas supported normal infant growth and clinically normal serum albumin—with no difference in serum albumin in full-term high-risk infants ([Yang et al., 2022, Nutr Res Pract](https://pubmed.ncbi.nlm.nih.gov/35663446/)) and only a clinically negligible 0.1 g/dL difference (2.6 vs 2.7 g/dL, well within normal limits, with identical weight/length/head growth) in preterm infants ([Florendo et al., 2009, J Perinatol](https://pubmed.ncbi.nlm.nih.gov/18716627/)). Two real historical kernels are exaggerated into sweeping falsehoods: (1) jejunal perfusion studies showed di-/tripeptides absorb faster than equimolar free amino acid mixtures via dedicated PepT1 peptide transporters ([Silk et al., 1982, Ann Nutr Metab](https://pubmed.ncbi.nlm.nih.gov/6756278/)), and rapid free-AA kinetics in PKU can slightly increase oxidation unless absorption is moderated ([MacDonald et al., 2019, Nutr Res Rev](https://pubmed.ncbi.nlm.nih.gov/30284526/)); and (2) the 1989 eosinophilia-myalgia syndrome (EMS) outbreak was caused by trace impurities from a **single** manufacturer's modified bacterial fermentation lots of L-tryptophan (OR 19.3, p<0.001; [Belongia et al., 1990, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/2370887/)), not an invariant contaminant property of all synthetic free amino acids.",
+      "mechanism_rationale": "The proposed mechanism is wrong on both counts. First, intact proteins do not yield higher systemic amino acid assimilation or superior muscle protein synthesis compared with equivalent hydrolyzed proteins or free amino acids in adult humans—in fact, hydrolyzed casein and free amino acids produce faster absorption and greater peripheral availability with equivalent postprandial muscle protein synthesis ([Koopman et al., 2009, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/19474134/); [Weijzen et al., 2022, J Nutr](https://pubmed.ncbi.nlm.nih.gov/34642762/)). Second, toxic contamination (as in the 1989 EMS outbreak) stemmed from a specific manufacturing-process impurity in one supplier's fermentation batches ([Belongia et al., 1990, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/2370887/)) rather than an inherent defect of free amino acids, and hydrolyzed infant formulas do not impair endogenous protein synthesis or infant growth ([Florendo et al., 2009, J Perinatol](https://pubmed.ncbi.nlm.nih.gov/18716627/); [Yang et al., 2022, Nutr Res Pract](https://pubmed.ncbi.nlm.nih.gov/35663446/)).",
+      "field_first_primary_year": 1982,
+      "field_consensus_year": 1990,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Well before Peat's 2001–2006 essay, human clinical nutrition had established the efficacy of oligopeptide and free amino acid formulations in elemental diets and inborn errors of metabolism ([Silk et al., 1982, Ann Nutr Metab](https://pubmed.ncbi.nlm.nih.gov/6756278/)) and had traced the 1989 L-tryptophan EMS outbreak to a single manufacturer's fermentation process rather than intrinsic toxicity of all free amino acids ([Belongia et al., 1990, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/2370887/)). Subsequent human stable-isotope RCTs ([Koopman et al., 2009, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/19474134/); [Weijzen et al., 2022, J Nutr](https://pubmed.ncbi.nlm.nih.gov/34642762/)) further refuted Peat's assertion.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Silk et al., 1982, Ann Nutr Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6756278/",
+          "doi": "10.1159/000176584",
+          "pmid": "6756278",
+          "pub_year": 1982,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Demonstrated separate intestinal di-/tripeptide transport with a kinetic uptake advantage over free amino acid mixtures in human jejunal perfusion, while confirming both are assimilated in elemental diets.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Belongia et al., 1990, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2370887/",
+          "doi": "10.1056/NEJM199008093230601",
+          "pmid": "2370887",
+          "pub_year": 1990,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Epidemiologic and HPLC investigation tracing the 1989 EMS outbreak to specific manufacturing lots from a single L-tryptophan producer (OR 19.3, p<0.001), not invariant contamination of free amino acids.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Koopman et al., 2009, Am J Clin Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19474134/",
+          "doi": "10.3945/ajcn.2009.27474",
+          "pmid": "19474134",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Human stable-isotope crossover trial showing hydrolyzed casein accelerated absorption (+27% exogenous phenylalanine appearance, p<0.001) and tended to raise muscle protein synthesis vs intact casein.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Florendo et al., 2009, J Perinatol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18716627/",
+          "doi": "10.1038/jp.2008.124",
+          "pmid": "18716627",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Double-blind preterm infant RCT (n=80) finding identical growth with partially hydrolyzed whey vs intact formula and only clinically irrelevant serum albumin variation (2.6 vs 2.7 g/dL, within normal limits).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "MacDonald et al., 2019, Nutr Res Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30284526/",
+          "doi": "10.1017/S0954422418000173",
+          "pmid": "30284526",
+          "pub_year": 2019,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Reviews 70 years of clinical free-amino-acid dietary management in PKU, noting rapid absorption kinetics of free AAs can increase oxidation unless paced, while confirming nutritional adequacy for growth.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Weijzen et al., 2022, J Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34642762/",
+          "doi": "10.1093/jn/nxab305",
+          "pmid": "34642762",
+          "pub_year": 2022,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Double-blind human RCT (n=24) using intrinsically labeled milk protein vs equivalent free amino acids: free AAs gave faster absorption and higher systemic availability (76% vs 59%, p<0.001) with identical muscle protein synthesis rates (p=0.629).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Yang et al., 2022, Nutr Res Pract",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35663446/",
+          "doi": "10.4162/nrp.2022.16.3.344",
+          "pmid": "35663446",
+          "pub_year": 2022,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "24-week infant trial (n=83) showing partially hydrolyzed whey formula supported adequate growth with no significant differences in total protein, serum albumin, hemoglobin, or ferritin vs standard formula.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bognanni et al., 2024, World Allergy Organ J",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39310372/",
+          "doi": "10.1016/j.waojou.2024.100947",
+          "pmid": "39310372",
+          "pub_year": 2024,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "WAO DRACMA systematic review confirming extensively hydrolyzed and amino-acid-based formulas are established clinical replacements for cow's milk allergy (with AAF even showing equal or greater weight/length gain than eHF-CM).",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"free amino acids\" AND \"intact\" AND \"protein synthesis\" AND human) OR (Koopman[Author] AND \"hydrolyzed casein\" AND 2009[dp])",
+          "result_count": 5,
+          "summary": "Retrieved Weijzen et al. (2022, J Nutr, PMID 34642762), Koopman et al. (2009, Am J Clin Nutr, PMID 19474134), and MacDonald et al. (2019, PMID 30284526)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Silk[Author] AND peptides AND \"free amino acids\" AND absorption AND human) OR (\"hydrolyzed\" AND \"infant formula\" AND \"albumin\")",
+          "result_count": 5,
+          "summary": "Retrieved Silk et al. (1982, PMID 6756278), Florendo et al. (2009, PMID 18716627), and Yang et al. (2022, PMID 35663446); also retrieved Bognanni et al. (2024, PMID 39310372)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Belongia[Author] AND tryptophan AND \"eosinophilia-myalgia\" AND 1990[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Belongia et al. (1990, NEJM, PMID 2370887) proving 1989 EMS resulted from single-manufacturer fermentation impurities."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0545",
+      "proposed_mechanism": "Supplying ample alkaline minerals buffers acid loads so the kidneys need to catabolize less protein to generate ammonia for acid excretion.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "The core human physiological phenomenon—that metabolic acidosis during prolonged fasting or acid-producing diets drives renal ammonium excretion and negative nitrogen balance, and that **alkaline bicarbonate salts** reduce urinary nitrogen/protein wasting—is solidly confirmed in human metabolic studies and RCTs. In a direct companion study to Peat's cited rodent paper ([Hannaford et al., 1982, Can J Physiol Pharmacol](https://pubmed.ncbi.nlm.nih.gov/7074421/)), [Hannaford et al., 1982, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/6287864/) administered 150 mmol/day sodium bicarbonate (plus 60 mmol KCl) to eight obese humans during prolonged total fasting (>14 days), slashing urinary ammonium nitrogen from 3.8 to 2.0 g N/g creatinine and lowering urea excretion, demonstrating that acid-driven ammonium excretion accounts for roughly one-third of lean body mass loss during prolonged fasting. Likewise, oral potassium bicarbonate (60–120 mmol/day) neutralized diet-induced low-grade metabolic acidosis and significantly reduced urinary ammonium, urea, and total nitrogen excretion (cumulative saving 14.1 g N over 18 days, p<0.001) in postmenopausal women ([Frassetto et al., 1997, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/8989270/); [Sebastian et al., 1994, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/8190153/)), attenuated protein-associated urinary nitrogen loss in a double-blind RCT in older adults ([Ceglia et al., 2009, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/19050051/)), and a meta-analysis of 14 RCTs (n=2,037) in CKD metabolic acidosis found sodium bicarbonate significantly increased mid-arm muscle circumference ([Yang et al., 2024, Clin J Am Soc Nephrol](https://pubmed.ncbi.nlm.nih.gov/38980732/)). However, Peat's broader dietary formulation requires two important qualifications: first, in `water#p40` Peat recommends supplementing generic minerals including **sodium/salt** to suppress aldosterone, yet neutral dietary **sodium chloride (NaCl)** independently *worsens* hyperchloremic metabolic acidosis in humans ([Frassetto et al., 2007, Am J Physiol Renal Physiol](https://pubmed.ncbi.nlm.nih.gov/17522265/))—only base-yielding **alkaline salts** (bicarbonate/citrate) spare nitrogen; second, in acute non-acidotic physiological stress (trauma/sepsis) and subclinical acidosis, catabolism is predominantly driven by neuroendocrine/inflammatory signaling and alkali trials have yielded mixed clinical outcomes ([Raphael, 2024, Int J Mol Sci](https://pubmed.ncbi.nlm.nih.gov/38791238/)).",
+      "mechanism_rationale": "Peat's core biochemical logic—that buffering systemic acid loads with alkaline base precursors decreases renal ammoniagenesis and consequently spares body nitrogen—is confirmed ([Hannaford et al., 1982, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/6287864/); [Frassetto et al., 1997, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/8989270/)). However, three mechanistic details in Peat's framing are imprecise or contradicted: (1) the kidneys themselves do not 'destroy body protein'; rather, systemic metabolic acidosis activates skeletal muscle proteolysis to supply circulating glutamine for proximal-tubular renal ammoniagenesis; (2) Peat's own cited aldosterone paper ([Welbourne & Francoeur, 1977, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/18022/)) showed that aldosterone-stimulated renal ammoniagenesis produces *metabolic alkalosis* and occurs independently of potassium wasting/hypokalemia; and (3) dietary NaCl worsens rather than buffers metabolic acidosis ([Frassetto et al., 2007, Am J Physiol Renal Physiol](https://pubmed.ncbi.nlm.nih.gov/17522265/)).",
+      "field_first_primary_year": 1977,
+      "field_consensus_year": 1997,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "The acid-base protein-sparing mechanism was established in both fasted rats ([Hannaford et al., 1982, Can J Physiol Pharmacol](https://pubmed.ncbi.nlm.nih.gov/7074421/)) and fasted humans ([Hannaford et al., 1982, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/6287864/)) in 1982, and extended to potassium bicarbonate nitrogen conservation in healthy older adults in 1994–1997 ([Sebastian et al., 1994, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/8190153/); [Frassetto et al., 1997, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/8989270/))—all preceding Peat's 2002–2009 articles.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Welbourne & Francoeur, 1977, Am J Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18022/",
+          "doi": "10.1152/ajpendo.1977.233.1.E56",
+          "pmid": "18022",
+          "pub_year": 1977,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's own cited paper (SRC-3360): confirms aldosterone doubles renal ammonia synthesis from glutamine in rats, while showing this causes metabolic alkalosis and is independent of potassium depletion.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hannaford et al., 1982, Can J Physiol Pharmacol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7074421/",
+          "doi": "10.1139/y82-046",
+          "pmid": "7074421",
+          "pub_year": 1982,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Peat's cited rodent paper (SRC-3358): shows HCl-induced metabolic acidosis augments urinary ammonium excretion and net protein breakdown during fasting in rats.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hannaford et al., 1982, Am J Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6287864/",
+          "doi": "10.1152/ajpendo.1982.243.3.E251",
+          "pmid": "6287864",
+          "pub_year": 1982,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Human fasting metabolic study (n=8 obese adults fasted >14 d) showing oral NaHCO3 + KCl cut urinary ammonium nitrogen nearly in half and reduced urea N, demonstrating ammoniagenesis drives ~1/3 of fasting lean-mass loss.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Sebastian et al., 1994, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8190153/",
+          "doi": "10.1056/NEJM199406233302502",
+          "pmid": "8190153",
+          "pub_year": 1994,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Metabolic-ward trial (n=18 postmenopausal women) demonstrating oral KHCO3 (60-120 mmol/d) neutralized endogenous diet acid load and improved calcium/phosphorus balance.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Frassetto et al., 1997, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8989270/",
+          "doi": "10.1210/jcem.82.1.3663",
+          "pmid": "8989270",
+          "pub_year": 1997,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Human metabolic-ward study (n=14 postmenopausal women) showing KHCO3 significantly lowered blood H+, urinary ammonium N, urea N, and total nitrogen excretion (cumulative saving 14.1 g N, p<0.001).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Frassetto et al., 2007, Am J Physiol Renal Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17522265/",
+          "doi": "10.1152/ajprenal.00048.2007",
+          "pmid": "17522265",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Demonstrated in 77 healthy humans that dietary sodium chloride independently predicts hyperchloremic metabolic acidosis (lower plasma HCO3-), qualifying Peat's inclusion of neutral salt/sodium alongside alkaline minerals.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ceglia et al., 2009, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19050051/",
+          "doi": "10.1210/jc.2008-1796",
+          "pmid": "19050051",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Double-blind placebo-controlled RCT (n=19 older adults) confirming KHCO3 (up to 90 mmol/d) attenuated protein-induced urinary nitrogen excretion (p=0.015).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Raphael, 2024, Int J Mol Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38791238/",
+          "doi": "10.3390/ijms25105187",
+          "pmid": "38791238",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Reviews metabolic acidosis pathophysiology and notes that alkali clinical trial outcomes in subclinical acidosis remain mixed/inconclusive.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Yang et al., 2024, Clin J Am Soc Nephrol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38980732/",
+          "doi": "10.2215/CJN.0000000000000487",
+          "pmid": "38980732",
+          "pub_year": 2024,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Meta-analysis of 14 RCTs (n=2,037 CKD patients with metabolic acidosis) finding NaHCO3 improved eGFR and increased mid-arm muscle circumference.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Hannaford[Author] AND fasting AND bicarbonate) OR (Frassetto[Author] AND \"potassium bicarbonate\" AND nitrogen) OR (Sebastian[Author] AND \"potassium bicarbonate\" AND 1994[dp])",
+          "result_count": 5,
+          "summary": "Retrieved Sebastian et al. (1994, PMID 8190153) and Frassetto et al. (1997, PMID 8989270); follow-up Hannaford query retrieved human fasting NaHCO3 study (PMID 6287864)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"sodium bicarbonate\" OR \"potassium bicarbonate\") AND (\"protein catabolism\" OR \"nitrogen excretion\" OR \"muscle\") AND (\"metabolic acidosis\" OR fasting) AND (human OR randomized)",
+          "result_count": 4,
+          "summary": "Retrieved Raphael (2024, PMID 38791238) and Yang et al. (2024, CJASN meta-analysis of 14 RCTs, PMID 38980732); also retrieved Ceglia et al. (2009, PMID 19050051)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Frassetto[Author] AND \"sodium chloride\" AND acidosis",
+          "result_count": 4,
+          "summary": "Retrieved Frassetto et al. (2007, PMID 17522265) showing dietary NaCl worsens hyperchloremic metabolic acidosis in healthy humans."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0789",
+      "proposed_mechanism": null,
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "animal_in_vivo",
+      "confidence": "high",
+      "phenomenon_rationale": "Preclinical mammalian experiments consistently confirm that emodin (an anthraquinone constituent of rhubarb and cascara) exerts cardioprotective and anti-atherosclerotic effects in rodents and rabbits—including four of Peat's retrieved citations: ex vivo rat heart ischemia-reperfusion protection via mitochondrial antioxidant preconditioning ([Du & Ko, 2005, Life Sci](https://pubmed.ncbi.nlm.nih.gov/15964600/); [Du & Ko, 2006, Mol Cell Biochem](https://pubmed.ncbi.nlm.nih.gov/16583138/)), dose-dependent reduction of acute myocardial infarct size in mice ([Wu et al., 2007, Life Sci](https://pubmed.ncbi.nlm.nih.gov/17939930/)), and stabilization of vulnerable atherosclerotic plaques in ApoE-deficient mice ([Zhou et al., 2008, Tohoku J Exp Med](https://pubmed.ncbi.nlm.nih.gov/18509236/)), synthesized in modern pharmacological reviews ([Luo et al., 2021, Eur J Pharmacol](https://pubmed.ncbi.nlm.nih.gov/33010303/)). However, this remains strictly **preclinical**: there are no confirmatory human randomized clinical trials demonstrating cardiovascular benefit from emodin, rhubarb, or cascara, and emodin suffers from poor oral bioavailability due to extensive glucuronidation alongside dose-dependent hepatotoxicity, nephrotoxicity, and reproductive toxicity ([Dong et al., 2016, Phytother Res](https://pubmed.ncbi.nlm.nih.gov/27188216/); [Wang et al., 2022, Chem Res Toxicol](https://pubmed.ncbi.nlm.nih.gov/35076219/)). Crucially, major regulatory bodies highlight significant safety barriers: the 2-year National Toxicology Program bioassay found renal tubular pigmentation/nephropathy, bacterial mutagenicity, CHO chromosomal aberrations, and equivocal carcinogenic activity in female rats and male mice ([NTP TR-493, 2001, Natl Toxicol Program Tech Rep Ser](https://pubmed.ncbi.nlm.nih.gov/12563347/)); the FDA removed cascara sagrada from OTC laxative GRASE status in 2002 for lack of safety/mutagenicity data ([FDA Final Rule 67 FR 31125, 2002](https://www.federalregister.gov/documents/2002/05/09/02-11618/status-of-certain-additional-over-the-counter-drug-category-ii-and-iii-active-ingredients)); and EFSA concluded that hydroxyanthracene derivatives including emodin pose in vitro genotoxicity/carcinogenicity concerns with no establishable safe daily intake ([EFSA ANS Panel, 2018, EFSA J](https://pubmed.ncbi.nlm.nih.gov/32625659/)).",
+      "mechanism_rationale": "No canonical mechanism was assigned to this thesis (mechanism_status='none_proposed'). Modern preclinical literature attributes emodin's rodent cardioprotection to suppression of local inflammation and apoptosis (downregulating TNF-alpha, NF-kappaB, caspase-3, GM-CSF, and MMP-9 while inducing PPAR-gamma; [Wu et al., 2007, Life Sci](https://pubmed.ncbi.nlm.nih.gov/17939930/); [Zhou et al., 2008, Tohoku J Exp Med](https://pubmed.ncbi.nlm.nih.gov/18509236/); [Luo et al., 2021, Eur J Pharmacol](https://pubmed.ncbi.nlm.nih.gov/33010303/)) and enhancement of mitochondrial antioxidant defenses ([Du & Ko, 2005, Life Sci](https://pubmed.ncbi.nlm.nih.gov/15964600/); [Du & Ko, 2006, Mol Cell Biochem](https://pubmed.ncbi.nlm.nih.gov/16583138/)). Notably, Peat's local prose in `cascara-energy-cancer-fda-laxative-abuse#p0` asserting that emodin 'increases the metabolic rate' and 'increases mitochondrial oxygen consumption' is unsupported by his cited papers and misreads [Huang et al., 1995, J Nat Prod](https://pubmed.ncbi.nlm.nih.gov/7494143/), where emodin *inhibited* FeSO4-induced lipid-peroxidative oxygen consumption in isolated cardiac mitochondria.",
+      "field_first_primary_year": 1995,
+      "field_consensus_year": null,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Peat's 2009–2012 essays directly cited already-published 1995–2008 preclinical cardioprotection studies ([Huang et al., 1995, J Nat Prod](https://pubmed.ncbi.nlm.nih.gov/7494143/); [Du & Ko, 2005, Life Sci](https://pubmed.ncbi.nlm.nih.gov/15964600/); [Wu et al., 2007, Life Sci](https://pubmed.ncbi.nlm.nih.gov/17939930/); [Zhou et al., 2008, Tohoku J Exp Med](https://pubmed.ncbi.nlm.nih.gov/18509236/)), while omitting prior regulatory toxicology findings from [NTP TR-493, 2001, Natl Toxicol Program Tech Rep Ser](https://pubmed.ncbi.nlm.nih.gov/12563347/) and the 2002 FDA OTC removal of cascara ([FDA Final Rule 67 FR 31125, 2002](https://www.federalregister.gov/documents/2002/05/09/02-11618/status-of-certain-additional-over-the-counter-drug-category-ii-and-iii-active-ingredients)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Huang et al., 1995, J Nat Prod",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7494143/",
+          "doi": "10.1021/np50123a005",
+          "pmid": "7494143",
+          "pub_year": 1995,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Peat's cited paper (SRC-3916): emodin inhibited FeSO4-induced lipid peroxidation (measured by peroxidative O2 consumption and MDA) in isolated rat heart mitochondria.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "NTP TR-493, 2001, Natl Toxicol Program Tech Rep Ser",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12563347/",
+          "doi": null,
+          "pmid": "12563347",
+          "pub_year": 2001,
+          "source_tier": "regulator_document",
+          "stance": "qualifies_phenomenon",
+          "notes": "2-year NTP rodent bioassay finding bacterial mutagenicity, CHO chromosomal aberrations, renal tubule nephropathy/pigmentation, and equivocal carcinogenicity in female rats and male mice.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "FDA Final Rule 67 FR 31125, 2002",
+          "url": "https://www.federalregister.gov/documents/2002/05/09/02-11618/status-of-certain-additional-over-the-counter-drug-category-ii-and-iii-active-ingredients",
+          "doi": null,
+          "pmid": null,
+          "pub_year": 2002,
+          "source_tier": "regulator_document",
+          "stance": "qualifies_phenomenon",
+          "notes": "FDA final rule (21 CFR 310.545) declaring cascara sagrada and aloe OTC stimulant laxatives not GRASE due to unsubmitted mutagenicity, genotoxicity, and carcinogenicity safety data."
+        },
+        {
+          "citation_label": "Du & Ko, 2005, Life Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15964600/",
+          "doi": "10.1016/j.lfs.2005.03.027",
+          "pmid": "15964600",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat's cited study (SRC-3913): emodin enhanced myocardial mitochondrial ATP generation capacity and antioxidants and protected isolated rat hearts from I-R injury (multi-dose only in females).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Du & Ko, 2006, Mol Cell Biochem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16583138/",
+          "doi": "10.1007/s11010-006-9129-3",
+          "pmid": "16583138",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat's cited study (SRC-3914): chronic low-dose emodin preconditioning protected ex vivo rat hearts from I-R injury via mitochondrial antioxidant enhancement.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Wu et al., 2007, Life Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17939930/",
+          "doi": "10.1016/j.lfs.2007.08.040",
+          "pmid": "17939930",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat's cited study (SRC-3917): emodin dose-dependently reduced acute myocardial infarct size in mice by inhibiting local TNF-alpha, NF-kappaB, and caspase-3 apoptosis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Zhou et al., 2008, Tohoku J Exp Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18509236/",
+          "doi": "10.1620/tjem.215.61",
+          "pmid": "18509236",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat's cited study (SRC-3918): intragastric emodin stabilized vulnerable aortic plaques in ApoE-deficient mice by lowering GM-CSF/MMP-9 and inducing PPAR-gamma.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Dong et al., 2016, Phytother Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27188216/",
+          "doi": "10.1002/ptr.5631",
+          "pmid": "27188216",
+          "pub_year": 2016,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Comprehensive review documenting emodin's preclinical bioactivities alongside poor oral bioavailability and hepatotoxicity, nephrotoxicity, and reproductive toxicity.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "EFSA ANS Panel, 2018, EFSA J",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32625659/",
+          "doi": "10.2903/j.efsa.2018.5090",
+          "pmid": "32625659",
+          "pub_year": 2018,
+          "source_tier": "regulator_document",
+          "stance": "qualifies_phenomenon",
+          "notes": "European Food Safety Authority scientific opinion concluding emodin/hydroxyanthracene derivatives show in vitro genotoxicity and safety concerns with no safe daily intake.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Luo et al., 2021, Eur J Pharmacol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33010303/",
+          "doi": "10.1016/j.ejphar.2020.173617",
+          "pmid": "33010303",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Review summarizing experimental preclinical evidence that emodin attenuates and stabilizes atherosclerotic plaques via antioxidant, anti-inflammatory, and anti-apoptotic actions.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Wang et al., 2022, Chem Res Toxicol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35076219/",
+          "doi": "10.1021/acs.chemrestox.1c00358",
+          "pmid": "35076219",
+          "pub_year": 2022,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Demonstrated mechanistic cysteine-based covalent hepatic protein adduction driving emodin-induced hepatotoxicity in mice and primary hepatocytes.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "emodin AND (cardioprotective OR cardioprotection OR myocardial OR atherosclerosis) AND review[pt]",
+          "result_count": 5,
+          "summary": "Retrieved Luo et al. (2021, Eur J Pharmacol, PMID 33010303) reviewing preclinical emodin cardioprotection and atherosclerosis attenuation."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "emodin AND (hepatotoxicity OR nephrotoxicity OR genotoxicity OR carcinogenicity OR \"National Toxicology Program\")",
+          "result_count": 5,
+          "summary": "Retrieved Dong et al. (2016, PMID 27188216), Wang et al. (2022, PMID 35076219), NTP TR-493 (2001, PMID 12563347), and EFSA ANS Panel (2018, PMID 32625659)."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Status of Certain Additional Over-the-Counter Drug Category II and III Active Ingredients\" \"cascara sagrada\" \"May 9, 2002\"",
+          "result_count": 4,
+          "summary": "Verified FDA Final Rule 67 FR 31125 (May 9, 2002; 21 CFR 310.545) removing cascara sagrada from OTC GRASE laxative status."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0436",
+      "proposed_mechanism": null,
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "Within its specific **historical polar-expedition context**, this observation is confirmed by nutritional and polar medical history. Nineteenth- and early-twentieth-century polar expeditions repeatedly suffered severe scurvy when relying on dried/tinned stored provisions and West Indian lime juice—which had far lower vitamin C than Mediterranean lemon juice and lost almost all antiscorbutic activity after prolonged storage and copper-pipe processing following the Royal Navy's ~1860 switch from lemons to limes ([Baron, 2009, Nutr Rev](https://pubmed.ncbi.nlm.nih.gov/19519673/); [Butson, 1973, Lancet](https://pubmed.ncbi.nlm.nih.gov/4123447/)). By contrast, Arctic explorer Vilhjálmur Stefánsson documented scurvy prevention and recovery on fresh raw or lightly cooked game/seal meat ([Stefánsson, 1918, JAMA](https://doi.org/10.1001/jama.1918.02600470013006)), and in a closely monitored 1-year Bellevue Hospital clinical experiment, Stefánsson and Karsten Anderson consumed an all-meat/organ diet without developing scurvy ([McClellan & Du Bois, 1930, J Biol Chem](https://doi.org/10.1016/s0021-9258%2818%2976842-7)). Modern experimental human scurvy studies explain why this worked: as little as ~10 mg/day of ascorbic acid prevents overt scurvy ([Hodges et al., 1969, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/4977512/); [Baker et al., 1971, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/5090632/)), an amount achievable from large daily quantities of fresh raw/rare meat and especially organ meats. However, the claim requires strong qualification because fresh **muscle meat** is intrinsically low in vitamin C (easily destroyed by aging or thorough cooking) compared with **fresh** fruits and vegetables, and modern reanalysis of the classic 1936–1937 East Greenland Høygaard nutritional survey revealed that while seal meat and organs provided ~21 mg/day vitamin C, **marine algae** supplied a comparable share of total vitamin C intake (median 79 mg/day in men, 59 mg/day in women), proving traditional Inuit scurvy protection did not rely solely on muscle meat ([Mullie et al., 2021, Int J Circumpolar Health](https://pubmed.ncbi.nlm.nih.gov/34232845/)).",
+      "mechanism_rationale": "No canonical causal mechanism was proposed on this claim (mechanism_status='none_proposed'). Modern biochemistry establishes that scurvy results strictly from ascorbic acid deficiency impairing prolyl/lysyl hydroxylation during collagen synthesis, preventable by ~10 mg/day of vitamin C ([Hodges et al., 1969, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/4977512/); [Baker et al., 1971, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/5090632/)). Fresh raw animal tissues (especially liver, adrenal, and fresh seal/game meat) retain enough intact ascorbic acid to prevent scurvy if eaten fresh/minimally cooked in large amounts ([Mullie et al., 2021, Int J Circumpolar Health](https://pubmed.ncbi.nlm.nih.gov/34232845/)), whereas stored, dried, canned, or copper-processed 19th-century expedition lime juice and preserved vegetables underwent oxidative ascorbate destruction ([Baron, 2009, Nutr Rev](https://pubmed.ncbi.nlm.nih.gov/19519673/)).",
+      "field_first_primary_year": 1918,
+      "field_consensus_year": 1971,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Stefánsson's Arctic scurvy observations ([Stefánsson, 1918, JAMA](https://doi.org/10.1001/jama.1918.02600470013006)), the Bellevue all-meat trial ([McClellan & Du Bois, 1930, J Biol Chem](https://doi.org/10.1016/s0021-9258%2818%2976842-7)), the minimum ~10 mg/day human ascorbate requirement ([Hodges et al., 1969, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/4977512/); [Baker et al., 1971, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/5090632/)), and polar scurvy analyses ([Butson, 1973, Lancet](https://pubmed.ncbi.nlm.nih.gov/4123447/)) were established medical history decades before Peat's 2005–2014 essay.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Stefánsson, 1918, JAMA",
+          "url": "https://doi.org/10.1001/jama.1918.02600470013006",
+          "doi": "10.1001/jama.1918.02600470013006",
+          "pmid": null,
+          "pub_year": 1918,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Peat's historical reference (SRC-0432): primary JAMA report documenting Arctic expedition scurvy observations on fresh vs stored provisions.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "McClellan & Du Bois, 1930, J Biol Chem",
+          "url": "https://doi.org/10.1016/s0021-9258%2818%2976842-7",
+          "doi": "10.1016/s0021-9258(18)76842-7",
+          "pmid": null,
+          "pub_year": 1930,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Bellevue Hospital 1-year supervised clinical study in Stefansson and Anderson showing prolonged fresh meat/organ consumption prevented overt scurvy.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hodges et al., 1969, Am J Clin Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/4977512/",
+          "doi": "10.1093/ajcn/22.5.535",
+          "pmid": "4977512",
+          "pub_year": 1969,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Classic human experimental scurvy study defining body-pool depletion thresholds and low daily ascorbic acid doses needed to prevent/cure scurvy.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Baker et al., 1971, Am J Clin Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/5090632/",
+          "doi": "10.1093/ajcn/24.4.444",
+          "pmid": "5090632",
+          "pub_year": 1971,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Radiolabeled L-ascorbic acid kinetic study in experimental human scurvy confirming minimal daily ascorbate requirement (~10 mg/day) prevents clinical scurvy.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Butson, 1973, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/4123447/",
+          "doi": "10.1016/s0140-6736(73)91469-4",
+          "pmid": "4123447",
+          "pub_year": 1973,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Historical medical analysis of Antarctic expedition scurvy outbreaks linked to degraded rations vs fresh seal meat.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Baron, 2009, Nutr Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19519673/",
+          "doi": "10.1111/j.1753-4887.2009.00205.x",
+          "pmid": "19519673",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Historical reassessment showing scurvy returned on polar expeditions after lime juice was unwittingly substituted for lemon juice around 1860, while adequate vitamin C completely prevents and cures scurvy.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Mullie et al., 2021, Int J Circumpolar Health",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34232845/",
+          "doi": "10.1080/22423982.2021.1951471",
+          "pmid": "34232845",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Modern reanalysis of 1936-1937 East Greenland nutrition data showing seal meat/organs contributed 21 mg/d vitamin C alongside a comparable contribution from marine algae (median total 59-79 mg/d).",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Stefansson OR \"polar\" OR \"Arctic\" OR \"Antarctic\") AND scurvy AND meat",
+          "result_count": 2,
+          "summary": "Retrieved Butson (1973, Lancet, PMID 4123447) on Antarctic scurvy."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Hodges[Author] AND scurvy AND \"ascorbic acid\" AND (1969[dp] OR 1971[dp])) OR (Baron[Author] AND scurvy AND lime AND 2009[dp])",
+          "result_count": 5,
+          "summary": "Retrieved Hodges et al. (1969, PMID 4977512), Baker et al. (1971, PMID 5090632), and Baron (2009, PMID 19519673)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"Fediuk\"[Author] OR (\"Inuit\" AND \"vitamin C\" AND (\"raw\" OR \"meat\" OR \"muktuk\"))",
+          "result_count": 2,
+          "summary": "Retrieved Mullie et al. (2021, PMID 34232845) reanalyzing Høygaard's 1936-1937 East Greenland vitamin C intake data; OpenAlex live check verified DOIs for Stefansson (1918) and McClellan & Du Bois (1930)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0593",
+      "proposed_mechanism": "Excess iron introduced via transfusions contributes to immunosuppression, whereas regular phlebotomy/blood donation reduces tissue iron load.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "The first half of the claim—that allogeneic blood transfusions impair host immunity and raise infection risk—is well confirmed, whereas the second half—that regular blood donation causally makes donors healthier than non-donors and healthier than before donating—is refuted by modern epidemiology and randomized trial evidence. Allogeneic blood transfusion induces measurable laboratory and clinical immunomodulation (transfusion-related immunomodulation, TRIM; [Vamvakas & Blajchman, 2007, Blood Rev](https://pubmed.ncbi.nlm.nih.gov/17804128/)), consistent with Peat's cited surgical study in Crohn's disease ([Tartter et al., 1988, Am J Surg](https://pubmed.ncbi.nlm.nih.gov/3341537/)). Crucially, a landmark systematic review and meta-analysis of 18 randomized clinical trials (n=7,593) confirmed that restrictive vs liberal RBC transfusion strategies significantly reduced serious healthcare-associated infections (11.8% vs 16.9%; RR 0.82, 95% CI 0.72–0.95), even when leukocyte-reduced blood was used (RR 0.80) ([Rohde et al., 2014, JAMA](https://pubmed.ncbi.nlm.nih.gov/24691607/)). In contrast, although observational cohorts show lower morbidity and mortality among active blood donors than the general public, large-scale Scandinavian 'vein-to-vein' registries (SCANDAT) and methodological analyses demonstrate that this apparent advantage is driven by **selection bias and confounding ('the healthy donor effect')**—healthy individuals are screened into and remain in the donor pool—rather than blood donation improving health compared with pre-donation baselines ([Atsma & de Vegt, 2011, Transfusion](https://pubmed.ncbi.nlm.nih.gov/21790637/); [Edgren & Hjalgrim, 2019, Transfus Med](https://pubmed.ncbi.nlm.nih.gov/29148106/)). Directly testing iron-depletion phlebotomy in a multicenter randomized trial (FeAST, n=1,277 patients with peripheral arterial disease), regular phlebotomy every 6 months did **not** significantly reduce all-cause mortality (HR 0.85, 95% CI 0.67–1.08, p=0.17) or death plus myocardial infarction/stroke (HR 0.88, p=0.20) ([Zacharski et al., 2007, JAMA](https://pubmed.ncbi.nlm.nih.gov/17299195/)).",
+      "mechanism_rationale": "Peat's proposed iron mechanism is partially right for transfusion-associated infections but wrong for blood-donor health. Classical TRIM is mediated primarily by allogeneic mononuclear leukocytes, leukocyte-derived soluble mediators, and circulating soluble HLA peptides ([Vamvakas & Blajchman, 2007, Blood Rev](https://pubmed.ncbi.nlm.nih.gov/17804128/)); however, a landmark prospective human study proved that transfusing older stored leukoreduced RBCs (40–42 days) produces extravascular hemolysis and circulating **non-transferrin-bound iron (NTBI)** (mean 3.2 uM) that strongly promotes bacterial pathogen proliferation (*E. coli*, r=0.94, p=0.002; [Hod et al., 2011, Blood](https://pubmed.ncbi.nlm.nih.gov/22021369/)), corroborating why restrictive transfusion lowers infection risk even after leukoreduction ([Rohde et al., 2014, JAMA](https://pubmed.ncbi.nlm.nih.gov/24691607/)). Conversely, the hypothesis that phlebotomy-mediated iron depletion improves cardiovascular mortality/survival ([Sullivan, 1981, Lancet](https://pubmed.ncbi.nlm.nih.gov/6112609/)) was not confirmed in the randomized FeAST trial ([Zacharski et al., 2007, JAMA](https://pubmed.ncbi.nlm.nih.gov/17299195/)), and donor health advantages are attributable to selection bias ([Atsma & de Vegt, 2011, Transfusion](https://pubmed.ncbi.nlm.nih.gov/21790637/)).",
+      "field_first_primary_year": 1981,
+      "field_consensus_year": 2011,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Transfusion-associated postoperative infection risk ([Tartter et al., 1988, Am J Surg](https://pubmed.ncbi.nlm.nih.gov/3341537/)) and the iron-depletion hypothesis ([Sullivan, 1981, Lancet](https://pubmed.ncbi.nlm.nih.gov/6112609/); [Salonen et al., 1992, Circulation](https://pubmed.ncbi.nlm.nih.gov/1516192/)) were already established or circulating before Peat's 1994–2007 essay; subsequent landmark trials confirmed transfusion infection risk and a secondary NTBI mechanism ([Hod et al., 2011, Blood](https://pubmed.ncbi.nlm.nih.gov/22021369/); [Rohde et al., 2014, JAMA](https://pubmed.ncbi.nlm.nih.gov/24691607/)) while refuting causal phlebotomy/donor-health superiority ([Zacharski et al., 2007, JAMA](https://pubmed.ncbi.nlm.nih.gov/17299195/); [Atsma & de Vegt, 2011, Transfusion](https://pubmed.ncbi.nlm.nih.gov/21790637/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Sullivan, 1981, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6112609/",
+          "doi": "10.1016/s0140-6736(81)92463-6",
+          "pmid": "6112609",
+          "pub_year": 1981,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Original proposal of the iron-heart-disease hypothesis suggesting regular phlebotomy as a test of iron-store depletion (referenced secondarily inside Peat's SRC-1030).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Tartter et al., 1988, Am J Surg",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3341537/",
+          "doi": "10.1016/s0002-9610(88)80256-3",
+          "pmid": "3341537",
+          "pub_year": 1988,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat's cited paper (SRC-1030): prospective study of 169 Crohn's disease patients finding >1 unit RBC transfusion increased postoperative sepsis (26% vs 8%, p=0.0014) after confounder adjustment.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Salonen et al., 1992, Circulation",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1516192/",
+          "doi": "10.1161/01.cir.86.3.803",
+          "pmid": "1516192",
+          "pub_year": 1992,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Kuopio IHD study (n=1,931 Finnish men) referenced secondarily in SRC-1030 linking serum ferritin >=200 ug/L to 2.2-fold higher AMI risk.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Vamvakas & Blajchman, 2007, Blood Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17804128/",
+          "doi": "10.1016/j.blre.2007.07.003",
+          "pmid": "17804128",
+          "pub_year": 2007,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Reviews transfusion-related immunomodulation (TRIM), identifying allogeneic leukocytes, WBC-derived soluble mediators, and soluble HLA peptides as primary mediators.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Zacharski et al., 2007, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17299195/",
+          "doi": "10.1001/jama.297.6.603",
+          "pmid": "17299195",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "FeAST randomized clinical trial (n=1,277 PAD patients): phlebotomy iron reduction did not significantly reduce all-cause mortality (HR 0.85, p=0.17) or death/MI/stroke (HR 0.88, p=0.20).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hod et al., 2011, Blood",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22021369/",
+          "doi": "10.1182/blood-2011-08-371849",
+          "pmid": "22021369",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Prospective human volunteer study proving autologous transfusion of older stored RBCs produces extravascular hemolysis and circulating non-transferrin-bound iron (3.2 uM) that accelerates E. coli proliferation (r=0.94).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Atsma & de Vegt, 2011, Transfusion",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21790637/",
+          "doi": "10.1111/j.1537-2995.2011.03270.x",
+          "pmid": "21790637",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Methodological analysis demonstrating the apparent superior health of blood donors reflects selection bias and confounding ('the healthy donor effect').",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Rohde et al., 2014, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24691607/",
+          "doi": "10.1001/jama.2014.2726",
+          "pmid": "24691607",
+          "pub_year": 2014,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Meta-analysis of 18 RCTs (n=7,593) confirming restrictive vs liberal RBC transfusion significantly reduces serious healthcare-associated infections (RR 0.82, even with leukoreduction RR 0.80).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Edgren & Hjalgrim, 2019, Transfus Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29148106/",
+          "doi": "10.1111/tme.12487",
+          "pmid": "29148106",
+          "pub_year": 2019,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Review of Scandinavian SCANDAT donor-recipient registry emphasizing strong selection biases confounding observational claims of donor health benefits.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Vamvakas[Author] AND Blajchman[Author] AND \"transfusion-related immunomodulation\") OR (Rohde[Author] AND transfusion AND infection AND 2014[dp])",
+          "result_count": 2,
+          "summary": "Retrieved Vamvakas & Blajchman (2007, PMID 17804128) and Rohde et al. (2014, JAMA meta-analysis, PMID 24691607)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Hod[Author] AND transfusion AND \"non-transferrin-bound iron\" AND (2010[dp] OR 2011[dp])",
+          "result_count": 1,
+          "summary": "Retrieved Hod et al. (2011, Blood, PMID 22021369) linking older stored RBC transfusion to NTBI and enhanced bacterial proliferation."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Zacharski[Author] AND phlebotomy AND 2007[dp]) OR (Atsma[Author] AND \"healthy donor effect\") OR (Edgren[Author] AND \"blood donors\" AND mortality)",
+          "result_count": 5,
+          "summary": "Retrieved Zacharski et al. (2007, JAMA FeAST RCT, PMID 17299195), Atsma & de Vegt (2011, PMID 21790637), and Edgren & Hjalgrim (2019, PMID 29148106)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0595",
+      "proposed_mechanism": "Lowering food intake reduces intake of toxic heavy metals—especially iron—which otherwise accumulate with age and accelerate lipid peroxidation and aging.",
+      "phenomenon_status": "refuted",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "animal_in_vivo",
+      "confidence": "high",
+      "phenomenon_rationale": "Controlled experimental rodent longevity studies directly **refute** Peat's claim that the lifespan extension of calorie restriction (CR) is driven primarily by reduced intake of dietary iron or heavy metals rather than reduced caloric/macronutrient intake. Most decisively, in male Fischer 344 rats—the exact strain used by Byung Pal Yu's laboratory—[Iwasaki et al., 1988, J Gerontol](https://pubmed.ncbi.nlm.nih.gov/3335742/) restricted the entire dietary **mineral component** (including iron) to the same degree as in food restriction *without* restricting calories and proved that mineral restriction had **zero effect on median lifespan, maximum lifespan (10th-percentile survival), or age-related chronic nephropathy**. Furthermore, standard modern CR protocols maintain full micronutrient/mineral adequacy ('dietary restriction with adequate nutrition') yet robustly extend lifespan across yeast, invertebrates, rodents, and non-human primates ([Fontana et al., 2010, Science](https://pubmed.ncbi.nlm.nih.gov/20395504/); [Green et al., 2022, Nat Rev Mol Cell Biol](https://pubmed.ncbi.nlm.nih.gov/34518687/)). Although Peat's cited 1994 *Age* paper (SRC-1045, DOI `10.1007/BF02435012`) was paywalled (`metadata_only`), Byung Pal Yu's PubMed-indexed companion studies in the same Fischer 344 CR model clearly show that **40% caloric/dietary restriction itself** suppresses age-related tissue iron accumulation and lipid peroxidation in rat liver, kidney, and brain synaptosomes ([Cook & Yu, 1998, Mech Ageing Dev](https://pubmed.ncbi.nlm.nih.gov/9663787/); [Choi et al., 1998, J Nutr Health Aging](https://pubmed.ncbi.nlm.nih.gov/10995054/)), rather than proving that removing dietary heavy metals from ad libitum food reproduces CR lifespan extension. While some commentators continue to hypothesize that iron modulation is one contributing downstream factor in aging ([Mangan, 2021, Aging (Albany NY)](https://pubmed.ncbi.nlm.nih.gov/34613935/)), no replicated mammalian evidence supports Peat's assertion that iron/heavy-metal content rather than caloric/macronutrient energy restriction is the primary driver of CR longevity.",
+      "mechanism_rationale": "Peat's causal mechanism is inverted relative to experimental gerontology. Calorie and dietary restriction extend mammalian lifespan primarily by modulating evolutionarily conserved nutrient- and energy-sensing pathways—specifically suppressing insulin/IGF-1 (IIS), AKT, and mTOR signaling while activating FOXO, AMPK, NAD+/sirtuins, FGF21, and autophagy ([Fontana et al., 2010, Science](https://pubmed.ncbi.nlm.nih.gov/20395504/); [Green et al., 2022, Nat Rev Mol Cell Biol](https://pubmed.ncbi.nlm.nih.gov/34518687/)). Restricting dietary minerals/iron alone without caloric restriction failed to extend rat lifespan ([Iwasaki et al., 1988, J Gerontol](https://pubmed.ncbi.nlm.nih.gov/3335742/)), whereas reduced tissue iron and lipid peroxidation occur as downstream correlates of whole-diet caloric restriction ([Cook & Yu, 1998, Mech Ageing Dev](https://pubmed.ncbi.nlm.nih.gov/9663787/)).",
+      "field_first_primary_year": 1988,
+      "field_consensus_year": 1988,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Masoro and colleagues directly tested and refuted mineral restriction as the driver of CR lifespan extension in Fischer 344 rats in 1988 ([Iwasaki et al., 1988, J Gerontol](https://pubmed.ncbi.nlm.nih.gov/3335742/)), 6 to 19 years before Peat's 1994–2007 assertion, and subsequent mechanistic biology firmly established conserved nutrient-sensing signaling (mTOR/IIS/AMPK) as the primary driver ([Fontana et al., 2010, Science](https://pubmed.ncbi.nlm.nih.gov/20395504/); [Green et al., 2022, Nat Rev Mol Cell Biol](https://pubmed.ncbi.nlm.nih.gov/34518687/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Iwasaki et al., 1988, J Gerontol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3335742/",
+          "doi": "10.1093/geronj/43.1.b13",
+          "pmid": "3335742",
+          "pub_year": 1988,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Landmark Masoro lab Fischer 344 rat longevity experiment proving restricting the dietary mineral component (without caloric restriction) had zero effect on median lifespan, maximum lifespan, or chronic nephropathy.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Cook & Yu, 1998, Mech Ageing Dev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9663787/",
+          "doi": "10.1016/s0047-6374(98)00005-0",
+          "pmid": "9663787",
+          "pub_year": 1998,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Yu lab follow-up showing 40% dietary restriction suppresses age-related liver, kidney, and brain iron accumulation and lipid peroxidation as one component of CR's antioxidative effect.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Choi et al., 1998, J Nutr Health Aging",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10995054/",
+          "doi": null,
+          "pmid": "10995054",
+          "pub_year": 1998,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Companion study by the same authors (Choi & Yu) showing 40% dietary restriction attenuated age-related ROS, lipid peroxides, iron, and ferritin accumulation in rat brain synaptosomes.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Fontana et al., 2010, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20395504/",
+          "doi": "10.1126/science.1172539",
+          "pmid": "20395504",
+          "pub_year": 2010,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_mechanism",
+          "notes": "Authoritative Science review establishing conserved nutrient-sensing pathways (IIS/GH, mTOR, sirtuins) as the shared evolutionary mechanism of dietary restriction longevity.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Mangan, 2021, Aging (Albany NY)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34613935/",
+          "doi": "10.18632/aging.203612",
+          "pmid": "34613935",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Modern hypothesis review proposing iron accumulation as an underrated contributor to aging and speculating CR/rapamycin partly act via iron metabolism, without overturning direct mineral-restriction refutation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Green et al., 2022, Nat Rev Mol Cell Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34518687/",
+          "doi": "10.1038/s41580-021-00411-4",
+          "pmid": "34518687",
+          "pub_year": 2022,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_mechanism",
+          "notes": "Definitive molecular review confirming dietary restriction with adequate micronutrient nutrition extends healthspan/lifespan via AKT, FOXO, mTOR, NAD+, AMPK, and FGF21 signaling.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Iwasaki[Author] AND Masoro[Author] AND mineral AND 1988[dp]) OR (Masoro[Author] AND \"caloric restriction\" AND mineral AND longevity)",
+          "result_count": 1,
+          "summary": "Retrieved Iwasaki, Gleiser, Masoro et al. (1988, J Gerontol, PMID 3335742) proving mineral restriction without calorie restriction does not extend rat lifespan."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Cook[Author] AND \"Yu BP\"[Author] AND iron AND 1998[dp]) OR (\"Choi JH\"[Author] AND \"Yu BP\"[Author])",
+          "result_count": 5,
+          "summary": "Retrieved Cook & Yu (1998, PMID 9663787) and Choi, Kim & Yu (1998, PMID 10995054) documenting CR suppression of tissue iron/ferritin accumulation."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Fontana[Author] AND Partridge[Author] AND Longo[Author] AND 2010[dp]) OR (\"caloric restriction\" AND mTOR AND lifespan AND review[pt] AND 2020:2025[dp])",
+          "result_count": 5,
+          "summary": "Retrieved Fontana et al. (2010, Science, PMID 20395504), Green et al. (2022, Nat Rev Mol Cell Biol, PMID 34518687), and Mangan (2021, PMID 34613935)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0596",
+      "proposed_mechanism": "Infants start life with abundant iron reserves that diminish during rapid childhood growth, and iron storage accelerates after puberty when growth slows and sex hormones rise; excess intake elevates infection risk and accelerates aging.",
+      "phenomenon_status": "refuted",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat's central epidemiological and policy thesis—that U.S. dietary iron intake is excessive even for growing children and that official iron recommendations should be revised sharply downward—is **refuted** by decades of nationally representative U.S. hematological surveillance, pediatric clinical guidelines, and even Peat's own cited September 1976 *Blood* paper. In NHANES III (1988–1994, n=24,894), **9% of U.S. toddlers aged 1–2 years** (~700,000 children; 3% with iron-deficiency anemia) and **9%–11% of adolescent girls and childbearing-age women** (~7.8 million; 2%–5% with anemia) were iron deficient ([Looker et al., 1997, JAMA](https://pubmed.ncbi.nlm.nih.gov/9091669/)). Modern NHANES data (2003–2020) confirm that iron deficiency and iron-deficiency anemia remain highly prevalent among U.S. females aged 12–21 years ([Weyand et al., 2023, JAMA](https://pubmed.ncbi.nlm.nih.gov/37367984/)). Because infancy and early-childhood iron deficiency (even without anemia) causes lasting neurodevelopmental impairment, the American Academy of Pediatrics prioritizes screening and prevention of pediatric iron deficiency rather than lowering iron targets ([Baker et al., 2010, Pediatrics](https://pubmed.ncbi.nlm.nih.gov/20923825/)). Remarkably, Peat's own cited September 1976 *Blood* study ([Cook et al., 1976, Blood](https://pubmed.ncbi.nlm.nih.gov/953365/)) surveyed 1,564 northwestern U.S. residents specifically to detect **iron deficiency** (finding 8.3% overall anemia and iron deficiency ranging from 3% in adolescent/adult males up to **20% in menstruating women**)—directly contradicting Peat's claims of pervasive U.S. iron excess and universal post-pubertal iron accumulation. Note one genuine contextual nuance regarding childhood infections: in high-malaria-transmission developing regions (Pemba, Zanzibar), universal prophylactic iron-folic acid supplementation in preschool children increased hospital admission/adverse events by 12% ([Sazawal et al., 2006, Lancet](https://pubmed.ncbi.nlm.nih.gov/16413877/)), a malaria-specific risk that does not generalize to U.S. dietary iron standards.",
+      "mechanism_rationale": "One developmental element of Peat's mechanism is accurate: healthy term infants are born with high serum ferritin and iron stores that decline substantially during rapid infancy and early childhood growth ([Siimes et al., 1974, Blood](https://pubmed.ncbi.nlm.nih.gov/4522154/)). However, Peat's post-pubertal mechanism is half-wrong: iron stores rise markedly after puberty in **males** (when growth ceases without menstrual blood loss), whereas in **females** the onset of menstruation keeps iron stores low and creates high iron-deficiency rates—directly documented in Peat's own cited study ([Cook et al., 1976, Blood](https://pubmed.ncbi.nlm.nih.gov/953365/)) and U.S. NHANES surveys ([Looker et al., 1997, JAMA](https://pubmed.ncbi.nlm.nih.gov/9091669/); [Weyand et al., 2023, JAMA](https://pubmed.ncbi.nlm.nih.gov/37367984/)). Moreover, normal U.S. pediatric dietary iron intake does not elevate childhood infection risk; infection hazards from iron supplementation occur specifically in malaria-endemic settings ([Sazawal et al., 2006, Lancet](https://pubmed.ncbi.nlm.nih.gov/16413877/)).",
+      "field_first_primary_year": 1974,
+      "field_consensus_year": 1997,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Developmental ferritin kinetics ([Siimes et al., 1974, Blood](https://pubmed.ncbi.nlm.nih.gov/4522154/)), U.S. population iron-deficiency prevalence including 20% in menstruating women ([Cook et al., 1976, Blood](https://pubmed.ncbi.nlm.nih.gov/953365/)), and national NHANES III surveillance documenting 9% iron deficiency in U.S. toddlers ([Looker et al., 1997, JAMA](https://pubmed.ncbi.nlm.nih.gov/9091669/)) were already established prior to Peat's 2007 Wayback verification ceiling, directly refuting his assertion that U.S. children eat excessive iron.",
+      "own_source_contradiction_note": "[SRC-1046] Cook, Finch & Smith (1976 Sep, Blood 48(3):449-455, PMID 953365) surveyed 1,564 northwestern U.S. subjects specifically to detect iron deficiency (not iron excess), documenting 8.3% overall anemia and iron deficiency ranging from 3% in adolescent/adult males to 20% in menstruating post-pubertal women—directly contradicting Peat's claims that U.S. iron intake is broadly excessive and that post-pubertal sex hormones drive universal iron storage.",
+      "evidence": [
+        {
+          "citation_label": "Siimes et al., 1974, Blood",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/4522154/",
+          "doi": null,
+          "pmid": "4522154",
+          "pub_year": 1974,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Classic pediatric hematology study establishing high newborn serum ferritin declining during infancy and early childhood growth.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Cook et al., 1976, Blood",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/953365/",
+          "doi": null,
+          "pmid": "953365",
+          "pub_year": 1976,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Peat's own cited Sept 1976 Blood article (SRC-1046): U.S. population survey (n=1,564) documenting 8.3% anemia and iron deficiency up to 20% in menstruating women, contradicting Peat's claim of pervasive U.S. iron excess.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Looker et al., 1997, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9091669/",
+          "doi": "10.1001/jama.1997.03540360041028",
+          "pmid": "9091669",
+          "pub_year": 1997,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "NHANES III national survey (n=24,894) showing 9% of U.S. toddlers (1-2 y) and 9%-11% of adolescent girls/women of childbearing age were iron deficient.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Sazawal et al., 2006, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16413877/",
+          "doi": "10.1016/S0140-6736(06)67962-2",
+          "pmid": "16413877",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Pemba, Zanzibar RCT (n=24,076 children) showing routine iron+folic acid supplementation increased hospitalization/adverse events by 12% specifically in a high-malaria-transmission setting.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Baker et al., 2010, Pediatrics",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20923825/",
+          "doi": "10.1542/peds.2010-2576",
+          "pmid": "20923825",
+          "pub_year": 2010,
+          "source_tier": "regulator_document",
+          "stance": "refutes_phenomenon",
+          "notes": "American Academy of Pediatrics clinical report emphasizing prevention and screening of infant/toddler iron deficiency due to lasting neurodevelopmental harms.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Weyand et al., 2023, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37367984/",
+          "doi": "10.1001/jama.2023.8020",
+          "pmid": "37367984",
+          "pub_year": 2023,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Modern NHANES 2003-2020 analysis confirming high ongoing prevalence of iron deficiency and iron-deficiency anemia in U.S. females aged 12-21 years.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Looker[Author] AND \"iron deficiency\" AND \"United States\" AND 1997[dp]) OR (Weyand[Author] AND \"iron deficiency\" AND 2023[dp])",
+          "result_count": 5,
+          "summary": "Retrieved Looker et al. (1997, JAMA NHANES III, PMID 9091669) and Weyand et al. (2023, JAMA NHANES 2003-2020, PMID 37367984)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Siimes[Author] AND Addiego[Author] AND Dallman[Author] AND 1974[dp]) OR (Baker[Author] AND Greer[Author] AND \"iron deficiency\" AND 2010[dp])",
+          "result_count": 2,
+          "summary": "Retrieved Siimes et al. (1974, Blood, PMID 4522154) and AAP Clinical Report Baker & Greer (2010, Pediatrics, PMID 20923825)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Sazawal[Author] AND iron AND malaria AND 2006[dp] AND Lancet[ta]",
+          "result_count": 1,
+          "summary": "Retrieved Sazawal et al. (2006, Lancet Pemba trial, PMID 16413877) on malaria-specific infection risk of universal iron supplementation."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0600",
+      "proposed_mechanism": "Highly reactive ferrous sulfate ('reduced iron') and leached iron generate oxyradicals that chemically destroy vitamins (including vitamin E) in processed foods, multivitamin tablets, and acidic dishes while being readily absorbed.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Several factual premises embedded in this claim are verified, while its central chemical identification and public-health disease conclusions are refuted. Confirmed elements: (1) under U.S. federal standards of identity, flour labeled 'enriched' must contain 20 mg of iron per pound ([FDA 21 CFR § 137.165](https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-137/subpart-B/section-137.165)); (2) soluble ferrous salts such as ferrous sulfate can indeed catalyze lipid oxidation/rancidity in stored grains ([Hurrell, 2002, J Nutr](https://pubmed.ncbi.nlm.nih.gov/11925486/)) and generate reactive oxygen species when co-supplemented with vitamin C in the gastrointestinal tract ([Fisher & Naughton, 2004, Nutr J](https://pubmed.ncbi.nlm.nih.gov/14728718/)); and (3) cooking acidic, moist foods in cast-iron utensils significantly increases food iron content ([Brittin & Nossaman, 1986, J Am Diet Assoc](https://pubmed.ncbi.nlm.nih.gov/3722654/)). However, Peat makes a major chemical error in equating **'reduced iron'** on grain labels with **ferrous sulfate**: 'reduced iron' is **elemental metallic iron powder (Fe0)**—which is why fortified cereals respond to a magnet—and food manufacturers deliberately use elemental iron powders in long-shelf-life flours precisely because they are **far less reactive** (preventing sensory/oxidative degradation) and **poorly absorbed** (~half or less the bioavailability of ferrous sulfate) ([Hurrell et al., 2002, Nutr Rev](https://pubmed.ncbi.nlm.nih.gov/12521144/); [Hurrell, 2002, J Nutr](https://pubmed.ncbi.nlm.nih.gov/11925486/)). Equally important, far from 'creating disease' across the population, a systematic review of **60 randomized controlled trials** proved iron-fortified foods significantly raised hemoglobin (+0.42 g/dL, p<0.001) and reduced anemia (RR 0.59) and iron deficiency (RR 0.48) with **no increase in infections or adverse growth effects** ([Gera et al., 2012, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/22760566/)). Likewise, cooking in iron pots is systematically evaluated as a safe, low-cost intervention to *reduce* iron-deficiency anemia rather than a cause of disease ([Sharma et al., 2021, Nepal J Epidemiol](https://pubmed.ncbi.nlm.nih.gov/34290890/)). (Peat's cited 1991 Maskos & Koppenol note, SRC-1049, had no retrievable abstract/full text, so this verdict relies on verified primary food-science and clinical RCT evidence.)",
+      "mechanism_rationale": "Peat's mechanism is half-right chemically and half-wrong on fortificant identity. Soluble ferrous iron (Fe2+) truly participates in Fenton redox cycling with ascorbate or unsaturated lipids to generate hydroxyl radicals and degrade sensitive food/supplement constituents ([Hurrell, 2002, J Nutr](https://pubmed.ncbi.nlm.nih.gov/11925486/); [Fisher & Naughton, 2004, Nutr J](https://pubmed.ncbi.nlm.nih.gov/14728718/)), and acidic food pH measurably enhances iron leaching from cast-iron cookware ([Brittin & Nossaman, 1986, J Am Diet Assoc](https://pubmed.ncbi.nlm.nih.gov/3722654/)). However, Peat mischaracterizes 'reduced iron' in enriched flour as highly reactive, easily absorbed ferrous sulfate—when in reality 'reduced iron' is chemically unreactive elemental metallic iron powder (Fe0) selected specifically to avoid oxidation during flour storage and characterized by poor bioavailability ([Hurrell et al., 2002, Nutr Rev](https://pubmed.ncbi.nlm.nih.gov/12521144/)).",
+      "field_first_primary_year": 1986,
+      "field_consensus_year": 2002,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Cast-iron cookware iron leaching under acidic conditions was quantified in 1986 ([Brittin & Nossaman, 1986, J Am Diet Assoc](https://pubmed.ncbi.nlm.nih.gov/3722654/)), and by 2002—five years before Peat's 2007 Wayback ceiling—the SUSTAIN Task Force and food-fortification consensus clearly distinguished poorly reactive, poorly absorbed elemental 'reduced iron' powders from reactive soluble ferrous sulfate ([Hurrell, 2002, J Nutr](https://pubmed.ncbi.nlm.nih.gov/11925486/); [Hurrell et al., 2002, Nutr Rev](https://pubmed.ncbi.nlm.nih.gov/12521144/)). Subsequent meta-analysis of 60 RCTs confirmed net public-health benefit of iron fortification ([Gera et al., 2012, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/22760566/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "FDA 21 CFR § 137.165",
+          "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-137/subpart-B/section-137.165",
+          "doi": null,
+          "pmid": null,
+          "pub_year": 2024,
+          "source_tier": "regulator_document",
+          "stance": "supports_phenomenon",
+          "notes": "Federal standard of identity for 'enriched flour' requiring 20 mg iron per pound (plus thiamin, riboflavin, niacin, and folic acid)."
+        },
+        {
+          "citation_label": "Brittin & Nossaman, 1986, J Am Diet Assoc",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3722654/",
+          "doi": null,
+          "pmid": "3722654",
+          "pub_year": 1986,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Measured 20 foods cooked in iron vs non-iron cookware: 90% gained significant iron, driven strongly by acidity, moisture, and cooking time.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hurrell, 2002, J Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11925486/",
+          "doi": "10.1093/jn/132.4.806S",
+          "pmid": "11925486",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Confirms ferrous sulfate provokes fat oxidation in stored cereals while explaining that cereal flours typically use poorly absorbed elemental iron powders rather than unencapsulated ferrous sulfate.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hurrell et al., 2002, Nutr Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12521144/",
+          "doi": "10.1301/002966402320964061",
+          "pmid": "12521144",
+          "pub_year": 2002,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_mechanism",
+          "notes": "SUSTAIN Task Force report confirming long-shelf-life cereal flours are fortified with elemental iron powders ('reduced iron') specifically to avoid oxidative/sensory changes, with <=50% the absorption of ferrous sulfate.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Fisher & Naughton, 2004, Nutr J",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14728718/",
+          "doi": "10.1186/1475-2891-3-2",
+          "pmid": "14728718",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Reviews pro-oxidant Fenton/RONS generation from co-supplementation of soluble ferrous salts with ascorbic acid in the gastrointestinal tract.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gera et al., 2012, Am J Clin Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22760566/",
+          "doi": "10.3945/ajcn.111.031500",
+          "pmid": "22760566",
+          "pub_year": 2012,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Systematic review of 60 RCTs proving iron-fortified foods raise hemoglobin (+0.42 g/dL) and cut anemia (RR 0.59) and iron deficiency (RR 0.48) without increasing infections.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Sharma et al., 2021, Nepal J Epidemiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34290890/",
+          "doi": "10.3126/nje.v11i2.36682",
+          "pmid": "34290890",
+          "pub_year": 2021,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Systematic review of 13 studies evaluating iron cookware leaching as a beneficial intervention to increase food iron bioavailability and reduce iron-deficiency anemia.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Hurrell[Author] AND \"elemental iron\" AND bioavailability AND 2002[dp]) OR (Gera[Author] AND Sachdev[Author] AND \"iron fortification\" AND 2012[dp])",
+          "result_count": 3,
+          "summary": "Retrieved Hurrell (2002, PMID 11925486), SUSTAIN Task Force (Hurrell et al., 2002, PMID 12521144), and Gera et al. (2012, 60-RCT meta-analysis, PMID 22760566)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Fisher[Author] AND Naughton[Author] AND \"iron supplements\" AND 2004[dp]) OR (Brittin[Author] AND Nossaman[Author] AND \"iron content\" AND 1986[dp])",
+          "result_count": 2,
+          "summary": "Retrieved Fisher & Naughton (2004, PMID 14728718) and Brittin & Nossaman (1986, PMID 3722654); also retrieved Sharma et al. (2021, PMID 34290890)."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"137.165\" \"Enriched flour\" \"20 milligrams\" iron",
+          "result_count": 3,
+          "summary": "Verified FDA 21 CFR § 137.165 enriched flour standard of identity (20 mg iron/lb) at canonical eCFR URL."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0602",
+      "proposed_mechanism": "Iron reacts directly with and destroys vitamin E in the stomach and tissues and catalyzes lipid peroxidation of unsaturated fats, so separating vitamin E dosing from iron-containing meals and lowering unsaturated fat substrate limits free-radical damage.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "The underlying free-radical biochemistry linking iron, polyunsaturated fatty acids (PUFAs), and vitamin E is confirmed, whereas Peat's clinical supplementation protocol (~100 mg/units daily for adults, escalating with age, taken separately from iron-rich meals) is refuted by human absorption trials and major preventive RCTs. Confirmed biochemistry: redox-active iron catalyzes Fenton/Haber-Weiss lipid peroxidation of membrane PUFAs ([Valko et al., 2005, Curr Med Chem](https://pubmed.ncbi.nlm.nih.gov/15892631/)); high-dose intramuscular iron injections induced rat brain lipid peroxidation that was abolished by alpha-tocopherol pretreatment ([Kaĭnova et al., 1990, Biull Eksp Biol Med](https://pubmed.ncbi.nlm.nih.gov/2334794/)); large medicinal doses of oral iron exacerbated vitamin-E-deficiency hemolytic anemia in premature infants ([Melhorn & Gross, 1971, J Pediatr](https://pubmed.ncbi.nlm.nih.gov/5094252/)); and human vitamin E requirements genuinely increase with dietary PUFA intake (~0.4–0.6 mg RRR-alpha-tocopherol per gram of linoleic acid, yielding a calculated requirement of ~12–20 mg/day on typical diets, far below 100 mg/day; [Raederstorff et al., 2015, Br J Nutr](https://pubmed.ncbi.nlm.nih.gov/26291567/)). Conversely, three elements of Peat's prescription are refuted: (1) taking fat-soluble vitamin E away from food impairs its uptake, because human stable-isotope crossover trials demonstrate that alpha-tocopherol absorption is **dramatically higher when consumed with a fat-containing meal** than with water or low-fat intake (p<0.001; [Jeanes et al., 2004, Br J Nutr](https://pubmed.ncbi.nlm.nih.gov/15522126/)); (2) routine supraphysiologic vitamin E supplementation provides no cardiovascular, cancer, or mortality protection in large RCTs and increases harms at 400 IU/day—including heart failure in HOPE-TOO (RR 1.13, p=0.03; [Lonn et al., 2005, JAMA](https://pubmed.ncbi.nlm.nih.gov/15769967/)), prostate cancer in SELECT (HR 1.17, p=0.008; [Klein et al., 2011, JAMA](https://pubmed.ncbi.nlm.nih.gov/21990298/)), and elevated all-cause mortality in dose-response meta-analysis above 150 IU/day ([Miller et al., 2005, Ann Intern Med](https://pubmed.ncbi.nlm.nih.gov/15537682/)); and (3) the U.S. Preventive Services Task Force formally recommends **against** vitamin E supplementation for cardiovascular or cancer prevention (Grade D; [USPSTF, 2022, JAMA](https://pubmed.ncbi.nlm.nih.gov/35727271/)).",
+      "mechanism_rationale": "Peat is right that transition-metal iron catalyzes PUFA lipid peroxidation in vivo and that alpha-tocopherol acts as a chain-breaking lipophilic antioxidant whose requirement scales with dietary PUFA unsaturation ([Valko et al., 2005, Curr Med Chem](https://pubmed.ncbi.nlm.nih.gov/15892631/); [Raederstorff et al., 2015, Br J Nutr](https://pubmed.ncbi.nlm.nih.gov/26291567/)). However, separating fat-soluble vitamin E from meals is mechanistically counterproductive because micellar chylomicron absorption of alpha-tocopherol depends strongly on co-ingested meal fat ([Jeanes et al., 2004, Br J Nutr](https://pubmed.ncbi.nlm.nih.gov/15522126/)), and supraphysiologic antioxidant supplementation fails to prevent chronic disease in humans and can exhibit adverse effects at high doses ([Lonn et al., 2005, JAMA](https://pubmed.ncbi.nlm.nih.gov/15769967/); [Klein et al., 2011, JAMA](https://pubmed.ncbi.nlm.nih.gov/21990298/)).",
+      "field_first_primary_year": 1971,
+      "field_consensus_year": 2005,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Iron-vitamin E antagonism in premature infants was documented in 1971 ([Melhorn & Gross, 1971, J Pediatr](https://pubmed.ncbi.nlm.nih.gov/5094252/)), but by 2004–2005—prior to Peat's 2007 Wayback ceiling—human isotope studies had shown vitamin E requires meal fat for absorption ([Jeanes et al., 2004, Br J Nutr](https://pubmed.ncbi.nlm.nih.gov/15522126/)) and landmark clinical evidence had refuted routine high-dose vitamin E supplementation for chronic disease prevention ([Lonn et al., 2005, JAMA](https://pubmed.ncbi.nlm.nih.gov/15769967/); [Miller et al., 2005, Ann Intern Med](https://pubmed.ncbi.nlm.nih.gov/15537682/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Melhorn & Gross, 1971, J Pediatr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/5094252/",
+          "doi": "10.1016/s0022-3476(71)80302-5",
+          "pmid": "5094252",
+          "pub_year": 1971,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Classic clinical report showing large medicinal iron doses aggravated vitamin-E-dependent hemolytic anemia in vitamin-E-deficient premature infants.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kaĭnova et al., 1990, Biull Eksp Biol Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2334794/",
+          "doi": null,
+          "pmid": "2334794",
+          "pub_year": 1990,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Peat's cited study (SRC-1037): 4-day IM iron complex (50 mg/kg/d) elevated rat brain lipid peroxides and lipofuscin-like products, prevented by alpha-tocopherol pretreatment.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Jeanes et al., 2004, Br J Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15522126/",
+          "doi": "10.1079/bjn20041249",
+          "pmid": "15522126",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Human stable-isotope crossover trial (n=8) proving vitamin E chylomicron/plasma absorption is dramatically higher with a fat-containing meal than with water or low-fat intake (p<0.001).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Valko et al., 2005, Curr Med Chem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15892631/",
+          "doi": "10.2174/0929867053764635",
+          "pmid": "15892631",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Reviews redox-active iron Fenton chemistry driving PUFA lipid peroxidation, malondialdehyde, and 4-hydroxynonenal generation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Miller et al., 2005, Ann Intern Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15537682/",
+          "doi": "10.7326/0003-4819-142-1-200501040-00110",
+          "pmid": "15537682",
+          "pub_year": 2005,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Meta-analysis of 19 RCTs (n=135,967) finding high-dose vitamin E (>=400 IU/d) increased all-cause mortality (+39/10,000, p=0.035) with dose-response risk increasing above 150 IU/d.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lonn et al., 2005, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15769967/",
+          "doi": "10.1001/jama.293.11.1338",
+          "pmid": "15769967",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "HOPE/HOPE-TOO RCT (n=9,541; 7-year follow-up): 400 IU/d natural vitamin E did not prevent cancer or major CVD events and significantly increased heart failure (RR 1.13, p=0.03).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Klein et al., 2011, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21990298/",
+          "doi": "10.1001/jama.2011.1437",
+          "pmid": "21990298",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "SELECT RCT (n=35,533 men): 400 IU/d vitamin E significantly increased prostate cancer incidence (HR 1.17, p=0.008).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Raederstorff et al., 2015, Br J Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26291567/",
+          "doi": "10.1017/S000711451500272X",
+          "pmid": "26291567",
+          "pub_year": 2015,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Quantifies human vitamin E requirement as 0.4-0.6 mg RRR-alpha-tocopherol per g linoleic acid (12-20 mg/day on typical PUFA diets—confirming PUFA dependence while refuting ~100 mg/day targets).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "USPSTF, 2022, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35727271/",
+          "doi": "10.1001/jama.2022.8970",
+          "pmid": "35727271",
+          "pub_year": 2022,
+          "source_tier": "regulator_document",
+          "stance": "refutes_phenomenon",
+          "notes": "U.S. Preventive Services Task Force Grade D recommendation against routine vitamin E supplementation for CVD or cancer prevention in adults.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Lonn[Author] AND \"vitamin E\" AND 2005[dp] AND JAMA[ta]) OR (Miller[Author] AND \"vitamin E\" AND mortality AND 2005[dp]) OR (Melhorn[Author] AND Gross[Author] AND \"vitamin E\" AND iron AND 1971[dp])",
+          "result_count": 5,
+          "summary": "Retrieved HOPE-TOO (Lonn 2005, PMID 15769967), Miller et al. (2005, PMID 15537682), and Melhorn & Gross (1971, PMID 5094252); also retrieved SELECT (Klein 2011, PMID 21990298) and USPSTF (2022, PMID 35727271)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Jeanes[Author] AND \"vitamin E\" AND absorption AND fat AND 2004[dp]) OR (Raederstorff[Author] AND \"vitamin E\" AND PUFA AND 2015[dp])",
+          "result_count": 3,
+          "summary": "Retrieved Jeanes et al. (2004, PMID 15522126) on meal-fat requirement for vitamin E absorption and Raederstorff et al. (2015, PMID 26291567) on PUFA-to-vitamin E ratio."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"vitamin E\" AND iron AND \"lipid peroxidation\" AND (human OR thalassemia))",
+          "result_count": 5,
+          "summary": "Retrieved Valko et al. (2005, PMID 15892631) reviewing iron-catalyzed Fenton lipid peroxidation."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0650",
+      "proposed_mechanism": "Rather than merely acting as a local clotting drug, gelatin physiologically antagonizes mediators of stress-induced vascular and thrombohemorrhagic tissue damage.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Only **topical** gelatin hemostasis is confirmed by modern clinical medicine, whereas Peat's claim that **oral, subcutaneous, or intravenous** gelatin rapidly stops diverse visceral hemorrhages (bleeding ulcers, excessive menstrual bleeding, lower-bowel/hemorrhoid bleeding, and bladder hemorrhage) is refuted—and modern intravenous gelatin actually **impairs** coagulation. Absorbable porcine gelatin sponges and powders (such as Gelfoam, FDA CDRH PMA N18286; [FDA CDRH Gelfoam PMA N18286](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=N18286)), introduced into surgical and dental practice in the mid-1940s ([Guralnick, 1946, Am J Orthod](https://pubmed.ncbi.nlm.nih.gov/20276220/); [Gwinn et al., 1948, J Am Dent Assoc](https://pubmed.ncbi.nlm.nih.gov/18914146/)), remain established **topical** hemostatic agents for capillary, venous, surgical, and epistaxis bleeding ([Achneck et al., 2010, Ann Surg](https://pubmed.ncbi.nlm.nih.gov/20010084/); [Mylonas et al., 2023, Indian J Otolaryngol Head Neck Surg](https://pubmed.ncbi.nlm.nih.gov/37636777/)). In stark contrast, early-20th-century systemic oral, subcutaneous, and intravenous gelatin regimens for internal hemorrhage (such as those described in Piersol's 1930s *Cyclopedia of Medicine*, SRC-1230, `metadata_only`) were abandoned after experimental toxicity studies showed repeated intravenous gelatin impaired blood protein production and caused severe intoxication ([Robscheit-Robbins et al., 1944, J Exp Med](https://pubmed.ncbi.nlm.nih.gov/19871403/)), and PubMed contains zero randomized clinical trials demonstrating that oral or subcutaneous gelatin controls acute gastrointestinal ulcer, menorrhagic, hemorrhoidal, or bladder hemorrhage. Worse still, modern intravenous modified-gelatin plasma expanders *interfere* with physiological hemostasis—impairing platelet function, coagulation proteins, and fibrin polymerization ([Van der Linden & Ickx, 2006, Can J Anaesth](https://pubmed.ncbi.nlm.nih.gov/16766789/))—and a systematic review and meta-analysis of 60 studies (including 30 RCTs) concluded that IV gelatin triples anaphylaxis risk (RR 3.01, 95% CI 1.27–7.14) and may increase **bleeding**, renal failure, and mortality via coagulation impairment ([Moeller et al., 2016, J Crit Care](https://pubmed.ncbi.nlm.nih.gov/27481739/)).",
+      "mechanism_rationale": "Peat's proposed anti-stress vascular mechanism is wrong. Topical absorbable gelatin sponges stop local bleeding purely via a **passive physical/mechanical matrix** that absorbs blood, expands, provides a structural scaffold for platelet adhesion, and supports local fibrin clot formation (and is explicitly contraindicated inside blood vessels due to embolization risk; [FDA CDRH Gelfoam PMA N18286](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=N18286); [Achneck et al., 2010, Ann Surg](https://pubmed.ncbi.nlm.nih.gov/20010084/)). Systemically, oral gelatin is proteolyzed into amino acids during digestion with no proven rapid anti-hemorrhagic action, while intravenous gelatin directly **impairs** coagulation and fibrin clot strength rather than antagonizing stress-induced hemorrhage ([Van der Linden & Ickx, 2006, Can J Anaesth](https://pubmed.ncbi.nlm.nih.gov/16766789/); [Moeller et al., 2016, J Crit Care](https://pubmed.ncbi.nlm.nih.gov/27481739/)).",
+      "field_first_primary_year": 1944,
+      "field_consensus_year": 2006,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Early-20th-century systemic gelatin hemostasis was already superseded in the 1940s after intravenous gelatin toxicity was demonstrated ([Robscheit-Robbins et al., 1944, J Exp Med](https://pubmed.ncbi.nlm.nih.gov/19871403/)) and topical absorbable gelatin sponges were introduced for local mechanical hemostasis ([Guralnick, 1946, Am J Orthod](https://pubmed.ncbi.nlm.nih.gov/20276220/); [Gwinn et al., 1948, J Am Dent Assoc](https://pubmed.ncbi.nlm.nih.gov/18914146/)). Furthermore, intravenous gelatin's coagulopathic interference with hemostasis was established by 2006 ([Van der Linden & Ickx, 2006, Can J Anaesth](https://pubmed.ncbi.nlm.nih.gov/16766789/))—four years before Peat's 2010 Wayback ceiling.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Robscheit-Robbins et al., 1944, J Exp Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19871403/",
+          "doi": "10.1084/jem.80.2.145",
+          "pmid": "19871403",
+          "pub_year": 1944,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Classic Whipple laboratory study showing repeated intravenous gelatin inhibited blood protein production and caused severe intoxication, weight loss, and death in depleted dogs.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Guralnick, 1946, Am J Orthod",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20276220/",
+          "doi": "10.1016/0096-6347(46)90041-5",
+          "pmid": "20276220",
+          "pub_year": 1946,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Early surgical report establishing topical absorbable gelatin sponge for localized oral-surgical hemostasis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gwinn et al., 1948, J Am Dent Assoc",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18914146/",
+          "doi": "10.14219/jada.archive.1948.0066",
+          "pmid": "18914146",
+          "pub_year": 1948,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Confirmed local topical application of absorbable gelatin sponge in dental sockets to prevent/treat postoperative bleeding.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Van der Linden & Ickx, 2006, Can J Anaesth",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16766789/",
+          "doi": "10.1007/BF03022250",
+          "pmid": "16766789",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Review documenting that intravenous gelatin colloids interfere with hemostasis via hemodilution and direct macromolecular effects on platelet function, coagulation proteins, and fibrinolysis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Achneck et al., 2010, Ann Surg",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20010084/",
+          "doi": "10.1097/SLA.0b013e3181c3bcca",
+          "pmid": "20010084",
+          "pub_year": 2010,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Comprehensive surgical review classifying absorbable gelatin sponges as local physical/absorbable topical hemostatic agents.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Moeller et al., 2016, J Crit Care",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27481739/",
+          "doi": "10.1016/j.jcrc.2016.04.011",
+          "pmid": "27481739",
+          "pub_year": 2016,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Systematic review and meta-analysis of 60 studies (30 RCTs): IV gelatin tripled anaphylaxis risk (RR 3.01) and may increase bleeding, acute kidney injury, and mortality via coagulation impairment.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Mylonas et al., 2023, Indian J Otolaryngol Head Neck Surg",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37636777/",
+          "doi": "10.1007/s12070-023-03824-z",
+          "pmid": "37636777",
+          "pub_year": 2023,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Modern epistaxis management review confirming topical absorbable gelatin sponges (e.g., Spongostan) are effective local nasal hemostatic materials.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "FDA CDRH Gelfoam PMA N18286",
+          "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=N18286",
+          "doi": null,
+          "pmid": null,
+          "pub_year": 2024,
+          "source_tier": "regulator_document",
+          "stance": "refutes_mechanism",
+          "notes": "Official FDA CDRH PMA record for Gelfoam absorbable gelatin sponge, regulated strictly as a local physical hemostatic device (contraindicated intravascularly)."
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Moeller[Author] AND gelatin AND 2016[dp]) OR (\"de Jonge\"[Author] AND gelatin AND coagulation) OR (van der Linden[Author] AND gelatin AND hemostasis)",
+          "result_count": 5,
+          "summary": "Retrieved Moeller et al. (2016, J Crit Care meta-analysis, PMID 27481739) and Van der Linden & Ickx (2006, PMID 16766789) documenting IV gelatin coagulation impairment and anaphylaxis."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Achneck[Author] AND hemostatic AND 2010[dp]) OR (\"absorbable gelatin sponge\" AND epistaxis)",
+          "result_count": 4,
+          "summary": "Retrieved Achneck et al. (2010, Ann Surg, PMID 20010084) and Mylonas et al. (2023, PMID 37636777) on topical gelatin sponges; also retrieved Robscheit-Robbins et al. (1944, PMID 19871403), Guralnick (1946, PMID 20276220), and Gwinn et al. (1948, PMID 18914146)."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"GELFOAM\" \"Absorbable Gelatin Sponge\" label NDA OR \"018286\" OR \"005800\"",
+          "result_count": 6,
+          "summary": "Verified FDA CDRH PMA N18286 regulatory record for Gelfoam as a local mechanical hemostatic device contraindicated for intravascular placement."
+        }
+      ]
+    }
+  ]
+}

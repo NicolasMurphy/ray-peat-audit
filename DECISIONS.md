@@ -126,3 +126,20 @@ This log records every autonomous methodological, granularity, scope, and verdic
   - **Super-Hub Source Auditing Rule (Claims with >12 linked sources):** On the ~138 super-hub theses with 11–50 linked sources across 5–20 articles, auditors MUST check ALL `explicitly_cited` sources (up to 15 highest-signal) plus ALL cached PubMed abstracts (`_data/source_dossiers/`) to test `own_source_contradicts` thoroughly without stalling on dozens of redundant `bibliography_inferred` repeats; every audited source is logged in `claim_source_links` (`citation_fidelity`, `contradiction_axis`), and unaudited minor inferred links are left explicitly marked `'unverified'` rather than falsely stamped `'supports'`.
   - **Calibration Drift Audits:** Run strictly blind 10-claim drift audits at **~200, ~400, ~600, and final (~823) verified theses** (on top of `art20` already logged at n=52).
   - **Alternative:** Random cross-domain 8-claim batches auditing 100% of all 4,224 links sequentially (~100 sequential auditor calls). Rejected because cross-domain batches duplicate PubMed/regulatory searches 5–10× and risk quota exhaustion before full 823-thesis coverage is achieved.
+
+## DRIFT AUDIT — `wave_200` (Articles Extracted: 94, Sample: n=10)
+- **Exact match rates:** Phenomenon `10/10` (no_shift) · Mechanism `9/10` (slight_lenient (1 lenient, 0 stricter)) · Timing `6/10` · Own-Source Contradicts `9/10`
+- **Re-scoring triggered?** `NO — within calibration threshold`
+
+| Claim | Old → New Phenomenon | Old → New Mechanism | Old → New Timing |
+|---|---|---|---|
+| `CLM-0017` | `partially_confirmed` → `partially_confirmed` (✓) | `wrong_mechanism` → `partially_right` (**DIFF**) | `citing_established` → `citing_established` (✓) |
+| `CLM-0400` | `partially_confirmed` → `partially_confirmed` (✓) | `wrong_mechanism` → `wrong_mechanism` (✓) | `divergent_no_consensus` → `divergent_no_consensus` (✓) |
+| `CLM-0811` | `partially_confirmed` → `partially_confirmed` (✓) | `partially_right` → `partially_right` (✓) | `divergent_no_consensus` → `divergent_no_consensus` (✓) |
+| `CLM-0754` | `partially_confirmed` → `partially_confirmed` (✓) | `partially_right` → `partially_right` (✓) | `behind_or_outdated` → `citing_established` (**DIFF**) |
+| `CLM-0013` | `refuted` → `refuted` (✓) | `wrong_mechanism` → `wrong_mechanism` (✓) | `behind_or_outdated` → `behind_or_outdated` (✓) |
+| `CLM-0365` | `partially_confirmed` → `partially_confirmed` (✓) | `none_proposed` → `none_proposed` (✓) | `divergent_no_consensus` → `citing_established` (**DIFF**) |
+| `CLM-0673` | `partially_confirmed` → `partially_confirmed` (✓) | `none_proposed` → `none_proposed` (✓) | `behind_or_outdated` → `divergent_no_consensus` (**DIFF**) |
+| `CLM-0432` | `partially_confirmed` → `partially_confirmed` (✓) | `confirmed` → `confirmed` (✓) | `citing_established` → `citing_established` (✓) |
+| `CLM-0003` | `mixed_or_contested` → `mixed_or_contested` (✓) | `partially_right` → `partially_right` (✓) | `behind_or_outdated` → `divergent_no_consensus` (**DIFF**) |
+| `CLM-0741` | `partially_confirmed` → `partially_confirmed` (✓) | `partially_right` → `partially_right` (✓) | `behind_or_outdated` → `behind_or_outdated` (✓) |

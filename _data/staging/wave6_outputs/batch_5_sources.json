@@ -1,0 +1,490 @@
+{
+  "sources": [
+    {
+      "source_id": "SRC-0432",
+      "doi": "10.1001/jama.1918.02600470013006",
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": "https://doi.org/10.1001/jama.1918.02600470013006",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Vilhjálmur Stefánsson (1918, JAMA 71(21):1715-1718, 'Observations on Three Cases of Scurvy', DOI 10.1001/jama.1918.02600470013006). Bibliographic metadata and opening paragraph (describing the 1916-1917 Canadian Arctic Expedition winter on Melville Island living on fresh/dried musk-ox, reindeer, seal, and bear meat) verified live via OpenAlex; pre-MEDLINE 1918 article is not indexed in PubMed and full four-page text was not directly retrieved.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Stefansson[Author] AND scurvy",
+          "result_count": 0,
+          "summary": "Pre-MEDLINE 1918 JAMA article by Stefansson not indexed in PubMed."
+        },
+        {
+          "tool_or_db": "OpenAlex API",
+          "query": "https://api.openalex.org/works/https://doi.org/10.1001/jama.1918.02600470013006",
+          "result_count": 1,
+          "summary": "Confirmed bibliographic record (JAMA 1918;71(21):1715-1718) and opening excerpt describing the 1916-1917 Melville Island winter meat diet; full text not directly read."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0436",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Bibliographic record and opening excerpt of Stefansson's 1918 JAMA report were verified via OpenAlex (metadata_only), but the complete 1918 paper and book accounts of his polar expeditions were not directly retrieved to audit exact comparative claims verbatim."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1030",
+      "doi": "10.1016/s0002-9610(88)80256-3",
+      "pmid": "3341537",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/3341537/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Peat's bibliography entry [25] in iron-dangers merges a primary surgical study—Tartter PI, Driefuss RM, Malon AM, Heimann TM, Aufses AH (1988, Am J Surg 155(1):43-50, PMID 3341537, 'Relationship of postoperative septic complications and blood transfusions in patients with Crohn's disease')—with a 1994 People magazine note summarizing Sullivan JL (1981, Lancet, PMID 6112609; Peat wrote 1983) and Salonen et al. (1992, Circulation, PMID 1516192; Kuopio IHD study of 1,931 Finnish men linking serum ferritin >=200 ug/L to 2.2-fold higher AMI risk). Tartter et al. (1988) prospectively studied 169 Crohn's disease patients and found postoperative septic complications in 26% (18/69) receiving >1 unit of blood vs 8% (8/100) receiving <=1 unit (p=0.0014), persisting after controlling for confounders, concluding blood transfusion may be a significant factor in postoperative immunosuppression. Neither Tartter et al. (1988) nor Salonen et al. (1992) attributed transfusion-induced immunosuppression to excess iron or evaluated whether regular blood donors are healthier than non-donors or healthier than before donating.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"Am J Surg\"[ta] AND 1988[dp] AND 155[vi] AND 43[pg]",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract for Tartter et al. (1988, Am J Surg 155(1):43-50, PMID 3341537, DOI 10.1016/s0002-9610(88)80256-3)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Salonen[Author] AND ferritin AND 1992[dp]) OR (Sullivan[Author] AND \"iron\" AND heart AND 1981[dp])",
+          "result_count": 2,
+          "summary": "Also retrieved PubMed abstracts for Sullivan (1981, Lancet, PMID 6112609) and Salonen et al. (1992, Circulation, PMID 1516192) referenced in the secondary People magazine portion of ref [25]."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0593",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Tartter et al. (1988, PMID 3341537) supports that perioperative blood transfusions are independently associated with postoperative septic complications and immune suppression in Crohn's disease (26% vs 8%, p=0.0014), but does not test or implicate excess iron as the mechanism and does not examine blood donor health. The accompanying People magazine note on Salonen (1992) and Sullivan (1981) concerns baseline ferritin and myocardial infarction risk rather than transfusion immunity or causal health gains in blood donors."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1037",
+      "doi": null,
+      "pmid": "2334794",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/2334794/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Kaĭnova GM, Markovska D, Staneva D, Kagan VE (1990 [Peat wrote 1989], Biull Eksp Biol Med 109(1):43-45, PMID 2334794, '[Activation of endogenous lipid peroxidation in the brain in oxidation stress caused by administration of iron and its prevention by vitamin E]'). In rats, a single intramuscular injection of iron complex (Ferum Hausman, 50 mg/kg) did not induce brain lipid peroxidation, whereas 4-day IM administration significantly elevated primary (lipid peroxides) and final (fluorescent) lipid peroxidation products in brain tissue; pretreatment with alpha-tocopherol abolished this iron-induced lipid peroxidation, while nifedipine had no effect.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 2334794",
+          "result_count": 1,
+          "summary": "Retrieved full English PubMed abstract for Kaĭnova et al. (1990, Biull Eksp Biol Med 109(1):43-45, PMID 2334794)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0602",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports the narrow preclinical finding that alpha-tocopherol pretreatment prevents rat brain lipid peroxidation induced by 4-day high-dose intramuscular iron injections (50 mg/kg/day), but extrapolates far beyond the paper to claim oral/gastric destruction of vitamin E by dietary iron, a human ~100 mg/day dosing protocol separated from iron-rich meals, age-escalating vitamin E requirements, and dietary PUFA restriction."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1045",
+      "doi": "10.1007/BF02435012",
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": "https://doi.org/10.1007/BF02435012",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Choi JH & Yu BP (1994, Age 17(3):93-97, 'Modulation of age-related alterations of iron, ferritin, and lipid peroxidation in rat serum', DOI 10.1007/BF02435012). Verified bibliographic indexing and DOI live via OpenAlex; not indexed in PubMed or PMC, and Springer publisher page is paywalled without a publicly accessible abstract. (As contextual background only, the same authors' PubMed-indexed companion paper Choi, Kim & Yu 1998, PMID 10995054, examined 40% dietary restriction attenuating age-related iron/ferritin/ROS accumulation in rat brain synaptosomes rather than isolating dietary iron removal as the primary cause of CR lifespan extension.)",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Choi[Author] AND Yu[Author] AND ferritin AND 1994[dp]",
+          "result_count": 0,
+          "summary": "Age (1994) Vol. 17 not indexed in PubMed."
+        },
+        {
+          "tool_or_db": "OpenAlex API",
+          "query": "https://api.openalex.org/works/https://doi.org/10.1007/BF02435012",
+          "result_count": 1,
+          "summary": "Verified exact bibliographic record (Jin-Ho Choi & Byung Pal Yu, Age 1994;17(3):93-97, DOI 10.1007/BF02435012); no abstract available (is_oa=false)."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Modulation of age-related alterations of iron, ferritin, and lipid peroxidation in rat serum\" \"10.1007\" OR \"doi\" OR \"abstract\" -raypeat",
+          "result_count": 4,
+          "summary": "Confirmed journal publication; verbatim 1994 abstract/full text behind Springer paywall and not retrieved."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0595",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Bibliographic existence and DOI (10.1007/BF02435012) were verified via OpenAlex (metadata_only), but neither the abstract nor full text of the paywalled 1994 Age paper was retrieved to audit Peat's assertion that it identified dietary iron rather than calories as the major life-shortening factor."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1046",
+      "doi": null,
+      "pmid": "953365",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/953365/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Cook JD, Finch CA, Smith NJ (1976 Sep, Blood 48(3):449-455, PMID 953365, 'Evaluation of the iron status of a population')—verified via complete issue enumeration of Blood Vol. 48 Issue 3 (Sept 1976) as the sole population iron-status article in that issue. Evaluated 1,564 northwestern U.S. subjects using transferrin saturation (<15%), red cell protoporphyrin (>100 ug/dL), and serum ferritin (<12 ng/mL) specifically to improve detection of iron deficiency. Overall anemia prevalence was 8.3% (rising to 28% with >=2 abnormal iron parameters and 63% with all 3 abnormal), and iron deficiency (>=2 abnormal parameters) ranged from 3% in adolescent and adult males to 20% in menstruating women.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"Blood\"[ta] AND 1976[dp] AND 48[vi] AND 3[ip]",
+          "result_count": 14,
+          "summary": "Enumerated Blood Vol. 48 Issue 3 (Sept 1976) and confirmed Cook, Finch & Smith (1976, PMID 953365, pubdate 1976 Sep) as the sole population iron-status paper in that issue; retrieved full PubMed abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0596",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "phenomenon",
+          "fidelity_note": "Cook, Finch & Smith (1976, Blood 48(3):449-455, PMID 953365) surveyed 1,564 U.S. subjects specifically to detect iron deficiency—not iron excess—documenting 8.3% overall anemia and iron deficiency ranging from 3% in adolescent/adult males up to 20% in menstruating women. This directly contradicts Peat's claims that U.S. dietary iron intake is excessive across age groups requiring sharp downward revision of recommendations and that post-pubertal sex hormones broadly accelerate iron storage (in fact, post-pubertal menstruating females showed the highest iron-deficiency prevalence)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1049",
+      "doi": "10.1016/0891-5849(91)90142-p",
+      "pmid": "1663903",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/1663903/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Maskos Z & Koppenol WH (1991, Free Radic Biol Med 11(6):609-610 [Peat misprinted pages as 669-670], PMID 1663903, DOI 10.1016/0891-5849(91)90142-p, 'Oxyradicals and multivitamin tablets'). Bibliographic record verified via PubMed and OpenAlex, but neither PubMed nor OpenAlex contains an abstract and the two-page ScienceDirect communication is paywalled without directly retrieved full text.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Maskos[Author] AND Koppenol[Author] AND multivitamin",
+          "result_count": 1,
+          "summary": "Verified PMID 1663903 and DOI 10.1016/0891-5849(91)90142-p (pages 609-610, not 669-670); PubMed abstract is null."
+        },
+        {
+          "tool_or_db": "OpenAlex API",
+          "query": "https://api.openalex.org/works/https://doi.org/10.1016/0891-5849(91)90142-p",
+          "result_count": 1,
+          "summary": "Verified OpenAlex record W2075640267; abstract is null and full text is paywalled."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0600",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Verified bibliographic indexing (PMID 1663903, DOI 10.1016/0891-5849(91)90142-p; actual pages 609-610), but neither abstract nor primary full text was directly retrieved (metadata_only)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1230",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "George Morris Piersol (ed.), The Cyclopedia of Medicine (Philadelphia: F. A. Davis Company; original 12-volume edition published 1931-1934 with mid-1930s printings/revisions). Bibliographic existence of Piersol's multi-volume medical reference work verified via HathiTrust catalog records, but full text of Volume 6 (gelatin hemostasis entry) was not publicly accessible or retrieved online.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Cyclopedia of Medicine\" \"Piersol\" 1936 OR 1935 OR 1934 OR 1939 volume 6",
+          "result_count": 3,
+          "summary": "Confirmed bibliographic existence of Piersol's Cyclopedia of Medicine (F. A. Davis Co., 1931-1934 et seq.) via HathiTrust; digitized full text of Volume 6 gelatin entry not publicly retrievable."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0650",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Historical medical encyclopedia verified at catalog/metadata level only (metadata_only); Volume 6 full text on gelatin solutions for hemorrhage could not be directly retrieved."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3346",
+      "doi": null,
+      "pmid": "991467",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/991467/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Norby L, Mark AL, Kaloyanides GJ (1976, Clin Nephrol 6(3):404-413, PMID 991467, 'On the pathogenesis of Bartter's syndrome: report of studies in a patient with this disorder'). Single case study of a 25-year-old male with Bartter's syndrome showing normal free-water excretion, normal sodium conservation, non-autonomous renin-aldosterone responses to Na+/K+ intake, vascular insensitivity to angiotensin II/norepinephrine, and maintenance of normal serum potassium on 130 mEq/day K+ during aminoglutethimide inhibition of aldosterone synthesis—suggesting aldosterone is the major driver of potassium wasting in Bartter's syndrome. Did not study fasting, stress, renal ammoniagenesis, protein catabolism, or alkaline mineral protein sparing.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 991467",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract for Norby et al. (1976, Clin Nephrol 6(3):404-413, PMID 991467)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0545",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports only Peat's narrow sub-clause that aldosterone drives renal potassium wasting (specifically in a single Bartter's syndrome case report); makes no measurements of renal ammoniagenesis, fasting/stress protein catabolism, or protein sparing via alkaline mineral supplementation."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3357",
+      "doi": "10.1152/ajprenal.1978.234.3.F235",
+      "pmid": "24348",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/24348/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Chapman SK & Hoover MS (1978, Am J Physiol 234(3):F235-F237, PMID 24348, DOI 10.1152/ajprenal.1978.234.3.F235, 'Acetazolamide and renal ammoniagenesis'). In vitro enzymatic assay testing acetazolamide at concentrations comparable to in vivo doses that abolish urinary ammonium excretion; found no inhibition of glutaminase, gamma-glutamyl transpeptidase (up to 0.2 mM), or D-glutamyltransferase (up to 1 mM), concluding acetazolamide's in vivo reduction of ammonium excretion is not due to direct enzymatic inhibition of ammoniagenesis.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 24348",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract for Chapman & Hoover (1978, Am J Physiol 234(3):F235-F237, PMID 24348)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0545",
+          "citation_fidelity": "tangential",
+          "contradiction_axis": "none",
+          "fidelity_note": "Investigates only whether acetazolamide directly inhibits ammonia-producing renal enzymes in vitro; does not evaluate fasting, stress, body protein breakdown, aldosterone, or alkaline mineral supplementation."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3358",
+      "doi": "10.1139/y82-046",
+      "pmid": "7074421",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7074421/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Hannaford MC, Goldstein MB, Josse RG, Halperin ML (1982, Can J Physiol Pharmacol 60(3):331-334, PMID 7074421, DOI 10.1139/y82-046, 'Role of acidosis in the protein wasting of fasting in the rat and the rabbit'). In rats and rabbits fasted up to 10 days (where endogenous ketoacidosis was mild, <2 mM, requiring an exogenous HCl load to stimulate ammoniagenesis), HCl acidosis made nitrogen balance significantly more negative in rats (which augment renal ammoniagenesis) but not in rabbits (which do not). The extra nitrogen appeared as urinary ammonium without reducing urea nitrogen, indicating that augmented ammonium excretion increases net protein breakdown to supply substrate for ammoniagenesis.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 7074421",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract for Hannaford et al. (1982, Can J Physiol Pharmacol 60(3):331-334, PMID 7074421)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0545",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports the core physiological mechanism that metabolic acidosis-driven renal ammoniagenesis increases net body protein breakdown during fasting (in rats given an HCl acid load), though this rodent paper did not directly test alkaline mineral supplementation."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3359",
+      "doi": "10.1113/jphysiol.1978.sp012159",
+      "pmid": "625002",
+      "pmcid": "PMC1282502",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/625002/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Snart RS & Taylor E (1978, J Physiol 274:447-454, PMID 625002, PMCID PMC1282502, DOI 10.1113/jphysiol.1978.sp012159, 'Aldosterone effects on renal metabolism'). In rat kidney slices, aldosterone, adrenalectomy, and sodium diet did not alter Na+-dependent oxygen consumption, but ammonia release fell significantly after adrenalectomy and was stimulated dose-dependently by aldosterone. A high-Na+ diet initially reduced ammonia release after 2 days (associated with lowered endogenous aldosterone), though exogenous aldosterone failed to restore normal ammonia release in high-Na+ rats. Did not measure whole-body protein catabolism, fasting, stress, or mineral sparing of body protein.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 625002",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract for Snart & Taylor (1978, J Physiol 274:447-454, PMID 625002); PMC1282502 XML full-text download is restricted by publisher Wiley."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0545",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's sub-point that aldosterone stimulates renal ammonia release (and high-Na+ diet transiently reduces it in rat kidney slices at 2 days), but extrapolates from ex vivo rat kidney slice ammonia release to whole-body stress/fasting protein sparing by dietary alkaline minerals."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3360",
+      "doi": "10.1152/ajpendo.1977.233.1.E56",
+      "pmid": "18022",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/18022/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Welbourne TC & Francoeur D (1977, Am J Physiol 233(1):E56-E60, PMID 18022, DOI 10.1152/ajpendo.1977.233.1.E56, 'Influence of aldosterone on renal ammonia production'). D-aldosterone administration (7 ug/100 g) to rats markedly increased urinary ammonium excretion and induced metabolic alkalosis, while isolated perfused kidneys from aldosterone-treated rats produced twice as much ammonia from 1 mM L-glutamine via the mitochondrial glutaminase I-glutamate dehydrogenase pathway. Crucially, the authors explicitly found that increased ammonium excretion was NOT related to potassium excretion or hypokalemia, concluding potassium depletion is not the causative factor.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 18022",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract for Welbourne & Francoeur (1977, Am J Physiol 233(1):E56-E60, PMID 18022)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0545",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's statement in water#p40 that aldosterone increases renal ammonia production from glutamine, but extrapolates to fasting/stress protein sparing by alkaline minerals—and notably qualifies Peat's framing by demonstrating that aldosterone-stimulated ammoniagenesis causes metabolic alkalosis (not buffering of an acid load) and is explicitly independent of potassium excretion or hypokalemia."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3913",
+      "doi": "10.1016/j.lfs.2005.03.027",
+      "pmid": "15964600",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/15964600/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Du Y & Ko KM (2005, Life Sci 77(22):2770-2782, PMID 15964600, DOI 10.1016/j.lfs.2005.03.027, 'Effects of emodin treatment on mitochondrial ATP generation capacity and antioxidant components as well as susceptibility to ischemia-reperfusion injury in rat hearts: single versus multiple doses and gender difference'). In isolated-perfused rat hearts subjected to ischemia-reperfusion (I-R), single-dose emodin pretreatment enhanced mitochondrial antioxidant components and protected both male and female hearts; 3 daily doses (0.6 or 1.2 mmol/kg) enhanced myocardial mitochondrial ATP generation capacity and antioxidants in both sexes but significantly protected against I-R injury ONLY in female hearts. Did not measure whole-body metabolic rate or mitochondrial oxygen consumption.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 15964600",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract for Du & Ko (2005, Life Sci 77(22):2770-2782, PMID 15964600)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0789",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports emodin's cardioprotective action against ischemia-reperfusion injury and enhancement of myocardial mitochondrial ATP generation capacity and antioxidants in ex vivo rat hearts (though multi-dose protection was significant only in female rats, and Peat's local prose in cascara#p0 extrapolates to whole-body metabolic rate and mitochondrial oxygen consumption, neither of which was measured)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3914",
+      "doi": "10.1007/s11010-006-9129-3",
+      "pmid": "16583138",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/16583138/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Du Y & Ko KM (2006, Mol Cell Biochem 288(1-2):135-142, PMID 16583138, DOI 10.1007/s11010-006-9129-3, 'Effects of pharmacological preconditioning by emodin/oleanolic acid treatment and/or ischemic preconditioning on mitochondrial antioxidant components as well as the susceptibility to ischemia-reperfusion injury in rat hearts'). In an ex vivo rat heart I-R model, chronic low-dose emodin (25 umol/kg/day for 15 days) or oleanolic acid pretreatment protected against myocardial I-R injury (reduced LDH leakage, improved contractile recovery) via differential enhancement of mitochondrial antioxidant components, acting semi-additively with ischemic preconditioning. Did not measure whole-body metabolic rate, mitochondrial O2 consumption, or ATP synthesis.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Du[Author] AND Ko[Author] AND emodin AND \"Mol Cell Biochem\"[ta] AND 2006[dp]",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract, PMID 16583138, and DOI 10.1007/s11010-006-9129-3."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0789",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports cardioprotective preconditioning by chronic low-dose emodin against ischemia-reperfusion injury in ex vivo rat hearts via mitochondrial antioxidant enhancement (while noting Peat's local prose in cascara#p0 extrapolates to metabolic rate and oxygen consumption not tested in this paper)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3915",
+      "doi": null,
+      "pmid": "16732991",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/16732991/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Hei ZQ, Huang HQ, Tan HM, Liu PQ, Zhao LZ et al. (2006, Chin Med J (Engl) 119(10):868-870, PMID 16732991, 'Emodin inhibits dietary induced atherosclerosis by antioxidation and regulation of the sphingomyelin pathway in rabbits'). Bibliographic record confirmed in PubMed, but PubMed abstract is null and neither OpenAlex nor publisher web searches yielded verbatim abstract or full-text content.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 16732991",
+          "result_count": 1,
+          "summary": "Verified PubMed bibliographic metadata (Chin Med J 2006;119(10):868-870, PMID 16732991); PubMed abstract is null."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Emodin inhibits dietary induced atherosclerosis by antioxidation\" \"Hei\" 2006",
+          "result_count": 4,
+          "summary": "Confirmed bibliographic citation in Chinese Medical Journal; verbatim abstract and full text not publicly retrievable."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0789",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "PubMed indexing confirmed (PMID 16732991), but no abstract or full text was retrieved (metadata_only) to verify quantitative findings beyond the article title."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3916",
+      "doi": "10.1021/np50123a005",
+      "pmid": "7494143",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7494143/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Huang SS, Yeh SF, Hong CY (1995, J Nat Prod 58(9):1365-1371, PMID 7494143, DOI 10.1021/np50123a005, 'Effect of anthraquinone derivatives on lipid peroxidation in rat heart mitochondria: structure-activity relationship'). FeSO4-induced lipid peroxidation in isolated rat heart mitochondria was quantified by peroxidative oxygen consumption and malondialdehyde formation; emodin, alizarin, and alizarin complexone inhibited lipid peroxidation more potently than alpha-tocopherol. Unlike alizarin, emodin was not a direct DPPH free-radical scavenger and likely acted by inhibiting lipid peroxyl radical propagation in mitochondrial membranes.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 7494143",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract for Huang, Yeh & Hong (1995, J Nat Prod 58(9):1365-1371, PMID 7494143)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0789",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports in vitro inhibition of FeSO4-induced lipid peroxidation in isolated rat heart mitochondria, extrapolating from isolated organelle chemistry to whole-organ cardioprotection. Crucially, oxygen consumption in this assay indexed lipid peroxidation and was INHIBITED (not increased) by emodin—directly undermining Peat's local prose in cascara#p0 asserting that emodin increases mitochondrial oxygen consumption."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3917",
+      "doi": "10.1016/j.lfs.2007.08.040",
+      "pmid": "17939930",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/17939930/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Wu Y, Tu X, Lin G, Xia H, Huang H et al. (2007, Life Sci 81(17-18):1332-1338, PMID 17939930, DOI 10.1016/j.lfs.2007.08.040, 'Emodin-mediated protection from acute myocardial infarction via inhibition of inflammation and apoptosis in local ischemic myocardium'). In a mouse left-coronary-artery ligation model of acute myocardial infarction, emodin dose-dependently reduced myocardial infarct size, suppressed local myocardial TNF-alpha expression and NF-kappaB activation, and inhibited cardiomyocyte apoptosis via suppression of caspase-3 activation.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 17939930",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract for Wu et al. (2007, Life Sci 81(17-18):1332-1338, PMID 17939930)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0789",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports cardioprotective actions of emodin in an in vivo mammalian acute myocardial infarction model (dose-dependent infarct-size reduction via local anti-inflammatory and anti-apoptotic signaling)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3918",
+      "doi": "10.1620/tjem.215.61",
+      "pmid": "18509236",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/18509236/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Zhou M, Xu H, Pan L, Wen J, Guo Y, Chen K (2008, Tohoku J Exp Med 215(1):61-69, PMID 18509236, DOI 10.1620/tjem.215.61, 'Emodin promotes atherosclerotic plaque stability in fat-fed apolipoprotein E-deficient mice'). In fat-fed ApoE-knockout mice treated intragastrically for 13 weeks (emodin vs simvastatin vs water), emodin reduced aortic-root plaque lipid core area and lipid-to-collagen ratio, suppressed plaque GM-CSF and MMP-9 expression, and induced PPAR-gamma expression, promoting vulnerable plaque stabilization via anti-inflammatory effects.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 18509236",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract for Zhou et al. (2008, Tohoku J Exp Med 215(1):61-69, PMID 18509236)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0789",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports cardioprotective and anti-atherosclerotic plaque-stabilizing actions of emodin in an in vivo mammalian ApoE-deficient mouse model."
+        }
+      ]
+    }
+  ]
+}

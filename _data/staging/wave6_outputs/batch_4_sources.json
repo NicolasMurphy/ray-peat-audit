@@ -1,0 +1,1165 @@
+{
+  "sources": [
+    {
+      "source_id": "SRC-0002",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=018936",
+      "retrieval_status": "full_text",
+      "source_findings_summary": "Official FDA Prescribing Information for Prozac (fluoxetine hydrochloride, NDA 018936, reproduced verbatim in the Physicians' Desk Reference [PDR]). Section 12.1/12.2 states that although the exact mechanism of fluoxetine is unknown, its antidepressant and antiobsessive-compulsive action is presumed to be linked to inhibition of CNS neuronal uptake of serotonin, and notes that clinically relevant doses in humans block uptake of serotonin into human platelets while animal studies show much greater potency for serotonin than norepinephrine uptake inhibition. Does not claim that free plasma serotonin accumulates pathologically or that SSRI platelet inhibition models multiple sclerosis or Alzheimer's disease.",
+      "search_logs": [
+        {
+          "tool_or_db": "openfda_search.py",
+          "query": "--endpoint label --search 'openfda.brand_name:\"Prozac\"' --limit 2",
+          "result_count": 1,
+          "summary": "Retrieved official FDA Prozac (fluoxetine HCl, NDA 018936) prescribing information confirming verbatim Mechanism of Action and Pharmacodynamics text quoted by Peat from the PDR."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0085",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Accurately reproduces the FDA/PDR wording that fluoxetine blocks human platelet serotonin uptake and that its antidepressant action is 'presumed' linked to CNS neuronal uptake inhibition, but extrapolates far beyond the label by asserting that SSRIs leave serotonin elevated/free in plasma, reproduce MS/Alzheimer's platelet pathology, and lack verified CNS SERT engagement."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0016",
+      "doi": "10.1016/0014-2999(92)90074-e",
+      "pmid": "1532555",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/1532555/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Martin P, Gozlan H, Puech AJ (1992, Eur J Pharmacol 212(1):73-8) tested three selective 5-HT3 receptor antagonists (zacopride, ondansetron, ICS 205-930/tropisetron) chronically (i.p. twice daily) in rats subjected to 60 inescapable foot-shocks in the learned helplessness shuttle-box paradigm. Low-to-moderate doses reduced escape failures, whereas the highest tested doses lost efficacy. Authors concluded 5-HT3 antagonists may have antidepressant-like effects in rats; learning consolidation, alertness, playfulness, and brain atrophy were not studied.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 1532555",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and DOI 10.1016/0014-2999(92)90074-e for Martin et al. (1992)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0009",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Shows low-to-moderate dose 5-HT3 antagonism reversed shock-induced escape deficits in rat learned helplessness (with loss of effect at high doses), but does not test memory consolidation, brain atrophy, alertness, playfulness, or broad serotonin-impairs-learning claims."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0020",
+      "doi": "10.1016/0091-3057(94)90330-1",
+      "pmid": "7938121",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7938121/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Petty F, Kramer G, Moeller M (1994, Pharmacol Biochem Behav 48(3):671-6) found that haloperidol (20 mg/kg i.p.) induced learned helplessness in naive rats and increased medial prefrontal cortex (MPC) serotonin release on in vivo microdialysis; local MPC perfusion of haloperidol, dopamine, or apomorphine also increased cortical 5-HT release. Authors proposed that increased MPC dopamine activity promotes cortical 5-HT release correlating with behavioral depression. Did not test antiserotonin drugs, memory consolidation, alertness, playfulness, or brain atrophy.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 7938121",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and DOI 10.1016/0091-3057(94)90330-1 for Petty et al. (1994)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0009",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Correlates medial prefrontal cortical 5-HT release with haloperidol-induced learned helplessness in rats, but did not test antiserotonin drugs, learning/memory consolidation, alertness, playfulness, or brain atrophy (and notably reported that dopamine/apomorphine perfusion increased rather than suppressed cortical 5-HT release)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0076",
+      "doi": "10.1016/0091-3057(76)90288-4",
+      "pmid": "136664",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/136664/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Malick JB, Barnett A (1976, Pharmacol Biochem Behav 5(1):55-61) showed that seven serotonin receptor antagonists and the 5-HT depletor PCPA selectively suppressed isolation-induced fighting in male mice at doses that did not impair motor activity or inclined-screen performance, with antiaggressive potency correlating with antagonism of 5-HTP-induced head-twitch. Did not evaluate learning, memory consolidation, alertness, playfulness, or brain atrophy.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 136664",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and DOI 10.1016/0091-3057(76)90288-4 for Malick & Barnett (1976)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0009",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Demonstrates selective suppression of isolation-induced fighting in male mice by serotonin antagonists and PCPA, but provides no evidence regarding learning, memory consolidation, alertness, playfulness, or protection against brain atrophy."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0107",
+      "doi": "10.1080/027249900411164",
+      "pmid": "11006720",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/11006720/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Cassaday HJ, Simpson EL, Gaffan EA (2000, Q J Exp Psychol B 53(3):225-38) showed that the 5-HT1A receptor agonist 8-OH-DPAT (0.15 mg/kg) impaired rats' rapid visual discrimination learning and prolonged decision time, and that the selective 5-HT1A antagonist WAY-100635 (0.3 mg/kg) reversed the 8-OH-DPAT impairment—while explicitly finding that WAY-100635 administered alone had NO effect on learning accuracy. Authors hypothesized 5-HT1A antagonists could aid cognition specifically under pre-existing overactive serotonergic inhibition.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 11006720",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and DOI 10.1080/027249900411164 for Cassaday et al. (2000)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0009",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports that a 5-HT1A agonist impaired rat visual learning and a 5-HT1A antagonist reversed that induced deficit, but Peat omits the abstract's key result that WAY-100635 alone had no effect on baseline learning accuracy and extrapolates a receptor-subtype agonist/antagonist experiment into a blanket rule that serotonin impairs and antiserotonin agents improve learning."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0112",
+      "doi": "10.1097/00004714-199912000-00004",
+      "pmid": "10587285",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/10587285/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "File SE, Fluck E, Fernandes C (1999, J Clin Psychopharmacol 19(6):506-12) conducted a double-blind randomized crossover study of Bioglycin (a glycine formulation acting via the NMDA receptor strychnine-insensitive glycine coagonist site) in healthy young students (mean 20.7 y) and middle-aged men (mean 58.9 y). Bioglycin significantly improved episodic memory retrieval in both groups and sustained attention in middle-aged men without stimulant or mood effects, while leaving focused and divided attention unchanged. Did not test glycine antagonists, stroke, or seizures.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 10587285",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and DOI 10.1097/00004714-199912000-00004 for File et al. (1999)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0324",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports Peat's explicitly cited statement that glycine supplementation (Bioglycin) improved episodic memory retrieval in healthy adults, though it does not evaluate glycine antagonists or stroke/seizure recovery."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0114",
+      "doi": "10.1016/0304-3940(95)11519-3",
+      "pmid": "7644125",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7644125/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "González-Burgos I et al. (1995, Neurosci Lett 190(2):143-5) fed rats a tryptophan-deficient diet from weaning to 60 days of age and tested T-maze spontaneous alternation (SA). Tryptophan-deficient rats showed increased SA at 40 days of age, but the effect disappeared by 60 days of age. Authors proposed serotonin modulates SA via presynaptic inhibition of hippocampal cholinergic terminals. Alertness and long-term memory consolidation were not measured.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 7644125",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and DOI 10.1016/0304-3940(95)11519-3 for González-Burgos et al. (1995)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0009",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Observed only a transient increase in T-maze spontaneous alternation at postnatal day 40 in tryptophan-deficient rats that disappeared by day 60, and did not test alertness, memory consolidation, or general cognitive enhancement."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0115",
+      "doi": "10.1016/s0031-9384(97)00395-8",
+      "pmid": "9423954",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9423954/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "González-Burgos I et al. (1998, Physiol Behav 63(2):165-9) fed 10 female Sprague-Dawley rats a tryptophan-restricted diet (0.15 g/100 g) from postnatal day 21 and tested Biel-maze learning at days 21, 40, and 60. At days 40 and 60, tryptophan-restricted rats made fewer errors and learned from trial 2 versus trial 3 in controls. Authors noted serotonin's regulatory role in memory remains unclear and proposed cholinergic/neuroplastic changes. Alertness, long-term consolidation, and human translation were not studied.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 9423954",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and DOI 10.1016/s0031-9384(97)00395-8 for González-Burgos et al. (1998)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0009",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports fewer Biel-maze errors and faster acquisition in a small cohort (n=10) of juvenile female tryptophan-restricted rats, but does not measure alertness, playfulness, or memory consolidation and is extrapolated into a sweeping mammalian rule despite the authors noting serotonin's regulatory role remains unclear."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0119",
+      "doi": "10.1016/0091-3057(89)90281-5",
+      "pmid": "2516327",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/2516327/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Handelmann GE et al. (1989, Pharmacol Biochem Behav 34(4):823-8) showed that the brain-penetrant glycine prodrug milacemide enhanced shock-motivated passive avoidance in rats and reversed drug-induced amnesia in spontaneous alternation in mice via the NMDA receptor glycine modulatory site; MAO-B inhibition prevented conversion of milacemide to glycine and abolished (and reversed) the memory benefit. Did not test glycine antagonists directly.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 2516327",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and DOI 10.1016/0091-3057(89)90281-5 for Handelmann et al. (1989)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0324",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports Peat's explicitly cited point that increasing brain glycine via the prodrug milacemide enhanced rodent learning/memory tasks, though it tested a prodrug rather than oral dietary glycine and did not test glycine antagonists."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0126",
+      "doi": "10.1016/s0022-1910(99)00168-7",
+      "pmid": "10742528",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/10742528/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Kim YS, Smith BH (2000, J Insect Physiol 46(5):793-801) examined honey bee (Apis mellifera) nectar feeding preferences and olfactory Proboscis Extension Response (PER) conditioning to sucrose containing glycine. Bees preferred glycine-containing sucrose and showed enhanced rate and magnitude of odor conditioning across glycine concentrations as an insect gustatory/nutritional foraging cue. Does not examine mammalian CNS memory or NMDA/glycine pharmacology.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 10742528",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and DOI 10.1016/s0022-1910(99)00168-7 for Kim & Smith (2000)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0324",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Glycine enhanced odor-reward Proboscis Extension Response conditioning in honey bees as a floral-nectar gustatory cue, which cannot be extrapolated directly to mammalian CNS memory pharmacology or glycine-antagonist impairment."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0172",
+      "doi": "10.1159/000399327",
+      "pmid": "790171",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/790171/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Chase TN, Shoulson I, Carter AC (1976, Monogr Neural Sci 3:8-14, 'Serotonergic functions in man') administered serotonergic agonists and inhibitors to patients with Parkinson's disease and Huntington's disease. Extrapyramidal signs in parkinsonism showed NO consistent change with either L-tryptophan (serotonin precursor) or parachlorophenylalanine (PCPA, a potent serotonin synthesis inhibitor). Unexpectedly, L-5-hydroxytryptophan combined with a peripheral decarboxylase inhibitor worsened parkinsonian akinesia and rigidity.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Chase[Author] AND 1976[dp] AND Parkinson",
+          "result_count": 4,
+          "summary": "Identified Chase TN, Shoulson I, Carter AC (1976, Monogr Neural Sci, PMID 790171, DOI 10.1159/000399327) with full abstract directly matching Peat's inline 'Chase, et al., 1976' citation on 5-HTP worsening parkinsonism."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0072",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "both",
+          "fidelity_note": "While Chase et al. (1976) did report that L-5-HTP plus a peripheral decarboxylase inhibitor unexpectedly worsened parkinsonian akinesia and rigidity, the very same paper found NO consistent change in parkinsonian extrapyramidal signs with parachlorophenylalanine (PCPA, a serotonin-synthesis inhibitor) or L-tryptophan—directly contradicting Peat's paired assertion that antiserotonin drugs alleviate Parkinson's symptoms and undermining his serotonin-excess causal mechanism."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0212",
+      "doi": null,
+      "pmid": "1351951",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/1351951/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Lyeth BG, Hayes RL (1992, J Neurotrauma 9 Suppl 2:S463-74, 'Cholinergic and opioid mediation of traumatic brain injury') reviewed experimental data showing that acute muscarinic cholinergic and opioid activation contribute to pathophysiological responses in rodent TBI alongside excitatory amino acids, noting that the earliest demonstrations of excitotoxic mechanisms in TBI involved acetylcholine and that clinical modulation of cholinergic/opioid systems might benefit patients.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Lyeth[Author] AND Hayes[Author] AND 1992[dp] AND \"S463\"[pg]",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and PMID 1351951 for Lyeth & Hayes (1992)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0379",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports Peat's explicit statement that a cholinergic excitotoxic process is implicated in acute traumatic brain injury pathophysiology, though it does not address neurodegenerative dementia, memantine, or selegiline."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0213",
+      "doi": "10.3171/jns.1950.7.5.0398",
+      "pmid": "14774757",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/14774757/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Ward AA Jr (1950, J Neurosurg 7(5):398-402, 'Atropine in the treatment of closed head injury'). Bibliographic indexing verified on PubMed (PMID 14774757, DOI 10.3171/jns.1950.7.5.0398); no abstract is indexed in MEDLINE and full 1950 paywalled text was not directly retrieved.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Ward[Author] AND 1950[dp] AND Atropine AND \"head injury\"",
+          "result_count": 1,
+          "summary": "Verified PubMed metadata (PMID 14774757, DOI 10.3171/jns.1950.7.5.0398); no abstract present."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Atropine in the treatment of closed head injury\" \"Ward\" 1950 \"J Neurosurg\" OR \"The use of cholinergic blocking agents in the treatment of cranio-cerebral injuries\" \"Ruge\" 1954",
+          "result_count": 5,
+          "summary": "Confirmed historical bibliographic record and secondary context; primary 1950 text paywalled/unretrieved."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0379",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Only MEDLINE bibliographic metadata/title exists (no PubMed abstract; 1950 J Neurosurg full text paywalled and unretrieved), so exact clinical findings cannot be directly verified."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0214",
+      "doi": "10.3171/jns.1954.11.1.0077",
+      "pmid": "13131097",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/13131097/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Ruge D (1954, J Neurosurg 11(1):77-83, 'The use of cholinergic blocking agents in the treatment of cranio-cerebral injuries'). Bibliographic indexing verified on PubMed (PMID 13131097, DOI 10.3171/jns.1954.11.1.0077); no abstract is indexed in MEDLINE and full 1954 paywalled text was not directly retrieved.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Ruge[Author] AND 1954[dp] AND cholinergic",
+          "result_count": 1,
+          "summary": "Verified PubMed metadata (PMID 13131097, DOI 10.3171/jns.1954.11.1.0077); no abstract present."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Atropine in the treatment of closed head injury\" \"Ward\" 1950 \"J Neurosurg\" OR \"The use of cholinergic blocking agents in the treatment of cranio-cerebral injuries\" \"Ruge\" 1954",
+          "result_count": 5,
+          "summary": "Confirmed historical bibliographic record; primary 1954 text paywalled/unretrieved."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0379",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Only MEDLINE bibliographic metadata/title exists (no PubMed abstract; 1954 J Neurosurg full text paywalled and unretrieved), so exact clinical outcomes cannot be directly verified."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0215",
+      "doi": "10.1089/cns.1986.3.163",
+      "pmid": "3533278",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/3533278/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Hayes RL et al. (1986, Cent Nerv Syst Trauma 3(2):163-73) reviewed experimental fluid-percussion concussion studies showing localized brainstem hypermetabolism and carbachol-mimicked behavioral suppression reversible by muscarinic blockade (atropine, not nicotinic mecamylamine), proposing that acute muscarinic anticholinergic therapy might potentially benefit head-injured patients.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Hayes[Author] AND 1986[dp] AND \"cholinergic hypothesis\"",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract, PMID 3533278, and DOI 10.1089/cns.1986.3.163 for Hayes et al. (1986)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0379",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports Peat's statement that Hayes et al. (1986) proposed acute muscarinic anticholinergic therapy for traumatic head injury based on experimental concussion models, though it does not support chronic TBI or dementia use."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0216",
+      "doi": "10.1136/jnnp.36.4.581",
+      "pmid": "4581346",
+      "pmcid": "PMC494412",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/4581346/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Sanders WL, Dunn TL (1973, J Neurol Neurosurg Psychiatry 36(4):581-4) reported two uncontrolled cases of presumed Creutzfeldt-Jakob disease treated with amantadine. Case 1 improved transiently for 2 months before deteriorating and dying (autopsy confirmed early CJD); Case 2 (clinically diagnosed without biopsy/autopsy confirmation) survived 30 months and appeared recovered. Authors proposed amantadine's unknown mode of action was 'more likely to be metabolic than antiviral' and did NOT attribute it to anticholinergic activity.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Sanders[Author] AND Dunn[Author] AND 1973[dp] AND Creutzfeldt-Jakob",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract, PMID 4581346, DOI 10.1136/jnnp.36.4.581, and PMCID PMC494412."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0379",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's historical mention that amantadine was proposed for CJD in 1973, but omits that the only autopsy-confirmed case died after 2 months, relies on an uncontrolled case report, and injects an anticholinergic mechanism never suggested by Sanders & Dunn."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0217",
+      "doi": "10.1006/exnr.2000.7484",
+      "pmid": "11031090",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/11031090/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Zhu J et al. (2000, Exp Neurol 166(1):136-52) tested the irreversible MAO-B inhibitor / 'dopamine enhancer' L-deprenyl (selegiline) in rats following fluid percussion TBI alone or combined with bilateral entorhinal cortical lesion. L-deprenyl significantly improved post-injury cognitive performance, attenuated loss of hippocampal dopamine beta-hydroxylase immunoreactivity (noradrenergic integrity), and ELEVATED acetylcholinesterase (AChE) histostaining in hippocampal CA3 and dentate molecular layer. Authors explicitly attributed cognitive recovery to dopaminergic/noradrenergic enhancement and synaptic plasticity—NOT anticholinergic blockade.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Zhu[Author] AND 2000[dp] AND \"L-deprenyl\"",
+          "result_count": 2,
+          "summary": "Retrieved verified PubMed abstract, PMID 11031090, and DOI 10.1006/exnr.2000.7484 for Zhu et al. (2000)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0379",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "mechanism",
+          "fidelity_note": "Peat explicitly labels selegiline (L-deprenyl) 'An anticholinergic drug' to support cholinergic blockade in TBI, whereas Zhu et al. (2000) explicitly classify L-deprenyl as a 'dopamine enhancer' (MAO-B inhibitor) acting via dopaminergic/noradrenergic fiber preservation and increased hippocampal AChE/cholinergic synaptic plasticity—directly contradicting Peat's anticholinergic mechanism."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0230",
+      "doi": "10.1007/s12264-011-1530-6",
+      "pmid": "22108814",
+      "pmcid": "PMC5560384",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/22108814/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Doherty GH (2011, Neurosci Bull 27(6):366-82) reviewed evidence linking elevated nitric oxide synthase expression, protein nitration, and neuroinflammatory microglial/astroglial NO production to neurodegenerative disorders, highlighting modulation of neuroinflammatory NO pathways (including NSAIDs) as a research focus. Did not condemn physiological vascular NO or NO-enhancing medications such as sildenafil or minoxidil.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Doherty[Author] AND 2011[dp] AND \"Nitric oxide in neurodegeneration\"",
+          "result_count": 2,
+          "summary": "Retrieved verified PubMed abstract, PMID 22108814, DOI 10.1007/s12264-011-1530-6, and PMCID PMC5560384."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0384",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports Peat's explicitly cited proposition that neuroinflammatory nitric oxide is increasingly implicated in neurodegeneration, while focusing on pathological glial/inflammatory NO rather than Peat's broader condemnation of physiological eNOS or sildenafil/minoxidil."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0231",
+      "doi": "10.1523/JNEUROSCI.0595-13.2013",
+      "pmid": "23904594",
+      "pmcid": "PMC6618541",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/23904594/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Obukuro K et al. (2013, J Neurosci 33(31):12557-68) demonstrated in mice that intracerebroventricular NO donor NOC18 or 7-day sleep deprivation caused nNOS-derived nitric oxide to S-nitrosate and inactivate protein disulfide isomerase (PDI), triggering endoplasmic reticulum stress, orexin-A protein aggregation, and selective degeneration of hypothalamic orexin neurons (absent in nNOS knockout mice).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 23904594",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract, DOI 10.1523/JNEUROSCI.0595-13.2013, and PMCID PMC6618541."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0384",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports Peat's explicit statement that nitric oxide activates cellular processes (specifically PDI S-nitrosation and ER stress) leading to selective neuronal degeneration in mice, though the mechanism shown is ER protein-misfolding in hypothalamic orexin neurons rather than mitochondrial ATP blockade across dementia."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0232",
+      "doi": "10.1016/j.taap.2013.07.017",
+      "pmid": "23921152",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/23921152/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Sharma B, Sharma PM (2013, Toxicol Appl Pharmacol 272(2):346-54) found that rats exposed to arsenic in drinking water developed vascular endothelial dysfunction, Morris water-maze learning/memory impairment, REDUCED serum nitrite/nitrate (indicating depleted endothelial NO bioavailability) and brain GSH, and elevated TBARS; both sodium butyrate (HDAC inhibitor) and aminoguanidine (selective iNOS inhibitor) ameliorated endothelial dysfunction, oxidative stress, and cognitive deficits.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Sharma[Author] AND 2013[dp] AND \"Arsenic toxicity induced endothelial dysfunction and dementia\"",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract, PMID 23921152, and DOI 10.1016/j.taap.2013.07.017."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0384",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports that selective iNOS inhibition (aminoguanidine) ameliorated arsenic-induced experimental dementia in rats, but Peat extrapolates to general human dementias and omits that arsenic-impaired rats exhibited REDUCED serum nitrite/nitrate (endothelial NO deficiency) rather than excess vascular NO."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0233",
+      "doi": "10.1016/j.pbb.2012.11.011",
+      "pmid": "23201648",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/23201648/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Sharma B, Singh N (2013, Pharmacol Biochem Behav 103(4):821-30) found that DOCA-salt hypertensive rats exhibited vascular endothelial dysfunction, Morris water-maze memory deficits, REDUCED serum nitrite/nitrate and brain GSH, and increased TBARS and brain AChE activity; selective iNOS inhibition (aminoguanidine) and NADPH oxidase inhibition (apocynin/HMAP) significantly ameliorated endothelial dysfunction, cognitive impairment, and oxidative stress.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Sharma[Author] AND Singh[Author] AND 2013[dp] AND \"inducible nitric oxide synthase\" AND \"vascular dementia\"",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract, PMID 23201648, and DOI 10.1016/j.pbb.2012.11.011."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0384",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports that selective iNOS inhibition ameliorated DOCA-salt hypertension-induced vascular dementia in rats, but Peat generalizes to diverse human dementias and omits that the demented rats had REDUCED serum nitrite/nitrate (impaired endothelial NO bioavailability) that improved with treatment."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0234",
+      "doi": "10.1177/1073858410366481",
+      "pmid": "20817920",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/20817920/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Steinert JR, Chernova T, Forsythe ID (2010, Neuroscientist 16(4):435-52) reviewed nitric oxide signaling in the CNS, emphasizing its essential physiological roles in synaptic plasticity (LTP/LTD) and homeostatic modulation of voltage-gated potassium channels and intrinsic neuronal excitability via nNOS, while hypothesizing that uncontrolled NO diffusion/spillover from vascular endothelium (eNOS) or immune cells (iNOS) under pathological control failure could contribute to stroke/excitotoxicity, AD, MS, and PD.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Steinert[Author] AND 2010[dp] AND \"Nitric oxide signaling in brain function\"",
+          "result_count": 2,
+          "summary": "Retrieved verified PubMed abstract, PMID 20817920, and DOI 10.1177/1073858410366481."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0384",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports the hypothesis that pathological spillover of eNOS/iNOS-derived NO across compartments can contribute to neurodegeneration, but Peat omits the review's central emphasis on essential physiological nNOS signaling in LTP/synaptic plasticity and shifts its ion-channel spillover discussion onto neuronal energy metabolism."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0235",
+      "doi": "10.1046/j.1471-4159.2001.00374.x",
+      "pmid": "11413243",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/11413243/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Chen Y et al. (2001, J Neurochem 77(6):1601-10) demonstrated in cortical neuron-astrocyte co-cultures that an overlying astrocyte layer protected neurons against exogenous nitric oxide donor toxicity (SNAP and spermine NONOate) via a glutathione-dependent mechanism; depleting astrocytic glutathione with buthionine sulfoximine doubled NO-donor-induced neuronal death.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Chen[Author] AND 2001[dp] AND astrocytes AND \"nitric oxide\" AND neurons",
+          "result_count": 3,
+          "summary": "Identified Chen Y et al. (2001, J Neurochem, PMID 11413243, DOI 10.1046/j.1471-4159.2001.00374.x) matching Peat's inline 'Chen, et al., 2001' on astrocytes protecting neurons from NO."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0384",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports Peat's explicitly cited adduced evidence that astrocytes protect neurons from nitric oxide toxicity in cortical co-culture via a glutathione-dependent mechanism."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0255",
+      "doi": "10.1016/j.neuroscience.2008.04.044",
+      "pmid": "18514428",
+      "pmcid": "PMC2495083",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/18514428/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Hoane MR et al. (2008, Neuroscience 154(3):861-8) demonstrated that nicotinamide (50 mg/kg i.p. plus 5 daily boosters) administered after frontal controlled cortical impact TBI in rats significantly improved sensorimotor recovery when started up to 8 h post-injury and improved Morris water-maze reference and working memory when started up to 4 h post-injury. Did not measure or invoke nitric oxide inhibition.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 18514428",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract, DOI 10.1016/j.neuroscience.2008.04.044, and PMCID PMC2495083."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0389",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports Peat's explicitly cited statement that nicotinamide improves behavioral/cognitive recovery after rat traumatic brain injury, though Hoane et al. did not test or attribute this effect to nitric oxide inhibition."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0256",
+      "doi": "10.1523/JNEUROSCI.3203-08.2008",
+      "pmid": "18987186",
+      "pmcid": "PMC2617713",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/18987186/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Green KN et al. (2008, J Neurosci 28(45):11500-10) showed that oral nicotinamide restored cognitive performance in 3xTg-AD Alzheimer's transgenic mice via competitive sirtuin (class III HDAC) inhibition, selectively reducing Thr231-phosphorylated tau and increasing acetylated alpha-tubulin and MAP2c associated with microtubule stability. Did not invoke nitric oxide inhibition or claim full amyloid/disease eradication in humans.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Green[Author] AND 2008[dp] AND \"Nicotinamide restores cognition\"",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract, PMID 18987186, DOI 10.1523/JNEUROSCI.3203-08.2008, and PMCID PMC2617713."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0389",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports Peat's explicit statement that oral nicotinamide restored cognition and reduced Thr231-phosphotau in 3xTg-AD mice via sirtuin inhibition, though Peat's phrasing 'corrects the defect' simplifies a selective cognitive/phosphotau effect in mice and the paper did not involve NO inhibition."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0332",
+      "doi": "10.1054/mehy.1999.0916",
+      "pmid": "10859658",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/10859658/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Kocsard-Varo G (2000, Med Hypotheses 54(4):645-7) is a non-empirical conceptual hypothesis essay proposing that hibernation torpor is a form of sleep deprivation rather than sleep and speculating on evolutionary differences in pineal gland physiology. Presents no experimental data and does not discuss serotonin, hypothyroidism, depression, or schizophrenia.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 10859658",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and DOI 10.1054/mehy.1999.0916 for Kocsard-Varo (2000)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0399",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Matches Peat's conceptual framing that torpor incurs sleep deprivation, but is a speculative Medical Hypotheses essay with no empirical data and no mention of serotonin, hypothyroidism, depression, or schizophrenia."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0333",
+      "doi": "10.1081/cbi-100101036",
+      "pmid": "10757457",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/10757457/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Körtner G, Geiser F (2000, Chronobiol Int 17(2):103-28) reviewed circadian and circannual rhythmicity in daily torpor and hibernation, noting that prolonged hibernation is interrupted by periodic brief normothermic arousals and that circadian pacemakers remain functional at low body temperature. Does not frame torpor as the physiological opposite of sleep or link it to serotonin, hypothyroidism, depression, or schizophrenia.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 10757457",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and DOI 10.1081/cbi-100101036 for Körtner & Geiser (2000)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0399",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Confirms periodic normothermic arousals during hibernation, but focuses on circadian rhythm persistence rather than sleep debt, serotonin, hypothyroidism, or psychiatric sleep architecture."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0334",
+      "doi": "10.1097/00001756-200003200-00044",
+      "pmid": "10757538",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/10757538/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Deboer T, Tobler I (2000, Neuroreport 11(4):881-5) showed that Djungarian hamsters emerging from daily torpor exhibit elevated NREM EEG slow-wave activity (0.75-4.0 Hz) that responds homeostatically to post-torpor sleep deprivation, supporting the hypothesis that sleep pressure accumulates during torpor (while noting this interpretation had been questioned in hibernating ground squirrels). Does not address serotonin, hypothyroidism, depression, or schizophrenia.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 10757538",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and DOI 10.1097/00001756-200003200-00044 for Deboer & Tobler (2000)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0399",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports Peat's physiological premise that animals emerging from torpor exhibit homeostatically regulated rebound slow-wave EEG activity consistent with accumulated sleep pressure, though it notes controversy in ground squirrels and does not link torpor to serotonin, hypothyroidism, or psychiatric illness."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0337",
+      "doi": "10.1024/0040-5930.57.2.76",
+      "pmid": "10730101",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/10730101/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Haug HJ, Fähndrich E (2000, Ther Umsch 57(2):76-80) reviewed therapeutic sleep deprivation (total or second-half-of-night) and sleep phase advance as rapid, transient antidepressant interventions in affective disorders, PMDD, and depressive/negative-symptom schizophrenia, noting that sleep disturbances are frequent in depression while explicitly cautioning that induced sleep prolongation has a negative risk-benefit ratio and that mechanisms remain unknown.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 10730101",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and DOI 10.1024/0040-5930.57.2.76 for Haug & Fähndrich (2000)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0399",
+          "citation_fidelity": "tangential",
+          "contradiction_axis": "none",
+          "fidelity_note": "Notes that sleep disturbances are common in depression and reviews sleep-deprivation therapy in depression and schizophrenia, but does not address slow-wave sleep reduction, torpor, hypothyroidism, serotonin, or antiserotonin drugs (and notes induced sleep prolongation has a negative risk-benefit ratio)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0338",
+      "doi": "10.1016/0006-8993(86)90299-4",
+      "pmid": "3091188",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/3091188/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Idzikowski C, Mills FJ, Glennard R (1986, Brain Res 378(1):164-8) reported in a double-blind placebo-controlled trial in healthy human volunteers that the selective 5-HT2 receptor antagonist ritanserin doubled slow-wave sleep duration at the expense of stage 2 without causing insomnia, challenging older theories assigning a purely sleep-facilitatory role to serotonin. Did not test clinical depression or schizophrenia symptoms.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 3091188",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and DOI 10.1016/0006-8993(86)90299-4 for Idzikowski et al. (1986)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0399",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports Peat's assertion that a selective 5-HT2 antagonist increases human slow-wave sleep, though studied in healthy volunteers rather than depressed or schizophrenic patients."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0339",
+      "doi": "10.1159/000123342",
+      "pmid": "7201573",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7201573/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Carpenter AC, Timiras PS (1982, Neuroendocrinology 34(6):438-43) compared sleep architecture in control, hypothyroid, and hyperthyroid adult male rats. Hypothyroid rats had an increased number of awakenings during slow-wave sleep (fragmentation), WHEREAS total sleep time, total levels of slow-wave sleep (SWS), paradoxical (REM) sleep, and diurnal organization were UNAFFECTED by thyroid status; authors explicitly concluded that 'daily sleep quotas are independent of whole body metabolic rates.'",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 7201573",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and DOI 10.1159/000123342 for Carpenter & Timiras (1982)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0399",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "both",
+          "fidelity_note": "Directly contradicts Peat's assertion that hypothyroidism causes 'a decrease of deep slow wave sleep' driven by low metabolic energy: Carpenter & Timiras (1982) explicitly reported that levels of slow-wave sleep (and total/REM sleep) were UNAFFECTED by hypothyroidism (showing only increased awakenings/fragmentation) and concluded that 'daily sleep quotas are independent of whole body metabolic rates.'"
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1029",
+      "doi": null,
+      "pmid": "7881323",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7881323/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Strain JJ (1994, Br J Biomed Sci 51(3):241-51) reviewed dietary trace elements in oxidative stress, coronary heart disease (CHD), and cancer, emphasizing compelling evidence that adequate copper status is required to maintain in vivo antioxidant defenses and that low copper produces pro-oxidant effects and wider experimental CHD pathology, while epidemiological data link high iron status to CHD and cancer. Does not discuss Parkinson's disease, substantia nigra, elastin calcification, pigmentation, or iron blocking copper absorption.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Strain[Author] AND 1994[dp] AND \"Putative role of dietary trace elements\"",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and PMID 7881323 for Strain (1994)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0604",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports copper's necessity for in vivo antioxidant defenses and iron's pro-oxidant disease link in CHD/cancer, but does not address iron blocking intestinal copper absorption, copper deficiency causing tissue iron storage, age-related tissue copper loss, elastin calcification, pigmentation, or Parkinson's substantia nigra."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1037",
+      "doi": null,
+      "pmid": "2334794",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/2334794/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Kaĭnova GM, Markovska D, Staneva D, Kagan VE (1990 [Peat cited 1989], Biull Eksp Biol Med 109(1):43-5) showed that 4-day intramuscular injection of high-dose iron complex (50 mg/kg/day; single dose had no effect) significantly increased primary lipid peroxides and fluorescent lipofuscin-like products in rat brain, prevented by alpha-tocopherol pretreatment (but not nifedipine). Did not investigate human Parkinson's, ALS, Huntington's, Alzheimer's, or aluminum.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 2334794",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and PMID 2334794 for Kaĭnova et al. (1990)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0594",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's oxidative-peroxidation mechanism in an acute high-dose parenteral iron rat model (4 x 50 mg/kg i.m.), but does not establish causal involvement of iron or aluminum in human Parkinson's, ALS, Huntington's, or Alzheimer's disease."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1041",
+      "doi": "10.1007/BF02816113",
+      "pmid": "7888089",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7888089/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Hirsch EC (1994, Mol Neurobiol 9(1-3):135-42) reviewed differential vulnerability of midbrain dopaminergic neurons in Parkinson's disease: neurons degenerating in substantia nigra pars compacta contain neuromelanin, high iron, lack calbindin-D28k, and have weak oxidative-stress defenses, whereas surviving dopaminergic groups lack neuromelanin, express calbindin-D28k, and contain less iron. Does not mention copper, aluminum, ALS, Huntington's, or Alzheimer's disease.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Hirsch[Author] AND 1994[dp] AND \"Biochemistry of Parkinson\"",
+          "result_count": 3,
+          "summary": "Retrieved verified PubMed abstract, PMID 7888089, and DOI 10.1007/BF02816113 for Hirsch (1994)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0594",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports high iron and poor oxidative-stress protection as correlates of selective substantia nigra vulnerability in Parkinson's disease, but does not prove primary iron causation nor address aluminum, ALS, Huntington's, or Alzheimer's."
+        },
+        {
+          "claim_id": "CLM-0604",
+          "citation_fidelity": "tangential",
+          "contradiction_axis": "none",
+          "fidelity_note": "Discusses substantia nigra dopaminergic degeneration, iron, neuromelanin, and oxidative stress in Parkinson's disease, with zero mention of copper or iron-copper antagonism."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1042",
+      "doi": "10.1002/ana.410360612",
+      "pmid": "7998774",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7998774/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Mann VM et al. (1994, Ann Neurol 36(6):876-81) measured total iron, ferritin, and mitochondrial complex I activity in postmortem Parkinson's substantia nigra: total iron was significantly elevated, ferritin unchanged (implying increased reactive iron), and complex I activity reduced, yet there was NO correlation between iron levels (or iron-ferritin ratio) and complex I activity. Does not measure or mention copper.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Mann[Author] AND 1994[dp] AND \"Complex\" AND ferritin AND \"substantia nigra\"",
+          "result_count": 2,
+          "summary": "Retrieved verified PubMed abstract, PMID 7998774, and DOI 10.1002/ana.410360612 for Mann et al. (1994)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0604",
+          "citation_fidelity": "tangential",
+          "contradiction_axis": "none",
+          "fidelity_note": "Documents elevated iron, unchanged ferritin, and decreased complex I in Parkinson's substantia nigra (with no correlation between iron and complex I), but never mentions copper, copper deficiency, or iron-copper displacement."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2061",
+      "doi": "10.1007/BF02789074",
+      "pmid": "7626367",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7626367/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Yee CD et al. (1995, Biol Trace Elem Res 48(1):1-11) tested dietary copper deficiency and repletion in ovariectomized Sprague-Dawley rats. Ovariectomy caused trabecular osteopenia that was slightly more severe with dietary copper deficiency, but returning normal copper levels to the diet did not necessarily alleviate the osteopenia. Does not address iron-copper absorption antagonism, tissue iron storage, arterial elastin calcification, pigmentation, or Parkinson's disease.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 7626367",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and DOI 10.1007/BF02789074 for Yee et al. (1995)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0604",
+          "citation_fidelity": "tangential",
+          "contradiction_axis": "none",
+          "fidelity_note": "Examines copper deficiency in rat ovariectomy-induced bone loss (finding slight aggravation not necessarily reversed by copper repletion), and does not address iron-copper antagonism, elastin cross-linking, mitochondrial energy, pigmentation, or substantia nigra function."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2074",
+      "doi": "10.1002/(sici)1097-4644(19961101)63:2<229::aid-jcb10>3.0.co;2-e",
+      "pmid": "8913874",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8913874/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Klein BY, Gal I, Ben-Bassat H (1996, J Cell Biochem 63(2):229-38) investigated rat marrow stromal osteoprogenitor mineralization at 33°C vs 37°C, linking dexamethasone/malonate-enhanced mineralization to mitochondrial membrane potential modulation and subtle thermogenesis; makes zero mention of copper, iron, or elastin. (Note: Peat concatenated a separate marine biofouling paper—Heath, Leadbeater & Callow 1996, Biofouling 9(4):317-25, on phosphonate HEDP inhibition of calcium carbonate scaling on cuprous-oxide boat paints in hard water—into the same bibliography entry.)",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Klein[Author] AND 1996[dp] AND \"Cell-mediated mineralization\"",
+          "result_count": 3,
+          "summary": "Retrieved verified PubMed abstract, PMID 8913874, and DOI for Klein et al. (1996)."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"K. Sato\" calcification copper antifouling paint OR \"Heath\" \"Leadbeater\" \"Callow\" \"calcification of antifouling paints\" 1996",
+          "result_count": 4,
+          "summary": "Verified concatenated Biofouling 1996 paper by Heath, Leadbeater & Callow on abiotic calcium carbonate scaling of cuprous-oxide antifouling paints in hard freshwater."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0604",
+          "citation_fidelity": "tangential",
+          "contradiction_axis": "none",
+          "fidelity_note": "Klein et al. (1996) studies rat marrow osteoprogenitor mineralization and mitochondrial membrane potential with zero mention of copper, iron, or elastin; the concatenated Heath et al. (1996) paper studies abiotic calcium carbonate scaling on marine cuprous-oxide boat paint, which is tangential to mammalian elastin cross-linking or iron-copper displacement."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2075",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "unretrievable",
+      "source_findings_summary": "Inline citation 'K. Sato, et al., on the calcification of copper-containing paints' in osteoporosis#p18 lacks year, title, and journal and is absent from the article's bibliography. Searches across PubMed and the web found no paper by 'K. Sato' on calcification of copper-containing paints; it appears to be an inline author-name slip by Peat for Heath, Leadbeater & Callow (1996, Biofouling 9(4):317-25) listed in osteoporosis ref 20.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Sato[Author] AND (calcification OR antifouling) AND (paint OR \"cuprous oxide\")",
+          "result_count": 1,
+          "summary": "Returned only an unrelated 2017 organic chemistry paper (dolastatin 16); no 'K. Sato' paper on calcification of copper-containing paints indexed in PubMed."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"K. Sato\" \"calcification\" \"copper\" paint OR \"Sato\" \"antifouling\" \"calcification\" OR \"Sato\" \"cuprous oxide\" calcification",
+          "result_count": 3,
+          "summary": "Web search matched only Peat's own raypeat.com essay and Heath/Leadbeater/Callow (1996); no verifiable paper by K. Sato on calcification of copper-containing paints found."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"K. Sato\" \"calcification\" \"copper\" OR \"cuprous oxide\" paint Biofouling 1995 OR 1996 OR 1997 OR 1994",
+          "result_count": 1,
+          "summary": "No matching 1994-1997 Biofouling or materials-science paper by K. Sato found."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0604",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Unidentifiable inline citation ('K. Sato, et al.') with no year, title, journal, or bibliography entry; searches in PubMed and web databases returned no matching paper (likely an author-name slip for Heath et al. 1996 in ref 20)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2509",
+      "doi": "10.1002/jnr.10877",
+      "pmid": "14743440",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/14743440/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Campbell A et al. (2004, J Neurosci Res 75(4):565-72) exposed mice to aluminum lactate (0.01–1 mM) in drinking water for 10 weeks and found selective increases in brain (not liver/serum) NF-κB, TNF-α, IL-1α, GFAP, and reactive microglia, while brain amyloid-beta (Aβ40) was NOT significantly altered. Authors explicitly cautioned that aluminum exposure may not be sufficient to directly cause AD senile plaque production, though it could exacerbate neuroinflammatory brain aging.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 14743440",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and DOI 10.1002/jnr.10877 for Campbell et al. (2004)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0594",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's narrower statement in madcow#p31 that chronic drinking-water aluminum increased brain inflammatory markers in mice, but extrapolates when used for canonical CLM-0594's causal claim in human AD/PD/ALS/HD, as Campbell et al. found no change in brain Aβ40 and stated Al may not suffice to directly cause AD plaque pathology."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2510",
+      "doi": "10.1159/000112110",
+      "pmid": "7705225",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7705225/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Dave V et al. (1994, Dev Neurosci 16(3-4):222-31) showed that 10 µM methylmercury (MeHg) for 30 min in rat primary astrocyte cultures inhibited Na+-dependent 5-HT uptake and inhibited >99% of D-aspartate (glutamate analog) uptake, implicating astrocytic homeostasis disruption in MeHg neurotoxicity. Does not study iron, aluminum, PD, ALS, Huntington's, or Alzheimer's.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 7705225",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and DOI 10.1159/000112110 for Dave et al. (1994)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0594",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's local remark in madcow#p31 that methylmercury impairs astrocytic D-aspartate and serotonin uptake in vitro, but does not address iron, aluminum, or human PD/ALS/HD/AD in canonical CLM-0594."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2511",
+      "doi": "10.1136/oem.49.4.233",
+      "pmid": "1571293",
+      "pmcid": "PMC1012104",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/1571293/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Rönnbäck L, Hansson E (1992, Br J Ind Med 49(4):233-40) reviewed chronic occupational/environmental mercury and lead encephalopathies, proposing impaired astrocyte regulation of extracellular ions, amino acids, energy metabolism, and cell volume as underlying mechanisms. Does not examine iron, aluminum, PD, ALS, Huntington's, or Alzheimer's.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 1571293",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract, DOI 10.1136/oem.49.4.233, and PMCID PMC1012104."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0594",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's local statement in madcow#p31 on mercury/lead encephalopathy and astrocyte impairment, but provides no evidence on iron or aluminum causation of AD, PD, ALS, or Huntington's disease."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2610",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Gajdusek DC (1985, Chapter 63, 'Unconventional viruses causing subacute spongiform encephalopathies', pp. 1519-1557, in Virology, eds. Fields BN et al., Raven Press, New York). Bibliographic existence and chapter title confirmed via web search; full text of the 1985 print monograph chapter (specifically p. 1519 wording on hydroxyapatites/di- and trivalent metals) was not directly retrieved.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Gajdusek\" \"Chapter 63\" \"Virology\" \"Fields\" 1985 \"hydroxyapatites\" OR \"calcium\" \"metallophils\"",
+          "result_count": 7,
+          "summary": "Confirmed bibliographic record for D.C. Gajdusek, Chapter 63 ('Unconventional viruses causing subacute spongiform encephalopathies', pp. 1519-1557) in Fields Virology (Raven Press, 1985); primary chapter text not directly retrieved."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0594",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Print monograph chapter verified at bibliographic metadata level only (metadata_only); primary chapter text was not directly retrieved to verify Peat's verbatim quotation or attribution."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-4047",
+      "doi": "10.1073/pnas.93.10.4688",
+      "pmid": "8643465",
+      "pmcid": "PMC39340",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8643465/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Said SI, Berisha HI, Pakbaz H (1996, Proc Natl Acad Sci U S A 93(10):4688-92) demonstrated that NMDA receptor activation in isolated perfused rat lungs triggered NO-dependent high-permeability pulmonary edema, which was prevented by VIP or poly(ADP-ribose) polymerase (PARP) inhibitors—explicitly noting that PARP inhibitors prevented injury 'WITHOUT inhibiting NO synthesis', acting instead downstream of NO. Did not study traumatic brain injury, Alzheimer's disease, or niacinamide inhibition of NO synthesis.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 8643465",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract, DOI 10.1073/pnas.93.10.4688, and PMCID PMC39340."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0389",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Consistent with Peat's altitude-mortality#p32 framing that PARP inhibition interrupts downstream toxic reactions to NO (in perfused rat lung), but extrapolates to TBI/Alzheimer's and explicitly shows PARP inhibitors act WITHOUT inhibiting NO synthesis—undercutting Peat's later (uncited) assertion in dark-side-of-stress that niacinamide inhibits NO production."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-4073",
+      "doi": "10.1097/00003246-199908000-00020",
+      "pmid": "10470759",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/10470759/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Cuzzocrea S et al. (1999, Crit Care Med 27(8):1517-23) showed in rats with zymosan-induced peritonitis that intraperitoneal nicotinamide (50 mg/kg at 1 and 6 h, acting as a poly(ADP-ribose) synthetase [PARS/PARP] inhibitor) significantly reduced mortality, peritonitis, plasma peroxynitrite formation, lung nitrotyrosine, and lung/gut/liver injury. Did not test TBI or Alzheimer's disease.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 10470759",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and DOI 10.1097/00003246-199908000-00020."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0389",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports Peat's explicitly cited statement in altitude-mortality#p32 that nicotinamide reduced peroxynitrite-mediated multiple organ failure and mortality in rat zymosan peritonitis via PARS/PARP inhibition, though it does not address TBI or Alzheimer's disease."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-4074",
+      "doi": null,
+      "pmid": "200468",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/200468/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Abakumov GZ (1977, Farmakol Toksikol 40(5):620-3, Russian with English abstract) reported in rats exposed to hypobaric hypoxia that combinations of adenosine with NAD or nicotinamide potentiated protection against hypobaric hypoxia and cerebral ischemia, lowered excess brain lactate, and raised brain lactate/pyruvate redox potential. Did not evaluate nicotinamide monotherapy, nitric oxide, TBI, or Alzheimer's disease.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 200468",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and PMID 200468 for Abakumov (1977)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0389",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's local adduced point in altitude-mortality#p34 that combined adenosine plus nicotinamide improved rat hypobaric hypoxia/cerebral ischemia tolerance, but did not test nicotinamide alone, NO inhibition, TBI, or Alzheimer's models."
+        }
+      ]
+    }
+  ]
+}
