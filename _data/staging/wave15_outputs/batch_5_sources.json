@@ -1,0 +1,915 @@
+{
+  "sources": [
+    {
+      "source_id": "SRC-0781",
+      "doi": "10.1113/jphysiol.2001.013377",
+      "pmid": "11897850",
+      "pmcid": "PMC2290192",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/11897850/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "DiPolo R, Beaugé L (2002, J Physiol 539(Pt 3):791-803; PMID 11897850). In intracellularly dialyzed squid axons, lowering intracellular pH by 0.4 units (from 7.3 to 6.9) without ATP caused 80% inhibition of Na+(o)-dependent Ca2+ efflux via the Na+/Ca2+ exchanger (NCX). MgATP counteracted intracellular H+ and Na+ inhibition at the Ca2+(i) regulatory site, and raising pH(i) from 6.9 to 7.3 mimicked MgATP's relief of proton inhibition to activate Ca2+ efflux. Authors explicitly note cardiac ischemia combines acidosis with elevated intracellular Na+.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 11897850",
+          "result_count": 1,
+          "summary": "Retrieved PubMed record and abstract for DiPolo & Beaugé (2002, J Physiol, PMID 11897850)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0542",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "both",
+          "fidelity_note": "Directly contradicts both Peat's phenomenon and mechanism: DiPolo & Beaugé show that raising intracellular pH (from 6.9 to 7.3) mimics MgATP to relieve proton inhibition at the Na+/Ca2+ exchanger's regulatory site and ACTIVATE Ca2+ EFFLUX out of the cell (whereas intracellular acidosis plus ATP depletion inhibits Ca2+ extrusion), and explicitly note that ischemia produces acidosis rather than alkalinization."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0799",
+      "doi": "10.1006/bbrc.2001.4341",
+      "pmid": "11181041",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/11181041/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Azenabor AA, Hoffman-Goetz L (2001, Biochem Biophys Res Commun 281(2):277-81; PMID 11181041). In isolated mouse thymocytes, 17beta-estradiol bound membrane estrogen receptors, induced dose-dependent Ca2+ influx through receptor-operated plasma membrane Ca2+ channels, and downregulated IL-2 receptor expression (P < 0.001) both basally and with PHA.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Azenabor[au] AND 2001[dp] AND thymocytes[ti]",
+          "result_count": 1,
+          "summary": "Retrieved PubMed record and abstract for Azenabor & Hoffman-Goetz (2001, BBRC, PMID 11181041)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0542",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports estradiol increasing Ca2+ influx in mouse thymocytes, but via membrane estrogen-receptor-operated Ca2+ channels rather than respiratory inhibition, lactic acid alkalinization, or electrostatic binding to negatively charged cytosolic proteins; metabolism and intracellular pH were not measured."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0800",
+      "doi": "10.1242/jcs.115.3.599",
+      "pmid": "11861766",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/11861766/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Christensen KA, Myers JT, Swanson JA (2002, J Cell Sci 115(Pt 3):599-607; PMID 11861766). Using pH-corrected ratiometric fluorescence microscopy in mouse macrophages, free lysosomal Ca2+ was 0.4–0.6 mM and maintained by the lysosomal proton gradient. Increasing lysosomal luminal pH with bafilomycin A1 (V-ATPase inhibitor) or NH4Cl depleted lysosomal Ca2+ by orders of magnitude and elevated cytosolic Ca2+; re-acidification restored lysosomal Ca2+.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 11861766",
+          "result_count": 1,
+          "summary": "Retrieved PubMed record and abstract for Christensen et al. (2002, J Cell Sci, PMID 11861766)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0542",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports the specific sub-claim that alkalinizing acidic lysosomal stores (via V-ATPase inhibition or NH4Cl) releases Ca2+ into the macrophage cytoplasm, but Peat extrapolates lysosomal proton-gradient collapse into a broader claim that PTH, estrogen, serotonin, and lactic acid alkalinize the cytosol and electrostatically absorb Ca2+ onto negatively charged proteins."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0801",
+      "doi": "10.3181/00379727-181-42278",
+      "pmid": "3003759",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/3003759/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Gunasekaran S, Hall GE, Kenny AD (1986, Proc Soc Exp Biol Med 181(3):438-42; PMID 3003759). Forskolin (adenylate cyclase activator, 10^-6 to 10^-4 M) stimulated in vitro bone resorption in neonatal mouse calvaria over 96 h, increasing medium Ca2+ proportionally with lactic acid release into the media, raising acid phosphatase, lowering alkaline phosphatase, and increasing bone carbonic anhydrase activity >2-fold; acetazolamide significantly inhibited forskolin-induced resorption.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 3003759",
+          "result_count": 1,
+          "summary": "Retrieved PubMed record and abstract for Gunasekaran et al. (1986, Proc Soc Exp Biol Med, PMID 3003759)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0542",
+          "citation_fidelity": "misrepresents",
+          "contradiction_axis": "none",
+          "fidelity_note": "In Gunasekaran et al., lactic acid and carbonic-anhydrase-generated protons (from CO2 hydration) are secreted extracellularly to dissolve mineralized bone matrix and release Ca2+ into the medium—not raising intracellular pH to draw Ca2+ into the cytoplasm; notably, acetazolamide inhibition of CO2-utilizing carbonic anhydrase reduced bone Ca2+ release."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0802",
+      "doi": "10.1152/jappl.2001.90.6.2094",
+      "pmid": "11356771",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/11356771/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Nishio K, Suzuki Y, Takeshita K, Aoki T, Kudo H, et al. (2001, J Appl Physiol 90(6):2094-100; PMID 11356771). In human pulmonary artery endothelial cells, BOTH hypercapnic acidosis (112 to 157 nM) AND hypocapnic alkalosis (5-fold greater rise, mainly via extracellular Ca2+ influx driven by extracellular alkalosis) increased [Ca2+]i. Crucially, intracellular acidification at normal extracellular pH increased [Ca2+]i comparably to hypercapnia (from pH-sensitive intracellular stores), whereas intracellular alkalinization at normal extracellular pH DID NOT affect [Ca2+]i.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Nishio[au] AND 2001[dp] AND hypocapnia[ti]",
+          "result_count": 1,
+          "summary": "Retrieved PubMed record and abstract for Nishio et al. (2001, J Appl Physiol, PMID 11356771)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0542",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "both",
+          "fidelity_note": "Peat quotes only the hypocapnic alkalosis finding while omitting two directly contradictory results in the same abstract: (1) hypercapnic acidosis (high CO2) and intracellular acidification actually INCREASED cytosolic [Ca2+]i from intracellular stores, and (2) intracellular alkalinization at normal extracellular pH DID NOT affect [Ca2+]i—directly refuting both the claim that CO2/acidification prevents Ca2+ mobilization and the core mechanism that intracellular alkalinization electrostatically pulls Ca2+ into the cytoplasm."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0803",
+      "doi": "10.1530/eje.0.1390433",
+      "pmid": "9820622",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9820622/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Puerta M, Rocha M, González-Covaleda S, McBennett SM, Andrews JF (1998, Eur J Endocrinol 139(4):433-7; PMID 9820622). In cold-acclimated female Wistar rats, brown adipose tissue (BAT) cytochrome c oxidase (COX) activity cycled with a minimum at proestrus and maximum at diestrus I, and estradiol treatment lowered COX activity to proestrus levels; however, BAT mass, protein, mitochondrial content, and thermogenesis (lipid multilocularity and GDP-binding) were completely unchanged.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Puerta[au] AND 1998[dp] AND \"cytochrome oxidase\"[ti]",
+          "result_count": 1,
+          "summary": "Retrieved PubMed record and abstract for Puerta et al. (1998, Eur J Endocrinol, PMID 9820622)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0542",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports estradiol lowering cytochrome c oxidase activity in cold-acclimated rat brown adipose tissue, but Peat omits that mitochondrial content and BAT thermogenesis were unchanged and extrapolates this specialized tissue finding into universal respiratory inhibition, ATP depletion, glycolysis shift, and cytoplasmic Ca2+ accumulation."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1956",
+      "doi": "10.3181/00379727-208-43834",
+      "pmid": "7892299",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7892299/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Register B, Bethel MA, Thompson N, Walmer D, Blohm P, et al. (1995, Proc Soc Exp Biol Med 208(1):72-6; PMID 7892299). Neonatal rats injected Days 1–10 with DES (0.1 ug), beta-sitosterol (3 or 30 ug), or coumestrol (0.1, 1, or 10 ug) and castrated at Day 21 showed elevated basal LH in females across all doses and blunted GnRH-induced LH surges in females after DES and 10 ug coumestrol; however, neither DES nor either phytoestrogen produced any significant enlargement (masculinization) of the sexually dimorphic nucleus of the preoptic area (SDN-POA) in females or males.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 7892299",
+          "result_count": 1,
+          "summary": "Retrieved PubMed record and abstract for Register et al. (1995, Proc Soc Exp Biol Med, PMID 7892299)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0758",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "phenomenon",
+          "fidelity_note": "While neonatal high-dose coumestrol (10 ug) blunted GnRH-induced LH surge in castrated female rats (functional neuroendocrine change), Register et al. explicitly tested anatomical brain masculinization and found NONE ('No significant enlargement (i.e., masculinization) of the SDN-POA was exhibited'), directly contradicting Peat's explicit citation of Register et al. for 'anatomical changes in the brain' caused by phytoestrogens."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1963",
+      "doi": "10.1016/s0015-0282(16)32400-1",
+      "pmid": "13344547",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/13344547/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Bibliographic indexing confirmed in PubMed (PMID 13344547) and OpenAlex (DOI 10.1016/s0015-0282(16)32400-1): Velardo JT, Raney NM, Smith BG, Sturgis SH (1956, Fertil Steril 7(4):301-311), 'Effect of various steroids on gestation and litter size in rats.' No abstract or full text available in PubMed, OpenAlex, or EuropePMC.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Velardo[au] AND 1956[dp] AND \"litter size\"[ti]",
+          "result_count": 1,
+          "summary": "Confirmed PubMed metadata record (PMID 13344547, DOI 10.1016/s0015-0282(16)32400-1) with no abstract."
+        },
+        {
+          "tool_or_db": "OpenAlex / EuropePMC / search_web",
+          "query": "DOI 10.1016/s0015-0282(16)32400-1; Velardo 1956 Fertility and Sterility",
+          "result_count": 1,
+          "summary": "Confirmed bibliographic record; no digitized abstract or open full text retrievable (only quotes echoed from Peat's essay)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0758",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Metadata only in PubMed (PMID 13344547) and OpenAlex with no peer-reviewed abstract or accessible full text to independently verify Peat's block quotations about estriol and multi-steroid receptor interactions."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1974",
+      "doi": "10.3181/00379727-208-43832",
+      "pmid": "7892297",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7892297/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Levy JR, Faber KA, Ayyash L, Hughes CL (1995, Proc Soc Exp Biol Med 208(1):60-6; PMID 7892297). Pregnant rats injected SC on GD 16–20 with high-dose genistein (5,000 or 25,000 ug/day), DES, or estradiol benzoate produced progeny with lower birth weight (G25 females), smaller anogenital distance (G5 both sexes), and delayed female puberty (G5). In this prenatal experiment, genistein caused NO significant change in pituitary GnRH responsiveness and a nonsignificant DECREASE in female SDN-POA volume (unlike DES/estradiol, which enlarged SDN-POA), although authors note their earlier neonatal genistein study had enlarged SDN-POA and blunted GnRH response.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Levy[au] AND 1995[dp] AND genistein[ti] AND \"sexual differentiation\"[ti]",
+          "result_count": 1,
+          "summary": "Retrieved PubMed record and abstract for Levy et al. (1995, Proc Soc Exp Biol Med, PMID 7892297)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0758",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "While the abstract references the authors' earlier neonatal genistein work showing enlarged SDN-POA and reduced GnRH response and reports reduced anogenital distance and delayed puberty after high-dose prenatal SC genistein (5–25 mg/d), Levy et al.'s own 1995 prenatal experiment showed NO significant GnRH change and a nonsignificant decrease (not enlargement) in female SDN-POA volume, and relied on pharmacological subcutaneous dosing in rats."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1975",
+      "doi": "10.3181/00379727-208-43842",
+      "pmid": "7534422",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7534422/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Lyn-Cook BD, Blann E, Payne PW, Bo J, Sheehan D (1995, Proc Soc Exp Biol Med 208(1):116-9; PMID 7534422). Neonatal rats dosed PND 1–10 with 10 or 100 ug coumestrol or equol showed hypermethylation (typically associated with gene inactivation) of the c-H-ras proto-oncogene in pancreatic acinar cells at Day 15, with no methylation changes in c-myc or c-fos. Authors note epidemiology suggests equol may have anti-carcinogenic effects on hormone-dependent cancers.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Lyn-Cook[au] AND 1995[dp] AND phytoestrogens[ti]",
+          "result_count": 1,
+          "summary": "Retrieved PubMed record and abstract for Lyn-Cook et al. (1995, Proc Soc Exp Biol Med, PMID 7534422)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0758",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Shows neonatal high-dose coumestrol/equol altered methylation (hypermethylation, generally gene-inactivating) of c-H-ras in rat pancreas—not reproductive deformities, feminization, or enzyme inhibition—and the authors explicitly note equol may have anti-carcinogenic properties."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1976",
+      "doi": "10.3181/00379727-208-43839",
+      "pmid": "7892304",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7892304/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Gavaler JS, Rosenblum ER, Deal SR, Bowie BT (1995, Proc Soc Exp Biol Med 208(1):98-102; PMID 7892304). Review presenting the hypothesis that phytoestrogenic congeners in alcoholic beverages might contribute to feminization (gynecomastia, spider angiomata, female escutcheon) seen in chronically alcoholic men with alcohol-induced cirrhosis who exhibit normal or minimally elevated endogenous estrogens.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Gavaler[au] AND 1995[dp] AND phytoestrogen[ti]",
+          "result_count": 1,
+          "summary": "Retrieved PubMed record and abstract for Gavaler et al. (1995, Proc Soc Exp Biol Med, PMID 7892304)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0758",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Peat cites Gavaler et al. (1995) as established proof that phytoestrogens 'are known to cause... feminization of men,' whereas Gavaler et al. explicitly present alcoholic-beverage phytoestrogens as an exploratory hypothesis specifically for chronically alcoholic cirrhotic men."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1977",
+      "doi": "10.3181/00379727-208-43838",
+      "pmid": "7892303",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7892303/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Nwannenna AI, Lundh TJ, Madej A, Fredriksson G, Björnhag G (1995, Proc Soc Exp Biol Med 208(1):92-7; PMID 7892303). Feeding ovariectomized ewes 3.5 kg/day red clover silage (6.1 g phytoestrogens, including 3.5 g formononetin) for 14 days caused clinically significant estrogenic reproductive-tract changes (vulvar reddening/enlargement, increased uterine weight, udder/teat enlargement, milky secretion) resembling 17beta-estradiol implants.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Nwannenna[au] AND 1995[dp] AND phytoestrogens[ti]",
+          "result_count": 1,
+          "summary": "Retrieved PubMed record and abstract for Nwannenna et al. (1995, Proc Soc Exp Biol Med, PMID 7892303)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0758",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports potent estrogenic activity of clover phytoestrogens (formononetin/red clover silage) on reproductive organs in sheep, consistent with classic ovine clover disease."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2246",
+      "doi": "10.1210/jcem.82.12.4437",
+      "pmid": "9398695",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9398695/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Campos H, Walsh BW, Judge H, Sacks FM (1997, J Clin Endocrinol Metab 82(12):3955-63; PMID 9398695). Double-blind placebo-controlled crossover RCT of oral 17beta-estradiol (2 mg/d, 6 weeks) in 8 postmenopausal women using [D3]L-leucine apoB kinetics. Oral estrogen reduced predominant LDL peak particle size (273 to 268 A, P=0.04) because it accelerated light LDL fractional catabolic rate by 63% (cutting light LDL-C by 26% and apoB by 19%), while accelerating dense LDL clearance (+39%) and production (+38%) equally so dense LDL concentration did NOT increase. Authors explicitly conclude: 'The reduced plasma residence times of light and dense LDL both may be antiatherogenic, even though, for dense LDL, the concentration did not change.'",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 9398695",
+          "result_count": 1,
+          "summary": "Retrieved PubMed record and abstract for Campos et al. (1997, J Clin Endocrinol Metab, PMID 9398695)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0798",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "mechanism",
+          "fidelity_note": "Peat cherry-picks the paper's opening background sentence to argue estrogen promotes atherosclerosis by generating smaller, more oxidizable LDL. In fact, Campos et al.'s kinetic data contradict that mechanism: oral estradiol lowered peak LDL size solely by clearing light LDL 63% faster without raising dense LDL concentration, shortening plasma residence time of BOTH light and dense LDL, which the authors conclude 'may be antiatherogenic.'"
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2248",
+      "doi": "10.1093/jn/134.7.1729",
+      "pmid": "15226461",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/15226461/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Sjogren P, Rosell M, Skoglund-Andersson C, Zdravkovic S, Vessby B, et al. (2004, J Nutr 134(7):1729-35; PMID 15226461). Cross-sectional study in 291 healthy Swedish men (62–64 y). Small dense LDL correlated strongly with fasting triglycerides and insulin (P < 0.0001) and inversely with HDL-C; total SFA, MUFA, and PUFA intakes had no strong relation to sdLDL, whereas specific milk-derived fatty acids (4:0–10:0, 14:0 in diet; 15:0, 17:0 in serum lipids) correlated with fewer sdLDL particles.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 15226461",
+          "result_count": 1,
+          "summary": "Retrieved PubMed record and abstract for Sjogren et al. (2004, J Nutr, PMID 15226461)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0798",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Faithfully reports the cross-sectional Swedish association between milk-derived fatty acids and fewer small dense LDL particles (while noting it is observational and found no strong association with total SFA intake)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2249",
+      "doi": "10.1016/s0026-0495(03)00029-5",
+      "pmid": "12800093",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/12800093/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Kim MK, Campos H (2003, Metabolism 52(6):693-8; PMID 12800093). Cross-sectional FFQ study of 414 randomly selected Costa Rican adults. Women had larger LDL size than men (263 vs 261 A). Larger LDL particles correlated with higher energy % from protein (P=0.005), animal fat (P=0.041), and trans FA (P<0.0001; +2.44 A per 1% trans FA in multivariate models, P=0.004), and lower carbohydrate (P=0.052).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 12800093",
+          "result_count": 1,
+          "summary": "Retrieved PubMed record and abstract for Kim & Campos (2003, Metabolism, PMID 12800093)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0798",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Peat accurately reports the cross-sectional correlations of protein, animal fat, and trans FA with larger LDL, but omits that women had larger LDL than men (263 vs 261 A) and fails to reconcile how atherogenic trans FA strongly predicted larger LDL if large LDL size confers heart-disease resistance."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2250",
+      "doi": "10.1093/ajcn/78.3.370",
+      "pmid": "12936917",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/12936917/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Mauger JF, Lichtenstein AH, Ausman LM, Jalbert SM, Jauhiainen M, et al. (2003, Am J Clin Nutr 78(3):370-5; PMID 12936917). Randomized 5-period crossover feeding trial (36 adults, 35-day periods, 30% fat with two-thirds as butter vs semiliquid/soft/stick margarine or shortening). Relative to butter, LDL peak particle size decreased dose-dependently with increasing dietary trans FAs (P < 0.001), while cholesterol in large and medium LDL also rose proportionately with trans FAs.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 12936917",
+          "result_count": 1,
+          "summary": "Retrieved PubMed record and abstract for Mauger et al. (2003, Am J Clin Nutr, PMID 12936917)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0798",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Accurately reflects that LDL peak particle size was larger on the butter diet than on higher-trans hydrogenated fat diets in this 35-day crossover RCT, though authors focus on trans FA harm rather than endorsing butter as cardioprotective."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2251",
+      "doi": "10.1093/ajcn/80.4.855",
+      "pmid": "15447890",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/15447890/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Ballesteros MN, Cabrera RM, Saucedo Mdel S, Fernandez ML (2004, Am J Clin Nutr 80(4):855-61; PMID 15447890). Randomized crossover trial in 54 Mexican children (8–12 y) consuming 2 whole eggs/d (+518 mg cholesterol) vs egg whites for 30 days. Hyperresponders (n=18) increased both LDL-C and HDL-C with unchanged LDL:HDL; all subjects increased LDL peak diameter (P<0.01) and decreased smaller LDL subfractions (P<0.01), shifting 5 children from pattern B to A.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 15447890",
+          "result_count": 1,
+          "summary": "Retrieved PubMed record and abstract for Ballesteros et al. (2004, Am J Clin Nutr, PMID 15447890)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0798",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Accurately quotes the authors' conclusion verbatim and faithfully reports that 2 eggs/day increased LDL peak diameter and reduced smaller LDL subfractions in this 30-day pediatric crossover trial."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2252",
+      "doi": "10.1016/j.metabol.2003.12.030",
+      "pmid": "15164336",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/15164336/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Herron KL, Lofgren IE, Sharman M, Volek JS, Fernandez ML (2004, Metabolism 53(6):823-30; PMID 15164336). Randomized 30-day crossover trial of eggs (+640 mg/d cholesterol) vs placebo in 27 premenopausal women and 25 men (18–50 y). Hyperresponders showed greater predominance of larger LDL-1 subclass during egg intake without decreased peak diameter. Crucially, premenopausal women had significantly LARGER LDL peak diameter than men (26.78 vs 26.52 nm, P < 0.005), AND neither sex, cholesterol response, nor diet affected LDL susceptibility to oxidation (P > 0.5).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Herron[au] AND 2004[dp] AND LDL[tiab] AND cholesterol[tiab]",
+          "result_count": 1,
+          "summary": "Retrieved PubMed record and abstract for Herron et al. (2004, Metabolism, PMID 15164336)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0798",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "both",
+          "fidelity_note": "Although Herron et al. support larger LDL-1 predominance in hyperresponders on an egg diet, two direct findings in the same abstract contradict Peat's claim on both axes: (1) premenopausal women (high endogenous estrogen) had significantly LARGER LDL peak diameter than men (26.78 vs 26.52 nm, P < 0.005), contradicting Peat's estrogen-shrinks / androgen-enlarges LDL claim; and (2) despite LDL subclass and diameter differences, LDL susceptibility to oxidation was completely unaffected by sex, diet, or response classification (P > 0.5), directly contradicting Peat's core surface-area-to-oxidation mechanism."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3605",
+      "doi": "10.1016/0014-5793(73)80721-5",
+      "pmid": "4268492",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/4268492/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Bibliographic indexing confirmed in PubMed (PMID 4268492) and OpenAlex (DOI 10.1016/0014-5793(73)80721-5): Houck JC, Hennings H (1973, FEBS Lett 32(1):1-8), 'Chalones. Specific endogenous mitotic inhibitors.' No abstract indexed in PubMed or OpenAlex.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 4268492",
+          "result_count": 1,
+          "summary": "Confirmed PubMed metadata record (PMID 4268492, DOI 10.1016/0014-5793(73)80721-5) with no abstract."
+        },
+        {
+          "tool_or_db": "OpenAlex / search_web",
+          "query": "DOI 10.1016/0014-5793(73)80721-5; Houck Hennings 1973 Chalones FEBS Letters",
+          "result_count": 1,
+          "summary": "Confirmed review bibliographic record in OpenAlex; no abstract text available without publisher access."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0970",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Metadata only in PubMed (PMID 4268492) and OpenAlex with no peer-reviewed abstract or accessible full text retrieved; cannot verify exact experimental claims about circulating organ-specific mitotic inhibitors."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3606",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Historical monograph verified via bibliographic catalogs: G. R. de Beer, 'An Introduction to Experimental Embryology' (Oxford: Clarendon Press, 1926). Full text not retrieved.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"An Introduction to Experimental Embryology\" \"de Beer\" 1926 Oxford neurobiotaxis",
+          "result_count": 5,
+          "summary": "Confirmed bibliographic existence of de Beer's 1926 Oxford University Press monograph; full text not retrieved."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0970",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Historical 1926 monograph verified bibliographically only; full text not retrieved to verify specific claims regarding neurobiotaxis or trophic differentiation."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3607",
+      "doi": "10.1111/j.1469-185X.1927.tb00605.x",
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": "https://doi.org/10.1111/j.1469-185X.1927.tb00605.x",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Bibliographic indexing confirmed in OpenAlex (DOI 10.1111/j.1469-185X.1927.tb00605.x): de Beer GR (1927, Biol Rev 2(2):137-197), 'The mechanics of vertebrate development.' No abstract or open full text available.",
+      "search_logs": [
+        {
+          "tool_or_db": "OpenAlex / search_web",
+          "query": "DOI 10.1111/j.1469-185X.1927.tb00605.x; \"The mechanics of vertebrate development\" de Beer 1927 Biological Reviews",
+          "result_count": 1,
+          "summary": "Confirmed 1927 Biological Reviews DOI and title via OpenAlex; no abstract or open full text accessible."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0970",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Metadata only in OpenAlex (DOI 10.1111/j.1469-185X.1927.tb00605.x); full text not retrieved to verify exact treatment of Ariëns Kappers's neurobiotaxis concept."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3608",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Historical book chapter verified bibliographically: Rita Levi-Montalcini, 'Neuronal regeneration in vitro,' pp. 54–65 in W. F. Windle (ed.), 'Regeneration in the Central Nervous System' (Springfield, IL: Charles C. Thomas, 1955). Full text not retrieved.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Neuronal regeneration in vitro\" \"Levi-Montalcini\" Windle 1955 \"Regeneration in the Central Nervous System\"",
+          "result_count": 5,
+          "summary": "Confirmed bibliographic record for Windle (1955) edited volume and Levi-Montalcini's NGF in vitro work; chapter full text not retrieved."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0970",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Historical 1955 book chapter verified bibliographically only; full text not retrieved."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3609",
+      "doi": "10.1016/j.juro.2006.11.047",
+      "pmid": "17382780",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/17382780/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Woo LL, Hijaz A, Kuang M, Penn MS, Damaser MS, Rackley RR (2007, J Urol 177(4):1568-72; PMID 17382780). In a rat model of childbirth injury/focal hypoxia via vaginal distention (n=16), RT-PCR showed MCP-3 mRNA increased 20-fold/6-fold in urethra and 8-fold/4-fold in vagina immediately and at 24 h, with NO change in bladder or rectum. Conversely, stromal derived factor-1 (SDF-1) was significantly UNDER-EXPRESSED immediately after distention in all tissues. Actual stem-cell recruitment from the bloodstream was not demonstrated ('under investigation').",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 17382780",
+          "result_count": 1,
+          "summary": "Retrieved PubMed record and abstract for Woo et al. (2007, J Urol, PMID 17382780)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0970",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports mechanical vaginal distention (associated with focal tissue hypoxia) increasing MCP-3 mRNA in rat urethra and vagina, but Peat extrapolates this to claim stretching causes actual recruitment of blood-borne cells and resident cell proliferation—neither of which Woo et al. measured—while omitting that bladder/rectum MCP-3 was unchanged and canonical homing chemokine SDF-1 was significantly downregulated in all tissues."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3884",
+      "doi": "10.1016/j.nano.2008.07.002",
+      "pmid": "18824415",
+      "pmcid": "PMC2820397",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/18824415/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Birukova AA, Arce FT, Moldobaeva N, Dudek SM, Garcia JG, Lal R, Birukov KG (2009, Nanomedicine 5(1):30-41; PMID 18824415). Atomic force microscopy force mapping of pulmonary endothelial monolayers showed barrier-disruptive agonists (thrombin, VEGF, H2O2) increased endothelial permeability by disrupting cell junctions, inducing actomyosin stress fibers, and INCREASING central cell stiffness/contraction, whereas barrier-protective agents (OxPAPC, HGF, iloprost) enhanced peripheral actin/adherens junctions and abolished thrombin-induced permeability.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 18824415",
+          "result_count": 1,
+          "summary": "Retrieved PubMed record and abstract for Birukova et al. (2009, Nanomedicine, PMID 18824415)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1025",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "mechanism",
+          "fidelity_note": "Directly contradicts Peat's mechanism that 'the failure of contraction is caused by the same structural changes that increase permeability': Birukova et al. demonstrate in pulmonary vascular endothelium that increased permeability is driven by INCREASED central actomyosin contraction and stress-fiber stiffness (not contractile failure), and do not study intestinal smooth muscle or constipation."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3885",
+      "doi": "10.1055/s-2007-999025",
+      "pmid": "8944415",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8944415/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Garcia JG, Verin AD, Schaphorst KL (1996, Semin Thromb Hemost 22(4):309-15; PMID 8944415). Review of thrombin-mediated vascular endothelial barrier dysfunction. Thrombin increases vascular permeability by activating MLCK (via Ca2+ and PKC) to phosphorylate myosin light chain (MLC) and INCREASE centripetal endothelial cell contraction, pulling open interendothelial gaps; conversely, MLC dephosphorylation and relaxation reverse permeability.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 8944415",
+          "result_count": 1,
+          "summary": "Retrieved PubMed record and abstract for Garcia et al. (1996, Semin Thromb Hemost, PMID 8944415)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1025",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "mechanism",
+          "fidelity_note": "Peat explicitly cites Garcia et al. (1996) for smooth-muscle contractile failure sharing the same structural mechanism as increased permeability, yet Garcia et al. describe the exact opposite cellular mechanism: active endothelial cell CONTRACTION (via MLCK activation and MLC phosphorylation) increases vascular permeability, whereas relaxation/MLC dephosphorylation closes gaps."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3886",
+      "doi": null,
+      "pmid": "10737542",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/10737542/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Gosling JA, Kung LS, Dixon JS, Horan P, Whitbeck C, Levin RM (2000, J Urol 163(4):1349-56; PMID 10737542). Rabbit urinary bladders subjected to 1–70 days of mechanical partial outlet obstruction developed detrusor smooth muscle hypertrophy, progressive loss of nerve- and carbachol-evoked contractility, disorganized myofilaments, axonal degeneration, and swollen mitochondria consistent with bladder-wall ischemia. No lymphatic vessels, intestine, aspirin, prostaglandin inhibitors, or antihistamines were studied.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 10737542",
+          "result_count": 1,
+          "summary": "Retrieved PubMed record and abstract for Gosling et al. (2000, J Urol, PMID 10737542)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1025",
+          "citation_fidelity": "misrepresents",
+          "contradiction_axis": "none",
+          "fidelity_note": "Peat explicitly cites Gosling et al. (2000) both for permeability-coupled smooth-muscle contractile failure and for anti-inflammatory agents (aspirin/antihistamines) restoring lymphatic smooth-muscle contractility; in reality, Gosling et al. studied only mechanical partial urinary bladder outlet obstruction in rabbits and did not evaluate intestinal inflammation, lymphatic vessels, aspirin, or antihistamines."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3887",
+      "doi": null,
+      "pmid": "3510914",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/3510914/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Miller FN, Sims DE (1986, Fed Proc 45(2):84-8; PMID 3510914). Review of histamine- and bradykinin-induced macromolecular leakage in small venules. Proposes that active contraction of vascular endothelial cells or pericytes opens interendothelial gaps to allow macromolecular leakage, explicitly stating: 'This component does not appear to be the vascular smooth muscle itself.'",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 3510914",
+          "result_count": 1,
+          "summary": "Retrieved PubMed record and abstract for Miller & Sims (1986, Fed Proc, PMID 3510914)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1025",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "mechanism",
+          "fidelity_note": "Directly contradicts Peat's mechanism that smooth-muscle contractile failure shares the structural change increasing permeability: Miller & Sims attribute venular macromolecular leakage to ACTIVE contraction of endothelial cells or pericytes, explicitly excluding smooth muscle ('does not appear to be the vascular smooth muscle itself')."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3888",
+      "doi": "10.1080/10739680600556902",
+      "pmid": "16627364",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/16627364/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Plaku KJ, von der Weid PY (2006, Microcirculation 13(3):219-27; PMID 16627364). In isolated mesenteric lymphatic vessels from cow's milk-sensitized guinea pigs, beta-lactoglobulin-triggered mast cell degranulation released histamine, which via H1 receptors increased lymphatic constriction frequency and reduced constriction amplitude (potentially impairing edema clearance). Pretreatment with H1 antagonist pyrilamine attenuated the response, whereas thromboxane A2 antagonist (SQ 29548) and 5-lipoxygenase inhibitor (caffeic acid) had no significant effect.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 16627364",
+          "result_count": 1,
+          "summary": "Retrieved PubMed record and abstract for Plaku & von der Weid (2006, Microcirculation, PMID 16627364)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1025",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports H1-histamine impairment of mesenteric lymphatic pumping (partially reversed by pyrilamine) in an allergic guinea-pig in vitro preparation, but Peat extrapolates this to human chronic constipation and aspirin/prostaglandin inhibition (note thromboxane/5-LOX blockers failed and aspirin was not tested)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3889",
+      "doi": "10.1159/000135699",
+      "pmid": "18520157",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/18520157/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Schouten B, van Esch BC, Hofman GA, van den Elsen LW, Willemsen LE, Garssen J (2008, Int Arch Allergy Immunol 147(2):125-34; PMID 18520157). Mice orally sensitized to cow's milk casein or whey with cholera toxin adjuvant showed acute allergic skin swelling and colonic mast cell degranulation in both groups, whereas reduced colonic isometric smooth muscle contraction occurred only in casein-sensitized mice.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 18520157",
+          "result_count": 1,
+          "summary": "Retrieved PubMed record and abstract for Schouten et al. (2008, Int Arch Allergy Immunol, PMID 18520157)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1025",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Shows reduced colonic isometric contraction in an experimental mouse cow's-milk casein allergy model (with cholera toxin adjuvant), which Peat extrapolates to general human chronic constipation and permeability-driven edema without testing bowel edema, aspirin, or antihistamines (and whey-allergic mice had colonic mast cell degranulation without hypocontractility)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-4232",
+      "doi": "10.1351/pac198961111955",
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": "https://doi.org/10.1351/pac198961111955",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Bibliographic indexing confirmed in OpenAlex (DOI 10.1351/pac198961111955): Derjaguin BV (1989, Pure & Appl Chem 61(11):1955-1958), 'Influence of surface forces on the formation of structural peculiarities of the boundary layers of liquids and boundary phases.' IUPAC PDF returned HTTP 403 and no scientific abstract is indexed in OpenAlex.",
+      "search_logs": [
+        {
+          "tool_or_db": "OpenAlex / search_web",
+          "query": "DOI 10.1351/pac198961111955; \"Influence of surface forces on the formation of structural peculiarities\" Derjaguin 1989",
+          "result_count": 1,
+          "summary": "Confirmed 1989 Pure Appl Chem bibliographic record (DOI 10.1351/pac198961111955); IUPAC PDF returned HTTP 403 and no abstract text available."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1070",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Metadata only in OpenAlex (DOI 10.1351/pac198961111955); full text and abstract could not be retrieved to verify Peat's quoted boundary-layer sentence or extrapolation to cellular fields."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-4233",
+      "doi": "10.1021/ja01188a030",
+      "pmid": "18876983",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/18876983/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Refers broadly to Alexandre Rothen's Rockefeller Institute thin-film papers (e.g., Rothen A, 1947, J Biol Chem PMID 20281653 'On the mechanism of enzymatic activity'; Rothen A, 1948, J Am Chem Soc PMID 18876983 / DOI 10.1021/ja01188a030 'Long range enzymatic action on films of antigen'; Rothen A, 1950, Science PMID 14781745). Bibliographic records confirmed in PubMed and OpenAlex, but no peer-reviewed abstracts or full texts are indexed in PubMed/OpenAlex.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Rothen[au] AND (1945[dp]:1955[dp]); Rothen[au] AND (films[ti] OR \"long-range\"[ti] OR \"immunological\"[ti] OR enzymatic[ti])",
+          "result_count": 8,
+          "summary": "Confirmed bibliographic records for Rothen's 1947–1950 thin-film papers (PMIDs 20281653, 18876983, 14781745), all lacking abstracts in PubMed."
+        },
+        {
+          "tool_or_db": "OpenAlex / search_web",
+          "query": "DOI 10.1021/ja01188a030; \"Alexandre Rothen\" \"long-range\" enzyme thin film formvar 1946 1947 1948",
+          "result_count": 5,
+          "summary": "Confirmed Rothen's 1946–1948 Rockefeller thin-film studies bibliographically; original paper texts not retrieved."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1070",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Historical 1946–1948 papers verified at metadata level only in PubMed/OpenAlex with no retrievable abstracts or full texts; no single paper is cited in Peat's bibliography."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-4234",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "unretrievable",
+      "source_findings_summary": "Unpublished personal recollection by Ray Peat of a 1968 University of Oregon hallway micrograph display by Andrew Bajer depicting sodium vapor condensing over quartz through formvar. PubMed and web searches returned zero matching publications by A. S. Bajer (web hits only echo Ray Peat's own essay).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Bajer[au] AND (quartz[tiab] OR sodium[tiab] OR formvar[tiab])",
+          "result_count": 0,
+          "summary": "Zero relevant hits for Andrew S. Bajer (only an unrelated 2015 rat alcohol paper by B. Bajer)."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Andrew Bajer\" OR \"A. S. Bajer\" quartz formvar sodium vapor electron micrograph 1968 OR Distler amorphous film crystal",
+          "result_count": 5,
+          "summary": "No published paper by Andrew Bajer found; all web mentions of the sodium-vapor/quartz/formvar hallway micrograph originate solely from Ray Peat's essay."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1070",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Unpublished 1968 hallway micrograph display recalled from memory; no peer-reviewed record or retrievable primary document exists."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-4235",
+      "doi": "10.1083/jcb.127.1.117",
+      "pmid": "7929557",
+      "pmcid": "PMC2120190",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7929557/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Brown MJ, Loew LM (1994 [mis-dated 1964 by Peat], J Cell Biol 127(1):117-28; PMID 7929557). Murine fibroblasts (NIH 3T3, SV101) exposed to externally applied direct-current electric fields migrated toward the cathode independently of extracellular or cytosolic Ca2+, via lateral electrophoretic redistribution of plasma membrane adhesion glycoproteins (Con A receptors and fibronectin-binding integrins) toward the cathode.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Brown[au] AND Loew[au] AND \"fibroblast locomotion\"[ti]",
+          "result_count": 1,
+          "summary": "Retrieved PubMed record and abstract for Brown & Loew (1994, J Cell Biol, PMID 7929557; correcting Peat's 1964 typo)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1070",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Demonstrates fibroblast galvanotaxis under an externally applied DC electric field via lateral redistribution of plasma-membrane adhesion glycoproteins (integrins/Con A receptors), NOT spontaneous phase-boundary potentials projecting through continuous amorphous polymer films; also mis-dated 1964 instead of 1994 in Peat's bibliography."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-4236",
+      "doi": "10.1038/2081183a0",
+      "pmid": "5331254",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/5331254/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Bibliographic indexing confirmed in PubMed (PMID 5331254) and OpenAlex (DOI 10.1038/2081183a0): Carter SB (1965, Nature 208(5016):1183-7), 'Principles of cell motility: the direction of cell movement and cancer invasion.' No abstract or open full text in PubMed, OpenAlex, or EuropePMC.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Carter[au] AND 1965[dp] AND \"cell motility\"[ti]",
+          "result_count": 1,
+          "summary": "Confirmed PubMed metadata record (PMID 5331254, DOI 10.1038/2081183a0) with no abstract."
+        },
+        {
+          "tool_or_db": "OpenAlex / search_web",
+          "query": "DOI 10.1038/2081183a0; \"Principles of cell motility\" Carter 1965 Nature",
+          "result_count": 2,
+          "summary": "Confirmed Nature 1965 bibliographic record; no abstract or open full text accessible."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1070",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Metadata only in PubMed (PMID 5331254) and OpenAlex; original text not retrieved to verify primary details (note also that Peat describes 'gold' rather than Carter's metallic palladium-on-cellulose-acetate setup, and the formvar-overlay experiment is attributed to an unnamed third party)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-4237",
+      "doi": "10.1038/213256a0",
+      "pmid": "6030602",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/6030602/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Bibliographic indexing confirmed in PubMed (PMID 6030602) and OpenAlex (DOI 10.1038/213256a0): Carter SB (1967, Nature 213(5073):256-60), 'Haptotaxis and the mechanism of cell motility.' No abstract or open full text in PubMed, OpenAlex, or EuropePMC.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Carter[au] AND 1967[dp] AND Haptotaxis[ti]",
+          "result_count": 1,
+          "summary": "Confirmed PubMed metadata record (PMID 6030602, DOI 10.1038/213256a0) with no abstract."
+        },
+        {
+          "tool_or_db": "OpenAlex / search_web",
+          "query": "DOI 10.1038/213256a0; \"Haptotaxis and the mechanism of cell motility\" Carter 1967 Nature",
+          "result_count": 2,
+          "summary": "Confirmed Nature 1967 bibliographic record; no abstract or open full text accessible."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1070",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Metadata only in PubMed (PMID 6030602) and OpenAlex; original text not retrieved to verify primary experimental details."
+        }
+      ]
+    }
+  ]
+}

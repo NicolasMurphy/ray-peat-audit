@@ -1,0 +1,970 @@
+{
+  "sources": [
+    {
+      "source_id": "SRC-1216",
+      "doi": "10.1093/carcin/20.11.2075",
+      "pmid": "10545408",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/10545408/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Garbled concatenated reference in Peat's 'gelatin' essay merging two unrelated papers onto one line: (1) Rose ML, Cattley RC, Dunn C, Wong V, Li X, Thurman RG (1999, Carcinogenesis 20(11):2075-2081; PMID 10545408; DOI 10.1093/carcin/20.11.2075), showing 5% dietary glycine inhibited WY-14,643-induced hepatic tumor progression by 23-80% in male F344 rats at 51 weeks; and (2) Simpson RK Jr, Gondo M, Robertson CS, Goodman JC (1995, Neurochem Res 20(10):1203-1210; PMID 8746806; DOI 10.1007/BF00995384), showing 4-hour cisterna magna intrathecal infusion of 100 uM glycine (as well as D-serine and MK-801) depressed posterior tibial H-reflexes in rabbits with acute ischemic spinal cord injury, whereas strychnine heightened H-waves.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 10545408,8746806",
+          "result_count": 2,
+          "summary": "Retrieved verified PubMed abstracts for both concatenated papers: Rose et al. 1999 (PMID 10545408) and Simpson et al. 1995 (PMID 8746806)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0651",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Rose et al. (1999) concerns rat liver tumors (unrelated to neurology), while the concatenated Simpson et al. (1995) study tested direct intrathecal cisterna magna CSF infusion of 100 uM glycine in rabbits with acute ischemic spinal cord injury; Peat extrapolates direct intrathecal rabbit electrophysiology to oral dietary glycine/gelatin alleviating clinical human multiple sclerosis and spinal cord injury spasticity."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1231",
+      "doi": "10.1002/ana.410440219",
+      "pmid": "9708551",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9708551/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "de Koning TJ, Duran M, Dorland L, Gooskens R, Van Schaftingen E, Jaeken J, Poll-The BT (1998, Ann Neurol 44(2):261-265; PMID 9708551; misspelled 'de Kooning' in Peat's reference list). Case report of 2 siblings with 3-phosphoglycerate dehydrogenase (3-PGDH) deficiency, a rare congenital inborn error of L-serine biosynthesis causing microcephaly, psychomotor retardation, and intractable seizures. Oral L-serine up to 500 mg/kg/day alone was insufficient; adding oral glycine 200 mg/kg/day abolished seizures and resolved EEG abnormalities over 6 months.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 9708551",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract for de Koning et al. 1998 (PMID 9708551)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0651",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Reports targeted high-dose metabolic replacement (500 mg/kg/day L-serine + 200 mg/kg/day glycine) in 2 siblings with a rare genetic defect of de novo serine/glycine synthesis (3-PGDH deficiency); Peat extrapolates this specific biosynthetic-deficiency replacement therapy to general antiepileptic protection from dietary glycine/gelatin."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1232",
+      "doi": "10.1007/BF00968081",
+      "pmid": "6442397",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/6442397/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Split reference entry (first half; companion journal metadata in SRC-1233) for Toth E, Lajtha A (1984, Neurochem Res 9(12):1711-1718; PMID 6442397). In mouse seizure models, exogenous glycine potentiated phenobarbital and phenytoin (Dilantin) in DBA/2 audiogenic and 3-mercaptopropionic acid (3-MPA) seizures, only slightly potentiated phenobarbital in pentylenetetrazol (PTZ) seizures, failed to rescue phenytoin in PTZ seizures, and did not potentiate valproic acid in 3-MPA seizures. Authors conclude glycine potentiates only certain anticonvulsants in certain seizure models.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Toth[au] AND Lajtha[au] AND glycine[ti] AND 1984[dp]",
+          "result_count": 2,
+          "summary": "Resolved split citation to Toth & Lajtha 1984 Neurochem Res 9:1711-1718 (PMID 6442397) with full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0651",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Preclinical mouse study showing selective potentiation of phenobarbital and phenytoin only in specific rodent seizure models (ineffective with valproate or PTZ+phenytoin); Peat extrapolates selective murine drug potentiation to broad clinical human antiepileptic efficacy of glycine/gelatin."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1233",
+      "doi": "10.1007/BF00968081",
+      "pmid": "6442397",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/6442397/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Split reference entry (journal/volume/page tail of SRC-1232): Toth E, Lajtha A (1984, Neurochem Res 9(12):1711-1718; PMID 6442397). Demonstrates exogenous glycine selectively potentiates phenobarbital and phenytoin in DBA/2 audiogenic and 3-mercaptopropionic acid mouse seizure models, but not valproic acid or phenytoin in pentylenetetrazol seizures.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Toth[au] AND Lajtha[au] AND glycine[ti] AND 1984[dp]",
+          "result_count": 2,
+          "summary": "Resolved orphan journal line 'Neurochem Res. 1984; 9:1711-1718' to Toth & Lajtha 1984 (PMID 6442397)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0651",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Second half of split reference to Toth & Lajtha (1984, PMID 6442397); preclinical mouse potentiation of selected anticonvulsants in specific models is extrapolated to broad human clinical epilepsy protection."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1234",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Raw Peat reference is 'Neurol. 1974; 24:392. Preliminary study of glycine administration in patients with spasticity. Barbeau A.'—a 1974 American Academy of Neurology conference abstract in Neurology Vol. 24, p. 392 that is not independently indexed in PubMed and whose verbatim abstract text is unavailable online. Note: automated database ingestion erroneously attached PMID 4470265 (Campanella G, Yamada K, Butterworth R, Barbeau A, 1974, Riv Patol Nerv Ment, an unrelated Italian paper on platelet C14-dopamine uptake in Parkinson's disease).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Barbeau[au] AND glycine[ti] AND spasticity[ti]",
+          "result_count": 0,
+          "summary": "Zero PubMed hits for Barbeau 1974 Neurology 24:392 meeting abstract; confirmed DB PMID 4470265 is a mis-mapped Italian Parkinson's platelet paper."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Preliminary study of glycine administration in patients with spasticity\" Barbeau 1974 Neurology",
+          "result_count": 3,
+          "summary": "Confirmed bibliographic existence of Barbeau A (1974, Neurology 24:392) conference abstract on oral glycine in spasticity via secondary citations, but no verbatim abstract or full text is retrievable."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0651",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Original 1974 Neurology conference abstract (Barbeau A, Neurology 24:392) is unindexed in PubMed and verbatim text could not be retrieved (DB PMID 4470265 is an unrelated Campanella/Barbeau Parkinson's platelet paper); fidelity cannot be verified from title/metadata alone."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1235",
+      "doi": "10.1001/archpsyc.56.1.29",
+      "pmid": "9892253",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9892253/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Heresco-Levy U, Javitt DC, Ermilov M, Mordel C, Silipo G, Lichtenstein M (1999, Arch Gen Psychiatry 56(1):29-36; PMID 9892253). Six-week double-blind, placebo-controlled crossover trial in 22 treatment-resistant schizophrenia patients adding high-dose oral glycine (0.8 g/kg/day, ~50-65 g/day) to ongoing antipsychotics. Produced 30% (+/-16%) reduction in PANSS negative symptoms (p<0.001) and 30% (+/-18%) improvement in BPRS total scores (p<0.001). Authors explicitly attribute clinical benefit to glycine functioning as an obligatory co-agonist at strychnine-insensitive NMDA receptor sites to augment excitatory glutamatergic neurotransmission, supporting the hypoglutamatergic hypothesis of schizophrenia.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 9892253",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract for Heresco-Levy et al. 1999 (PMID 9892253)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0651",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "mechanism",
+          "fidelity_note": "While this small 1999 crossover trial supported negative-symptom reduction at massive pharmacological doses (0.8 g/kg/day, ~50-65 g/day, far above dietary gelatin), its explicit mechanism directly contradicts Peat's proposed mechanism: Peat attributes glycine's CNS benefits to inhibitory, nerve-calming elevation of neuronal stimulation thresholds, whereas Heresco-Levy et al. explicitly state glycine works by augmenting excitatory NMDA-receptor glutamatergic neurotransmission as an obligatory co-agonist to treat NMDA hypofunction in schizophrenia."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3089",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Book monograph: Shanklin DR, Hodin J (1978/1979), Maternal Nutrition and Child Health, Charles C. Thomas Publisher, Springfield IL. Bibliographic existence confirmed in library catalogs and secondary reviews, but full text is not openly digitized or retrievable to verify specific statistics cited by Peat.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"archive.org\" (\"Nutrition Against Disease\" \"Roger Williams\" OR \"The Women and Their Pregnancies\" Niswander OR \"Maternal Nutrition and Child Health\" Shanklin)",
+          "result_count": 5,
+          "summary": "Confirmed bibliographic metadata of Shanklin & Hodin (C.C. Thomas, 1978/1979) monograph; no open full text available to verify Peat's specific quantitative claims."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0916",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Print monograph (Shanklin & Hodin, C.C. Thomas, 1978/1979) confirmed bibliographically, but full text could not be retrieved to audit fidelity against Peat's specific claims."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3118",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Advocacy handbook: National Association for Retarded Citizens (NARC, now The Arc), Prevention Handbook (1974). Historical public-health prevention pamphlet from the 1970s; bibliographic context confirmed, but verbatim handbook text is not digitized or retrievable online.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Prevention Handbook\" \"National Association for Retarded Citizens\" 1974 nutrition OR birth weight",
+          "result_count": 6,
+          "summary": "Confirmed 1970s NARC prevention publications discussed low birth weight and maternal nutrition, but verbatim 1974 Prevention Handbook text is not publicly retrievable."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0916",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "1974 NARC Prevention Handbook text could not be retrieved online; bibliographic context confirmed only."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3122",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Popular magazine article: Chase A (Feb 1975), 'Eugenics vs. Poor White Trash: The Great Pellagra Cover-Up', Psychology Today, pp. 83-86 (later expanded in The Legacy of Malthus, 1977). Bibliographic record confirmed, but verbatim 1975 magazine text is not openly retrievable to verify Peat's specific NINDS 'up to half of underweight children have IQ under 70' figure.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"The great pellagra cover-up\" Chase 1975 \"Psychology Today\" \"IQ under 70\" OR \"birth weight\"",
+          "result_count": 9,
+          "summary": "Confirmed bibliographic existence of Allan Chase's Feb 1975 Psychology Today article on pellagra/eugenics/malnutrition; full text not openly available to verify exact NINDS IQ quote."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0916",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Secondary popular magazine essay (Chase 1975, Psychology Today) could not be retrieved in full text to verify Peat's attributed NINDS IQ<70 statistic."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3123",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Monograph compendium: Niswander KR, Gordon M (eds.), U.S. Dept. of Health, Education, and Welfare / NINDS (1972), The Women and Their Pregnancies: The Collaborative Perinatal Study of the National Institute of Neurological Diseases and Stroke, W.B. Saunders Co., 540 pp. Bibliographic record confirmed, but full 540-page text is not freely retrievable online to verify Peat's attributed Social Security age-18 disability statistics (75% disabled before birth, 94% neurological).",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"The Women and Their Pregnancies\" Niswander Gordon 1972 HEW Saunders OR \"Social Security\" disability neurological",
+          "result_count": 7,
+          "summary": "Confirmed bibliographic record of Niswander & Gordon (1972, W.B. Saunders / HEW) Collaborative Perinatal Project report; full text not accessible online."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0916",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Full text of the 1972 HEW/Saunders Collaborative Perinatal Study monograph (Niswander & Gordon) could not be retrieved to verify Peat's attributed Social Security disability percentages."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3124",
+      "doi": "10.1203/00006450-196803000-00006",
+      "pmid": "5690662",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/5690662/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Wiener G, Rider RV, Oppel WC, Harper PA (1968, Pediatr Res 2(2):110-118; PMID 5690662; DOI 10.1203/00006450-196803000-00006), 'Correlates of low birth weight. Psychological status at eight to ten years of age.' Indexed in PubMed and OpenAlex (closed access) with no digitized abstract or open full text available; longitudinal Johns Hopkins cohort comparing LBW (<=2500 g) and full-term children at ages 8-10.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Wiener[au] AND 1968[dp] AND Pediatr Res[ta]",
+          "result_count": 1,
+          "summary": "Verified PubMed metadata for Wiener et al. 1968 (PMID 5690662, DOI 10.1203/00006450-196803000-00006); no abstract indexed."
+        },
+        {
+          "tool_or_db": "OpenAlex API",
+          "query": "https://api.openalex.org/works/https://doi.org/10.1203/00006450-196803000-00006",
+          "result_count": 1,
+          "summary": "Confirmed closed-access bibliographic record with no abstract_inverted_index."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Correlates of low birth weight: Psychological status at eight to ten years of age\" Wiener 1968 abstract OR results \"Pediatric Research\"",
+          "result_count": 3,
+          "summary": "Confirmed original 1968 Pediatric Research article lacked a formal abstract and is paywalled; cannot verify Peat's specific claim that abstract verbal reasoning and perceptual/motor integration correlated more closely with birth weight than with IQ."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0916",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "PubMed and OpenAlex confirm bibliographic metadata (PMID 5690662) with no abstract or open full text; Peat's specific statistical claim comparing birth-weight vs. IQ correlations for abstract verbal reasoning and perceptual-motor integration cannot be verified from metadata alone."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3125",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Book: Williams RJ (1971), Nutrition Against Disease: Environmental Prevention, Pitman Publishing Corp., New York. Popular/scientific nutrition book by biochemist Roger J. Williams; bibliographic metadata confirmed via Open Library/Archive catalogs, but full text is not openly retrievable to verify Peat's attributed 'at least a million babies a year substantially compromised' and 'few hundred thousand miscarriages' figures.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"archive.org\" (\"Nutrition Against Disease\" \"Roger Williams\" OR \"The Women and Their Pregnancies\" Niswander OR \"Maternal Nutrition and Child Health\" Shanklin)",
+          "result_count": 5,
+          "summary": "Confirmed bibliographic record of Roger J. Williams (1971, Pitman); full text borrow-restricted/unavailable for verbatim quote verification."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0916",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Full text of Roger Williams's 1971 book (Nutrition Against Disease) could not be retrieved to audit fidelity of Peat's attributed U.S. prenatal malnutrition and miscarriage counts."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3809",
+      "doi": "10.1007/BF00146266",
+      "pmid": "8104822",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8104822/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Casiglia E, Spolaore P, Ginocchio G, Ambrosio GB (1993, Eur J Epidemiol 9(3):293-297; PMID 8104822). General-population observational study finding that regular daily coffee drinkers (>=3 cups/day) had lower serum GGT, ALT, alkaline phosphatase, and serum bilirubin than non-drinkers or those drinking <3 cups/day. Authors hypothesize that liver enzymes are a target for caffeine in coffee.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 8104822",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract for Casiglia et al. 1993 (PMID 8104822)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1005",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports Peat's observation that regular coffee drinkers exhibit lower serum GGT, ALT, alkaline phosphatase, and bilirubin, and even echoes the authors' speculative hypothesis implicating caffeine (though the study is observational and did not isolate caffeine from non-caffeine coffee components)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3810",
+      "doi": "10.1016/0306-3623(94)00293-2",
+      "pmid": "8742516",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8742516/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Kröger H, Ehrlich W, Klewer M, Grätz R, Dietrich A, Miesel R (1996, Gen Pharmacol 27(1):167-170; PMID 8742516). Male NMRI mice given 500 mg/kg oral acetaminophen developed serum GOT and GPT elevation; co-injection with nicotinic acid amide, benzamide, caffeine, theophylline, or thymidine inhibited serum GOT/GPT release by 90-99%. Crucially, liver nuclear PARP activity was directly measured and 'remained essentially unchanged.'",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 8742516",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract for Kröger et al. 1996 (PMID 8742516)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1005",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "mechanism",
+          "fidelity_note": "Although co-injected caffeine markedly suppressed acetaminophen-induced serum transaminase release in male NMRI mice, Kröger et al. directly assayed hepatic nuclear PARP activity and explicitly reported that 'PARP-activity remained essentially unchanged'—directly refuting Peat's proposed mechanism that caffeine protects hepatocytes against acetaminophen by inhibiting stress-induced PARP activation."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3811",
+      "doi": "10.1093/carcin/19.8.1369",
+      "pmid": "9744531",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9744531/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Cavin C, Holzhäuser D, Constable A, Huggett AC, Schilter B (1998, Carcinogenesis 19(8):1369-1375; PMID 9744531). Dietary coffee-specific diterpenes cafestol and kahweol (2300-6200 ppm for 28-90 days) in male Sprague-Dawley rats inhibited aflatoxin B1 (AFB1) DNA-adduct binding by up to ~50% in hepatic S9/microsomal fractions via dual enzyme modulation: downregulating bioactivating CYP2C11/CYP3A2 and strongly inducing detoxifying glutathione S-transferase (GST Yc2).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 9744531",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract for Cavin et al. 1998 (PMID 9744531)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1005",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports the component of Peat's claim that coffee constituents (specifically the diterpenes cafestol and kahweol, not caffeine) protect against aflatoxin B1 genotoxicity in rats by inducing hepatic detoxifying enzymes (GST Yc2) and suppressing activating CYPs, although tested at high dietary ppm doses in rats using ex vivo S9 assays."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3812",
+      "doi": "10.1093/oxfordjournals.aje.a117062",
+      "pmid": "7909403",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7909403/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Kono S, Shinchi K, Imanishi K, Todoroki I, Hatsuse K (1994, Am J Epidemiol 139(7):723-727; PMID 7909403). Cross-sectional study of 2,494 male Japanese self-defense officials aged 48-56. Coffee consumption—but NOT green tea consumption—was inversely associated with serum GGT independently of BMI, alcohol, and smoking, with stronger inverse associations among heavier alcohol drinkers and smokers.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 7909403",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract for Kono et al. 1994 (PMID 7909403)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1005",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports that coffee intake inversely associates with serum GGT especially among heavier alcohol drinkers; notably, caffeinated green tea showed no inverse association with GGT, suggesting non-caffeine coffee components contribute beyond caffeine alone."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3813",
+      "doi": "10.1093/jn/129.7.1361",
+      "pmid": "10395599",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/10395599/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Sugiyama K, He P, Wada S, Saeki S (1999, J Nutr 129(7):1361-1367; PMID 10395599). Male Wistar rats fed powdered beverages (30 g/kg diet for 2 weeks) before D-galactosamine hepatotoxicity showed reduced plasma ALT vs. control (1155 IU/L): green tea (289), black tea (423), puerh (471), roasted green tea (626), oolong (676), coffee (829), cocoa (885). Crucially, organic-solvent fractionation showed the caffeine-containing fraction had NO significant hepatoprotective effect, whereas soluble dietary fiber fractions (and purified fibers like pectin, inulin, guar gum, hemicellulose, plus acetate) strongly suppressed liver injury.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 10395599",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract for Sugiyama et al. 1999 (PMID 10395599)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1005",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "mechanism",
+          "fidelity_note": "While whole powdered coffee modestly attenuated D-galactosamine-induced ALT elevation in rats (weaker than all teas tested), Sugiyama et al. explicitly fractionated the active constituents and demonstrated that the caffeine-containing fraction had NO significant hepatoprotective effect, attributing protection instead to soluble dietary fibers and acetate—directly contradicting Peat's attribution of hepatoprotection to caffeine."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3814",
+      "doi": "10.2486/indhealth.38.99",
+      "pmid": "10680318",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/10680318/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Nakanishi N, Nakamura K, Suzuki K, Tatara K (2000, Ind Health 38(1):99-102; PMID 10680318). Four-year prospective cohort of 1,221 liver-dysfunction-free Japanese male office workers aged 35-56. Coffee intake was independently and inversely associated with incident elevated serum AST/ALT (>=40, >=50, and >=60 IU/L; trend p=0.019, 0.002, 0.007) after adjusting for age, BMI, alcohol, and smoking.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 10680318",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract for Nakanishi et al. 2000 (PMID 10680318)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1005",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports lower prospective 4-year incidence of elevated serum AST/ALT among regular coffee drinkers in a prospective cohort (though observational and without isolating caffeine from whole coffee)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3919",
+      "doi": "10.1211/0022357023781",
+      "pmid": "15233871",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/15233871/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Chen RF, Shen YC, Huang HS, Liao JF, Ho LK, Chou YC, Wang WY, Chen CF (2004, J Pharm Pharmacol 56(7):915-919; PMID 15233871). In vitro human neutrophil bioassay testing synthetic anthracene/anthraquinone derivatives against PMA-induced superoxide anion production and short-term neutrophil cytotoxicity. Synthetic type I 9-acyloxy 1,5-dichloroanthracenes showed potent inhibition (IC50 6.3-33.9 uM), whereas reference emodin and type II/III anthraquinones showed only relatively minor (20-40%) inhibition, with no significant acute neutrophil cytotoxicity.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 15233871",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract for Chen et al. 2004 (PMID 15233871)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1027",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "In vitro human neutrophil study showing natural reference emodin had only relatively minor (20-40%) inhibition of PMA-induced superoxide and no acute neutrophil cytotoxicity; Peat extrapolates this narrow in vitro assay to claim emodin is a non-toxic systemic restorative metabolic adaptogen across organs."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3920",
+      "doi": "10.1016/j.neuropharm.2005.02.003",
+      "pmid": "15992585",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/15992585/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Gu JW, Hasuo H, Takeya M, Akasu T (2005, Neuropharmacology 49(1):103-111; PMID 15992585). In vitro rat hippocampal CA1 brain slices; bath-applied emodin (0.3-30 uM) depressed EPSPs, increased paired-pulse facilitation, and reduced miniature EPSP frequency without altering IPSPs. The effect was blocked by 8-CPT (adenosine A1 receptor antagonist) and adenosine deaminase, demonstrating emodin reduces presynaptic glutamate release via adenosine A1 receptor activation.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Gu[au] AND emodin[ti] AND 2005[dp]",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed record and abstract for Gu et al. 2005 (PMID 15992585)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1027",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Demonstrates in vitro presynaptic glutamate-release depression in rat hippocampal slices mediated by adenosine A1 receptor activation; Peat extrapolates this acute brain-slice electrophysiological effect to broad clinical antidepressant, anxiolytic, antipsychotic, and memory-enhancing adaptogenic actions via protein-electronic respiratory restoration."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3921",
+      "doi": "10.1007/BF00506246",
+      "pmid": "6514016",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/6514016/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Karbach U, Wanitschke R (1984, Naunyn Schmiedebergs Arch Pharmacol 327(4):336-341; PMID 6514016). Everted sacs of stripped rat colonic mucosa exposed to secretagogues under 2 cm and 7 cm serosal hydrostatic pressure. At 2 cm pressure, deoxycholic acid, bisacodyl, ethacrynic acid, and rhein abolished net fluid absorption. Paracellular permeability increased with deoxycholic acid, bisacodyl, and ethacrynic acid, but diminished under both rhein and cholera toxin. At 7 cm H2O, isotonic fluid moved toward the lumen in the presence of rhein, distinguishing secretagogues acting via paracellular vs. other secretory mechanisms.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 6514016",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract for Karbach & Wanitschke 1984 (PMID 6514016)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1027",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's narrow parenthetical observation that rhein reduced paracellular permeability and abolished net fluid absorption in isolated rat colonic mucosa—notably paralleling cholera toxin rather than showing benign barrier healing—but Peat extrapolates this ex vivo secretagogue assay to claim anthraquinones are non-irritating metabolic adaptogens that regulate cellular water via protein electronic states."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3922",
+      "doi": null,
+      "pmid": "15942676",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/15942676/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Li HL, Chen HL, Li H, Zhang KL, Chen XY, Wang XW, Kong QY, Liu J (2005, Int J Mol Med 16(1):41-47; PMID 15942676). In vitro LPS-stimulated RAW 264.7 mouse macrophages treated with 20 ug/mL emodin showed suppressed expression of TNF-alpha, iNOS, IL-10, IkappaB-alpha, IKK-alpha, and IKK-gamma, and reduced NF-kappaB nuclear translocation while increasing p105 precursor.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 15942676",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract for Li et al. 2005 (PMID 15942676)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1027",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports that 20 ug/mL emodin suppresses LPS-induced iNOS, TNF-alpha, and NF-kappaB activation in cultured mouse macrophages (while also suppressing anti-inflammatory IL-10), but Peat extrapolates high-concentration in vitro macrophage data to systemic clinical adaptogenic safety and protein electronic-state mechanisms."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3923",
+      "doi": "10.1089/jop.2006.0118",
+      "pmid": "17444804",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/17444804/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Lin HJ, Lai CC, Lee Chao PD, Fan SS, Tsai Y, Huang SY, Wan L, Tsai FJ (2007, J Ocul Pharmacol Ther 23(2):152-171; PMID 17444804). Proteomic and qPCR study of aloe-emodin sulfate/glucuronide metabolites in NMDA-treated retinal ganglion cells (RGCs) in vitro; metabolites reduced NMDA-induced RGC apoptosis and increased Cu-Zn superoxide dismutase (SOD) mRNA and protein alongside antioxidant/energy-related proteins.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 17444804",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract for Lin et al. 2007 (PMID 17444804)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1027",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "In vitro retinal ganglion cell study using aloe-emodin sulfate/glucuronide metabolites showing antioxidant Cu-Zn SOD elevation against NMDA excitotoxicity; extrapolated broadly to systemic clinical adaptogenic, neuropsychiatric, and anti-inflammatory claims for oral emodin/cascara."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3924",
+      "doi": "10.1016/j.jep.2007.05.004",
+      "pmid": "17572029",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/17572029/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Lu MC, Hsieh MT, Wu CR, Cheng HY, Hsieh CC, Lin YT, Peng WH (2007, J Ethnopharmacol 112(3):552-556; PMID 17572029). Rat passive-avoidance model of cycloheximide (CXM)-induced memory consolidation impairment; emodin attenuated CXM-induced amnesia, and this effect was amplified by 8-OH-DPAT (5-HT1A partial agonist) and ritanserin (5-HT2 antagonist) and reduced by scopolamine (muscarinic antagonist).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Lu[au] AND emodin[ti] AND 2007[dp]",
+          "result_count": 3,
+          "summary": "Retrieved verified PubMed record and abstract for Lu et al. 2007 (PMID 17572029)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1027",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Shows emodin attenuated chemically (cycloheximide)-induced passive-avoidance amnesia in rats via cholinergic/serotonergic receptor modulation; Peat extrapolates this single preclinical amnesia assay to clinical memory enhancement, psychiatric benefits, and restorative respiratory/electronic protein mechanisms."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-4106",
+      "doi": "10.1083/jcb.32.1.193",
+      "pmid": "10976210",
+      "pmcid": "PMC2107081",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/10976210/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Fleischer S, Fleischer B, Stoeckenius W (1967, J Cell Biol 32(1):193-208; PMID 10976210; PMCID PMC2107081). Electron microscopy of mitochondria depleted of >95% of lipids by aqueous acetone showed that thin-sectioned inner mitochondrial membranes retained a trilaminar unit-membrane profile, but the extracted membrane was wider and more variable in width, the outer mitochondrial membrane was LOST when 80-95% of lipids were extracted, inner membrane particles detached when >95% of lipids were removed, and succinate-cytochrome c reductase activity required restoration of lipid.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Fleischer[au] AND Stoeckenius[au] AND 1967[dp]",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed record and abstract for Fleischer et al. 1967 (PMID 10976210, PMCID PMC2107081)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1043",
+          "citation_fidelity": "misrepresents",
+          "contradiction_axis": "none",
+          "fidelity_note": "While Fleischer et al. observed a residual (widened and more variable) trilaminar profile in inner mitochondrial membranes after >95% aqueous-acetone lipid extraction, Peat selectively omits that lipid extraction destroyed the outer mitochondrial membrane (at 80-95% depletion), stripped inner membrane particles (>95%), and required lipid re-addition to restore respiratory enzyme function—overstating the result as showing 'intact' mitochondrial membranes governed solely by proteins without a lipid bilayer."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-4107",
+      "doi": "10.1016/0005-2736(69)90084-4",
+      "pmid": "5792241",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/5792241/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Morowitz HJ, Terry TM (1969, Biochim Biophys Acta 183(2):276-294; PMID 5792241; DOI 10.1016/0005-2736(69)90084-4), 'Characterization of the plasma membrane of Mycoplasma laidlawii. V. Effects of selective removal of protein and lipid.' Indexed in PubMed and OpenAlex (closed access) with no digitized abstract or open full text available.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Morowitz[au] AND Terry[au] AND 1969[dp]",
+          "result_count": 1,
+          "summary": "Verified PubMed metadata for Morowitz & Terry 1969 (PMID 5792241); no abstract indexed."
+        },
+        {
+          "tool_or_db": "OpenAlex API",
+          "query": "https://api.openalex.org/works/https://doi.org/10.1016/0005-2736(69)90084-4",
+          "result_count": 1,
+          "summary": "Confirmed closed-access BBA 1969 record with no digitized abstract."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Characterization of the plasma membrane of Mycoplasma laidlawii. V. Effects of selective removal of protein and lipid\" Morowitz Terry 1969 abstract",
+          "result_count": 2,
+          "summary": "Confirmed bibliographic record; no verbatim publisher abstract or open full text retrievable."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1043",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Bibliographic metadata verified (PMID 5792241), but verbatim abstract and full text of the 1969 BBA article are paywalled/unindexed and could not be retrieved for direct fidelity auditing."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-4109",
+      "doi": "10.1083/jcb.51.1.223",
+      "pmid": "5111876",
+      "pmcid": "PMC2108239",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/5111876/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Peracchia C, Robertson JD (1971, J Cell Biol 51(1):223-239; PMID 5111876; PMCID PMC2108239). Crayfish abdominal nerve cords fixed with aldehydes plus osmium during electrical stimulation, asphyxia, or disulfide-reducing-agent exposure displayed increased electron opacity and thickness of the unit membranes' dense strata in axon surface, ER, and outer mitochondrial membranes; abolished by SH-blockers (maleimide, N-ethylmaleimide) and reversed by H2O2, indicating unmasking of protein sulfhydryl (-SH) groups in sulfur-rich membrane proteins.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Peracchia[au] AND Robertson[au] AND 1971[dp]",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract for Peracchia & Robertson 1971 (PMID 5111876, PMCID PMC2108239)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1043",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Accurately reflects Peracchia & Robertson's demonstration that stimulation, asphyxia, and disulfide reducers increase osmiophilia of crayfish axonal unit membranes via unmasked protein -SH groups; however, Peat extrapolates this activity-dependent protein-SH contribution to claim osmium does not stain lipids and that unit membranes are not lipid bilayers (contrary to Robertson's own unit-membrane bilayer framework)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-4110",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Monograph: Bogolepov NN (1983), Ultrastructure of the Brain in Hypoxia, Mir Publishers, Moscow (English translation of 1979 Russian edition). Classic Soviet TEM monograph on cerebral ultrastructure under hypoxia; bibliographic metadata confirmed, but digitized full text is not openly retrievable to verify Peat's specific 'within 3 minutes of asphyxia' osmiophilia and protein-sulfhydryl attribution.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Ultrastructure of the Brain in Hypoxia\" Bogolepov 1983 Mir Moscow osmium OR osmiophilia",
+          "result_count": 7,
+          "summary": "Confirmed bibliographic record of Bogolepov (1983, Mir Moscow) monograph on hypoxic brain TEM; full text not openly available to verify exact claims."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1043",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Print monograph (Bogolepov 1983, Mir Moscow) confirmed bibliographically, but full text could not be retrieved to audit fidelity."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-4111",
+      "doi": "10.1016/0005-2736(71)90150-7",
+      "pmid": "5165434",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/5165434/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "James R, Branton D (1971, Biochim Biophys Acta 233(3):504-512; PMID 5165434; DOI 10.1016/0005-2736(71)90150-7). Abstract demonstrates that in osmium-fixed membranes, there is a decrease in freeze-fracture membrane fracture faces concomitant with an increase in the unsaturation of membrane fatty acids, indicating that both the number and position of double bonds in membrane fatty-acid chains are critical to the disappearance of membrane fracture faces after OsO4 fixation.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "James[au] AND Branton[au] AND 1971[dp]",
+          "result_count": 1,
+          "summary": "Verified PubMed metadata for James & Branton 1971 (PMID 5165434, DOI 10.1016/0005-2736(71)90150-7)."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"The correlation between the saturation of membrane fatty acids and the presence of membrane fracture faces after osmium fixation\" James Branton 1971 abstract",
+          "result_count": 2,
+          "summary": "Retrieved verified publisher abstract confirming loss of OsO4-fixed fracture faces depends critically on the number and position of double bonds in unsaturated membrane fatty acids."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1043",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "both",
+          "fidelity_note": "Peat cites James & Branton (1971) to argue freeze-fracture does not demonstrate a lipid bilayer and that osmium reacts with protein sulfhydryls rather than fatty-acid tails; yet James & Branton's own central finding—that osmium abolishes membrane fracture faces specifically in proportion to the number and position of double bonds in unsaturated membrane fatty acids—directly proves both that unfixed freeze-fracture cleaves along a hydrophobic fatty-acid bilayer interior and that osmium chemically cross-links unsaturated fatty-acid double bonds across the bilayer, directly negating Peat's phenomenon and mechanism."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-4112",
+      "doi": "10.1111/j.1365-2818.1974.tb03963.x",
+      "pmid": "4216636",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/4216636/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Nermut MV, Ward BJ (1974, J Microsc 102(1):29-39; PMID 4216636; DOI 10.1111/j.1365-2818.1974.tb03963.x). Freeze-fracture study of red blood cells showing that in unfixed cells the fracture plane ran between the leaflets of the plasma membrane (membrane-fractured) in 66% of cells and across cells (cross-fractured) in 34%; formaldehyde fixation raised cross-fracturing to 80% and osmium tetroxide raised it to 90%, while uranyl acetate had no effect. Authors conclude OsO4 and formaldehyde are useful fixatives for deliberately redirecting the fracture plane across membranes.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Nermut[au] AND Ward[au] AND 1974[dp]",
+          "result_count": 1,
+          "summary": "Verified PubMed metadata for Nermut & Ward 1974 (PMID 4216636)."
+        },
+        {
+          "tool_or_db": "OpenAlex API",
+          "query": "https://api.openalex.org/works/https://doi.org/10.1111/j.1365-2818.1974.tb03963.x",
+          "result_count": 1,
+          "summary": "Retrieved verbatim journal summary/abstract of Nermut & Ward 1974 confirming 66% inter-leaflet membrane fracture in unfixed RBCs vs. 80-90% cross-fracture after formaldehyde/OsO4 fixation."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1043",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "phenomenon",
+          "fidelity_note": "Peat cites Nermut & Ward (1974) as evidence that freeze-fracture does not demonstrate a lipid bilayer because osmium eliminates membrane fracture faces; yet Nermut & Ward's abstract explicitly affirms that in unfixed red blood cells 'the fracture plane ran between the leaflets of the plasma membrane' in 66% of cells and treats cross-linking fixation (formaldehyde up to 80%, OsO4 up to 90%) as a chemical cross-linking shift from inter-leaflet cleavage to cross-fracture, directly contradicting Peat's anti-bilayer inference."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-4170",
+      "doi": null,
+      "pmid": "10816932",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/10816932/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Starchenko MG, Vorob'ev VA, Kliucharev VA, Bekhtereva NP, Medvedev SV (2000, Fiziol Cheloveka 26(2):5-9; English transl. Human Physiology 26(2):125-129; PMID 10816932), '[The cerebral organization of creativity. I. The development of a psychological test].' Indexed in PubMed with Russian/English title only and no digitized abstract or open full text.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Starchenko[au] AND Bekhtereva[au] AND 2000[dp]",
+          "result_count": 2,
+          "summary": "Verified PubMed metadata for Starchenko et al. 2000 Part I (PMID 10816932) and Part II (PMID 11059148); neither has an indexed PubMed abstract."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"10.1007/BF02760070\" OR (\"Starchenko\" \"Human Physiology\" 2000 \"125\" \"creativity\") site:link.springer.com",
+          "result_count": 3,
+          "summary": "Confirmed English translation bibliographic citation (Human Physiology 26(2):125-129); no open verbatim abstract or full text retrievable."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1053",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Bibliographic metadata verified (PMID 10816932), showing Part I developed a psychological test of creativity rather than a clinical therapeutic trial, but verbatim abstract/full text is unavailable for formal fidelity scoring."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-4171",
+      "doi": "10.1007/BF01148177",
+      "pmid": "3099225",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/3099225/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Vasilevskii VN/NN (1986, Neurosci Behav Physiol 16(4):333-339; PMID 3099225). Theoretical neurophysiology paper building on N. P. Bekhtereva's theory of 'stable pathological states' and rigid vs. adaptable links in control systems; generalizes findings on biorhythm connectability and amplitude-frequency stability to support clinical biofeedback and functional biocontrol.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 3099225",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract for Vasilevskii 1986 (PMID 3099225)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1053",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Bekhtereva's conceptual framework of 'stable pathological states', rigid vs. adaptable links, and clinical biofeedback/functional biocontrol, but is a theoretical generalization that does not demonstrate semantic neural decoding, electrical bypass of seizure foci, or creativity normalizing systemic biochemistry."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-4172",
+      "doi": "10.1007/BF01148176",
+      "pmid": "3796809",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/3796809/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Bekhtereva NP, Medvedev SV, Krol EM (1986, Neurosci Behav Physiol 16(4):322-333; PMID 3796809). Deep-brain intracerebral electrode study measuring connectedness among distant human subcortical neuronal populations during monotonous mental activity; showed stable connectedness correlates with mental activity while individual links operate with varying degrees of rigidity or flexibility.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 3796809",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract for Bekhtereva et al. 1986 (PMID 3796809)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1053",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports that distant human deep-brain neuronal populations exhibit correlated connectivity with rigid vs. flexible links during monotonous mental tasks, but does not demonstrate decoding of specific semantic meanings/intentions, bypassing epileptic foci, or therapeutic effects of creativity."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-4173",
+      "doi": null,
+      "pmid": "3769753",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/3769753/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Bekhtereva NP, Gogolitsyn IuL, Pakhomov SV (1986, Dokl Akad Nauk SSSR 289(5):1276-1280; PMID 3769753), '[Physiologic role of changes in the human neuron discharge rate during a single mental act].' Russian-language 1986 Soviet academy paper indexed in PubMed with title/bibliographic metadata only; no abstract or open full text retrievable.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 3769753",
+          "result_count": 1,
+          "summary": "Verified PubMed metadata for Bekhtereva et al. 1986 (PMID 3769753); abstract is null."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Physiologic role of changes in the human neuron discharge rate during a single mental act\" Bekhtereva 1986 OR \"3769753\"",
+          "result_count": 3,
+          "summary": "Confirmed Russian bibliographic citation only; no digitized abstract or full text available."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1053",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "1986 Soviet Russian paper indexed in PubMed with metadata/title only (PMID 3769753); neither abstract nor full text could be retrieved."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-4174",
+      "doi": "10.1007/BF01186445",
+      "pmid": "3873628",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/3873628/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Bekhtereva NP (1985, Neurosci Behav Physiol 15(1):27-32; PMID 3873628; DOI 10.1007/BF01186445), 'Bioelectrical correlates of protective mechanisms of the brain.' Indexed in PubMed and OpenAlex (closed access SpringerLink translation) with no digitized abstract or open full text available.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 3873628",
+          "result_count": 1,
+          "summary": "Verified PubMed metadata for Bekhtereva 1985 (PMID 3873628, DOI 10.1007/BF01186445); abstract is null."
+        },
+        {
+          "tool_or_db": "OpenAlex API",
+          "query": "https://api.openalex.org/works/https://doi.org/10.1007/BF01186445",
+          "result_count": 1,
+          "summary": "Confirmed closed-access SpringerLink record with no abstract_inverted_index."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Bioelectrical correlates of protective mechanisms of the brain\" Bekhtereva 1985 abstract OR summary",
+          "result_count": 7,
+          "summary": "No verbatim publisher abstract or open full text retrievable."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1053",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Paywalled 1985 translation (PMID 3873628) lacks an indexed PubMed or OpenAlex abstract; verbatim content could not be retrieved for direct fidelity auditing."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-4175",
+      "doi": null,
+      "pmid": "6333995",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/6333995/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Bekhtereva NP, Dambinova SA, Gurchin FA, Smirnov VM, Korol'kov AV (1984, Fiziol Zh SSSR Im I M Sechenova 70(8):1092-1099; PMID 6333995). In Parkinsonian patients with indwelling subcortical electrodes, therapeutic electrical stimulation (TES) reduced muscular rigidity and produced mental activation and positive emotional response; post-TES CSF and blood total protein tended to normalize and 5-6 low-molecular-weight (<5000 Da) peptide fractions appeared that showed bioactivity on leech muscle.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 6333995",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract for Bekhtereva et al. 1984 (PMID 6333995)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1053",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Demonstrates that invasive subcortical therapeutic electrical stimulation in Parkinsonian patients reduced rigidity and altered CSF/blood <5000 Da peptide fractions; Peat extrapolates invasive DBS neurochemical shifts in Parkinson's disease to claim that exercising cognitive creativity (e.g., learning languages or general principles) restores biochemical and physiological systems."
+        }
+      ]
+    }
+  ]
+}

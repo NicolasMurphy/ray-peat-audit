@@ -1,0 +1,1898 @@
+{
+  "verdicts": [
+    {
+      "claim_id": "CLM-0454",
+      "proposed_mechanism": "Albumin binds absorbed toxins and fatty acids, selectively facilitating saturated fatty acid delivery while buffering PUFA toxicity, but heavy fatty-acid loading increases albumin's lipophilicity/urinary passage and directly injures renal tubulointerstitial tissue.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "animal_in_vivo",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat's composite claim combines a genuinely corroborated nephropathology finding with an overgeneralized view of physiological fatty acid transport. On the confirmed side, serum albumin is indeed the primary plasma carrier buffering free fatty acid (FFA) concentrations and protecting cells in vitro from detergent-like or transport-inhibitory effects of unbound unsaturated fatty acids ([Rhoads et al., 1982, J Neurochem](https://pubmed.ncbi.nlm.nih.gov/7062050/)), and in heavy proteinuria, albumin-bound FFAs—far more than delipidated albumin alone—aggravate renal tubulointerstitial inflammation, oxidative stress, and fibrosis in animal models and human proximal tubular cells ([Thomas & Schreiner, 1993, Am J Nephrol](https://pubmed.ncbi.nlm.nih.gov/8116691/); [Kamijo et al., 2002, Kidney Int](https://pubmed.ncbi.nlm.nih.gov/12371963/); [Ishola et al., 2006, Kidney Int](https://pubmed.ncbi.nlm.nih.gov/16837928/); [Liu & Lv, 2019, Adv Exp Med Biol](https://pubmed.ncbi.nlm.nih.gov/31399981/)). However, three major elements of Peat's claim are unsupported or contradicted: (1) albumin does not selectively deliver saturated fatty acids 'for fuel' while blocking unsaturated fats in vivo—Peat's own cited source ([Paris et al., 1978, Eur J Biochem](https://pubmed.ncbi.nlm.nih.gov/564268/)) tested supraphysiological palmitate:albumin molar ratios (7–10) in chick embryo cardiac cells, found the effect mimicked by Tween 40 detergent, and reported that albumin shifted fatty acids into esterified storage rather than demonstrating beta-oxidation; (2) delipidated albumin itself still provokes mild tubulointerstitial injury, mitogenesis, and osteopontin upregulation rather than being wholly benign ([Kamijo et al., 2002, Kidney Int](https://pubmed.ncbi.nlm.nih.gov/12371963/); [Arici et al., 2002, Nephrol Dial Transplant](https://pubmed.ncbi.nlm.nih.gov/12270980/); [Cobbs et al., 2018, Int J Physiol Pathophysiol Pharmacol](https://pubmed.ncbi.nlm.nih.gov/29593848/)); and (3) saturated fatty acids bound to albumin (palmitate-BSA) also directly drive proinflammatory osteopontin induction and cleavage in proximal tubular cells, not exclusively unsaturated fats ([Cobbs et al., 2018, Int J Physiol Pathophysiol Pharmacol](https://pubmed.ncbi.nlm.nih.gov/29593848/)).",
+      "mechanism_rationale": "Peat's mechanism is partially right regarding albumin buffering unbound fatty acids and albumin-bound FFAs driving proximal tubular injury, but wrong on both cellular uptake selectivity and glomerular filtration mechanics. In mammalian heart and metabolic tissues, physiological long-chain fatty acid uptake (both saturated and unsaturated) is governed by equilibrium dissociation from albumin combined with regulated transmembrane transporters such as CD36 rather than albumin selectively ferrying saturated fatty acids for oxidation ([Rose et al., 1989, Mol Cell Biochem](https://pubmed.ncbi.nlm.nih.gov/2779542/); [Kim & Dyck, 2016, Biochim Biophys Acta](https://pubmed.ncbi.nlm.nih.gov/26995462/)). In nephrotic kidney disease, albumin-bound FFAs (including oleate, linoleate, and saturated palmitate) amplify tubulointerstitial injury by provoking mitochondrial ROS generation while blunting SOD2/HO-1 defenses ([Ishola et al., 2006, Kidney Int](https://pubmed.ncbi.nlm.nih.gov/16837928/)), activating PKC-dependent fibronectin synthesis ([Arici et al., 2002, Nephrol Dial Transplant](https://pubmed.ncbi.nlm.nih.gov/12270980/)), and stimulating FFA-receptor/RAC1-mediated podocyte macropinocytosis that amplifies filtration-barrier injury ([Chung et al., 2015, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/25915582/)). Crucially, [Kamijo et al., 2002, Kidney Int](https://pubmed.ncbi.nlm.nih.gov/12371963/) did not demonstrate that FFA loading increases albumin's passive lipophilic filtration across the glomerular barrier; rather, FFA-replete BSA caused severe renal damage accompanied by greater endogenous mouse albuminuria while proximal tubular BSA reabsorption was unchanged.",
+      "field_first_primary_year": 1993,
+      "field_consensus_year": 2002,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "The confirmed core of Peat's claim—that albumin buffers toxic unbound fatty acids in vitro and that albumin-bound FFAs aggravate tubulointerstitial injury in heavy proteinuria—was already established in nephrology and biochemistry literature a decade or more before Peat's fats-functions-malfunctions essay (2011–2013, Wayback 2013-07-02) ([Rhoads et al., 1982, J Neurochem](https://pubmed.ncbi.nlm.nih.gov/7062050/); [Thomas & Schreiner, 1993, Am J Nephrol](https://pubmed.ncbi.nlm.nih.gov/8116691/); [Kamijo et al., 2002, Kidney Int](https://pubmed.ncbi.nlm.nih.gov/12371963/); [Ishola et al., 2006, Kidney Int](https://pubmed.ncbi.nlm.nih.gov/16837928/)). Subsequent studies further refined podocyte FFA-receptor macropinocytosis ([Chung et al., 2015, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/25915582/)) and confirmed that saturated palmitate on albumin is also tubulotoxic ([Cobbs et al., 2018, Int J Physiol Pathophysiol Pharmacol](https://pubmed.ncbi.nlm.nih.gov/29593848/)).",
+      "own_source_contradicts": "no",
+      "own_source_contradiction_count": 0,
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Paris et al., 1978, Eur J Biochem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/564268/",
+          "doi": "10.1111/j.1432-1033.1978.tb12088.x",
+          "pmid": "564268",
+          "pub_year": 1978,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Albumin enhanced saturable palmitate uptake only at supraphysiological FA:albumin ratios (7-10) via detergent-like monomer dispersion and increased esterified lipid storage rather than demonstrating oxidation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Rhoads et al., 1982, J Neurochem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7062050/",
+          "doi": "10.1111/j.1471-4159.1982.tb07898.x",
+          "pmid": "7062050",
+          "pub_year": 1982,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Serum albumin overcame monounsaturated oleic acid inhibition of synaptosomal Na+-dependent amino acid uptake.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Rose et al., 1989, Mol Cell Biochem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2779542/",
+          "doi": "10.1007/BF00223420",
+          "pmid": "2779542",
+          "pub_year": 1989,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Physiological cardiomyocyte palmitate uptake depends on free fatty acid concentration and membrane/albumin partitioning at physiological P/A ratios (0.03-2.5).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Thomas & Schreiner, 1993, Am J Nephrol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8116691/",
+          "doi": "10.1159/000168653",
+          "pmid": "8116691",
+          "pub_year": 1993,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Early landmark proposal and experimental evidence that tubular uptake of fatty acid-bearing albumin drives inflammatory tubulointerstitial injury in proteinuria.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kamijo et al., 2002, Kidney Int",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12371963/",
+          "doi": "10.1046/j.1523-1755.2002.00618.x",
+          "pmid": "12371963",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "In proteinuric mice, FFA-replete BSA caused severe tubulointerstitial damage versus mild damage with FFA-depleted BSA, without altering proximal tubular BSA uptake.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Arici et al., 2002, Nephrol Dial Transplant",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12270980/",
+          "doi": "10.1093/ndt/17.10.1751",
+          "pmid": "12270980",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "In human proximal tubular cells, delipidated albumin was mitogenic, oleate-albumin drove PKC-dependent fibronectin, and linoleate-albumin was cytotoxic.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ishola et al., 2006, Kidney Int",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16837928/",
+          "doi": "10.1038/sj.ki.5001629",
+          "pmid": "16837928",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Albumin-bound oleic acid exacerbated proximal tubular mitochondrial ROS and inflammatory IL-6 while suppressing SOD2 and HO-1.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Chung et al., 2015, J Clin Invest",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25915582/",
+          "doi": "10.1172/JCI79641",
+          "pmid": "25915582",
+          "pub_year": 2015,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Albumin-associated FFAs trigger FFA-receptor/Gbeta-gamma/RAC1 macropinocytosis in glomerular podocytes, amplifying nephrotic proteinuria.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kim & Dyck, 2016, Biochim Biophys Acta",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26995462/",
+          "doi": "10.1016/j.bbalip.2016.03.018",
+          "pmid": "26995462",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Reviews CD36-mediated transmembrane long-chain fatty acid transport as a primary regulator of myocardial lipid uptake and oxidation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Cobbs et al., 2018, Int J Physiol Pathophysiol Pharmacol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29593848/",
+          "doi": null,
+          "pmid": "29593848",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Demonstrates that both FFA-free albumin and especially saturated palmitate-bound albumin stimulate proinflammatory osteopontin expression and cleavage in proximal tubular cells.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Liu & Lv, 2019, Adv Exp Med Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31399981/",
+          "doi": "10.1007/978-981-13-8871-2_24",
+          "pmid": "31399981",
+          "pub_year": 2019,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Reviews proteinuria progression in CKD, identifying albumin-bound fatty acids, transferrin/iron, and tubular overload as key tubulotoxic mediators.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(albumin[ti] AND \"fatty acid\"[ti] AND uptake[ti]) AND (review[pt] OR \"CD36\"[tiab] OR \"palmitate\"[tiab] OR \"oleate\"[tiab])",
+          "result_count": 3,
+          "summary": "Retrieved Thomas & Schreiner 1993 (PMID 8116691) and Rose et al. 1989 cardiomyocyte partitioning study (PMID 2779542)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(albumin[ti] AND \"fatty acids\"[ti]) AND (tubulointerstitial[tiab] OR proteinuria[tiab] OR proximal[tiab])",
+          "result_count": 5,
+          "summary": "Retrieved Arici et al. 2002 (PMID 12270980), Ishola et al. 2006 (PMID 16837928), Chung et al. 2015 (PMID 25915582), and Cobbs et al. 2018 (PMID 29593848)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(CD36[ti] OR \"fatty acid transport\"[ti]) AND (albumin[tiab] OR cardiomyocyte[tiab] OR uptake[ti]) AND review[pt]",
+          "result_count": 4,
+          "summary": "Retrieved Kim & Dyck 2016 CD36 myocardial lipid uptake review (PMID 26995462) and Liu & Lv 2019 CKD proteinuria review (PMID 31399981)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0573",
+      "proposed_mechanism": "Elevated CO2 and low intrauterine O2 promote DNA/histone demethylation—potentially via controlled activation of demethylase enzymes—to erase restrictive stress/aging imprints and reprogram cells for developmental potential.",
+      "phenomenon_status": "refuted",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat's thesis that elevated intrauterine or lifelong tissue carbon dioxide (combined with low oxygen) erases limiting parental epigenetic imprints, activates DNA demethylases, enlarges newborn head size, and prevents aging or degenerative gene silencing is refuted by modern epigenetic biochemistry and clinical tissue studies. No primary biomedical evidence demonstrates that elevated carbon dioxide activates mammalian DNA demethylases, erases parental genomic imprints, or reverses age-related epigenetic silencing (PubMed searches for carbon dioxide plus DNA demethylation or genomic imprinting return only polymer-chemistry adsorbents, zero mammalian epigenetic mechanisms). Even more decisively, the oxygen half of Peat's hypothesis predicts the exact opposite of established biochemical reality: rather than activating DNA demethylation, low oxygen (hypoxia) directly INHIBITS active DNA demethylation and causes widespread promoter DNA HYPERMETHYLATION and gene silencing in human and mouse cells and patient tumors ([Thienpont et al., 2016, Nature](https://pubmed.ncbi.nlm.nih.gov/27533040/)). Far from preventing degenerative or neoplastic gene silencing, hypoxic epigenetic remodeling promotes transcriptional repression and malignant progression, including tumor-suppressor promoter hypermethylation and acute myeloid leukemia pathogenesis ([Thienpont et al., 2016, Nature](https://pubmed.ncbi.nlm.nih.gov/27533040/); [Batie et al., 2018, Biomedicines](https://pubmed.ncbi.nlm.nih.gov/29690561/); [Humphries et al., 2023, Clin Epigenetics](https://pubmed.ncbi.nlm.nih.gov/37705055/)).",
+      "mechanism_rationale": "Peat's proposed enzymatic mechanism—that low oxygen and high CO2 activate DNA/histone demethylases to erase restrictive imprints—is biochemically inverted. Active mammalian DNA demethylation is catalyzed by the ten-eleven translocation (TET1/2/3) family of Fe(II)- and 2-oxoglutarate-dependent dioxygenases, which strictly require molecular oxygen (O2) as a cosubstrate to oxidize 5-methylcytosine; consequently, oxygen shortage directly lowers TET catalytic activity and drives DNA hypermethylation independently of HIF or ROS, an effect reversed by restoring oxygenation ([Thienpont et al., 2016, Nature](https://pubmed.ncbi.nlm.nih.gov/27533040/); [Kao et al., 2016, J Clin Med](https://pubmed.ncbi.nlm.nih.gov/26861406/)). Similarly, while hypoxia transcriptionally induces certain Jumonji-C (JmjC) histone demethylases such as JMJD1A via HIF-1 ([Wellmann et al., 2008, Biochem Biophys Res Commun](https://pubmed.ncbi.nlm.nih.gov/18538129/)), JmjC histone demethylases are likewise O2-dependent 2-oxoglutarate dioxygenases whose catalytic turnover is constrained by oxygen availability, contributing to context-dependent chromatin repression under hypoxia ([Batie et al., 2018, Biomedicines](https://pubmed.ncbi.nlm.nih.gov/29690561/); [Yang et al., 2020, Int J Mol Sci](https://pubmed.ncbi.nlm.nih.gov/33142830/); [Fiorini & Schofield, 2024, Curr Opin Chem Biol](https://pubmed.ncbi.nlm.nih.gov/38330792/)). Meanwhile, neuronal activity-induced Gadd45b demethylation ([Wu & Sun, 2009, Sci Signal](https://pubmed.ncbi.nlm.nih.gov/19336837/)) is completely unrelated to CO2 or hypoxia, and there is zero evidence that CO2 directly activates TET or JmjC demethylases or erases parental genomic imprinting.",
+      "field_first_primary_year": 2008,
+      "field_consensus_year": 2016,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "In his 2011 co2 essay (Wayback 2011-02-25), Peat extrapolated speculatively from HIF-1 induction of histone demethylase JMJD1A ([Wellmann et al., 2008, Biochem Biophys Res Commun](https://pubmed.ncbi.nlm.nih.gov/18538129/)) and neuronal Gadd45b commentary ([Wu & Sun, 2009, Sci Signal](https://pubmed.ncbi.nlm.nih.gov/19336837/)) to advance an idiosyncratic CO2/hypoxia demethylase anti-aging hypothesis that epigenetics never adopted. Subsequent landmark biochemical work instead established the opposite relationship for DNA methylation: oxygen shortage directly impairs O2-dependent TET dioxygenases, causing DNA hypermethylation ([Thienpont et al., 2016, Nature](https://pubmed.ncbi.nlm.nih.gov/27533040/); [Batie et al., 2018, Biomedicines](https://pubmed.ncbi.nlm.nih.gov/29690561/)).",
+      "own_source_contradicts": "no",
+      "own_source_contradiction_count": 0,
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Wellmann et al., 2008, Biochem Biophys Res Commun",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18538129/",
+          "doi": "10.1016/j.bbrc.2008.05.150",
+          "pmid": "18538129",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Showed hypoxia upregulates histone H3K9 demethylase JMJD1A via HIF-1 (unrelated to CO2, DNA demethylation, or parental imprinting).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Wu & Sun, 2009, Sci Signal",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19336837/",
+          "doi": "10.1126/scisignal.264pe17",
+          "pmid": "19336837",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Perspective on neuronal activity-induced Gadd45b mediating promoter-specific DNA demethylation in adult neurogenesis; no CO2/hypoxia mechanism.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Thienpont et al., 2016, Nature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27533040/",
+          "doi": "10.1038/nature19081",
+          "pmid": "27533040",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Demonstrated in human and mouse cells and patient tumors that hypoxia directly reduces O2-dependent TET enzyme activity, causing promoter DNA hypermethylation rather than demethylation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kao et al., 2016, J Clin Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26861406/",
+          "doi": "10.3390/jcm5020024",
+          "pmid": "26861406",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Reviews TET 5mC dioxygenase regulation under hypoxia and its role in tumor progression/EMT rather than anti-aging reprogramming.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Batie et al., 2018, Biomedicines",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29690561/",
+          "doi": "10.3390/biomedicines6020047",
+          "pmid": "29690561",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Reviews how oxygen limitation constrains 2-oxoglutarate-dependent chromatin/DNA dioxygenases and drives hypoxia-induced transcriptional repression.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Yang et al., 2020, Int J Mol Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33142830/",
+          "doi": "10.3390/ijms21218162",
+          "pmid": "33142830",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Reviews O2-sensing 2-OG dioxygenases and HIF signaling in hypoxia-driven epigenetic remodeling and cancer.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Humphries et al., 2023, Clin Epigenetics",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37705055/",
+          "doi": "10.1186/s13148-023-01566-x",
+          "pmid": "37705055",
+          "pub_year": 2023,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Reviews how hypoxic microenvironments perturb DNA methylation and promote leukemogenesis in AML.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Fiorini & Schofield, 2024, Curr Opin Chem Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38330792/",
+          "doi": "10.1016/j.cbpa.2024.102428",
+          "pmid": "38330792",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Reviews catalytic O2 dependence of Fe(II)/2-oxoglutarate-dependent dioxygenases.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "hypoxia[ti] AND (\"DNA methylation\"[ti] OR \"TET\"[ti] OR hypermethylation[ti]) AND (oxygen[tiab] OR demethylase[tiab])",
+          "result_count": 5,
+          "summary": "Retrieved Thienpont et al. 2016 Nature (PMID 27533040), Kao et al. 2016 (PMID 26861406), and Humphries et al. 2023 (PMID 37705055)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"carbon dioxide\"[ti] AND (\"DNA methylation\"[tiab] OR demethylase[tiab] OR \"epigenetic\"[ti] OR \"imprinting\"[tiab])",
+          "result_count": 2,
+          "summary": "Returned only 2 molecularly imprinted polymer chemistry papers (zero biological studies linking CO2 to DNA demethylation or genomic imprinting)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(JmjC[tiab] OR \"histone demethylase\"[ti] OR \"TET\"[ti]) AND hypoxia[ti] AND review[pt]",
+          "result_count": 5,
+          "summary": "Retrieved Batie et al. 2018 (PMID 29690561), Yang et al. 2020 (PMID 33142830), and Fiorini & Schofield 2024 (PMID 38330792)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0703",
+      "proposed_mechanism": "Metal-catalyzed free-radical oxidation of unsaturated fats damages pancreatic/metabolic sulfhydryl enzymes (such as succinic dehydrogenase), so adequate protein, antioxidant trace elements/sulfhydryls, and heavy-metal chelation prevent diabetes.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat accurately recalls classical rodent toxicology findings on chemical alloxan diabetes, but over-extrapolates them into a generalized etiology and metal-chelation/PUFA-peroxidation model of human diabetes. On the confirmed side, exogenous sulfhydryl compounds (such as intravenous cysteine and glutathione given immediately before alloxan, [Lazarow, 1946, Proc Soc Exp Biol Med](https://pubmed.ncbi.nlm.nih.gov/20982524/)) and dithiol reagents ([Lenzen et al., 1990, Pharmacol Toxicol](https://pubmed.ncbi.nlm.nih.gov/2185463/)) genuinely protect rodents against acute alloxan-induced pancreatic beta-cell destruction (note Peat's 1947 Lazarow reference SRC-1470 is metadata-only/unretrievable, while Lazarow 1946 was retrieved via OpenAlex). Protein malnutrition—particularly maternal low-protein diets—also genuinely impairs pancreatic beta-cell development and increases susceptibility to lean type 2 diabetes in experimental and epidemiological settings ([Vipin et al., 2022, World J Diabetes](https://pubmed.ncbi.nlm.nih.gov/35432755/)). However, acute chemical antidotes to alloxan (a synthetic pyrimidine analog selectively imported via GLUT2 to induce experimental type 1-like beta-cell necrosis) do not demonstrate that human clinical diabetes is driven by heavy-metal-catalyzed oxidation of unsaturated fats or preventable by heavy-metal chelators ([Lenzen, 2008, Diabetologia](https://pubmed.ncbi.nlm.nih.gov/18087688/); [Radenković et al., 2016, J Pharmacol Toxicol Methods](https://pubmed.ncbi.nlm.nih.gov/26596652/)). Consistent with this gap, the definitive multicenter TACT2 randomized controlled trial (n=959 diabetic patients with prior MI) demonstrated that 40 infusions of heavy-metal chelator EDTA markedly lowered blood lead yet failed to reduce cardiovascular events or mortality (HR 0.93, p=0.53; [Lamas et al., 2024, JAMA](https://pubmed.ncbi.nlm.nih.gov/39141382/)).",
+      "mechanism_rationale": "Peat's mechanism is partially right regarding iron-catalyzed free radicals and sulfhydryl enzyme inactivation in alloxan toxicity, but wrong about intracellular glutathione's role and unsupported regarding dietary unsaturated fat peroxidation as the core cause of diabetes. Modern pancreatic beta-cell toxicology establishes that alloxan selectively enters beta cells via GLUT2, directly oxidizes vicinal sulfhydryl groups on glucokinase/hexokinase ([Lenzen et al., 1990, Pharmacol Toxicol](https://pubmed.ncbi.nlm.nih.gov/2185463/)), and—paradoxically—reacts with INTRACELLULAR thiols (especially glutathione) to form dialuric acid in a redox cycle generating superoxide, H2O2, and iron-catalyzed Fenton hydroxyl radicals that destroy beta cells ([Szkudelski, 2001, Physiol Res](https://pubmed.ncbi.nlm.nih.gov/11829314/); [Lenzen, 2008, Diabetologia](https://pubmed.ncbi.nlm.nih.gov/18087688/)). Massive intravenous exogenous cysteine, glutathione, or dithiols given right before alloxan act as extracellular/pre-emptive chemical antidotes that reduce and inactivate alloxan before it selectively destroys beta cells—which is also why non-sulfhydryl antioxidants like ascorbic acid failed to protect in [Lazarow, 1946, Proc Soc Exp Biol Med](https://pubmed.ncbi.nlm.nih.gov/20982524/). Thus, while iron-catalyzed Fenton hydroxyl radicals genuinely participate in alloxan beta-cell necrosis, these experiments do not establish PUFA peroxidation as the primary etiology of human autoimmune type 1 or insulin-resistant type 2 diabetes.",
+      "field_first_primary_year": 1946,
+      "field_consensus_year": 2001,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "The confirmed experimental phenomena Peat cites—sulfhydryl protection against acute alloxan diabetes and alloxan's thiol-mediated, iron-catalyzed ROS mechanism—were established decades before Peat's diabetes essay (1995–2007, Wayback 2007-12-29) ([Lazarow, 1946, Proc Soc Exp Biol Med](https://pubmed.ncbi.nlm.nih.gov/20982524/); [Lenzen et al., 1990, Pharmacol Toxicol](https://pubmed.ncbi.nlm.nih.gov/2185463/); [Szkudelski, 2001, Physiol Res](https://pubmed.ncbi.nlm.nih.gov/11829314/); [Lenzen, 2008, Diabetologia](https://pubmed.ncbi.nlm.nih.gov/18087688/)). Meanwhile, his extrapolation to PUFA-peroxidation-driven clinical diabetes and heavy-metal chelation was never adopted, and clinical EDTA chelation later failed in diabetic patients in TACT2 ([Lamas et al., 2024, JAMA](https://pubmed.ncbi.nlm.nih.gov/39141382/)).",
+      "own_source_contradicts": "no",
+      "own_source_contradiction_count": 0,
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Lazarow, 1946, Proc Soc Exp Biol Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20982524/",
+          "doi": "10.3181/00379727-61-15347",
+          "pmid": "20982524",
+          "pub_year": 1946,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Demonstrated IV cysteine and glutathione protect rats against acute alloxan diabetes while ascorbic acid did not, positing sulfhydryl enzyme protection.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lenzen et al., 1990, Pharmacol Toxicol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2185463/",
+          "doi": "10.1111/j.1600-0773.1990.tb00725.x",
+          "pmid": "2185463",
+          "pub_year": 1990,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Confirmed alloxan inhibits pancreatic islet glucokinase/hexokinase via sulfhydryl oxidation, prevented/reversed by dithiols.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Szkudelski, 2001, Physiol Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11829314/",
+          "doi": null,
+          "pmid": "11829314",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Reviews alloxan's redox cycling with dialuric acid and iron-catalyzed Fenton hydroxyl radical formation destroying beta cells.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lenzen, 2008, Diabetologia",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18087688/",
+          "doi": "10.1007/s00125-007-0886-7",
+          "pmid": "18087688",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Authoritative review showing alloxan accumulates via GLUT2, requires intracellular thiols (glutathione) for redox cycling to dialuric acid, and kills beta cells via iron-catalyzed hydroxyl radicals and glucokinase SH oxidation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Radenković et al., 2016, J Pharmacol Toxicol Methods",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26596652/",
+          "doi": "10.1016/j.vascn.2015.11.004",
+          "pmid": "26596652",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Reviews scope and limitations of chemical alloxan/streptozotocin models versus human diabetes etiology.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Vipin et al., 2022, World J Diabetes",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35432755/",
+          "doi": "10.4239/wjd.v13.i3.185",
+          "pmid": "35432755",
+          "pub_year": 2022,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Reviews how low-protein malnutrition (especially maternal protein restriction) impairs beta-cell mass and programs lean type 2 diabetes.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lamas et al., 2024, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39141382/",
+          "doi": "10.1001/jama.2024.11463",
+          "pmid": "39141382",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "TACT2 double-masked multicenter RCT (n=959) showing heavy-metal EDTA chelation lowered blood lead but failed to reduce CVD events or mortality in patients with diabetes and prior MI.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "alloxan[ti] AND (mechanism[ti] OR streptozotocin[ti]) AND review[pt]",
+          "result_count": 5,
+          "summary": "Retrieved Lenzen 2008 Diabetologia (PMID 18087688), Szkudelski 2001 (PMID 11829314), and Radenković et al. 2016 (PMID 26596652)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"low protein\"[tiab] OR \"protein malnutrition\"[tiab]) AND (alloxan[tiab] OR \"type 2 diabetes\"[ti] OR \"beta cell\"[ti]) AND review[pt]",
+          "result_count": 5,
+          "summary": "Retrieved Vipin et al. 2022 World J Diabetes review on low-protein diet and lean type 2 diabetes (PMID 35432755)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(dimercaprol[tiab] OR \"British anti-lewisite\"[tiab] OR chelation[ti]) AND (alloxan[tiab] OR diabetes[ti])",
+          "result_count": 5,
+          "summary": "Retrieved TACT2 2024 JAMA RCT (PMID 39141382) and Lenzen et al. 1990 thiol/hexokinase study (PMID 2185463)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0965",
+      "proposed_mechanism": "Substituting acetate or racemic lactate for bicarbonate deprives tissues of physiological CO2/bicarbonate stabilization during dialysis, increasing vascular permeability (including in the lung) and driving chronic inflammatory amyloid deposition across organs.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat accurately identifies real clinical toxicities of legacy acetate and racemic D,L-lactate dialysis fluids that drove nephrology to adopt bicarbonate buffers, but wrongly attributes both acute hemodialysis pulmonary permeability and chronic dialysis-related amyloidosis (and its primary organ distribution) to dialysate buffer substitution. On the confirmed side, commercial hemodialysis solutions historically used sodium acetate and peritoneal dialysis solutions used racemic D,L-lactate due to calcium-bicarbonate precipitation hurdles; comparative clinical studies established that acetate hemodialysis caused vasodilation, intradialytic hypotension, more pronounced post-dialysis EEG abnormalities, and 12-fold plasma interleukin-1 elevation, while D-lactate accumulation (~5 mM) caused cerebral dysfunction and acetate peritoneal dialysis caused peritoneal fibrosis—prompting near-universal clinical replacement of acetate with bicarbonate by the 1990s ([Iseki et al., 1980, Clin Nephrol](https://pubmed.ncbi.nlm.nih.gov/7471531/); [Veech & Gitomer, 1988, Adv Enzyme Regul](https://pubmed.ncbi.nlm.nih.gov/2854950/); [Dobos et al., 1991, Orv Hetil](https://pubmed.ncbi.nlm.nih.gov/1908071/)). Hemodialysis can also acutely increase lung vascular protein permeability ([Bell et al., 1988, Nephrol Dial Transplant](https://pubmed.ncbi.nlm.nih.gov/3140129/)). However, Peat's characterization of dialysis-related amyloidosis (DRA) as a buffer-induced condition 'best known in the brain, heart, kidneys, and lungs' is clinically inaccurate: DRA is predominantly an OSTEOARTICULAR disorder manifesting as carpal tunnel syndrome, destructive arthropathy, and spondyloarthropathy (with visceral/cardiac deposits being rarer late findings and brain parenchymal amyloidosis NOT a classic feature), driven by beta-2-microglobulin retention rather than acetate or lactate buffers ([Gejyo et al., 1985, Biochem Biophys Res Commun](https://pubmed.ncbi.nlm.nih.gov/3893430/); [Gejyo et al., 1986, Kidney Int](https://pubmed.ncbi.nlm.nih.gov/3537446/); [Kiss et al., 2005, AJR Am J Roentgenol](https://pubmed.ncbi.nlm.nih.gov/16303998/)).",
+      "mechanism_rationale": "Peat's mechanism is partially right regarding metabolic and inflammatory toxicity of unphysiological acetate and D-lactate loads, but wrong on the mechanisms of both hemodialysis lung permeability and dialysis-related amyloidosis. Unphysiological acetate impairs cardiovascular tone, stimulates monocyte IL-1 release, and disturbs cytosolic redox/phosphorylation potential, while D-lactate is poorly metabolized and neurotoxic ([Veech & Gitomer, 1988, Adv Enzyme Regul](https://pubmed.ncbi.nlm.nih.gov/2854950/)). By contrast, the acute hemodialysis-induced increase in pulmonary vascular permeability and hypoxemia documented by [Bell et al., 1988, Nephrol Dial Transplant](https://pubmed.ncbi.nlm.nih.gov/3140129/) occurred with bioincompatible cuprophane cellulose membranes during profound leukopenia and is driven primarily by membrane-induced complement activation (C3a/C5a) triggering pulmonary neutrophil sequestration and degranulation ([Wegmüller et al., 1986, Int J Artif Organs](https://pubmed.ncbi.nlm.nih.gov/3699914/); [Danielson et al., 1986, Blood Purif](https://pubmed.ncbi.nlm.nih.gov/3524607/)), not CO2/bicarbonate deprivation. Likewise, dialysis-related amyloidosis is caused by chronic systemic accumulation and fibrillogenesis of beta-2-microglobulin (an 11.8 kDa MHC class I light chain poorly cleared by failing kidneys and conventional low-flux membranes), not by substituting acetate or lactate for bicarbonate ([Gejyo et al., 1985, Biochem Biophys Res Commun](https://pubmed.ncbi.nlm.nih.gov/3893430/); [Gejyo et al., 1986, Kidney Int](https://pubmed.ncbi.nlm.nih.gov/3537446/); [Kiss et al., 2005, AJR Am J Roentgenol](https://pubmed.ncbi.nlm.nih.gov/16303998/)).",
+      "field_first_primary_year": 1980,
+      "field_consensus_year": 1988,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Every confirmed element of Peat's 2006–2007 leakiness essay (Wayback 2007-12-29)—hemodynamic, neurologic, and inflammatory toxicity of acetate and D-lactate dialysates and the resulting clinical transition to bicarbonate hemodialysis—was already established in nephrology during the 1980s and 1990s ([Iseki et al., 1980, Clin Nephrol](https://pubmed.ncbi.nlm.nih.gov/7471531/); [Veech & Gitomer, 1988, Adv Enzyme Regul](https://pubmed.ncbi.nlm.nih.gov/2854950/); [Dobos et al., 1991, Orv Hetil](https://pubmed.ncbi.nlm.nih.gov/1908071/)). Meanwhile, the true mechanisms Peat conflated—cuprophane complement/neutrophil pulmonary injury ([Wegmüller et al., 1986, Int J Artif Organs](https://pubmed.ncbi.nlm.nih.gov/3699914/)) and osteoarticular beta-2-microglobulin amyloidosis ([Gejyo et al., 1985, Biochem Biophys Res Commun](https://pubmed.ncbi.nlm.nih.gov/3893430/); [Kiss et al., 2005, AJR Am J Roentgenol](https://pubmed.ncbi.nlm.nih.gov/16303998/))—were also established years before Peat wrote.",
+      "own_source_contradicts": "no",
+      "own_source_contradiction_count": 0,
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Iseki et al., 1980, Clin Nephrol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7471531/",
+          "doi": null,
+          "pmid": "7471531",
+          "pub_year": 1980,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Comparative clinical trial showing acetate hemodialysis induced peripheral vasodilation and hypotension whereas bicarbonate hemodialysis maintained hemodynamic stability.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gejyo et al., 1985, Biochem Biophys Res Commun",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3893430/",
+          "doi": "10.1016/0006-291x(85)91948-5",
+          "pmid": "3893430",
+          "pub_year": 1985,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Identified amyloid fibrils in chronic hemodialysis carpal tunnel syndrome as beta-2-microglobulin.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gejyo et al., 1986, Kidney Int",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3537446/",
+          "doi": "10.1038/ki.1986.196",
+          "pmid": "3537446",
+          "pub_year": 1986,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Confirmed beta-2-microglobulin deposition as the etiology of chronic hemodialysis-associated amyloidosis across four patients.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Wegmüller et al., 1986, Int J Artif Organs",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3699914/",
+          "doi": null,
+          "pmid": "3699914",
+          "pub_year": 1986,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Prospective clinical comparison showing cuprophane membranes trigger intense C3a/C5a complement activation and 76% WBC drop (pulmonary leukostasis) vs biocompatible membranes.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Danielson et al., 1986, Blood Purif",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3524607/",
+          "doi": "10.1159/000169438",
+          "pmid": "3524607",
+          "pub_year": 1986,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Double-blind study documenting complement C3a activation and granulocyte degranulation during hemodialysis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Veech & Gitomer, 1988, Adv Enzyme Regul",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2854950/",
+          "doi": "10.1016/0065-2571(88)90024-6",
+          "pmid": "2854950",
+          "pub_year": 1988,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Documented D-lactate cerebral dysfunction, 12-fold plasma IL-1 rise with acetate hemodialysis, peritoneal fibrosis with acetate PD, and metabolic derangements.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bell et al., 1988, Nephrol Dial Transplant",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3140129/",
+          "doi": "10.1093/oxfordjournals.ndt.a091692",
+          "pmid": "3140129",
+          "pub_year": 1988,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Demonstrated increased lung vascular permeability during early cuprophane hemodialysis coinciding with leukopenia and hypoxia, attributed to pulmonary neutrophil activation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Dobos et al., 1991, Orv Hetil",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1908071/",
+          "doi": null,
+          "pmid": "1908071",
+          "pub_year": 1991,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Comparative pediatric study finding better hemodynamic tolerance and less pronounced EEG abnormalities with bicarbonate vs acetate hemodialysis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kiss et al., 2005, AJR Am J Roentgenol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16303998/",
+          "doi": "10.2214/AJR.04.1309",
+          "pmid": "16303998",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Reviews dialysis-related amyloidosis as predominantly an osteoarticular beta-2-microglobulin disorder (carpal tunnel syndrome, arthropathy, spondyloarthropathy).",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(acetate[ti] AND bicarbonate[ti]) AND (hemodialysis[ti] OR haemodialysis[ti]) AND (review[pt] OR trial[pt] OR hypotension[tiab])",
+          "result_count": 5,
+          "summary": "Retrieved Iseki et al. 1980 (PMID 7471531) and Dobos et al. 1991 (PMID 1908071)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Gejyo[au] AND (\"beta 2-microglobulin\"[ti] OR amyloid[ti]) AND (1985[dp] OR 1986[dp])",
+          "result_count": 4,
+          "summary": "Retrieved landmark Gejyo et al. 1985 (PMID 3893430) and 1986 (PMID 3537446) beta-2-microglobulin DRA papers; also retrieved Kiss et al. 2005 review (PMID 16303998)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(cuprophane[tiab] OR complement[ti]) AND (hemodialysis[ti] OR haemodialysis[ti]) AND (hypoxemia[tiab] OR hypoxia[tiab] OR leukopenia[tiab] OR neutrophil[tiab])",
+          "result_count": 5,
+          "summary": "Retrieved Wegmüller et al. 1986 (PMID 3699914) and Danielson et al. 1986 (PMID 3524607)."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"hemodialysis\" \"acetate\" \"bicarbonate\" \"FDA\" OR \"KDOQI\" OR \"replaced\" 1980s 1990s",
+          "result_count": 10,
+          "summary": "Verified historical 1980s-1990s transition from acetate to bicarbonate dialysate and 2000 KDOQI bicarbonate guidelines."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0586",
+      "proposed_mechanism": "Lactic acid displaces carbon dioxide from blood and red cells, promoting coagulopathy, erythrocyte sludging and stiffening, elevated blood viscosity, and microvascular obstruction.",
+      "phenomenon_status": "refuted",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat's claim that elevated lactic acid causes disseminated intravascular coagulation (DIC), consumption coagulopathy, red blood cell (RBC) aggregation ('blood sludge'), and elevated viscosity impairing microcirculation is refuted by hematology, critical care, and controlled human hemorheology studies—and directly inverted by his own cited sepsis cohort. First, in critical illness, sepsis, and trauma, hyperlactatemia is a prognostic biomarker of tissue hypoperfusion and shock rather than a cause of DIC ([Yamazaki et al., 2006, Masui](https://pubmed.ncbi.nlm.nih.gov/16780079/); [Yang et al., 2025, PLoS One](https://pubmed.ncbi.nlm.nih.gov/40644352/)); Peat's own cited source [Kobayashi et al., 2001, Surg Today](https://pubmed.ncbi.nlm.nih.gov/11759877/) explicitly concludes the reverse causality—that DIC drives lactate production via microvascular hypoperfusion. Second, when severe metabolic acidosis affects hemostasis (as part of the trauma 'lethal triad'), low pH causes HYPOCOAGULABILITY—impairing platelet aggregation, slowing thrombin generation, and accelerating fibrinogen breakdown—rather than disseminated clotting ([Eddy et al., 2000, Surg Clin North Am](https://pubmed.ncbi.nlm.nih.gov/10897264/); [De Robertis et al., 2015, Minerva Anestesiol](https://pubmed.ncbi.nlm.nih.gov/24608516/)). Furthermore, randomized surgical trials confirm Lactated Ringer's solution preserves normal coagulation competence with lower blood loss than synthetic colloids and does not cause DIC ([Martin et al., 2002, J Cardiothorac Vasc Anesth](https://pubmed.ncbi.nlm.nih.gov/12154422/); [Rasmussen, 2016, Dan Med J](https://pubmed.ncbi.nlm.nih.gov/27585533/)). Third, controlled human exercise and in-vitro studies directly refute Peat's hemorheology claims: neither physiological hyperlactatemia nor 2–10 mM lactate in vitro alters RBC aggregation ([Connes et al., 2007, Clin Hemorheol Microcirc](https://pubmed.ncbi.nlm.nih.gov/17502702/)), and acute lactate elevation during heavy cycling does not impair RBC deformability (with native viscosity shifts attributable to hemoconcentration rather than lactate; [Simmonds et al., 2013, PLoS One](https://pubmed.ncbi.nlm.nih.gov/23940722/)). Only local severe acidosis/hyperosmolarity in already-stagnant, hypoperfused microvessels ([Schmid-Schönbein, 1981, Ric Clin Lab](https://pubmed.ncbi.nlm.nih.gov/7188106/)) or hemoglobin-S sickling traits ([Connes et al., 2005, Jpn J Physiol](https://pubmed.ncbi.nlm.nih.gov/16441976/)) impair erythrocyte deformability.",
+      "mechanism_rationale": "Peat's proposed mechanism—that lactic acid displaces carbon dioxide from blood and red cells to induce DIC, RBC sludging, and microvascular obstruction—has zero support in hematology or coagulation physiology. Acidosis-induced coagulopathy in massive hemorrhage is mediated by proton (H+) inhibition of enzymatic clotting complexes (especially the thrombin propagation phase), reduced platelet aggregability, and accelerated fibrinogenolysis—producing bleeding/hypocoagulation rather than thrombotic consumption coagulopathy ([De Robertis et al., 2015, Minerva Anestesiol](https://pubmed.ncbi.nlm.nih.gov/24608516/)). In sepsis-associated DIC, microvascular fibrin thrombosis triggered by endotoxin/cytokine tissue-factor activation causes tissue ischemia that secondarily elevates arterial lactate ([Kobayashi et al., 2001, Surg Today](https://pubmed.ncbi.nlm.nih.gov/11759877/)). Meanwhile, controlled human hemorheology shows lactate does not induce RBC aggregation ([Connes et al., 2007, Clin Hemorheol Microcirc](https://pubmed.ncbi.nlm.nih.gov/17502702/)) and acute exercise hyperlactatemia does not stiffen healthy RBCs ([Simmonds et al., 2013, PLoS One](https://pubmed.ncbi.nlm.nih.gov/23940722/)).",
+      "field_first_primary_year": 2000,
+      "field_consensus_year": 2007,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Prior to Peat's 2008–2009 lactate essay (Wayback 2009-08-03), critical-care and hematology consensus had already established that acidosis causes hypocoagulability rather than DIC ([Eddy et al., 2000, Surg Clin North Am](https://pubmed.ncbi.nlm.nih.gov/10897264/)), that sepsis DIC drives hyperlactatemia rather than vice versa ([Kobayashi et al., 2001, Surg Today](https://pubmed.ncbi.nlm.nih.gov/11759877/)), and that lactate does not increase RBC aggregation in vivo or in vitro ([Connes et al., 2007, Clin Hemorheol Microcirc](https://pubmed.ncbi.nlm.nih.gov/17502702/)). Subsequent human studies further confirmed that acute hyperlactatemia does not impair RBC deformability ([Simmonds et al., 2013, PLoS One](https://pubmed.ncbi.nlm.nih.gov/23940722/)) and Lactated Ringer's preserves normal surgical hemostasis ([Rasmussen, 2016, Dan Med J](https://pubmed.ncbi.nlm.nih.gov/27585533/)).",
+      "own_source_contradicts": "yes",
+      "own_source_contradiction_count": 1,
+      "own_source_contradiction_note": "[SRC-1005] Kobayashi et al. (2001, Surg Today 31(10):853-859; PMID 11759877) directly contradict Peat's claimed causal direction that lactic acid contributes to DIC and consumption coagulopathy, explicitly concluding instead that 'DIC might play an important role in the pathogenesis of lactate production' in SIRS/sepsis patients.",
+      "evidence": [
+        {
+          "citation_label": "Schmid-Schönbein, 1981, Ric Clin Lab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7188106/",
+          "doi": null,
+          "pmid": "7188106",
+          "pub_year": 1981,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Notes lactate alongside pH-drop and hyperosmolarity can rigidify RBCs only in already-hypoperfused/decompensated microvessels without coagulation; insignificant in normal circulation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Eddy et al., 2000, Surg Clin North Am",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10897264/",
+          "doi": "10.1016/s0039-6109(05)70099-2",
+          "pmid": "10897264",
+          "pub_year": 2000,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Establishes the trauma lethal triad in which severe acidosis impairs hemostasis (bleeding coagulopathy), not thrombotic DIC.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kobayashi et al., 2001, Surg Today",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11759877/",
+          "doi": "10.1007/s005950170022",
+          "pmid": "11759877",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Peat's own cited SIRS cohort concluding the reverse causality: DIC drives lactate production rather than lactate causing DIC.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Martin et al., 2002, J Cardiothorac Vasc Anesth",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12154422/",
+          "doi": "10.1053/jcan.2002.125146",
+          "pmid": "12154422",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Double-blind surgical RCT showing Lactated Ringer's caused mild TEG hypercoagulability without DIC or consumption coagulopathy, whereas hetastarch in saline caused hypocoagulation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Connes et al., 2005, Jpn J Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16441976/",
+          "doi": "10.2170/jjphysiol.S653",
+          "pmid": "16441976",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Links MCT-1 lactate/H+ cotransport to impaired RBC deformability specifically in sickle cell trait carriers with hemoglobin S.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Yamazaki et al., 2006, Masui",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16780079/",
+          "doi": null,
+          "pmid": "16780079",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Observational hemorrhagic shock study treating blood lactate clearance strictly as a prognostic resuscitation marker.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Connes et al., 2007, Clin Hemorheol Microcirc",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17502702/",
+          "doi": null,
+          "pmid": "17502702",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Directly tested exercise and in-vitro lactate (2-10 mM) in trained humans, proving lactate does NOT increase RBC aggregation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Simmonds et al., 2013, PLoS One",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23940722/",
+          "doi": "10.1371/journal.pone.0071219",
+          "pmid": "23940722",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Controlled human cycling study demonstrating acute exercise-induced blood lactate elevation does not reduce RBC deformability; viscosity changes stem from hemoconcentration.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "De Robertis et al., 2015, Minerva Anestesiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24608516/",
+          "doi": null,
+          "pmid": "24608516",
+          "pub_year": 2015,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Reviews acidosis-induced coagulopathy showing low pH impairs platelet aggregation, thrombin propagation, and fibrinogen stability (hypocoagulability, not CO2-displacement DIC).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Rasmussen, 2016, Dan Med J",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27585533/",
+          "doi": null,
+          "pmid": "27585533",
+          "pub_year": 2016,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Meta-analysis and 3 RCTs showing Lactated Ringer's preserves normal TEG clot strength and yields lower perioperative hemorrhage than synthetic colloids.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Yang et al., 2025, PLoS One",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40644352/",
+          "doi": "10.1371/journal.pone.0327321",
+          "pmid": "40644352",
+          "pub_year": 2025,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Clinical trauma study evaluating blood lactate and base deficit as predictive biomarkers of traumatic coagulopathy and shock severity.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"lactic acidosis\"[tiab] OR acidosis[ti]) AND (coagulation[ti] OR coagulopathy[ti] OR \"thrombin generation\"[tiab]) AND (pH[tiab] OR trauma[tiab])",
+          "result_count": 4,
+          "summary": "Retrieved Eddy et al. 2000 (PMID 10897264) and De Robertis et al. 2015 (PMID 24608516)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "lactate[ti] AND (\"red blood cell\"[tiab] OR erythrocyte[tiab]) AND deformability[tiab]",
+          "result_count": 4,
+          "summary": "Retrieved Connes et al. 2005 (PMID 16441976), Connes et al. 2007 (PMID 17502702), and Simmonds et al. 2013 (PMID 23940722)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"Lactated Ringer\"[tiab] AND coagulation[ti] AND (\"randomized\"[tiab] OR review[pt] OR thromboelastography[tiab])",
+          "result_count": 5,
+          "summary": "Retrieved Rasmussen 2016 meta-analysis/RCTs (PMID 27585533) and Yang et al. 2025 (PMID 40644352)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0434",
+      "proposed_mechanism": "Post-slaughter anoxia first converts glycogen to lactic acid; once glycogen is depleted, lack of oxygen halts carbon dioxide production, blocking urea synthesis and diverting amino acid ammonia into putrescine, cadaverine, and other polyamines alongside oxidative degradation.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat accurately notes several empirical food-science and plant-physiology trends—pre-slaughter stress depletes muscle glycogen, chilled storage/aging of meat accumulates diamines such as putrescine and cadaverine alongside oxidative breakdown products, and abiotic stress or pollution elevates polyamines in plants—but his unifying biochemical explanation is fundamentally false. Food microbiology and regulatory assessments confirm that putrescine and cadaverine rise substantially during refrigerated storage and spoilage of fresh beef, pork, and poultry, serving as standard chemical indices of microbial spoilage and storage hygiene ([Edwards et al., 1987, J Appl Bacteriol](https://pubmed.ncbi.nlm.nih.gov/3440765/); [EFSA BIOHAZ Panel, 2011, EFSA J](https://doi.org/10.2903/j.efsa.2011.2393); [Schirone et al., 2022, Foods](https://pubmed.ncbi.nlm.nih.gov/35327210/); [Wójcik et al., 2022, Animals](https://pubmed.ncbi.nlm.nih.gov/35739911/)). Similarly, plant physiology confirms that abiotic environmental stresses (drought, salinity, heavy metals, temperature extremes, air pollutants) elevate endogenous polyamines such as putrescine, spermidine, and spermine in plants ([Minocha et al., 2014, Front Plant Sci](https://pubmed.ncbi.nlm.nih.gov/24847338/); [Shao et al., 2022, Front Plant Sci](https://pubmed.ncbi.nlm.nih.gov/36311109/)). However, Peat's assertion that post-slaughter anoxia halts CO2 production, blocks urea synthesis, and diverts meat amino acid nitrogen into putrescine and cadaverine is refuted, and EFSA noted that human dietary toxicity thresholds for putrescine and cadaverine remain unestablished ([EFSA BIOHAZ Panel, 2011, EFSA J](https://doi.org/10.2903/j.efsa.2011.2393)).",
+      "mechanism_rationale": "Peat's proposed biochemical mechanism—that post-slaughter lack of oxygen and CO2 blocks endogenous urea synthesis and diverts amino acid ammonia into putrescine and cadaverine—is completely wrong on three independent grounds. First, skeletal muscle does not possess a complete urea cycle (ureagenesis occurs in hepatocytes), nor does mammalian tissue express lysine decarboxylase to synthesize cadaverine from lysine. Second, food microbiology proves that putrescine and cadaverine accumulation during chilled meat storage is driven overwhelmingly by PSYCHROTROPHIC SPOILAGE BACTERIA (such as Enterobacteriaceae, Serratia proteamaculans, and Pseudomonas) expressing inducible bacterial ornithine- and lysine-decarboxylase genes that directly decarboxylate free ornithine and lysine as bacterial counts rise ([Edwards et al., 1987, J Appl Bacteriol](https://pubmed.ncbi.nlm.nih.gov/3440765/); [De Filippis et al., 2013, Int J Food Microbiol](https://pubmed.ncbi.nlm.nih.gov/23811038/); [EFSA BIOHAZ Panel, 2011, EFSA J](https://doi.org/10.2903/j.efsa.2011.2393); [Schirone et al., 2022, Foods](https://pubmed.ncbi.nlm.nih.gov/35327210/)). Third, Peat's own bibliography source [Gaines et al., 1988, Anal Biochem](https://pubmed.ncbi.nlm.nih.gov/3146234/) explicitly disproved endogenous tissue putrescine generation during cold/frozen storage, showing via DFMO, aminooxyacetate, and HPLC that apparent ODC elevation in stored rat liver/kidney was an assay artifact yielding ZERO increase in putrescine. In stressed plants, polyamine elevation likewise reflects active adaptive biosynthesis via plant arginine/ornithine decarboxylases supporting abiotic stress tolerance, not anoxic urea-cycle blockade ([Minocha et al., 2014, Front Plant Sci](https://pubmed.ncbi.nlm.nih.gov/24847338/); [Shao et al., 2022, Front Plant Sci](https://pubmed.ncbi.nlm.nih.gov/36311109/)).",
+      "field_first_primary_year": 1987,
+      "field_consensus_year": 2011,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "The confirmed empirical observations—that refrigerated meat storage accumulates putrescine and cadaverine and that abiotic stress elevates plant polyamines—were already well established decades before Peat's meat-physiology-stress essay (2005–2014, Wayback 2014-02-13) ([Edwards et al., 1987, J Appl Bacteriol](https://pubmed.ncbi.nlm.nih.gov/3440765/); [EFSA BIOHAZ Panel, 2011, EFSA J](https://doi.org/10.2903/j.efsa.2011.2393); [Minocha et al., 2014, Front Plant Sci](https://pubmed.ncbi.nlm.nih.gov/24847338/)). The microbial decarboxylase mechanism for meat amines had likewise already been established since [Edwards et al., 1987, J Appl Bacteriol](https://pubmed.ncbi.nlm.nih.gov/3440765/), contradicting Peat's anoxic urea-blockade hypothesis.",
+      "own_source_contradicts": "yes",
+      "own_source_contradiction_count": 1,
+      "own_source_contradiction_note": "[SRC-0429] Gaines et al. (1988, Anal Biochem 173(2):367-373; PMID 3146234) directly contradict Peat's mechanistic premise that cold/frozen storage activates endogenous tissue polyamine synthesis in liver/meat, proving via DFMO/AOA controls and HPLC that apparent ODC rises in stored rat liver/kidney were mitochondrial 14CO2-trapping assay artifacts with ZERO increase in putrescine.",
+      "evidence": [
+        {
+          "citation_label": "Edwards et al., 1987, J Appl Bacteriol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3440765/",
+          "doi": "10.1111/j.1365-2672.1987.tb04864.x",
+          "pmid": "3440765",
+          "pub_year": 1987,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Demonstrated putrescine and cadaverine increases in chill-stored beef are driven by natural spoilage bacteria (Enterobacteriaceae/Pseudomonas) rather than endogenous anoxic urea blockade.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gaines et al., 1988, Anal Biochem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3146234/",
+          "doi": "10.1016/0003-2697(88)90522-2",
+          "pmid": "3146234",
+          "pub_year": 1988,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's own bibliography source proving apparent ODC increases in frozen rat liver/kidney were assay artifacts with no increase in putrescine by HPLC.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "EFSA BIOHAZ Panel, 2011, EFSA J",
+          "url": "https://doi.org/10.2903/j.efsa.2011.2393",
+          "doi": "10.2903/j.efsa.2011.2393",
+          "pmid": null,
+          "pub_year": 2011,
+          "source_tier": "regulator_document",
+          "stance": "refutes_mechanism",
+          "notes": "EFSA Scientific Opinion establishing that putrescine and cadaverine accumulate in stored/fermented meat via microbial amino acid decarboxylases and reflect hygiene/spoilage; human toxicity thresholds remain unestablished.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "De Filippis et al., 2013, Int J Food Microbiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23811038/",
+          "doi": "10.1016/j.ijfoodmicro.2013.05.021",
+          "pmid": "23811038",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Directly linked bacterial inducible ornithine- and lysine-decarboxylase gene expression in psychrotrophic Serratia proteamaculans to putrescine and cadaverine accumulation in beef stored at 4 C.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Minocha et al., 2014, Front Plant Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24847338/",
+          "doi": "10.3389/fpls.2014.00175",
+          "pmid": "24847338",
+          "pub_year": 2014,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Reviews >40 years of evidence that abiotic stress elevates plant polyamines via active metabolic/signaling pathways.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Schirone et al., 2022, Foods",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35327210/",
+          "doi": "10.3390/foods11060788",
+          "pmid": "35327210",
+          "pub_year": 2022,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Reviews biogenic amine accumulation during meat shelf-life and packaging/microbial control strategies.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Wójcik et al., 2022, Animals",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35739911/",
+          "doi": "10.3390/ani12121577",
+          "pmid": "35739911",
+          "pub_year": 2022,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Reviews biogenic amine formation in stored poultry meat primarily via microbial amino acid decarboxylation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Shao et al., 2022, Front Plant Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36311109/",
+          "doi": "10.3389/fpls.2022.1003155",
+          "pmid": "36311109",
+          "pub_year": 2022,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Reviews elevated polyamine synthesis as a protective plant defense response to abiotic environmental stresses.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"biogenic amines\"[ti] OR putrescine[ti] OR cadaverine[ti]) AND (meat[ti] OR beef[ti] OR pork[ti]) AND (review[pt] OR aging[tiab] OR storage[tiab])",
+          "result_count": 5,
+          "summary": "Retrieved Schirone et al. 2022 (PMID 35327210) and Wójcik et al. 2022 (PMID 35739911)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"putrescine\"[tiab] AND \"cadaverine\"[tiab]) AND (meat[ti] OR beef[ti]) AND (bacteria[tiab] OR microbial[tiab] OR decarboxylase[tiab])",
+          "result_count": 4,
+          "summary": "Retrieved Edwards et al. 1987 (PMID 3440765) and De Filippis et al. 2013 (PMID 23811038)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(polyamines[ti] OR putrescine[ti]) AND (plants[ti] OR vegetables[ti]) AND (stress[ti] OR \"air pollution\"[tiab] OR storage[tiab]) AND review[pt]",
+          "result_count": 5,
+          "summary": "Retrieved Minocha et al. 2014 (PMID 24847338) and Shao et al. 2022 (PMID 36311109)."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"EFSA\" \"biogenic amines\" putrescine cadaverine meat fermented storage 2011 doi",
+          "result_count": 7,
+          "summary": "Verified EFSA BIOHAZ Panel 2011 Scientific Opinion (DOI 10.2903/j.efsa.2011.2393)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0512",
+      "proposed_mechanism": "Sucrose acts on multiple neural systems, reduces stress, and likely involves insulin promoting the transport of endorphins (opioid peptides) across the blood-brain barrier into the brain.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Oral sucrose is well confirmed as a guideline-endorsed clinical intervention for reducing behavioral and composite pain scores during minor procedures in newborns, but Peat overstates its efficacy in adults and overlooks critical neurophysiological nuances in neonates. A Cochrane meta-analysis of 74 randomized controlled trials (n=7,049 infants) found high-quality evidence that 24% oral sucrose significantly lowers Premature Infant Pain Profile (PIPP) scores during heel lance (WMD -1.70 at 30 s, -2.14 at 60 s), venipuncture (WMD -2.79), and intramuscular injection (WMD -1.05), aligning with American Academy of Pediatrics guidelines ([Stevens et al., 2016, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/27420164/); [AAP Committee on Fetus and Newborn, 2016, Pediatrics](https://pubmed.ncbi.nlm.nih.gov/26810788/); [Anand et al., 2005, Clin Ther](https://pubmed.ncbi.nlm.nih.gov/16117989/)). However, three major qualifications contradict Peat's broader claim: (1) even in newborns, a double-blind Lancet RCT demonstrated that 24% oral sucrose reduced facial/behavioral PIPP scores without reducing pain-specific cortical EEG nociceptive brain activity (p=0.46) or spinal reflex withdrawal, and Cochrane concludes sucrose is ineffective for circumcision pain ([Slater et al., 2010, Lancet](https://pubmed.ncbi.nlm.nih.gov/20817247/); [Stevens et al., 2016, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/27420164/)); (2) in adults, oral sucrose is NOT reliably effective clinical analgesia—in 242 children and their mothers, sucrose produced zero analgesic benefit in adult women regardless of sweet preference ([Pepino & Mennella, 2005, Pain](https://pubmed.ncbi.nlm.nih.gov/16298489/)), and even a small preliminary cold-pressor trial in adult men showed no reduction in VAS pain intensity ([Kakeda, 2010, Jpn J Nurs Sci](https://pubmed.ncbi.nlm.nih.gov/21171482/)); and (3) honey is clinically contraindicated in infants under 12 months due to infant botulism risk.",
+      "mechanism_rationale": "Peat's specific proposed mechanism—that insulin mediates sucrose analgesia by promoting entry of endorphins across the blood-brain barrier—is decisively refuted by both neonatal crossover trials and Peat's own cited pharmacology paper. First, a landmark double-blind crossover RCT in preterm newborns proved that sucrose reduces procedural pain responses ONLY when placed in the mouth (sweet taste perception) and is completely INEFFECTIVE when administered intragastrically—directly ruling out any post-absorptive or insulin-mediated mechanism ([Ramenghi et al., 1999, Arch Dis Child Fetal Neonatal Ed](https://pubmed.ncbi.nlm.nih.gov/10325795/)). Instead, neonatal sucrose calming operates pre-absorptively via orogustatory sweet-taste signaling (synergizing with non-nutritive sucking) engaging central endogenous opioid/descending modulatory pathways ([Blass & Watt, 1999, Pain](https://pubmed.ncbi.nlm.nih.gov/10568870/); [Segato et al., 1997, Braz J Med Biol Res](https://pubmed.ncbi.nlm.nih.gov/9361728/)). Second, Peat's OWN cited source for the insulin-endorphin BBB hypothesis—[Witt et al., 2000, J Pharmacol Exp Ther](https://pubmed.ncbi.nlm.nih.gov/11082431/)—explicitly found that while supraphysiological insulin increased BBB uptake of the synthetic enkephalin analog DPDPE by 64%, insulin coadministration (i.v., i.c.v., s.c.) caused a significant, dose-dependent DECLINE in DPDPE-induced analgesia, concluding that insulin reduces opioid analgesia within the CNS.",
+      "field_first_primary_year": 1999,
+      "field_consensus_year": 2005,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "The confirmed clinical phenomenon—oral sucrose reducing minor procedural pain scores in newborns—was already established by 1990s RCTs, the 2005 FDA/NICHD Neonatal Pain Control Group review ([Anand et al., 2005, Clin Ther](https://pubmed.ncbi.nlm.nih.gov/16117989/)), and pediatric guidelines years before Peat's 2010–2012 sugar-issues essay (Wayback 2012-05-31). Conversely, Peat's insulin-BBB mechanism and adult analgesia claim had already been contradicted before he wrote by [Ramenghi et al., 1999, Arch Dis Child Fetal Neonatal Ed](https://pubmed.ncbi.nlm.nih.gov/10325795/), [Witt et al., 2000, J Pharmacol Exp Ther](https://pubmed.ncbi.nlm.nih.gov/11082431/), and [Pepino & Mennella, 2005, Pain](https://pubmed.ncbi.nlm.nih.gov/16298489/).",
+      "own_source_contradicts": "yes",
+      "own_source_contradiction_count": 1,
+      "own_source_contradiction_note": "[SRC-0632] Embedded inline citation Witt et al. (2000, J Pharmacol Exp Ther 295(3):972-978; PMID 11082431) directly contradicts Peat's insulin-endorphin analgesia mechanism: despite increasing BBB transport of the synthetic opioid peptide DPDPE by 64%, insulin dose-dependently DECREASED DPDPE-induced analgesia in vivo, demonstrating that insulin reduces opioid analgesia within the CNS.",
+      "evidence": [
+        {
+          "citation_label": "Segato et al., 1997, Braz J Med Biol Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9361728/",
+          "doi": "10.1590/s0100-879x1997000800011",
+          "pmid": "9361728",
+          "pub_year": 1997,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Animal study demonstrating sucrose intake induces naloxone-sensitive endogenous opioid analgesia.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ramenghi et al., 1999, Arch Dis Child Fetal Neonatal Ed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10325795/",
+          "doi": "10.1136/fn.80.2.f146",
+          "pmid": "10325795",
+          "pub_year": 1999,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Double-blind crossover RCT in preterm infants proving sucrose reduces pain ONLY via oral taste perception and is completely ineffective intragastrically (refuting post-absorptive insulin mechanisms).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Blass & Watt, 1999, Pain",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10568870/",
+          "doi": "10.1016/S0304-3959(99)00166-9",
+          "pmid": "10568870",
+          "pub_year": 1999,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Demonstrated synergistic behavioral analgesia from oral sucrose plus non-nutritive sucking during heel lance in healthy term newborns.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Witt et al., 2000, J Pharmacol Exp Ther",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11082431/",
+          "doi": null,
+          "pmid": "11082431",
+          "pub_year": 2000,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's own cited source proving that although insulin raised BBB uptake of DPDPE by 64%, insulin dose-dependently REDUCED DPDPE analgesia within the CNS.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Anand et al., 2005, Clin Ther",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16117989/",
+          "doi": "10.1016/j.clinthera.2005.06.018",
+          "pmid": "16117989",
+          "pub_year": 2005,
+          "source_tier": "regulator_document",
+          "stance": "establishes_timeline",
+          "notes": "FDA/NICHD Newborn Drug Development Initiative review synthesizing clinical evidence for oral sucrose in neonatal procedural pain.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Pepino & Mennella, 2005, Pain",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16298489/",
+          "doi": "10.1016/j.pain.2005.09.029",
+          "pmid": "16298489",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Controlled cold-pressor study in 242 children and their mothers showing oral sucrose had NO analgesic effect in adult women regardless of sweet preference.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kakeda, 2010, Jpn J Nurs Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21171482/",
+          "doi": "10.1111/j.1742-7924.2010.00150.x",
+          "pmid": "21171482",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Preliminary crossover study in male adults showing higher cold-pressor threshold/tolerance with oral sucrose but NO significant reduction in VAS pain intensity.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Slater et al., 2010, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20817247/",
+          "doi": "10.1016/S0140-6736(10)61303-7",
+          "pmid": "20817247",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Double-blind RCT in 59 newborns showing 24% oral sucrose reduced clinical PIPP scores without reducing pain-specific cortical EEG nociceptive activity or spinal withdrawal reflexes.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Stevens et al., 2016, Cochrane Database Syst Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27420164/",
+          "doi": "10.1002/14651858.CD001069.pub5",
+          "pmid": "27420164",
+          "pub_year": 2016,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Cochrane meta-analysis of 74 RCTs (n=7,049) confirming high-quality evidence for oral sucrose in neonatal heel lance, venipuncture, and IM injection, while finding it ineffective for circumcision.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "AAP Committee on Fetus and Newborn, 2016, Pediatrics",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26810788/",
+          "doi": "10.1542/peds.2015-4271",
+          "pmid": "26810788",
+          "pub_year": 2016,
+          "source_tier": "regulator_document",
+          "stance": "supports_phenomenon",
+          "notes": "American Academy of Pediatrics updated practice guideline endorsing nonpharmacologic measures including sucrose for minor procedural pain in neonates.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "sucrose[ti] AND (analgesia[ti] OR pain[ti]) AND (neonate[ti] OR newborn[ti] OR infants[ti]) AND (\"Cochrane\"[ta] OR \"systematic review\"[pt] OR \"meta-analysis\"[pt])",
+          "result_count": 5,
+          "summary": "Retrieved Stevens et al. 2016 Cochrane meta-analysis (PMID 27420164) and earlier Cochrane editions."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(sucrose[ti] OR \"sweet taste\"[ti]) AND (pain[ti] OR analgesia[ti]) AND adults[tiab]",
+          "result_count": 5,
+          "summary": "Retrieved Pepino & Mennella 2005 Pain (PMID 16298489) and Kakeda 2010 (PMID 21171482)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "sucrose[ti] AND analgesia[ti] AND (mechanism[tiab] OR opioid[tiab] OR taste[tiab] OR insulin[tiab])",
+          "result_count": 5,
+          "summary": "Retrieved Ramenghi et al. 1999 intragastric vs oral RCT (PMID 10325795), Blass & Watt 1999 (PMID 10568870), and Segato et al. 1997 (PMID 9361728)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Slater[au] AND sucrose[ti] AND pain[ti] AND 2010[dp]); Pediatrics[ta] AND 2016[dp] AND Procedural[ti] AND Pain[ti] AND Neonate[ti]",
+          "result_count": 2,
+          "summary": "Retrieved Slater et al. 2010 Lancet EEG RCT (PMID 20817247) and AAP 2016 neonatal pain guideline (PMID 26810788)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0583",
+      "proposed_mechanism": "Catecholaminergic/nervous stress and glutamate-receptor overactivation drive lactate accumulation independently of prior mitochondrial damage; lactate then directly triggers excitotoxic glutamate release and structural astrocytic/mitochondrial injury.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat is correct that catecholamines, psychological or physical stress, and glutamatergic neural activity increase systemic and brain extracellular lactate independently of hypoxia or prior mitochondrial injury, but his central claim that accumulated lactate is a direct brain neurotoxin causing neuronal loss and structural brain pathology is contradicted by modern neuroenergetics and clinical brain-injury studies. On the confirmed side, epinephrine elevates plasma lactate without tissue hypoxia or ATP depletion ([Levy et al., 2003, Intensive Care Med](https://pubmed.ncbi.nlm.nih.gov/12594589/)), and physical/psychological stress and NMDA/glutamate signaling robustly raise extracellular brain lactate under aerobic conditions ([Uehara et al., 2005, Brain Res](https://pubmed.ncbi.nlm.nih.gov/16309628/); [Uehara et al., 2008, Pharmacol Biochem Behav](https://pubmed.ncbi.nlm.nih.gov/18502489/)). However, contemporary neuroscience establishes that physiological brain lactate is NOT a harmful metabolic toxin; rather, it acts as a major oxidative energy substrate and intercellular signaling molecule supporting synaptic plasticity, memory consolidation, and neurovascular homeostasis—even though the quantitative balance between astrocytic lactate shuttling and direct neuronal glycolysis remains actively debated ([Brooks, 2018, Cell Metab](https://pubmed.ncbi.nlm.nih.gov/29617642/); [Magistretti & Allaman, 2018, Nat Rev Neurosci](https://pubmed.ncbi.nlm.nih.gov/29515192/); [Dienel, 2014, J Cereb Blood Flow Metab](https://pubmed.ncbi.nlm.nih.gov/25204393/); [Wu et al., 2023, Int J Mol Sci](https://pubmed.ncbi.nlm.nih.gov/37686202/)). Directly contradicting Peat's neurotoxicity claim in humans, a prospective ICU clinical intervention study (n=23 TBI/SAH patients) showed that 3-hour intravenous hypertonic sodium lactate infusion raised brain microdialysis lactate by 55% while IMPROVING cerebral blood flow velocity (+36%) and brain glucose availability (+42%) rather than provoking excitotoxic damage ([Carteron et al., 2018, Crit Care Med](https://pubmed.ncbi.nlm.nih.gov/29923931/)).",
+      "mechanism_rationale": "Peat's mechanism is partially right on the upstream generation step (catecholaminergic and glutamatergic stress drives aerobic glycolysis and lactate production without prior mitochondrial injury; [Levy et al., 2003, Intensive Care Med](https://pubmed.ncbi.nlm.nih.gov/12594589/); [Uehara et al., 2008, Pharmacol Biochem Behav](https://pubmed.ncbi.nlm.nih.gov/18502489/); [Brooks, 2018, Cell Metab](https://pubmed.ncbi.nlm.nih.gov/29617642/)), but wrong on the downstream injury step claiming lactate directly triggers excitotoxic glutamate release, lipid accumulation, chromatin clumping, and mitochondrial swelling. Peat's own cited source for those structural brain lesions—[Norenberg et al., 1987, J Neuropathol Exp Neurol](https://pubmed.ncbi.nlm.nih.gov/3819773/)—examined primary astrocytes (not neurons) at extreme pH 5.0–6.0 and explicitly proved via weak-acid and pH-matched controls that chromatin clumping, lipid bodies, and mitochondrial swelling were strictly caused by HYDROGEN IONS (severe acidosis) rather than lactate per se. Modern neurobiology confirms that ischemic acidotic neuronal death is mediated by extracellular protons activating acid-sensing ion channels (ASIC1a) causing Ca2+ overload and necroptosis ([Wang & Xu, 2011, Mol Neurobiol](https://pubmed.ncbi.nlm.nih.gov/21932071/); [Schurr, 2002, Int J Mol Med](https://pubmed.ncbi.nlm.nih.gov/12119547/)). Even in [Xiang et al., 2004, Exp Neurol](https://pubmed.ncbi.nlm.nih.gov/14980811/), lactate caused zero excess neuronal death at pH 6.7 and only potentiated severe ischemic acidosis (pH 6.4) by impairing glutamate uptake, not by directly triggering glutamate release under physiological stress.",
+      "field_first_primary_year": 1987,
+      "field_consensus_year": 2002,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Although Peat's 2008–2009 lactate essay (Wayback 2009-08-03) cited then-recent studies on aerobic stress-induced lactate elevation ([Levy et al., 2003, Intensive Care Med](https://pubmed.ncbi.nlm.nih.gov/12594589/); [Uehara et al., 2005, Brain Res](https://pubmed.ncbi.nlm.nih.gov/16309628/)), his core neurotoxicity thesis echoed the obsolete pre-1990s lactic-acidosis toxin paradigm that had already been overturned before he wrote—both by [Norenberg et al., 1987, J Neuropathol Exp Neurol](https://pubmed.ncbi.nlm.nih.gov/3819773/) separating H+ acidosis from lactate anion and by neuroenergetics reviews showing lactate is a brain fuel rather than a neurotoxin ([Schurr, 2002, Int J Mol Med](https://pubmed.ncbi.nlm.nih.gov/12119547/)). Subsequent neuroscience and clinical ICU trials further consolidated lactate's beneficial energetic and signaling roles ([Magistretti & Allaman, 2018, Nat Rev Neurosci](https://pubmed.ncbi.nlm.nih.gov/29515192/); [Carteron et al., 2018, Crit Care Med](https://pubmed.ncbi.nlm.nih.gov/29923931/)).",
+      "own_source_contradicts": "yes",
+      "own_source_contradiction_count": 1,
+      "own_source_contradiction_note": "[SRC-0993] Norenberg et al. (1987, J Neuropathol Exp Neurol 46(2):154-166; PMID 3819773) directly contradict Peat's claim that lactate causes lipid accumulation, chromatin clumping, and mitochondrial swelling in brain cells: testing primary astrocytes at severe pH 5.0-6.0 alongside other weak acids and pH-matched controls, Norenberg et al. proved these structural injuries were strictly due to elevated H+ (severe acidosis) rather than lactate per se.",
+      "evidence": [
+        {
+          "citation_label": "Norenberg et al., 1987, J Neuropathol Exp Neurol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3819773/",
+          "doi": "10.1097/00005072-198703000-00004",
+          "pmid": "3819773",
+          "pub_year": 1987,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's own cited astrocyte study proving chromatin clumping, lipid bodies, and mitochondrial swelling occurred only at extreme pH 5.0-6.0 and were caused by H+ acidosis rather than lactate per se.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Schurr, 2002, Int J Mol Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12119547/",
+          "doi": null,
+          "pmid": "12119547",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Review documenting the paradigm shift away from blaming lactate as an ischemic neurotoxin toward recognizing lactate as an oxidative cerebral energy substrate.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Levy et al., 2003, Intensive Care Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12594589/",
+          "doi": "10.1007/s00134-002-1611-0",
+          "pmid": "12594589",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Demonstrated epinephrine induces hyperlactatemia in endotoxemic rats without tissue hypoxia or ATP loss.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Xiang et al., 2004, Exp Neurol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14980811/",
+          "doi": "10.1016/j.expneurol.2003.10.015",
+          "pmid": "14980811",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Hippocampal slice study showing lactate caused no excess death at pH 6.7 and only potentiated severe ischemic pH 6.4 acidosis by impairing glutamate uptake.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Uehara et al., 2005, Brain Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16309628/",
+          "doi": "10.1016/j.brainres.2005.10.035",
+          "pmid": "16309628",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Microdialysis study showing footshock and psychological stress elevate rat amygdala extracellular lactate as a marker of enhanced neural energy metabolism.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Uehara et al., 2008, Pharmacol Biochem Behav",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18502489/",
+          "doi": "10.1016/j.pbb.2008.04.001",
+          "pmid": "18502489",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Reviews glutamatergic/NMDA and monoaminergic regulation of extracellular brain lactate as an energy supply during acute neural activation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Wang & Xu, 2011, Mol Neurobiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21932071/",
+          "doi": "10.1007/s12035-011-8204-2",
+          "pmid": "21932071",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Reviews how extracellular protons (H+)—not lactate anion—activate ASIC1a ion channels to mediate acidotic neuronal injury.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Dienel, 2014, J Cereb Blood Flow Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25204393/",
+          "doi": "10.1038/jcbfm.2014.153",
+          "pmid": "25204393",
+          "pub_year": 2014,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Critical evaluation of astrocyte-neuron lactate shuttling versus neuronal glycolysis during brain activation and TBI.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Brooks, 2018, Cell Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29617642/",
+          "doi": "10.1016/j.cmet.2018.03.008",
+          "pmid": "29617642",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Comprehensive review of Lactate Shuttle Theory establishing aerobic lactate as a major oxidative fuel, gluconeogenic precursor, and signaling molecule.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Magistretti & Allaman, 2018, Nat Rev Neurosci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29515192/",
+          "doi": "10.1038/nrn.2018.19",
+          "pmid": "29515192",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Authoritative review of cerebral lactate as an essential neuronal energy substrate and plasticity/memory signaling molecule.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Carteron et al., 2018, Crit Care Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29923931/",
+          "doi": "10.1097/CCM.0000000000003274",
+          "pmid": "29923931",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Prospective clinical trial (NCT01573507, n=23 TBI/SAH patients) showing IV hypertonic sodium lactate improved cerebral perfusion (+36%) and brain glucose availability (+42%).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Wu et al., 2023, Int J Mol Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37686202/",
+          "doi": "10.3390/ijms241713398",
+          "pmid": "37686202",
+          "pub_year": 2023,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Reviews physiological roles of lactate metabolism and signaling in brain development, synaptic plasticity, and angiogenesis.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Brooks[au] AND lactate[ti] AND shuttle[ti] AND 2018[dp]) OR (Magistretti[au] AND lactate[ti] AND brain[ti] AND 2018[dp])",
+          "result_count": 3,
+          "summary": "Retrieved Brooks 2018 Cell Metab (PMID 29617642), Magistretti & Allaman 2018 Nat Rev Neurosci (PMID 29515192), and Carteron et al. 2018 Crit Care Med (PMID 29923931)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"lactic acidosis\"[ti] OR acidosis[ti]) AND (neurotoxicity[tiab] OR excitotoxicity[tiab] OR ASIC1a[tiab]) AND (brain[ti] OR neuronal[ti])",
+          "result_count": 5,
+          "summary": "Retrieved Wang & Xu 2011 ASIC1a neurotoxicity review (PMID 21932071)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "lactate[ti] AND brain[ti] AND (shuttle[tiab] OR neuroprotection[tiab] OR metabolism[ti]) AND review[pt]",
+          "result_count": 5,
+          "summary": "Retrieved Schurr 2002 (PMID 12119547), Dienel 2014 (PMID 25204393), and Wu et al. 2023 (PMID 37686202)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0496",
+      "proposed_mechanism": "Fructose restores relatively oxidized NADH/NAD+, lactate/pyruvate, and GSH/GSSG states, sustains a high metabolic rate for rapid molecular renewal, increases endogenous antioxidant uric acid and superoxide dismutase, and reduces circulating polyunsaturated fats.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat accurately synthesizes several genuine acute and small-dose biochemical properties of fructose, but invalidly extrapolates them into a general claim that dietary fructose is antioxidative, anti-inflammatory, and hepatoprotective in vivo. On the confirmed side: (1) fructose genuinely accelerates hepatic ethanol oxidation (~50–80%) in vitro and in humans—the classic 'fructose effect' ([Tygstrup et al., 1965, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/14276139/); [Thieden & Lundquist, 1967, Biochem J](https://pubmed.ncbi.nlm.nih.gov/4291557/); [Villalobos-García et al., 2021, Biochem Pharmacol](https://pubmed.ncbi.nlm.nih.gov/33675773/)); (2) small 'catalytic' doses of fructose (<=10 g/meal or <=36–50 g/day) significantly lower HbA1c (-0.38% to -0.40%) and fasting glucose in meta-analyses of controlled human feeding trials without raising triglycerides or uric acid ([Vaisman et al., 2006, Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/16403592/); [Sievenpiper et al., 2012, Br J Nutr](https://pubmed.ncbi.nlm.nih.gov/22354959/); [Noronha et al., 2018, Nutrients](https://pubmed.ncbi.nlm.nih.gov/30463314/)); and (3) acute exogenous fructose protects isolated hepatocytes against hypoxic or reductive-stress death and cultured C6 astroglia against H2O2 ([Anundi et al., 1987, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/3631273/); [Niknahad et al., 1995, Chem Biol Interact](https://pubmed.ncbi.nlm.nih.gov/7586049/); [Spasojević et al., 2009, Carbohydr Res](https://pubmed.ncbi.nlm.nih.gov/19591975/)). Conversely, Peat's overarching claim that chronic dietary fructose protects against oxidative stress, inflammation, and intestinal-endotoxin injury via uric acid and SOD is refuted: excessive dietary fructose consistently promotes hyperuricemia, hepatic de novo lipogenesis, hypertriglyceridemia, hepatic insulin resistance, oxidative stress, gut-barrier disruption, and NAFLD/NASH ([Caliceti et al., 2017, Nutrients](https://pubmed.ncbi.nlm.nih.gov/28420204/); [Jensen et al., 2018, J Hepatol](https://pubmed.ncbi.nlm.nih.gov/29408694/); [Softic et al., 2020, Crit Rev Clin Lab Sci](https://pubmed.ncbi.nlm.nih.gov/31935149/)). Even Peat's own cited papers showed 60% fructose caused profound glucose intolerance and hypertriglyceridemia ([Brosnan & Carkner, 2008, Am J Hypertens](https://pubmed.ncbi.nlm.nih.gov/18437120/)) and warned against frequent dietary fructose ([Spasojević et al., 2009, Carbohydr Res](https://pubmed.ncbi.nlm.nih.gov/19591975/)).",
+      "mechanism_rationale": "Peat's unified mechanistic claim—that fructose shifts cellular redox toward an oxidized state via high aerobic metabolic rate while raising protective uric acid and SOD—is only partially right and conflates four distinct biochemical mechanisms. First, during ethanol oxidation and acute hepatocyte reductive stress, fructose indeed oxidizes cytosolic NADH—but modern mechanistic proof shows it does so by reducing D-glyceraldehyde to glycerol and fructose to sorbitol (persisting even when mitochondrial respiration is blocked by cyanide!), NOT by accelerating mitochondrial oxidative phosphorylation ([Niknahad et al., 1995, Chem Biol Interact](https://pubmed.ncbi.nlm.nih.gov/7586049/); [Villalobos-García et al., 2021, Biochem Pharmacol](https://pubmed.ncbi.nlm.nih.gov/33675773/)). Second, catalytic small-dose fructose enhances hepatic glucose disposal by generating fructose-1-phosphate, which dissociates glucokinase from glucokinase regulatory protein (GKRP) to stimulate glucose phosphorylation and glycogen synthesis, not via global cellular redox oxidation ([Sievenpiper et al., 2012, Br J Nutr](https://pubmed.ncbi.nlm.nih.gov/22354959/); [Noronha et al., 2018, Nutrients](https://pubmed.ncbi.nlm.nih.gov/30463314/)). Third, fructose prevents hypoxic liver cell death via ANAEROBIC glycolytic ATP generation accompanied by massive lactate production (180 umol/g/h), directly contrary to aerobic oxidative stabilization ([Anundi et al., 1987, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/3631273/)), and protects C6 astroglia from H2O2 via iron chelation ([Spasojević et al., 2009, Carbohydr Res](https://pubmed.ncbi.nlm.nih.gov/19591975/)). Fourth, while extracellular uric acid scavenges plasma free radicals acutely ([Waring et al., 2003, Clin Sci](https://pubmed.ncbi.nlm.nih.gov/12801243/)), unregulated fructokinase phosphorylation of high dietary fructose depletes hepatic ATP and drives intracellular uric acid accumulation, which PROMOTES mitochondrial oxidative stress, impaired fat oxidation, and steatosis ([Caliceti et al., 2017, Nutrients](https://pubmed.ncbi.nlm.nih.gov/28420204/); [Jensen et al., 2018, J Hepatol](https://pubmed.ncbi.nlm.nih.gov/29408694/)).",
+      "field_first_primary_year": 1965,
+      "field_consensus_year": 2012,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "All confirmed acute and catalytic effects cited in Peat's 2010–2012 sugar-issues essay (Wayback 2012-05-31) were already well established in primary literature prior to his essay: fructose acceleration of ethanol metabolism ([Tygstrup et al., 1965, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/14276139/); [Thieden & Lundquist, 1967, Biochem J](https://pubmed.ncbi.nlm.nih.gov/4291557/)), hypoxic liver protection ([Anundi et al., 1987, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/3631273/)), hepatocyte reductive-stress relief ([Niknahad et al., 1995, Chem Biol Interact](https://pubmed.ncbi.nlm.nih.gov/7586049/)), and catalytic small-dose glycemic improvement ([Vaisman et al., 2006, Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/16403592/), meta-analyzed in [Sievenpiper et al., 2012, Br J Nutr](https://pubmed.ncbi.nlm.nih.gov/22354959/)). Meanwhile, his generalization that chronic high fructose protects against oxidative and metabolic disease runs counter to hepatology consensus ([Jensen et al., 2018, J Hepatol](https://pubmed.ncbi.nlm.nih.gov/29408694/)).",
+      "own_source_contradicts": "no",
+      "own_source_contradiction_count": 0,
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Tygstrup et al., 1965, J Clin Invest",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14276139/",
+          "doi": "10.1172/JCI105194",
+          "pmid": "14276139",
+          "pub_year": 1965,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Classic human liver study establishing the mechanism of fructose acceleration of ethanol metabolism.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Thieden & Lundquist, 1967, Biochem J",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/4291557/",
+          "doi": "10.1042/bj1020177",
+          "pmid": "4291557",
+          "pub_year": 1967,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Rat liver slice study showing fructose accelerates ethanol oxidation, raises O2 uptake with ethanol, and lowers basal lactate/pyruvate ratio.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Anundi et al., 1987, Am J Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3631273/",
+          "doi": "10.1152/ajpgi.1987.253.3.G390",
+          "pmid": "3631273",
+          "pub_year": 1987,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Showed 20 mM fructose prevents hypoxic liver death strictly via anaerobic glycolytic ATP generation and massive lactate release (180 umol/g/h).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Niknahad et al., 1995, Chem Biol Interact",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7586049/",
+          "doi": "10.1016/0009-2797(95)03631-u",
+          "pmid": "7586049",
+          "pub_year": 1995,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Demonstrated fructose reduces cytosolic NADH/NAD+ reductive stress and iron release in poisoned rat hepatocytes in vitro.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Waring et al., 2003, Clin Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12801243/",
+          "doi": "10.1042/CS20030149",
+          "pmid": "12801243",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Crossover RCT showing IV uric acid acutely boosts plasma antioxidant capacity and blunts exercise-induced 8-iso-PGF2alpha (did not test fructose).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Vaisman et al., 2006, Clin Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16403592/",
+          "doi": "10.1016/j.clnu.2005.11.013",
+          "pmid": "16403592",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Double-blind RCT showing 7.5 g catalytic fructose after meals improved HbA1c/fructosamine in T2D.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Brosnan & Carkner, 2008, Am J Hypertens",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18437120/",
+          "doi": "10.1038/ajh.2008.41",
+          "pmid": "18437120",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "60% fructose upregulated hepatic SOD in SHRSP/WKY rats while causing profound glucose intolerance and severe hypertriglyceridemia.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Spasojević et al., 2009, Carbohydr Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19591975/",
+          "doi": "10.1016/j.carres.2009.05.023",
+          "pmid": "19591975",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "In-vitro C6 astroglia protection against H2O2 via iron chelation; explicitly warns against chronic physiological fructose intake.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Sievenpiper et al., 2012, Br J Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22354959/",
+          "doi": "10.1017/S000711451200013X",
+          "pmid": "22354959",
+          "pub_year": 2012,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Meta-analysis of 6 controlled feeding trials (n=118) confirming catalytic fructose (<=36 g/d) reduces HbA1c (-0.40%) and fasting glucose without raising TAG or uric acid.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Caliceti et al., 2017, Nutrients",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28420204/",
+          "doi": "10.3390/nu9040395",
+          "pmid": "28420204",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Critical review linking excess dietary fructose to hyperuricemia, intracellular oxidative stress, hypertension, metabolic syndrome, and CVD.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Jensen et al., 2018, J Hepatol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29408694/",
+          "doi": "10.1016/j.jhep.2018.01.019",
+          "pmid": "29408694",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Authoritative hepatology review establishing excess fructose/sucrose promotes ATP depletion, uric acid-driven mitochondrial oxidative stress, de novo lipogenesis, and NAFLD/NASH.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Noronha et al., 2018, Nutrients",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30463314/",
+          "doi": "10.3390/nu10111805",
+          "pmid": "30463314",
+          "pub_year": 2018,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Systematic review/meta-analysis (14 trials, n=337) confirming small fructose doses (<=50 g/d) reduce HbA1c (-0.38%) and fasting glucose.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Softic et al., 2020, Crit Rev Clin Lab Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31935149/",
+          "doi": "10.1080/10408363.2019.1711360",
+          "pmid": "31935149",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Reviews human and mechanistic evidence linking high fructose intake to hepatic insulin resistance and fatty liver.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Villalobos-García et al., 2021, Biochem Pharmacol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33675773/",
+          "doi": "10.1016/j.bcp.2021.114498",
+          "pmid": "33675773",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Proved fructose accelerates ethanol oxidation (>50%) via cytosolic NADH consumption reducing glyceraldehyde/fructose to glycerol/sorbitol—persisting under cyanide mitochondrial blockade.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "fructose[ti] AND (\"ethanol\"[ti] OR \"alcohol\"[ti]) AND (metabolism[ti] OR oxidation[ti] OR clearance[tiab])",
+          "result_count": 5,
+          "summary": "Retrieved Villalobos-García et al. 2021 (PMID 33675773) and Tygstrup et al. 1965 (PMID 14276139)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "fructose[ti] AND (catalytic[ti] OR \"small doses\"[ti]) AND (\"meta-analysis\"[pt] OR \"systematic review\"[pt] OR glycemic[ti])",
+          "result_count": 3,
+          "summary": "Retrieved Sievenpiper et al. 2012 (PMID 22354959), Noronha et al. 2018 (PMID 30463314), and Vaisman et al. 2006 (PMID 16403592)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "fructose[ti] AND (\"oxidative stress\"[ti] OR \"uric acid\"[ti] OR \"de novo lipogenesis\"[tiab]) AND (\"metabolic syndrome\"[tiab] OR \"fatty liver\"[tiab] OR review[pt])",
+          "result_count": 5,
+          "summary": "Retrieved Caliceti et al. 2017 (PMID 28420204), Jensen et al. 2018 (PMID 29408694), and Softic et al. 2020 (PMID 31935149)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0395",
+      "proposed_mechanism": "Prenatal malnutrition, hormonal/placental stress, hypoxia, and C-section trauma impair development of the metabolically active frontal lobes and limbic structures, producing lasting adult neurometabolic and behavioral deficits.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat accurately captures the neurodevelopmental and obstetric-complication risk literature for schizophrenia, but his headline dismissal of genetic heritability—attributing MZ vs. DZ twin concordance merely to shared placentation and twin-study fraud—is decisively refuted by population-scale twin registries and molecular genomics. On the refuted side, a meta-analysis of 12 twin studies estimated schizophrenia liability heritability at 81% (95% CI 73–90%) with only 11% shared environment ([Sullivan et al., 2003, Arch Gen Psychiatry](https://pubmed.ncbi.nlm.nih.gov/14662550/)), and the nationwide Danish Twin Register (31,524 twin pairs) confirmed probandwise concordance of 33% in MZ vs. 7% in DZ twins and 79% heritability ([Hilker et al., 2018, Biol Psychiatry](https://pubmed.ncbi.nlm.nih.gov/28987712/)). Although shared monochorionic placentation has been proposed to modestly raise MZ concordance via shared prenatal exposures ([Davis & Phelps, 1995, Schizophr Bull](https://pubmed.ncbi.nlm.nih.gov/7770735/)), molecular GWAS independent of twin designs (76,755 cases, 243,649 controls) has directly mapped 287 distinct genomic risk loci enriched in CNS synaptic and neuronal genes ([Trubetskoy et al., 2022, Nature](https://pubmed.ncbi.nlm.nih.gov/35396580/)). On the confirmed side, meta-analyses of prospective population cohorts establish that prenatal/perinatal obstetric complications—including preeclampsia, low birthweight, reduced birth head circumference, fetal asphyxia, and emergency Cesarean delivery—genuinely elevate schizophrenia risk with modest effect sizes (pooled ORs generally <2; [Cannon et al., 2002, Am J Psychiatry](https://pubmed.ncbi.nlm.nih.gov/12091183/); [Forte et al., 2024, Neurosci Biobehav Rev](https://pubmed.ncbi.nlm.nih.gov/39362417/)), minor physical anomalies are elevated ([Weinstein et al., 1999, Am J Psychiatry](https://pubmed.ncbi.nlm.nih.gov/10200743/)), and labor-delivery complications are not simply caused by preexisting fetal abnormalities ([McNeil & Cantor-Graae, 1999, Schizophr Bull](https://pubmed.ncbi.nlm.nih.gov/10478778/)). Regarding Alzheimer's disease, smaller adult head circumference (indexing lower maximal attained brain reserve, not specifically birth HC) modifies cognitive resilience against cerebral atrophy and increases dementia risk alongside low education ([Perneczky et al., 2010, Neurology](https://pubmed.ncbi.nlm.nih.gov/20625166/); [Wang et al., 2019, Neuroepidemiology](https://pubmed.ncbi.nlm.nih.gov/31307036/)), though longitudinal studies adjusting for age, education, and APOE found HC was not an independent predictor of AD conversion ([Espinosa et al., 2006, J Alzheimers Dis](https://pubmed.ncbi.nlm.nih.gov/16627937/)).",
+      "mechanism_rationale": "Peat's neurodevelopmental mechanism is partially right regarding early-life environmental insults perturbing prefrontal and limbic brain maturation, but wrong in treating prenatal/perinatal stress as a replacement for—rather than an interactive modifier of—polygenic neurodevelopmental susceptibility. Animal models confirm that neonatal limbic lesions and perinatal birth-procedure perturbations (such as C-section) induce lasting adult alterations in prefrontal cortex, hippocampus, and mesolimbic dopamine signaling ([El-Khodor & Boksa, 1997, Exp Neurol](https://pubmed.ncbi.nlm.nih.gov/9184115/); [Hanlon & Sutherland, 2000, Behav Brain Res](https://pubmed.ncbi.nlm.nih.gov/10628731/)), although [El-Khodor & Boksa, 1997, Exp Neurol](https://pubmed.ncbi.nlm.nih.gov/9184115/) paradoxically found that adding 15 minutes of acute anoxia abolished the steady-state dopamine changes seen after rapid C-section alone. In humans, schizophrenia arises through complex gene-environment interactions in which substantial polygenic variation affecting synaptic biology ([Trubetskoy et al., 2022, Nature](https://pubmed.ncbi.nlm.nih.gov/35396580/)) interacts with modest-effect prenatal and obstetric risk factors ([Cannon et al., 2002, Am J Psychiatry](https://pubmed.ncbi.nlm.nih.gov/12091183/); [Forte et al., 2024, Neurosci Biobehav Rev](https://pubmed.ncbi.nlm.nih.gov/39362417/)), while smaller adult head size in Alzheimer's reflects lower structural brain reserve rather than a single prenatal malnutrition/hypoxia etiology ([Perneczky et al., 2010, Neurology](https://pubmed.ncbi.nlm.nih.gov/20625166/)).",
+      "field_first_primary_year": 1995,
+      "field_consensus_year": 2002,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "The confirmed neurodevelopmental components of Peat's thyroid-insanities essay (2000–2012, Wayback 2012-06-13)—obstetric complications, reduced birth head circumference, minor physical anomalies, and refuting preexistent fetal defects as the sole cause of labor-delivery complications—were already mainstream psychiatric epidemiology in the 1990s through 2002 ([McNeil & Cantor-Graae, 1999, Schizophr Bull](https://pubmed.ncbi.nlm.nih.gov/10478778/); [Cannon et al., 2002, Am J Psychiatry](https://pubmed.ncbi.nlm.nih.gov/12091183/)). Meanwhile, Peat's rejection of genetic heritability had already been superseded by twin meta-analysis ([Sullivan et al., 2003, Arch Gen Psychiatry](https://pubmed.ncbi.nlm.nih.gov/14662550/)) and was definitively refuted by modern nationwide twin and GWAS studies ([Hilker et al., 2018, Biol Psychiatry](https://pubmed.ncbi.nlm.nih.gov/28987712/); [Trubetskoy et al., 2022, Nature](https://pubmed.ncbi.nlm.nih.gov/35396580/)).",
+      "own_source_contradicts": "no",
+      "own_source_contradiction_count": 0,
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Davis & Phelps, 1995, Schizophr Bull",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7770735/",
+          "doi": "10.1093/schbul/21.1.13",
+          "pmid": "7770735",
+          "pub_year": 1995,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Found higher psychosis concordance in presumed monochorionic (60%) vs dichorionic (32%) MZ twins, suggesting shared prenatal circulation contributes to MZ concordance.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "El-Khodor & Boksa, 1997, Exp Neurol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9184115/",
+          "doi": "10.1006/exnr.1997.6437",
+          "pmid": "9184115",
+          "pub_year": 1997,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Rats born by rapid C-section showed adult PFC/NAc dopamine changes, whereas C-section with 15 min added anoxia paradoxically showed no steady-state dopamine changes.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Weinstein et al., 1999, Am J Psychiatry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10200743/",
+          "doi": "10.1176/ajp.156.4.617",
+          "pmid": "10200743",
+          "pub_year": 1999,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Adolescents with schizotypal personality disorder exhibited more minor physical anomalies, dermatoglyphic asymmetries, and higher salivary cortisol.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "McNeil & Cantor-Graae, 1999, Schizophr Bull",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10478778/",
+          "doi": "10.1093/oxfordjournals.schbul.a033390",
+          "pmid": "10478778",
+          "pub_year": 1999,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Found no support that labor-delivery complications in schizophrenia result from identifiable preexisting fetal abnormalities.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hanlon & Sutherland, 2000, Behav Brain Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10628731/",
+          "doi": "10.1016/s0166-4328(99)00114-x",
+          "pmid": "10628731",
+          "pub_year": 2000,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Neonatal limbic lesions in rats produced persistent adult hippocampal/PFC morphological and dopaminergic abnormalities.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Cannon et al., 2002, Am J Psychiatry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12091183/",
+          "doi": "10.1176/appi.ajp.159.7.1080",
+          "pmid": "12091183",
+          "pub_year": 2002,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Landmark meta-analysis of prospective cohorts confirming preeclampsia, low birthweight, small head circumference, asphyxia, and emergency C-section increase schizophrenia risk (pooled ORs generally <2).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Sullivan et al., 2003, Arch Gen Psychiatry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14662550/",
+          "doi": "10.1001/archpsyc.60.12.1187",
+          "pmid": "14662550",
+          "pub_year": 2003,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Meta-analysis of 12 twin studies estimating 81% heritability (95% CI 73-90%) and 11% shared environmental contribution to schizophrenia liability.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Espinosa et al., 2006, J Alzheimers Dis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16627937/",
+          "doi": "10.3233/jad-2006-9108",
+          "pmid": "16627937",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Longitudinal study finding head circumference was not an independent predictor of conversion to Alzheimer's disease after adjusting for age, education, and APOE.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Perneczky et al., 2010, Neurology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20625166/",
+          "doi": "10.1212/WNL.0b013e3181e7ca97",
+          "pmid": "20625166",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "MIRAGE MRI study showing larger adult head circumference buffers cognitive impairment against AD atrophy (brain reserve hypothesis).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hilker et al., 2018, Biol Psychiatry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28987712/",
+          "doi": "10.1016/j.biopsych.2017.08.017",
+          "pmid": "28987712",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Nationwide Danish Twin Register study (31,524 twin pairs) confirming 33% MZ vs 7% DZ concordance and 79% heritability of schizophrenia.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Wang et al., 2019, Neuroepidemiology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31307036/",
+          "doi": "10.1159/000501103",
+          "pmid": "31307036",
+          "pub_year": 2019,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Prospective cohort (n=1,659) showing smaller adult head circumference combined with low education increased incident dementia risk (HR 4.48).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Trubetskoy et al., 2022, Nature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35396580/",
+          "doi": "10.1038/s41586-022-04434-5",
+          "pmid": "35396580",
+          "pub_year": 2022,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "PGC GWAS (76,755 cases, 243,649 controls) identifying 287 genomic loci enriched in CNS synaptic/neuronal genes, independently confirming polygenic heritability.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Forte et al., 2024, Neurosci Biobehav Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39362417/",
+          "doi": "10.1016/j.neubiorev.2024.105913",
+          "pmid": "39362417",
+          "pub_year": 2024,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Updated systematic review/meta-analysis confirming obstetric complications confer elevated risk and modulate psychopathology within a gene-environment schizophrenia framework.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "schizophrenia[ti] AND twin[ti] AND (heritability[tiab] OR \"meta-analysis\"[pt] OR chorionicity[tiab] OR monochorionic[tiab])",
+          "result_count": 5,
+          "summary": "Retrieved Sullivan et al. 2003 (PMID 14662550), Hilker et al. 2018 Danish Twin Register (PMID 28987712), and Davis & Phelps 1995 (PMID 7770735)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "schizophrenia[ti] AND \"obstetric complications\"[ti] AND (\"meta-analysis\"[pt] OR \"systematic review\"[pt]); Trubetskoy[au] AND schizophrenia[ti] AND 2022[dp]",
+          "result_count": 8,
+          "summary": "Retrieved Cannon et al. 2002 (PMID 12091183), Forte et al. 2024 (PMID 39362417), and Trubetskoy et al. 2022 Nature GWAS (PMID 35396580)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"head circumference\"[ti] AND (\"Alzheimer\"[ti] OR dementia[ti]) AND (birth[tiab] OR \"early life\"[tiab] OR reserve[tiab])",
+          "result_count": 5,
+          "summary": "Retrieved Espinosa et al. 2006 (PMID 16627937), Perneczky et al. 2010 (PMID 20625166), and Wang et al. 2019 (PMID 31307036)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0919",
+      "proposed_mechanism": "Deleting BRCA1 prevents progesterone from shutting down the estrogen receptor and removes p21 antiproliferative control, while deleting p53 impairs luteinization—lowering progesterone synthesis and increasing estrogen synthesis to unleash deadly unopposed estrogenic tumorigenesis.",
+      "phenomenon_status": "refuted",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat's critique of [Poole et al., 2006, Science](https://pubmed.ncbi.nlm.nih.gov/17138902/)—claiming their Brca1/p53 knockout mouse actually modeled systemic progesterone deficiency and unopposed estrogen toxicity, so mifepristone (RU486) failed to implicate progesterone in BRCA1 breast cancer—is thoroughly refuted on factual, mechanistic, and human clinical grounds. First, Peat mischaracterized the experimental model itself: Poole et al. used MAMMARY-EPITHELIUM-SPECIFIC conditional Brca1/p53 knockout mice (not systemic ovarian p53 knockouts) and directly showed that mutant mammary epithelium overexpressed PROGESTERONE RECEPTORS (PR)—not estrogen receptors—accompanied by pregnancy-like lateral branching and alveologenesis even in nulliparous mice ([Poole et al., 2006, Science](https://pubmed.ncbi.nlm.nih.gov/17138902/); [Wang et al., 2013, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/23880761/)). Second, directly refuting Peat's claim that BRCA1 deficiency models 'progesterone deficiency,' a UK multicenter case-control study measuring serum hormones in 228 human BRCA1/2 mutation carriers versus 754 controls discovered that BRCA1/2 carriers have 121% HIGHER median luteal-phase serum progesterone (OR 8.0 for top quartile, p=0.00037) alongside 33% higher estradiol ([Widschwendter et al., 2013, Lancet Oncol](https://pubmed.ncbi.nlm.nih.gov/24140203/)). Third, two independent 2016 landmark studies proved that targeting progesterone's downstream paracrine effector RANKL/RANK—completely independent of mifepristone—abolishes Brca1;p53 mammary tumorigenesis in mice AND markedly suppresses progesterone-driven proliferation in pre-neoplastic human BRCA1(mut/+) breast organoids and denosumab-treated BRCA1 patient biopsies ([Nolan et al., 2016, Nat Med](https://pubmed.ncbi.nlm.nih.gov/27322743/); [Sigl et al., 2016, Cell Res](https://pubmed.ncbi.nlm.nih.gov/27241552/)).",
+      "mechanism_rationale": "Peat's mechanistic reinterpretation is wrong at every key causal link. First, his claim that p53 loss impaired ovarian luteinization and progesterone synthesis in Poole et al.'s mice fails twice: Poole et al.'s deletion was conditional to mammary epithelium ([Wang et al., 2013, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/23880761/)), AND Peat's own cited ovarian paper ([Cherian-Shaw et al., 2004, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/15331571/)) explicitly demonstrated that rodent (rat) granulosa cells do NOT express p53 before or after hCG—restricting p53's steroidogenic role to primates. Second, while wild-type BRCA1 indeed represses ER-alpha transcriptional activity and transactivates p21 ([Chen et al., 1999, J Cell Physiol](https://pubmed.ncbi.nlm.nih.gov/10528224/); [Ma et al., 2010, Mol Endocrinol](https://pubmed.ncbi.nlm.nih.gov/19887647/)), subsequent molecular oncology proved that the BRCA1/BARD1 E3 ubiquitin ligase directly ubiquitinates and degrades the PROGESTERONE RECEPTOR (PR) and epigenetically silences PR target promoters ([Calvo & Beato, 2011, Cancer Res](https://pubmed.ncbi.nlm.nih.gov/21531767/); [Wang et al., 2013, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/23880761/)). Loss of BRCA1 therefore produces PR stabilization and exaggerated progesterone/RANKL-driven expansion of aberrant RANK+ luminal progenitor cells—not progesterone deficiency or resistance ([Nolan et al., 2016, Nat Med](https://pubmed.ncbi.nlm.nih.gov/27322743/); [Sigl et al., 2016, Cell Res](https://pubmed.ncbi.nlm.nih.gov/27241552/)). Finally, because RANKL blockade with denosumab (which has no progestin/RU486 receptor-agonist activity) recapitulates tumor prevention in both Brca1;p53 mice and human BRCA1 breast tissue, Peat's claim that RU486 worked only as a 'progesterone synergist' opposing estrogen is refuted ([Nolan et al., 2016, Nat Med](https://pubmed.ncbi.nlm.nih.gov/27322743/); [Kotsopoulos et al., 2017, Breast Cancer Res Treat](https://pubmed.ncbi.nlm.nih.gov/27783278/)).",
+      "field_first_primary_year": 2006,
+      "field_consensus_year": 2016,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Immediately following [Poole et al., 2006, Science](https://pubmed.ncbi.nlm.nih.gov/17138902/), Peat advanced an idiosyncratic contrarian critique in his 2006–2007 ru486 essay (Wayback 2007-12-29) arguing that BRCA1/p53 mammary tumorigenesis reflected unopposed estrogen and progesterone deficiency. Mainstream oncology never adopted Peat's interpretation and instead independently confirmed and expanded the progesterone-PR-RANKL axis in BRCA1 tumorigenesis across molecular studies ([Calvo & Beato, 2011, Cancer Res](https://pubmed.ncbi.nlm.nih.gov/21531767/)), human carrier endocrinology ([Widschwendter et al., 2013, Lancet Oncol](https://pubmed.ncbi.nlm.nih.gov/24140203/)), and translational mouse and human denosumab trials ([Nolan et al., 2016, Nat Med](https://pubmed.ncbi.nlm.nih.gov/27322743/); [Sigl et al., 2016, Cell Res](https://pubmed.ncbi.nlm.nih.gov/27241552/)).",
+      "own_source_contradicts": "yes",
+      "own_source_contradiction_count": 1,
+      "own_source_contradiction_note": "[SRC-3162] Cherian-Shaw et al. (2004, Endocrinology 145(12):5734-5744; PMID 15331571) directly contradict Peat's mechanism attributing reduced progesterone and elevated estrogen in Poole et al.'s Brca1/p53 mice to ovarian p53 loss: Cherian-Shaw et al. explicitly tested rodent controls and found rat granulosa cells did NOT express p53 before or after hCG, restricting p53-mediated luteinization to primates (and Poole et al.'s deletion was mammary-conditional anyway).",
+      "evidence": [
+        {
+          "citation_label": "Chen et al., 1999, J Cell Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10528224/",
+          "doi": "10.1002/(SICI)1097-4652(199912)181:3<385::AID-JCP2>3.0.CO;2-4",
+          "pmid": "10528224",
+          "pub_year": 1999,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Review confirming BRCA1 represses ER-alpha transcriptional activity and activates p21 (does not negate BRCA1 degradation of PR).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Cherian-Shaw et al., 2004, Endocrinology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15331571/",
+          "doi": "10.1210/en.2004-0253",
+          "pmid": "15331571",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's own cited source showing p53 regulates luteinization in primate granulosa cells while rat granulosa cells do NOT express p53 before or after hCG.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Poole et al., 2006, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17138902/",
+          "doi": "10.1126/science.1130471",
+          "pmid": "17138902",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Demonstrated conditional Brca1/p53-deficient mammary epithelium overexpresses PR (not ER) due to defective proteasome degradation, causing pregnancy-like branching prevented by mifepristone.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ma et al., 2010, Mol Endocrinol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19887647/",
+          "doi": "10.1210/me.2009-0218",
+          "pmid": "19887647",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Confirmed BRCA1 regulates ER-alpha acetylation and mono-ubiquitination.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Calvo & Beato, 2011, Cancer Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21531767/",
+          "doi": "10.1158/0008-5472.CAN-10-3670",
+          "pmid": "21531767",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Independently proved BRCA1/BARD1 is a primary E3 ubiquitin ligase degrading progesterone receptors and epigenetically silencing PR target promoters.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Wang et al., 2013, J Biol Chem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23880761/",
+          "doi": "10.1074/jbc.M113.476556",
+          "pmid": "23880761",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Confirmed Brca1/p53 conditional knockout mammary glands stabilize PR-A via reduced GSK-3beta Ser390 phosphorylation, driving aberrant proliferation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Widschwendter et al., 2013, Lancet Oncol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24140203/",
+          "doi": "10.1016/S1470-2045(13)70448-0",
+          "pmid": "24140203",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Human multicenter case-control study (228 BRCA1/2 carriers vs 754 controls) finding 121% HIGHER luteal serum progesterone (OR 8.0 top quartile) and 33% higher estradiol in carriers.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Nolan et al., 2016, Nat Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27322743/",
+          "doi": "10.1038/nm.4118",
+          "pmid": "27322743",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Proved RANKL (key progesterone paracrine effector) drives expansion of pre-neoplastic human BRCA1(mut/+) RANK+ luminal progenitors; denosumab curtailed tumorigenesis in mice and proliferation in human BRCA1 biopsies.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Sigl et al., 2016, Cell Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27241552/",
+          "doi": "10.1038/cr.2016.69",
+          "pmid": "27241552",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Proved mammary epithelial Rank deletion or RANKL blockade abolishes Brca1;p53-driven mammary tumorigenesis and human BRCA1 progenitor expansion.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kotsopoulos et al., 2017, Breast Cancer Res Treat",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27783278/",
+          "doi": "10.1007/s10549-016-4029-z",
+          "pmid": "27783278",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Reviews elevated circulating progesterone and dysregulated RANK/RANKL signaling as primary prevention targets in BRCA1 mutation carriers.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Nolan[au] AND BRCA1[ti] AND RANK[ti] AND 2016[dp]) OR (Sigl[au] AND BRCA1[ti] AND RANKL[ti] AND 2016[dp])",
+          "result_count": 3,
+          "summary": "Retrieved Nolan et al. 2016 Nat Med (PMID 27322743) and Sigl et al. 2016 Cell Res (PMID 27241552)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Widschwendter[au] AND 2013[dp] AND Lancet Oncol[ta]",
+          "result_count": 1,
+          "summary": "Retrieved Widschwendter et al. 2013 Lancet Oncol human BRCA1/2 sex hormone case-control study (PMID 24140203)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "BRCA1[ti] AND (\"estrogen receptor\"[ti] OR \"progesterone receptor\"[ti]) AND (degradation[tiab] OR ubiquitin[tiab] OR proteasome[tiab])",
+          "result_count": 5,
+          "summary": "Retrieved Calvo & Beato 2011 (PMID 21531767), Wang et al. 2013 (PMID 23880761), and Ma et al. 2010 (PMID 19887647)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0988",
+      "proposed_mechanism": "Regular milk ingestion promotes physiological/microbial adaptation that reduces bacterial hydrogen fermentation of lactose, whereas hypothyroidism promotes small intestinal bacterial overgrowth whose bacterial metabolites damage the small-intestinal mucosa and deplete lactase, and stress (low progesterone relative to estrogen and cortisol) further suppresses lactase expression.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat accurately captures established clinical nutrition evidence that symptomatic lactose intolerance is frequently overestimated and that lactose maldigesters can adapt to moderate daily dairy intake, but his dismissal of genetic ethnic lactase nonpersistence and his attribution of lactase loss to hypothyroidism-induced SIBO and progesterone deficiency are refuted by human genetics and endocrinology. On the confirmed side, a meta-analysis of 21 masked crossover RCTs ([Savaiano et al., 2006, J Nutr](https://pubmed.ncbi.nlm.nih.gov/16549489/)) and the 2010 NIH Consensus Development Conference ([Suchy et al., 2010, NIH Consens State Sci Statements](https://pubmed.ncbi.nlm.nih.gov/20186234/); [Suchy et al., 2010, Ann Intern Med](https://pubmed.ncbi.nlm.nih.gov/20404261/)) confirmed that most lactose maldigesters tolerate ~12 g lactose (~1 cup of milk, especially with meals) with negligible or minimal symptom difference over placebo (though [Savaiano et al., 2006, J Nutr](https://pubmed.ncbi.nlm.nih.gov/16549489/) did still find a small statistically significant excess in diarrhea/loose stools, incidence difference 0.15, and symptoms increase dose-dependently above ~12–18 g; [Corgneau et al., 2017, Crit Rev Food Sci Nutr](https://pubmed.ncbi.nlm.nih.gov/26713460/)). Regular daily lactose intake for 10–21 days genuinely decreases breath and fecal bacterial H2 production ([Hertzler et al., 1997, Dig Dis Sci](https://pubmed.ncbi.nlm.nih.gov/9052518/); [Pribila et al., 2000, J Am Diet Assoc](https://pubmed.ncbi.nlm.nih.gov/10812376/)), and hypothyroidism is indeed associated with elevated SIBO prevalence ([Lauritano et al., 2007, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/17698907/); [Wang et al., 2021, Front Endocrinol](https://pubmed.ncbi.nlm.nih.gov/34108932/)). However, primary adult-type hypolactasia (~65–70% of adults worldwide, with stark ethnic frequency differences) is unmistakably a genetically programmed trait caused by well-mapped cis-regulatory DNA variants in MCM6 upstream of LCT (e.g., -13910 C/T), NOT an illusion or a consequence of hypothyroidism or progesterone deficiency ([Enattah et al., 2002, Nat Genet](https://pubmed.ncbi.nlm.nih.gov/11788828/); [Swallow, 2003, Annu Rev Genet](https://pubmed.ncbi.nlm.nih.gov/14616060/); [Anguita-Ruiz et al., 2020, Nutrients](https://pubmed.ncbi.nlm.nih.gov/32899182/)).",
+      "mechanism_rationale": "Peat's mechanistic chain is partially right regarding colonic microbial adaptation and secondary SIBO mucosal injury, but wrong about the primary cause of adult lactase loss and the endocrine regulation of intestinal lactase. Regular milk/lactose consumption improves tolerance in lactase-nonpersistent adults via COLONIC MICROBIAL ADAPTATION—specifically reducing net bacterial H2 gas generation rather than inducing human small-intestinal brush-border lactase ([Hertzler et al., 1997, Dig Dis Sci](https://pubmed.ncbi.nlm.nih.gov/9052518/); [Pribila et al., 2000, J Am Diet Assoc](https://pubmed.ncbi.nlm.nih.gov/10812376/)). Likewise, while hypothyroidism slows intestinal motility to promote SIBO ([Lauritano et al., 2007, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/17698907/)) and anaerobic SIBO products can damage enterocyte microvilli causing SECONDARY lactase loss ([Walshe et al., 1990, Gut](https://pubmed.ncbi.nlm.nih.gov/1973395/)), this secondary mucosal injury does not explain global ethnic adult lactase nonpersistence, which is governed by cis-acting MCM6/LCT transcriptional down-regulation after weaning ([Enattah et al., 2002, Nat Genet](https://pubmed.ncbi.nlm.nih.gov/11788828/); [Swallow, 2003, Annu Rev Genet](https://pubmed.ncbi.nlm.nih.gov/14616060/)). Finally, Peat's stress-hormone hypothesis—that high cortisol/estrogen and low progesterone suppress lactase—is inverted relative to experimental endocrinology: high-dose synthetic medroxyprogesterone acetate (70 mg/kg in rats, [Nagpaul et al., 1990, Indian J Gastroenterol](https://pubmed.ncbi.nlm.nih.gov/2307501/)) carries glucocorticoid-receptor agonist activity and depressed calcium uptake, while direct enterocyte studies show GLUCOCORTICOIDS (dexamethasone) synergize with T3 to INDUCE (not suppress) lactase-phlorizin hydrolase (LPH) gene expression ([Suzuki et al., 2014, J Nutr Sci Vitaminol](https://pubmed.ncbi.nlm.nih.gov/25744420/)), and hypothyroidism in adult rats actually elevated rather than reduced intestinal lactase activity ([Freund et al., 1991, Cell Mol Biol](https://pubmed.ncbi.nlm.nih.gov/1934018/)).",
+      "field_first_primary_year": 1997,
+      "field_consensus_year": 2010,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Every confirmed component of Peat's 2011 milk essay (Wayback 2011-02-26)—colonic H2 adaptation to daily milk ([Hertzler et al., 1997, Dig Dis Sci](https://pubmed.ncbi.nlm.nih.gov/9052518/); [Pribila et al., 2000, J Am Diet Assoc](https://pubmed.ncbi.nlm.nih.gov/10812376/)), tolerance of 1 cup of milk with meals ([Savaiano et al., 2006, J Nutr](https://pubmed.ncbi.nlm.nih.gov/16549489/); [Suchy et al., 2010, NIH Consens State Sci Statements](https://pubmed.ncbi.nlm.nih.gov/20186234/)), and the hypothyroidism-SIBO link ([Lauritano et al., 2007, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/17698907/))—was already established prior to Peat's essay. Simultaneously, the genetic MCM6/LCT -13910 C/T basis of ethnic adult hypolactasia that Peat dismissed had already been definitively proven nearly a decade earlier ([Enattah et al., 2002, Nat Genet](https://pubmed.ncbi.nlm.nih.gov/11788828/); [Swallow, 2003, Annu Rev Genet](https://pubmed.ncbi.nlm.nih.gov/14616060/)).",
+      "own_source_contradicts": "no",
+      "own_source_contradiction_count": 0,
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Walshe et al., 1990, Gut",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1973395/",
+          "doi": "10.1136/gut.31.7.770",
+          "pmid": "1973395",
+          "pub_year": 1990,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Rat intestinal loop study showing SIBO anaerobic bacterial supernatant and deoxycholate damage microvilli and reduce lactase, sucrase, maltase, and calcium uptake.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Nagpaul et al., 1990, Indian J Gastroenterol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2307501/",
+          "doi": null,
+          "pmid": "2307501",
+          "pub_year": 1990,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Massive pharmacological MPA doses (>=70 mg/kg) raised rat lactase while lower doses (17.5 mg/kg) significantly depressed alkaline phosphatase and calcium uptake.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Freund et al., 1991, Cell Mol Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1934018/",
+          "doi": null,
+          "pmid": "1934018",
+          "pub_year": 1991,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Showed hydrocortisone did not suppress rat intestinal lactase, while lowering thyroid hormone in adult rats actually increased intestinal lactase activity.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hertzler et al., 1997, Dig Dis Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9052518/",
+          "doi": "10.1023/a:1018822103911",
+          "pmid": "9052518",
+          "pub_year": 1997,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Crossover feeding trial proving 10 days of daily lactose reduces fecal bacterial H2 production ~3-fold via colonic microbial adaptation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Pribila et al., 2000, J Am Diet Assoc",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10812376/",
+          "doi": "10.1016/S0002-8223(00)00162-0",
+          "pmid": "10812376",
+          "pub_year": 2000,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "21-day dairy-rich diet in African-American adolescent girls reduced breath H2 AUC (p<0.03) with negligible symptoms via colonic adaptation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Enattah et al., 2002, Nat Genet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11788828/",
+          "doi": "10.1038/ng826",
+          "pmid": "11788828",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Mapped the cis-acting C/T-13910 DNA polymorphism upstream of LCT completely associated with genetically programmed adult-type hypolactasia across populations.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Swallow, 2003, Annu Rev Genet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14616060/",
+          "doi": "10.1146/annurev.genet.37.110801.143820",
+          "pmid": "14616060",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Authoritative genetic review establishing dominant inheritance of lactase persistence and population-level genetic variation in adult lactase nonpersistence.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Savaiano et al., 2006, J Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16549489/",
+          "doi": "10.1093/jn/136.4.1107",
+          "pmid": "16549489",
+          "pub_year": 2006,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Meta-analysis of 21 masked crossover RCTs finding lactose maldigesters generally tolerate 1 cup of milk with minimal symptom excess (small diarrhea ID 0.15).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lauritano et al., 2007, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17698907/",
+          "doi": "10.1210/jc.2007-0606",
+          "pmid": "17698907",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Clinical study documenting 54% SIBO prevalence in patients with a history of overt autoimmune hypothyroidism vs 5% in controls (p<0.001).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Suchy et al., 2010, NIH Consens State Sci Statements",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20186234/",
+          "doi": null,
+          "pmid": "20186234",
+          "pub_year": 2010,
+          "source_tier": "regulator_document",
+          "stance": "supports_phenomenon",
+          "notes": "NIH Consensus Panel concluding lactose intolerance is a real syndrome yet most malabsorbers do not have clinical intolerance and can usually tolerate modest dairy.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Suchy et al., 2010, Ann Intern Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20404261/",
+          "doi": "10.7326/0003-4819-152-12-201006150-00248",
+          "pmid": "20404261",
+          "pub_year": 2010,
+          "source_tier": "regulator_document",
+          "stance": "establishes_timeline",
+          "notes": "Journal publication of the 2010 NIH Consensus Development Conference Statement on Lactose Intolerance and Health.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Suzuki et al., 2014, J Nutr Sci Vitaminol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25744420/",
+          "doi": "10.3177/jnsv.60.321",
+          "pmid": "25744420",
+          "pub_year": 2014,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Demonstrated that thyroid hormone (T3) and glucocorticoid (dexamethasone) synergistically INDUCE—rather than suppress—lactase-phlorizin hydrolase (LPH) gene expression.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Corgneau et al., 2017, Crit Rev Food Sci Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26713460/",
+          "doi": "10.1080/10408398.2015.1123671",
+          "pmid": "26713460",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Reviews genetically programmed lactase decline (~70% of world adults) and dose-dependent tolerance thresholds (~12 g single dose, ~18 g spread across day).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Anguita-Ruiz et al., 2020, Nutrients",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32899182/",
+          "doi": "10.3390/nu12092689",
+          "pmid": "32899182",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Updated global review and maps confirming genetic MCM6/LCT regulatory variants govern worldwide ethnic distributions of lactase nonpersistence.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Wang et al., 2021, Front Endocrinol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34108932/",
+          "doi": "10.3389/fendo.2021.604070",
+          "pmid": "34108932",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Confirmed higher SIBO prevalence (56.7% vs 31.6%) in pregnant women with subclinical hypothyroidism.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"lactase persistence\"[ti] OR \"lactase non-persistence\"[ti] OR \"lactose intolerance\"[ti]) AND (LCT[tiab] OR MCM6[tiab] OR genetics[ti]) AND review[pt]; Enattah[au] AND 2002[dp] AND Nat Genet[ta]",
+          "result_count": 6,
+          "summary": "Retrieved Enattah et al. 2002 Nat Genet (PMID 11788828), Swallow 2003 Annu Rev Genet (PMID 14616060), and Anguita-Ruiz et al. 2020 (PMID 32899182)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"NIH Consensus\"[ti] AND \"Lactose Intolerance\"[ti] AND 2010[dp]) OR (Savaiano[au] AND 2006[dp] AND lactose[ti])",
+          "result_count": 3,
+          "summary": "Retrieved NIH Consensus 2010 (PMIDs 20186234, 20404261), Savaiano et al. 2006 meta-analysis (PMID 16549489), and Corgneau et al. 2017 (PMID 26713460)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "lactase[ti] AND (glucocorticoid[tiab] OR dexamethasone[tiab] OR hydrocortisone[tiab] OR progesterone[tiab]) AND intestine[tiab]; (hypothyroidism[ti] AND \"bacterial overgrowth\"[ti])",
+          "result_count": 6,
+          "summary": "Retrieved Suzuki et al. 2014 (PMID 25744420), Freund et al. 1991 (PMID 1934018), and Wang et al. 2021 (PMID 34108932)."
+        }
+      ]
+    }
+  ]
+}
