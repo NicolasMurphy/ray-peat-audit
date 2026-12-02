@@ -69,6 +69,8 @@ def lint_claim_verdict(rec: dict[str, Any]) -> list[str]:
         errors.append(f"{cid}: invalid phenomenon_status={rec.get('phenomenon_status')!r}")
     if rec.get("mechanism_status") not in VALID_MECHANISM:
         errors.append(f"{cid}: invalid mechanism_status={rec.get('mechanism_status')!r}")
+    if (rec.get("proposed_mechanism") or "").strip() and rec.get("mechanism_status") == "none_proposed":
+        errors.append(f"{cid}: non-null proposed_mechanism cannot have mechanism_status='none_proposed'")
     if rec.get("evidence_scope") not in VALID_SCOPE:
         errors.append(f"{cid}: invalid evidence_scope={rec.get('evidence_scope')!r}")
     if rec.get("timing_vs_field") not in VALID_TIMING:

@@ -41,7 +41,16 @@ def export_thesis_registry() -> pathlib.Path:
         ]
         out = ROOT / "_data" / "staging" / "thesis_registry.json"
         out.write_text(json.dumps(reg, indent=1, ensure_ascii=False), encoding="utf-8")
-        print(f"Exported thesis_registry.json ({len(reg)} theses, {out.stat().st_size // 1024} KB)")
+        tsv_out = ROOT / "_data" / "staging" / "thesis_registry.tsv"
+        tsv_lines = ["claim_id\ttype\tarticles\tstatement"]
+        for r in reg:
+            st = (r["statement"] or "").replace("\t", " ").replace("\n", " ").strip()
+            tsv_lines.append(f"{r['claim_id']}\t{r['type']}\t{r['articles']}\t{st}")
+        tsv_out.write_text("\n".join(tsv_lines) + "\n", encoding="utf-8")
+        print(
+            f"Exported thesis_registry.json ({len(reg)} theses, {out.stat().st_size // 1024} KB) "
+            f"and thesis_registry.tsv ({tsv_out.stat().st_size // 1024} KB)"
+        )
         return out
     finally:
         conn.close()
@@ -398,9 +407,10 @@ def ingest_files(files: list[pathlib.Path], do_export: bool = False) -> None:
             elif ver != "verified":
                 osc = "unverified"
             else:
-                osc = conn.execute("SELECT own_source_contradicts FROM claims WHERE claim_id = ?", (cid,)).fetchone()[0]
-                if osc == "not_applicable":
-                    osc = "no"
+                # Preserve existing verified value; do NOT silently convert 'not_applicable' -> 'no'
+                # when a later article adds unchecked sources (mark 'unverified' so QA catches it for link reconciliation).
+                cur_osc = conn.execute("SELECT own_source_contradicts FROM claims WHERE claim_id = ?", (cid,)).fetchone()[0]
+                osc = "unverified" if cur_osc == "not_applicable" else cur_osc
             conn.execute(
                 """
                 UPDATE claims

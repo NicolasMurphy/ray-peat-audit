@@ -66,3 +66,38 @@ This log records every autonomous methodological, granularity, scope, and verdic
 - **Call:** Commit every milestone cleanly to the local `main` branch inside the sandbox (`PRAGMA wal_checkpoint(TRUNCATE)` + `git commit`), and defer `git push origin main` until the end of the autonomous run (while leaving every commit cleanly stacked on local `main`).
 - **Why:** The user explicitly noted they are out of the loop for the full-corpus run; `git push` to `github.com` requires `BypassSandbox: true`, which would block execution waiting for manual approval if not auto-allowed. Keeping all work committed locally guarantees zero risk of stalling mid-run and zero data loss.
 - **Alternative:** Attempt `BypassSandbox: true` pushes mid-run. Rejected because stalling an unattended multi-hour run on a permission modal violates "set yourself up to not need me."
+
+## DRIFT AUDIT — `art20` (Articles Extracted: 47, Sample: n=10)
+- **Exact match rates:** Phenomenon `8/10` (symmetric_noise (1 stricter, 1 lenient)) · Mechanism `6/10` (slight_stricter (1 stricter, 0 lenient)) · Timing `5/10` · Own-Source Contradicts `8/10`
+- **Re-scoring triggered?** `NO — within calibration threshold`
+
+| Claim | Old → New Phenomenon | Old → New Mechanism | Old → New Timing |
+|---|---|---|---|
+| `CLM-0016` | `confirmed` → `confirmed` (✓) | `confirmed` → `confirmed` (✓) | `concurrent` → `citing_established` (**DIFF**) |
+| `CLM-0118` | `partially_confirmed` → `partially_confirmed` (✓) | `none_proposed` → `partially_right` (**DIFF**) | `citing_established` → `behind_or_outdated` (**DIFF**) |
+| `CLM-0426` | `partially_confirmed` → `refuted` (**DIFF**) | `partially_right` → `wrong_mechanism` (**DIFF**) | `behind_or_outdated` → `behind_or_outdated` (✓) |
+| `CLM-0474` | `refuted` → `partially_confirmed` (**DIFF**) | `none_proposed` → `none_proposed` (✓) | `behind_or_outdated` → `behind_or_outdated` (✓) |
+| `CLM-0015` | `partially_confirmed` → `partially_confirmed` (✓) | `none_proposed` → `wrong_mechanism` (**DIFF**) | `divergent_no_consensus` → `divergent_no_consensus` (✓) |
+| `CLM-0065` | `refuted` → `refuted` (✓) | `none_proposed` → `wrong_mechanism` (**DIFF**) | `behind_or_outdated` → `divergent_no_consensus` (**DIFF**) |
+| `CLM-0445` | `refuted` → `refuted` (✓) | `wrong_mechanism` → `wrong_mechanism` (✓) | `divergent_no_consensus` → `divergent_no_consensus` (✓) |
+| `CLM-0378` | `partially_confirmed` → `partially_confirmed` (✓) | `partially_right` → `partially_right` (✓) | `citing_established` → `divergent_no_consensus` (**DIFF**) |
+| `CLM-0458` | `refuted` → `refuted` (✓) | `wrong_mechanism` → `wrong_mechanism` (✓) | `behind_or_outdated` → `divergent_no_consensus` (**DIFF**) |
+| `CLM-0424` | `partially_confirmed` → `partially_confirmed` (✓) | `partially_right` → `partially_right` (✓) | `behind_or_outdated` → `behind_or_outdated` (✓) |
+
+---
+
+## DEC-010 — Article 47 Saturation Checkpoint, Blind Drift Audit #1 Analysis & Extract-All-First Pivot (2026-12-02)
+- **Measured curve at Article 47 (halfway point, 47/94 articles):** `554` canonical theses (`+80` net-new across Articles 33–47). Collapse rates hit **83–92%** on repeat-domain essays (`oils-in-context` 91.7%, `cancer-progesterone` 90.0%, `osteoporosis` 87.0%, `unsuitablefats` 87.0%, `fats-degeneration3` 84.6%, `estrogen-osteoporosis` 83.3%).
+- **Updated Heaps' law fit:** $N(k) = 61.53 \cdot k^{0.5925}$ → projected **~908 canonical theses across all 94 articles** (down from ~975 at Art 10 and ~1,060 at Art 20 as repeat-pillar saturation bends the curve below earlier forecasts).
+- **Blind Drift Audit #1 (`art20`) diagnosis (reading directly from disk):**
+  - **Phenomenon (`8/10` exact match):** Symmetric noise (`1` stricter `CLM-0426`, `1` lenient `CLM-0474`); **zero directional drift**.
+  - **Mechanism (`6/10` raw; `6/7 = 85.7%` on claims with scored mechanisms):** Three of the four mismatches (`CLM-0118`, `CLM-0015`, `CLM-0065`) were **re-graining legacy defects**, NOT rubric drift! In Wave 1 those three were micro-claims without a `proposed_mechanism` (`mechanism_status = 'none_proposed'`), and the re-graining step subsequently promoted them into broader theses with non-null `proposed_mechanism` and newly absorbed sources without re-scoring them. Disk inspection found **8 such stale Wave 1 re-grained parents** (`CLM-0011`, `CLM-0015`, `CLM-0017`, `CLM-0018`, `CLM-0064`, `CLM-0065`, `CLM-0114`, `CLM-0118`). **Action:** Re-audit all 8 stale Wave 1 re-grained parents cleanly and add a hard QA invariant forbidding `proposed_mechanism IS NOT NULL AND mechanism_status = 'none_proposed'`.
+  - **Own-source contradiction (`8/10` exact match):** One mismatch (`CLM-0065`) came from the stale Wave 1 re-grain above (absorbing Clément & Teissier 2010 after Wave 1); the second (`CLM-0445`) revealed that ingesting Art 33–47 (`fats-degeneration3`) attached 4 new unverified sources to an already-verified Wave 2 bare claim and flipped `own_source_contradicts` from `'not_applicable'` to `'no'` without checking those 4 links. Disk check found **23 already-verified Wave 1–2 claims** that gained new unverified `claim_source_links` from later articles.
+  - **Timing (`5/10` exact match — highest inter-rater boundary ambiguity):** Swaps concentrated strictly on `behind_or_outdated` vs `divergent_no_consensus` (`CLM-0065`, `CLM-0458`) and `citing_established` vs `behind_or_outdated`/`divergent_no_consensus` (`CLM-0118`, `CLM-0378`). **Tightened tie-breaker rule for all subsequent waves:**
+    - Use `behind_or_outdated` when Peat asserts something that mainstream primary literature/regulators had **already refuted or superseded before** his earliest verified Wayback year (or repeats outdated dogma overturned prior to his assertion).
+    - Use `divergent_no_consensus` ONLY when Peat advances an idiosyncratic unorthodox hypothesis/synthesis that mainstream literature **never adopted and still treats as unestablished/contrarian** (rather than a specific pre-refuted claim).
+    - Use `citing_established` ONLY when the core thesis (phenomenon at minimum `confirmed` or `partially_confirmed`) reflects established pre-existing physiology/pharmacology from before Peat's Wayback year, even if he stretches it.
+- **Architectural Pivot — Finish Extracting Articles 48–94 BEFORE Launching Verification Waves 4+:**
+  - **Call:** Complete thesis extraction & ingestion of all remaining 47 articles (Articles 48–94) in 3 parallel extraction waves + run a single cross-corpus deduplication pass **before** launching Verification Waves 4+ (while Wave 3 Batches 3 & 4 finish in flight). Switch extractors to the compact 1-line `_data/staging/thesis_registry.tsv` (185 KB vs 332 KB JSON) per `DEC-008`.
+  - **Why:** Eliminates the moving-target bug where later articles attach new `claim_source_links` and earlier Wayback dates to already-verified theses, eliminates verifying cross-batch duplicate theses, and yields the exact final 94-article thesis count & bare-vs-cited stratification upfront. Afterwards, run one targeted reconciliation pass on the 8 stale Wave 1 re-grained claims + newly attached links on Wave 1–3 claims, then verify the remaining corpus cleanly in proportional waves with blind drift audits at every ~20-article / ~150-claim milestone.
+  - **Alternative:** Continue interleaving 15-article extraction waves with 32-claim verification waves. Rejected because interleaving caused 23 of 52 already-verified theses (44%) to accumulate unchecked new citations from later articles, forcing repeated re-audits.
