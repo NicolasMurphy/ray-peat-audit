@@ -1,0 +1,1882 @@
+{
+  "verdicts": [
+    {
+      "claim_id": "CLM-0663",
+      "proposed_mechanism": "T3 has a short half-life and rapidly restores mitochondrial respiration, whereas T4 acts via conversion to T3 and takes ~2 weeks to accumulate to a steady tissue concentration.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Key pharmacokinetic and sympathetic-endocrine elements of this bare claim are confirmed: liothyronine (T3) has a substantially shorter elimination half-life (~2.5 days, with rapid onset within hours and peak pharmacologic effect in 2–3 days; [FDA Cytomel Labeling, 2026](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=010379)) than levothyroxine (T4; ~6–7 days in euthyroid subjects and 9–10 days in hypothyroidism; [FDA Synthroid Labeling, 2024](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=021402)), which is why expert consensus recommends divided (e.g., twice-daily) T3 dosing when combination therapy is trialed ([Jonklaas et al., 2021, Thyroid](https://pubmed.ncbi.nlm.nih.gov/33276704/)). Likewise, untreated hypothyroidism genuinely elevates plasma norepinephrine/sympathetic tone ([Christensen, 1972, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/4115193/); [Polikar et al., 1993, Circulation](https://pubmed.ncbi.nlm.nih.gov/8490997/)) and 24-hour serum cortisol levels that decline upon thyroid replacement ([Iranmanesh et al., 1990, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/2294128/)). However, Peat's clinical titration protocol is inaccurate and unsafe: T4 does not have a ~2-week half-life or reach steady state in 2 weeks—achieving steady-state hormone levels and pituitary TSH equilibration requires 4–6 weeks ([FDA Synthroid Labeling, 2024](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=021402); [Jonklaas et al., 2014, Thyroid](https://pubmed.ncbi.nlm.nih.gov/25266247/)). Clinical guidelines and FDA labeling strongly recommend TSH-guided dose titration every 4–6 weeks rather than rapid upward escalations guided by 14-day pulse/temperature charts (which risk iatrogenic thyrotoxicosis and atrial fibrillation), meta-analyses show no consistent superiority of routine T4:T3 combinations over T4 monotherapy ([Millan-Alanis et al., 2021, Thyroid](https://pubmed.ncbi.nlm.nih.gov/34340589/)), and no clinical trials validate Peat's pattern of early temperature/pulse regression requiring repeated upward adjustments.",
+      "mechanism_rationale": "The foundational pharmacological premise—that T3 is the predominantly active thyroid hormone (~80% derived from peripheral deiodination of T4) with a shorter half-life and faster tissue action than T4—is confirmed ([FDA Synthroid Labeling, 2024](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=021402); [Bianco et al., 2019, Endocr Rev](https://pubmed.ncbi.nlm.nih.gov/31033998/)). Additionally, thyroid replacement reduces elevated sympathetic norepinephrine and diastolic pressure ([Polikar et al., 1993, Circulation](https://pubmed.ncbi.nlm.nih.gov/8490997/)). However, Peat misstates both kinetics and cortisol physiology: levothyroxine's half-life is ~6–7 days (9–10 days in hypothyroidism) so steady-state equilibration takes 4–6 weeks rather than ~2 weeks ([FDA Synthroid Labeling, 2024](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=021402)), and hypercortisolemia in primary hypothyroidism stems primarily from prolonged metabolic clearance (half-life 155 vs. 73 min) with normal endogenous cortisol production rates—not excessive adrenal cortisol production ([Iranmanesh et al., 1990, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/2294128/)).",
+      "field_first_primary_year": 1972,
+      "field_consensus_year": 1990,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "While elevated norepinephrine ([Christensen, 1972, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/4115193/)), slowed cortisol clearance ([Iranmanesh et al., 1990, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/2294128/)), and T4/T3 half-life differences were well established decades before Peat's 1999–2007 assertions, his clinical protocol of hourly micro-dosed T3 and rapid stepwise dose escalation guided by 14-day pulse/temperature charts (alongside misstating T4 steady state as ~2 weeks rather than 4–6 weeks) represents an idiosyncratic regimen mainstream endocrinology never adopted and advises against ([Jonklaas et al., 2014, Thyroid](https://pubmed.ncbi.nlm.nih.gov/25266247/); [FDA Synthroid Labeling, 2024](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=021402)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "FDA Synthroid Labeling, 2024",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=021402",
+          "doi": null,
+          "pmid": null,
+          "pub_year": 2024,
+          "source_tier": "regulator_document",
+          "stance": "qualifies_phenomenon",
+          "notes": "NDA 021402 prescribing information documenting ~6-7 day T4 half-life (9-10 days in hypothyroidism), 4-6 week steady-state titration window, ~80% peripheral T4-to-T3 conversion, and cardiac arrhythmia/overtreatment warnings."
+        },
+        {
+          "citation_label": "FDA Cytomel Labeling, 2026",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=010379",
+          "doi": null,
+          "pmid": null,
+          "pub_year": 2026,
+          "source_tier": "regulator_document",
+          "stance": "supports_phenomenon",
+          "notes": "NDA 010379 prescribing information confirming rapid onset within hours, peak pharmacologic response in 2-3 days, ~2.5-day biological half-life, and cardiac arrhythmia warnings."
+        },
+        {
+          "citation_label": "Jonklaas et al., 2014, Thyroid",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25266247/",
+          "doi": "10.1089/thy.2014.0028",
+          "pmid": "25266247",
+          "pub_year": 2014,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "American Thyroid Association Task Force guideline recommending levothyroxine monotherapy monitored via serum TSH (4-6 week equilibration) and finding no consistent clinical superiority of T4/T3 combination or T3 therapy.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Jonklaas et al., 2021, Thyroid",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33276704/",
+          "doi": "10.1089/thy.2020.0720",
+          "pmid": "33276704",
+          "pub_year": 2021,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "ATA/BTA/ETA joint consensus document noting divided (twice-daily) or slow-release LT3 dosing is preferred in future combination-therapy trials while reaffirming lack of consistent superiority across 14 prior RCTs.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Millan-Alanis et al., 2021, Thyroid",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34340589/",
+          "doi": "10.1089/thy.2021.0270",
+          "pmid": "34340589",
+          "pub_year": 2021,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Meta-analysis of 18 clinical trials showing no significant difference in clinical status, fatigue, depression, or QoL between LT4/LT3 combination and LT4 monotherapy, though 43% vs 23% preferred combination.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Christensen, 1972, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/4115193/",
+          "doi": "10.1210/jcem-35-3-359",
+          "pmid": "4115193",
+          "pub_year": 1972,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Classic clinical study demonstrating increased plasma norepinephrine levels in untreated human hypothyroidism.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Polikar et al., 1993, Circulation",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8490997/",
+          "doi": "10.1161/01.cir.87.5.1435",
+          "pmid": "8490997",
+          "pub_year": 1993,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Cardiovascular endocrinology review documenting direct myocardial T3 actions and hypothyroidism-associated sympathetic activation/diastolic hypertension reversible by hormone replacement.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Iranmanesh et al., 1990, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2294128/",
+          "doi": "10.1210/jcem-70-1-155",
+          "pmid": "2294128",
+          "pub_year": 1990,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Deconvolution study in hypothyroid men showing elevated 24-h serum cortisol (419 vs 254 nmol/L) due to prolonged cortisol half-life (155 vs 73 min) with NORMAL endogenous cortisol production rate, partially reversing on T4 therapy.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bianco et al., 2019, Endocr Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31033998/",
+          "doi": "10.1210/er.2018-00275",
+          "pmid": "31033998",
+          "pub_year": 2019,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Comprehensive Endocrine Reviews synthesis detailing cellular deiodinase conversion of prohormone T4 into active T3 and tissue-specific thyroid hormone signaling.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "openfda_search.py",
+          "query": "openfda.brand_name:\"SYNTHROID\" AND openfda.brand_name:\"CYTOMEL\"",
+          "result_count": 2,
+          "summary": "Retrieved FDA NDA 021402 (Synthroid) and NDA 010379 (Cytomel) prescribing information for T4/T3 clinical pharmacology and warnings."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Jonklaas[Author] AND \"Guidelines for the Treatment of Hypothyroidism\" AND 2014[dp]",
+          "result_count": 1,
+          "summary": "Retrieved 2014 ATA hypothyroidism treatment guidelines (PMID 25266247)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Christensen[Author] AND noradrenaline[ti] AND hypothyroidism[ti]) OR (Polikar[Author] AND \"Sympathetic nervous system\" AND hypothyroidism)",
+          "result_count": 2,
+          "summary": "Retrieved Christensen 1972 (PMID 4115193) and Polikar et al. 1993 (PMID 8490997) confirming elevated norepinephrine/sympathetic activation in hypothyroidism."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "hypothyroidism[ti] AND cortisol[ti] AND (clearance OR metabolism OR replacement)",
+          "result_count": 4,
+          "summary": "Retrieved Iranmanesh et al. 1990 (PMID 2294128) proving elevated cortisol in hypothyroidism reflects delayed clearance, not excess production."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0675",
+      "proposed_mechanism": "Pregnenolone converts largely into protective progesterone and DHEA, absorbs along the intestine and recycles in the body, and improves endogenous pregnenolone, thyroid, and endocrine gland synthesis while buffering excess cortisone and estrogen.",
+      "phenomenon_status": "refuted",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Although pregnenolone is indeed the primary endogenous steroid precursor to progesterone, DHEA, and active neurosteroids ([Vallée, 2016, J Steroid Biochem Mol Biol](https://pubmed.ncbi.nlm.nih.gov/26433186/)), is generally well tolerated in 8-to-12-week clinical trials ([Marx et al., 2009, Neuropsychopharmacology](https://pubmed.ncbi.nlm.nih.gov/19339966/); [Brown et al., 2014, Neuropsychopharmacology](https://pubmed.ncbi.nlm.nih.gov/24917198/)), and attenuated stress-induced craving, anxiety, and autonomic arousal in a pilot trial of cocaine use disorder ([Milivojevic et al., 2022, Biomolecules](https://pubmed.ncbi.nlm.nih.gov/36358943/)), virtually every distinctive pharmacological claim in Peat's thesis is empirically refuted by human clinical studies. First, oral pregnenolone clearly DOES produce measurable drug-like central nervous system and neuroendocrine effects in unstressed healthy humans: a single oral dose altered nocturnal sleep-EEG architecture in healthy men (increasing slow-wave sleep and suppressing EEG sigma power via GABAA modulation; [Steiger et al., 1993, Brain Res](https://pubmed.ncbi.nlm.nih.gov/8395958/)), 400 mg oral pregnenolone elevated allopregnanolone and altered amygdala/insula fMRI activation and resting-state functional connectivity in healthy adults ([Sripada et al., 2013, Biol Psychiatry](https://pubmed.ncbi.nlm.nih.gov/23348009/); [Sripada et al., 2014, Hum Brain Mapp](https://pubmed.ncbi.nlm.nih.gov/24302681/)), and 15–30 mg/day chronically attenuated diazepam-induced sedation in healthy volunteers ([Meieran et al., 2004, Psychoneuroendocrinology](https://pubmed.ncbi.nlm.nih.gov/14749094/)). Second, a single ~300 mg oral dose does NOT remain active for roughly a week: human kinetic data show rapid clearance ([Wang et al., 1967, J Endocrinol](https://pubmed.ncbi.nlm.nih.gov/4229258/)), and modern inpatient pharmacokinetic testing requires twice-daily (b.i.d.) oral dosing of 300–500 mg/day specifically to maintain stable elevated plasma levels across 32.5 hours and overcome rapid metabolism ([Gao et al., 2024, Life](https://pubmed.ncbi.nlm.nih.gov/39598281/)). Third, oral pregnenolone did not lower nocturnal cortisol in healthy men ([Steiger et al., 1993, Brain Res](https://pubmed.ncbi.nlm.nih.gov/8395958/)), and no human trials demonstrate normalization of thyroid/other glands, selective buffering of cortisone/estrogen toxicity, or 50-year absolute non-toxicity (pregnenolone is not an FDA-approved drug and lacks long-term controlled safety trials).",
+      "mechanism_rationale": "The biochemical precursor step—that pregnenolone converts into progesterone, DHEA, and potent neurosteroids such as allopregnanolone and pregnenolone sulfate—is firmly established ([Miller & Auchus, 2011, Endocr Rev](https://pubmed.ncbi.nlm.nih.gov/21051590/); [Vallée, 2016, J Steroid Biochem Mol Biol](https://pubmed.ncbi.nlm.nih.gov/26433186/)). However, Peat's proposed pharmacokinetic and endocrine mechanisms are unsupported or wrong: in humans, oral pregnenolone acts primarily via conversion to GABAA- and NMDA-modulating neurosteroids ([Steiger et al., 1993, Brain Res](https://pubmed.ncbi.nlm.nih.gov/8395958/); [Sripada et al., 2013, Biol Psychiatry](https://pubmed.ncbi.nlm.nih.gov/23348009/))—not via week-long intestinal recycling (rapid metabolism necessitates twice-daily dosing; [Gao et al., 2024, Life](https://pubmed.ncbi.nlm.nih.gov/39598281/)), positive feed-forward stimulation of endogenous pregnenolone synthesis, or thyroid/endocrine gland restoration. Moreover, pregnenolone is itself the direct adrenal precursor to cortisol ([Miller & Auchus, 2011, Endocr Rev](https://pubmed.ncbi.nlm.nih.gov/21051590/)).",
+      "field_first_primary_year": 1967,
+      "field_consensus_year": 1995,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "High systemic clearance of pregnenolone was documented by 1967 ([Wang et al., 1967, J Endocrinol](https://pubmed.ncbi.nlm.nih.gov/4229258/)), and double-blind human studies in healthy volunteers had already disproven the 'no drug-like action in healthy unstressed humans' premise years before Peat's 2006–2007 assertions ([Steiger et al., 1993, Brain Res](https://pubmed.ncbi.nlm.nih.gov/8395958/); [Meieran et al., 2004, Psychoneuroendocrinology](https://pubmed.ncbi.nlm.nih.gov/14749094/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Steiger et al., 1993, Brain Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8395958/",
+          "doi": "10.1016/0006-8993(93)90037-n",
+          "pmid": "8395958",
+          "pub_year": 1993,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Human study showing single-dose oral pregnenolone significantly altered sleep-EEG (slow-wave sleep and sigma power) via GABAA modulation in healthy young male volunteers, with no change in nocturnal cortisol.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Meieran et al., 2004, Psychoneuroendocrinology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14749094/",
+          "doi": "10.1016/s0306-4530(03)00056-8",
+          "pmid": "14749094",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Double-blind crossover study in 17 healthy humans showing oral pregnenolone (15-30 mg/day) significantly attenuated acute diazepam-induced sedation (p<0.03), demonstrating active GABAA pharmacology in healthy volunteers.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Sripada et al., 2013, Biol Psychiatry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23348009/",
+          "doi": "10.1016/j.biopsych.2012.12.008",
+          "pmid": "23348009",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Placebo-controlled fMRI trial in healthy adults showing 400 mg oral pregnenolone elevated allopregnanolone, reduced amygdala/insula activity, and enhanced dmPFC emotion-regulation connectivity.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Sripada et al., 2014, Hum Brain Mapp",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24302681/",
+          "doi": "10.1002/hbm.22399",
+          "pmid": "24302681",
+          "pub_year": 2014,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Resting-state fMRI RCT showing 400 mg oral pregnenolone altered amygdala connectivity to dmPFC, precuneus, and hippocampus in healthy participants.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gao et al., 2024, Life",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39598281/",
+          "doi": "10.3390/life14111483",
+          "pmid": "39598281",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Inpatient serial PK sampling trial demonstrating that twice-daily (b.i.d.) oral dosing (300-500 mg/day) is needed to maintain stable elevated plasma pregnenolone across 32.5 hours and overcome rapid metabolism.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Wang et al., 1967, J Endocrinol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/4229258/",
+          "doi": "10.1677/joe.0.0390395",
+          "pmid": "4229258",
+          "pub_year": 1967,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Early human pharmacokinetic study quantifying rapid metabolic clearance rates of pregnenolone and pregnenolone sulfate in man.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Milivojevic et al., 2022, Biomolecules",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36358943/",
+          "doi": "10.3390/biom12111593",
+          "pmid": "36358943",
+          "pub_year": 2022,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Placebo-controlled pilot RCT in 30 cocaine use disorder patients showing 300-500 mg/day oral pregnenolone reduced stress- and cue-induced craving, anxiety, and autonomic arousal (HR, SBP, DBP at 500 mg/day).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Marx et al., 2009, Neuropsychopharmacology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19339966/",
+          "doi": "10.1038/npp.2009.26",
+          "pmid": "19339966",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "8-week pilot RCT (up to 500 mg/day) in schizophrenia showing good short-term tolerability and elevation of serum pregnenolone and allopregnanolone.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Brown et al., 2014, Neuropsychopharmacology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24917198/",
+          "doi": "10.1038/npp.2014.138",
+          "pmid": "24917198",
+          "pub_year": 2014,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "12-week RCT in 80 adults with bipolar depression showing 500 mg/day pregnenolone was well tolerated and increased serum neurosteroids.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Vallée, 2016, J Steroid Biochem Mol Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26433186/",
+          "doi": "10.1016/j.jsbmb.2015.09.030",
+          "pmid": "26433186",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Review of pregnenolone synthesis from cholesterol and conversion into downstream neurosteroids.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Miller & Auchus, 2011, Endocr Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21051590/",
+          "doi": "10.1210/er.2010-0013",
+          "pmid": "21051590",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Authoritative human steroidogenesis review confirming pregnenolone as universal precursor to progesterone, DHEA, and adrenal cortisol.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Sripada[Author] AND pregnenolone[ti] AND allopregnanolone) OR (Steiger[Author] AND pregnenolone[ti] AND sleep[ti] AND 1993[dp]) OR (Marx[Author] AND pregnenolone[ti] AND 2009[dp])",
+          "result_count": 3,
+          "summary": "Retrieved Steiger 1993 (PMID 8395958), Sripada 2013 (PMID 23348009), and Marx 2009 (PMID 19339966) proving CNS drug activity in healthy adults and schizophrenia."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "pregnenolone[ti] AND (\"half-life\"[tiab] OR bioavailability[tiab] OR \"adverse events\"[tiab]) AND oral[tiab]",
+          "result_count": 1,
+          "summary": "Retrieved Gao et al. 2024 (PMID 39598281) inpatient serial PK trial showing b.i.d. oral dosing is needed to overcome rapid pregnenolone metabolism."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "pregnenolone[ti] AND (cortisol OR stress OR trial OR randomized) AND (double-blind OR placebo)",
+          "result_count": 4,
+          "summary": "Retrieved Brown 2014 (PMID 24917198) and Milivojevic 2022 (PMID 36358943) RCTs of oral pregnenolone in bipolar depression and stress-induced cocaine craving."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Bermudez[Author] AND Lipsett[Author] AND pregnenolone AND 1972[dp]) OR (Meieran[Author] AND pregnenolone[ti] AND 2004[dp]) OR (Roberts[Author] AND pregnenolone[ti] AND 1995[dp])",
+          "result_count": 4,
+          "summary": "Retrieved Meieran et al. 2004 (PMID 14749094) showing oral pregnenolone antagonizes diazepam sedation in healthy humans."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0499",
+      "proposed_mechanism": "Loss of mitochondrial pyruvate oxidation shifts cellular redox balance away from oxidation, favoring undifferentiated cell proliferation (or apoptosis) over differentiated function; excessive fatty acids inactivate pyruvate dehydrogenase, whereas DCA, thyroid hormone, insulin, and fructose reactivate it.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Several core biochemical links in this thesis are confirmed: fatty-acid oxidation inhibits pyruvate dehydrogenase (PDH) via acetyl-CoA/NADH feedback and pyruvate dehydrogenase kinase (PDK4) induction—a well-established contributor to metabolic inflexibility and skeletal muscle insulin resistance in diabetes ([Randle et al., 1963, Lancet](https://pubmed.ncbi.nlm.nih.gov/13990765/); [Sugden et al., 2001, Biochem Soc Trans](https://pubmed.ncbi.nlm.nih.gov/11356166/); [Guo, 2015, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/25941416/)). Insulin suppresses PDK to reactivate PDH ([Orfali et al., 1995, J Mol Cell Cardiol](https://pubmed.ncbi.nlm.nih.gov/7602608/)), acute T3 can stimulate cardiac PDH during ischemic reperfusion ([Liu et al., 1998, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/9725804/)), GSK-3beta/TPK I phosphorylates and inactivates PDH in amyloid-beta neuronal models of Alzheimer's disease ([Ishiguro, 1998, Rinsho Byori](https://pubmed.ncbi.nlm.nih.gov/9816911/)), and dichloroacetate (DCA) inhibits PDK to reactivate PDH with preclinical antitumor activity ([Michelakis et al., 2008, Br J Cancer](https://pubmed.ncbi.nlm.nih.gov/18766181/); [Michelakis et al., 2010, Sci Transl Med](https://pubmed.ncbi.nlm.nih.gov/20463368/)). However, Peat's clinical and dietary extensions are refuted or unproven: (1) human oncology trials have NOT demonstrated that DCA is clinically effective across cancers—a Phase I trial in 23 advanced solid-tumor patients observed zero objective responses ([Chu et al., 2015, Invest New Drugs](https://pubmed.ncbi.nlm.nih.gov/25762000/)), and DCA remains restricted to investigational protocols due to dose-limiting peripheral neuropathy and toxicity ([Dunbar et al., 2014, Invest New Drugs](https://pubmed.ncbi.nlm.nih.gov/24297161/); [Tataranni & Piccoli, 2019, Oxid Med Cell Longev](https://pubmed.ncbi.nlm.nih.gov/31827705/)); (2) saturated fatty acids do NOT activate PDH while PUFAs block it—oxidation of both saturated and unsaturated fatty acids suppresses PDH via PDK activation ([Sugden et al., 2001, Biochem Soc Trans](https://pubmed.ncbi.nlm.nih.gov/11356166/); [Orfali et al., 1995, J Mol Cell Cardiol](https://pubmed.ncbi.nlm.nih.gov/7602608/)); and (3) Peat's adduced MRL mouse example actually exhibits retained embryonic AEROBIC GLYCOLYSIS with DECREASED oxidative phosphorylation rather than heightened glucose oxidation ([Naviaux et al., 2009, Mol Genet Metab](https://pubmed.ncbi.nlm.nih.gov/19131261/)).",
+      "mechanism_rationale": "Randle-cycle inhibition of PDH by fatty-acid oxidation, insulin/DCA reactivation of PDH via PDK inhibition, and redox/NAD+ coupling to aerobic glycolysis are scientifically supported—modern mechanistic studies confirm that forcing PDH activation can constrain proliferation by lowering the NAD+/NADH ratio ([Luengo et al., 2021, Mol Cell](https://pubmed.ncbi.nlm.nih.gov/33382985/)). However, Peat's adoption of Otto Warburg's hypothesis that defective mitochondrial respiration drives cancer is rejected by modern oncology: most tumors maintain intact, functional mitochondria and engage aerobic glycolysis via oncogenic signaling to supply biosynthetic carbon intermediates and regenerate NAD+ ([Vander Heiden et al., 2009, Science](https://pubmed.ncbi.nlm.nih.gov/19460998/); [Koppenol et al., 2011, Nat Rev Cancer](https://pubmed.ncbi.nlm.nih.gov/21508971/)). Furthermore, chronic T3 actually INCREASES cardiomyocyte PDK activity (opposing insulin; [Orfali et al., 1995, J Mol Cell Cardiol](https://pubmed.ncbi.nlm.nih.gov/7602608/)), and saturated fatty acids suppress rather than activate PDH ([Sugden et al., 2001, Biochem Soc Trans](https://pubmed.ncbi.nlm.nih.gov/11356166/)).",
+      "field_first_primary_year": 1963,
+      "field_consensus_year": 2009,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Randle's fatty-acid inhibition of PDH was established in 1963 ([Randle et al., 1963, Lancet](https://pubmed.ncbi.nlm.nih.gov/13990765/)), and Peat wrote during the 2008–2012 translational surge around DCA ([Michelakis et al., 2008, Br J Cancer](https://pubmed.ncbi.nlm.nih.gov/18766181/); [Michelakis et al., 2010, Sci Transl Med](https://pubmed.ncbi.nlm.nih.gov/20463368/)). However, his overarching synthesis—reviving Warburg's damaged-respiration cancer theory after modern oncology explained aerobic glycolysis via oncogenic anabolic reprogramming ([Vander Heiden et al., 2009, Science](https://pubmed.ncbi.nlm.nih.gov/19460998/); [Koppenol et al., 2011, Nat Rev Cancer](https://pubmed.ncbi.nlm.nih.gov/21508971/)), claiming saturated fats activate PDH, and declaring DCA clinically effective against diverse cancers—remains divergent from mainstream biomedical consensus ([Tataranni & Piccoli, 2019, Oxid Med Cell Longev](https://pubmed.ncbi.nlm.nih.gov/31827705/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Randle et al., 1963, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/13990765/",
+          "doi": "10.1016/s0140-6736(63)91500-9",
+          "pmid": "13990765",
+          "pub_year": 1963,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Landmark description of the glucose-fatty acid cycle showing fatty acid oxidation inhibits glucose oxidation/PDH in diabetes and insulin resistance.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Sugden et al., 2001, Biochem Soc Trans",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11356166/",
+          "doi": "10.1042/0300-5127:0290272",
+          "pmid": "11356166",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Reviews fatty-acid oxidation suppressing pyruvate dehydrogenase complex (PDC) via PDK1-4 phosphorylation, without supporting saturated-fat activation of PDH.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Guo, 2015, Proc Natl Acad Sci U S A",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25941416/",
+          "doi": "10.1073/pnas.1505398112",
+          "pmid": "25941416",
+          "pub_year": 2015,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Contextualizes PDH inactivation and the Randle cycle in skeletal muscle insulin resistance.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Orfali et al., 1995, J Mol Cell Cardiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7602608/",
+          "doi": "10.1016/0022-2828(95)90040-3",
+          "pmid": "7602608",
+          "pub_year": 1995,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Demonstrates saturated fatty acid (n-octanoate) and chronic T3 INCREASE cardiomyocyte PDH kinase (inactivating PDH), whereas insulin suppresses PDH kinase.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Liu et al., 1998, Am J Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9725804/",
+          "doi": "10.1152/ajpendo.1998.275.3.E392",
+          "pmid": "9725804",
+          "pub_year": 1998,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Shows acute T3 increases PDH activity and glucose oxidation during postischemic reperfusion in isolated rat hearts.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ishiguro, 1998, Rinsho Byori",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9816911/",
+          "doi": null,
+          "pmid": "9816911",
+          "pub_year": 1998,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat's actual inline target from concatenated ref_index 9: reviews TPK I/GSK-3beta phosphorylation and inactivation of PDH in Abeta neuronal AD models.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Vander Heiden et al., 2009, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19460998/",
+          "doi": "10.1126/science.1160809",
+          "pmid": "19460998",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Landmark Science review showing aerobic glycolysis in proliferating/cancer cells supports anabolic biomass synthesis rather than reflecting damaged mitochondrial respiration.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Koppenol et al., 2011, Nat Rev Cancer",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21508971/",
+          "doi": "10.1038/nrc3038",
+          "pmid": "21508971",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Nature Reviews Cancer historical re-evaluation emphasizing that most Warburg-effect tumors retain functional mitochondrial respiration and that Warburg misinterpreted glycolytic dysregulation as respiratory damage.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Luengo et al., 2021, Mol Cell",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33382985/",
+          "doi": "10.1016/j.molcel.2020.12.012",
+          "pmid": "33382985",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Shows aerobic glycolysis is driven by high demand for NAD+ regeneration relative to ATP turnover, and activating PDH slows proliferation by depressing NAD+/NADH.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Michelakis et al., 2008, Br J Cancer",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18766181/",
+          "doi": "10.1038/sj.bjc.6604554",
+          "pmid": "18766181",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Preclinical overview proposing oral DCA as a PDK-inhibiting metabolic cancer therapy.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Michelakis et al., 2010, Sci Transl Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20463368/",
+          "doi": "10.1126/scitranslmed.3000677",
+          "pmid": "20463368",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "5-patient glioblastoma translational study showing DCA depolarized tumor mitochondria and induced apoptosis but was dose-limited by peripheral neuropathy.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Dunbar et al., 2014, Invest New Drugs",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24297161/",
+          "doi": "10.1007/s10637-013-0047-4",
+          "pmid": "24297161",
+          "pub_year": 2014,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Phase I brain tumor trial showing chronic oral DCA feasibility with GSTZ1 genotype-guided dosing but reporting paresthesias and no definitive efficacy proof.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Chu et al., 2015, Invest New Drugs",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25762000/",
+          "doi": "10.1007/s10637-015-0221-y",
+          "pmid": "25762000",
+          "pub_year": 2015,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Phase I dose-escalation trial of oral DCA in 23 evaluable advanced solid-tumor patients showing zero objective responses and dose-limiting toxicity (fatigue, GI, neuropathy).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Tataranni & Piccoli, 2019, Oxid Med Cell Longev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31827705/",
+          "doi": "10.1155/2019/8201079",
+          "pmid": "31827705",
+          "pub_year": 2019,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Clinical review noting DCA remains confined to investigational clinical trials due to neurotoxicity and unresolved carcinogenicity concerns.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Naviaux et al., 2009, Mol Genet Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19131261/",
+          "doi": "10.1016/j.ymgme.2008.11.164",
+          "pmid": "19131261",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Demonstrates adult regenerative MRL mice retain embryonic aerobic glycolysis and DECREASED oxidative phosphorylation (not heightened glucose oxidation).",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Vander Heiden[Author] AND \"Understanding the Warburg effect\") OR (Koppenol[Author] AND \"Otto Warburg\")",
+          "result_count": 4,
+          "summary": "Retrieved Vander Heiden 2009 (PMID 19460998), Koppenol 2011 (PMID 21508971), and Luengo 2021 (PMID 33382985) on modern Warburg mechanisms."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Dunbar[Author] AND dichloroacetate[ti] AND 2014[dp]) OR (Chu[Author] AND dichloroacetate[ti] AND 2015[dp]) OR (Tataranni[Author] AND dichloroacetate[ti] AND 2019[dp])",
+          "result_count": 4,
+          "summary": "Retrieved Phase I human DCA clinical trials (Dunbar 2014, Chu 2015) and Tataranni & Piccoli 2019 review showing zero objective responses in solid tumors and neurotoxicity limits."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Sugden[Author] AND Holness[Author] AND \"pyruvate dehydrogenase kinase\" AND (fatty OR insulin OR review)",
+          "result_count": 4,
+          "summary": "Retrieved Sugden et al. 2001 (PMID 11356166) and Orfali et al. 1995 (PMID 7602608) on fatty-acid, insulin, and T3 regulation of PDH kinase."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Michelakis[Author] AND dichloroacetate[ti] AND 2010[dp]) OR (Randle[Author] AND \"glucose fatty-acid cycle\" AND 1963[dp]) OR (Naviaux[Author] AND MRL[ti] AND 2009[dp])",
+          "result_count": 3,
+          "summary": "Retrieved Randle 1963 (PMID 13990765), Michelakis 2010 (PMID 20463368), and Naviaux 2009 (PMID 19131261) showing MRL mice use aerobic glycolysis with lower OXPHOS."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0672",
+      "proposed_mechanism": "Progesterone supports endogenous ovarian steroidogenesis and restores normal thyroid and endocrine function as estrogen's natural physiological complement.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Randomized controlled trials confirm an important clinical subset of Peat's thesis: oral micronized progesterone (300 mg nightly) significantly reduced postmenopausal hot flashes and night sweats versus placebo in a double-blind RCT of 133 healthy early postmenopausal women (mean VMS score difference -4.3, 95% CI -6.6 to -1.9), including severe symptoms without withdrawal rebound at 4 weeks ([Hitchcock & Prior, 2012, Menopause](https://pubmed.ncbi.nlm.nih.gov/22453200/); [Prior & Hitchcock, 2012, Gynecol Endocrinol](https://pubmed.ncbi.nlm.nih.gov/22849758/)). Oral micronized progesterone (300 mg nightly) also significantly restored disrupted sleep architecture in postmenopausal women (53% less wake after sleep onset and ~50% more slow-wave sleep; [Caufriez et al., 2011, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/21289261/)), and a post hoc analysis of the 2012 RCT detected a modest Free T4 increase (+0.8 pmol/L vs. placebo, P=0.04, with unchanged Free T3; [Sathi et al., 2013, Clin Endocrinol (Oxf)](https://pubmed.ncbi.nlm.nih.gov/23252963/)). However, major components of Peat's claim are refuted or unsupported: (1) transdermal progesterone cream (cited via Leonetti et al., 1999) failed to beat placebo for vasomotor symptoms, mood, lipids, or bone markers in subsequent double-blind RCTs ([Wren et al., 2003, Menopause](https://pubmed.ncbi.nlm.nih.gov/12544672/); [Wren, 2005, Med J Aust](https://pubmed.ncbi.nlm.nih.gov/15748136/)); (2) exogenous progesterone cannot stimulate intact postmenopausal ovaries (which have exhausted ovarian follicles) to synthesize endogenous estrogen or progesterone; (3) Peat's 10 mg/day maintenance recommendation is far below the 300 mg/day oral dose validated in RCTs; and (4) clinical practice guidelines and FDA labeling establish estrogen-based hormone therapy as the most effective VMS treatment, approving oral progesterone for endometrial protection and secondary amenorrhea rather than standalone menopausal symptom replacement ([Stuenkel et al., 2015, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/26444994/); [FDA Prometrium Labeling, 2026](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=019781)).",
+      "mechanism_rationale": "Peat's proposed mechanism—that progesterone stimulates intact ovaries to synthesize both estrogen and progesterone and relieves menopausal symptoms by restoring thyroid/endocrine gland function—is biologically incorrect. Postmenopausal ovarian steroid loss is caused by irreversible follicular depletion, and exogenous progesterone exerts negative (not trophic) feedback on hypothalamic-pituitary GnRH/LH secretion. Rather than acting via ovarian reactivation or thyroid normalization, oral progesterone improves sleep and hot flashes primarily through CNS conversion to neuroactive metabolites (such as allopregnanolone) modulating GABAA receptors and hypothalamic thermoregulation ([Caufriez et al., 2011, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/21289261/)). Crucially, even in the trial detecting a modest Free T4 rise on 300 mg oral progesterone, vasomotor symptom relief showed ZERO correlation with TSH, Free T3, or Free T4 (Spearman r = -0.03 to -0.19, all P > 0.15; [Sathi et al., 2013, Clin Endocrinol (Oxf)](https://pubmed.ncbi.nlm.nih.gov/23252963/)).",
+      "field_first_primary_year": 1999,
+      "field_consensus_year": 2015,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Although 300 mg oral micronized progesterone RCTs for postmenopausal hot flashes, disturbed sleep, and modest Free T4 elevation were published in 2011–2013—after Peat's 2006–2007 bare assertion ([Caufriez et al., 2011, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/21289261/); [Hitchcock & Prior, 2012, Menopause](https://pubmed.ncbi.nlm.nih.gov/22453200/); [Sathi et al., 2013, Clin Endocrinol (Oxf)](https://pubmed.ncbi.nlm.nih.gov/23252963/))—transdermal progesterone cream had already been studied in 1999 and refuted by 2003 ([Wren et al., 2003, Menopause](https://pubmed.ncbi.nlm.nih.gov/12544672/)), and mainstream endocrine guidelines and FDA regulators still do not endorse standalone progesterone as first-line menopausal therapy or accept Peat's ovarian-stimulation claim ([Stuenkel et al., 2015, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/26444994/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Hitchcock & Prior, 2012, Menopause",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22453200/",
+          "doi": "10.1097/gme.0b013e318247f07a",
+          "pmid": "22453200",
+          "pub_year": 2012,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Double-blind placebo-controlled RCT (n=133) demonstrating 300 mg nightly oral micronized progesterone significantly reduced postmenopausal hot flashes and night sweats.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Prior & Hitchcock, 2012, Gynecol Endocrinol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22849758/",
+          "doi": "10.3109/09513590.2012.705390",
+          "pmid": "22849758",
+          "pub_year": 2012,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Severe-VMS subgroup and 4-week withdrawal substudy confirming efficacy of 300 mg oral progesterone without rebound increase after stopping.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Caufriez et al., 2011, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21289261/",
+          "doi": "10.1210/jc.2010-2558",
+          "pmid": "21289261",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Double-blind crossover RCT showing 300 mg oral progesterone at night restored disturbed sleep architecture in postmenopausal women via neuroactive GABAergic metabolites.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Sathi et al., 2013, Clin Endocrinol (Oxf)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23252963/",
+          "doi": "10.1111/cen.12128",
+          "pmid": "23252963",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Post hoc RCT analysis showing 300 mg oral progesterone modestly increased Free T4 (+0.8 pmol/L, P=0.04) with unchanged Free T3, while VMS improvement showed zero correlation with TSH, FT3, or FT4 (P>0.15).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Wren et al., 2003, Menopause",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12544672/",
+          "doi": "10.1097/00042192-200310010-00004",
+          "pmid": "12544672",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Double-blind RCT (n=80) finding 32 mg/day transdermal progesterone cream had no effect on postmenopausal vasomotor symptoms, mood, lipids, or bone markers vs placebo.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Wren, 2005, Med J Aust",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15748136/",
+          "doi": "10.5694/j.1326-5377.2005.tb06676.x",
+          "pmid": "15748136",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Clinical review concluding transdermal progesterone creams cannot be recommended for menopausal symptom relief.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Stuenkel et al., 2015, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26444994/",
+          "doi": "10.1210/jc.2015-2236",
+          "pmid": "26444994",
+          "pub_year": 2015,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Endocrine Society Clinical Practice Guideline establishing estrogen-based menopausal hormone therapy as the most effective treatment for vasomotor symptoms.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "FDA Prometrium Labeling, 2026",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=019781",
+          "doi": null,
+          "pmid": null,
+          "pub_year": 2026,
+          "source_tier": "regulator_document",
+          "stance": "qualifies_phenomenon",
+          "notes": "FDA NDA 019781 labeling for oral micronized progesterone (approved for endometrial hyperplasia prevention with estrogen and secondary amenorrhea, not standalone VMS/insomnia)."
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Hitchcock[Author] AND Prior[Author] AND progesterone[ti] AND 2012[dp]",
+          "result_count": 2,
+          "summary": "Retrieved Hitchcock & Prior 2012 (PMID 22453200) and Prior & Hitchcock 2012 (PMID 22849758) RCTs of 300 mg oral micronized progesterone for VMS."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Caufriez[Author] AND progesterone AND sleep AND 2011[dp]) OR (Sathi[Author] AND progesterone AND thyroid AND 2013[dp])",
+          "result_count": 2,
+          "summary": "Retrieved Caufriez 2011 (PMID 21289261) on postmenopausal sleep architecture and Sathi 2013 (PMID 23252963) on Free T4 elevation."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Wren[Author] AND \"Progesterone cream\" AND 2003[dp]) OR (Benster[Author] AND progesterone[ti] AND vasomotor[ti])",
+          "result_count": 1,
+          "summary": "Retrieved Wren et al. 2003 (PMID 12544672) refuting transdermal progesterone cream efficacy for menopausal VMS."
+        },
+        {
+          "tool_or_db": "openfda_search.py",
+          "query": "openfda.brand_name:\"PROMETRIUM\"",
+          "result_count": 1,
+          "summary": "Retrieved FDA NDA 019781 prescribing information for oral micronized progesterone."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0662",
+      "proposed_mechanism": "Most T3 is converted from T4 in the liver rather than the brain; in tissues with low T4-to-T3 conversion, excess T4 suppresses respiration and increases local cerebral reverse T3 (rT3), exerting an antithyroid effect, whereas the brain actively concentrates T3 while expelling T4.",
+      "phenomenon_status": "mixed_or_contested",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Clinical evidence on levothyroxine (LT4) monotherapy versus T4:T3 combination therapy or desiccated thyroid extract (DTE) is genuinely nuanced and actively researched, yet does not validate Peat's assertion of blanket T4 inferiority or T4 antithyroid toxicity. On one hand, athyreotic patients on LT4 monotherapy indeed display higher FT4 and lower FT3/FT4 ratios than euthyroid controls (~15.2% having below-reference FT3 despite normal TSH; [Gullo et al., 2011, PLoS One](https://pubmed.ncbi.nlm.nih.gov/21829633/)); meta-analyses find higher patient preference for LT4+LT3 (43% vs. 23%; [Millan-Alanis et al., 2021, Thyroid](https://pubmed.ncbi.nlm.nih.gov/34340589/)); and a double-blind crossover RCT found that although overall outcomes did not differ across LT4, LT4+LT3, and DTE, the most symptomatic tertile on LT4 preferred and improved on T3-containing regimens ([Shakir et al., 2021, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/34185829/)). On the other hand, systematic reviews and meta-analyses of 11–18 RCTs consistently find NO overall superiority of LT4+LT3 or DTE over LT4 monotherapy in quality of life, fatigue, depression, anxiety, body weight, or lipids ([Grozinsky-Glasberg et al., 2006, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/16670166/); [Jonklaas et al., 2014, Thyroid](https://pubmed.ncbi.nlm.nih.gov/25266247/); [Millan-Alanis et al., 2021, Thyroid](https://pubmed.ncbi.nlm.nih.gov/34340589/); [Jonklaas et al., 2021, Thyroid](https://pubmed.ncbi.nlm.nih.gov/33276704/)). Moreover, Peat's claim that a 3:1–4:1 T4:T3 ratio mimics human glandular secretion is false—the human thyroid secretes T4:T3 at roughly 14:1 (~20% of daily T3 directly thyroidal, ~80% from peripheral T4 conversion; [Pilo et al., 1990, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/2333963/))—and physiological T4 replacement does not exert a direct antithyroid suppression of brain respiration.",
+      "mechanism_rationale": "Peat's core neuroendocrine mechanism—that the brain fails to convert T4 rapidly to T3, instead concentrates preformed serum T3 while expelling T4, and suffers an antithyroid suppression from T4—is directly refuted by modern neuroendocrinology AND directly contradicted by Peat's own explicitly cited source ([Goumaz et al., 1987, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/3830062/)). Landmark tracer studies proved that ~80% of nuclear receptor-bound T3 in mammalian cerebral cortex is synthesized LOCALLY from circulating T4 by astrocytic type II 5'-deiodinase (DIO2), rather than imported preformed from hepatic serum T3 ([Crantz et al., 1982, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/6276132/); [Bianco et al., 2019, Endocr Rev](https://pubmed.ncbi.nlm.nih.gov/31033998/)). Strikingly, Goumaz et al. (1987) observed the exact 6-fold brain-cortex-to-serum T3 enrichment (exceeding local brain T4) that Peat cited DURING steady-state T4-ONLY infusion in hypothyroid rats—proving vigorous local cerebral T4-to-T3 conversion rather than selective serum T3 concentration or T4 expulsion! Furthermore, both T4 and T3 cross the blood-brain barrier via dedicated transporters (OATP1C1 and MCT8; [Cheng et al., 1994, J Neurophysiol](https://pubmed.ncbi.nlm.nih.gov/7965021/); [Groeneweg et al., 2020, Endocr Rev](https://pubmed.ncbi.nlm.nih.gov/31754699/)). While high T4 does homeostatically ubiquitinate DIO2 and generate local cerebral rT3 via DIO3 (protecting against excess T3; [Bianco et al., 2019, Endocr Rev](https://pubmed.ncbi.nlm.nih.gov/31033998/)), T4 is the essential physiological prohormone for brain T3 homeostasis.",
+      "field_first_primary_year": 1982,
+      "field_consensus_year": 2006,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Local cerebral T4-to-T3 conversion (~80% of cortical nuclear T3; [Crantz et al., 1982, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/6276132/)) and the ~14:1 human thyroidal T4:T3 secretion ratio ([Pilo et al., 1990, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/2333963/)) were established well before Peat's 1993–2007 assertions. While contemporary guidelines acknowledge persistent dissatisfaction in a subset of LT4-treated patients and clinical equipoise for redesigned combination trials ([Jonklaas et al., 2021, Thyroid](https://pubmed.ncbi.nlm.nih.gov/33276704/)), mainstream endocrinology rejects Peat's 3:1–4:1 physiological ratio, brain T4-expulsion model, and blanket claim of LT4 metabolic inferiority ([Grozinsky-Glasberg et al., 2006, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/16670166/)).",
+      "own_source_contradiction_note": "[SRC-1272] Goumaz et al. (1987, Endocrinology, PMID 3830062) directly contradicts Peat's proposed mechanism: the 6-fold brain-cortex-to-serum T3 concentration (exceeding local T4) that Peat cited as evidence that the brain concentrates serum T3 while failing to convert T4 and expelling T4 actually occurred during steady-state T4-ONLY infusion in hypothyroid rats, demonstrating vigorous local cerebral T4-to-T3 conversion.",
+      "evidence": [
+        {
+          "citation_label": "Goumaz et al., 1987, Endocrinology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3830062/",
+          "doi": "10.1210/endo-120-4-1590",
+          "pmid": "3830062",
+          "pub_year": 1987,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's own cited source: under steady-state T4-only infusion in hypothyroid rats, brain cortex T3 reached 6x serum T3 and exceeded cortex T4, proving robust local cerebral T4-to-T3 conversion while confirming local cerebral rT3 formation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Crantz et al., 1982, Endocrinology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6276132/",
+          "doi": "10.1210/endo-110-2-367",
+          "pmid": "6276132",
+          "pub_year": 1982,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Landmark study demonstrating that the majority (~80%) of nuclear receptor-bound T3 in rat cerebral cortex arises from local intracerebral T4 5'-deiodination.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bianco et al., 2019, Endocr Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31033998/",
+          "doi": "10.1210/er.2018-00275",
+          "pmid": "31033998",
+          "pub_year": 2019,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Endocrine Reviews synthesis establishing local DIO2-mediated T4 activation in CNS and dynamic DIO2/DIO3 homeostatic buffering of intracellular T3.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Cheng et al., 1994, J Neurophysiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7965021/",
+          "doi": "10.1152/jn.1994.72.1.380",
+          "pmid": "7965021",
+          "pub_year": 1994,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Shows both T4 and T3 are mainly transported across the blood-brain barrier by similar mechanisms whereas rT3 is excluded by the BBB.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Groeneweg et al., 2020, Endocr Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31754699/",
+          "doi": "10.1210/endrev/bnz008",
+          "pmid": "31754699",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Reviews transmembrane thyroid hormone transporters (MCT8, OATP1C1) mediating blood-brain barrier entry of both T4 and T3.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Pilo et al., 1990, Am J Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2333963/",
+          "doi": "10.1152/ajpendo.1990.258.4.E715",
+          "pmid": "2333963",
+          "pub_year": 1990,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Multicompartmental human tracer kinetics quantifying ~20% thyroidal T3 secretion (3.3 vs 12.7 ug/day/m2 peripheral conversion), establishing a ~14:1 T4:T3 human thyroid secretion ratio rather than 3:1-4:1.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gullo et al., 2011, PLoS One",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21829633/",
+          "doi": "10.1371/journal.pone.0022552",
+          "pmid": "21829633",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Retrospective study of 1,811 athyreotic patients on LT4 monotherapy showing significantly higher FT4, lower FT3/FT4 ratios, and 15.2% below-reference FT3 despite normal TSH.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Grozinsky-Glasberg et al., 2006, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16670166/",
+          "doi": "10.1210/jc.2006-0448",
+          "pmid": "16670166",
+          "pub_year": 2006,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Meta-analysis of 11 RCTs (n=1,216) finding no benefit of T4+T3 combination therapy over T4 monotherapy on symptoms, depression, fatigue, QoL, weight, or lipids.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Jonklaas et al., 2014, Thyroid",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25266247/",
+          "doi": "10.1089/thy.2014.0028",
+          "pmid": "25266247",
+          "pub_year": 2014,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "ATA treatment guidelines maintaining LT4 monotherapy as standard of care due to absence of consistent superiority of LT4+LT3 or desiccated thyroid.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Millan-Alanis et al., 2021, Thyroid",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34340589/",
+          "doi": "10.1089/thy.2021.0270",
+          "pmid": "34340589",
+          "pub_year": 2021,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Updated meta-analysis of 18 trials confirming no clinical outcome difference between LT4/LT3 and LT4 monotherapy, but higher patient preference for combination (43% vs 23%).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Shakir et al., 2021, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34185829/",
+          "doi": "10.1210/clinem/dgab478",
+          "pmid": "34185829",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Double-blind crossover RCT (n=75) comparing LT4, LT4+LT3, and DTE: no overall group differences, but the 1/3 most symptomatic patients on LT4 improved more on and preferred LT4+LT3 or DTE.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Jonklaas et al., 2021, Thyroid",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33276704/",
+          "doi": "10.1089/thy.2020.0720",
+          "pmid": "33276704",
+          "pub_year": 2021,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "ATA/BTA/ETA joint consensus recognizing lack of consistent trial benefit across 14 RCTs while declaring equipoise for redesigned combination-therapy trials.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Grozinsky-Glasberg[Author] AND \"Thyroxine-triiodothyronine combination therapy\") OR (Millan-Alanis[Author] AND \"Benefits and Harms of Levothyroxine/L-Triiodothyronine\")",
+          "result_count": 2,
+          "summary": "Retrieved 2006 and 2021 meta-analyses of LT4/LT3 combination vs LT4 monotherapy."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Shakir[Author] AND \"Comparative Effectiveness of Levothyroxine\") OR (Jonklaas[Author] AND \"Evidence-Based Use of Levothyroxine/Liothyronine\")",
+          "result_count": 4,
+          "summary": "Retrieved Shakir 2021 3-arm DTE/LT4+LT3/LT4 RCT (PMID 34185829) and 2021 ATA/BTA/ETA consensus (PMID 33276704)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Crantz[Author] AND \"Cerebral cortex\" AND triiodothyronine AND 1982[dp]) OR (Pilo[Author] AND \"Thyroidal and peripheral production of 3,5,3\" AND 1990[dp]) OR (Panicker[Author] AND \"Thr92Ala\" AND 2009[dp])",
+          "result_count": 3,
+          "summary": "Retrieved Crantz 1982 (PMID 6276132) and Pilo 1990 (PMID 2333963) on local cerebral T4 conversion and human 14:1 thyroidal T4:T3 secretion."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0688",
+      "proposed_mechanism": "Hepatic conversion of T4 to active T3 depends primarily on available glucose, and active T3 protects the heart by supporting oxidative glucose metabolism.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Narrow physiological sub-claims in this thesis are supported: dietary carbohydrate restriction/fasting and poorly controlled diabetes mellitus DO lower circulating T3 and raise reverse T3 (reversible upon restoring glycemic control or supplying ≥50 g dietary carbohydrate; [Spaulding et al., 1976, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/1249190/); [Kabadi & Premachandra, 1984, J Am Geriatr Soc](https://pubmed.ncbi.nlm.nih.gov/6715765/)); diabetic cohorts have higher rates of coexisting thyroid disorders than the general population (~13.4% overall, highest in type 1 diabetic women at 31.4%; [Perros et al., 1995, Diabet Med](https://pubmed.ncbi.nlm.nih.gov/7554786/); [Biondi et al., 2019, Endocr Rev](https://pubmed.ncbi.nlm.nih.gov/30649221/)); and acute T3 stimulates cardiac PDH-mediated glucose oxidation during postischemic reperfusion in isolated rat hearts ([Liu et al., 1998, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/9725804/)). However, Peat's overarching clinical thesis—that diabetes 'almost by definition' makes all diabetics functionally hypothyroid, that diabetic complications are hypothyroid complications, and that thyroid supplementation prevents diabetic complications—is directly refuted. Over 85% of screened diabetic patients are euthyroid ([Perros et al., 1995, Diabet Med](https://pubmed.ncbi.nlm.nih.gov/7554786/)), well-controlled diabetics show normal T3/rT3 ([Kabadi & Premachandra, 1984, J Am Geriatr Soc](https://pubmed.ncbi.nlm.nih.gov/6715765/)), and Peat's own linked study ([Bianchi et al., 1995, Acta Diabetol](https://pubmed.ncbi.nlm.nih.gov/7612918/)) actually found normal T3, elevated free T4, and 4 frankly HYPERTHYROID T1DM patients. Landmark RCTs (DCCT and UKPDS 33) proved that microvascular and neuropathic diabetic complications are causally driven by chronic hyperglycemia and prevented by intensive glycemic control ([DCCT Research Group, 1993, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/8366922/); [UKPDS Group, 1998, Lancet](https://pubmed.ncbi.nlm.nih.gov/9742976/); [Brownlee, 2005, Diabetes](https://pubmed.ncbi.nlm.nih.gov/15919781/)). No clinical trials show thyroid hormone prevents diabetic complications in euthyroid diabetics; instead, FDA labeling explicitly warns that levothyroxine and liothyronine may WORSEN glycemic control in diabetes, increasing insulin/antidiabetic requirements ([FDA Synthroid Labeling, 2024](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=021402); [FDA Cytomel Labeling, 2026](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=010379)).",
+      "mechanism_rationale": "Dietary carbohydrate/insulin signaling genuinely regulates hepatic type 1 deiodinase (DIO1) and peripheral T4-to-T3 conversion ([Spaulding et al., 1976, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/1249190/); [Bianco et al., 2002, Endocr Rev](https://pubmed.ncbi.nlm.nih.gov/11844744/)), and acute T3 activates cardiac PDH to couple glycolysis to glucose oxidation ex vivo ([Liu et al., 1998, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/9725804/)). However, Peat's diabetic pathophysiology mechanism is flawed on three major counts: (1) hepatocyte glucose entry occurs via insulin-independent GLUT2, so diabetic low-T3 syndrome reflects insulin-deficiency/cytokine suppression of DIO1 during poor metabolic control rather than universal hepatic glucose deprivation; (2) the excess thyroid disease in T1DM is primarily organ-specific autoimmunity, as demonstrated by Peat's own contradicting source ([Bianchi et al., 1995, Acta Diabetol](https://pubmed.ncbi.nlm.nih.gov/7612918/); [Biondi et al., 2019, Endocr Rev](https://pubmed.ncbi.nlm.nih.gov/30649221/)); and (3) diabetic vascular and neuropathic complications are driven by hyperglycemia-induced mitochondrial superoxide, AGEs, polyol, PKC, and hexosamine flux—not hypothyroidism ([Brownlee, 2005, Diabetes](https://pubmed.ncbi.nlm.nih.gov/15919781/)).",
+      "field_first_primary_year": 1976,
+      "field_consensus_year": 1998,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Carbohydrate regulation of serum T3 was established in 1976 ([Spaulding et al., 1976, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/1249190/)), while landmark trials proving hyperglycemia causes diabetic complications ([DCCT Research Group, 1993, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/8366922/); [UKPDS Group, 1998, Lancet](https://pubmed.ncbi.nlm.nih.gov/9742976/)) and epidemiologic studies showing ~85%+ euthyroidism and autoimmune thyroiditis in diabetes ([Perros et al., 1995, Diabet Med](https://pubmed.ncbi.nlm.nih.gov/7554786/); [Bianchi et al., 1995, Acta Diabetol](https://pubmed.ncbi.nlm.nih.gov/7612918/)) had already superseded Peat's Broda Barnes hypothyroid-complication model prior to his 2007 Wayback verification.",
+      "own_source_contradiction_note": "[SRC-1452] Bianchi et al. (1995, Acta Diabetol, PMID 7612918) directly contradicts both Peat's phenomenon and mechanism: in 45 type 1 diabetic patients without known thyroid disease, serum T3 was normal, average free T4 was INCREASED, 4 patients were frankly HYPERTHYROID (not hypothyroid), and elevated thyroid-microsomal autoantibodies implicated coexisting organ-specific autoimmunity rather than hepatic glucose deprivation.",
+      "evidence": [
+        {
+          "citation_label": "Bianchi et al., 1995, Acta Diabetol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7612918/",
+          "doi": "10.1007/BF00581045",
+          "pmid": "7612918",
+          "pub_year": 1995,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Peat's own cited source: found normal T3, elevated mean FT4, 4 frankly hyperthyroid T1DM patients, and autoimmune thyroid-microsomal antibodies, contradicting universal diabetic hypothyroidism.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Spaulding et al., 1976, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1249190/",
+          "doi": "10.1210/jcem-42-1-197",
+          "pmid": "1249190",
+          "pub_year": 1976,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Classic human metabolic study showing total fasting or zero-carbohydrate hypocaloric diets lower serum T3 by ~47-53%, prevented by >=50 g/day dietary carbohydrate.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kabadi & Premachandra, 1984, J Am Geriatr Soc",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6715765/",
+          "doi": "10.1111/j.1532-5415.1984.tb02043.x",
+          "pmid": "6715765",
+          "pub_year": 1984,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Shows low T3 and raised rT3 occur specifically with poor metabolic control in T2DM, while T4, FT4, and TSH remain normal and controlled diabetics have normal T3.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Liu et al., 1998, Am J Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9725804/",
+          "doi": "10.1152/ajpendo.1998.275.3.E392",
+          "pmid": "9725804",
+          "pub_year": 1998,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Ex vivo rat heart reperfusion study showing acute 10 nM T3 increases PDH activity, glucose oxidation, and postischemic cardiac work/efficiency.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Perros et al., 1995, Diabet Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7554786/",
+          "doi": "10.1111/j.1464-5491.1995.tb00553.x",
+          "pmid": "7554786",
+          "pub_year": 1995,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Screening of 1,310 adult diabetic patients found 13.4% overall thyroid disease prevalence (31.4% in T1DM women, 6.9% in T2DM men), refuting universal hypothyroidism.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Biondi et al., 2019, Endocr Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30649221/",
+          "doi": "10.1210/er.2018-00163",
+          "pmid": "30649221",
+          "pub_year": 2019,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Comprehensive Endocrine Reviews analysis of bidirectional diabetes-thyroid links, emphasizing shared autoimmunity in T1DM and metabolic interplay in T2DM.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bianco et al., 2002, Endocr Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11844744/",
+          "doi": "10.1210/edrv.23.1.0455",
+          "pmid": "11844744",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Authoritative selenodeiodinase review detailing regulation of hepatic D1 by nutritional, metabolic, and hormonal signals.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "DCCT Research Group, 1993, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8366922/",
+          "doi": "10.1056/NEJM199309303291401",
+          "pmid": "8366922",
+          "pub_year": 1993,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Landmark RCT (n=1,441) proving intensive glycemic control prevents and slows diabetic retinopathy, nephropathy, and neuropathy in T1DM.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "UKPDS Group, 1998, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9742976/",
+          "doi": null,
+          "pmid": "9742976",
+          "pub_year": 1998,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Landmark UKPDS 33 RCT proving intensive blood-glucose control markedly reduces microvascular complications in T2DM.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Brownlee, 2005, Diabetes",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15919781/",
+          "doi": "10.2337/diabetes.54.6.1615",
+          "pmid": "15919781",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Banting Lecture establishing hyperglycemia-driven mitochondrial ROS and downstream AGE/polyol/PKC/hexosamine pathways as the unifying mechanism of diabetic complications.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "FDA Synthroid Labeling, 2024",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=021402",
+          "doi": null,
+          "pmid": null,
+          "pub_year": 2024,
+          "source_tier": "regulator_document",
+          "stance": "refutes_phenomenon",
+          "notes": "FDA labeling explicitly warning that levothyroxine therapy may worsen glycemic control in diabetic patients and increase antidiabetic medication requirements."
+        },
+        {
+          "citation_label": "FDA Cytomel Labeling, 2026",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=010379",
+          "doi": null,
+          "pmid": null,
+          "pub_year": 2026,
+          "source_tier": "regulator_document",
+          "stance": "refutes_phenomenon",
+          "notes": "FDA labeling warning that liothyronine therapy may alter/worsen glycemic control in diabetic patients."
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Spaulding[Author] AND \"Effect of caloric restriction\" AND 1976[dp]) OR (Biondi[Author] AND \"Thyroid Dysfunction and Diabetes Mellitus\" AND 2019[dp])",
+          "result_count": 2,
+          "summary": "Retrieved Spaulding 1976 (PMID 1249190) and Biondi 2019 (PMID 30649221) on carb regulation of T3 and diabetes-thyroid links."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Perros[Author] AND \"Frequency of thyroid dysfunction in diabetic patients\" AND 1995[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Perros 1995 (PMID 7554786) finding 13.4% overall thyroid disease prevalence in 1,310 diabetics."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"N Engl J Med\"[ta] AND 1993[dp] AND 977[pg] AND diabetes",
+          "result_count": 1,
+          "summary": "Retrieved DCCT 1993 (PMID 8366922); also retrieved UKPDS 33 (PMID 9742976) and Brownlee 2005 (PMID 15919781)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0948",
+      "proposed_mechanism": "Thyroid-governed respiratory CO2 is required to extrude water and retain sodium and magnesium; in hypothyroidism, reduced CO2 with rising lactate, ammonium, prolactin, and estrogen alkalinizes cells, increases cytoplasmic water affinity, causes rapid renal and sweat salt wasting, and dilutes body fluids.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Several clinical observations in this broad claim are real: severe hypothyroidism/myxedema can produce hypo-osmolar hyponatremia and interstitial fluid retention that resolve with thyroid hormone replacement ([Schmitt et al., 2002, Med Klin](https://pubmed.ncbi.nlm.nih.gov/12229248/); [Nazarov et al., 1987, Probl Endokrinol](https://pubmed.ncbi.nlm.nih.gov/3823017/); [Liamis et al., 2017, Eur J Endocrinol](https://pubmed.ncbi.nlm.nih.gov/27484454/))—although clinically meaningful hyponatremia is rare in mild/moderate hypothyroidism ([Warner et al., 2006, Clin Endocrinol](https://pubmed.ncbi.nlm.nih.gov/16649984/); [Liamis et al., 2017, Eur J Endocrinol](https://pubmed.ncbi.nlm.nih.gov/27484454/)). Primary hypothyroidism can elevate prolactin via TRH stimulation ([Honbo et al., 1978, Am J Med](https://pubmed.ncbi.nlm.nih.gov/645742/)), hypothyroid rats show exaggerated natriuresis during hypertonic saline loading ([Holmes & DiScala, 1970, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/5422024/)), and oral carbohydrates (most potently fructose) and insulin acutely reduce renal sodium excretion ([Rebello et al., 1983, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/6344611/)). However, three major physiological assertions are directly refuted and inverted: (1) estrogen stimulates angiotensinogen/RAAS and lowers capillary albumin escape to promote SODIUM AND INTRAVASCULAR WATER RETENTION (not salt wasting), whereas PROGESTERONE is a potent mineralocorticoid receptor antagonist that causes NATRIURESIS (sodium loss), not sodium retention ([Oelkers, 2000, Eur J Contracept Reprod Health Care](https://pubmed.ncbi.nlm.nih.gov/11246598/); [Oelkers, 2002, Eur J Contracept Reprod Health Care](https://pubmed.ncbi.nlm.nih.gov/12659403/); [Quinkler et al., 2004, Horm Metab Res](https://pubmed.ncbi.nlm.nih.gov/15241728/); [Stachenfeld & Taylor, 2004, J Appl Physiol](https://pubmed.ncbi.nlm.nih.gov/14660504/)); (2) Peat's suggestion that hypothyroid sweat salt wasting is 'usually diagnosed as cystic fibrosis' is false—cystic fibrosis is caused by autosomal recessive mutations in the CFTR chloride channel gene ([Riordan et al., 1989, Science](https://pubmed.ncbi.nlm.nih.gov/2475911/)); and (3) urinary magnesium wasting and hypomagnesemia are classic features of HYPERthyroidism, whereas hypothyroidism decreases renal Mg excretion with normal-to-elevated serum Mg ([Jones et al., 1966, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/5913297/)).",
+      "mechanism_rationale": "Peat's core biophysical mechanism—that reduced respiratory CO2 in hypothyroidism makes cells more alkaline, thereby driving renal sodium wasting and cytoplasmic water retention, while CO2 acidification maintains sodium retention—is directly refuted by renal physiology AND directly contradicted by Peat's own cited review ([Palmer, 2001, J Membr Biol](https://pubmed.ncbi.nlm.nih.gov/11891556/)). Palmer (2001) explicitly demonstrated the exact opposite polarity: acidifying epithelial cytoplasm via acute hypercapnia (high CO2 / low intracellular pH) SHUTS DOWN apical Na+ channels and basolateral K+ channels to inhibit Na+ reabsorption, whereas intracellular alkalinization stimulates Na+ transport (mediating rapid aldosterone effects). Furthermore, modern clinical endocrinology establishes that hyponatremia in severe hypothyroidism arises primarily from impaired renal free-water excretion caused by reduced cardiac output, lower GFR/distal filtrate delivery, and non-osmotic elevation of antidiuretic hormone (AVP)—not cytoplasmic water affinity from low CO2 or rapid salt wasting ([Liamis et al., 2017, Eur J Endocrinol](https://pubmed.ncbi.nlm.nih.gov/27484454/); [Schmitt et al., 2002, Med Klin](https://pubmed.ncbi.nlm.nih.gov/12229248/)).",
+      "field_first_primary_year": 1966,
+      "field_consensus_year": 2001,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Although severe-hypothyroid hyponatremia, hyperprolactinemia ([Honbo et al., 1978, Am J Med](https://pubmed.ncbi.nlm.nih.gov/645742/)), and fructose antinatriuresis ([Rebello et al., 1983, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/6344611/)) were established prior to Peat's 2005–2009 essays, his unifying low-CO2 intracellular-alkalinization mechanism, his inversion of estrogen/progesterone and hypothyroid-magnesium physiology, and his attribution of cystic fibrosis sweat salt loss to hypothyroidism diverge fundamentally from established renal and endocrine consensus ([Riordan et al., 1989, Science](https://pubmed.ncbi.nlm.nih.gov/2475911/); [Palmer, 2001, J Membr Biol](https://pubmed.ncbi.nlm.nih.gov/11891556/); [Oelkers, 2002, Eur J Contracept Reprod Health Care](https://pubmed.ncbi.nlm.nih.gov/12659403/)).",
+      "own_source_contradiction_note": "[SRC-3399] Palmer (2001, J Membr Biol, PMID 11891556) directly contradicts Peat's CO2/intracellular-pH mechanism for sodium retention: Palmer demonstrates that raising CO2 (acute hypercapnia, lowering intracellular pH) SHUTS DOWN apical Na+ channels and basolateral K+ channels to inhibit epithelial Na+ reabsorption, whereas cytoplasmic alkalinization stimulates Na+ transport—the exact opposite of Peat's claim that low CO2 alkalinizes cells to cause salt wasting.",
+      "evidence": [
+        {
+          "citation_label": "Palmer, 2001, J Membr Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11891556/",
+          "doi": "10.1007/s00232-001-0092-3",
+          "pmid": "11891556",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's own cited review: proves acute hypercapnia (high CO2 / low intracellular pH) shuts down epithelial Na+ and K+ channels, inhibiting Na+ reabsorption—opposite to Peat's CO2-retention model.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Liamis et al., 2017, Eur J Endocrinol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27484454/",
+          "doi": "10.1530/EJE-16-0493",
+          "pmid": "27484454",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Clinical management review establishing that hypothyroidism-associated hyponatremia occurs mainly in severe hypothyroidism/myxedema via reduced cardiac output, impaired free-water excretion, and elevated ADH.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Warner et al., 2006, Clin Endocrinol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16649984/",
+          "doi": "10.1111/j.1365-2265.2006.02489.x",
+          "pmid": "16649984",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Retrospective clinical study examining newly diagnosed hypothyroidism and serum sodium concentrations, highlighting rarity of clinically significant hyponatremia in routine mild/moderate cases.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Schmitt et al., 2002, Med Klin",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12229248/",
+          "doi": "10.1007/s00063-002-1184-2",
+          "pmid": "12229248",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Case report of hypo-osmolar hyponatremia mimicking SIADH (with normal urinary Na+) in severe hypothyroidism corrected by thyroid replacement.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Nazarov et al., 1987, Probl Endokrinol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3823017/",
+          "doi": null,
+          "pmid": "3823017",
+          "pub_year": 1987,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Demonstrated extracellular/interstitial fluid accumulation in 15 hypothyroid patients.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Holmes & DiScala, 1970, J Clin Invest",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/5422024/",
+          "doi": "10.1172/JCI106336",
+          "pmid": "5422024",
+          "pub_year": 1970,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Showed impaired tubular Na+ reabsorption during 5% saline infusion in hypothyroid rats (though with contracted ECF and normal plasma Na+).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Rebello et al., 1983, Am J Clin Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6344611/",
+          "doi": "10.1093/ajcn/38.1.84",
+          "pmid": "6344611",
+          "pub_year": 1983,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Human RCT showing oral sugars—most potently fructose—acutely abolish hydration-induced natriuresis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Oelkers, 2000, Eur J Contracept Reprod Health Care",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11246598/",
+          "doi": null,
+          "pmid": "11246598",
+          "pub_year": 2000,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Documents that natural progesterone acts as a mineralocorticoid receptor antagonist inducing natriuresis (negative sodium balance), opposite to Peat's claim.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Oelkers, 2002, Eur J Contracept Reprod Health Care",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12659403/",
+          "doi": null,
+          "pmid": "12659403",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Establishes that estrogens stimulate angiotensinogen/aldosterone to cause SODIUM RETENTION whereas progesterone opposes aldosterone to prevent sodium retention.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Quinkler et al., 2004, Horm Metab Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15241728/",
+          "doi": "10.1055/s-2004-814572",
+          "pmid": "15241728",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Confirms progesterone binds the human mineralocorticoid receptor with high affinity as an antagonist.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Stachenfeld & Taylor, 2004, J Appl Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14660504/",
+          "doi": "10.1152/japplphysiol.01032.2003",
+          "pmid": "14660504",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Controlled human hormone study demonstrating estradiol lowers transcapillary albumin escape and expands plasma volume.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Riordan et al., 1989, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2475911/",
+          "doi": "10.1126/science.2475911",
+          "pmid": "2475911",
+          "pub_year": 1989,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Landmark identification of the cystic fibrosis CFTR gene on chromosome 7, refuting Peat's suggestion that CF represents hypothyroid sweat salt wasting.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Honbo et al., 1978, Am J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/645742/",
+          "doi": "10.1016/0002-9343(78)90517-x",
+          "pmid": "645742",
+          "pub_year": 1978,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Documents elevated serum prolactin in untreated primary hypothyroidism.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Jones et al., 1966, J Clin Invest",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/5913297/",
+          "doi": "10.1172/JCI105404",
+          "pmid": "5913297",
+          "pub_year": 1966,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Classic clinical balance study of magnesium metabolism in thyroid disease establishing renal Mg wasting/hypomagnesemia in hyperthyroidism rather than hypothyroidism.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Liamis[Author] AND hypothyroidism[ti] AND hyponatremia[ti]) OR (Warner[Author] AND hypothyroidism[ti] AND hyponatremia[ti])",
+          "result_count": 1,
+          "summary": "Retrieved Liamis et al. 2017 (PMID 27484454); follow-up retrieved Warner et al. 2006 (PMID 16649984)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Oelkers[Author] AND progesterone[ti] AND (mineralocorticoid OR aldosterone OR sodium)) OR (Stachenfeld[Author] AND estrogen[ti] AND fluid[ti])",
+          "result_count": 4,
+          "summary": "Retrieved Oelkers 2000/2002 (PMIDs 11246598, 12659403), Quinkler 2004 (PMID 15241728), and Stachenfeld 2004 (PMID 14660504) refuting Peat's estrogen/progesterone sodium polarity."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Riordan[Author] AND \"Identification of the cystic fibrosis gene\" AND 1989[dp]) OR (Honbo[Author] AND hypothyroidism[ti] AND prolactin[ti])",
+          "result_count": 2,
+          "summary": "Retrieved Riordan 1989 (PMID 2475911) and Honbo 1978 (PMID 645742)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Jones[Author] AND magnesium[ti] AND (hypothyroidism[ti] OR hyperthyroidism[ti] OR thyroid[ti]) AND 1966[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Jones et al. 1966 (PMID 5913297) on magnesium metabolism in hyper- vs hypothyroidism."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0795",
+      "proposed_mechanism": "Thyroid hormone and vitamin A are required to convert cholesterol into pregnenolone (precursor of progesterone and DHEA); because steroidogenesis scales directly with cholesterol delivery, elevated blood cholesterol during stress-induced thyroid suppression or aging partially compensates by enabling continued progesterone and neurosteroid production.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Foundational endocrine biochemistry supports the precursor relationships in this thesis: cholesterol is the obligatory substrate for pregnenolone (via mitochondrial CYP11A1/P450scc), downstream steroid hormones, de novo neuronal neurosteroids, and hepatic bile acids ([Miller & Auchus, 2011, Endocr Rev](https://pubmed.ncbi.nlm.nih.gov/21051590/); [Robel et al., 1995, J Steroid Biochem Mol Biol](https://pubmed.ncbi.nlm.nih.gov/7626480/); [Tsutsui et al., 2000, Neurosci Res](https://pubmed.ncbi.nlm.nih.gov/10771104/)), and both thyroid hormone (T3) and vitamin A signaling (retinoic acid) transcriptionally stimulate StAR and CYP11A1 expression to enhance gonadal steroidogenesis ([Manna et al., 1999, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/10026215/); [Manna et al., 2001, J Steroid Biochem Mol Biol](https://pubmed.ncbi.nlm.nih.gov/11384875/); [Cai et al., 2024, J Adv Res](https://pubmed.ncbi.nlm.nih.gov/37315842/)). However, Peat's overarching physiological interpretation—that steroid output scales proportionally with blood cholesterol and that rising serum cholesterol in hypothyroidism, stress, or aging represents a protective compensatory adaptation to sustain steroid/neurosteroid synthesis—is refuted. In humans, hypothyroid hypercholesterolemia arises from impaired hepatic LDL-receptor (LDLR) activity, reduced SREBP-2/T3-mediated LDL clearance, and slowed biliary cholesterol excretion—driving cardiovascular risk rather than adaptive steroidogenesis ([Thompson et al., 1981, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/6264482/); [Duntas & Brenta, 2018, Front Endocrinol](https://pubmed.ncbi.nlm.nih.gov/30233497/); [Sinha et al., 2018, Nat Rev Endocrinol](https://pubmed.ncbi.nlm.nih.gov/29472712/)). Moreover, physiological steroid output does not scale linearly with circulating LDL-cholesterol: markedly lowering plasma LDL-C with statins in human RCTs does not reduce estradiol, testosterone, DHEAS, or cortisol ([Böhm et al., 2004, Z Kardiol](https://pubmed.ncbi.nlm.nih.gov/14740240/)), and a nationwide French nested case-control study (4,492 cases; 44,798 controls) confirmed zero increased risk of adrenal insufficiency (adjusted OR 0.98, 95% CI 0.90–1.05; [Maumus-Robert et al., 2023, Front Endocrinol](https://pubmed.ncbi.nlm.nih.gov/37818086/)). Finally, Peat's passing claim that progesterone prevents vitamin A deficiency symptoms is refuted by essential visual/epithelial retinoid functions.",
+      "mechanism_rationale": "Peat's mechanistic intuition partially aligns with modern molecular endocrinology on transcriptional regulation: T3 and retinoic acid do upregulate StAR (intramitochondrial cholesterol import) and CYP11A1 in gonadal cells ([Manna et al., 1999, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/10026215/); [Cai et al., 2024, J Adv Res](https://pubmed.ncbi.nlm.nih.gov/37315842/)), and adrenocortical ApoE aids lipoprotein-cholesterol uptake ([Williams et al., 1995, J Lipid Res](https://pubmed.ncbi.nlm.nih.gov/7616121/)). However, two key mechanistic premises are wrong: (1) vitamin A is NOT consumed stoichiometrically as a catalytic cofactor in CYP11A1 side-chain cleavage ([Miller & Auchus, 2011, Endocr Rev](https://pubmed.ncbi.nlm.nih.gov/21051590/)); and (2) serum cholesterol rises in hypothyroidism because T3 deficiency downregulates hepatic LDLR-mediated clearance—not as a homeostatic mechanism to force substrate-driven progesterone or neurosteroid synthesis ([Thompson et al., 1981, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/6264482/); [Duntas & Brenta, 2018, Front Endocrinol](https://pubmed.ncbi.nlm.nih.gov/30233497/)).",
+      "field_first_primary_year": 1981,
+      "field_consensus_year": 1981,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Impaired hepatic LDL-receptor clearance as the cause of hypothyroid hypercholesterolemia was established in vivo in 1981 ([Thompson et al., 1981, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/6264482/)), over a decade before Peat's 1993–2006 assertions. While T3 and retinoic acid stimulation of StAR/CYP11A1 is supported ([Manna et al., 1999, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/10026215/); [Cai et al., 2024, J Adv Res](https://pubmed.ncbi.nlm.nih.gov/37315842/)), Peat's central reinterpretation of hypercholesterolemia in hypothyroidism/aging as a protective adaptation for steroidogenesis has never been adopted by lipidology or endocrinology ([Duntas & Brenta, 2018, Front Endocrinol](https://pubmed.ncbi.nlm.nih.gov/30233497/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Miller & Auchus, 2011, Endocr Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21051590/",
+          "doi": "10.1210/er.2010-0013",
+          "pmid": "21051590",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Authoritative human steroidogenesis review detailing cholesterol-to-pregnenolone conversion by CYP11A1/P450scc and StAR without vitamin A as a catalytic cofactor.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Thompson et al., 1981, Proc Natl Acad Sci U S A",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6264482/",
+          "doi": "10.1073/pnas.78.4.2591",
+          "pmid": "6264482",
+          "pub_year": 1981,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Landmark human tracer study establishing defective receptor-mediated LDL catabolism as the primary cause of hypercholesterolemia in hypothyroidism.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Duntas & Brenta, 2018, Front Endocrinol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30233497/",
+          "doi": "10.3389/fendo.2018.00511",
+          "pmid": "30233497",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Reviews how hypothyroid hypercholesterolemia arises from reduced LDLR/SREBP-2 activity and increases cardiovascular risk rather than acting as a protective adaptation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Sinha et al., 2018, Nat Rev Endocrinol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29472712/",
+          "doi": "10.1038/nrendo.2018.10",
+          "pmid": "29472712",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Reviews direct hepatic thyroid hormone control of cholesterol clearance, reverse cholesterol transport, and lipid metabolism.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Manna et al., 1999, J Biol Chem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10026215/",
+          "doi": "10.1074/jbc.274.9.5909",
+          "pmid": "10026215",
+          "pub_year": 1999,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Demonstrates T3 induces a 3.6-fold increase in StAR mRNA and 4-fold increase in acute steroid/progesterone synthesis in mouse Leydig cells.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Manna et al., 2001, J Steroid Biochem Mol Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11384875/",
+          "doi": "10.1016/s0960-0760(00)00156-4",
+          "pmid": "11384875",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Confirms coordinated T3 stimulation of StAR protein, StAR mRNA, and steroidogenesis in murine Leydig cells.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Cai et al., 2024, J Adv Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37315842/",
+          "doi": "10.1016/j.jare.2023.06.002",
+          "pmid": "37315842",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Shows retinoic acid transcriptionally enhances ovarian progesterone/estrogen synthesis via MESP2/STAR/CYP11A1 activation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Williams et al., 1995, J Lipid Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7616121/",
+          "doi": null,
+          "pmid": "7616121",
+          "pub_year": 1995,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Shows adrenocortical ApoE cell-surface blanket consistent with lipoprotein-cholesterol uptake for steroidogenesis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Robel et al., 1995, J Steroid Biochem Mol Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7626480/",
+          "doi": "10.1016/0960-0760(95)00074-a",
+          "pmid": "7626480",
+          "pub_year": 1995,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Documents de novo brain synthesis of pregnenolone, pregnenolone sulfate, and progesterone from cholesterol.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Tsutsui et al., 2000, Neurosci Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10771104/",
+          "doi": "10.1016/s0168-0102(99)00132-7",
+          "pmid": "10771104",
+          "pub_year": 2000,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Reviews de novo neuronal neurosteroid biosynthesis from cholesterol in cerebellum and hippocampus.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Böhm et al., 2004, Z Kardiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14740240/",
+          "doi": "10.1007/s00392-004-1003-2",
+          "pmid": "14740240",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Placebo-controlled human RCT showing significant LDL-C lowering with pravastatin 40 mg/day did not alter plasma estradiol, testosterone, cortisol, DHEAS, LH, or FSH.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Maumus-Robert et al., 2023, Front Endocrinol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37818086/",
+          "doi": "10.3389/fendo.2023.1254221",
+          "pmid": "37818086",
+          "pub_year": 2023,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Nationwide French nested case-control study (4,492 cases, 44,798 controls) confirming statin cholesterol lowering is not associated with adrenal insufficiency (aOR 0.98).",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Miller[Author] AND Auchus[Author] AND \"molecular biology, biochemistry, and physiology of human steroidogenesis\" AND 2011[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Miller & Auchus 2011 (PMID 21051590)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Thompson[Author] AND \"Defects of receptor-mediated low density lipoprotein catabolism\" AND 1981[dp]) OR (Duntas[Author] AND \"Thyroid Hormones and Lipid Metabolism\" AND 2018[dp])",
+          "result_count": 2,
+          "summary": "Retrieved Thompson 1981 (PMID 6264482) and Duntas & Brenta 2018 (PMID 30233497) establishing LDLR clearance defects in hypothyroidism."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Manna[Author] AND \"thyroid hormone\" AND StAR AND steroidogenesis) OR (\"retinoic acid\"[ti] AND steroidogenesis[ti] AND StAR)",
+          "result_count": 4,
+          "summary": "Retrieved Manna 1999/2001 (PMIDs 10026215, 11384875) and Cai 2024 (PMID 37315842) confirming T3 and retinoic acid transcriptional activation of StAR/CYP11A1."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"statin\"[ti] AND (\"adrenal insufficiency\" OR cortisol OR steroidogenesis))",
+          "result_count": 4,
+          "summary": "Retrieved Bohm 2004 RCT (PMID 14740240) and Maumus-Robert 2023 nationwide study (PMID 37818086) showing clinical LDL lowering does not impair steroidogenesis."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0660",
+      "proposed_mechanism": "Thyroxine and progesterone are hydrophobic (progesterone having essentially zero water solubility) and associate with albumin, transthyretin, TBG, lipoproteins (HDL, LDL, VLDL), and red blood cells; binding T3 makes albumin electrically more positive, facilitating entry into cells where albumin unloads T3 and exits, while T3 covalently tethered to red blood cells still stimulates target cells.",
+      "phenomenon_status": "refuted",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Although modern endocrinology recognizes analytical limitations of older indirect indices (RT3U/FTI) and analog free-hormone assays during severe nonthyroidal illness or extreme binding-protein alterations—as well as specific tissue exceptions such as megalin/cubilin-mediated endocytosis of DBP/SHBG in renal tubules or rapid capillary dissociation of albumin-bound hormones—Peat's thesis that the free hormone hypothesis is biologically invalid for thyroid hormones and that ~95% of blood thyroid hormone resides in red blood cells as the active form is empirically refuted. First, comprehensive mathematical and clinical syntheses (including [Mendel, 1989, Endocr Rev](https://pubmed.ncbi.nlm.nih.gov/2673754/), cited in Peat's own bibliography, and [Bikle, 2021, JBMR Plus](https://pubmed.ncbi.nlm.nih.gov/33553985/)) demonstrate that the free hormone hypothesis holds across tissues for thyroid hormones (T4, T3) and cortisol—explaining why individuals with congenital TBG deficiency/excess or pregnancy-elevated TBG remain clinically euthyroid with normal TSH and normal free T4 despite markedly abnormal total T4 (though Mendel 1989 did note progesterone may be an exception in certain high-extraction organs). Second, Peat's assertion that serum assays discard '~95% of the thyroid hormone in blood' misinterprets washed-erythrocyte experiments performed in PROTEIN-FREE buffer lacking plasma binding proteins ([Osty et al., 1988, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/3168926/); [Osty et al., 1990, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/2229315/)); in whole blood, plasma proteins retain the overwhelming majority of circulating thyroid hormones, and Pardridge's own group directly proved that human RBC-bound [125I]T3 is NOT available for brain uptake in vivo ([Crandall & Pardridge, 1989, Neurochem Res](https://pubmed.ncbi.nlm.nih.gov/2779726/)). Third, Peat's claim that aqueous free progesterone must be 'zero' and that Brown-Séquard's aqueous testicular extract solubilized active hormone is false: equilibrium water solubilities of thyroxine (~0.1–0.15 mg/L, ~130–200 nM) and progesterone (~5–10 mg/L, ~16–32 µM) exceed physiological free plasma levels (free T4 ~10–25 pM; free progesterone ~0.1–2 nM) by ~10,000-fold, and modern replication of Brown-Séquard's 1889 aqueous extraction found testosterone four orders of magnitude below physiological activity ([Cussons et al., 2002, Med J Aust](https://pubmed.ncbi.nlm.nih.gov/12463999/)).",
+      "mechanism_rationale": "Peat's proposed cellular uptake mechanism—that T3 makes albumin electrically more positive so intact albumin enters cells, unloads T3, and exits, and that protein/RBC-bound thyroid hormone enters cells directly—is refuted by modern molecular endocrinology AND directly contradicted by Peat's own explicitly cited source ([Terasaki & Pardridge, 1987, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/3622378/)). Although Terasaki & Pardridge observed high hepatic availability of albumin-bound T3 and a slightly higher pI for L-T3-albumin (5.1 vs. 5.0 for D-T3), they explicitly ruled out cellular albumin uptake verbatim: 'the plasma protein per se is not significantly taken up by liver on a single pass,' explaining instead electrostatic enhancement of FREE T3 dissociation at the hepatic capillary wall. Modern physiology confirms that unbound (free) T4 and T3 cross target plasma membranes via specific transmembrane transporters—MCT8, MCT10, OATP1C1, and SLC17A4—down the extracellular-to-cytoplasmic free hormone gradient ([Groeneweg et al., 2020, Endocr Rev](https://pubmed.ncbi.nlm.nih.gov/31754699/); [Bianco et al., 2019, Endocr Rev](https://pubmed.ncbi.nlm.nih.gov/31033998/)), while human RBC-bound T3 is unavailable to the brain in vivo ([Crandall & Pardridge, 1989, Neurochem Res](https://pubmed.ncbi.nlm.nih.gov/2779726/)).",
+      "field_first_primary_year": 1987,
+      "field_consensus_year": 1989,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "A decade before Peat's 1999–2007 assertions, Terasaki & Pardridge (1987) had already excluded cellular albumin uptake ([Terasaki & Pardridge, 1987, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/3622378/)), Mendel (1989) had reconciled enhanced capillary dissociation with the validity of the free hormone hypothesis for thyroid hormones across all tissues ([Mendel, 1989, Endocr Rev](https://pubmed.ncbi.nlm.nih.gov/2673754/)), and Crandall & Pardridge (1989) had disproven in vivo brain uptake of human RBC-bound T3 ([Crandall & Pardridge, 1989, Neurochem Res](https://pubmed.ncbi.nlm.nih.gov/2779726/)).",
+      "own_source_contradiction_note": "[SRC-1264] Terasaki & Pardridge (1987, Endocrinology, PMID 3622378) directly contradicts Peat's proposed albumin-entry mechanism: while confirming high hepatic availability of albumin-bound T3 and a slightly higher pI for L-T3-bound albumin (5.1 vs 5.0 for D-T3), the authors explicitly state 'the plasma protein per se is not significantly taken up by liver on a single pass,' concluding instead that electrostatic surface interactions promote enhanced dissociation of free T3 from albumin prior to cellular uptake.",
+      "evidence": [
+        {
+          "citation_label": "Terasaki & Pardridge, 1987, Endocrinology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3622378/",
+          "doi": "10.1210/endo-121-3-1185",
+          "pmid": "3622378",
+          "pub_year": 1987,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's own cited source: explicitly rules out cellular uptake of albumin per se, attributing hepatic T3 delivery to enhanced dissociation of free T3 from albumin.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Mendel, 1989, Endocr Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2673754/",
+          "doi": "10.1210/edrv-10-3-232",
+          "pmid": "2673754",
+          "pub_year": 1989,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Mathematical and physiological proof that the free hormone hypothesis is likely valid across all tissues for thyroid hormones and cortisol (while noting progesterone as a possible exception).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bikle, 2021, JBMR Plus",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33553985/",
+          "doi": "10.1002/jbm4.10418",
+          "pmid": "33553985",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Modern review affirming free-hormone measurements outperform total-hormone levels when carrier proteins change (e.g., TBG), while detailing specific assay limitations and megalin/cubilin tissue exceptions.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Groeneweg et al., 2020, Endocr Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31754699/",
+          "doi": "10.1210/endrev/bnz008",
+          "pmid": "31754699",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Authoritative Endocrine Reviews synthesis on MCT8, MCT10, OATP1C1, and SLC17A4 plasma-membrane transporters governing cellular uptake of free thyroid hormones.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bianco et al., 2019, Endocr Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31033998/",
+          "doi": "10.1210/er.2018-00275",
+          "pmid": "31033998",
+          "pub_year": 2019,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Confirms transmembrane thyroid hormone transporters facilitate cellular entry down the extracellular-to-cytoplasmic free hormone gradient.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Crandall & Pardridge, 1989, Neurochem Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2779726/",
+          "doi": "10.1007/BF00964875",
+          "pmid": "2779726",
+          "pub_year": 1989,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Direct in vivo study proving [125I]T3 bound to normal human red blood cells is NOT available for transport across the blood-brain barrier.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Osty et al., 1988, Endocrinology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3168926/",
+          "doi": "10.1210/endo-123-5-2303",
+          "pmid": "3168926",
+          "pub_year": 1988,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Demonstrated 13.5x-50x T3 accumulation in washed rat RBCs incubated in PROTEIN-FREE medium—explaining the source of Peat's misread '~95% in RBCs' figure.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Osty et al., 1990, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2229315/",
+          "doi": "10.1210/jcem-71-6-1589",
+          "pmid": "2229315",
+          "pub_year": 1990,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Human washed-erythrocyte study in protein-free medium showing 20x-55x T3 accumulation relative to protein-free extracellular buffer, not whole plasma containing TBG/TTR/albumin.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Cussons et al., 2002, Med J Aust",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12463999/",
+          "doi": "10.5694/j.1326-5377.2002.tb05014.x",
+          "pmid": "12463999",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Modern biochemical replication of Brown-Séquard's 1889 aqueous dog-testis extraction finding testosterone concentrations 4 orders of magnitude below biological activity.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Mendel[Author] AND \"free hormone hypothesis\" AND 1989[dp]) OR (Bikle[Author] AND \"Free Hormone Hypothesis\" AND 2021[dp])",
+          "result_count": 4,
+          "summary": "Retrieved Mendel 1989 (PMID 2673754) and Bikle 2021 (PMID 33553985) validating the free hormone hypothesis for thyroid hormones."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Groeneweg[Author] AND \"Thyroid Hormone Transporters\" AND 2020[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Groeneweg et al. 2020 (PMID 31754699) on MCT8/MCT10/OATP1C1 transmembrane free-hormone transporters."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Osty[Author] AND \"Transport of thyroid hormones by human erythrocytes\" AND 1990[dp]) OR (\"red blood cells\"[tiab] AND \"triiodothyronine\"[ti] AND \"blood-brain barrier\"[tiab])",
+          "result_count": 4,
+          "summary": "Retrieved Osty 1990 (PMID 2229315) and Crandall & Pardridge 1989 (PMID 2779726) refuting RBC-T3 brain availability."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"progesterone\" \"water solubility\" \"mg/L\" OR \"ug/mL\" PubChem OR pharmacology \"physiological\" \"free progesterone\"",
+          "result_count": 6,
+          "summary": "Confirmed progesterone aqueous solubility (~5-10 mg/L, ~16-32 uM) vastly exceeds physiological free plasma progesterone (~0.1-2 nM)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0664",
+      "proposed_mechanism": null,
+      "phenomenon_status": "refuted",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "While classical clinical signs and symptoms (such as delayed Achilles tendon reflex relaxation, hypercholesterolemia, and multi-symptom scores) do correlate with severe overt hypothyroidism and remain valuable adjuncts for deciding whom to test and evaluating treatment response ([Zulewski et al., 1997, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/9062480/); [Canaris et al., 1997, J Gen Intern Med](https://pubmed.ncbi.nlm.nih.gov/9294788/))—and modern guidelines explicitly acknowledge diagnostic caveats such as central hypothyroidism, nonthyroidal illness, and assay interference ([Garber et al., 2012, Thyroid](https://pubmed.ncbi.nlm.nih.gov/22954017/))—Peat's core claim that post-1950 thyroid blood tests are inferior to pre-1945 physiological measures (BMR, body temperature, pulse, Achilles reflex, calorie intake, insensible water evaporation, skin impedance) is decisively refuted. Large clinical diagnostic studies demonstrate that individual hypothyroid symptoms and classical physical/metabolic signs have low sensitivity—frequently absent in subclinical and mild-to-moderate overt hypothyroidism ([Zulewski et al., 1997, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/9062480/); [Canaris et al., 2000, Arch Intern Med](https://pubmed.ncbi.nlm.nih.gov/10695693/))—and poor specificity because metabolic rate, temperature, pulse, and lipids are heavily confounded by age, obesity, cardiovascular/pulmonary disease, anemia, stress, fever, and medications. Conversely, third-generation serum TSH (paired with free T4) is overwhelmingly established by evidence-based guidelines as the single best screening and diagnostic test for primary thyroid dysfunction ([Garber et al., 2012, Thyroid](https://pubmed.ncbi.nlm.nih.gov/22954017/); [Canaris et al., 2000, Arch Intern Med](https://pubmed.ncbi.nlm.nih.gov/10695693/)). Likewise, Peat's anecdotal claim that lab tests routinely drive unwarranted thyroid ablation of hypothyroid patients misrepresents clinical standards: hyperthyroidism guidelines require biochemical confirmation of thyrotoxicosis (suppressed TSH plus elevated FT4/FT3) AND etiologic confirmation (uptake scan or TSH-receptor antibodies) before definitive radioiodine or surgery ([Ross et al., 2016, Thyroid](https://pubmed.ncbi.nlm.nih.gov/27521067/)). Note that Peat's sole cited historical monograph (SRC-1245, McGavack 1951) was retrievable only at catalog metadata level, so this verdict rests on modern primary diagnostic studies and guidelines.",
+      "mechanism_rationale": "No causal physiological mechanism was proposed on this diagnostic-comparison claim (mechanism_status='none_proposed'). Biologically, third-generation serum TSH achieves vastly superior diagnostic sensitivity over peripheral pre-1945 indicators because hypothalamic-pituitary negative feedback follows a log-linear relationship: even small reductions in circulating free T4/T3 trigger exponentially amplified increases in pituitary TSH secretion well before basal metabolic rate, body temperature, cholesterol, or tendon reflexes deviate outside wide inter-individual reference ranges ([Garber et al., 2012, Thyroid](https://pubmed.ncbi.nlm.nih.gov/22954017/); [Zulewski et al., 1997, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/9062480/)).",
+      "field_first_primary_year": 1997,
+      "field_consensus_year": 2000,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Clinical validation studies demonstrating low individual sensitivity of traditional clinical signs compared with sensitive serum TSH ([Zulewski et al., 1997, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/9062480/); [Canaris et al., 1997, J Gen Intern Med](https://pubmed.ncbi.nlm.nih.gov/9294788/); [Canaris et al., 2000, Arch Intern Med](https://pubmed.ncbi.nlm.nih.gov/10695693/)) had already confirmed the superiority of modern TSH/FT4 assays well before Peat's 1999–2007 advocacy for reverting to pre-1945 BMR, temperature, Achilles reflex, and calorie-counting criteria.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Garber et al., 2012, Thyroid",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22954017/",
+          "doi": "10.1089/thy.2012.0205",
+          "pmid": "22954017",
+          "pub_year": 2012,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "AACE/ATA Clinical Practice Guidelines establishing serum TSH as the single best screening and diagnostic test for primary thyroid dysfunction while documenting specific caveats.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Canaris et al., 2000, Arch Intern Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10695693/",
+          "doi": "10.1001/archinte.160.4.526",
+          "pmid": "10695693",
+          "pub_year": 2000,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Colorado Thyroid Disease Prevalence Study (N=25,862) proving individual clinical hypothyroid symptoms have low sensitivity and confirming sensitive serum TSH outperforms clinical assessment alone.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Zulewski et al., 1997, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9062480/",
+          "doi": "10.1210/jcem.82.3.3810",
+          "pmid": "9062480",
+          "pub_year": 1997,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Re-evaluated classical clinical signs (including ankle reflex relaxation and cholesterol) in 332 women: classical signs were reliably present only in severe overt hypothyroidism with low T3 and frequently absent in mild/subclinical disease, making clinical scores adjuncts to TSH/FT4.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Canaris et al., 1997, J Gen Intern Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9294788/",
+          "doi": "10.1046/j.1525-1497.1997.07109.x",
+          "pmid": "9294788",
+          "pub_year": 1997,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Case-control diagnostic study showing multiple recently changed symptoms help guide who should receive serum TSH testing rather than replacing biochemical testing.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ross et al., 2016, Thyroid",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27521067/",
+          "doi": "10.1089/thy.2016.0229",
+          "pmid": "27521067",
+          "pub_year": 2016,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "2016 ATA Hyperthyroidism Guidelines requiring full biochemical confirmation (suppressed TSH + elevated FT4/FT3) and etiologic workup (RAIU/TRAb) before thyroid ablation or surgery.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Garber[Author] AND \"Clinical Practice Guidelines for Hypothyroidism in Adults\" AND 2012[dp]) OR (Ross[Author] AND \"2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism\")",
+          "result_count": 2,
+          "summary": "Retrieved Garber et al. 2012 AACE/ATA hypothyroidism guidelines (PMID 22954017) and Ross et al. 2016 ATA hyperthyroidism guidelines (PMID 27521067)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Canaris[Author] AND \"Colorado thyroid disease prevalence\" AND 2000[dp]) OR (Zulewski[Author] AND \"Estimation of tissue hypothyroidism\" AND 1997[dp])",
+          "result_count": 2,
+          "summary": "Retrieved Canaris 2000 (PMID 10695693) and Zulewski 1997 (PMID 9062480) benchmarking clinical signs/ankle reflex against modern TSH/FT4."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Canaris[Author] AND Steiner[Author] AND Ridgway[Author] AND 1997[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Canaris et al. 1997 (PMID 9294788) on symptom likelihood ratios vs biochemical hypothyroidism."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0734",
+      "proposed_mechanism": "Estrogen and aging deplete tissue and brain glycogen (via futile oxidative cycles), causing insomnia and functional impairment, whereas thyroid hormone and progesterone maintain glycogen stores.",
+      "phenomenon_status": "refuted",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "animal_in_vivo",
+      "confidence": "high",
+      "phenomenon_rationale": "Although prolonged wakefulness and chronic stress can alter regional brain astrocytic glycogen turnover ([Kong et al., 2002, J Neurosci](https://pubmed.ncbi.nlm.nih.gov/12097509/); [Petit et al., 2021, Sleep Med Rev](https://pubmed.ncbi.nlm.nih.gov/33618186/)) and progesterone contributes to hepatic/tissue glycogen deposition ([Ahmed-Sorour & Bailey, 1981, Ann Nutr Metab](https://pubmed.ncbi.nlm.nih.gov/7305285/)), Peat's central endocrine and neurochemical claims are directly inverted by primary physiology. First, ESTROGEN DOES NOT DEPLETE TISSUE GLYCOGEN—estradiol is a potent stimulator of glycogen storage across liver, uterus, skeletal muscle, and cardiac muscle: in ovariectomized mice, estradiol replacement alone increased glycogen in all four tissues more strongly than progesterone alone, while estradiol plus progesterone maximized hepatic glycogen ([Ahmed-Sorour & Bailey, 1981, Ann Nutr Metab](https://pubmed.ncbi.nlm.nih.gov/7305285/); [Kalkhoff & Kim, 1978, Ciba Found Symp](https://pubmed.ncbi.nlm.nih.gov/378620/); [Gonzalez et al., 2022, Reproduction](https://pubmed.ncbi.nlm.nih.gov/35900330/)). Second, EXCESS THYROID HORMONE DEPLETES RATHER THAN MAINTAINS TISSUE GLYCOGEN: exogenous thyroxine/hyperthyroidism accelerates hepatic and myocardial glycogen depletion, whereas hypothyroidism/low thyroxine elevates cardiac glycogen reserves ([Martínez et al., 1977, Rev Esp Fisiol](https://pubmed.ncbi.nlm.nih.gov/594491/); [Escrivá & Pascual-Leone, 1981, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/7007022/); [Eynan et al., 2002, J Appl Physiol](https://pubmed.ncbi.nlm.nih.gov/12391086/)). Third, ADENOSINE ACUTELY MOBILIZES (HYDROLYZES) RATHER THAN MAINTAINS BRAIN GLYCOGEN: Magistretti et al. proved adenosine stimulates concentration-dependent cortical glycogenolysis via A2 receptors (EC50 = 7 µM; [Magistretti et al., 1986, J Neurosci](https://pubmed.ncbi.nlm.nih.gov/3018195/)), and extracellular adenosine accumulates secondary to astrocytic glycogen utilization during wakefulness ([Petit et al., 2015, Metab Brain Dis](https://pubmed.ncbi.nlm.nih.gov/25399336/)). Fourth, modern sleep neurobiology does not confirm that aging-associated brain glycogen loss directly causes insomnia—sleep-deprivation glycogen changes are complex and blocking glycogen mobilization fails to directly alter sleep episodes ([Petit et al., 2015, Metab Brain Dis](https://pubmed.ncbi.nlm.nih.gov/25399336/)).",
+      "mechanism_rationale": "Every directional link in Peat's proposed hormonal mechanism is refuted by experimental endocrinology and neurochemistry. Estradiol increases—rather than depletes via 'futile oxidative cycles'—glycogen stores across liver, uterus, and muscle by activating AKT/GSK-3beta/glycogen synthase signaling and suppressing gluconeogenesis ([Ahmed-Sorour & Bailey, 1981, Ann Nutr Metab](https://pubmed.ncbi.nlm.nih.gov/7305285/); [Gonzalez et al., 2022, Reproduction](https://pubmed.ncbi.nlm.nih.gov/35900330/)). Conversely, elevated thyroid hormone accelerates hepatic and cardiac glycogenolysis/depletion ([Martínez et al., 1977, Rev Esp Fisiol](https://pubmed.ncbi.nlm.nih.gov/594491/); [Eynan et al., 2002, J Appl Physiol](https://pubmed.ncbi.nlm.nih.gov/12391086/)), and adenosine triggers A2-receptor-mediated cortical glycogenolysis ([Magistretti et al., 1986, J Neurosci](https://pubmed.ncbi.nlm.nih.gov/3018195/)). Modern astrocyte physiology treats brain glycogen as a dynamic energy-status integrator rather than a simple depletion switch driving insomnia ([Petit et al., 2015, Metab Brain Dis](https://pubmed.ncbi.nlm.nih.gov/25399336/)).",
+      "field_first_primary_year": 1977,
+      "field_consensus_year": 1986,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Primary animal physiology had already established the glycogen-depleting effect of excess thyroxine ([Martínez et al., 1977, Rev Esp Fisiol](https://pubmed.ncbi.nlm.nih.gov/594491/); [Escrivá & Pascual-Leone, 1981, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/7007022/)), the glycogen-building effect of estradiol across liver, uterus, and muscle ([Kalkhoff & Kim, 1978, Ciba Found Symp](https://pubmed.ncbi.nlm.nih.gov/378620/); [Ahmed-Sorour & Bailey, 1981, Ann Nutr Metab](https://pubmed.ncbi.nlm.nih.gov/7305285/)), and adenosine-stimulated cortical glycogenolysis ([Magistretti et al., 1986, J Neurosci](https://pubmed.ncbi.nlm.nih.gov/3018195/)) 14–25 years before Peat's 2000–2006 assertions.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Ahmed-Sorour & Bailey, 1981, Ann Nutr Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7305285/",
+          "doi": "10.1159/000176496",
+          "pmid": "7305285",
+          "pub_year": 1981,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Controlled 15-week study in ovariectomized mice proving estradiol alone increased glycogen across liver, uterus, skeletal muscle, and heart MORE potently than progesterone alone (with E2+P maximizing liver glycogen).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kalkhoff & Kim, 1978, Ciba Found Symp",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/378620/",
+          "doi": "10.1002/9780470720462.ch3",
+          "pmid": "378620",
+          "pub_year": 1978,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Shows estradiol and progesterone together increase hepatic glycogen storage and suppress gluconeogenesis in vivo.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gonzalez et al., 2022, Reproduction",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35900330/",
+          "doi": "10.1530/REP-22-0040",
+          "pmid": "35900330",
+          "pub_year": 2022,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Demonstrates estradiol/IGF1 signaling increases phospho-AKT, phospho-GSK3beta, and glycogen synthase to drive uterine epithelial glycogenesis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Martínez et al., 1977, Rev Esp Fisiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/594491/",
+          "doi": null,
+          "pmid": "594491",
+          "pub_year": 1977,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Demonstrates hyperthyroid/L-thyroxine-treated rats exhibit LOWER liver glycogen after glucose loading compared with controls.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Escrivá & Pascual-Leone, 1981, Endocrinology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7007022/",
+          "doi": "10.1210/endo-108-1-336",
+          "pmid": "7007022",
+          "pub_year": 1981,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Shows exogenous L-thyroxine administration decreases hepatic glycogen in rats.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Eynan et al., 2002, J Appl Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12391086/",
+          "doi": "10.1152/japplphysiol.00304.2002",
+          "pmid": "12391086",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Demonstrates elevated preischemic cardiac glycogen is associated with low thyroxine/hypothyroidism, whereas L-thyroxine replacement reduced glycogen-linked ischemic tolerance.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Magistretti et al., 1986, J Neurosci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3018195/",
+          "doi": "10.1523/JNEUROSCI.06-09-02558.1986",
+          "pmid": "3018195",
+          "pub_year": 1986,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Proves adenosine acutely stimulates concentration-dependent glycogenolysis (hydrolysis of cortical glycogen) via A2 receptors (EC50 7 uM).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kong et al., 2002, J Neurosci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12097509/",
+          "doi": "10.1523/JNEUROSCI.22-13-05581.2002",
+          "pmid": "12097509",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Showed ~40% decline in rat brain glycogen after 12-24 h sleep deprivation, reversed by recovery sleep.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Petit et al., 2015, Metab Brain Dis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25399336/",
+          "doi": "10.1007/s11011-014-9629-x",
+          "pmid": "25399336",
+          "pub_year": 2015,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Reviews brain glycogen and sleep homeostasis: extracellular adenosine rises secondary to glycogen depletion, and blocking glycogen mobilization fails to directly alter sleep regulation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Petit et al., 2021, Sleep Med Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33618186/",
+          "doi": "10.1016/j.smrv.2021.101449",
+          "pmid": "33618186",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Modern review detailing complex bidirectional brain glycogen turnover in sleep deprivation, stress, glucocorticoids, noradrenaline, and adenosine signaling.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Ahmed-Sorour[Author] AND Bailey[Author] AND glycogen AND (1980[dp] OR 1981[dp])",
+          "result_count": 1,
+          "summary": "Retrieved Ahmed-Sorour & Bailey 1981 (PMID 7305285) proving estradiol increases glycogen across liver, uterus, skeletal, and cardiac muscle."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(hyperthyroidism[ti] OR thyroxine[ti] OR T3[ti]) AND \"liver glycogen\"[tiab] AND (depletion OR decrease OR glycogenolysis)",
+          "result_count": 2,
+          "summary": "Retrieved Martinez 1977 (PMID 594491) and Escriva 1981 (PMID 7007022) showing thyroxine depletes hepatic glycogen; Eynan 2002 (PMID 12391086) showed low T4 elevates cardiac glycogen."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Magistretti[Author] AND adenosine AND glycogen AND (astrocyte OR cortex)",
+          "result_count": 4,
+          "summary": "Retrieved Magistretti 1986 (PMID 3018195) proving adenosine stimulates cortical glycogenolysis via A2 receptors, plus Petit 2015/2021 sleep-glycogen reviews."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0414",
+      "proposed_mechanism": "Palmitic acid is an essential structural component of mitochondrial cardiolipin that regulates and activates cytochrome oxidase, thereby suppressing anaerobic glycolysis without inhibiting oxidative glucose metabolism.",
+      "phenomenon_status": "refuted",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "Although palmitic acid (C16:0) does occur as a minor component (~8–10%) of coconut oil and is the primary product of endogenous mammalian de novo lipogenesis regulated by insulin and thyroid hormone ([Sinha et al., 2018, Nat Rev Endocrinol](https://pubmed.ncbi.nlm.nih.gov/29472712/))—and thyroid hormone genuinely maintains mitochondrial cardiolipin content and cardiolipin-dependent cytochrome c oxidase activity ([Schlame & Hostetler, 1997, Biochim Biophys Acta](https://pubmed.ncbi.nlm.nih.gov/9370335/); [Paradies et al., 1997, Biochim Biophys Acta](https://pubmed.ncbi.nlm.nih.gov/9107312/))—Peat's core biochemical claims about palmitic acid are directly and doubly inverted by primary biochemistry. First, palmitic acid does NOT inhibit glycolysis 'without suppressing glucose oxidation': palmitate is a canonical substrate of the Randle glucose-fatty acid cycle whose beta-oxidation potently INHIBITS pyruvate dehydrogenase and oxidative glucose metabolism (often impairing glucose oxidation more severely than glycolysis and worsening glycolytic uncoupling; [Randle et al., 1963, Lancet](https://pubmed.ncbi.nlm.nih.gov/13990765/); [Lopaschuk et al., 2010, Physiol Rev](https://pubmed.ncbi.nlm.nih.gov/20086077/); [Sambandam et al., 2006, Am J Physiol Heart Circ Physiol](https://pubmed.ncbi.nlm.nih.gov/16155108/)). Second, palmitic acid does NOT support cardiolipin integrity or activate cytochrome c oxidase: mammalian mitochondrial cardiolipin is overwhelmingly enriched in POLYUNSATURATED LINOLEIC ACID (tetralinoleoyl-cardiolipin, C18:2n-6), whose genetic deficiency causes severe human mitochondrial myopathy in Barth syndrome ([Schlame & Hostetler, 1997, Biochim Biophys Acta](https://pubmed.ncbi.nlm.nih.gov/9370335/); [Schlame et al., 2002, Ann Neurol](https://pubmed.ncbi.nlm.nih.gov/12112112/)). Far from supporting cardiolipin, excess palmitate saturates phosphatidylglycerol precursors (poor substrates for cardiolipin synthase), DEPLETES mitochondrial cardiolipin, collapses mitochondrial membrane potential, triggers cytochrome c release, and induces cardiomyocyte and cancer-cell apoptosis ([Ostrander et al., 2001, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/11500520/); [Hardy et al., 2003, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/12805375/)).",
+      "mechanism_rationale": "Every step of Peat's proposed mechanism is backwards and directly contradicted by both modern mitochondrial lipidomics and Peat's own bibliography source ([Bolon et al., 1997, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/9374661/)). First, functional mammalian cardiolipin requires polyunsaturated linoleoyl (C18:2) acyl chains—not saturated palmitoyl (C16:0) chains—to stabilize inner mitochondrial membrane complexes including cytochrome c oxidase ([Schlame & Hostetler, 1997, Biochim Biophys Acta](https://pubmed.ncbi.nlm.nih.gov/9370335/); [Schlame et al., 2002, Ann Neurol](https://pubmed.ncbi.nlm.nih.gov/12112112/)). Second, excess palmitate specifically impairs cardiolipin synthesis by generating saturated phosphatidylglycerol, depleting cardiolipin and causing cytochrome c release and apoptosis ([Ostrander et al., 2001, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/11500520/); [Hardy et al., 2003, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/12805375/)). Third, Peat's own linked study ([Bolon et al., 1997, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/9374661/)) proved that palmitate lowered glycolysis/lactate in cultured renal cells specifically by suppressing net glucose uptake via the classic Randle effect (fatty-acid suppression of glucose utilization), directly refuting Peat's claim that palmitate suppresses glycolysis without suppressing glucose oxidation via cardiolipin/cytochrome oxidase activation.",
+      "field_first_primary_year": 1963,
+      "field_consensus_year": 2001,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "The Randle glucose-fatty acid cycle ([Randle et al., 1963, Lancet](https://pubmed.ncbi.nlm.nih.gov/13990765/)), the high linoleic-acid content of mammalian mitochondrial cardiolipin ([Schlame & Hostetler, 1997, Biochim Biophys Acta](https://pubmed.ncbi.nlm.nih.gov/9370335/)), tetralinoleoyl-cardiolipin deficiency in human Barth syndrome ([Schlame et al., 2002, Ann Neurol](https://pubmed.ncbi.nlm.nih.gov/12112112/)), and palmitate-induced cardiolipin depletion and cytochrome c release ([Ostrander et al., 2001, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/11500520/); [Hardy et al., 2003, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/12805375/)) were all established before Peat's 2007 Wayback verification.",
+      "own_source_contradiction_note": "[SRC-0377] Bolon et al. (1997, Am J Physiol, PMID 9374661, audited in prior wave) directly contradicts Peat's mechanism: although palmitate reduced glycolysis/lactate by 38% in cultured renal cells, the authors proved this resulted from decreased net glucose uptake via the classic Randle effect (fatty-acid suppression of glucose utilization), not palmitate-mediated cardiolipin/cytochrome oxidase activation preserving glucose oxidation.",
+      "evidence": [
+        {
+          "citation_label": "Bolon et al., 1997, Am J Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9374661/",
+          "doi": "10.1152/ajpcell.1997.273.5.C1732",
+          "pmid": "9374661",
+          "pub_year": 1997,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's own bibliography source: showed palmitate reduced glycolysis by suppressing net glucose uptake via the Randle effect rather than activating cytochrome oxidase while sparing glucose oxidation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Schlame & Hostetler, 1997, Biochim Biophys Acta",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9370335/",
+          "doi": "10.1016/s0005-2760(97)00119-7",
+          "pmid": "9370335",
+          "pub_year": 1997,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Documents the unusually high linoleic acid (PUFA) ester enrichment of mammalian mitochondrial cardiolipin and confirms thyroid hormone increases cardiolipin synthase.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Schlame et al., 2002, Ann Neurol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12112112/",
+          "doi": "10.1002/ana.10176",
+          "pmid": "12112112",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Human cardiac/skeletal muscle biopsies showing normal heart and muscle are specifically enriched in tetralinoleoyl-cardiolipin, whose deficiency causes Barth syndrome mitochondrial myopathy.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ostrander et al., 2001, J Biol Chem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11500520/",
+          "doi": "10.1074/jbc.M107067200",
+          "pmid": "11500520",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Proves saturated palmitate saturates phosphatidylglycerol (a poor cardiolipin synthase substrate), DECREASES mitochondrial cardiolipin synthesis, and triggers cytochrome c release and cardiomyocyte apoptosis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hardy et al., 2003, J Biol Chem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12805375/",
+          "doi": "10.1074/jbc.M300190200",
+          "pmid": "12805375",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Demonstrates palmitate depletes mitochondrial cardiolipin, lowers mitochondrial membrane potential, and triggers cytochrome c release and apoptosis in human cells (rescued by unsaturated oleate).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Paradies et al., 1997, Biochim Biophys Acta",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9107312/",
+          "doi": "10.1016/s0005-2728(97)00012-1",
+          "pmid": "9107312",
+          "pub_year": 1997,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Confirms thyroid-hormone-dependent maintenance of cardiolipin and cytochrome c oxidase activity in rat heart mitochondria (via cardiolipin broadly, not palmitate enrichment).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Randle et al., 1963, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/13990765/",
+          "doi": "10.1016/s0140-6736(63)91500-9",
+          "pmid": "13990765",
+          "pub_year": 1963,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Foundational demonstration that fatty acid oxidation inhibits pyruvate oxidation and glucose utilization.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lopaschuk et al., 2010, Physiol Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20086077/",
+          "doi": "10.1152/physrev.00015.2009",
+          "pmid": "20086077",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Physiological Reviews synthesis establishing that long-chain fatty acid (palmitate) beta-oxidation strongly suppresses myocardial glucose oxidation and uncouples glycolysis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Sambandam et al., 2006, Am J Physiol Heart Circ Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16155108/",
+          "doi": "10.1152/ajpheart.00285.2005",
+          "pmid": "16155108",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Shows high palmitate/fatty-acid oxidation markedly depresses cardiac glucose oxidation and impairs postischemic functional recovery.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Sinha et al., 2018, Nat Rev Endocrinol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29472712/",
+          "doi": "10.1038/nrendo.2018.10",
+          "pmid": "29472712",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Confirms thyroid hormone regulation of hepatic de novo lipogenesis (synthesizing palmitate from carbohydrate).",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Schlame[Author] AND cardiolipin[ti] AND linoleic) OR (Paradies[Author] AND cardiolipin[ti] AND \"cytochrome c oxidase\")",
+          "result_count": 4,
+          "summary": "Retrieved Schlame & Hostetler 1997 (PMID 9370335), Schlame 2002 (PMID 12112112), and Paradies 1997 (PMID 9107312) proving linoleic acid dominance in functional cardiolipin."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Ostrander[Author] AND palmitate[ti] AND cardiolipin[ti]) OR (Hardy[Author] AND Prentki[Author] AND palmitate AND cardiolipin AND 2003[dp])",
+          "result_count": 2,
+          "summary": "Retrieved Ostrander 2001 (PMID 11500520) and Hardy 2003 (PMID 12805375) proving palmitate depletes cardiolipin and triggers cytochrome c release/apoptosis."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Lopaschuk[Author] AND \"Myocardial fatty acid metabolism\" AND 2010[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Lopaschuk et al. 2010 Physiol Rev (PMID 20086077) confirming long-chain fatty acid (palmitate) beta-oxidation suppresses glucose oxidation."
+        }
+      ]
+    }
+  ]
+}

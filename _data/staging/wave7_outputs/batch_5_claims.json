@@ -1,0 +1,1623 @@
+{
+  "verdicts": [
+    {
+      "claim_id": "CLM-0493",
+      "proposed_mechanism": "Fatty acids suppress glucose metabolism at the conversion of glucose into fructose during glycolysis; exogenous fructose enters downstream of this barrier to provide pyruvic acid for oxidative metabolism or exit as lactate for continued glycolytic ATP generation when mitochondria fail.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "animal_in_vivo",
+      "confidence": "high",
+      "phenomenon_rationale": "Modern isotope-tracing and transporter studies confirm the first half of Peat's claim—that fructose is not metabolized exclusively by the liver. In vivo mass-spectrometry tracing demonstrated that the small intestine clears ~90% of low-dose dietary fructose via ketohexokinase (KHK) into glucose and organic acids before reaching the portal vein ([Jang et al., 2018, Cell Metab](https://pubmed.ncbi.nlm.nih.gov/29414685/)), and extrahepatic tissues including kidney, skeletal muscle, adipose tissue, and brain express the fructose transporter GLUT5 ([Douard & Ferraris, 2008, Am J Physiol Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/18398011/); [Jung et al., 2022, Annu Rev Nutr](https://pubmed.ncbi.nlm.nih.gov/35995049/)). However, Peat's second claim—that exogenous dietary fructose sustains emergency glycolytic energy production in the human brain—is refuted for ordinary mammals and humans. Circulating plasma fructose concentrations are ~1/1000th of glucose levels and cross the intact human blood-brain barrier poorly; human 1H-MRS studies show intracerebral fructose rises from endogenous glucose via the polyol pathway rather than peripheral plasma fructose ([Hwang et al., 2017, JCI Insight](https://pubmed.ncbi.nlm.nih.gov/28239653/)). While fructose-driven anaerobic glycolysis DOES rescue brain viability during extreme anoxia in the uniquely adapted naked mole-rat via global brain GLUT5 and KHK expression ([Park et al., 2017, Science](https://pubmed.ncbi.nlm.nih.gov/28428423/)), that evolutionary rewiring is explicitly contrasted with ordinary mammals (mice and humans), in which peripheral fructose cannot bypass cerebral hypoglycemia or anoxia.",
+      "mechanism_rationale": "Peat's biochemical description is partly right in general outline but inaccurate at two critical enzymatic steps. First, fatty acids do NOT inhibit glycolysis 'at the point at which [glucose] is converted into fructose' (phosphoglucose isomerase is a near-equilibrium, non-regulatory enzyme); in the Randle glucose-fatty acid cycle ([Randle et al., 1963, Lancet](https://pubmed.ncbi.nlm.nih.gov/13990765/); [Hue & Taegtmeyer, 2009, Am J Physiol Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/19531645/)), fatty-acid oxidation inhibits pyruvate dehydrogenase (PDH, via acetyl-CoA/NADH activating PDK), phosphofructokinase-1 (PFK-1, via citrate), and hexokinase (via glucose-6-phosphate). Second, while KHK-mediated fructolysis (fructose -> fructose-1-phosphate -> triose phosphates) genuinely bypasses PFK-1 feedback inhibition in liver, small intestine, kidney, and naked mole-rat brain ([Tappy & Lê, 2010, Physiol Rev](https://pubmed.ncbi.nlm.nih.gov/20086073/); [Park et al., 2017, Science](https://pubmed.ncbi.nlm.nih.gov/28428423/); [Hannou et al., 2018, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/29388924/)), it does NOT bypass fatty-acid inhibition of PDH—so fructose-derived pyruvate still faces the Randle barrier to mitochondrial oxidation and is instead diverted into lactate, lipogenesis, and acute hepatic ATP depletion. Moreover, extrahepatic tissues lacking high KHK (such as skeletal muscle) phosphorylate fructose via hexokinase to fructose-6-phosphate, which enters upstream of PFK-1 and does not bypass PFK-1 at all.",
+      "field_first_primary_year": 1963,
+      "field_consensus_year": 2010,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "The valid components of Peat's 2010–2012 bare assertion—extrahepatic GLUT5/fructose metabolism in intestine, kidney, muscle, and adipose tissue ([Douard & Ferraris, 2008, Am J Physiol Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/18398011/)) and hepatic/renal KHK bypassing PFK-1 ([Tappy & Lê, 2010, Physiol Rev](https://pubmed.ncbi.nlm.nih.gov/20086073/))—were already established in primary metabolic physiology prior to Peat's 2012 Wayback upper bound, as was Randle-cycle inhibition at PFK-1 and PDH ([Randle et al., 1963, Lancet](https://pubmed.ncbi.nlm.nih.gov/13990765/); [Hue & Taegtmeyer, 2009, Am J Physiol Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/19531645/)). Later landmark discoveries refined extrahepatic clearance by proving the small intestine clears most low-dose fructose ([Jang et al., 2018, Cell Metab](https://pubmed.ncbi.nlm.nih.gov/29414685/)) and showing anoxic brain fructose-glycolysis exists uniquely in naked mole-rats ([Park et al., 2017, Science](https://pubmed.ncbi.nlm.nih.gov/28428423/)), while continuing to refute exogenous fructose as an emergency human brain fuel ([Hwang et al., 2017, JCI Insight](https://pubmed.ncbi.nlm.nih.gov/28239653/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Jang et al., 2018, Cell Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29414685/",
+          "doi": "10.1016/j.cmet.2017.12.016",
+          "pmid": "29414685",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "In vivo isotope tracing proving the small intestine clears ~90% of low-dose dietary fructose via KHK before portal delivery to the liver.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Douard & Ferraris, 2008, Am J Physiol Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18398011/",
+          "doi": "10.1152/ajpendo.90245.2008",
+          "pmid": "18398011",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Review documenting GLUT5 expression and fructose uptake across intestine, kidney, skeletal muscle, adipose tissue, and brain.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Jung et al., 2022, Annu Rev Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35995049/",
+          "doi": "10.1146/annurev-nutr-062220-025831",
+          "pmid": "35995049",
+          "pub_year": 2022,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Comprehensive review of organ-specific fructose metabolism (intestine, liver, kidney, microbiota) and metabolic pathologies of excess fructose.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hwang et al., 2017, JCI Insight",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28239653/",
+          "doi": "10.1172/jci.insight.90508",
+          "pmid": "28239653",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Human 1H-MRS study showing circulating fructose is exceedingly low and brain fructose rises from endogenous glucose via the polyol pathway rather than plasma fructose transport.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Park et al., 2017, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28428423/",
+          "doi": "10.1126/science.aab3896",
+          "pmid": "28428423",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Demonstrated fructose-driven glycolysis via brain GLUT5/KHK bypasses PFK-1 to sustain anoxia survival specifically in naked mole-rats, contrasting with ordinary mammals.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Randle et al., 1963, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/13990765/",
+          "doi": "10.1016/s0140-6736(63)91500-9",
+          "pmid": "13990765",
+          "pub_year": 1963,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Original description of the glucose-fatty acid cycle inhibiting glycolysis and pyruvate oxidation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hue & Taegtmeyer, 2009, Am J Physiol Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19531645/",
+          "doi": "10.1152/ajpendo.00093.2009",
+          "pmid": "19531645",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Reviews Randle-cycle inhibition at PDH, PFK-1, and hexokinase—not phosphoglucose isomerase ('glucose-to-fructose conversion').",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Tappy & Lê, 2010, Physiol Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20086073/",
+          "doi": "10.1152/physrev.00019.2009",
+          "pmid": "20086073",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Physiological review detailing KHK bypass of PFK-1, unregulated triose-P flux, lactate/DNL conversion, and hepatic/extrahepatic fructose handling.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hannou et al., 2018, J Clin Invest",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29388924/",
+          "doi": "10.1172/JCI96702",
+          "pmid": "29388924",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Review of KHK-driven fructolysis bypassing PFK-1 and inducing hepatic ATP depletion and lipogenesis rather than bypassing PDH for clean oxidative metabolism.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Jang[au] AND Rabinowitz[au] AND \"small intestine\" AND fructose AND 2018[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Jang et al. 2018 Cell Metab proving intestinal first-pass fructose clearance via KHK."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Hue[au] AND Taegtmeyer[au] AND \"Randle cycle\") OR (Randle[au] AND 1963[dp] AND \"glucose fatty-acid cycle\")",
+          "result_count": 2,
+          "summary": "Retrieved Randle 1963 Lancet and Hue & Taegtmeyer 2009 defining PDH/PFK-1/HK inhibition sites."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Park[au] AND Lewin[au] AND fructose AND 2017[dp] AND Science[ta]",
+          "result_count": 1,
+          "summary": "Retrieved Park et al. 2017 Science showing unique naked mole-rat brain GLUT5/KHK anoxic glycolysis."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Hwang[au] AND \"human brain\" AND fructose AND polyol",
+          "result_count": 2,
+          "summary": "Retrieved Hwang et al. 2017 JCI Insight showing human brain fructose derives from endogenous polyol pathway, not plasma fructose."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0513",
+      "proposed_mechanism": null,
+      "phenomenon_status": "refuted",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat's bare dietary prescription—baseline daily intake of two quarts (~1.9 L) of milk plus one quart (~0.95 L) of orange juice (~85–100 g of free sugars from juice alone, plus ~95 g lactose), scaled up with 'larger amounts of fruit juice, honey, or other sugars' to protect against elevated stress and reverse established degenerative conditions—is refuted by clinical epidemiology, meta-analyses of randomized trials, and global public health guidelines. The World Health Organization explicitly classifies sugars naturally present in fruit juices, fruit juice concentrates, and honey as 'free sugars' and strongly recommends keeping total free-sugar intake below 10% of daily energy (and conditionally below 5%, ~25 g/day—one-quarter of a single quart of orange juice) to prevent unhealthy weight gain and noncommunicable diseases ([WHO, 2015, Sugars Guideline](https://www.who.int/publications/i/item/9789241549028)). An umbrella review of 73 meta-analyses across 83 health outcomes identified 45 significant harmful associations of high dietary sugar intake (including 18 endocrine/metabolic, 10 cardiovascular, and 7 cancer outcomes—such as +17% coronary heart disease and +4% all-cause mortality per 250 mL/day SSB and +22% pancreatic cancer per 25 g/day fructose) and recommended limiting free sugars below 25 g/day ([Huang et al., 2023, BMJ](https://pubmed.ncbi.nlm.nih.gov/37019448/)). Specifically for fruit juice, pooled analyses of three U.S. cohorts (3.46 million person-years) found higher fruit juice intake was associated with higher type 2 diabetes risk (HR 1.08 per 3 servings/week, 95% CI 1.05–1.11) in contrast to whole fruit ([Muraki et al., 2013, BMJ](https://pubmed.ncbi.nlm.nih.gov/23990623/)); a 17-cohort meta-analysis likewise reported a +7% higher adiposity-adjusted T2D risk per serving/day of fruit juice ([Imamura et al., 2015, BMJ](https://pubmed.ncbi.nlm.nih.gov/26199070/)); and a 42-study meta-analysis linked 100% fruit juice to BMI gain in children and energy-mediated weight gain in adults (+0.21 kg per serving/day unadjusted for calories; [Nguyen et al., 2024, JAMA Pediatr](https://pubmed.ncbi.nlm.nih.gov/38227336/)). While a small 2-week human intervention (n=19 women) confirmed that sucrose beverages acutely dampen stress-induced salivary cortisol relative to aspartame via negative metabolic-brain feedback, the authors explicitly cautioned this mechanism reinforces habitual sugar overconsumption and promotes obesity and cardiometabolic disease—not protection against or reversal of degenerative disorders ([Tryon et al., 2015, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/25879513/)). No randomized clinical trial demonstrates that high fruit-juice, honey, or sugar regimens reverse established degenerative diseases.",
+      "mechanism_rationale": "Peat did not propose an explicit biochemical mechanism within this bare dietary prescription (hence mechanism_status='none_proposed'). Modern metabolic research shows that while sucrose can acutely blunt HPA-axis cortisol reactivity via hippocampal negative feedback ([Tryon et al., 2015, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/25879513/)), chronic high intake of liquid free sugars—including 100% fruit juice and honey—bypasses fiber-mediated satiety, delivers excess energy and rapid hepatic fructose loads, promotes ectopic fat deposition, hyperuricemia, and cardiometabolic risk ([Huang et al., 2023, BMJ](https://pubmed.ncbi.nlm.nih.gov/37019448/); [WHO, 2015, Sugars Guideline](https://www.who.int/publications/i/item/9789241549028)).",
+      "field_first_primary_year": 2013,
+      "field_consensus_year": 2015,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Peat's 2010–2012 dietary regimen prescribing at least one quart of orange juice plus unlimited additional fruit juice, honey, or sugars to reverse established degenerative diseases is a contrarian dietary hypothesis that mainstream clinical nutrition and regulatory bodies never adopted and subsequently warned against even more explicitly—culminating in WHO's 2015 guideline classifying fruit juices and honey as free sugars capped at <10%/<5% energy ([WHO, 2015, Sugars Guideline](https://www.who.int/publications/i/item/9789241549028)) and large cohort/umbrella syntheses in 2013–2024 ([Muraki et al., 2013, BMJ](https://pubmed.ncbi.nlm.nih.gov/23990623/); [Huang et al., 2023, BMJ](https://pubmed.ncbi.nlm.nih.gov/37019448/); [Nguyen et al., 2024, JAMA Pediatr](https://pubmed.ncbi.nlm.nih.gov/38227336/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "WHO, 2015, Sugars Guideline",
+          "url": "https://www.who.int/publications/i/item/9789241549028",
+          "doi": null,
+          "pmid": null,
+          "pub_year": 2015,
+          "source_tier": "regulator_document",
+          "stance": "refutes_phenomenon",
+          "notes": "World Health Organization Guideline: Sugars intake for adults and children. Explicitly classifies fruit juices and honey as free sugars; strongly recommends <10% of total energy (conditional <5%)."
+        },
+        {
+          "citation_label": "Huang et al., 2023, BMJ",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37019448/",
+          "doi": "10.1136/bmj-2022-071609",
+          "pmid": "37019448",
+          "pub_year": 2023,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Umbrella review of 73 meta-analyses (83 outcomes) identifying 45 harmful dietary sugar associations and recommending free sugars <25 g/day.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Muraki et al., 2013, BMJ",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23990623/",
+          "doi": "10.1136/bmj.f5001",
+          "pmid": "23990623",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Prospective analysis of NHS, NHS II, and HPFS (3.46M person-years): fruit juice associated with higher T2D risk (HR 1.08 per 3 servings/wk) vs lower risk for whole fruits.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Imamura et al., 2015, BMJ",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26199070/",
+          "doi": "10.1136/bmj.h3576",
+          "pmid": "26199070",
+          "pub_year": 2015,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Meta-analysis of 17 cohorts showing +13% T2D incidence per serving/day SSB and +7% adiposity-adjusted T2D risk per serving/day fruit juice.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Nguyen et al., 2024, JAMA Pediatr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38227336/",
+          "doi": "10.1001/jamapediatrics.2023.6124",
+          "pmid": "38227336",
+          "pub_year": 2024,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Meta-analysis of 42 studies associating 100% fruit juice with BMI gain in children and energy-mediated weight gain in adults, supporting limits on juice intake.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Tryon et al., 2015, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25879513/",
+          "doi": "10.1210/jc.2014-4353",
+          "pmid": "25879513",
+          "pub_year": 2015,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Double-masked 2-wk trial (n=19 women): sucrose dampened acute stress-induced cortisol relative to aspartame, but authors warned this reinforces overconsumption and obesity risk.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "site:who.int \"Guideline: Sugars intake for adults and children\" 2015 \"free sugars\" \"fruit juices\"",
+          "result_count": 6,
+          "summary": "Verified WHO 2015 guideline classification of fruit juice and honey as free sugars capped at <10%/<5% energy."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"free sugars\"[tiab] OR \"dietary sugar\"[ti]) AND \"umbrella review\"[tiab] AND (2023[dp] OR 2022[dp])",
+          "result_count": 3,
+          "summary": "Retrieved Huang et al. 2023 BMJ umbrella review of 73 meta-analyses on dietary sugar."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Imamura[au] AND \"fruit juice\"[tiab] AND \"type 2 diabetes\") OR (Nguyen[au] AND \"100% fruit juice\"[ti] AND 2024[dp])",
+          "result_count": 4,
+          "summary": "Retrieved Muraki 2013 BMJ, Imamura 2015 BMJ, and Nguyen 2024 JAMA Pediatr on fruit juice, T2D, and weight gain."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Tryon[au] AND Laugero[au] AND sucrose AND cortisol AND 2015[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Tryon et al. 2015 JCEM on sucrose dampening acute stress cortisol."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0571",
+      "proposed_mechanism": "During REM dreaming (concentrated near dawn when cortisol peaks), breathing is inhibited and CO2 tolerance increases, raising tissue CO2 and lowering O2 tension to stimulate mitochondrial and stem-cell multiplication while ARAS sensory disconnection produces restorative trophic muscle relaxation.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "Several classic physiological features of normal sleep embedded in Peat's claim are confirmed: human hypercapnic and hypoxic ventilatory responses drop markedly during NREM and decline further during REM sleep—causing mild physiological hypoventilation and slight nocturnal PaCO2 elevation ([Douglas et al., 1982, Am Rev Respir Dis (HCVR)](https://pubmed.ncbi.nlm.nih.gov/7149440/); [Douglas et al., 1982, Am Rev Respir Dis (HVR)](https://pubmed.ncbi.nlm.nih.gov/7065538/))—REM sleep predominates in the final hours of sleep preceding the normal morning circadian cortisol peak, and REM entails sensory disconnection and profound skeletal muscle atonia ([Peever & Fuller, 2017, Curr Biol](https://pubmed.ncbi.nlm.nih.gov/29161567/)). However, the core biological conclusions Peat draws are unsupported or refuted. First, mild physiological PaCO2/O2 shifts during healthy REM sleep (~2–6 mmHg PaCO2 rise, ~1–2% SaO2 dip) have never been shown to trigger tissue stem-cell or mitochondrial proliferation; conversely, clinically significant nocturnal hypoxia and hypoventilation (as in obstructive sleep apnea, which worsens during REM) induce oxidative stress, sympathetic surges, endothelial injury, mitochondrial dysfunction, and cardiovascular morbidity ([Javaheri et al., 2017, J Am Coll Cardiol](https://pubmed.ncbi.nlm.nih.gov/28209226/); [Meliante et al., 2023, Int J Mol Sci](https://pubmed.ncbi.nlm.nih.gov/36982552/)). Second, the pre-dawn cortisol rise and post-waking cortisol awakening response (CAR) represent a normal suprachiasmatic-nucleus-driven circadian anticipatory signal preparing the body for daytime activity, not 'destructive catabolic stress of darkness' countered by REM ([Stalder et al., 2025, Endocr Rev](https://pubmed.ncbi.nlm.nih.gov/39177247/)).",
+      "mechanism_rationale": "Peat's neurophysiological and bioenergetic mechanisms are wrong on three counts. First, REM skeletal muscle atonia is NOT caused by the Ascending Reticular Activating System (ARAS) 'disconnecting itself from the sensory systems' to exert restorative trophic nerve action; ARAS pathways primarily drive wakefulness/cortical arousal, whereas REM atonia is actively generated by pontine sublaterodorsal (SLD) glutamatergic neurons exciting ventromedial medullary GABAergic/glycinergic interneurons that directly hyperpolarize spinal motoneurons—disruption of which causes REM sleep behavior disorder ([Peever & Fuller, 2017, Curr Biol](https://pubmed.ncbi.nlm.nih.gov/29161567/); [Dauvilliers et al., 2018, Nat Rev Dis Primers](https://pubmed.ncbi.nlm.nih.gov/30166532/); [Luppi & Fort, 2019, Handb Clin Neurol](https://pubmed.ncbi.nlm.nih.gov/31277860/)). Second, physiological nocturnal CO2 elevation during normal REM is tiny and does not cross cellular hypoxic thresholds for HIF/mitochondrial/stem-cell proliferation, whereas deeper sleep-related hypoxemia causes mitochondrial ROS injury ([Meliante et al., 2023, Int J Mol Sci](https://pubmed.ncbi.nlm.nih.gov/36982552/)). Third, morning cortisol elevation reflects circadian SCN-HPA coordination rather than darkness-induced catabolic stress ([Stalder et al., 2025, Endocr Rev](https://pubmed.ncbi.nlm.nih.gov/39177247/)).",
+      "field_first_primary_year": 1982,
+      "field_consensus_year": 2017,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Although blunted REM hypercapnic/hypoxic ventilatory drives were already well established nearly three decades before Peat's 2011 Wayback-verified essay ([Douglas et al., 1982, Am Rev Respir Dis (HCVR)](https://pubmed.ncbi.nlm.nih.gov/7149440/); [Douglas et al., 1982, Am Rev Respir Dis (HVR)](https://pubmed.ncbi.nlm.nih.gov/7065538/)), Peat's overarching causal hypothesis—that REM sleep counters 'darkness catabolism' by raising CO2 and lowering O2 enough to stimulate stem-cell and mitochondrial multiplication via ARAS sensory disconnection—is an idiosyncratic synthesis mainstream sleep neurobiology never adopted and contradicts established brainstem REM-atonia and circadian HPA physiology ([Peever & Fuller, 2017, Curr Biol](https://pubmed.ncbi.nlm.nih.gov/29161567/); [Stalder et al., 2025, Endocr Rev](https://pubmed.ncbi.nlm.nih.gov/39177247/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Douglas et al., 1982, Am Rev Respir Dis (HCVR)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7149440/",
+          "doi": "10.1164/arrd.1982.126.5.758",
+          "pmid": "7149440",
+          "pub_year": 1982,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Demonstrated human hypercapnic ventilatory response falls by >50% in NREM and declines further in REM sleep.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Douglas et al., 1982, Am Rev Respir Dis (HVR)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7065538/",
+          "doi": "10.1164/arrd.1982.125.3.286",
+          "pmid": "7065538",
+          "pub_year": 1982,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Demonstrated human hypoxic ventilatory response declines in NREM and falls further in REM sleep.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Peever & Fuller, 2017, Curr Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29161567/",
+          "doi": "10.1016/j.cub.2017.10.026",
+          "pmid": "29161567",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Comprehensive review of REM sleep neurobiology detailing brainstem SLD/medullary inhibitory circuits driving REM muscle atonia.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Dauvilliers et al., 2018, Nat Rev Dis Primers",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30166532/",
+          "doi": "10.1038/s41572-018-0016-5",
+          "pmid": "30166532",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Details physiological brainstem circuitry governing REM atonia and its pathological failure in REM sleep behavior disorder.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Luppi & Fort, 2019, Handb Clin Neurol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31277860/",
+          "doi": "10.1016/B978-0-444-64032-1.00023-0",
+          "pmid": "31277860",
+          "pub_year": 2019,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Reviews sleep-wake neuroanatomy distinguishing wake-promoting ascending systems from NREM/REM regulatory circuits.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Javaheri et al., 2017, J Am Coll Cardiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28209226/",
+          "doi": "10.1016/j.jacc.2016.11.069",
+          "pmid": "28209226",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Reviews causal link between sleep-disordered breathing/nocturnal hypoxia and oxidative stress, endothelial dysfunction, and cardiovascular disease.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Meliante et al., 2023, Int J Mol Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36982552/",
+          "doi": "10.3390/ijms24065478",
+          "pmid": "36982552",
+          "pub_year": 2023,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Reviews molecular pathology of sleep-related intermittent hypoxia generating ROS, oxidative stress, and metabolic/mitochondrial injury.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Stalder et al., 2025, Endocr Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39177247/",
+          "doi": "10.1210/endrev/bnae024",
+          "pmid": "39177247",
+          "pub_year": 2025,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Reviews the circadian regulation and adaptive daytime-preparation function of the morning cortisol surge and cortisol awakening response.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Douglas[au] AND White[au] AND \"hypercapnic\"[tiab] AND \"REM sleep\") OR (Phillipson[au] AND \"control of breathing during sleep\"[ti])",
+          "result_count": 2,
+          "summary": "Retrieved Douglas et al. 1982 landmark human REM HCVR and HVR studies."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Peever[au] AND Fuller[au] AND \"REM sleep\"[ti]) OR (Luppi[au] AND \"REM sleep\" AND atonia AND review[pt])",
+          "result_count": 3,
+          "summary": "Retrieved Peever & Fuller 2017, Dauvilliers 2018, and Luppi & Fort 2019 on REM circuitry and atonia."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"intermittent hypoxia\"[ti] OR \"sleep apnea\"[ti]) AND (\"mitochondrial dysfunction\"[tiab] OR \"oxidative stress\"[tiab]) AND review[pt]",
+          "result_count": 4,
+          "summary": "Retrieved Javaheri 2017 JACC and Meliante 2023 IJMS on oxidative/mitochondrial pathology of nocturnal hypoxia."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Clow[au] AND \"cortisol awakening response\"[ti] AND review[pt]",
+          "result_count": 3,
+          "summary": "Retrieved Stalder et al. 2025 Endocr Rev on circadian morning cortisol regulation."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0495",
+      "proposed_mechanism": "When oxygen does not continuously accept electrons from cellular metabolism (due to hypoxia, stress, or poisons such as cyanide, carbon monoxide, or ethanol), accumulated electrons reduce intracellular iron and react inappropriately to form activated oxygen and free radicals.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "animal_in_vivo",
+      "confidence": "high",
+      "phenomenon_rationale": "The central biochemical phenomenon Peat describes—that hypoxia, ischemia, mitochondrial electron-transport inhibition (e.g., cyanide, antimycin), or NADH-generating alcohols induce 'reductive stress' (elevated NADH/NAD+ and lactate/pyruvate), mobilize reactive intracellular iron, and paradoxically increase reactive oxygen species (ROS) and cytotoxicity—is well substantiated in cellular and animal models. Classic chemical-hypoxia and hepatocyte studies demonstrated that blocking electron flow to oxygen triggers reductive stress, releases non-heme/ferritin iron, and drives oxygen activation and cell death prevented by iron chelators ([Gores et al., 1989, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/2764095/); [Niknahad et al., 1995, Chem Biol Interact](https://pubmed.ncbi.nlm.nih.gov/7586049/); [MacAllister et al., 2011, Chem Biol Interact](https://pubmed.ncbi.nlm.nih.gov/21276436/)). Subsequent landmark studies proved that mitochondria actively increase Complex III ROS generation under hypoxia (1.5% O2; [Chandel et al., 1998, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/9751731/)), that a highly reduced NADH/NAD+ pool drives Complex I superoxide formation ([Murphy, 2009, Biochem J](https://pubmed.ncbi.nlm.nih.gov/19061483/)), and that reductive stress is a bona fide pathological driver across metabolic and cardiovascular diseases ([Xiao & Loscalzo, 2020, Antioxid Redox Signal](https://pubmed.ncbi.nlm.nih.gov/31218894/)). Two important qualifications prevent an unqualified 'confirmed' rating: first, acute hypoxia, ethanol, and most toxic cellular stresses do NOT generally raise GSH/GSSG—they typically deplete or oxidize glutathione (indeed, GSH depletion worsened toxicity in Peat's own cited [MacAllister et al., 2011, Chem Biol Interact](https://pubmed.ncbi.nlm.nih.gov/21276436/)), whereas pathogenic high-GSH/GSSG reductive stress arises mainly in specific genetic or G6PD/Nrf2-overexpressing contexts such as hR120G alphaB-crystallin cardiomyopathy ([Rajasekaran et al., 2007, Cell](https://pubmed.ncbi.nlm.nih.gov/17693254/)); second, in vivo ischemia-reperfusion injury generates its largest destructive mitochondrial ROS burst upon reoxygenation via Complex I reverse electron transport fueled by ischemic succinate accumulation ([Chouchani et al., 2014, Nature](https://pubmed.ncbi.nlm.nih.gov/25383517/)).",
+      "mechanism_rationale": "Peat's core electron-backup mechanism—impaired electron flow to O2 raising NADH/NAD+ and enabling inappropriate electron transfer to iron (reducing and liberating ferritin Fe2+) and molecular oxygen to form ROS—aligns closely with established mitochondrial redox biology ([Gores et al., 1989, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/2764095/); [Murphy, 2009, Biochem J](https://pubmed.ncbi.nlm.nih.gov/19061483/); [Xiao & Loscalzo, 2020, Antioxid Redox Signal](https://pubmed.ncbi.nlm.nih.gov/31218894/)). However, Peat overgeneralizes in three respects: (1) claiming 'most kinds of stress' simultaneously elevate GSH/GSSG alongside NADH/NAD+ conflates hypoxia/ethanol NADH reductive stress (where GSH is usually consumed) with specific high-GSH reductive stress models ([Rajasekaran et al., 2007, Cell](https://pubmed.ncbi.nlm.nih.gov/17693254/)); (2) equating ethanol's in vivo metabolic fuel competition in [Shelmet et al., 1988, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/3280601/) (where ethanol itself was fully oxidized to CO2 and H2O) with direct respiratory-chain poisoning like cyanide or carbon monoxide blurs distinct mechanisms; and (3) ischemic succinate-driven reverse electron transport during reperfusion—not solely oxygen absence—accounts for major in vivo ischemic-reperfusion ROS injury ([Chouchani et al., 2014, Nature](https://pubmed.ncbi.nlm.nih.gov/25383517/)).",
+      "field_first_primary_year": 1989,
+      "field_consensus_year": 2009,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Peat's 1994–2007 and 2010–2012 essays drew directly on established 1985–1998 primary studies of ischemic iron mobilization and hepatocyte reductive stress ([Gores et al., 1989, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/2764095/); [Niknahad et al., 1995, Chem Biol Interact](https://pubmed.ncbi.nlm.nih.gov/7586049/); [Chandel et al., 1998, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/9751731/)), well within the established biochemistry of reductive stress that was further codified in [Rajasekaran et al., 2007, Cell](https://pubmed.ncbi.nlm.nih.gov/17693254/), [Murphy, 2009, Biochem J](https://pubmed.ncbi.nlm.nih.gov/19061483/), and [Xiao & Loscalzo, 2020, Antioxid Redox Signal](https://pubmed.ncbi.nlm.nih.gov/31218894/).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Gores et al., 1989, Am J Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2764095/",
+          "doi": "10.1152/ajpcell.1989.257.2.C347",
+          "pmid": "2764095",
+          "pub_year": 1989,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Early demonstration of chemical hypoxia (KCN + iodoacetate) inducing reductive stress and deferoxamine-preventable lethal hepatocyte injury.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Niknahad et al., 1995, Chem Biol Interact",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7586049/",
+          "doi": "10.1016/0009-2797(95)03631-u",
+          "pmid": "7586049",
+          "pub_year": 1995,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Demonstrated hypoxia, cyanide, antimycin, and ethanol raise hepatocyte NADH/NAD+ (reductive stress), mobilize non-heme iron, and drive H2O2/oxygen activation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "MacAllister et al., 2011, Chem Biol Interact",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21276436/",
+          "doi": "10.1016/j.cbi.2011.01.017",
+          "pmid": "21276436",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Showed ADH1 alcohol metabolism under 1% O2 causes NADH reductive stress, ferritin ferrous-iron release, and Fenton-like ROS cytotoxicity (worsened by GSH depletion).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Chandel et al., 1998, Proc Natl Acad Sci U S A",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9751731/",
+          "doi": "10.1073/pnas.95.20.11715",
+          "pmid": "9751731",
+          "pub_year": 1998,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Proved hypoxia (1.5% O2) paradoxically elevates mitochondrial ROS production in respiring cells.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Murphy, 2009, Biochem J",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19061483/",
+          "doi": "10.1042/BJ20081386",
+          "pmid": "19061483",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Authoritative review showing high mitochondrial NADH/NAD+ ratio drives Complex I superoxide generation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Xiao & Loscalzo, 2020, Antioxid Redox Signal",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31218894/",
+          "doi": "10.1089/ars.2019.7803",
+          "pmid": "31218894",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Comprehensive review establishing pathological reductive stress (excess NADH, NADPH, or GSH) across cellular metabolism and disease.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Rajasekaran et al., 2007, Cell",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17693254/",
+          "doi": "10.1016/j.cell.2007.06.044",
+          "pmid": "17693254",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Identified pathological elevated-GSH/GSSG reductive stress specifically in hR120G alphaB-crystallin cardiomyopathy via G6PD/glutathione-reductase upregulation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Chouchani et al., 2014, Nature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25383517/",
+          "doi": "10.1038/nature13909",
+          "pmid": "25383517",
+          "pub_year": 2014,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Showed ischemic succinate accumulation drives the primary in vivo mitochondrial ROS burst via Complex I reverse electron transport upon reperfusion.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Shelmet et al., 1988, J Clin Invest",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3280601/",
+          "doi": "10.1172/JCI113428",
+          "pmid": "3280601",
+          "pub_year": 1988,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Human IV ethanol study showing ethanol was oxidized to CO2 and H2O as a preferred fuel sparing fat/CHO/protein oxidation rather than blocking electron flow to O2.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Xiao[au] AND Loscalzo[au] AND \"reductive stress\") OR (Rajasekaran[au] AND \"reductive stress\" AND 2007[dp])",
+          "result_count": 4,
+          "summary": "Retrieved Xiao & Loscalzo 2020 ARS and Rajasekaran 2007 Cell on reductive stress."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Murphy[au] AND \"How mitochondria produce reactive oxygen species\") OR (Chouchani[au] AND \"succinate\" AND \"reperfusion\" AND 2014[dp])",
+          "result_count": 4,
+          "summary": "Retrieved Murphy 2009 Biochem J and Chouchani 2014 Nature."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Gores[au] AND Lemasters[au] AND \"reductive stress\" AND 1989[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Gores et al. 1989 Am J Physiol foundational reductive-stress paper."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Chandel[au] AND Schumacker[au] AND hypoxia AND 1998[dp] AND \"Proc Natl Acad Sci\") OR (Rajasekaran[au] AND \"reductive stress\" AND 2007[dp])",
+          "result_count": 2,
+          "summary": "Retrieved Chandel et al. 1998 PNAS on hypoxic mitochondrial ROS."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0683",
+      "proposed_mechanism": null,
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "The epidemiological sub-claim that childhood type 1 diabetes (T1D) incidence has risen substantially over recent decades—implicating major environmental drivers—is well confirmed. Multicenter registries across 26 European centers (1989–2013) documented a pooled +3.4% annual increase in childhood T1D incidence (doubling roughly every 20 years; [Patterson et al., 2019, Diabetologia](https://pubmed.ncbi.nlm.nih.gov/30483858/)), U.S. SEARCH surveillance documented a 45.1% relative rise in youth T1D prevalence (from 1.48 to 2.15 per 1,000) and a 95.3% rise in youth T2D prevalence from 2001 to 2017 ([Lawrence et al., 2021, JAMA](https://pubmed.ncbi.nlm.nih.gov/34427600/)), matching Peat's cited regional reports from France ([Barat et al., 2008, Diabetes Metab](https://pubmed.ncbi.nlm.nih.gov/18952477/)) and Kuwait ([Shaltout et al., 1995, Diabetes Care](https://pubmed.ncbi.nlm.nih.gov/7555550/)). However, Peat's overarching claims regarding century-long U.S. diabetes mortality and genetic causation are refuted or seriously misleading. First, although crude recorded U.S. diabetes death rates rose from 1920 to 1944 (Peat's unretrievable 1947 Britannica yearbook quote), that period preceded the 1949 Sixth Revision of the ICD (which ended rules automatically prioritizing diabetes as the underlying cause of death whenever listed on a certificate) and coincided with insulin keeping T1D patients alive into older ages where diabetes appeared on later death certificates. Modern U.S. linked vital statistics directly refute the claim that mortality among people with diabetes has continued worsening despite modern therapies: from 1988–1994 to 2010–2015, age-standardized all-cause death rates among U.S. adults with diabetes fell 20% per decade (from 23.1 to 15.2 per 1,000 person-years) and vascular death rates fell 32% per decade ([Gregg et al., 2018, Lancet](https://pubmed.ncbi.nlm.nih.gov/29784146/)), while death from hyperglycemic crisis dropped 64.4% and acute myocardial infarction fell 67.8% between 1990 and 2010 ([Gregg et al., 2014, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/24738668/)). Second, rising childhood T1D incidence does NOT render genetic causation 'untenable': mainstream diabetes genetics establishes T1D as a classic gene-by-environment autoimmune disorder in which HLA class II haplotypes and >40 susceptibility loci confer essential predisposition triggered by environmental factors ([Atkinson & Eisenbarth, 2001, Lancet](https://pubmed.ncbi.nlm.nih.gov/11476858/); [Atkinson et al., 2014, Lancet](https://pubmed.ncbi.nlm.nih.gov/23890997/)), with no primary clinical evidence implicating unsaturated seed oils or starch-promoting dietary campaigns as the driver of T1D.",
+      "mechanism_rationale": "No formal mechanistic pathway is specified in the canonical claim (mechanism_status='none_proposed'). Modern pathogenesis research shows that rising T1D reflects autoimmune beta-cell destruction triggered by environmental factors (e.g., viral infections, early-life microbiome/dietary exposures, accelerated growth) acting on strong genetic susceptibility (principally HLA-DR/DQ alleles; [Atkinson et al., 2014, Lancet](https://pubmed.ncbi.nlm.nih.gov/23890997/)), while rising population-level T2D burden is driven by obesity and aging even as individual case-fatality and hyperglycemic-crisis mortality have declined dramatically with insulin and cardiovascular prevention ([Gregg et al., 2014, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/24738668/); [Gregg et al., 2018, Lancet](https://pubmed.ncbi.nlm.nih.gov/29784146/)).",
+      "field_first_primary_year": 1995,
+      "field_consensus_year": 2001,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Although Peat accurately cited contemporary 1995–2008 reports of rising childhood T1D ([Shaltout et al., 1995, Diabetes Care](https://pubmed.ncbi.nlm.nih.gov/7555550/); [Barat et al., 2008, Diabetes Metab](https://pubmed.ncbi.nlm.nih.gov/18952477/)), his centerpiece historical argument relied on a pre-1949 (1947 Britannica) crude mortality comparison rendered non-comparable by the 1949 ICD-6 coding revision, and his dismissal of genetic susceptibility attacked a strawman already superseded by gene-environment T1D models well before his 2007 Wayback-verified essay ([Atkinson & Eisenbarth, 2001, Lancet](https://pubmed.ncbi.nlm.nih.gov/11476858/)), while U.S. diabetic mortality and hyperglycemic-crisis deaths had already been declining steeply since 1988–1990 ([Gregg et al., 2014, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/24738668/); [Gregg et al., 2018, Lancet](https://pubmed.ncbi.nlm.nih.gov/29784146/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Patterson et al., 2019, Diabetologia",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30483858/",
+          "doi": "10.1007/s00125-018-4763-3",
+          "pmid": "30483858",
+          "pub_year": 2019,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "25-year prospective registry across 26 European centers showing pooled +3.4%/year increase in childhood T1D incidence (1989-2013).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lawrence et al., 2021, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34427600/",
+          "doi": "10.1001/jama.2021.11165",
+          "pmid": "34427600",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "U.S. SEARCH surveillance showing +45.1% youth T1D prevalence and +95.3% youth T2D prevalence from 2001 to 2017.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gregg et al., 2018, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29784146/",
+          "doi": "10.1016/S0140-6736(18)30314-3",
+          "pmid": "29784146",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Linked U.S. national mortality analysis (1988-2015) showing all-cause mortality among adults with diabetes declined 20%/decade and vascular death declined 32%/decade.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gregg et al., 2014, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24738668/",
+          "doi": "10.1056/NEJMoa1310799",
+          "pmid": "24738668",
+          "pub_year": 2014,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "U.S. national surveillance (1990-2010) showing 64.4% decline in hyperglycemic crisis mortality and 67.8% decline in AMI among adults with diabetes.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Atkinson et al., 2014, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23890997/",
+          "doi": "10.1016/S0140-6736(13)60591-7",
+          "pmid": "23890997",
+          "pub_year": 2014,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Authoritative Lancet Seminar establishing T1D as a gene-by-environment autoimmune disease rather than pure genetics or seed-oil toxicity.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Atkinson & Eisenbarth, 2001, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11476858/",
+          "doi": "10.1016/S0140-6736(01)05415-0",
+          "pmid": "11476858",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "2001 Lancet review documenting consensus gene-environment pathogenesis and declining diabetes-related complications.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Barat et al., 2008, Diabetes Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18952477/",
+          "doi": "10.1016/j.diabet.2008.06.002",
+          "pmid": "18952477",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat-cited French Aquitaine registry confirming +3.34%/year rise in childhood T1D (1988-2004).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Shaltout et al., 1995, Diabetes Care",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7555550/",
+          "doi": "10.2337/diacare.18.7.923",
+          "pmid": "7555550",
+          "pub_year": 1995,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat-cited Kuwait registry showing nearly fourfold rise in childhood IDDM between 1983 and 1992-1993.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Gregg[au] AND Cheng[au] AND mortality AND diabetes AND 2018[dp]",
+          "result_count": 3,
+          "summary": "Retrieved Gregg et al. 2018 Lancet demonstrating steep declines in all-cause and vascular mortality among U.S. adults with diabetes."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Gregg[au] AND \"diabetes-related complications\"[ti] AND 2014[dp]",
+          "result_count": 2,
+          "summary": "Retrieved Gregg et al. 2014 NEJM showing 64.4% drop in hyperglycemic-crisis death (1990-2010)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Patterson[au] AND \"Incidence trends for childhood type 1 diabetes\") OR (Atkinson[au] AND Eisenbarth[au] AND \"Type 1 diabetes\"[ti] AND Lancet[ta])",
+          "result_count": 3,
+          "summary": "Retrieved Patterson 2019 Diabetologia and Atkinson & Eisenbarth 2001/2014 Lancet."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Lawrence[au] AND \"JAMA\"[ta] AND 2021[dp] AND \"type 1 diabetes\") OR (Erhardt[au] AND diabetes AND \"Sixth Revision\") OR (Marks[au] AND \"diabetes\"[ti] AND mortality[ti] AND 1965[dp])",
+          "result_count": 1,
+          "summary": "Retrieved Lawrence et al. 2021 JAMA SEARCH youth diabetes prevalence trends."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"diabetes mortality\" \"1920\" \"1944\" OR \"1949\" \"Sixth Revision\" ICD \"United States\" vital statistics CDC OR NCHS",
+          "result_count": 4,
+          "summary": "Confirmed CDC/NCHS 1949 Sixth Revision (ICD-6) structural coding break affecting pre-1949 vs post-1949 U.S. diabetes mortality comparability."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0417",
+      "proposed_mechanism": "Lactated Ringer's supplies toxic bacterial-isomer and L-lactate that damages mitochondria, triggers immediate apoptosis, and worsens lactic acidemia during shock.",
+      "phenomenon_status": "refuted",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Human randomized clinical trials and FDA/EMA regulatory actions decisively refute Peat's claim that Lactated Ringer's (LR) worsens clinical shock survival relative to hypertonic saline, synthetic starch, or hemoglobin polymer solutions. First, large pragmatic trials—SMART (n=15,802 critically ill adults; [Semler et al., 2018, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/29485925/)) and SALT-ED (n=13,347 non-ICU adults; [Self et al., 2018, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/29485926/))—proved that balanced crystalloids (predominantly Lactated Ringer's) significantly REDUCED 30-day major adverse kidney events (death, dialysis, or persistent renal dysfunction: 14.3% vs 15.4%, p=0.04 in SMART; 4.7% vs 5.6%, p=0.01 in SALT-ED) compared with 0.9% saline, and LR remains FDA-approved first-line therapy ([FDA Lactated Ringer's Labeling, NDA 019367](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=019367)). Second, EVERY non-lactate fluid Peat praised as superior to LR failed or proved lethal in human RCTs: (a) **hypertonic saline**—the multicenter ROC double-blind RCT in 853 traumatic hypovolemic shock patients was terminated early for futility, finding no 28-day survival benefit for 7.5% hypertonic saline (73.0%) or hypertonic saline/dextran (74.5%) versus normal saline (74.4%, p=0.91) and significantly higher mortality in non-transfused patients (12.2% vs 4.8%, p<0.01; [Bulger et al., 2011, Ann Surg](https://pubmed.ncbi.nlm.nih.gov/21178763/)); (b) **synthetic hydroxyethyl starch (HES)**—landmark RCTs proved HES INCREASES 90-day mortality (51% vs 43% vs Ringer's acetate, RR 1.17, p=0.03; [Perner et al., 2012, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/22738085/)) and renal-replacement therapy (RR 1.21–1.35; [Myburgh et al., 2012, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/23075127/)), prompting a strict **FDA Boxed Warning** for mortality, kidney injury, and coagulopathy prohibiting use unless no alternative exists ([FDA Hetastarch Boxed Warning, BA740193](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=BA740193)) and EU marketing suspension in 2022; (c) **synthetic hemoglobin polymers (HBOCs)**—the U.S. trauma RCT of diaspirin cross-linked hemoglobin (DCLHb) was halted early for nearly tripled 28-day mortality (46% vs 17%, p=0.003; [Sloan et al., 1999, JAMA](https://pubmed.ncbi.nlm.nih.gov/10573278/)), and a 16-trial meta-analysis (n=3,711) confirmed elevated mortality (RR 1.30) and myocardial infarction (RR 2.71; [Natanson et al., 2008, JAMA](https://pubmed.ncbi.nlm.nih.gov/18443023/)). The sole clinical grain behind Peat's 'no early treatment' remark—[Bickell et al., 1994, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/7935634/), showing delayed resuscitation until surgical hemostasis improved survival in penetrating torso trauma (70% vs 62%, p=0.04)—reflected avoiding hemodynamic clot dislodgment and dilutional coagulopathy prior to bleeding control, NOT lactate toxicity.",
+      "mechanism_rationale": "Peat's proposed mechanism—that exogenous lactate in LR worsens lactic acidemia, destroys mitochondria, and triggers fatal apoptosis in human shock—is unsupported by human pharmacology and clinical trials. In vivo, infused sodium lactate acts as an alkalinizing buffer metabolized to bicarbonate, CO2, and glycogen rather than exacerbating metabolic acidosis ([FDA Lactated Ringer's Labeling, NDA 019367](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=019367)), which was precisely Hartmann & Senn's (1932) physiological rationale for avoiding sodium bicarbonate's calcium precipitation and abrupt over-alkalinization. Although high-volume racemic (D,L)-lactated Ringer's increased immediate rat intestinal/hepatic TUNEL apoptosis biomarkers in [Deb et al., 1999, J Trauma](https://pubmed.ncbi.nlm.nih.gov/10217219/) and raised rat inflammatory markers relative to pentoxifylline-supplemented hypertonic saline (confounded by the anti-inflammatory drug pentoxifylline) in [Deree et al., 2008, J Trauma](https://pubmed.ncbi.nlm.nih.gov/18469645/), those rodent biomarker findings never translated into human mortality harm in 29,000+ patients ([Semler et al., 2018, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/29485925/); [Self et al., 2018, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/29485926/)). Similarly, Bickell et al.'s survival benefit from delayed resuscitation arose from hemostatic/hydrostatic preservation of clots before surgery ([Bickell et al., 1994, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/7935634/)), not avoidance of lactate.",
+      "field_first_primary_year": 1994,
+      "field_consensus_year": 2012,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Eight years BEFORE Peat's 2007 Wayback-verified essay (mitochondria-mortality) claimed patients receiving 'synthetic hemoglobin polymer solution' outperformed Lactated Ringer's, the landmark U.S. DCLHb hemorrhagic shock RCT had already been terminated early in 1999 for severely increased human mortality (46% vs 17%, p=0.003; [Sloan et al., 1999, JAMA](https://pubmed.ncbi.nlm.nih.gov/10573278/)). Subsequent 2008–2018 randomized trials and FDA regulatory actions further refuted his endorsements of HBOCs ([Natanson et al., 2008, JAMA](https://pubmed.ncbi.nlm.nih.gov/18443023/)), hypertonic saline ([Bulger et al., 2011, Ann Surg](https://pubmed.ncbi.nlm.nih.gov/21178763/)), and hydroxyethyl starch ([Perner et al., 2012, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/22738085/); [FDA Hetastarch Boxed Warning, BA740193](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=BA740193)) while validating balanced crystalloids as first-line care ([Semler et al., 2018, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/29485925/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Semler et al., 2018, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29485925/",
+          "doi": "10.1056/NEJMoa1711584",
+          "pmid": "29485925",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "SMART pragmatic RCT (n=15,802 ICU adults): balanced crystalloids (mostly LR) reduced 30-day major adverse kidney events vs 0.9% saline (14.3% vs 15.4%, p=0.04).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Self et al., 2018, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29485926/",
+          "doi": "10.1056/NEJMoa1711586",
+          "pmid": "29485926",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "SALT-ED trial (n=13,347 non-ICU adults): balanced crystalloids lowered 30-day MAKE vs saline (4.7% vs 5.6%, p=0.01).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bulger et al., 2011, Ann Surg",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21178763/",
+          "doi": "10.1097/SLA.0b013e3181fcdb22",
+          "pmid": "21178763",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Multicenter double-blind ROC RCT (n=853 traumatic shock): stopped early for futility; no survival benefit of 7.5% HS or HSD vs NS and higher mortality in non-transfused patients.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Perner et al., 2012, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22738085/",
+          "doi": "10.1056/NEJMoa1204242",
+          "pmid": "22738085",
+          "pub_year": 2012,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "6S RCT (n=798 severe sepsis): 6% HES significantly increased 90-day mortality (51% vs 43%, p=0.03) and RRT (RR 1.35) vs Ringer's acetate.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Myburgh et al., 2012, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23075127/",
+          "doi": "10.1056/NEJMoa1209759",
+          "pmid": "23075127",
+          "pub_year": 2012,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "CHEST RCT (n=7,000 ICU patients): 6% HES increased renal-replacement therapy (RR 1.21, p=0.04) and adverse events vs saline.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "FDA Hetastarch Boxed Warning, BA740193",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=BA740193",
+          "doi": null,
+          "pmid": null,
+          "pub_year": 2021,
+          "source_tier": "regulator_document",
+          "stance": "refutes_phenomenon",
+          "notes": "FDA Boxed Warning on 6% Hetastarch (HES) for increased mortality, acute kidney injury, and coagulopathy; prohibits use unless adequate alternatives are unavailable."
+        },
+        {
+          "citation_label": "FDA Lactated Ringer's Labeling, NDA 019367",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=019367",
+          "doi": null,
+          "pmid": null,
+          "pub_year": 2025,
+          "source_tier": "regulator_document",
+          "stance": "refutes_mechanism",
+          "notes": "FDA-approved labeling confirming Lactated Ringer's clinical pharmacology as an electrolyte/fluid source and metabolic alkalinizing agent."
+        },
+        {
+          "citation_label": "Sloan et al., 1999, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10573278/",
+          "doi": "10.1001/jama.282.19.1857",
+          "pmid": "10573278",
+          "pub_year": 1999,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Multicenter U.S. trauma RCT halted early: DCLHb hemoglobin polymer nearly tripled 28-day mortality vs saline (46% vs 17%, p=0.003).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Natanson et al., 2008, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18443023/",
+          "doi": "10.1001/jama.299.19.jrv80007",
+          "pmid": "18443023",
+          "pub_year": 2008,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Meta-analysis of 16 HBOC trials (n=3,711): cell-free hemoglobin substitutes increased mortality (RR 1.30) and MI (RR 2.71).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bickell et al., 1994, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7935634/",
+          "doi": "10.1056/NEJM199410273311701",
+          "pmid": "7935634",
+          "pub_year": 1994,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Showed delayed pre-operative resuscitation improved survival in penetrating torso trauma (70% vs 62%, p=0.04) due to preventing clot disruption/dilutional coagulopathy, not lactate toxicity.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Deb et al., 1999, J Trauma",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10217219/",
+          "doi": "10.1097/00005373-199904000-00005",
+          "pmid": "10217219",
+          "pub_year": 1999,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Peat-cited rat hemorrhagic shock study showing high-volume racemic LR increased acute intestinal/hepatic apoptosis biomarkers vs hypertonic saline or whole blood.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Deree et al., 2008, J Trauma",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18469645/",
+          "doi": "10.1097/TA.0b013e31816a4391",
+          "pmid": "18469645",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Peat-cited rat shock study comparing racemic RL vs hypertonic saline + pentoxifylline (confounded by PTX) on hepatic inflammatory markers.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Semler[au] AND \"N Engl J Med\"[ta] AND 2018[dp] AND crystalloids",
+          "result_count": 3,
+          "summary": "Retrieved SMART (Semler 2018) and SALT-ED (Self 2018) NEJM trials."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Bulger[au] AND \"hypertonic\"[ti] AND \"hemorrhagic shock\"[tiab] AND 2011[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Bulger et al. 2011 Ann Surg ROC hypertonic saline RCT."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Perner[au] AND \"N Engl J Med\"[ta] AND 2012[dp] AND starch) OR (Myburgh[au] AND \"N Engl J Med\"[ta] AND 2012[dp] AND starch)",
+          "result_count": 2,
+          "summary": "Retrieved 6S (Perner 2012) and CHEST (Myburgh 2012) NEJM HES trials."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Sloan[au] AND \"JAMA\"[ta] AND 1999[dp] AND hemoglobin",
+          "result_count": 1,
+          "summary": "Retrieved Sloan et al. 1999 JAMA DCLHb mortality RCT."
+        },
+        {
+          "tool_or_db": "openfda_search.py",
+          "query": "openfda.generic_name:\"hetastarch\" and openfda.substance_name:\"SODIUM LACTATE\"",
+          "result_count": 4,
+          "summary": "Retrieved live FDA Boxed Warning for Hetastarch (BA740193) and Lactated Ringer's labeling (NDA 019367)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0875",
+      "proposed_mechanism": "Fetal wounds heal scarlessly via hyaluronic acid, extracellular ATP/autophagy signals, and mobile phagocytes with low cytokine/prostaglandin load, whereas adult aging raises inflammatory cytokines (TGF-beta1, PDGF A, IGF-1, bFGF) and PUFA-derived prostaglandins while impairing clearance of inactive cells, replacing functional tissue with fibrous scars.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "animal_in_vivo",
+      "confidence": "high",
+      "phenomenon_rationale": "Two major biological observations underlying Peat's thesis are genuinely confirmed: (1) early-gestation mammalian fetuses heal cutaneous and palatal wounds scarlessly with minimal inflammation, abundant hyaluronic acid, and reduced fibrotic TGF-beta1 signaling compared with adult wounds ([Ferguson & O'Kane, 2004, Philos Trans R Soc Lond B Biol Sci](https://pubmed.ncbi.nlm.nih.gov/15293811/); [Larson et al., 2010, Plast Reconstr Surg](https://pubmed.ncbi.nlm.nih.gov/20885241/); [Weinzweig et al., 2002, Plast Reconstr Surg](https://pubmed.ncbi.nlm.nih.gov/12045563/)); and (2) organismal aging genuinely involves chronic low-grade inflammation ('inflammaging'), impaired macroautophagy, stem-cell exhaustion, incomplete clearance of senescent/apoptotic cells, and progressive fibrotic remodeling ([López-Otín et al., 2013, Cell](https://pubmed.ncbi.nlm.nih.gov/23746838/); [López-Otín et al., 2023, Cell](https://pubmed.ncbi.nlm.nih.gov/36599349/)). However, Peat's overarching polemical negation—that aging is 'not an accumulation of somatic gene mutations'—is directly refuted by modern geroscience and comparative genomics. Genomic instability and somatic DNA damage are established primary Hallmarks of Aging ([López-Otín et al., 2013, Cell](https://pubmed.ncbi.nlm.nih.gov/23746838/); [López-Otín et al., 2023, Cell](https://pubmed.ncbi.nlm.nih.gov/36599349/)), and whole-genome sequencing of normal tissues across 16 mammalian species proved that annual somatic mutation rates exhibit a striking inverse scaling relationship with species lifespan—far stronger than body mass or any other life-history trait—such that mammals spanning a 30-fold lifespan range reach a remarkably similar end-of-life somatic mutation burden ([Cagan et al., 2022, Nature](https://pubmed.ncbi.nlm.nih.gov/35418684/)).",
+      "mechanism_rationale": "Peat's mechanistic account of developmental wound healing is partially right: low inflammatory infiltrate, high hyaluronan-rich extracellular matrix, and distinct TGF-beta isoform balance (low TGF-beta1/beta2 relative to TGF-beta3) genuinely underlie scarless fetal repair, while elevated TGF-beta1 drives adult myofibroblast collagen scarring ([Ferguson & O'Kane, 2004, Philos Trans R Soc Lond B Biol Sci](https://pubmed.ncbi.nlm.nih.gov/15293811/); [Larson et al., 2010, Plast Reconstr Surg](https://pubmed.ncbi.nlm.nih.gov/20885241/); [Lanning et al., 1999, J Pediatr Surg](https://pubmed.ncbi.nlm.nih.gov/10359166/)). Yet Peat's causal generalization to systemic aging fails in three key respects: (1) somatic mutagenesis, telomere attrition, epigenetic drift, and proteostasis loss operate alongside—not instead of—chronic inflammation and impaired cellular clearance ([López-Otín et al., 2023, Cell](https://pubmed.ncbi.nlm.nih.gov/36599349/); [Cagan et al., 2022, Nature](https://pubmed.ncbi.nlm.nih.gov/35418684/)); (2) attributing adult inflammatory fibrosis to PUFA-derived prostaglandins is not even supported in adults by Peat's own cited [Morykwas et al., 1993, Int J Tissue React](https://pubmed.ncbi.nlm.nih.gov/8188454/), which found PGE2, PGF2alpha, and indomethacin affected fetal but NOT adult rabbit inflammation; and (3) Peat misread [Yu et al., 2010, Am J Physiol Cell Physiol](https://pubmed.ncbi.nlm.nih.gov/19889958/) (shockwave ATP release activating Jurkat T-cell IL-2 proliferation) as evidence of regenerative stem-cell activation.",
+      "field_first_primary_year": 2004,
+      "field_consensus_year": 2013,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "While Peat's 1997–2005 and later essays synthesized genuine 1987–2008 developmental wound-healing findings ([Lanning et al., 1999, J Pediatr Surg](https://pubmed.ncbi.nlm.nih.gov/10359166/); [Ferguson & O'Kane, 2004, Philos Trans R Soc Lond B Biol Sci](https://pubmed.ncbi.nlm.nih.gov/15293811/)), his central thesis—redefining aging exclusively as a modifiable failure of scarless healing driven by inflammation/prostaglandins while denying somatic gene mutations—remains outside scientific consensus and has been further weakened by cross-species somatic mutagenesis evidence ([López-Otín et al., 2013, Cell](https://pubmed.ncbi.nlm.nih.gov/23746838/); [Cagan et al., 2022, Nature](https://pubmed.ncbi.nlm.nih.gov/35418684/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Ferguson & O'Kane, 2004, Philos Trans R Soc Lond B Biol Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15293811/",
+          "doi": "10.1098/rstb.2004.1475",
+          "pmid": "15293811",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Landmark review contrasting scar-free embryonic healing (low inflammation, TGF-beta3 dominance, hyaluronan) with scar-forming adult healing (TGF-beta1/2).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Larson et al., 2010, Plast Reconstr Surg",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20885241/",
+          "doi": "10.1097/PRS.0b013e3181eae781",
+          "pmid": "20885241",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Basic science review confirming scarless early-gestation fetal wound healing, rich hyaluronic acid ECM, and minimal inflammatory infiltrate.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "López-Otín et al., 2013, Cell",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23746838/",
+          "doi": "10.1016/j.cell.2013.05.039",
+          "pmid": "23746838",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Foundational Hallmarks of Aging framework integrating genomic instability alongside stem-cell exhaustion and altered intercellular communication.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "López-Otín et al., 2023, Cell",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36599349/",
+          "doi": "10.1016/j.cell.2022.11.001",
+          "pmid": "36599349",
+          "pub_year": 2023,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Updated 12 Hallmarks of Aging confirming both genomic instability/somatic DNA damage and chronic inflammation/disabled macroautophagy as interdependent aging drivers.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Cagan et al., 2022, Nature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35418684/",
+          "doi": "10.1038/s41586-022-04618-z",
+          "pmid": "35418684",
+          "pub_year": 2022,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Whole-genome sequencing across 16 mammalian species proving somatic mutation rates inversely scale tightly with lifespan, supporting somatic mutations in aging.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Weinzweig et al., 2002, Plast Reconstr Surg",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12045563/",
+          "doi": "10.1097/00006534-200206000-00030",
+          "pmid": "12045563",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat-cited goat study confirming scarless in utero cleft palate repair.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lanning et al., 1999, J Pediatr Surg",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10359166/",
+          "doi": "10.1016/s0022-3468(99)90358-5",
+          "pmid": "10359166",
+          "pub_year": 1999,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Peat-cited fetal rabbit study showing exogenous TGF-beta1 drives wound contraction, fibrosis, and procollagen 1alpha1 expression (without significant inflammatory cell increase).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Morykwas et al., 1993, Int J Tissue React",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8188454/",
+          "doi": null,
+          "pmid": "8188454",
+          "pub_year": 1993,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat-cited rabbit study showing PGE2/PGF2alpha provoked inflammation in fetal but NOT adult rabbits, and indomethacin suppressed only fetal responses.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Yu et al., 2010, Am J Physiol Cell Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19889958/",
+          "doi": "10.1152/ajpcell.00342.2009",
+          "pmid": "19889958",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat-cited paper showing shockwave ATP release stimulates Jurkat T-cell IL-2 proliferation via P2X7/FAK/p38 MAPK—not stem-cell regeneration.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Lopez-Otin[au] AND \"Hallmarks of aging\"[ti] AND Cell[ta]",
+          "result_count": 2,
+          "summary": "Retrieved López-Otín et al. 2013 and 2023 Cell Hallmarks of Aging."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Cagan[au] AND Martincorena[au] AND \"somatic mutation\"[ti] AND 2022[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Cagan et al. 2022 Nature proving somatic mutation rates scale inversely with mammalian lifespan."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Larson[au] AND Longaker[au] AND \"Scarless fetal wound healing\"[ti]) OR (Ferguson[au] AND \"Scar-free healing\"[ti] AND 2004[dp])",
+          "result_count": 2,
+          "summary": "Retrieved Ferguson & O'Kane 2004 and Larson et al. 2010 reviews on scarless fetal healing."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0841",
+      "proposed_mechanism": "Bright light and high altitude reduce serotonin's effects, and high-altitude carbon dioxide retention lowers degenerative disease incidence and supports myelin's regulation of its own water content.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "The latitudinal and sunlight-exposure gradient of multiple sclerosis (MS) is robustly confirmed: meta-regression of 880 global prevalence points confirmed a strong positive association between increasing distance from the equator and age-standardized MS prevalence (+4.34 cases per 100,000 per degree latitude; [Simpson et al., 2011, J Neurol Neurosurg Psychiatry](https://pubmed.ncbi.nlm.nih.gov/21478203/); [Simpson et al., 2019, J Neurol Neurosurg Psychiatry](https://pubmed.ncbi.nlm.nih.gov/31217172/)), and higher lifetime ambient UV-B / sun exposure is associated with reduced MS risk ([Tremlett et al., 2018, Neurology](https://pubmed.ncbi.nlm.nih.gov/29514944/)). In contrast, Peat's assertion that MS incidence is 'markedly lower ... at high altitudes' is NOT supported and is directly contradicted by large-scale epidemiology: China's first nationwide hospital-based registry covering all 1,665 tertiary hospitals (15,060 MS patients, 2016–2018) found that residents of BOTH high-latitude AND high-altitude areas were significantly MORE likely to develop MS (F = 8.99, p < 0.001; [Tian et al., 2020, Lancet Reg Health West Pac](https://pubmed.ncbi.nlm.nih.gov/34327341/)). Clinical reports also document acute MS exacerbations precipitated by high-altitude exposure ([Hsieh et al., 2020, Mil Med](https://pubmed.ncbi.nlm.nih.gov/31825081/)).",
+      "mechanism_rationale": "Peat's proposed mechanism fails on fundamental respiratory physiology as well as modern MS immunology. First, high altitude does NOT cause 'tissue carbon dioxide retention'—hypobaric hypoxia triggers hypoxic hyperventilation that LOWERS arterial and tissue PCO2 (respiratory alkalosis / hypocapnia; [West, 2012, Am J Respir Crit Care Med](https://pubmed.ncbi.nlm.nih.gov/23103737/)), the exact opposite of Peat's premise. Second, contemporary longitudinal and genetic research demonstrates that MS is an immune-mediated CNS demyelinating disorder driven primarily by **Epstein-Barr virus (EBV)** infection (a 32-fold increase in MS risk following EBV seroconversion in >10 million U.S. military personnel; [Bjornevik et al., 2022, Science](https://pubmed.ncbi.nlm.nih.gov/35025605/)) interacting with genetic susceptibility and **UV-B / vitamin D immunomodulation**—with Mendelian randomization across 14,498 MS cases and 24,091 controls showing each genetically lowered 1-SD log-25(OH)D doubles MS odds (OR 2.0, 95% CI 1.7–2.5, p = 7.7e-12; [Mokry et al., 2015, PLoS Med](https://pubmed.ncbi.nlm.nih.gov/26305103/)). No primary clinical or biophysical literature supports bright-light/high-altitude serotonin suppression or CO2-mediated myelin water regulation as the cause of the MS latitude gradient.",
+      "field_first_primary_year": 2011,
+      "field_consensus_year": 2015,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "While the MS latitude gradient itself was already classic mid-20th-century epidemiology (explicitly introduced by Peat as 'known for a long time' and meta-analyzed in [Simpson et al., 2011, J Neurol Neurosurg Psychiatry](https://pubmed.ncbi.nlm.nih.gov/21478203/)), Peat's 1993–2009 thesis attributing geographic MS variation to high-altitude 'CO2 retention,' reduced serotonin, and myelin water regulation—rather than UV-B/vitamin D immunomodulation and EBV infection—is an idiosyncratic contrarian hypothesis never adopted by neurology and contradicted by both high-altitude respiratory physiology ([West, 2012, Am J Respir Crit Care Med](https://pubmed.ncbi.nlm.nih.gov/23103737/)) and causal MS epidemiology ([Mokry et al., 2015, PLoS Med](https://pubmed.ncbi.nlm.nih.gov/26305103/); [Bjornevik et al., 2022, Science](https://pubmed.ncbi.nlm.nih.gov/35025605/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Simpson et al., 2011, J Neurol Neurosurg Psychiatry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21478203/",
+          "doi": "10.1136/jnnp.2011.240432",
+          "pmid": "21478203",
+          "pub_year": 2011,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Meta-regression of 650 prevalence estimates confirming a highly significant positive MS latitudinal gradient.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Simpson et al., 2019, J Neurol Neurosurg Psychiatry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31217172/",
+          "doi": "10.1136/jnnp-2018-320189",
+          "pmid": "31217172",
+          "pub_year": 2019,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Updated meta-analysis of 880 prevalence estimates confirming persistent and strengthening MS latitudinal gradient (+4.34/100,000 per degree latitude).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Tremlett et al., 2018, Neurology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29514944/",
+          "doi": "10.1212/WNL.0000000000005257",
+          "pmid": "29514944",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Nurses' Health Study case-control analysis linking higher cumulative ambient UV-B sun exposure across the life course with lower MS risk.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Tian et al., 2020, Lancet Reg Health West Pac",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34327341/",
+          "doi": "10.1016/j.lanwpc.2020.100010",
+          "pmid": "34327341",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Nationwide hospital registry of 15,060 Chinese MS patients showing residents in both high-latitude AND high-altitude regions had significantly HIGHER MS incidence (F=8.99, p<0.001).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hsieh et al., 2020, Mil Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31825081/",
+          "doi": "10.1093/milmed/usz421",
+          "pmid": "31825081",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Clinical report of MS exacerbation precipitated by high-altitude climbing exposure.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "West, 2012, Am J Respir Crit Care Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23103737/",
+          "doi": "10.1164/rccm.201207-1323CI",
+          "pmid": "23103737",
+          "pub_year": 2012,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Authoritative review confirming hyperventilation (causing hypocapnia, NOT CO2 retention) as a classical physiological response to high altitude.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bjornevik et al., 2022, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35025605/",
+          "doi": "10.1126/science.abj8222",
+          "pmid": "35025605",
+          "pub_year": 2022,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Longitudinal cohort of >10 million U.S. military personnel proving EBV infection raises MS risk 32-fold and precedes neuroaxonal degeneration.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Mokry et al., 2015, PLoS Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26305103/",
+          "doi": "10.1371/journal.pmed.1001866",
+          "pmid": "26305103",
+          "pub_year": 2015,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Mendelian randomization (14,498 MS cases) establishing causal protective effect of higher 25(OH)D on MS susceptibility (OR 2.0 per 1-SD decrease).",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Simpson[au] AND \"latitude\"[ti] AND \"multiple sclerosis\"[ti]",
+          "result_count": 3,
+          "summary": "Retrieved Simpson et al. 2011 and 2019 JNNP meta-analyses confirming MS latitude gradient."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"multiple sclerosis\"[tiab] AND altitude[tiab] AND (latitude[tiab] OR prevalence[tiab] OR incidence[tiab])",
+          "result_count": 3,
+          "summary": "Retrieved Tian et al. 2020 showing higher MS incidence in high-altitude China, plus Tremlett 2018 Neurology."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Bjornevik[au] AND Ascherio[au] AND \"Epstein-Barr virus\"[ti] AND 2022[dp]) OR (Mokry[au] AND \"Vitamin D and Risk of Multiple Sclerosis\"[ti] AND 2015[dp])",
+          "result_count": 1,
+          "summary": "Retrieved Bjornevik et al. 2022 Science on EBV causation of MS."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Mokry[au] AND Richards[au] AND \"multiple sclerosis\"[ti] AND 2015[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Mokry et al. 2015 PLoS Med Mendelian randomization of vitamin D and MS."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(West[au] AND \"high altitude\"[ti] AND (\"hypocapnia\"[tiab] OR \"hyperventilation\"[tiab])) OR (Ainslie[au] AND \"high altitude\" AND \"PaCO2\"[tiab] AND cerebral)",
+          "result_count": 3,
+          "summary": "Retrieved West 2012 AJRCCM confirming high-altitude hyperventilation/hypocapnia."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0398",
+      "proposed_mechanism": "Consciousness depends directly on the continuous electromotive electron flow of oxidative metabolism rather than stored ATP pools or static synaptic/membrane structures.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "The physiological timing observation at the start of Peat's claim is genuinely confirmed: abrupt interruption of cerebral blood flow produces visual graying/blackout within ~4–5 seconds and loss of consciousness within ~6–8 seconds (classic Rossen, Kabat & Anderson 1943 cervical-cuff data reviewed in modern syncope physiology; [Van Lieshout et al., 2003, J Appl Physiol](https://pubmed.ncbi.nlm.nih.gov/12571122/); [van Dijk & Wieling, 2013, Prog Cardiovasc Dis](https://pubmed.ncbi.nlm.nih.gov/23472770/)), before whole-brain bulk ATP pools are fully exhausted (buffered briefly by phosphocreatine). However, Peat's crucial negative premise—that 'nothing detectable happens to the neurotransmitters, synapses, or membrane structures in this short period'—is factually false. Modern neurophysiology demonstrates that **abrupt synaptic transmission failure** (presynaptic impaired Ca2+-dependent vesicle docking/release, adenosine/K+-channel hyperpolarization, and rapid EEG slowing/flattening) is the VERY FIRST electrophysiological event of acute cerebral ischemia—occurring within seconds, well before bulk membrane depolarization or structural cell death ([Lipton, 1999, Physiol Rev](https://pubmed.ncbi.nlm.nih.gov/10508238/); [Hofmeijer & van Putten, 2012, Stroke](https://pubmed.ncbi.nlm.nih.gov/22207505/); [Hofmeijer et al., 2014, Brain Res](https://pubmed.ncbi.nlm.nih.gov/24560899/)).",
+      "mechanism_rationale": "Peat's biophysical inference—that consciousness is a non-synaptic 'flow of electrons itself... a continuous sort of electromagnetic field' or a 'cooperative, semi-stable state of cytoplasmic proteins' sustained directly by continuous CO2 flux—is contradicted by ischemic neurophysiology and consciousness neuroscience. Synaptic signaling consumes ~30–50% of cerebral energy, and acute loss of perfusion immediately halts presynaptic neurotransmitter release and thalamocortical/posterior-cortical synaptic integration ([Hofmeijer & van Putten, 2012, Stroke](https://pubmed.ncbi.nlm.nih.gov/22207505/); [Koch et al., 2016, Nat Rev Neurosci](https://pubmed.ncbi.nlm.nih.gov/27094080/)), explaining why consciousness vanishes within seconds even while bulk cellular ATP remains temporarily buffered. Peat's analogy to microbial CO2 growth requirements (Rahn 1941; Valley & Rettger 1927, both unretrievable in full text) also misinterprets basic biochemistry: bacteria and protozoa require trace CO2/bicarbonate as enzymatic substrates for anaplerotic carboxylations and nucleotide synthesis, not to physically stabilize cytoplasmic protein states for consciousness.",
+      "field_first_primary_year": 1999,
+      "field_consensus_year": 2012,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "While the ~4–7 second syncope blackout timeline had been established in human physiology since 1943 ([Van Lieshout et al., 2003, J Appl Physiol](https://pubmed.ncbi.nlm.nih.gov/12571122/)), Peat's 1996–2007 inference that consciousness is a non-synaptic electromotive electron-flow or CO2 cytoplasmic protein state rather than synaptic neural network activity is an idiosyncratic biophysical speculation never adopted by neuroscience and directly contradicted by ischemic synaptic-failure physiology ([Lipton, 1999, Physiol Rev](https://pubmed.ncbi.nlm.nih.gov/10508238/); [Hofmeijer & van Putten, 2012, Stroke](https://pubmed.ncbi.nlm.nih.gov/22207505/); [Koch et al., 2016, Nat Rev Neurosci](https://pubmed.ncbi.nlm.nih.gov/27094080/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Van Lieshout et al., 2003, J Appl Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12571122/",
+          "doi": "10.1152/japplphysiol.00260.2002",
+          "pmid": "12571122",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Reviews human syncope hemodynamics and the rapid (~seconds) loss of cerebral oxygenation and consciousness upon cerebral hypoperfusion.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "van Dijk & Wieling, 2013, Prog Cardiovasc Dis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23472770/",
+          "doi": "10.1016/j.pcad.2012.10.016",
+          "pmid": "23472770",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Reviews pathophysiological basis of transient loss of consciousness (syncope) from acute cerebral hypoperfusion.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hofmeijer & van Putten, 2012, Stroke",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22207505/",
+          "doi": "10.1161/STROKEAHA.111.632943",
+          "pmid": "22207505",
+          "pub_year": 2012,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Establishes that ~30% of brain energy funds synaptic transmission and disappearance of presynaptic neurotransmitter release / synaptic activity is the earliest consequence of cerebral ischemia.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hofmeijer et al., 2014, Brain Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24560899/",
+          "doi": "10.1016/j.brainres.2014.02.027",
+          "pmid": "24560899",
+          "pub_year": 2014,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Demonstrates synaptic failure is the first abrupt consequence of acute anoxia and partial hypoxia impairs cortical synaptic connectivity prior to structural damage.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lipton, 1999, Physiol Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10508238/",
+          "doi": "10.1152/physrev.1999.79.4.1431",
+          "pmid": "10508238",
+          "pub_year": 1999,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Landmark review detailing rapid early electrophysiological and synaptic changes within seconds of cerebral ischemia prior to depolarization and cell death.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Koch et al., 2016, Nat Rev Neurosci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27094080/",
+          "doi": "10.1038/nrn.2016.22",
+          "pmid": "27094080",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Reviews neural correlates of consciousness grounded in integrated cortical synaptic network activity rather than non-synaptic electron-flow fields.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Hofmeijer[au] AND \"synaptic\"[ti] AND ischemia",
+          "result_count": 3,
+          "summary": "Retrieved Hofmeijer & van Putten 2012 Stroke and 2014 Brain Res proving rapid ischemic synaptic failure."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Hansen[au] AND \"Physiol Rev\"[ta] AND 1985[dp] AND ischemia) OR (Lipton[au] AND \"Physiol Rev\"[ta] AND 1999[dp] AND \"ischemic cell death\")",
+          "result_count": 1,
+          "summary": "Retrieved Lipton 1999 Physiol Rev on early cerebral ischemic physiology."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Wieling[au] AND \"syncope\"[ti] AND \"cerebral\"[tiab]) OR (\"van Dijk\"[au] AND \"syncope\"[ti] AND EEG[tiab])",
+          "result_count": 3,
+          "summary": "Retrieved Van Lieshout 2003 and van Dijk & Wieling 2013 on acute cerebral hypoperfusion syncope."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Koch[au] AND Massimini[au] AND \"Neural correlates of consciousness\"[ti] AND 2016[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Koch et al. 2016 Nat Rev Neurosci on neural correlates of consciousness."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Rossen\" \"Kabat\" \"Anderson\" 1943 \"Acute arrest of cerebral circulation in man\" \"Arch Neurol\"",
+          "result_count": 11,
+          "summary": "Verified 1943 human neck-cuff study finding visual blackout in ~4-5 s and unconsciousness in ~6.8 s."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0383",
+      "proposed_mechanism": "Normal oxidative metabolism of glucose and oxygen generates CO2 that physiologically relaxes vascular smooth muscle, reducing need for parasympathetic vasodilation; when CO2 is deficient, acetylcholine triggers NO synthesis, which relaxes vascular walls by inhibiting mitochondrial ATP production.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "animal_in_vivo",
+      "confidence": "high",
+      "phenomenon_rationale": "Two classical cerebrovascular facts cited by Peat are firmly confirmed: (1) arterial and tissue CO2 is a primary, potent physiological regulator of cerebral blood flow ([Kety & Schmidt, 1948, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/16695569/); [Willie et al., 2014, J Physiol](https://pubmed.ncbi.nlm.nih.gov/24396059/)); and (2) acetylcholine dilates intact arteries by stimulating endothelial nitric oxide release, whereas in the absence of endothelium or NOS activity, acetylcholine directly constricts vascular smooth muscle ([Furchgott & Zawadzki, 1980, Nature](https://pubmed.ncbi.nlm.nih.gov/6253831/); [Librizzi et al., 2000, Neuroscience](https://pubmed.ncbi.nlm.nih.gov/11074151/)). However, Peat's framing of nitric oxide as merely a pathological 'compensatory' backup vasodilator engaged when CO2 production fails—and his claim that higher tissue CO2 acts by lowering baseline parasympathetic cholinergic tone—are unsupported. Basal and shear-stress/ACh-stimulated endothelial NO is a constitutive, essential physiological vasodilator regulating resting vascular tone and organ perfusion ([Moncada et al., 1991, Pharmacol Rev](https://pubmed.ncbi.nlm.nih.gov/1852778/); [Willie et al., 2014, J Physiol](https://pubmed.ncbi.nlm.nih.gov/24396059/)).",
+      "mechanism_rationale": "Peat's proposed mechanism—that acetylcholine-triggered NO relaxes blood vessels by inhibiting vascular smooth muscle mitochondrial energy production—is definitively wrong for physiological vasodilation. Physiological NO-mediated smooth-muscle relaxation (including endothelium-dependent ACh vasodilation) operates via nanomolar NO binding and activating **soluble guanylyl cyclase (sGC)** to generate **cyclic GMP (cGMP)** and activate cGMP-dependent protein kinase (PKG), reducing intracellular Ca2+ and dephosphorylating myosin light chains without collapsing mitochondrial ATP ([Rapoport et al., 1983, Nature](https://pubmed.ncbi.nlm.nih.gov/6316142/); [Moncada et al., 1991, Pharmacol Rev](https://pubmed.ncbi.nlm.nih.gov/1852778/)). Although nanomolar NO can reversibly compete with O2 at cytochrome c oxidase ([Brown & Cooper, 1994, FEBS Lett](https://pubmed.ncbi.nlm.nih.gov/7805858/)) and high cytokine-induced inflammatory iNOS NO inhibits Complexes I and II in cultured vascular smooth muscle cells ([Geng et al., 1992, Circ Res](https://pubmed.ncbi.nlm.nih.gov/1394884/), which explicitly notes physiological NO works via guanylate cyclase), physiological ACh/endothelial dilation does NOT operate via bioenergetic failure. Indeed, Peat's own cited [Barron et al., 2001, Biochim Biophys Acta](https://pubmed.ncbi.nlm.nih.gov/11779553/) observed normal ACh NO-mediated relaxation in endothelial-intact arteries WITHOUT depressed O2 consumption, whereas NO-dependent suppression of oxidative metabolism occurred only in endothelial-denuded arteries lacking ACh relaxation.",
+      "field_first_primary_year": 1948,
+      "field_consensus_year": 1991,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "The CO2 regulation of cerebral blood flow ([Kety & Schmidt, 1948, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/16695569/)), endothelium-dependent ACh vasodilation vs smooth-muscle constriction ([Furchgott & Zawadzki, 1980, Nature](https://pubmed.ncbi.nlm.nih.gov/6253831/)), and the canonical NO -> soluble guanylyl cyclase -> cGMP vasorelaxation mechanism ([Rapoport et al., 1983, Nature](https://pubmed.ncbi.nlm.nih.gov/6316142/); [Moncada et al., 1991, Pharmacol Rev](https://pubmed.ncbi.nlm.nih.gov/1852778/)) were already Nobel-recognized textbook consensus years before Peat's 2000–2013 essays attributed ACh/NO vasodilation to mitochondrial energy inhibition.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Kety & Schmidt, 1948, J Clin Invest",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16695569/",
+          "doi": "10.1172/JCI101995",
+          "pmid": "16695569",
+          "pub_year": 1948,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Classic human physiological proof that arterial CO2 powerfully regulates cerebral blood flow.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Willie et al., 2014, J Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24396059/",
+          "doi": "10.1113/jphysiol.2013.268953",
+          "pmid": "24396059",
+          "pub_year": 2014,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Authoritative review of integrative human CBF regulation by CO2, autoregulation, and endothelium/autonomic mechanisms.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Furchgott & Zawadzki, 1980, Nature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6253831/",
+          "doi": "10.1038/288373a0",
+          "pmid": "6253831",
+          "pub_year": 1980,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Landmark Nobel discovery that endothelial cells mediate ACh vasodilation, whereas without endothelium ACh constricts arterial smooth muscle.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Librizzi et al., 2000, Neuroscience",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11074151/",
+          "doi": "10.1016/s0306-4522(00)00365-1",
+          "pmid": "11074151",
+          "pub_year": 2000,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat-cited guinea-pig brain study confirming NOS blockade unmasks muscarinic ACh vasoconstriction.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Rapoport et al., 1983, Nature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6316142/",
+          "doi": "10.1038/306174a0",
+          "pmid": "6316142",
+          "pub_year": 1983,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Established that endothelium-dependent and NO vasorelaxation is mediated by guanylate cyclase activation and cGMP-dependent protein phosphorylation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Moncada et al., 1991, Pharmacol Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1852778/",
+          "doi": null,
+          "pmid": "1852778",
+          "pub_year": 1991,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Definitive review codifying constitutive physiological eNOS/NO -> sGC -> cGMP vasodilation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Brown & Cooper, 1994, FEBS Lett",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7805858/",
+          "doi": "10.1016/0014-5793(94)01290-3",
+          "pmid": "7805858",
+          "pub_year": 1994,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Showed nanomolar NO reversibly competes with O2 at cytochrome c oxidase in synaptosomes—a distinct respiratory effect from physiological sGC/cGMP vasodilation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Geng et al., 1992, Circ Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1394884/",
+          "doi": "10.1161/01.res.71.5.1268",
+          "pmid": "1394884",
+          "pub_year": 1992,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat-cited study noting physiological NO acts via guanylate cyclase while inflammatory cytokine-induced iNOS inhibits SMC Complexes I/II.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Barron et al., 2001, Biochim Biophys Acta",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11779553/",
+          "doi": "10.1016/s0005-2728(01)00214-6",
+          "pmid": "11779553",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat-cited study showing intact arteries had normal ACh NO relaxation without depressed O2 consumption, whereas non-endothelial NO depressed oxidative metabolism only after endothelial denudation.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Kety[au] AND Schmidt[au] AND 1948[dp] AND \"carbon dioxide\") OR (Willie[au] AND Ainslie[au] AND \"J Physiol\"[ta] AND 2014[dp] AND \"cerebral blood flow\")",
+          "result_count": 3,
+          "summary": "Retrieved Kety & Schmidt 1948 JCI and Willie et al. 2014 J Physiol."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Furchgott[au] AND Zawadzki[au] AND 1980[dp] AND Nature[ta]) OR (Moncada[au] AND Palmer[au] AND 1991[dp] AND \"Pharmacol Rev\"[ta])",
+          "result_count": 2,
+          "summary": "Retrieved Furchgott & Zawadzki 1980 Nature and Moncada et al. 1991 Pharmacol Rev."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Rapoport[au] AND Murad[au] AND 1983[dp] AND \"guanylate cyclase\") OR (Brown[au] AND Cooper[au] AND 1994[dp] AND \"cytochrome oxidase\")",
+          "result_count": 3,
+          "summary": "Retrieved Rapoport, Draznin & Murad 1983 Nature on cGMP-mediated endothelial NO vasorelaxation."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Brown[au] AND Cooper[au] AND \"FEBS Lett\"[ta] AND 1994[dp] AND \"nitric oxide\"",
+          "result_count": 1,
+          "summary": "Retrieved Brown & Cooper 1994 FEBS Lett on NO reversible cytochrome c oxidase inhibition."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0407",
+      "proposed_mechanism": "Physiological stressors (including lactic acid, stressful exercise, and nitric oxide) cause mtDNA damage, while restoring oxidative energy and eliminating stress enables direct mtDNA strand repair and selective replacement ('recruitment') of mutated mitochondria by undamaged ones.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "Specific mitochondrial maintenance mechanisms referenced by Peat are real: mitochondria possess base-excision repair (BER) capable of repairing most acute chemical base lesions such as nitric oxide-induced guanine deamination ([Grishko et al., 1999, Nucleic Acids Res](https://pubmed.ncbi.nlm.nih.gov/10536162/)); mitophagy and quality-control pathways clear dysfunctional mitochondria ([Pickles et al., 2018, Curr Biol](https://pubmed.ncbi.nlm.nih.gov/29462587/)); and in skeletal muscle, resistance exercise can trigger mutation-free satellite-cell fusion ('gene shifting') that raises the wild-type-to-mutant mtDNA ratio in certain heteroplasmic mitochondrial myopathies ([Taivassalo et al., 1999, Hum Mol Genet](https://pubmed.ncbi.nlm.nih.gov/10332036/)). However, Peat's two sweeping core claims—that age-related mtDNA mutations across brain, heart, liver, and kidney are caused primarily by upstream physiological/metabolic stress rather than intrinsic mutagenesis, and that 'providing energy, while reducing stress, seems to be all it takes to reverse the accumulated mitochondrial genetic damage'—are refuted by modern mitochondrial genetics. Ultra-sensitive Duplex Sequencing of human brain mtDNA proved that somatic point mutations rise ~5-fold over 80 years with a transition-dominated mutational spectrum consistent with **spontaneous DNA polymerase-gamma (POLG) replication errors and base deamination—NOT oxidative stress** (classic oxidative G->T transversions did NOT increase with age; [Kennedy et al., 2013, PLoS Genet](https://pubmed.ncbi.nlm.nih.gov/24086148/)). Furthermore, proofreading-deficient POLG mutator mice proved that primary somatic mtDNA mutations causally drive premature mammalian aging ([Trifunovic et al., 2004, Nature](https://pubmed.ncbi.nlm.nih.gov/15164064/)), and once mtDNA mutations/deletions clonally expand in post-mitotic tissues (neurons, cardiomyocytes, aging organs), there is no evidence that energy provision or stress reduction reverses them ([Larsson, 2010, Annu Rev Biochem](https://pubmed.ncbi.nlm.nih.gov/20350166/); [Kauppila et al., 2017, Cell Metab](https://pubmed.ncbi.nlm.nih.gov/28094012/)).",
+      "mechanism_rationale": "Peat's mechanism is partially right regarding acute mtDNA lesion repair (BER) and skeletal-muscle satellite-cell recruitment ('gene shifting' in myofibers; [Grishko et al., 1999, Nucleic Acids Res](https://pubmed.ncbi.nlm.nih.gov/10536162/); [Taivassalo et al., 1999, Hum Mol Genet](https://pubmed.ncbi.nlm.nih.gov/10332036/); [Pickles et al., 2018, Curr Biol](https://pubmed.ncbi.nlm.nih.gov/29462587/)). However, he misidentifies both the primary mutagenic cause and the scope of reversibility: age-accumulated human mtDNA mutations originate predominantly from intrinsic mtDNA polymerase-gamma replication errors followed by intracellular clonal expansion—not from lactic acid, exhaustive exercise, or ROS damage ([Larsson, 2010, Annu Rev Biochem](https://pubmed.ncbi.nlm.nih.gov/20350166/); [Kennedy et al., 2013, PLoS Genet](https://pubmed.ncbi.nlm.nih.gov/24086148/); [Kauppila et al., 2017, Cell Metab](https://pubmed.ncbi.nlm.nih.gov/28094012/)). Moreover, skeletal-muscle satellite-cell fusion cannot 'recruit' wild-type mtDNA into post-mitotic brain neurons or cardiomyocytes, and even Grishko et al. (1999) found a persistent subset of NO-induced mtDNA lesions that mitochondria repaired slowly or not at all.",
+      "field_first_primary_year": 2004,
+      "field_consensus_year": 2013,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Peat's 1999–2008 essays drew on genuine late-1990s findings on mtDNA repair and myopathy gene shifting ([Grishko et al., 1999, Nucleic Acids Res](https://pubmed.ncbi.nlm.nih.gov/10536162/); [Taivassalo et al., 1999, Hum Mol Genet](https://pubmed.ncbi.nlm.nih.gov/10332036/)), but extrapolated them into a stress-only, universally reversible model of mtDNA aging that diverged from subsequent mitochondrial genetics consensus establishing primary POLG replication errors and clonal expansion as the main driver of mammalian mtDNA aging ([Trifunovic et al., 2004, Nature](https://pubmed.ncbi.nlm.nih.gov/15164064/); [Larsson, 2010, Annu Rev Biochem](https://pubmed.ncbi.nlm.nih.gov/20350166/); [Kennedy et al., 2013, PLoS Genet](https://pubmed.ncbi.nlm.nih.gov/24086148/); [Kauppila et al., 2017, Cell Metab](https://pubmed.ncbi.nlm.nih.gov/28094012/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Kennedy et al., 2013, PLoS Genet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24086148/",
+          "doi": "10.1371/journal.pgen.1003794",
+          "pmid": "24086148",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Duplex sequencing of human brain mtDNA showing ~5-fold age-related point-mutation rise driven by POLG replication errors/deamination rather than oxidative G->T damage.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kauppila et al., 2017, Cell Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28094012/",
+          "doi": "10.1016/j.cmet.2016.09.017",
+          "pmid": "28094012",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Consensus review concluding most mammalian somatic mtDNA mutations arise as mtDNA polymerase replication errors rather than oxidative/physiological damage.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Larsson, 2010, Annu Rev Biochem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20350166/",
+          "doi": "10.1146/annurev-biochem-060408-093701",
+          "pmid": "20350166",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Review establishing clonal expansion of somatic mtDNA mutations causes mosaic respiratory chain deficiency across aging human tissues.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Trifunovic et al., 2004, Nature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15164064/",
+          "doi": "10.1038/nature02517",
+          "pmid": "15164064",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Proofreading-deficient PolgA mutator mice proving primary somatic mtDNA mutations causally accelerate mammalian aging.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Pickles et al., 2018, Curr Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29462587/",
+          "doi": "10.1016/j.cub.2018.01.004",
+          "pmid": "29462587",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Reviews mitophagy and mitochondrial quality-control pathways maintaining functional mitochondrial networks.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Grishko et al., 1999, Nucleic Acids Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10536162/",
+          "doi": "10.1093/nar/27.22.4510",
+          "pmid": "10536162",
+          "pub_year": 1999,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat-cited study showing human fibroblasts repair most NO-induced mtDNA guanine lesions, but a subset are repaired slowly or not at all.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Taivassalo et al., 1999, Hum Mol Genet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10332036/",
+          "doi": "10.1093/hmg/8.6.1047",
+          "pmid": "10332036",
+          "pub_year": 1999,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat-cited case demonstrating satellite-cell gene shifting in skeletal-muscle mitochondrial myopathy (explicitly inducible by either concentric or eccentric resistance exercise).",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Kennedy[au] AND Loeb[au] AND \"PLoS Genet\"[ta] AND 2013[dp] AND mtDNA) OR (Kauppila[au] AND Larsson[au] AND \"Cell Metab\"[ta] AND 2017[dp])",
+          "result_count": 3,
+          "summary": "Retrieved Kennedy et al. 2013 PLoS Genet and Kauppila et al. 2017 Cell Metab proving POLG replication errors dominate human mtDNA aging."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Trifunovic[au] AND Larsson[au] AND 2004[dp] AND Nature[ta]) OR (Larsson[au] AND \"Annu Rev Biochem\"[ta] AND 2010[dp])",
+          "result_count": 2,
+          "summary": "Retrieved Trifunovic 2004 Nature mutator mouse and Larsson 2010 Annu Rev Biochem."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Pickles[au] AND Youle[au] AND \"Mitophagy\"[ti] AND 2018[dp]) OR (Alexeyev[au] AND \"mitochondrial DNA\"[ti] AND repair[ti] AND 2013[dp])",
+          "result_count": 1,
+          "summary": "Retrieved Pickles et al. 2018 Curr Biol on mitophagy and mitochondrial quality control."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0498",
+      "proposed_mechanism": null,
+      "phenomenon_status": "refuted",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "animal_in_vivo",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat's thesis that dietary fructose supports healthy capillary integrity and prevents pathological vascular leakage in diabetes, obesity, inflammation, and Alzheimer's disease is directly refuted—first and most strikingly by **both of Peat's own primary fructose-capillary citations**! While Peat accurately quotes a 56% (4-week) and 51% (8-week) reduction in rat skeletal-muscle Evans blue extravasation from [Chakir et al., 1998, Am J Hypertens](https://pubmed.ncbi.nlm.nih.gov/9633792/) and reduced basal/bradykinin-stimulated muscle extravasation from [Plante et al., 2003, Cardiovasc Res](https://pubmed.ncbi.nlm.nih.gov/14553836/), he inverts both papers' conclusions 180 degrees. Both studies fed rats a 60% fructose diet as an experimental model of **fructose-induced hypertension** (BP 149 vs 139 mmHg, p<0.05) and **insulin resistance**, and demonstrated that fructose caused **pathological endothelial dysfunction**—reducing skeletal-muscle NOS activity by 33.8% (p<0.001) and eNOS protein by 23.4% (p<0.04) and abolishing vasodilatory bradykinin responsiveness—concluding that impaired transcapillary macromolecular transport blocks physiological insulin delivery across the endothelium and **exacerbates insulin resistance and hypertension**, the exact opposite of protective capillary integrity. Broader primary vascular literature likewise refutes fructose capillary protection: high dietary fructose induces hyperuricemia, suppresses endothelial NO bioavailability, impairs endothelium-dependent relaxation, and promotes hypertension ([Khosla et al., 2005, Kidney Int](https://pubmed.ncbi.nlm.nih.gov/15840020/); [Klein & Kiat, 2015, J Hypertens](https://pubmed.ncbi.nlm.nih.gov/25715094/); [Hamad & Özkan, 2024, Turk J Pharm Sci](https://pubmed.ncbi.nlm.nih.gov/39569662/)), and high-fructose feeding in mice **causes blood-brain barrier (BBB) damage and neuroinflammation** rather than protecting against BBB leakage ([Tang et al., 2022, Nutrients](https://pubmed.ncbi.nlm.nih.gov/35565849/)). (Peat's other cited sources—[Simard et al., 2002, Can J Physiol Pharmacol](https://pubmed.ncbi.nlm.nih.gov/12564648/), [Ujiie et al., 2003, Microcirculation](https://pubmed.ncbi.nlm.nih.gov/14745459/), and [Szekanecz & Koch, 2008, Arthritis Res Ther](https://pubmed.ncbi.nlm.nih.gov/18947376/)—confirm only that pathological vascular/BBB leakage occurs in diabetes, AD, and rheumatic disease, and contain zero evidence that dietary fructose prevents it.)",
+      "mechanism_rationale": "No unified mechanism is proposed on the canonical claim (in sugar-issues Peat explicitly wrote 'Although the mechanism isn't understood,' hence mechanism_status='none_proposed'). The actual established mechanism of fructose's microvascular effect in [Plante et al., 2003, Cardiovasc Res](https://pubmed.ncbi.nlm.nih.gov/14553836/), [Khosla et al., 2005, Kidney Int](https://pubmed.ncbi.nlm.nih.gov/15840020/), and [Klein & Kiat, 2015, J Hypertens](https://pubmed.ncbi.nlm.nih.gov/25715094/) is fructose-driven hyperuricemia, oxidative stress, and loss of endothelial NOS mass and activity—causing pathological endothelial dysfunction, vasoconstriction, and impaired transcapillary insulin delivery rather than healthy barrier stabilization.",
+      "field_first_primary_year": 1998,
+      "field_consensus_year": 2005,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Five to fourteen years BEFORE Peat's 2008–2012 essays claimed fructose protects capillary integrity, the exact primary papers he cited ([Chakir et al., 1998, Am J Hypertens](https://pubmed.ncbi.nlm.nih.gov/9633792/); [Plante et al., 2003, Cardiovasc Res](https://pubmed.ncbi.nlm.nih.gov/14553836/)) alongside hyperuricemia-endothelial studies ([Khosla et al., 2005, Kidney Int](https://pubmed.ncbi.nlm.nih.gov/15840020/)) had already established that high-fructose reductions in skeletal-muscle capillary permeability represent pathological eNOS-deficient endothelial dysfunction driving hypertension and insulin resistance—a consensus reinforced by later evidence of fructose-induced BBB damage ([Tang et al., 2022, Nutrients](https://pubmed.ncbi.nlm.nih.gov/35565849/)).",
+      "own_source_contradiction_note": "Both primary fructose-capillary sources Peat explicitly cited directly contradict CLM-0498 on the phenomenon axis: [SRC-0636] Chakir et al. (1998, Am J Hypertens, PMID 9633792) showed 60% fructose caused hypertension (149 vs 139 mmHg) and interpreted the 51–56% reduction in muscle Evans blue extravasation as pathological impairment of transcapillary insulin delivery driving insulin resistance; [SRC-1338] Plante et al. (2003, Cardiovasc Res, PMID 14553836) proved this capillary hypopermeability resulted from 33.8% loss of NOS activity and 23.4% loss of eNOS mass—a pathological endothelial defect exacerbating insulin resistance and hypertension, directly inverting Peat's claim that fructose supports protective capillary integrity.",
+      "evidence": [
+        {
+          "citation_label": "Chakir et al., 1998, Am J Hypertens",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9633792/",
+          "doi": "10.1016/s0895-7061(97)00411-1",
+          "pmid": "9633792",
+          "pub_year": 1998,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Peat's own cited source: 60% fructose induced hypertension and reduced skeletal-muscle capillary albumin transport, concluded to impair transcapillary insulin delivery in insulin resistance.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Plante et al., 2003, Cardiovasc Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14553836/",
+          "doi": "10.1016/s0008-6363(03)00521-2",
+          "pmid": "14553836",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Peat's own cited source: fructose reduced muscle NOS activity (-33.8%) and eNOS mass (-23.4%) and blunted bradykinin response—a pathological endothelial defect exacerbating insulin resistance and hypertension.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Khosla et al., 2005, Kidney Int",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15840020/",
+          "doi": "10.1111/j.1523-1755.2005.00273.x",
+          "pmid": "15840020",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Demonstrated hyperuricemia (a hallmark of excess fructose metabolism) inhibits endothelial NO production and induces endothelial dysfunction.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Klein & Kiat, 2015, J Hypertens",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25715094/",
+          "doi": "10.1097/HJH.0000000000000551",
+          "pmid": "25715094",
+          "pub_year": 2015,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Review of mechanisms underlying fructose-induced hypertension, including vasodilator inactivation, vasoconstrictor activation, and salt overload.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Tang et al., 2022, Nutrients",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35565849/",
+          "doi": "10.3390/nu14091882",
+          "pmid": "35565849",
+          "pub_year": 2022,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Demonstrated high-fructose diet causes neuroinflammation and blood-brain barrier (BBB) damage in mice rather than protecting barrier integrity.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hamad & Özkan, 2024, Turk J Pharm Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39569662/",
+          "doi": "10.4274/tjps.galenos2024.07944",
+          "pmid": "39569662",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Documented time-dependent endothelial dysfunction and impaired endothelium-dependent vasorelaxation in fructose-drinking hypertensive rats.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Simard et al., 2002, Can J Physiol Pharmacol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12564648/",
+          "doi": "10.1139/y02-153",
+          "pmid": "12564648",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Peat-cited background study confirming B1-receptor-mediated microvascular permeability in STZ type 1 diabetic mice (zero fructose data).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ujiie et al., 2003, Microcirculation",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14745459/",
+          "doi": "10.1038/sj.mn.7800212",
+          "pmid": "14745459",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Peat-cited background study showing early BBB albumin leakage in Tg2576 Alzheimer's mice (zero fructose data).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Szekanecz & Koch, 2008, Arthritis Res Ther",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18947376/",
+          "doi": "10.1186/ar2515",
+          "pmid": "18947376",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Peat-cited background review confirming vascular permeability in inflammatory rheumatic diseases (zero fructose data).",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 9633792,14553836,12564648,18947376",
+          "result_count": 4,
+          "summary": "Audited Peat's own cited sources, uncovering direct 180-degree own-source contradictions in Chakir 1998 and Plante 2003."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Khosla[au] AND Johnson[au] AND \"endothelial\"[tiab] AND 2005[dp]) OR (Klein[au] AND Kiat[au] AND fructose[ti] AND 2015[dp])",
+          "result_count": 2,
+          "summary": "Retrieved Khosla et al. 2005 Kidney Int and Klein & Kiat 2015 J Hypertens on fructose/hyperuricemia endothelial dysfunction."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "fructose[ti] AND (endothelial[ti] OR microvascular[ti] OR \"blood-brain barrier\"[ti])",
+          "result_count": 4,
+          "summary": "Retrieved Tang et al. 2022 Nutrients (fructose BBB damage) and Hamad & Özkan 2024 (fructose endothelial dysfunction)."
+        }
+      ]
+    }
+  ]
+}

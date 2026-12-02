@@ -1,0 +1,1660 @@
+{
+  "verdicts": [
+    {
+      "claim_id": "CLM-0693",
+      "proposed_mechanism": "High niacin, other B vitamins, and potassium likely account for brewer's yeast's antidiabetic benefit, while hot-water extraction separates soluble nutrients from estrogenic and gas-causing insoluble starchy residues.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Small randomized clinical trials show that adjunctive brewer's yeast supplementation (1,800 mg/day for 12 weeks) modestly lowers fasting blood glucose, HbA1c, and blood pressure and improves insulin sensitivity in adults with type 2 diabetes alongside standard care ([Hosseinzadeh et al., 2013, Int J Prev Med](https://pubmed.ncbi.nlm.nih.gov/24319552/); [Hosseinzadeh et al., 2013, Iran J Public Health](https://pubmed.ncbi.nlm.nih.gov/23967428/)). Whole nutritional/brewer's yeast also genuinely has high phosphorus-to-calcium and potassium-to-sodium ratios, rich B-vitamin and protein content, and can cause flatulence in large doses. However, brewer's yeast does not 'correct' or cure severe diabetes, and Peat's warning that brewer's yeast has 'high estrogen content' is refuted by primary biochemical investigation. Although Feldman's group initially detected an estrogen-binding protein and estradiol in yeast cultures ([Feldman et al., 1982, Science](https://pubmed.ncbi.nlm.nih.gov/6289434/); [Feldman et al., 1984, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/6379650/)), the same laboratory subsequently proved that Saccharomyces cerevisiae does NOT synthesize estrogens endogenously: every estrogenic signal traced to exogenous contamination (estrone in peptone or corn/beet molasses growth media, or bisphenol-A leached from autoclaved polycarbonate flasks; [Krishnan et al., 1993, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/8504731/); [Feldman & Krishnan, 1995, Environ Health Perspect](https://pubmed.ncbi.nlm.nih.gov/8593858/)).",
+      "mechanism_rationale": "Both halves of Peat's proposed mechanism are wrong. First, attributing brewer's yeast's antidiabetic benefit primarily to high niacin directly conflicts with clinical pharmacology: a meta-analysis of 11 randomized trials (n=26,340 non-diabetic adults) established that niacin therapy impairs insulin sensitivity and increases new-onset diabetes risk by 34% (RR 1.34, 95% CI 1.21–1.49; [Goldie et al., 2016, Heart](https://pubmed.ncbi.nlm.nih.gov/26370223/)). Clinical nutrition studies instead attribute brewer's yeast's modest glycemic effect to trivalent chromium / glucose tolerance factor complexes ([Hosseinzadeh et al., 2013, Int J Prev Med](https://pubmed.ncbi.nlm.nih.gov/24319552/)). Second, Peat's rationale that hot-water extraction leaves 'estrogenic insoluble starchy residue' behind is biochemically unfounded: S. cerevisiae does not synthesize endogenous estrogens ([Feldman & Krishnan, 1995, Environ Health Perspect](https://pubmed.ncbi.nlm.nih.gov/8593858/)), and yeast cell walls are composed of beta-glucans, mannoproteins, and chitin rather than plant starch.",
+      "field_first_primary_year": 1982,
+      "field_consensus_year": 1995,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Peat's belief that yeast contains high endogenous estrogen echoed early 1982–1984 reports ([Feldman et al., 1982, Science](https://pubmed.ncbi.nlm.nih.gov/6289434/)), which Feldman's own laboratory had already overturned by 1993–1995 by proving exogenous media estrone and polycarbonate BPA contamination ([Krishnan et al., 1993, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/8504731/); [Feldman & Krishnan, 1995, Environ Health Perspect](https://pubmed.ncbi.nlm.nih.gov/8593858/))—more than a decade before Peat's 2006–2007 Wayback-verified essays. Similarly, niacin's hyperglycemic liability was well recognized clinically prior to 2007 and later quantified in large RCT meta-analyses ([Goldie et al., 2016, Heart](https://pubmed.ncbi.nlm.nih.gov/26370223/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Hosseinzadeh et al., 2013, Int J Prev Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24319552/",
+          "doi": null,
+          "pmid": "24319552",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Double-blind RCT (n=84 T2D adults) showing 1800 mg/d brewer's yeast for 12 weeks significantly improved FBS, HbA1c, and insulin sensitivity.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hosseinzadeh et al., 2013, Iran J Public Health",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23967428/",
+          "doi": null,
+          "pmid": "23967428",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Double-blind RCT (n=90 T2D adults) showing 1800 mg/d brewer's yeast improved blood pressure in T2D.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Feldman et al., 1982, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6289434/",
+          "doi": "10.1126/science.6289434",
+          "pmid": "6289434",
+          "pub_year": 1982,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Early report detecting an estrogen-binding protein and apparent estrogenic ligand in S. cerevisiae cultures (later proven exogenous).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Feldman et al., 1984, Proc Natl Acad Sci U S A",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6379650/",
+          "doi": "10.1073/pnas.81.15.4722",
+          "pmid": "6379650",
+          "pub_year": 1984,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "1984 identification of 17beta-estradiol in yeast extracts prior to discovering media contamination.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Krishnan et al., 1993, Endocrinology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8504731/",
+          "doi": "10.1210/endo.132.6.8504731",
+          "pmid": "8504731",
+          "pub_year": 1993,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Demonstrated estrogenic activity in yeast culture medium was bisphenol-A leached from autoclaved polycarbonate flasks, not synthesized by yeast.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Feldman & Krishnan, 1995, Environ Health Perspect",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8593858/",
+          "doi": "10.1289/ehp.95103s7129",
+          "pmid": "8593858",
+          "pub_year": 1995,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Definitively proved S. cerevisiae did not synthesize estrogens in three independent investigations; all estradiol originated from media estrone (peptone/molasses) or polycarbonate BPA.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Goldie et al., 2016, Heart",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26370223/",
+          "doi": "10.1136/heartjnl-2015-308055",
+          "pmid": "26370223",
+          "pub_year": 2016,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_mechanism",
+          "notes": "Meta-analysis of 11 RCTs (n=26,340) showing niacin therapy increases risk of new-onset diabetes (RR 1.34, 95% CI 1.21–1.49).",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"brewer's yeast\"[tiab] AND diabetes AND (\"randomized\"[tiab] OR \"controlled trial\"[pt])",
+          "result_count": 4,
+          "summary": "Retrieved Hosseinzadeh et al. 2013 RCTs showing modest glycemic and BP improvements in T2D."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Feldman[au] AND \"Saccharomyces cerevisiae\" AND estradiol",
+          "result_count": 9,
+          "summary": "Retrieved Feldman 1982 Science, 1984 PNAS, Krishnan 1993 Endocrinology, and Feldman & Krishnan 1995 EHP proving yeast does not synthesize estrogens."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Goldfine[au] AND niacin AND diabetes OR (niacin[ti] AND \"new-onset diabetes\"[tiab] AND meta-analysis)",
+          "result_count": 1,
+          "summary": "Retrieved Goldie et al. 2016 Heart meta-analysis proving niacin raises new-onset diabetes risk (RR 1.34)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0773",
+      "proposed_mechanism": null,
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "This bare claim splits sharply between its refuted human clinical assertion and a narrow supraphysiological animal precedent. In humans, osteoarthritis (primarily progressive articular cartilage degradation with whole-joint and subchondral remodeling, not merely 'degeneration of the bones around joints') is NOT associated with high estrogen; rather, female osteoarthritis prevalence surges sharply after menopause when circulating estradiol falls ([Gilmer et al., 2023, Osteoarthritis Cartilage](https://pubmed.ncbi.nlm.nih.gov/36621591/)). Crucially, in the Women's Health Initiative double-blind randomized controlled trials (n=26,321), unopposed conjugated equine estrogens significantly reduced total hip or knee arthroplasty rates (HR 0.84, 95% CI 0.70–1.00, P=0.05; hip arthroplasty HR 0.73), while estrogen plus progestin was neutral (HR 0.99; [Cirillo et al., 2006, Arthritis Rheum](https://pubmed.ncbi.nlm.nih.gov/17009251/)). Conversely, Peat's animal sub-claim has real experimental precedent at supraphysiological doses: intra-articular high-dose estradiol (0.3 mg/kg/day) induced cartilage thinning, fissuring, and subchondral bone exposure in ovariectomized rabbits ([Tsai & Liu, 1993, Clin Orthop Relat Res](https://pubmed.ncbi.nlm.nih.gov/8504610/)), and exogenous estradiol worsened meniscectomy-induced erosive OA in rabbits ([Rosner et al., 1986, Clin Orthop Relat Res](https://pubmed.ncbi.nlm.nih.gov/2430748/)), alongside classic murine cartilage-modifying studies ([Silberberg & Silberberg, 1963, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/13992824/)). Nevertheless, a 2023 systematic review and meta-analysis of 38 preclinical menopausal models proved that estrogen deficiency (ovariectomy) reliably accelerates cartilage degeneration (worse histological score ES +0.75 to +1.72, thinner cartilage ES -4.96 to -0.96, higher CTX-II ES +2.43 to +5.79), whereas early physiological estrogen replacement is chondroprotective ([Gilmer et al., 2023, Osteoarthritis Cartilage](https://pubmed.ncbi.nlm.nih.gov/36621591/)).",
+      "mechanism_rationale": "No causal physiological mechanism was proposed on this bare claim (mechanism_status='none_proposed'). Modern joint biology shows that articular chondrocytes and subchondral osteoblasts express ERalpha and ERbeta; physiological estrogen maintains cartilage matrix homeostasis and restrains subchondral bone turnover (explaining increased OA after ovariectomy and menopause; [Gilmer et al., 2023, Osteoarthritis Cartilage](https://pubmed.ncbi.nlm.nih.gov/36621591/)), whereas non-physiological high intra-articular estradiol doses in rabbits can disturb proteoglycan/proteoglycanase turnover ([Rosner et al., 1986, Clin Orthop Relat Res](https://pubmed.ncbi.nlm.nih.gov/2430748/)).",
+      "field_first_primary_year": 1963,
+      "field_consensus_year": 2006,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Peat's 1999–2007 assertion drew on 1963–1993 high-dose animal studies ([Silberberg & Silberberg, 1963, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/13992824/); [Rosner et al., 1986, Clin Orthop Relat Res](https://pubmed.ncbi.nlm.nih.gov/2430748/); [Tsai & Liu, 1993, Clin Orthop Relat Res](https://pubmed.ncbi.nlm.nih.gov/8504610/)) while ignoring clinical epidemiology linking female OA onset to postmenopausal estrogen loss and the 2006 WHI randomized trial showing unopposed estrogen lowered joint-replacement risk ([Cirillo et al., 2006, Arthritis Rheum](https://pubmed.ncbi.nlm.nih.gov/17009251/)) prior to Peat's January 2007 Wayback-verified essay.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Cirillo et al., 2006, Arthritis Rheum",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17009251/",
+          "doi": "10.1002/art.22138",
+          "pmid": "17009251",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "WHI double-blind RCT (n=26,321) showing unopposed CEE reduced total arthroplasty risk (HR 0.84, P=0.05) and CEE+MPA was neutral (HR 0.99).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gilmer et al., 2023, Osteoarthritis Cartilage",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36621591/",
+          "doi": "10.1016/j.joca.2022.12.009",
+          "pmid": "36621591",
+          "pub_year": 2023,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Systematic review & meta-analysis of 38 preclinical menopausal OA models showing ovariectomy/estrogen deficiency worsens cartilage degeneration while physiological estrogen protects cartilage.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Tsai & Liu, 1993, Clin Orthop Relat Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8504610/",
+          "doi": null,
+          "pmid": "8504610",
+          "pub_year": 1993,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Demonstrated high-dose intra-articular estradiol (0.3 mg/kg/d) induced knee cartilage thinning, fissuring, and erosion in ovariectomized rabbits.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Rosner et al., 1986, Clin Orthop Relat Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2430748/",
+          "doi": null,
+          "pmid": "2430748",
+          "pub_year": 1986,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Showed estradiol worsened and tamoxifen reduced cartilage erosions in rabbit meniscectomy OA model.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Silberberg & Silberberg, 1963, Endocrinology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/13992824/",
+          "doi": "10.1210/endo-72-3-449",
+          "pmid": "13992824",
+          "pub_year": 1963,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Early murine study examining estrogen modification of articular cartilage and osteoarthrosis.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Chlebowski[au] OR Cirillo[au]) AND \"Women's Health Initiative\" AND (arthroplasty OR osteoarthritis)",
+          "result_count": 2,
+          "summary": "Retrieved Cirillo et al. 2006 WHI RCT showing unopposed estrogen reduced arthroplasty risk (HR 0.84)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(ovariectomy OR \"estrogen deficiency\") AND osteoarthritis AND (\"systematic review\"[pt] OR \"meta-analysis\"[pt])",
+          "result_count": 4,
+          "summary": "Retrieved Gilmer et al. 2023 meta-analysis of 38 menopausal animal OA models."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Rosner[au] AND estradiol AND osteoarthritis AND rabbit) OR (Tsai[au] AND Liu[au] AND estradiol AND osteoarthritis)",
+          "result_count": 3,
+          "summary": "Retrieved Rosner 1986 and Tsai & Liu 1993 rabbit high-dose estradiol OA studies."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0412",
+      "proposed_mechanism": "Progesterone blocks estrogen's disruptive effects on mitochondria and directly protects mitochondrial pathways against cell death.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Preclinical animal research robustly supports progesterone's neuroprotective activity in rodent models of traumatic brain injury and focal ischemia—including Peat's cited studies by Roof, Stein, and Jiang—and a 2022 meta-analysis of 48 animal TBI studies confirmed that progesterone reduces cerebral edema (effect size -1.73) and lesion volume ([Nasre-Nasser et al., 2022, Mol Neurobiol](https://pubmed.ncbi.nlm.nih.gov/35922729/)). Progesterone also directly enhances brain mitochondrial oxidative phosphorylation and lowers reactive oxygen leak in ovariectomized rats ([Irwin et al., 2008, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/18292191/)). However, clinical translation to human neuroprotection decisively failed in two large, multicenter, double-blind Phase III RCTs totaling over 2,000 patients: **ProTECT III** (n=882 acute TBI patients, stopped for futility; favorable outcome RR 0.95, 95% CI 0.85–1.06, P=0.35, with increased phlebitis RR 3.03; [Wright et al., 2014, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/25493974/)) and **SyNAPSe** (n=1,195 severe TBI patients; favorable outcome 50.4% vs 50.5%, OR 0.96, 95% CI 0.77–1.18; [Skolnick et al., 2014, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/25493978/)), as critically reappraised by neurosteroid researcher Michael Schumacher ([Schumacher et al., 2016, J Steroid Biochem Mol Biol](https://pubmed.ncbi.nlm.nih.gov/26598278/)).",
+      "mechanism_rationale": "Peat's mitochondrial mechanism is half right and half directly inverted. Physiological progesterone genuinely enhances brain mitochondrial respiratory efficiency, upregulates complex IV (cytochrome c oxidase), and reduces mitochondrial ROS leak and lipid peroxidation in rodent brain ([Irwin et al., 2008, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/18292191/)). However, Peat's central mechanistic premise that progesterone protects mitochondria 'by blocking estrogen's disruptive effects on the mitochondria' is refuted by primary neuroendocrinology: 17beta-estradiol itself powerfully *enhances* brain mitochondrial oxidative metabolism, cytochrome c oxidase expression, and antioxidant defense via mitochondrial ERbeta import—acting in the same bioenergetic direction as natural progesterone, not opposing it ([Irwin et al., 2008, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/18292191/); [Simpkins et al., 2008, Mol Cell Endocrinol](https://pubmed.ncbi.nlm.nih.gov/18571833/); [Lejri et al., 2018, Front Aging Neurosci](https://pubmed.ncbi.nlm.nih.gov/29755342/)). Conversely, the synthetic progestin medroxyprogesterone acetate (MPA)—not estradiol—antagonizes estrogen's upregulation of brain mitochondrial respiration ([Irwin et al., 2011, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/21159850/)).",
+      "field_first_primary_year": 1994,
+      "field_consensus_year": 2014,
+      "timing_vs_field": "concurrent",
+      "timing_rationale": "Peat's 1996–2007 assertions coincided directly with the active preclinical neurosteroid wave initiated by Roof & Stein (1994–1997) and preceded both Irwin et al.'s 2008 demonstration of progesterone's brain mitochondrial enhancement ([Irwin et al., 2008, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/18292191/)) and the landmark 2014 Phase III clinical trial failures in human TBI ([Wright et al., 2014, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/25493974/); [Skolnick et al., 2014, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/25493978/)). While his preclinical progesterone enthusiasm was concurrent with mainstream translational neurology, his framing of estrogen as anti-mitochondrial in the brain diverged from contemporaneous mitochondrial endocrinology ([Simpkins et al., 2008, Mol Cell Endocrinol](https://pubmed.ncbi.nlm.nih.gov/18571833/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Wright et al., 2014, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25493974/",
+          "doi": "10.1056/NEJMoa1404304",
+          "pmid": "25493974",
+          "pub_year": 2014,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "ProTECT III Phase III RCT (n=882 acute TBI): stopped for futility (favorable outcome RR 0.95, P=0.35; phlebitis RR 3.03).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Skolnick et al., 2014, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25493978/",
+          "doi": "10.1056/NEJMoa1411090",
+          "pmid": "25493978",
+          "pub_year": 2014,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "SyNAPSe Phase III RCT (n=1,195 severe TBI): no benefit of IV progesterone vs placebo (50.4% vs 50.5% favorable outcome, OR 0.96).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Schumacher et al., 2016, J Steroid Biochem Mol Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26598278/",
+          "doi": "10.1016/j.jsbmb.2015.11.010",
+          "pmid": "26598278",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Reappraises preclinical neurosteroid TBI models and translational failure of ProTECT III and SyNAPSe.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Nasre-Nasser et al., 2022, Mol Neurobiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35922729/",
+          "doi": "10.1007/s12035-022-02970-9",
+          "pmid": "35922729",
+          "pub_year": 2022,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Meta-analysis of 48 preclinical animal TBI studies confirming progesterone reduces brain edema (ES -1.73) and lesion size.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Irwin et al., 2008, Endocrinology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18292191/",
+          "doi": "10.1210/en.2007-1227",
+          "pmid": "18292191",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Showed BOTH progesterone and 17beta-estradiol independently enhance brain mitochondrial respiration, complex IV activity, and reduce ROS leak in OVX rats.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Simpkins et al., 2008, Mol Cell Endocrinol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18571833/",
+          "doi": "10.1016/j.mce.2008.04.013",
+          "pmid": "18571833",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Reviews potent neuroprotective enhancement of brain mitochondrial function by estrogens via mitochondrial ERbeta.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lejri et al., 2018, Front Aging Neurosci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29755342/",
+          "doi": "10.3389/fnagi.2018.00124",
+          "pmid": "29755342",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Reviews estrogen-mediated protection of female brain mitochondrial bioenergetics.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Irwin et al., 2011, Endocrinology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21159850/",
+          "doi": "10.1210/en.2010-1061",
+          "pmid": "21159850",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Showed synthetic medroxyprogesterone acetate (MPA), unlike natural progesterone, antagonizes estradiol's brain mitochondrial enhancement.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Wright[au] OR Skolnick[au]) AND progesterone AND \"traumatic brain injury\" AND 2014[dp] AND \"N Engl J Med\"[ta]",
+          "result_count": 2,
+          "summary": "Retrieved ProTECT III (PMID 25493974) and SyNAPSe (PMID 25493978) Phase III TBI trials showing null efficacy."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Irwin[au] AND Brinton[au] AND progesterone AND mitochondria",
+          "result_count": 2,
+          "summary": "Retrieved Irwin et al. 2008 and 2011 Endocrinology papers showing both P4 and E2 enhance brain mitochondrial respiration while MPA antagonizes E2."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "progesterone[ti] AND \"traumatic brain injury\"[ti] AND (\"N Engl J Med\"[ta] OR \"meta-analysis\"[pt] OR \"systematic review\")",
+          "result_count": 17,
+          "summary": "Retrieved Nasre-Nasser et al. 2022 preclinical TBI meta-analysis (48 studies)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0733",
+      "proposed_mechanism": "Rising absolute estrogen levels or an increased estrogen-to-antiestrogen ratio reproduces the biochemical and tissue effects of estrogen excess across organs.",
+      "phenomenon_status": "refuted",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "The sweeping claim that aging itself involves progressive elevation of absolute estrogen or estrogen dominance in both sexes—driving tissue atrophy, infertility, and organ degeneration—is refuted by longitudinal human endocrinology and clinical trials. In women, while serum estradiol may be slightly higher in the 30s than the early 20s ([Musey et al., 1987, Am J Obstet Gynecol](https://pubmed.ncbi.nlm.nih.gov/3618679/)) and erratic hyperestrogenic surges with low luteal progesterone occur transiently during **perimenopause** ([Santoro et al., 1996, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/8636357/)), the landmark longitudinal SWAN study (n=1,215 women with natural menopause) proved that serum estradiol plunges sharply beginning 2 years before the final menstrual period and remains profoundly low throughout postmenopause ([Randolph et al., 2011, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/21159842/)). Aging female rodents entering 'persistent estrus' reflect a species-specific hypothalamic aging trajectory explicitly contrasted with human ovarian exhaustion ([Simpkins, 1984, Maturitas](https://pubmed.ncbi.nlm.nih.gov/6542621/)). In men, mass-spectrometry individual-participant-data meta-analyses (n=21,074 and n=24,109) demonstrate declining testosterone after age 70 with rising SHBG (so bioavailable estradiol does not progressively climb in healthy aging), and **very low estradiol (<5.1 pmol/L)**—not high estradiol—predicted higher all-cause mortality ([Marriott et al., 2023, Ann Intern Med](https://pubmed.ncbi.nlm.nih.gov/37639720/); [Yeap et al., 2024, Ann Intern Med](https://pubmed.ncbi.nlm.nih.gov/38739921/)). Crucially, age-related urogenital atrophy, bone loss/fractures in both sexes, and excess fat accumulation in hypogonadal men are driven by **estrogen deficiency**, not estrogen excess ([Finkelstein et al., 2013, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/24024838/); [Cauley, 2015, Steroids](https://pubmed.ncbi.nlm.nih.gov/25555470/); [FDA Premarin Labeling, NDA 004782](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=004782)). The only narrower grain of truth is that extragonadal adipose aromatase expression increases with adiposity and age, sustaining local intracrine estrogen in adipose and tumor stroma despite low circulating levels ([Bulun et al., 1999, Semin Reprod Endocrinol](https://pubmed.ncbi.nlm.nih.gov/10851574/); [Simpson, 2003, J Steroid Biochem Mol Biol](https://pubmed.ncbi.nlm.nih.gov/14623515/)).",
+      "mechanism_rationale": "Peat's proposed causal mechanism—that rising systemic estrogen or estrogen-to-antiestrogen ratios reproduce estrogen-excess toxicity to cause age-related tissue atrophy and degeneration—is inverted relative to human physiology. Controlled endocrine suppression/replacement trials prove that estrogen *deficiency* causes vulvovaginal atrophy, accelerated osteoclastic bone loss in both women and men, and increased body fat in men ([Finkelstein et al., 2013, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/24024838/); [Cauley, 2015, Steroids](https://pubmed.ncbi.nlm.nih.gov/25555470/)). While local paracrine/intracrine aromatase upregulation in obese or inflamed tissues can promote hormone-dependent breast or endometrial neoplasia ([Simpson, 2003, J Steroid Biochem Mol Biol](https://pubmed.ncbi.nlm.nih.gov/14623515/)), systemic postmenopausal aging is fundamentally a hypoestrogenic state rather than progressive estrogen excess.",
+      "field_first_primary_year": 1976,
+      "field_consensus_year": 1999,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Postmenopausal ovarian estrogen depletion and its causal role in tissue atrophy and bone loss had been clinical endocrinology consensus for decades prior to Peat's 1998–2006 essays ([Lindsay et al., 1976, Lancet](https://pubmed.ncbi.nlm.nih.gov/57448/); [Bulun et al., 1999, Semin Reprod Endocrinol](https://pubmed.ncbi.nlm.nih.gov/10851574/)), and subsequent longitudinal cohorts (SWAN; [Randolph et al., 2011, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/21159842/)) and male mass-spectrometry IPD meta-analyses ([Yeap et al., 2024, Ann Intern Med](https://pubmed.ncbi.nlm.nih.gov/38739921/)) further refuted lifelong progressive estrogen elevation.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Randolph et al., 2011, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21159842/",
+          "doi": "10.1210/jc.2010-1746",
+          "pmid": "21159842",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "SWAN longitudinal cohort (n=1,215 natural menopause) proving steep E2 decline starting 2 years before FMP to permanently low postmenopausal levels.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Marriott et al., 2023, Ann Intern Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37639720/",
+          "doi": "10.7326/M23-0342",
+          "pmid": "37639720",
+          "pub_year": 2023,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Mass-spectrometry IPD meta-analysis (n=21,074 men) mapping age-related testosterone decline after 70 and rising SHBG.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Yeap et al., 2024, Ann Intern Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38739921/",
+          "doi": "10.7326/M23-2781",
+          "pmid": "38739921",
+          "pub_year": 2024,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "IPD meta-analysis (n=24,109 men) showing very low estradiol (<5.1 pmol/L) and low testosterone—not high estrogen—predict higher all-cause mortality.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Finkelstein et al., 2013, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24024838/",
+          "doi": "10.1056/NEJMoa1206168",
+          "pmid": "24024838",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Controlled male endocrine RCT (n=400) proving estrogen deficiency drives fat accumulation and contributes to sexual dysfunction in men.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Cauley, 2015, Steroids",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25555470/",
+          "doi": "10.1016/j.steroids.2014.12.010",
+          "pmid": "25555470",
+          "pub_year": 2015,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Reviews estrogen deficiency as the primary driver of bone loss and fractures in both aging women and men.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Santoro et al., 1996, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8636357/",
+          "doi": "10.1210/jcem.81.4.8636357",
+          "pmid": "8636357",
+          "pub_year": 1996,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Documents transient hyperestrogenism and diminished luteal progesterone specifically in still-cycling perimenopausal women.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Musey et al., 1987, Am J Obstet Gynecol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3618679/",
+          "doi": "10.1016/s0002-9378(87)80159-x",
+          "pmid": "3618679",
+          "pub_year": 1987,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Found higher E2 but lower estrone sulfate and prolactin in premenopausal women aged 29–40 vs 18–23.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Simpkins, 1984, Maturitas",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6542621/",
+          "doi": "10.1016/0378-5122(84)90043-4",
+          "pmid": "6542621",
+          "pub_year": 1984,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Shows rodent persistent-estrus elevated E2 is a paradoxical species model contrasted with human gonadal estrogen loss.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bulun et al., 1999, Semin Reprod Endocrinol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10851574/",
+          "doi": "10.1055/s-2007-1016244",
+          "pmid": "10851574",
+          "pub_year": 1999,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Documents age- and adiposity-related increases in extraglandular adipose aromatase despite cessation of ovarian estrogen.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Simpson, 2003, J Steroid Biochem Mol Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14623515/",
+          "doi": "10.1016/s0960-0760(03)00360-1",
+          "pmid": "14623515",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Reviews local extragonadal/intracrine estrogen biosynthesis in adipose, bone, breast, and brain in postmenopausal women and men.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lindsay et al., 1976, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/57448/",
+          "doi": "10.1016/s0140-6736(76)92217-0",
+          "pmid": "57448",
+          "pub_year": 1976,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "1976 RCT proving postmenopausal bone loss reflects estrogen deficiency preventable by estrogen therapy.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "FDA Premarin Labeling, NDA 004782",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=004782",
+          "doi": null,
+          "pmid": null,
+          "pub_year": 2026,
+          "source_tier": "regulator_document",
+          "stance": "refutes_phenomenon",
+          "notes": "FDA-approved indications for estrogen therapy to treat menopausal vulvar/vaginal atrophy and prevent postmenopausal osteoporosis."
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Randolph[au] AND \"final menstrual period\" AND estradiol AND SWAN",
+          "result_count": 4,
+          "summary": "Retrieved Randolph et al. 2011 JCEM SWAN estradiol trajectory across menopause."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Finkelstein[au] AND 2013[dp] AND \"N Engl J Med\"[ta] AND estradiol) OR (Orwoll[au] AND estradiol AND aging AND men)",
+          "result_count": 19,
+          "summary": "Retrieved Marriott 2023 and Yeap 2024 Ann Intern Med IPD meta-analyses of sex hormones in aging men."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Finkelstein[au] AND 2013[dp] AND \"N Engl J Med\"[ta]",
+          "result_count": 4,
+          "summary": "Retrieved Finkelstein et al. 2013 NEJM male estradiol/testosterone RCT (PMID 24024838)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0740",
+      "proposed_mechanism": "Aspirin suppresses neuroinflammation and cyclooxygenase-mediated formation of neurotoxic prostaglandins while exerting antiestrogenic protection.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Multiple individual components of this claim are confirmed: aspirin genuinely suppresses inflammation and inhibits COX-mediated prostaglandin synthesis; prostaglandins (PGE2) stimulate Ca2+-dependent astrocytic glutamate release in brain slices ([Bezzi et al., 1998, Nature](https://pubmed.ncbi.nlm.nih.gov/9440691/)) and PGA1/PGE1 elevate ubiquitin and beta-amyloid in cultured neuroblastoma cells ([Prasad et al., 1998, In Vitro Cell Dev Biol Anim](https://pubmed.ncbi.nlm.nih.gov/9557945/)); observational epidemiology in the 1990s consistently reported an association between NSAID/aspirin use and lower Alzheimer's disease prevalence ([McGeer et al., 1996, Neurology](https://pubmed.ncbi.nlm.nih.gov/8757015/); [Stewart et al., 1997, Neurology](https://pubmed.ncbi.nlm.nih.gov/9065537/)); and a small double-blind RCT (n=55) found low-dose aspirin (100 mg/d for 6 weeks) modestly lowered serum estradiol in postmenopausal women (-3.5 vs +1.5 pg/mL, P=0.002; [Oghazian et al., 2022, BMC Pharmacol Toxicol](https://pubmed.ncbi.nlm.nih.gov/35581629/)). However, Peat's overarching clinical inference that aspirin prevents Alzheimer's disease or dementia was **refuted by definitive randomized prevention trials**. In the landmark **ASPREE** double-blind RCT (n=19,114 healthy older adults aged >=65–70 followed a median 4.7 years), daily 100 mg aspirin failed to reduce all-cause dementia (HR 1.03, 95% CI 0.91–1.17), clinically probable Alzheimer's disease (HR 0.96, 95% CI 0.74–1.24), mild cognitive impairment (HR 1.12, 95% CI 0.92–1.37), or cognitive decline ([Ryan et al., 2020, Neurology](https://pubmed.ncbi.nlm.nih.gov/32213642/)). Similarly, the ADAPT NSAID prevention trial (n=2,528) showed early harm/no overall protection against AD ([Breitner et al., 2011, Alzheimers Dement](https://pubmed.ncbi.nlm.nih.gov/21784351/)).",
+      "mechanism_rationale": "Aspirin indeed inhibits cyclooxygenase (COX-1/COX-2) prostaglandin synthesis, and COX-2/PGE2 suppression can modestly lower aromatase-derived postmenopausal estradiol ([Oghazian et al., 2022, BMC Pharmacol Toxicol](https://pubmed.ncbi.nlm.nih.gov/35581629/)). However, Peat's proposed neuroprotective mechanism is only partially right and is **directly contradicted by two of his own cited experimental studies**: in mouse MPTP neurotoxicity, [Aubin et al. (1998, J Neurochem)](https://pubmed.ncbi.nlm.nih.gov/9751197/) explicitly ruled out cyclooxygenase inhibition—because four potent COX inhibitors (diclofenac, ibuprofen, indomethacin, paracetamol) were completely ineffective—and attributed aspirin/salicylate protection to hydroxyl radical scavenging; likewise, [Asanuma et al. (2001, J Neurochem)](https://pubmed.ncbi.nlm.nih.gov/11259508/) showed COX inhibitors ibuprofen and naproxen failed against NO-donor neuronal apoptosis and attributed aspirin's protection to direct nitric-oxide radical scavenging without affecting iNOS. Furthermore, microglial prostaglandins include neuroprotective as well as neurotoxic mediators ([Minghetti & Levi, 1998, Prog Neurobiol](https://pubmed.ncbi.nlm.nih.gov/9460796/)), COX-inhibiting trials failed clinically in AD ([Ryan et al., 2020, Neurology](https://pubmed.ncbi.nlm.nih.gov/32213642/)), and no clinical evidence supports an 'antiestrogenic' mechanism preventing dementia.",
+      "field_first_primary_year": 1996,
+      "field_consensus_year": 2020,
+      "timing_vs_field": "concurrent",
+      "timing_rationale": "Peat's 1995–2006 assertions aligned concurrently with the active mid-1990s observational NSAID–Alzheimer's literature ([McGeer et al., 1996, Neurology](https://pubmed.ncbi.nlm.nih.gov/8757015/); [Stewart et al., 1997, Neurology](https://pubmed.ncbi.nlm.nih.gov/9065537/)) and mechanistic prostaglandin-neurotoxicity proposals ([Prasad et al., 1998, Proc Soc Exp Biol Med](https://pubmed.ncbi.nlm.nih.gov/9790168/)), before subsequent randomized prevention trials (ADAPT; [Breitner et al., 2011, Alzheimers Dement](https://pubmed.ncbi.nlm.nih.gov/21784351/)) and ASPREE ([Ryan et al., 2020, Neurology](https://pubmed.ncbi.nlm.nih.gov/32213642/)) overturned clinical efficacy.",
+      "own_source_contradiction_note": "[SRC-2965] Aubin et al. (1998, PMID 9751197) explicitly concluded that aspirin's neuroprotection in MPTP mice is unlikely to be mediated by cyclooxygenase inhibition (diclofenac, ibuprofen, indomethacin, and paracetamol all failed), implicating hydroxyl radical scavenging instead. [SRC-2964] Asanuma et al. (2001, PMID 11259508) likewise found COX inhibitors ibuprofen and naproxen failed against NO-donor neurotoxicity and attributed aspirin's protection to direct NO-radical scavenging.",
+      "evidence": [
+        {
+          "citation_label": "Ryan et al., 2020, Neurology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32213642/",
+          "doi": "10.1212/WNL.0000000000009277",
+          "pmid": "32213642",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "ASPREE double-blind RCT (n=19,114 older adults, 4.7 yr median): 100 mg/d aspirin did not reduce dementia (HR 1.03), probable AD (HR 0.96), MCI (HR 1.12), or cognitive decline.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Breitner et al., 2011, Alzheimers Dement",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21784351/",
+          "doi": "10.1016/j.jalz.2010.12.014",
+          "pmid": "21784351",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "ADAPT RCT (n=2,528): celecoxib and naproxen showed early excess AD risk during treatment and no overall net prevention.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "McGeer et al., 1996, Neurology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8757015/",
+          "doi": "10.1212/wnl.47.2.425",
+          "pmid": "8757015",
+          "pub_year": 1996,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "establishes_timeline",
+          "notes": "1996 meta-analysis of 17 observational studies reporting inverse association between arthritis/NSAIDs and AD prevalence.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Stewart et al., 1997, Neurology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9065537/",
+          "doi": "10.1212/wnl.48.3.626",
+          "pmid": "9065537",
+          "pub_year": 1997,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Baltimore Longitudinal Study of Aging observational cohort reporting lower AD risk with NSAID (RR 0.40 >=2 yr) and aspirin (RR 0.74) use.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Oghazian et al., 2022, BMC Pharmacol Toxicol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35581629/",
+          "doi": "10.1186/s40360-022-00571-9",
+          "pmid": "35581629",
+          "pub_year": 2022,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Double-blind RCT (n=55 postmenopausal women) finding 100 mg/d aspirin for 6 weeks modestly lowered serum estradiol (-3.5 vs +1.5 pg/mL, P=0.002).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bezzi et al., 1998, Nature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9440691/",
+          "doi": "10.1038/34651",
+          "pmid": "9440691",
+          "pub_year": 1998,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Demonstrated PGE2 mediates Ca2+-dependent astrocytic glutamate release blocked by PG-synthesis inhibitors.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Prasad et al., 1998, In Vitro Cell Dev Biol Anim",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9557945/",
+          "doi": "10.1007/s11626-998-0133-7",
+          "pmid": "9557945",
+          "pub_year": 1998,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Showed PGA1/PGE1 increase intracellular ubiquitin and beta-amyloid in cultured neuroblastoma cells.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Prasad et al., 1998, Proc Soc Exp Biol Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9790168/",
+          "doi": "10.3181/00379727-219-44323",
+          "pmid": "9790168",
+          "pub_year": 1998,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "1998 hypothesis review proposing prostaglandins as AD neurotoxins and NSAIDs+antioxidants for prevention.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Aubin et al., 1998, J Neurochem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9751197/",
+          "doi": "10.1046/j.1471-4159.1998.71041635.x",
+          "pmid": "9751197",
+          "pub_year": 1998,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's own cited source: ruled out COX/prostaglandin inhibition in aspirin neuroprotection against MPTP (other COX inhibitors failed), implicating hydroxyl radical scavenging.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Asanuma et al., 2001, J Neurochem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11259508/",
+          "doi": "10.1046/j.1471-4159.2001.00205.x",
+          "pmid": "11259508",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's own cited source: showed COX inhibitors ibuprofen/naproxen failed against NO-donor neurotoxicity and attributed aspirin protection to direct NO radical scavenging.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Minghetti & Levi, 1998, Prog Neurobiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9460796/",
+          "doi": "10.1016/s0301-0082(97)00052-x",
+          "pmid": "9460796",
+          "pub_year": 1998,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's own cited review noting some microglial prostaglandins are neuroprotective rather than uniformly neurotoxic.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Ryan[au] AND ASPREE AND aspirin AND dementia AND 2020[dp]",
+          "result_count": 2,
+          "summary": "Retrieved ASPREE 2020 Neurology RCT (PMID 32213642, n=19,114) refuting aspirin prevention of AD/dementia."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(McGeer[au] AND 1996[dp] AND Neurology[ta] AND Alzheimer) OR (Stewart[au] AND 1997[dp] AND Neurology[ta] AND NSAID AND Alzheimer)",
+          "result_count": 2,
+          "summary": "Retrieved McGeer 1996 and Stewart 1997 observational AD/NSAID landmark studies."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "aspirin[ti] AND (estrogen[ti] OR estradiol[ti] OR aromatase[ti]) AND (\"randomized\" OR \"clinical trial\" OR \"postmenopausal\")",
+          "result_count": 4,
+          "summary": "Retrieved Oghazian et al. 2022 RCT showing modest estradiol reduction with 100 mg/d aspirin."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0482",
+      "proposed_mechanism": "Because new enzyme synthesis requires >=30 minutes, estrogen's immediate (<30 min) induction of water uptake, lipogenesis, and lactate occurs via direct activation of existing pyridine-nucleotide transhydrogenases / 17beta-estradiol dehydrogenases that divert electrons for hypoxic growth/repair, terminated by progesterone.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "animal_in_vivo",
+      "confidence": "high",
+      "phenomenon_rationale": "Estrogen indisputably initiates rapid, transcription-independent (nongenomic/extranuclear) cellular events within minutes—well before new protein synthesis—including cytosolic Ca2+ mobilization, cytosolic kinase phosphorylation (MAPK, PI3K/AKT, Src), eNOS activation, and rapid uterine microvascular permeability/imbibition ([Improta-Brears et al., 1999, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/10200323/); [Levin, 2009, Trends Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/19783454/); [Kazi et al., 2009, Biol Reprod](https://pubmed.ncbi.nlm.nih.gov/19420388/)), and progesterone physiologically opposes estrogen-stimulated uterine edema and proliferation. However, Peat's overarching bioenergetic characterization—that estrogen shifts cells away from oxidative respiration toward inefficient hypoxic lactic-acid glycolysis—is contradicted by mitochondrial endocrinology: physiological 17beta-estradiol *enhances* oxidative phosphorylation, mitochondrial complex IV activity, and bioenergetic efficiency in brain and metabolic tissues ([Irwin et al., 2008, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/18292191/); [Simpkins et al., 2008, Mol Cell Endocrinol](https://pubmed.ncbi.nlm.nih.gov/18571833/)).",
+      "mechanism_rationale": "Peat's proposed mechanism—that estrogen acts independently of estrogen receptors by directly activating pyridine-nucleotide transhydrogenases or 17beta-estradiol dehydrogenases as redox electron shuttles—is definitively refuted. Although Claude Villee and Paul Talalay proposed estradiol-dependent transhydrogenation in human placental extracts in the late 1950s–1960s ([Hagerman & Villee, 1965, Biochem J](https://pubmed.ncbi.nlm.nih.gov/14333550/)), Elwood Jensen & Herbert Jacobson's 1962 tritiated-estradiol tracing experiments demonstrated that physiological estradiol acts in rat target tissues without undergoing redox conversion, launching the estrogen receptor paradigm. Crucially, modern molecular endocrinology proved that rapid (<30 min) extranuclear estrogen effects—including Ca2+ mobilization, MAPK/PI3K/AKT activation, and uterine edema—are mediated by **membrane- and cytoplasm-localized estrogen receptors (ERalpha, ERbeta)** and GPER1, not transhydrogenases, and are abolished by the pure ER antagonist ICI 182,780 ([Evinger & Levin, 2005, Steroids](https://pubmed.ncbi.nlm.nih.gov/15862818/); [Levin, 2009, Trends Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/19783454/); [Kazi et al., 2009, Biol Reprod](https://pubmed.ncbi.nlm.nih.gov/19420388/)). Strikingly, Peat's own bibliography source [Cortez et al. (2010, Minerva Ginecol)](https://pubmed.ncbi.nlm.nih.gov/21079578/) explicitly reviews extranuclear rapid signaling as cytoplasmic/membrane **ERalpha** kinase signaling with zero mention of transhydrogenases, and [Improta-Brears et al. (1999, Proc Natl Acad Sci U S A)](https://pubmed.ncbi.nlm.nih.gov/10200323/) similarly demonstrated endogenous ER dependence.",
+      "field_first_primary_year": 1962,
+      "field_consensus_year": 2005,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Although rapid nongenomic estrogen signaling was an actively expanding mainstream frontier during 1995–2006, Peat's mechanistic resurrection of the 1958–1965 estradiol-transhydrogenase hypothesis ([Hagerman & Villee, 1965, Biochem J](https://pubmed.ncbi.nlm.nih.gov/14333550/)) against Jensen's receptor model had been superseded decades earlier, and by 1999–2005 membrane ERalpha/ERbeta signaling (rather than direct transhydrogenase catalysis) had already been established ([Improta-Brears et al., 1999, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/10200323/); [Evinger & Levin, 2005, Steroids](https://pubmed.ncbi.nlm.nih.gov/15862818/)).",
+      "own_source_contradiction_note": "[SRC-0605] Cortez et al. (2010, PMID 21079578, PMC3729592) is cited non-adversarially in cancer-disorder-energy yet explicitly demonstrates that rapid extranuclear estrogen signaling operates through cytoplasmic/membrane ERalpha activating Src/MAPK/AKT/PI3K kinases, directly contradicting Peat's receptor-independent transhydrogenase mechanism.",
+      "evidence": [
+        {
+          "citation_label": "Levin, 2009, Trends Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19783454/",
+          "doi": "10.1016/j.tem.2009.06.009",
+          "pmid": "19783454",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Authoritative review establishing that rapid extranuclear estrogen actions operate via plasma-membrane ERalpha/ERbeta and organelle ER pools.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Evinger & Levin, 2005, Steroids",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15862818/",
+          "doi": "10.1016/j.steroids.2005.02.015",
+          "pmid": "15862818",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Defines structural requirements (Ser522, caveolin-1) for plasma-membrane ERalpha localization and rapid E2 signaling.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Cortez et al., 2010, Minerva Ginecol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21079578/",
+          "doi": null,
+          "pmid": "21079578",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's own cited review establishing ERalpha-mediated extranuclear kinase signaling with zero involvement of transhydrogenases.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Improta-Brears et al., 1999, Proc Natl Acad Sci U S A",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10200323/",
+          "doi": "10.1073/pnas.96.8.4686",
+          "pmid": "10200323",
+          "pub_year": 1999,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Demonstrated rapid transcription-independent E2 Ca2+ mobilization and MAPK activation requiring endogenous ER.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kazi et al., 2009, Biol Reprod",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19420388/",
+          "doi": "10.1095/biolreprod.109.076117",
+          "pmid": "19420388",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Proved rapid E2 activation of PI3K/AKT, HIF-1alpha, and Vegfa underlying uterine edema is initiated via membrane ESR1 and blocked by ICI 182,780.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hagerman & Villee, 1965, Biochem J",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14333550/",
+          "doi": "10.1042/bj0950150",
+          "pmid": "14333550",
+          "pub_year": 1965,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Historical 1965 placental transhydrogenase kinetic study representing the pre-receptor hypothesis Peat revived.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Irwin et al., 2008, Endocrinology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18292191/",
+          "doi": "10.1210/en.2007-1227",
+          "pmid": "18292191",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Demonstrated 17beta-estradiol enhances rather than suppresses mitochondrial oxidative phosphorylation and complex IV activity.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Simpkins et al., 2008, Mol Cell Endocrinol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18571833/",
+          "doi": "10.1016/j.mce.2008.04.013",
+          "pmid": "18571833",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Reviews estradiol enhancement of mitochondrial respiration via mitochondrial ERbeta.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Levin[au] AND (\"extranuclear\" OR \"membrane\") AND \"estrogen receptor\" AND \"review\"[pt]",
+          "result_count": 6,
+          "summary": "Retrieved Levin 2009 Trends Endocrinol Metab and Evinger & Levin 2005 Steroids establishing membrane ERalpha/ERbeta rapid signaling."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "estradiol AND transhydrogenase AND (Talalay[au] OR Villee[au] OR Jensen[au] OR \"17beta-hydroxysteroid\")",
+          "result_count": 4,
+          "summary": "Retrieved Hagerman & Villee 1965 Biochem J documenting the historical placental transhydrogenase model."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Kazi[au] AND Koos[au] AND estradiol AND VEGF AND uterus",
+          "result_count": 3,
+          "summary": "Retrieved Kazi et al. 2007 Endocrinology and 2009 Biol Reprod proving membrane ESR1/PI3K/VEGF mediates rapid uterine edema."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0814",
+      "proposed_mechanism": "By increasing cellular water content and disordering intracellular water structure, estrogen erases differentiated cellular states and drives proliferation into stem-like precursors that undergo recycling/cell death when energetic support fails.",
+      "phenomenon_status": "refuted",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "animal_in_vivo",
+      "confidence": "high",
+      "phenomenon_rationale": "While estrogen undeniably triggers rapid uterine tissue water uptake (microvascular edema/imbibition) and stimulates epithelial proliferation in reproductive target organs, Peat's overarching biophysical thesis—that estrogen acts by 'melting' or disordering structured intracellular water to erase cellular differentiation and generate stem-like precursors (analogous to Zotin's entropic oogenesis)—is refuted by both modern cellular water biophysics and molecular endocrinology. First, model-independent magnetic relaxation dispersion (2H NMR) measurements across living cells resolved the historical Cope/Damadian/Ling controversy by proving that ~85% of intracellular water ALREADY exhibits bulk-like picosecond dynamics, with only the ~15% first hydration layer directly contacting biomolecular surfaces modestly slowed ([Persson & Halle, 2008, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/18436650/)); thus normal differentiated cells do not contain an 'ice-like' bulk water lattice that estrogen can 'melt.' Second, rather than universally erasing differentiation into undifferentiated stem cells, physiological estrogen drives lineage-specific maturation and differentiated tissue maintenance (such as endometrial gland differentiation, mammary ductal morphogenesis, and bone matrix preservation). Third, elevated tumor NMR relaxation times noted by [Damadian (1971, Science)](https://pubmed.ncbi.nlm.nih.gov/5544870/) largely reflect increased total tissue hydration/extracellular edema and lower macromolecular crowding rather than an estrogen-driven water-phase dedifferentiation switch.",
+      "mechanism_rationale": "Peat's proposed mechanism—direct biophysical disordering of intracellular water structure driving water uptake and differentiation erasure—is replaced by verified molecular signaling. Classic estrogen-induced uterine water imbibition and edema are proven in vivo to result from rapid membrane/nuclear **ERalpha** activation of the **PI3K/AKT** pathway, recruiting ERalpha and HIF-1alpha to the **VEGF-A** promoter to increase microvascular permeability; blocking either ERalpha (ICI 182,780) or PI3K (wortmannin/LY294002) completely abolishes estrogen-induced VEGF expression and uterine edema ([Kazi & Koos, 2007, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/17272396/); [Kazi et al., 2009, Biol Reprod](https://pubmed.ncbi.nlm.nih.gov/19420388/)). Because ~85% of intracellular water already has bulk-like dynamics ([Persson & Halle, 2008, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/18436650/)), bulk cell-water 'melting' cannot serve as estrogen's causal transduction mechanism.",
+      "field_first_primary_year": 1969,
+      "field_consensus_year": 2008,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Peat's 1971–2007 water-melting dedifferentiation model synthesized minority mid-century structured-water NMR interpretations ([Cope, 1969, Biophys J](https://pubmed.ncbi.nlm.nih.gov/5780710/); [Damadian, 1971, Science](https://pubmed.ncbi.nlm.nih.gov/5544870/)) with Zotin's irreversible-thermodynamics speculations into an idiosyncratic theory that mainstream endocrinology and biophysics never adopted and that was decisively superseded by receptor-mediated PI3K/VEGF edema physiology ([Kazi & Koos, 2007, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/17272396/)) and multiscale cell-water NMR ([Persson & Halle, 2008, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/18436650/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Persson & Halle, 2008, Proc Natl Acad Sci U S A",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18436650/",
+          "doi": "10.1073/pnas.0709585105",
+          "pmid": "18436650",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Wide-field 2H NMR in living cells proved ~85% of intracellular water already has bulk-like dynamics, refuting bulk structured-cell-water 'melting' theories.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kazi & Koos, 2007, Endocrinology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17272396/",
+          "doi": "10.1210/en.2006-1394",
+          "pmid": "17272396",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Proved in vivo that E2-induced uterine VEGF expression and uterine edema require PI3K/Akt activation and ERalpha/HIF-1alpha recruitment, blocked by PI3K inhibitors.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kazi et al., 2009, Biol Reprod",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19420388/",
+          "doi": "10.1095/biolreprod.109.076117",
+          "pmid": "19420388",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Proved rapid E2 uterine PI3K/AKT/HIF-1alpha/Vegfa permeability signaling is mediated by membrane ESR1 and completely blocked by ICI 182,780.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Cope, 1969, Biophys J",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/5780710/",
+          "doi": "10.1016/S0006-3495(69)86388-5",
+          "pmid": "5780710",
+          "pub_year": 1969,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Historical 1969 D2O NMR paper proposing structured muscle/brain water (later reinterpreted via fast-exchange hydration models).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Damadian, 1971, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/5544870/",
+          "doi": "10.1126/science.171.3976.1151",
+          "pmid": "5544870",
+          "pub_year": 1971,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Historical 1971 Science report of prolonged NMR T1/T2 relaxation times in malignant rat tumors.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Persson[au] AND Halle[au] AND \"cell water\" AND PNAS) OR (\"intracellular water\" AND \"bulk water\" AND \"fast exchange\" AND NMR)",
+          "result_count": 2,
+          "summary": "Retrieved Persson & Halle 2008 PNAS (PMID 18436650) proving ~85% of cell water has bulk-like dynamics."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Kazi[au] AND Koos[au] AND estradiol AND VEGF AND uterus",
+          "result_count": 3,
+          "summary": "Retrieved Kazi & Koos 2007 Endocrinology and Kazi et al. 2009 Biol Reprod establishing ESR1/PI3K/HIF-1alpha/VEGF mechanism of estrogenic uterine edema."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0541",
+      "proposed_mechanism": "Calcium or magnesium deficiency (and estrogen/serotonin-elevated prolactin) triggers PTH secretion, which removes calcium from bone, drives intracellular calcium accumulation, elevates platelet calcium, and mutually stimulates IL-6 and serotonin secretion to promote inflammatory tissue fibrosis, erythropoietic/marrow anemia, hypercoagulation, polyuric dehydration, neuromuscular paralysis, and antimetabolic aging/diabetes.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Several classical and cardiometabolic links to parathyroid hormone (PTH) excess are genuine: dietary calcium or vitamin D deficiency triggers secondary PTH elevation that mobilizes bone calcium ([Bilezikian et al., 2022, J Bone Miner Res](https://pubmed.ncbi.nlm.nih.gov/36245251/)); primary hyperparathyroidism (PHPT) elevates inflammatory biomarkers such as IL-6 and hs-CRP ([Emam et al., 2012, Med Princ Pract](https://pubmed.ncbi.nlm.nih.gov/22179481/)) and correlates with metabolic syndrome, hypertension, cardiovascular disease, and modestly higher type 2 diabetes risk ([Ahlström et al., 2009, Clin Endocrinol (Oxf)](https://pubmed.ncbi.nlm.nih.gov/19250270/); [Hjelmesaeth et al., 2009, Cardiovasc Diabetol](https://pubmed.ncbi.nlm.nih.gov/19187564/); 200,464-person cohort showing PHPT increased hypertension AHR 1.22, CVD AHR 1.28, and T2D AHR 1.07, while parathyroidectomy lowered *incident* T2D AHR 0.56; [Tsur et al., 2025, JAMA Netw Open](https://pubmed.ncbi.nlm.nih.gov/41269693/)); and severe PHPT/hypercalcemia causes polyuria/dehydration, neuromuscular weakness, and marrow fibrosis/anemia in advanced disease. However, major pillars of Peat's thesis are **refuted**: (1) **magnesium deficiency does NOT elevate PTH—severe hypomagnesemia directly IMPAIRS/SUPPRESSES PTH secretion**, producing functional hypoparathyroidism and hypocalcemia ([Rude et al., 1978, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/263326/); [Tahara & Nishizawa, 2007, Clin Calcium](https://pubmed.ncbi.nlm.nih.gov/17660616/)); (2) **parathyroidectomy does not 'eliminate diabetes'**—international PHPT guidelines do not list diabetes as a surgical indication ([Bilezikian et al., 2022, J Bone Miner Res](https://pubmed.ncbi.nlm.nih.gov/36245251/)), a 2023 Cochrane review of 8 RCTs (n=447) found high uncertainty for non-biochemical outcomes ([Pappachan et al., 2023, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/36883976/)), and even the 2025 observational cohort showed reduced new-onset T2D incidence rather than cure of established diabetes ([Tsur et al., 2025, JAMA Netw Open](https://pubmed.ncbi.nlm.nih.gov/41269693/)); and (3) three of Peat's own cited papers directly contradict his specific pathology claims—[Yuan et al. (2012, PLoS Genet)](https://pubmed.ncbi.nlm.nih.gov/22615584/) showed Klotho-/- mice have *suppressed* PTH and PTH deletion failed to prevent lethal kidney/lung soft-tissue calcification, [Soilu-Hänninen et al. (2008, J Neurol Neurosurg Psychiatry)](https://pubmed.ncbi.nlm.nih.gov/17578859/) found 62% of MS remissions still had iPTH >20 ng/L and MS patients had *blunted* winter PTH responses, and [Kuwabara et al. (2009, Osteoporos Int)](https://pubmed.ncbi.nlm.nih.gov/18825300/) showed IBD malabsorption caused secondary PTH elevation rather than PTH driving IBD inflammation.",
+      "mechanism_rationale": "Parts of the classical endocrine cascade are accurate: hypocalcemia stimulates CaSR-mediated PTH release, driving osteoclastic bone resorption, intracellular Ca2+ influx in target cells, osteoblastic IL-6 release, and hypercalcemic nephrogenic polyuria ([Bilezikian et al., 2022, J Bone Miner Res](https://pubmed.ncbi.nlm.nih.gov/36245251/)). However, key elements of Peat's proposed mechanism fail: (1) magnesium depletion impairs rather than stimulates PTH release ([Rude et al., 1978, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/263326/)); (2) Peat's grand unified positive-feedback loop uniting PTH with estrogen, prolactin, and mast-cell serotonin to drive systemic tissue fibrosis, platelet hypercoagulation, MS relapses, and diabetes lacks clinical validation; and (3) both [Kuwabara et al. (2009, Osteoporos Int)](https://pubmed.ncbi.nlm.nih.gov/18825300/) (malabsorption -> secondary PTH, not PTH -> lipolytic inflammation) and [Yuan et al. (2012, PLoS Genet)](https://pubmed.ncbi.nlm.nih.gov/22615584/) (Klotho-/- calcification occurred under suppressed PTH and persisted after PTH knockout) directly negate Peat's causal direction.",
+      "field_first_primary_year": 1978,
+      "field_consensus_year": 2022,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "While classical PTH skeletal/renal physiology was long established and observational PHPT–metabolic syndrome correlations appeared in 2009–2025 ([Ahlström et al., 2009, Clin Endocrinol (Oxf)](https://pubmed.ncbi.nlm.nih.gov/19250270/); [Tsur et al., 2025, JAMA Netw Open](https://pubmed.ncbi.nlm.nih.gov/41269693/)), Peat's 2002–2010 thesis framing PTH—via Ca/Mg deficiency and serotonin/prolactin/estrogen feedback loops—as a universal driver of tissue fibrosis, MS relapses, and curable diabetes has never been adopted by endocrine guidelines ([Bilezikian et al., 2022, J Bone Miner Res](https://pubmed.ncbi.nlm.nih.gov/36245251/)), and his magnesium-deficiency-raises-PTH assertion conflicted with human physiology established in 1978 ([Rude et al., 1978, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/263326/)).",
+      "own_source_contradiction_note": "[SRC-3512] Yuan et al. (2012, PMID 22615584, PMC3355080) directly contradicts both phenomenon and mechanism: Klotho-/- mice have SUPPRESSED (not elevated) PTH, and PTH deletion failed to prevent severe kidney/lung soft-tissue calcifications from which all Kl-/-;PTH-/- mice still died <16 weeks. [SRC-1344] Kuwabara et al. (2009, PMID 18825300) inverts Peat's causal arrow (IBD malabsorption caused vitamin K/D deficiency and secondary PTH rise, not PTH causing inflammation/lipolysis). [SRC-3731] Soilu-Hänninen et al. (2008, PMID 17578859) negates 'remissions consistently occur at low PTH' (62% of remissions had iPTH >20 ng/L, and MS patients had blunted winter PTH).",
+      "evidence": [
+        {
+          "citation_label": "Rude et al., 1978, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/263326/",
+          "doi": "10.1210/jcem-47-4-800",
+          "pmid": "263326",
+          "pub_year": 1978,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Landmark human physiological study proving magnesium deficiency IMPAIRS PTH secretion (magnesium infusion acutely restored PTH release in hypomagnesemic patients).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Tahara & Nishizawa, 2007, Clin Calcium",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17660616/",
+          "doi": null,
+          "pmid": "17660616",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Reviews mechanism by which intracellular magnesium depletion impairs parathyroid hormone secretion causing functional hypoparathyroidism.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bilezikian et al., 2022, J Bone Miner Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36245251/",
+          "doi": "10.1002/jbmr.4677",
+          "pmid": "36245251",
+          "pub_year": 2022,
+          "source_tier": "regulator_document",
+          "stance": "qualifies_phenomenon",
+          "notes": "Fifth International Workshop PHPT consensus guidelines defining classical skeletal/renal manifestations and surgical indications (diabetes is not a surgical indication).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Pappachan et al., 2023, Cochrane Database Syst Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36883976/",
+          "doi": "10.1002/14651858.CD013035.pub2",
+          "pmid": "36883976",
+          "pub_year": 2023,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Cochrane systematic review of 8 PHPT RCTs (n=447): confirms 99% biochemical cure with parathyroidectomy but high uncertainty for cardiometabolic/morbidity outcomes.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Tsur et al., 2025, JAMA Netw Open",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41269693/",
+          "doi": "10.1001/jamanetworkopen.2025.44623",
+          "pmid": "41269693",
+          "pub_year": 2025,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "200,464-person retrospective cohort showing PHPT modestly increased HTN (AHR 1.22), CVD (AHR 1.28), and T2D (AHR 1.07), and parathyroidectomy reduced incident T2D (AHR 0.56) rather than curing established diabetes.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Emam et al., 2012, Med Princ Pract",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22179481/",
+          "doi": "10.1159/000334588",
+          "pmid": "22179481",
+          "pub_year": 2012,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat's own cited study showing elevated hs-CRP and IL-6 correlated with PTH in asymptomatic PHPT.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ahlström et al., 2009, Clin Endocrinol (Oxf)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19250270/",
+          "doi": "10.1111/j.1365-2265.2009.03558.x",
+          "pmid": "19250270",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat's own cited PIVUS cohort (n=1,016) showing cross-sectional PTH correlation with MetS criteria.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hjelmesaeth et al., 2009, Cardiovasc Diabetol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19187564/",
+          "doi": "10.1186/1475-2840-8-7",
+          "pmid": "19187564",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's own cited study (n=1,017) showing PTH predicted MetS/BP independently of diabetes, with no PTH correlation to hyperglycemia and null multivariate association for vitamin D/Mg.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Yuan et al., 2012, PLoS Genet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22615584/",
+          "doi": "10.1371/journal.pgen.1002726",
+          "pmid": "22615584",
+          "pub_year": 2012,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Peat's own cited source: Klotho-/- mice had suppressed PTH and PTH deletion failed to rescue severe kidney/lung soft-tissue calcifications.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kuwabara et al., 2009, Osteoporos Int",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18825300/",
+          "doi": "10.1007/s00198-008-0764-2",
+          "pmid": "18825300",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's own cited source: showed IBD malabsorption caused vitamin K/D deficiency, secondary PTH elevation, and low BMD—inverting Peat's causal claim.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Soilu-Hänninen et al., 2008, J Neurol Neurosurg Psychiatry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17578859/",
+          "doi": "10.1136/jnnp.2006.105320",
+          "pmid": "17578859",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Peat's own cited source: 62% of MS remissions had iPTH >20 ng/L and MS patients had blunted winter PTH responses.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"magnesium deficiency\"[ti] OR hypomagnesemia[ti]) AND (\"parathyroid hormone\"[ti] OR PTH[ti] OR hypoparathyroidism[ti])",
+          "result_count": 54,
+          "summary": "Retrieved Rude et al. 1978 JCEM (PMID 263326) and Tahara 2007 proving hypomagnesemia suppresses PTH secretion."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "parathyroidectomy AND (\"diabetes\" OR \"insulin resistance\") AND \"primary hyperparathyroidism\" AND (\"meta-analysis\" OR \"systematic review\" OR \"cohort\")",
+          "result_count": 56,
+          "summary": "Retrieved 2023 Cochrane PHPT review (PMID 36883976) and Tsur et al. 2025 JAMA Netw Open cohort (PMID 41269693)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"primary hyperparathyroidism\"[ti] AND (\"guidelines\"[ti] OR \"Bilezikian\"[au] OR \"cardiovascular\"[ti] OR \"anemia\"[ti]) AND (\"review\"[pt] OR \"consensus\")",
+          "result_count": 25,
+          "summary": "Retrieved Bilezikian et al. 2022 JBMR Fifth International Workshop PHPT guidelines (PMID 36245251)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0779",
+      "proposed_mechanism": "Progesterone opposes estrogen by decreasing nitric oxide formation and edema, strengthening the heartbeat (improving venous return and stroke volume), reducing peripheral arterial resistance independently of the endothelium (including by inhibiting calcium entry), and preventing coronary spasm, whereas estrogen weakens myocardial contraction, impairs diastolic relaxation, promotes vascular permeability/edema, elevates free fatty acids and endotoxemia, and promotes clotting and vasoconstriction.",
+      "phenomenon_status": "refuted",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "The core cardiovascular thesis—that progesterone is the true cardioprotective hormone accounting for women's premenopausal protection against heart attacks while estrogen is directly heart-toxic, pro-ischemic, and pro-hypertensive—is squarely refuted by landmark randomized trials and cardiovascular endocrinology. In the Women's Health Initiative RCTs (n=27,347), **conjugated equine estrogens alone** did NOT increase coronary heart disease (HR 0.94, 95% CI 0.78–1.14) and yielded *more favorable* myocardial infarction and all-cause mortality outcomes in younger postmenopausal women aged 50–59, whereas adding a progestin (**CEE + MPA**) *increased* CHD (initial HR 1.29, 95% CI 1.02–1.63; cumulative HR 1.18) and pulmonary embolism (HR 2.13; [Rossouw et al., 2002, JAMA](https://pubmed.ncbi.nlm.nih.gov/12117397/); [Manson et al., 2013, JAMA](https://pubmed.ncbi.nlm.nih.gov/24084921/)). In the **ELITE** RCT (n=643), oral 17beta-estradiol initiated within 6 years of menopause significantly slowed carotid atherosclerosis progression (0.0044 vs 0.0078 mm/yr, P=0.008; [Hodis et al., 2016, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/27028912/)), and in WHI-CACS estrogen alone significantly lowered coronary artery calcification ([Manson et al., 2007, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/17582069/)). Conversely, estrogen antagonists/aromatase inhibitors impair endothelial function and accelerate atherosclerotic risk ([Blaes et al., 2018, Curr Treat Options Cardiovasc Med](https://pubmed.ncbi.nlm.nih.gov/29707737/)). Meanwhile, a 2022 systematic review of bioidentical **micronized progesterone** found a neutral vascular profile with **zero clinical trial evidence that progesterone prevents myocardial infarction** ([Kaemmle et al., 2022, Climacteric](https://pubmed.ncbi.nlm.nih.gov/35112635/)). In aging men, a 24,109-participant mass-spectrometry IPD meta-analysis found **very low estradiol (<5.1 pmol/L)** and low testosterone—not elevated estrogen—predicted excess mortality ([Yeap et al., 2024, Ann Intern Med](https://pubmed.ncbi.nlm.nih.gov/38739921/)). Narrow real observations embedded in Peat's argument—that oral estrogen elevates venous thromboembolism and stroke risk ([FDA Premarin Labeling, NDA 004782](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=004782)), physiological testosterone augments adrenergic inotropy/lusitropy in rat myocardium ([Tsang et al., 2009, Am J Physiol Cell Physiol](https://pubmed.ncbi.nlm.nih.gov/19336623/)), and acute estradiol exerts negative lusitropism in isolated male rat hearts ([Filice et al., 2011, Cell Physiol Biochem](https://pubmed.ncbi.nlm.nih.gov/21865847/)) or negative inotropy in human myocardium at >10,000-fold supraphysiological micromolar concentrations ([Sitzler et al., 1996, Br J Pharmacol](https://pubmed.ncbi.nlm.nih.gov/8872355/))—do not establish clinical cardiotoxicity of endogenous estrogen or cardioprotection by progesterone.",
+      "mechanism_rationale": "Peat's proposed vascular/myocardial mechanism is inverted. Endogenous 17beta-estradiol relaxes arteries and protects against atherosclerosis precisely by activating **endothelial nitric oxide synthase (eNOS) and NO-mediated vasodilation**, improving lipid profiles, and inhibiting vascular smooth-muscle proliferation ([Mendelsohn & Karas, 1999, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/10362825/)); suppressing nitric oxide formation—Peat's proposed mechanism for progesterone—promotes rather than prevents vasoconstriction and coronary spasm. Furthermore, in Peat's own cited human myocardium study ([Sitzler et al., 1996, Br J Pharmacol](https://pubmed.ncbi.nlm.nih.gov/8872355/)), supraphysiological 17beta-estradiol (IC50 4.6–10.8 uM) antagonized the L-type Ca2+ channel agonist Bay K 8644 whereas progesterone (30 uM) had no significant effect on Ca2+-channel responses, and Csapó & Corner (1952) studied estrogen/progesterone antagonism of the staircase effect in rabbit *uterus* (where estrogen enhanced and progesterone suppressed staircase), not heart.",
+      "field_first_primary_year": 1999,
+      "field_consensus_year": 2002,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Before Peat's 2006 Wayback-verified essay, cardiovascular endocrinology had already established physiological estrogen's vasodilatory eNOS/NO and anti-atherogenic mechanisms ([Mendelsohn & Karas, 1999, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/10362825/)) and the Women's Health Initiative had already shown that combined estrogen-plus-progestin increased CHD while estrogen alone did not ([Rossouw et al., 2002, JAMA](https://pubmed.ncbi.nlm.nih.gov/12117397/); [Manson et al., 2013, JAMA](https://pubmed.ncbi.nlm.nih.gov/24084921/)). Subsequent trials (WHI-CACS 2007; ELITE 2016; Kaemmle 2022) further refuted Peat's cardioprotective-progesterone/heart-toxic-estrogen inversion.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Rossouw et al., 2002, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12117397/",
+          "doi": "10.1001/jama.288.3.321",
+          "pmid": "12117397",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "WHI estrogen+progestin RCT (n=16,608): CEE+MPA increased CHD (HR 1.29), stroke (HR 1.41), and PE (HR 2.13).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Manson et al., 2013, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24084921/",
+          "doi": "10.1001/jama.2013.278040",
+          "pmid": "24084921",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "WHI 13-year integrated overview (n=27,347): CEE alone had neutral overall CHD (HR 0.94) and favorable MI/mortality trend in ages 50–59, whereas CEE+MPA had worse CHD (HR 1.18).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hodis et al., 2016, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27028912/",
+          "doi": "10.1056/NEJMoa1505241",
+          "pmid": "27028912",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "ELITE RCT (n=643): oral 17beta-estradiol initiated <6 years postmenopause significantly slowed carotid intima-media thickness progression (P=0.008).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Manson et al., 2007, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17582069/",
+          "doi": "10.1056/NEJMoa071513",
+          "pmid": "17582069",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "WHI-CACS RCT substudy (n=1,064): conjugated equine estrogens alone significantly reduced coronary artery calcification in women aged 50–59.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Mendelsohn & Karas, 1999, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10362825/",
+          "doi": "10.1056/NEJM199906103402306",
+          "pmid": "10362825",
+          "pub_year": 1999,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Landmark NEJM review establishing physiological estrogen's rapid eNOS/NO vasodilatory and anti-atherosclerotic vascular protection.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kaemmle et al., 2022, Climacteric",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35112635/",
+          "doi": "10.1080/13697137.2021.2022644",
+          "pmid": "35112635",
+          "pub_year": 2022,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Systematic review of micronized progesterone cardiovascular outcomes: neutral VTE/stroke profile and no clinical trial evidence for MI prevention.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Blaes et al., 2018, Curr Treat Options Cardiovasc Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29707737/",
+          "doi": "10.1007/s11936-018-0637-8",
+          "pmid": "29707737",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Documents endothelial dysfunction and accelerated atherosclerotic changes caused by estrogen suppression/antagonists.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Yeap et al., 2024, Ann Intern Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38739921/",
+          "doi": "10.7326/M23-2781",
+          "pmid": "38739921",
+          "pub_year": 2024,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "IPD meta-analysis (n=24,109 men): very low estradiol (<5.1 pmol/L) and low testosterone—not high estrogen—predicted higher mortality.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Tsang et al., 2009, Am J Physiol Cell Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19336623/",
+          "doi": "10.1152/ajpcell.00193.2008",
+          "pmid": "19336623",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's own cited rat study showing physiological testosterone enhances adrenergic positive inotropy/lusitropy via RyR/SERCA/NCX.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Filice et al., 2011, Cell Physiol Biochem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21865847/",
+          "doi": "10.1159/000331712",
+          "pmid": "21865847",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's own cited isolated male rat heart study showing acute 17beta-E2 negative lusitropism via ERbeta/PI3K/eNOS/NO/phospholamban.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Sitzler et al., 1996, Br J Pharmacol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8872355/",
+          "doi": "10.1111/j.1476-5381.1996.tb15675.x",
+          "pmid": "8872355",
+          "pub_year": 1996,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's own cited human myocardium study: E2 negative inotropy occurred only at 4.6–10.8 uM (>10,000x physiological) via Ca2+-channel antagonism, while progesterone 30 uM had no Bay K 8644 effect.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "FDA Premarin Labeling, NDA 004782",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=004782",
+          "doi": null,
+          "pmid": null,
+          "pub_year": 2026,
+          "source_tier": "regulator_document",
+          "stance": "qualifies_phenomenon",
+          "notes": "FDA boxed warning documenting increased stroke, DVT, and PE with oral estrogens and increased MI with estrogen plus progestin."
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Manson[au] OR Rossouw[au]) AND \"Women's Health Initiative\" AND \"conjugated equine estrogens\" AND \"coronary\" AND (\"JAMA\"[ta] OR \"N Engl J Med\"[ta])",
+          "result_count": 7,
+          "summary": "Retrieved WHI 2002 JAMA (PMID 12117397) and Manson 2013 JAMA 13-yr overview (PMID 24084921)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Mendelsohn[au] AND Karas[au] AND estrogen AND cardiovascular) OR (Hodis[au] AND ELITE AND estradiol AND 2016[dp] AND \"N Engl J Med\"[ta])",
+          "result_count": 31,
+          "summary": "Retrieved Mendelsohn & Karas 1999 NEJM and ELITE 2016 NEJM (PMID 27028912)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "progesterone[ti] AND (\"cardiovascular\"[ti] OR \"coronary\"[ti] OR \"arrhythmia\"[ti] OR \"QT\"[ti]) AND (\"review\"[pt] OR \"clinical trial\"[pt])",
+          "result_count": 15,
+          "summary": "Retrieved Kaemmle et al. 2022 systematic review on micronized progesterone cardiovascular events (PMID 35112635)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0842",
+      "proposed_mechanism": "Cortisol promotes excitotoxic killing of brain cells (compounding estrogen's GABA reduction and estrogen/serotonin activation of excitatory amino acids), stimulates local estrogen formation in inflamed tissue, and catabolizes skeletal muscle into antithyroid/excitotoxic cysteine and tryptophan.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Chronic, severe hypercortisolism genuinely harms the brain, induces skeletal muscle catabolism, and stimulates peripheral aromatase. In rodents, prolonged high corticosterone accelerates hippocampal CA3 neuron loss and potentiates ischemic/excitotoxic injury ([Sapolsky et al., 1985, J Neurosci](https://pubmed.ncbi.nlm.nih.gov/3998818/); [Sapolsky & Pulsinelli, 1985, Science](https://pubmed.ncbi.nlm.nih.gov/4035356/)), and in humans with chronic Cushing's syndrome or prolonged systemic glucocorticoid exposure, neuroimaging consistently shows hippocampal/gray-matter volume reductions, white-matter abnormalities, and cognitive deficits ([Lupien et al., 2007, Brain Cogn](https://pubmed.ncbi.nlm.nih.gov/17466428/); [Bauduin et al., 2018, Curr Opin Endocrinol Diabetes Obes](https://pubmed.ncbi.nlm.nih.gov/29746308/); [Liu et al., 2022, Front Neuroendocrinol](https://pubmed.ncbi.nlm.nih.gov/36126747/); [Papakokkinou & Ragnarsson, 2023, Front Endocrinol (Lausanne)](https://pubmed.ncbi.nlm.nih.gov/37152946/)). Likewise, glucocorticoids robustly induce tissue aromatase (CYP19A1) in adipose and stromal cells ([Simpson, 2003, J Steroid Biochem Mol Biol](https://pubmed.ncbi.nlm.nih.gov/14623515/)) and catabolize skeletal muscle. However, Peat's central clinical warning—that glucocorticoid therapy is **likely to worsen brain damage in multiple sclerosis**—is **refuted** by randomized controlled trials, systematic reviews, and FDA regulatory approval. High-dose short-course **methylprednisolone** is FDA-approved for acute exacerbations of multiple sclerosis ([FDA Solu-Medrol Labeling, NDA 011856](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=011856)): a Cochrane meta-analysis of 6 double-blind RCTs (n=377) demonstrated a 63% reduction in risk of worsening or non-recovery at 5 weeks (OR 0.37, 95% CI 0.24–0.57; [Filippini et al., 2000, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/11034713/)), a parallel meta-analysis showed a 0.76-point EDSS recovery advantage ([Miller et al., 2000, Mult Scler](https://pubmed.ncbi.nlm.nih.gov/10962547/)), and subsequent RCT meta-analyses confirm safe short-term relapse acceleration via both IV and oral methylprednisolone ([Liu et al., 2017, PLoS One](https://pubmed.ncbi.nlm.nih.gov/29176905/)).",
+      "mechanism_rationale": "Peat's mechanistic account mixes established neuroendocrinology with unsubstantiated pathways. Established elements include glucocorticoid impairment of hippocampal neuronal glucose utilization sensitizing neurons to glutamatergic excitotoxicity and ischemia (partially mitigated by supplemental energy substrates; [Sapolsky, 1986, J Neurosci](https://pubmed.ncbi.nlm.nih.gov/3746406/); [Sapolsky et al., 1988, Brain Res](https://pubmed.ncbi.nlm.nih.gov/3401775/)) and glucocorticoid transcriptional activation of CYP19A1 aromatase via promoter I.4 in adipose/mesenchymal tissues ([Simpson, 2003, J Steroid Biochem Mol Biol](https://pubmed.ncbi.nlm.nih.gov/14623515/)). However: (1) Sapolsky's own in vitro work showed glucocorticoids alone did not acutely kill hippocampal neurons without a concurrent metabolic/excitotoxic insult ([Sapolsky et al., 1988, Brain Res](https://pubmed.ncbi.nlm.nih.gov/3401775/)); (2) in acute MS relapses, short-course pulse corticosteroids rapidly restore blood-brain-barrier integrity and suppress destructive autoimmune demyelination rather than worsening excitotoxic brain damage ([Filippini et al., 2000, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/11034713/)); and (3) no primary evidence supports Peat's claim that skeletal-muscle proteolysis releases 'antithyroid and excitotoxic tryptophan and cysteine' to damage the MS brain (indeed, glucocorticoids induce hepatic tryptophan 2,3-dioxygenase, tending to lower circulating tryptophan).",
+      "field_first_primary_year": 1985,
+      "field_consensus_year": 2000,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Sapolsky's rodent glucocorticoid neurotoxicity findings dated from 1985–1988 ([Sapolsky et al., 1985, J Neurosci](https://pubmed.ncbi.nlm.nih.gov/3998818/); [Sapolsky, 1986, J Neurosci](https://pubmed.ncbi.nlm.nih.gov/3746406/)), and both the Cochrane meta-analysis ([Filippini et al., 2000, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/11034713/)) and [Miller et al. (2000, Mult Scler)](https://pubmed.ncbi.nlm.nih.gov/10962547/) had already confirmed the clinical efficacy and short-term safety of high-dose methylprednisolone for acute MS exacerbations nearly a decade before Peat's 2009 Wayback-verified essay advising against steroids in MS.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Filippini et al., 2000, Cochrane Database Syst Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11034713/",
+          "doi": "10.1002/14651858.CD001331",
+          "pmid": "11034713",
+          "pub_year": 2000,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Cochrane meta-analysis of 6 double-blind RCTs (n=377): methylprednisolone/ACTH significantly reduced risk of worsening/non-recovery in acute MS relapses (OR 0.37, 95% CI 0.24–0.57).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Miller et al., 2000, Mult Scler",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10962547/",
+          "doi": "10.1177/135245850000600408",
+          "pmid": "10962547",
+          "pub_year": 2000,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Meta-analysis confirming high-dose methylprednisolone improved acute MS relapse EDSS recovery by 0.76 points vs placebo.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Liu et al., 2017, PLoS One",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29176905/",
+          "doi": "10.1371/journal.pone.0188644",
+          "pmid": "29176905",
+          "pub_year": 2017,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "RCT meta-analysis confirming efficacy and safety of oral and IV high-dose methylprednisolone for MS relapses.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "FDA Solu-Medrol Labeling, NDA 011856",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=011856",
+          "doi": null,
+          "pmid": null,
+          "pub_year": 2026,
+          "source_tier": "regulator_document",
+          "stance": "refutes_phenomenon",
+          "notes": "Official FDA indication approving methylprednisolone sodium succinate for acute exacerbations of multiple sclerosis."
+        },
+        {
+          "citation_label": "Sapolsky et al., 1985, J Neurosci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3998818/",
+          "doi": "10.1523/JNEUROSCI.05-05-01222.1985",
+          "pmid": "3998818",
+          "pub_year": 1985,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Demonstrated 3-month high-physiological corticosterone accelerates hippocampal CA3 neuron loss in rats.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Sapolsky & Pulsinelli, 1985, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/4035356/",
+          "doi": "10.1126/science.4035356",
+          "pmid": "4035356",
+          "pub_year": 1985,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Showed glucocorticoids potentiate post-ischemic neuronal injury in rat brain.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Sapolsky, 1986, J Neurosci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3746406/",
+          "doi": "10.1523/JNEUROSCI.06-08-02240.1986",
+          "pmid": "3746406",
+          "pub_year": 1986,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Demonstrated glucocorticoids endanger hippocampal neurons by impairing energy metabolism, partially reversed by mannose, beta-hydroxybutyrate, or glucose.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Sapolsky et al., 1988, Brain Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3401775/",
+          "doi": "10.1016/0006-8993(88)90180-1",
+          "pmid": "3401775",
+          "pub_year": 1988,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Showed corticosterone sensitized cultured hippocampal neurons to kainic acid/metabolic toxins (rescued by glucose) while not acutely killing neurons alone.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lupien et al., 2007, Brain Cogn",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17466428/",
+          "doi": "10.1016/j.bandc.2007.02.007",
+          "pmid": "17466428",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Reviews human cognitive and hippocampal impacts of exogenous and endogenous glucocorticoid excess.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bauduin et al., 2018, Curr Opin Endocrinol Diabetes Obes",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29746308/",
+          "doi": "10.1097/MED.0000000000000414",
+          "pmid": "29746308",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Reviews structural gray- and white-matter brain abnormalities in human Cushing's syndrome.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Liu et al., 2022, Front Neuroendocrinol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36126747/",
+          "doi": "10.1016/j.yfrne.2022.101033",
+          "pmid": "36126747",
+          "pub_year": 2022,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Reviews partially reversible gray-matter atrophy and white-matter alterations in human Cushing's disease.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Papakokkinou & Ragnarsson, 2023, Front Endocrinol (Lausanne)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37152946/",
+          "doi": "10.3389/fendo.2023.1163482",
+          "pmid": "37152946",
+          "pub_year": 2023,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Reviews reduced hippocampal, amygdala, and prefrontal volume and cognitive impairments in Cushing's syndrome.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Simpson, 2003, J Steroid Biochem Mol Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14623515/",
+          "doi": "10.1016/s0960-0760(03)00360-1",
+          "pmid": "14623515",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Establishes that glucocorticoids (with class 1 cytokines/TNFalpha) stimulate CYP19A1 aromatase transcription via promoter I.4 in adipose tissue and bone.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(methylprednisolone[ti] OR corticosteroids[ti]) AND \"multiple sclerosis\"[ti] AND (relapse OR exacerbations) AND (\"Cochrane Database Syst Rev\"[ta] OR \"meta-analysis\"[pt])",
+          "result_count": 4,
+          "summary": "Retrieved Filippini 2000 Cochrane review, Miller 2000 Mult Scler, and Liu 2017 meta-analysis confirming MS relapse efficacy."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"Cushing\"[ti] AND (brain[ti] OR hippocampal[ti] OR hippocampus[ti]) AND (volume OR atrophy) AND (\"review\"[pt] OR \"meta-analysis\")",
+          "result_count": 3,
+          "summary": "Retrieved Bauduin 2018, Liu 2022, and Papakokkinou 2023 reviews of human hypercortisolism brain atrophy."
+        },
+        {
+          "tool_or_db": "openfda_search.py",
+          "query": "--endpoint label --search 'openfda.brand_name:\"SOLU-MEDROL\"'",
+          "result_count": 1,
+          "summary": "Verified official FDA labeling for Solu-Medrol (NDA 011856)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0543",
+      "proposed_mechanism": null,
+      "phenomenon_status": "refuted",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Both halves of this claim are decisively refuted by landmark double-blind randomized controlled trials and FDA regulatory approvals. First, Peat's assertion that estrogen 'hadn't been shown to improve bone calcification and strength' is contradicted by five decades of controlled clinical trials: as early as 1976, a double-blind RCT proved that 5 years of estrogen therapy prevented postmenopausal bone mineral loss and increased bone mass ([Lindsay et al., 1976, Lancet](https://pubmed.ncbi.nlm.nih.gov/57448/)). Subsequently, the Women's Health Initiative RCTs (n=27,347) proved that estrogen plus progestin increased total hip BMD by 3.7% versus 0.14% with placebo (P<0.001) and reduced all clinical osteoporotic fractures by 24% (HR 0.76, 95% CI 0.69–0.83) and hip fractures by 34% (HR 0.66, 95% CI 0.45–0.98; [Rossouw et al., 2002, JAMA](https://pubmed.ncbi.nlm.nih.gov/12117397/); [Cauley et al., 2003, JAMA](https://pubmed.ncbi.nlm.nih.gov/14519707/)), with comparable hip-fracture reductions in the estrogen-alone trial ([Manson et al., 2013, JAMA](https://pubmed.ncbi.nlm.nih.gov/24084921/); [Cauley, 2015, Steroids](https://pubmed.ncbi.nlm.nih.gov/25555470/)). Prevention of postmenopausal osteoporosis is a long-standing FDA-approved indication for conjugated estrogens ([FDA Premarin Labeling, NDA 004782](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=004782)). Second, Peat's claim that estrogen increases soft-tissue calcification is directly inverted by randomized human imaging: in the WHI Coronary Artery Calcium Study (n=1,064 women aged 50–59 randomized to conjugated equine estrogens alone vs placebo for 7.4 years), estrogen **significantly reduced coronary artery calcified-plaque burden** (mean Agatston score 83.1 vs 123.1, P=0.02; OR 0.39 for severe CAC >300 among adherent women, P=0.004; [Manson et al., 2007, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/17582069/)). Peat's own cited cataract papers ([Hightower & Reddy, 1982, Invest Ophthalmol Vis Sci](https://pubmed.ncbi.nlm.nih.gov/7056640/); [Avarachan & Rawal, 1987, Indian J Ophthalmol](https://pubmed.ncbi.nlm.nih.gov/2977778/)) examined Ca2+/selenite-induced lens opacification without ever testing estrogen.",
+      "mechanism_rationale": "No canonical causal mechanism was proposed on this claim (mechanism_status='none_proposed'). Modern bone and vascular endocrinology establish that estrogen binds osteoblast and osteoclast ERalpha to inhibit RANKL-driven osteoclastogenesis, promote osteoclast apoptosis, and preserve trabecular and cortical bone mineralization and fracture resistance ([Cauley, 2015, Steroids](https://pubmed.ncbi.nlm.nih.gov/25555470/)), while simultaneously restraining vascular smooth-muscle calcification in early postmenopausal arteries ([Manson et al., 2007, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/17582069/)).",
+      "field_first_primary_year": 1976,
+      "field_consensus_year": 2003,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Randomized controlled proof that estrogen prevents postmenopausal bone loss dates back to 1976 ([Lindsay et al., 1976, Lancet](https://pubmed.ncbi.nlm.nih.gov/57448/)), and the definitive WHI hip-fracture and BMD RCTs were published in 2002–2003 ([Rossouw et al., 2002, JAMA](https://pubmed.ncbi.nlm.nih.gov/12117397/); [Cauley et al., 2003, JAMA](https://pubmed.ncbi.nlm.nih.gov/14519707/))—4 years before Peat's 2007 Wayback-verified essays claiming estrogen had not been shown to improve bone calcification and strength—and WHI-CACS further refuted estrogen-induced arterial calcification in 2007 ([Manson et al., 2007, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/17582069/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Lindsay et al., 1976, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/57448/",
+          "doi": "10.1016/s0140-6736(76)92217-0",
+          "pmid": "57448",
+          "pub_year": 1976,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Landmark 1976 double-blind RCT proving 5 years of estrogen prevented postmenopausal bone loss and increased bone mineral content.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Cauley et al., 2003, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14519707/",
+          "doi": "10.1001/jama.290.13.1729",
+          "pmid": "14519707",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "WHI fracture RCT (n=16,608): estrogen+progestin increased hip BMD by 3.7% (P<0.001) and reduced all clinical fractures (HR 0.76, 95% CI 0.69–0.83).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Rossouw et al., 2002, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12117397/",
+          "doi": "10.1001/jama.288.3.321",
+          "pmid": "12117397",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "WHI principal report showing 34% hip fracture reduction (HR 0.66, 95% CI 0.45–0.98) with estrogen+progestin.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Manson et al., 2013, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24084921/",
+          "doi": "10.1001/jama.2013.278040",
+          "pmid": "24084921",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "WHI integrated overview confirming hip fracture reductions in both CEE-alone and CEE+MPA randomized arms.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Cauley, 2015, Steroids",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25555470/",
+          "doi": "10.1016/j.steroids.2014.12.010",
+          "pmid": "25555470",
+          "pub_year": 2015,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Reviews estrogen as the key regulator of skeletal mineralization and fracture resistance in both women and men.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Manson et al., 2007, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17582069/",
+          "doi": "10.1056/NEJMoa071513",
+          "pmid": "17582069",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "WHI-CACS RCT substudy (n=1,064): estrogen-alone therapy significantly REDUCED coronary artery calcification (Agatston 83.1 vs 123.1, P=0.02; OR 0.39 for CAC >300 among adherent women).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "FDA Premarin Labeling, NDA 004782",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=004782",
+          "doi": null,
+          "pmid": null,
+          "pub_year": 2026,
+          "source_tier": "regulator_document",
+          "stance": "refutes_phenomenon",
+          "notes": "Official FDA indication approving conjugated estrogens for prevention of postmenopausal osteoporosis."
+        },
+        {
+          "citation_label": "Hightower & Reddy, 1982, Invest Ophthalmol Vis Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7056640/",
+          "doi": null,
+          "pmid": "7056640",
+          "pub_year": 1982,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Peat's own cited lens-calcium cataract study; never tested estrogen.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Avarachan & Rawal, 1987, Indian J Ophthalmol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2977778/",
+          "doi": null,
+          "pmid": "2977778",
+          "pub_year": 1987,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Peat's own cited selenite cataract study; never tested estrogen.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Lindsay[au] AND 1976[dp] AND Lancet[ta] AND (oestrogen OR estrogen)",
+          "result_count": 1,
+          "summary": "Retrieved Lindsay et al. 1976 Lancet RCT (PMID 57448)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Cauley[au] AND 2003[dp] AND JAMA[ta] AND \"Women's Health Initiative\" AND fracture",
+          "result_count": 1,
+          "summary": "Retrieved Cauley et al. 2003 JAMA WHI fracture & BMD RCT (PMID 14519707)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Manson[au] AND 2007[dp] AND \"N Engl J Med\"[ta] AND \"coronary-artery calcification\" AND estrogen",
+          "result_count": 1,
+          "summary": "Retrieved Manson et al. 2007 NEJM WHI-CACS RCT (PMID 17582069) showing estrogen lowered arterial calcification."
+        },
+        {
+          "tool_or_db": "openfda_search.py",
+          "query": "--endpoint label --search 'openfda.brand_name:\"PREMARIN\"'",
+          "result_count": 1,
+          "summary": "Verified official FDA osteoporosis prevention indication on Premarin NDA 004782."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0720",
+      "proposed_mechanism": "Bulk-forming foods accelerate bowel action to block enterohepatic reabsorption of excreted estrogens from the intestine, while avoiding hypothyroidism preserves hepatic estrogen clearance and suppresses excess estrogen formation.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "The physiological foundations of this dietary thesis are partially confirmed: increasing insoluble cereal fiber specifically via wheat bran (~15–30 g/day) modestly reduces serum estrone and estradiol or estrone sulfate in premenopausal women ([Rose et al., 1991, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/1652197/); [Lewis et al., 1997, Br J Cancer](https://pubmed.ncbi.nlm.nih.gov/9252210/)), higher total fiber intake inversely associates with circulating estradiol (as well as progesterone, LH, and FSH, paradoxically increasing anovulation risk) in the BioCycle prospective cohort ([Gaskins et al., 2009, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/19692496/)), and hypothyroidism genuinely impairs normal hepatic 2-hydroxylation of estradiol ([Fishman et al., 1962, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/13893301/)). However, Peat's specific food prescriptions and anti-soy warnings are unsupported or refuted: (1) **no clinical trials** demonstrate that raw carrots, potatoes, or milk lower serum estrogen or postpone menopause—indeed, milk contains zero dietary fiber, does not speed bowel transit, and oat and corn bran failed to lower serum estrogens in [Rose et al. (1991, Am J Clin Nutr)](https://pubmed.ncbi.nlm.nih.gov/1652197/); (2) Peat's own cited wheat-bran rat study ([Arts et al., 1991, J Steroid Biochem Mol Biol](https://pubmed.ncbi.nlm.nih.gov/1653593/)) found that tripling fecal estrogen excretion **did NOT affect plasma estrogen levels** and failed to reduce mammary tumor incidence (90% vs 80%); and (3) Peat's directive to avoid soy products to prevent estrogen retention and breast cancer is refuted by systematic reviews showing soy/isoflavones do NOT raise circulating estradiol or estrone in pre- or postmenopausal women (47-trial meta-analysis; [Hooper et al., 2009, Hum Reprod Update](https://pubmed.ncbi.nlm.nih.gov/19299447/)) and are associated with modestly **lower** breast cancer risk ([Trock et al., 2006, J Natl Cancer Inst](https://pubmed.ncbi.nlm.nih.gov/16595782/); [Boutas et al., 2022, In Vivo](https://pubmed.ncbi.nlm.nih.gov/35241506/)).",
+      "mechanism_rationale": "Both enterohepatic recirculation of biliary estrogens (interrupted by wheat bran; [Arts et al., 1991, J Steroid Biochem Mol Biol](https://pubmed.ncbi.nlm.nih.gov/1653593/)) and thyroid-hormone regulation of hepatic estradiol 2-hydroxylation ([Fishman et al., 1962, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/13893301/)) are genuine physiological pathways. However, Peat's specific 'bowel transit speed' mechanism is only partially right: in Peat's own cited crossover trial ([Lewis et al., 1998, Eur J Gastroenterol Hepatol](https://pubmed.ncbi.nlm.nih.gov/9512951/)), inert transit-accelerating plastic flakes had **no effect** on estrogen absorption and serum estrogen AUC did not change significantly across interventions, while transit-slowing loperamide caused **no serum estrogen increase** in [Lewis et al. (1997, Br J Cancer)](https://pubmed.ncbi.nlm.nih.gov/9252210/), indicating that fiber-specific physicochemical binding (seen with wheat bran but not oat/corn bran; [Rose et al., 1991, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/1652197/)) and gut-microbiome beta-glucuronidase interactions matter more than generic peristaltic speed—and milk provides no bulk fiber at all.",
+      "field_first_primary_year": 1962,
+      "field_consensus_year": 1997,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "The confirmed physiological core—thyroid-hormone modulation of hepatic estrogen metabolism ([Fishman et al., 1962, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/13893301/)) and wheat-bran interruption of enterohepatic estrogen reabsorption ([Arts et al., 1991, J Steroid Biochem Mol Biol](https://pubmed.ncbi.nlm.nih.gov/1653593/); [Rose et al., 1991, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/1652197/); [Lewis et al., 1997, Br J Cancer](https://pubmed.ncbi.nlm.nih.gov/9252210/))—was established years before Peat's 2006 Wayback-verified essays, whereas his idiosyncratic extrapolation to raw carrots, potatoes, and milk remains clinically untested and his anti-soy breast-cancer warning conflicted with meta-analyses published the same year ([Trock et al., 2006, J Natl Cancer Inst](https://pubmed.ncbi.nlm.nih.gov/16595782/)).",
+      "own_source_contradiction_note": "[SRC-1911] Arts et al. (1991, PMID 1653593) confirmed wheat bran tripled fecal estrogen excretion in rats but explicitly concluded that 'plasma levels are not affected' and found no reduction in NMU-induced mammary tumor incidence (90% HF vs 80% LF) or latency, directly contradicting systemic estrogen reduction and mammary protection.",
+      "evidence": [
+        {
+          "citation_label": "Rose et al., 1991, Am J Clin Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1652197/",
+          "doi": "10.1093/ajcn/54.3.520",
+          "pmid": "1652197",
+          "pub_year": 1991,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Human trial (n=62 premenopausal women): wheat bran (15->30 g/d) significantly lowered serum estrone and estradiol, whereas oat and corn bran had no effect.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gaskins et al., 2009, Am J Clin Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19692496/",
+          "doi": "10.3945/ajcn.2009.27990",
+          "pmid": "19692496",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "BioCycle prospective cohort (n=250 women): higher fiber intake inversely associated with estradiol, progesterone, LH, and FSH, and increased anovulation risk.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lewis et al., 1997, Br J Cancer",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9252210/",
+          "doi": "10.1038/bjc.1997.397",
+          "pmid": "9252210",
+          "pub_year": 1997,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's own cited RCT (n=40 premenopausal women): senna and wheat bran lowered serum estrone sulfate (senna also lowered estrone), whereas loperamide slowing transit did not raise estrogens.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lewis et al., 1998, Eur J Gastroenterol Hepatol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9512951/",
+          "doi": "10.1097/00042737-199801000-00007",
+          "pmid": "9512951",
+          "pub_year": 1998,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's own cited crossover trial (n=20 postmenopausal women): wheat bran/senna shortened serum estradiol detectability duration, but total AUC did not change significantly and inert transit-accelerating plastic flakes had no effect.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Arts et al., 1991, J Steroid Biochem Mol Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1653593/",
+          "doi": "10.1016/0960-0760(91)90063-b",
+          "pmid": "1653593",
+          "pub_year": 1991,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Peat's own cited rat study: wheat bran tripled fecal estrogen excretion yet plasma estrogen levels were unaffected and mammary tumor incidence was not reduced (90% vs 80%).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hooper et al., 2009, Hum Reprod Update",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19299447/",
+          "doi": "10.1093/humupd/dmp010",
+          "pmid": "19299447",
+          "pub_year": 2009,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Systematic review & meta-analysis of 47 trials: soy/isoflavones had no statistically significant effect on circulating estradiol or estrone in pre- or postmenopausal women.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Trock et al., 2006, J Natl Cancer Inst",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16595782/",
+          "doi": "10.1093/jnci/djj102",
+          "pmid": "16595782",
+          "pub_year": 2006,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Meta-analysis of 18 epidemiologic studies: higher soy intake was associated with modestly REDUCED breast cancer risk (OR 0.86, 95% CI 0.75–0.99).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Boutas et al., 2022, In Vivo",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35241506/",
+          "doi": "10.21873/invivo.12737",
+          "pmid": "35241506",
+          "pub_year": 2022,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "2022 PRISMA meta-analysis confirming inverse association between soy isoflavone intake and breast cancer risk in pre- and postmenopausal women.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Fishman et al., 1962, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/13893301/",
+          "doi": "10.1210/jcem-22-4-389",
+          "pmid": "13893301",
+          "pub_year": 1962,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Classic human endocrine study establishing thyroid hormone regulation of hepatic estradiol 2-hydroxylation vs 16alpha-hydroxylation.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Gaskins[au] AND 2009[dp] AND fiber AND estradiol) OR (Rose[au] AND 1991[dp] AND \"wheat bran\" AND estrogen)",
+          "result_count": 3,
+          "summary": "Retrieved Rose et al. 1991 AJCN wheat-bran trial and Gaskins et al. 2009 BioCycle study."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Hooper[au] AND 2009[dp] AND soy AND estradiol AND meta-analysis",
+          "result_count": 1,
+          "summary": "Retrieved Hooper et al. 2009 Hum Reprod Update 47-trial meta-analysis on soy and circulating hormones."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(soy[ti] OR isoflavones[ti]) AND (\"breast cancer\"[ti] OR estradiol[ti]) AND (\"meta-analysis\"[pt] OR \"systematic review\"[pt])",
+          "result_count": 14,
+          "summary": "Retrieved Trock 2006 JNCI and Boutas 2022 In Vivo meta-analyses showing lower breast cancer risk with soy intake."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(hypothyroidism[ti] OR thyroid[ti]) AND (\"estradiol\"[ti] OR \"estrogen metabolism\"[ti]) AND (Fishman[au] OR Gallagher[au] OR \"2-hydroxylation\")",
+          "result_count": 1,
+          "summary": "Retrieved Fishman et al. 1962 JCEM establishing thyroid hormone regulation of hepatic estrogen metabolism."
+        }
+      ]
+    }
+  ]
+}

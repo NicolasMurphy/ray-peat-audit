@@ -1,0 +1,2091 @@
+{
+  "verdicts": [
+    {
+      "claim_id": "CLM-0579",
+      "proposed_mechanism": null,
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "This bare claim combines one physiologically real alkali effect (sodium bicarbonate) with two unsupported or directly contradictory electrolyte claims (sodium chloride and calcium). Oral sodium bicarbonate (NaHCO3) genuinely raises blood bicarbonate (HCO3-), total CO2 buffering stores, and modestly raises blood PCO2 via respiratory compensation for metabolic alkalosis: a systematic review and meta-analysis of 17 human exercise trials confirmed oral NaHCO3 increases blood HCO3- (SMD +1.63, 95% CI 1.10–2.17, P<0.001) and PCO2 (SMD +0.51, 95% CI 0.13–0.90, P=0.009) without altering oxidative VO2 or VCO2 ([Calvo et al., 2021, J Int Soc Sports Nutr](https://pubmed.ncbi.nlm.nih.gov/33546730/)), and chronic oral NaHCO3 raises serum bicarbonate at high altitude ([Limmer et al., 2020, J Int Soc Sports Nutr](https://pubmed.ncbi.nlm.nih.gov/32307012/)) and corrects metabolic acidosis in chronic kidney disease ([de Brito-Ashurst et al., 2009, J Am Soc Nephrol](https://pubmed.ncbi.nlm.nih.gov/19608703/)). In sharp contrast, dietary sodium chloride (NaCl) produces the exact opposite acid-base effect: in 77 healthy adults, dietary NaCl intake independently predicted low-grade hyperchloremic metabolic acidosis with LOWER plasma bicarbonate ([Frassetto et al., 2007, Am J Physiol Renal Physiol](https://pubmed.ncbi.nlm.nih.gov/17522265/); [Frassetto et al., 2008, J Nutr](https://pubmed.ncbi.nlm.nih.gov/18203914/)). Decisively, a human metabolic-ward crossover study proved that while oral NaHCO3 alone raised plasma HCO3- by ~4 mEq/L (25.0 to 28.9 mEq/L, P<0.001), adding NaCl completely ABOLISHED that rise (returning HCO3- to 24.9 mEq/L despite continued NaHCO3; [Cogan et al., 1990, J Am Soc Nephrol](https://pubmed.ncbi.nlm.nih.gov/1966554/)). Likewise, dietary or supplemental calcium does not raise systemic tissue CO2; calcium carbonate serves as a non-alkalinizing placebo in human acid-base crossover trials without elevating bicarbonate or CO2 ([Thomas et al., 2016, Eur J Appl Physiol](https://pubmed.ncbi.nlm.nih.gov/26297325/)).",
+      "mechanism_rationale": "No causal physiological mechanism was proposed on this bare claim (mechanism_status='none_proposed'). In established renal and acid-base physiology, oral NaHCO3 supplies strong cation (Na+) without a fixed anion, raising plasma strong-ion difference and [HCO3-] and eliciting slight compensatory hypoventilation (higher PaCO2; [Calvo et al., 2021, J Int Soc Sports Nutr](https://pubmed.ncbi.nlm.nih.gov/33546730/)), whereas NaCl delivers equimolar chloride that lowers the renal set-point for plasma [HCO3-] reabsorption and induces hyperchloremic acidosis ([Cogan et al., 1990, J Am Soc Nephrol](https://pubmed.ncbi.nlm.nih.gov/1966554/); [Frassetto et al., 2007, Am J Physiol Renal Physiol](https://pubmed.ncbi.nlm.nih.gov/17522265/)).",
+      "field_first_primary_year": 1990,
+      "field_consensus_year": 2007,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Well before Peat's 2011 Wayback-verified co2 essay, human metabolic-ward trials had already established that NaCl lowers plasma bicarbonate and directly cancels NaHCO3-induced bicarbonate elevation ([Cogan et al., 1990, J Am Soc Nephrol](https://pubmed.ncbi.nlm.nih.gov/1966554/); [Frassetto et al., 2007, Am J Physiol Renal Physiol](https://pubmed.ncbi.nlm.nih.gov/17522265/)). Grouping dietary salt (NaCl) and calcium together with baking soda (NaHCO3) as synergistic CO2-raising interventions ran counter to established human renal acid-base physiology already published years earlier.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Calvo et al., 2021, J Int Soc Sports Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33546730/",
+          "doi": "10.1186/s12970-021-00410-y",
+          "pmid": "33546730",
+          "pub_year": 2021,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Meta-analysis of 17 human trials showing oral NaHCO3 significantly increases blood HCO3- (SMD +1.63) and PCO2 (SMD +0.51, P=0.009) without altering oxidative VO2 or VCO2.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Cogan et al., 1990, J Am Soc Nephrol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1966554/",
+          "doi": "10.1681/ASN.V12193",
+          "pmid": "1966554",
+          "pub_year": 1990,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Human metabolic study proving oral NaHCO3 raised plasma HCO3- from 25.0 to 28.9 mEq/L, whereas adding NaCl returned HCO3- to 24.9 mEq/L despite ongoing NaHCO3.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Frassetto et al., 2007, Am J Physiol Renal Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17522265/",
+          "doi": "10.1152/ajprenal.00048.2007",
+          "pmid": "17522265",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Study of 77 healthy adults proving dietary NaCl intake independently lowers plasma HCO3- and drives low-grade hyperchloremic metabolic acidosis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Frassetto et al., 2008, J Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18203914/",
+          "doi": "10.1093/jn/138.2.419S",
+          "pmid": "18203914",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Review of human acid-base physiology showing dietary NaCl sustains metabolic acidity and calciuria rather than raising bicarbonate/CO2.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "de Brito-Ashurst et al., 2009, J Am Soc Nephrol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19608703/",
+          "doi": "10.1681/ASN.2008111205",
+          "pmid": "19608703",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "2-year RCT (n=134 CKD patients) demonstrating oral sodium bicarbonate corrects low serum bicarbonate and slows renal progression.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Limmer et al., 2020, J Int Soc Sports Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32307012/",
+          "doi": "10.1186/s12970-020-00351-y",
+          "pmid": "32307012",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "RCT showing 7-day oral NaHCO3 significantly elevated blood bicarbonate and base excess during high-altitude hypoxia.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Thomas et al., 2016, Eur J Appl Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26297325/",
+          "doi": "10.1007/s00421-015-3239-0",
+          "pmid": "26297325",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Double-blind crossover trial comparing oral NaHCO3 (0.3 g/kg) with calcium carbonate (0.2 g/kg) placebo; CaCO3 did not induce alkalosis or elevate buffering capacity.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"sodium bicarbonate\"[ti] AND (\"ingestion\"[tiab] OR \"oral\"[tiab]) AND (PaCO2[tiab] OR PCO2[tiab] OR \"P(CO2)\"[tiab] OR \"blood gas\"[tiab]) AND human[mh])",
+          "result_count": 5,
+          "summary": "Retrieved Calvo et al. 2021 meta-analysis (HCO3- & PCO2 rise) and Limmer et al. 2020 RCT."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Frassetto[au] OR Sebastian[au]) AND (\"sodium chloride\"[tiab] OR NaCl[tiab]) AND (bicarbonate[tiab] OR acidosis[tiab])",
+          "result_count": 5,
+          "summary": "Retrieved Cogan et al. 1990 (NaCl cancels NaHCO3 HCO3- rise) and Frassetto et al. 2007/2008 (NaCl causes hyperchloremic acidosis)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"calcium carbonate\"[tiab] OR \"dietary calcium\"[tiab]) AND (\"carbon dioxide\"[tiab] OR PaCO2[tiab] OR \"acid-base\"[tiab]) AND human[mh]",
+          "result_count": 5,
+          "summary": "Retrieved Thomas et al. 2016 showing oral CaCO3 placebo does not elevate blood buffering/alkalosis vs NaHCO3."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0691",
+      "proposed_mechanism": "Vitamins D and K depend on adequate cellular carbon dioxide (which falls in hyperventilation or hypothyroidism) to dispose of calcium properly and prevent excitatory intracellular calcium overload and calcification.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Large randomized clinical trials and meta-analyses provide partial, modest support for vitamin D in high-risk prediabetes and vitamin D-deficient type 2 diabetes (T2D), but do NOT support Peat's unqualified claim that both vitamins D and K 'are now known to prevent diabetes' and correct hyperglycemia. In the flagship D2d double-blind RCT (n=2,423 adults with prediabetes given 4,000 IU/d vitamin D3 vs placebo), the primary outcome of incident T2D did not reach statistical significance (HR 0.88, 95% CI 0.75–1.04, P=0.12; [Pittas et al., 2019, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/31173679/)), and VITAL trial analyses showed no modification of incident T2D risk ([Qian et al., 2024, Cardiovasc Diabetol](https://pubmed.ncbi.nlm.nih.gov/39488682/)). However, an individual-participant-data meta-analysis pooling 3 dedicated prediabetes RCTs subsequently found a modest 15% relative reduction in progression to T2D (HR 0.85, 95% CI 0.75–0.96; 3-year absolute risk reduction 3.3%; [Pittas et al., 2023, Ann Intern Med](https://pubmed.ncbi.nlm.nih.gov/36745886/)), and an updated meta-analysis of 39 RCTs (n=2,982 T2D patients) showed modest adjunctive reductions in fasting glucose (-0.49 mmol/L) and HbA1c (-0.30%), mainly in vitamin D-deficient individuals ([Chen et al., 2024, Diabetes Obes Metab](https://pubmed.ncbi.nlm.nih.gov/39355942/)). For vitamin K, observational cohorts associate higher intake with lower T2D incidence (HR 0.79, 95% CI 0.71–0.88; [Qu et al., 2023, Food Funct](https://pubmed.ncbi.nlm.nih.gov/37724446/)), but no primary-prevention RCT proves diabetes prevention, and RCT meta-analyses show only tiny HOMA-IR shifts (WMD -0.24, P=0.047) with no consistent effect on blood glucose or lipids ([Zhao et al., 2024, J Nutr Sci](https://pubmed.ncbi.nlm.nih.gov/38282652/)). Furthermore, recent double-blind RCTs of vitamin K2 supplementation in T2D and CKD have failed to improve arterial calcification propensity (T50) or vascular calcification ([Meer et al., 2024, Atherosclerosis](https://pubmed.ncbi.nlm.nih.gov/37852868/); [Lees et al., 2021, Curr Opin Nephrol Hypertens](https://pubmed.ncbi.nlm.nih.gov/33871429/)).",
+      "mechanism_rationale": "Peat's proposed CO2-dependent calcium-disposal mechanism contains one genuine biochemical truth for vitamin K but is wrong for vitamin D and for hyperventilation physiology. Specifically, vitamin K-dependent gamma-glutamyl carboxylase (GGCX)—which activates calcium-binding Gla proteins including osteocalcin and matrix Gla protein—literally requires dissolved CO2 (alongside O2 and reduced vitamin K hydroquinone) as an obligate cosubstrate ([Larson et al., 1981, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/7287748/); [Stafford, 2005, J Thromb Haemost](https://pubmed.ncbi.nlm.nih.gov/16102054/); [Adeva-Andany et al., 2015, Atherosclerosis](https://pubmed.ncbi.nlm.nih.gov/26005791/)). However, in vivo carboxylation rate is governed primarily by reduced vitamin K availability rather than mild physiological CO2 fluctuations ([Stafford, 2005, J Thromb Haemost](https://pubmed.ncbi.nlm.nih.gov/16102054/)), and vitamin D (1,25-(OH)2D3) acts via nuclear vitamin D receptor transcription without requiring CO2 as a cosubstrate to 'dispose of calcium.' Moreover, hyperventilation causes neuromuscular hyperexcitability and tetany through respiratory alkalosis increasing plasma albumin binding of Ca2+ and LOWERING extracellular ionized calcium (enhancing voltage-gated Na+ channel excitability)—not by starving vitamins D and K of CO2 to trigger intracellular calcium overload and calcification ([Fujita et al., 1999, J Bone Miner Metab](https://pubmed.ncbi.nlm.nih.gov/10340641/); [Santra, 2023, J Assoc Physicians India](https://pubmed.ncbi.nlm.nih.gov/37354510/)).",
+      "field_first_primary_year": 1981,
+      "field_consensus_year": 2023,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Dissolved CO2 as a cosubstrate of vitamin K-dependent carboxylase was established in 1981 ([Larson et al., 1981, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/7287748/)). At the time of Peat's 2008–2012 essay, vitamin D and K diabetes links rested only on observational associations; subsequent landmark trials found only a modest 15% vitamin D effect restricted to prediabetes ([Pittas et al., 2019, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/31173679/); [Pittas et al., 2023, Ann Intern Med](https://pubmed.ncbi.nlm.nih.gov/36745886/)) and no RCT proof of diabetes prevention or calcification reversal by vitamin K ([Zhao et al., 2024, J Nutr Sci](https://pubmed.ncbi.nlm.nih.gov/38282652/); [Meer et al., 2024, Atherosclerosis](https://pubmed.ncbi.nlm.nih.gov/37852868/)). Peat's overarching synthesis—that CO2 loss in hyperventilation or hypothyroidism disables both vitamins D and K to cause intracellular calcium toxicity—remains an unestablished contrarian hypothesis.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Pittas et al., 2019, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31173679/",
+          "doi": "10.1056/NEJMoa1900906",
+          "pmid": "31173679",
+          "pub_year": 2019,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "D2d double-blind RCT (n=2,423 prediabetes): 4,000 IU/d vitamin D3 did not significantly lower incident T2D vs placebo (HR 0.88, 95% CI 0.75–1.04, P=0.12).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Pittas et al., 2023, Ann Intern Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36745886/",
+          "doi": "10.7326/M22-3018",
+          "pmid": "36745886",
+          "pub_year": 2023,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "IPD meta-analysis of 3 prediabetes RCTs showing vitamin D modestly reduced incident T2D by 15% (HR 0.85, 95% CI 0.75–0.96; 3-yr ARR 3.3%).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Chen et al., 2024, Diabetes Obes Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39355942/",
+          "doi": "10.1111/dom.15941",
+          "pmid": "39355942",
+          "pub_year": 2024,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Meta-analysis of 39 RCTs (n=2,982 T2D) showing adjunctive vitamin D lowered FBG (-0.49 mmol/L) and HbA1c (-0.30%), chiefly in vitamin D-deficient patients.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Qian et al., 2024, Cardiovasc Diabetol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39488682/",
+          "doi": "10.1186/s12933-024-02470-1",
+          "pmid": "39488682",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "VITAL RCT nested analysis (5.3-year median follow-up): vitamin D did not modify glycemic biomarker associations with incident T2D.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Qu et al., 2023, Food Funct",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37724446/",
+          "doi": "10.1039/d3fo02943c",
+          "pmid": "37724446",
+          "pub_year": 2023,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Meta-analysis of observational cohorts (n=105,798; HR 0.79 for T2D) and 7 small supplementation trials (n=813; tiny SMD -0.15 FBS, -0.20 HOMA-IR).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Zhao et al., 2024, J Nutr Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38282652/",
+          "doi": "10.1017/jns.2023.106",
+          "pmid": "38282652",
+          "pub_year": 2024,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Meta-analysis of 17 vitamin K RCTs showing slight HOMA-IR reduction (WMD -0.24) but no significant effect on glucose metabolism, CRP, or lipids.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Meer et al., 2024, Atherosclerosis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37852868/",
+          "doi": "10.1016/j.atherosclerosis.2023.117307",
+          "pmid": "37852868",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "6-month double-blind RCT of 360 ug/d MK-7 in T2D (n=68): zero effect on serum calcification propensity T50 (P=0.982).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lees et al., 2021, Curr Opin Nephrol Hypertens",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33871429/",
+          "doi": "10.1097/MNH.0000000000000712",
+          "pmid": "33871429",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Review concluding recent RCTs in diabetes, CKD, and hemodialysis failed to show improvement in vascular calcification with vitamin K.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Larson et al., 1981, J Biol Chem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7287748/",
+          "doi": null,
+          "pmid": "7287748",
+          "pub_year": 1981,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Classic biochemical proof that vitamin K-dependent carboxylase requires saturating CO2 as a cosubstrate coupled to vitamin K 2,3-epoxide formation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Stafford, 2005, J Thromb Haemost",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16102054/",
+          "doi": "10.1111/j.1538-7836.2005.01419.x",
+          "pmid": "16102054",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Review of the vitamin K cycle confirming GGCX requires CO2, O2, and reduced vitamin K, while rate of carboxylation is controlled mainly by reduced vitamin K availability.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Adeva-Andany et al., 2015, Atherosclerosis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26005791/",
+          "doi": "10.1016/j.atherosclerosis.2015.05.012",
+          "pmid": "26005791",
+          "pub_year": 2015,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Reviews carbonic anhydrase supplying CO2/HCO3- to GGCX for Gla proteins (MGP, osteocalcin) as well as its direct role in facilitating calcification.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Fujita et al., 1999, J Bone Miner Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10340641/",
+          "doi": "10.1007/s007740050076",
+          "pmid": "10340641",
+          "pub_year": 1999,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Demonstrates hyperventilation-induced respiratory alkalosis lowers blood ionized calcium and increases neuromuscular excitability.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Santra, 2023, J Assoc Physicians India",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37354510/",
+          "doi": "10.5005/japi-11001-0203",
+          "pmid": "37354510",
+          "pub_year": 2023,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Reviews tetany pathophysiology confirming respiratory alkalosis causes excitability via reduced extracellular ionized calcium rather than intracellular calcium calcification.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"vitamin D\"[ti] AND \"type 2 diabetes\"[ti] AND (Pittas[au] OR \"meta-analysis\"[pt] OR \"randomized controlled trial\"[pt]))",
+          "result_count": 5,
+          "summary": "Retrieved Pittas 2019 NEJM (D2d), Pittas 2023 Ann Intern Med IPD meta-analysis, Chen 2024 T2D RCT meta-analysis, and Qian 2024 VITAL."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"vitamin K\"[ti] AND (diabetes[tiab] OR glycemic[tiab] OR \"insulin resistance\"[tiab]) AND (\"randomized\"[tiab] OR \"meta-analysis\"[pt] OR \"systematic review\"[pt]))",
+          "result_count": 5,
+          "summary": "Retrieved Qu 2023, Zhao 2024 (17 RCTs), Meer 2024 (MK-7 T2D calcification RCT), and Lees 2021."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"gamma-glutamyl carboxylase\"[tiab] OR \"vitamin K-dependent carboxylase\"[tiab]) AND (\"carbon dioxide\"[tiab] OR CO2[tiab]) AND (substrate[tiab] OR bicarbonate[tiab])",
+          "result_count": 5,
+          "summary": "Retrieved Larson 1981 J Biol Chem, Stafford 2005 J Thromb Haemost, and Adeva-Andany 2015 confirming CO2 cosubstrate for GGCX."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(hyperventilation[tiab] AND \"ionized calcium\"[tiab] AND \"respiratory alkalosis\"[tiab] AND human[mh])",
+          "result_count": 3,
+          "summary": "Retrieved Fujita 1999 and Santra 2023 confirming respiratory alkalosis causes neuromuscular excitability via reduced extracellular ionized Ca2+."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0588",
+      "proposed_mechanism": "Endotoxin and inflammatory stresses induce hyponatremia/hypoosmolarity, causing cellular osmotic swelling that directly activates lipolysis, fat oxidation, and glycolysis while inhibiting mitochondrial respiration; hypertonic sodium chloride reverses osmotic swelling and protects against endotoxin.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Multiple physiological elements of Peat's cell-swelling thesis are solidly confirmed, whereas his clinical conclusion that hypertonic salt protects against bacterial endotoxin/sepsis is refuted by major human randomized controlled trials. First, inflammation, stress, and bacterial endotoxemia genuinely provoke hyponatremia via inflammatory cytokine (IL-6, IL-1beta)-driven non-osmotic vasopressin release (SIADH; [Ohta & Ito, 1999, Rinsho Byori](https://pubmed.ncbi.nlm.nih.gov/10375961/); [Swart et al., 2011, Nephron Physiol](https://pubmed.ncbi.nlm.nih.gov/21196778/)). Second, hypoosmotic cell swelling genuinely functions as a protein-sparing ('anabolic') metabolic signal and increases whole-body lipolysis, ketogenesis, and fat oxidation while reducing peripheral insulin sensitivity in humans ([Häussinger & Schliess, 1995, J Hepatol](https://pubmed.ncbi.nlm.nih.gov/7751594/); [Keller et al., 2003, Eur J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/14681716/); [Lang, 2007, J Am Coll Nutr](https://pubmed.ncbi.nlm.nih.gov/17921474/)). Third, acute hyponatremia/hypoosmolarity increases CNS excitability, lowers seizure threshold, triggers synaptosomal depolarization/amino-acid efflux, and inhibits oxidative phosphorylation while doubling glycolysis in isolated rat brain synaptosomes ([Baxter et al., 1991, Neurochem Res](https://pubmed.ncbi.nlm.nih.gov/1780028/); [Levko et al., 2000, Biochemistry (Mosc)](https://pubmed.ncbi.nlm.nih.gov/10713552/); [Tuz et al., 2004, Eur J Neurosci](https://pubmed.ncbi.nlm.nih.gov/15009139/)); hypertonic 3% NaCl is indeed life-saving specifically for acute symptomatic hyponatremic encephalopathy ([Siegel, 2006, Am J Med](https://pubmed.ncbi.nlm.nih.gov/16843089/)). However, in human sepsis/septic shock—the clinical archetype of bacterial endotoxemia—hypertonic saline is NOT protective: the multicenter HYPERS2S randomized trial (n=442 septic shock patients) was halted early and showed 3% hypertonic saline failed to reduce 28-day mortality vs isotonic saline (42% vs 37%, HR 1.19, 95% CI 0.88–1.61, P=0.25; [Asfar et al., 2017, Lancet Respir Med](https://pubmed.ncbi.nlm.nih.gov/28219612/)), a systematic review of 8 sepsis RCTs confirmed no survival benefit (OR 0.946, P=0.733; [Orbegozo et al., 2019, Anesth Analg](https://pubmed.ncbi.nlm.nih.gov/31094785/)), and large trauma/shock ROC trials (n=2,061) likewise failed to improve survival ([Tisherman et al., 2015, Ann Surg](https://pubmed.ncbi.nlm.nih.gov/25072443/)).",
+      "mechanism_rationale": "Peat's mechanistic synthesis is partially right on osmosignaling and acute neuronal swelling but overgeneralizes across tissues and fails for endotoxin resuscitation. Hepatocyte and systemic osmosignaling via integrins and volume-regulated ion/osmolyte channels genuinely suppresses autophagic proteolysis during swelling and promotes amino acid/taurine efflux during regulatory volume decrease ([Häussinger et al., 2006, Acta Physiol (Oxf)](https://pubmed.ncbi.nlm.nih.gov/16734762/); [Lang, 2007, J Am Coll Nutr](https://pubmed.ncbi.nlm.nih.gov/17921474/)), and severe hypotonic shock (230 mOsm) inhibits mitochondrial oxidative phosphorylation via mitochondrial Ca2+ uptake in isolated brain synaptosomes ([Levko et al., 2000, Biochemistry (Mosc)](https://pubmed.ncbi.nlm.nih.gov/10713552/)). However, in intact liver and human metabolism, hyperosmotic cell SHRINKAGE—not hypoosmotic swelling—stimulates glycolysis and glycogenolysis ([Keller et al., 2003, Eur J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/14681716/)). Moreover, sepsis organ injury is driven by innate immune/endothelial microvascular dysfunction rather than reversible osmotic cell swelling, and hypertonic saline's transient intravascular volume expansion induces hyperchloremic acidemia without improving septic survival ([Kolsen-Petersen et al., 2005, Scand J Clin Lab Invest](https://pubmed.ncbi.nlm.nih.gov/15859023/); [Asfar et al., 2017, Lancet Respir Med](https://pubmed.ncbi.nlm.nih.gov/28219612/)).",
+      "field_first_primary_year": 1991,
+      "field_consensus_year": 2017,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "The confirmed core of Peat's 2005–2009 essays directly cites established 1991–2004 cell-volume and osmosignaling physiology ([Baxter et al., 1991, Neurochem Res](https://pubmed.ncbi.nlm.nih.gov/1780028/); [Häussinger & Schliess, 1995, J Hepatol](https://pubmed.ncbi.nlm.nih.gov/7751594/); [Levko et al., 2000, Biochemistry (Mosc)](https://pubmed.ncbi.nlm.nih.gov/10713552/); [Keller et al., 2003, Eur J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/14681716/); [Tuz et al., 2004, Eur J Neurosci](https://pubmed.ncbi.nlm.nih.gov/15009139/)). His broader clinical extrapolation that hypertonic salt protects against endotoxemia/sepsis was subsequently tested and refuted in multicenter human RCTs ([Asfar et al., 2017, Lancet Respir Med](https://pubmed.ncbi.nlm.nih.gov/28219612/); [Orbegozo et al., 2019, Anesth Analg](https://pubmed.ncbi.nlm.nih.gov/31094785/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Keller et al., 2003, Eur J Clin Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14681716/",
+          "doi": "10.1038/sj.ejcn.1601904",
+          "pmid": "14681716",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Human metabolic study (n=10) showing acute hypo-osmolality spares protein while increasing lipolysis, ketogenesis, and lipid oxidation and impairing insulin sensitivity; hyperosmolality stimulates proteolysis and glycolysis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Häussinger & Schliess, 1995, J Hepatol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7751594/",
+          "doi": "10.1016/0168-8278(95)80266-5",
+          "pmid": "7751594",
+          "pub_year": 1995,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Landmark review establishing hepatocellular hydration/swelling as an independent anabolic metabolic signal.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Häussinger et al., 2006, Acta Physiol (Oxf)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16734762/",
+          "doi": "10.1111/j.1748-1716.2006.01542.x",
+          "pmid": "16734762",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Details integrin-mediated osmosensing by which hepatocyte swelling inhibits autophagic proteolysis and activates regulatory volume decrease.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lang, 2007, J Am Coll Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17921474/",
+          "doi": "10.1080/07315724.2007.10719667",
+          "pmid": "17921474",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Comprehensive review of cell volume regulation via Na+/K+-ATPase, ion channels, and organic osmolyte release.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Levko et al., 2000, Biochemistry (Mosc)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10713552/",
+          "doi": null,
+          "pmid": "10713552",
+          "pub_year": 2000,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Rat brain synaptosome study showing 230 mOsm hypotonic swelling drives mitochondrial Ca2+ uptake, lowering O2 consumption and ATP/ADP while doubling glycolysis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Baxter et al., 1991, Neurochem Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1780028/",
+          "doi": "10.1007/BF00966090",
+          "pmid": "1780028",
+          "pub_year": 1991,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Rat study showing hypoosmolality reduces substantia nigra GABA pool and lowers seizure threshold.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Tuz et al., 2004, Eur J Neurosci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15009139/",
+          "doi": "10.1111/j.0953-816x.2004.03209.x",
+          "pmid": "15009139",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Cortical synaptosome study showing 20% hyposmolarity evokes Na+-dependent depolarization, Ca2+ rise, and glutamate/GABA/taurine efflux.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ohta & Ito, 1999, Rinsho Byori",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10375961/",
+          "doi": null,
+          "pmid": "10375961",
+          "pub_year": 1999,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Clinical and animal evidence linking inflammatory cytokines (IL-6, IL-1beta) to SIADH and hyponatremia.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Swart et al., 2011, Nephron Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21196778/",
+          "doi": "10.1159/000322238",
+          "pmid": "21196778",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Review establishing IL-6-mediated non-osmotic vasopressin release in inflammatory hyponatremia.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Siegel, 2006, Am J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16843089/",
+          "doi": "10.1016/j.amjmed.2006.05.012",
+          "pmid": "16843089",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Confirms emergent 3% hypertonic NaCl is effective specifically for acute symptomatic hyponatremic encephalopathy.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Asfar et al., 2017, Lancet Respir Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28219612/",
+          "doi": "10.1016/S2213-2600(17)30046-2",
+          "pmid": "28219612",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "HYPERS2S multicenter RCT (n=442 septic shock): 3% hypertonic saline did not improve 28-day survival vs isotonic saline (42% vs 37%, HR 1.19, P=0.25).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Orbegozo et al., 2019, Anesth Analg",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31094785/",
+          "doi": "10.1213/ANE.0000000000003955",
+          "pmid": "31094785",
+          "pub_year": 2019,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Systematic review of 8 sepsis RCTs showing hypertonic saline lowered resuscitation volume but had no mortality benefit (OR 0.946, P=0.733).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Tisherman et al., 2015, Ann Surg",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25072443/",
+          "doi": "10.1097/SLA.0000000000000837",
+          "pmid": "25072443",
+          "pub_year": 2015,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "ROC multicenter RCTs (n=2,061 trauma shock/TBI): 7.5% hypertonic saline failed to improve survival.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kolsen-Petersen et al., 2005, Scand J Clin Lab Invest",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15859023/",
+          "doi": "10.1080/00365510410003138",
+          "pmid": "15859023",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Double-blind RCT showing 7.5% NaCl infusion induces hyperchloremic acidemia (pH -0.05, BE -1.9 mmol/L) and elevated K+.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Haussinger[au] OR Lang[au]) AND (\"cell volume\"[ti] OR \"cell swelling\"[ti]) AND (metabolism[tiab] OR proteolysis[tiab])",
+          "result_count": 5,
+          "summary": "Retrieved Haussinger & Schliess 1995, Haussinger 2006, and Lang 2007 establishing cell-volume osmosignaling."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"hypertonic saline\"[ti] AND (sepsis[tiab] OR \"septic shock\"[tiab]) AND (\"randomized\"[tiab] OR \"meta-analysis\"[pt] OR \"clinical trial\"[pt]))",
+          "result_count": 5,
+          "summary": "Retrieved HYPERS2S 2017 Lancet Respir Med, Orbegozo 2019 sepsis RCT meta-analysis, Tisherman 2015 ROC trials, and Kolsen-Petersen 2005."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(hyponatremia[ti] AND (\"interleukin-6\"[tiab] OR inflammation[tiab] OR endotoxin[tiab]) AND (vasopressin[tiab] OR SIADH[tiab]))",
+          "result_count": 5,
+          "summary": "Retrieved Swart 2011, Siegel 2006, and Ohta & Ito 1999 establishing cytokine/IL-6-mediated inflammatory hyponatremia."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0292",
+      "proposed_mechanism": "Antagonizing serotonin or shifting monoamine balance away from serotonin improves glucose tolerance, lowers insulin and free fatty acids, and relieves diabetic vascular/metabolic complications.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Individual drugs mentioned or alluded to by Peat have verified clinical niches in type 2 diabetes (T2D) and diabetic foot ulcers, but his overarching claim that 'antiserotonin drugs' effectively treat diabetes AND obesity is clinically refuted—because central serotonin antagonism actually promotes weight gain and metabolic dysfunction. Quick-release bromocriptine (Cycloset) was approved by the U.S. FDA in May 2009 as an adjunct for T2D ([Shivaprasad & Kalra, 2011, Indian J Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/21847449/)): meta-analyses of RCTs confirm modest HbA1c lowering (WMD -0.6% / -6.52 mmol/mol) and fasting plasma glucose reduction (-1.04 mmol/L; [Liang et al., 2015, Horm Metab Res](https://pubmed.ncbi.nlm.nih.gov/26332757/); [Yanto et al., 2024, J ASEAN Fed Endocr Soc](https://pubmed.ncbi.nlm.nih.gov/38863918/)), and the 52-week Cycloset Safety Trial (n=3,095) showed a 40% reduction in composite cardiovascular events (HR 0.60, 95% CI 0.35–0.96; [Gaziano et al., 2010, Diabetes Care](https://pubmed.ncbi.nlm.nih.gov/20332352/)). Similarly, the 5-HT2A/alpha-1 antagonist ketanserin improved diabetic foot blood flow ([Schneider et al., 1985, J Clin Pharmacol](https://pubmed.ncbi.nlm.nih.gov/2932476/)) and topically accelerated diabetic foot ulcer area reduction in a randomized trial (87% vs 63% at 12 weeks, P<0.001; [Martínez-de Jesús et al., 1997, Arch Med Res](https://pubmed.ncbi.nlm.nih.gov/9078595/)). However, bromocriptine-QR is weight-neutral in human T2D trials and does NOT treat human obesity or alter BMI/lipids ([Liang et al., 2015, Horm Metab Res](https://pubmed.ncbi.nlm.nih.gov/26332757/)). Even more decisively, prototypical central antiserotonin drugs produce the OPPOSITE of obesity treatment: cyproheptadine (a 5-HT2/H1 antagonist) reliably induces appetite and weight gain across 39 of 46 clinical studies including 32 RCTs ([Harrison et al., 2019, Appetite](https://pubmed.ncbi.nlm.nih.gov/30825493/); [Kim et al., 2021, Clin Ther](https://pubmed.ncbi.nlm.nih.gov/34509304/)), and central 5-HT2C antagonism by atypical antipsychotics (clozapine, olanzapine) is a major clinical driver of severe weight gain and diabetes ([Reynolds et al., 2006, J Psychopharmacol](https://pubmed.ncbi.nlm.nih.gov/16785265/)).",
+      "mechanism_rationale": "Peat's proposed antiserotonin mechanism ('shifting monoamine balance away from serotonin') is fundamentally wrong on two independent grounds. First, bromocriptine is a central dopamine D2 receptor agonist and sympatholytic that resets abnormal circadian hypothalamic dopaminergic tone to reduce hepatic glucose production and sympathetic drive—NOT a serotonin antagonist ([Gaziano et al., 2010, Diabetes Care](https://pubmed.ncbi.nlm.nih.gov/20332352/); [Shivaprasad & Kalra, 2011, Indian J Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/21847449/)). Crucially, Peat's OWN cited source ([Luo et al., 2000, Chronobiol Int](https://pubmed.ncbi.nlm.nih.gov/10757461/)) directly contradicted his antiserotonin claim: in Syrian hamsters, bromocriptine REDUCED light-phase SCN dopamine turnover and INCREASED dark-phase extracellular SCN serotonin metabolism (5-HIAA +47%, P<0.05) toward normal glucose-tolerant levels. Second, in central energy homeostasis, serotonin acting via hypothalamic 5-HT2C receptors is anorexigenic; antagonizing central 5-HT2C receptors causes hyperphagia, weight gain, and insulin resistance rather than relieving obesity and diabetes ([Reynolds et al., 2006, J Psychopharmacol](https://pubmed.ncbi.nlm.nih.gov/16785265/); [De Luca et al., 2007, Int J Neuropsychopharmacol](https://pubmed.ncbi.nlm.nih.gov/17291373/)).",
+      "field_first_primary_year": 1969,
+      "field_consensus_year": 2009,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Although quick-release bromocriptine received FDA approval for T2D in May 2009—after Peat's 2000–2006 essays—Peat was merely citing Cincotta's 2000 animal study ([Luo et al., 2000, Chronobiol Int](https://pubmed.ncbi.nlm.nih.gov/10757461/)) while misattributing bromocriptine's dopaminergic circadian mechanism to serotonin antagonism. Meanwhile, topical ketanserin for diabetic foot ulcers had been published earlier ([Martínez-de Jesús et al., 1997, Arch Med Res](https://pubmed.ncbi.nlm.nih.gov/9078595/)), and mainstream clinical pharmacology already knew since 1969 that antiserotonin drugs like cyproheptadine promote weight gain ([Harrison et al., 2019, Appetite](https://pubmed.ncbi.nlm.nih.gov/30825493/)) and 5-HT2C antagonism induces obesity ([Reynolds et al., 2006, J Psychopharmacol](https://pubmed.ncbi.nlm.nih.gov/16785265/)). Mainstream diabetology never adopted Peat's overarching antiserotonin paradigm for treating diabetes and obesity.",
+      "own_source_contradiction_note": "[SRC-0023] Luo, Luo, & Cincotta (2000, Chronobiol Int, PMID 10757461) directly contradict Peat's proposed 'shifts the balance away from serotonin' antiserotonin mechanism: bromocriptine acted as a circadian dopamine D2 agonist that reduced light-phase SCN dopamine turnover and INCREASED dark-phase SCN extracellular 5-HIAA (+47%, p<0.05) toward normal glucose-tolerant levels.",
+      "evidence": [
+        {
+          "citation_label": "Gaziano et al., 2010, Diabetes Care",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20332352/",
+          "doi": "10.2337/dc09-2009",
+          "pmid": "20332352",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Cycloset Safety Trial (n=3,095 T2D): dopamine D2 agonist bromocriptine-QR showed comparable SAEs and reduced composite CVD events (HR 0.60, 95% CI 0.35–0.96).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Liang et al., 2015, Horm Metab Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26332757/",
+          "doi": "10.1055/s-0035-1559684",
+          "pmid": "26332757",
+          "pub_year": 2015,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Meta-analysis of T2D RCTs: bromocriptine-QR lowered HbA1c (-6.52 mmol/mol) and FPG (-1.04 mmol/L) but had neutral effects on BMI (no obesity reduction) and lipids.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Yanto et al., 2024, J ASEAN Fed Endocr Soc",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38863918/",
+          "doi": "10.15605/jafes.039.01.19",
+          "pmid": "38863918",
+          "pub_year": 2024,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Meta-analysis of 9 RCTs (n=2,709): adjunctive bromocriptine-QR lowered HbA1c by -0.6% (95% CI -0.83 to -0.36) with higher nausea/fatigue/headache.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Shivaprasad & Kalra, 2011, Indian J Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21847449/",
+          "doi": "10.4103/2230-8210.83058",
+          "pmid": "21847449",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Documents May 2009 FDA approval of bromocriptine-QR for T2D acting via circadian hypothalamic dopaminergic resetting (HbA1c -0.4 to -0.8%).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Luo et al., 2000, Chronobiol Int",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10757461/",
+          "doi": "10.1081/cbi-100101040",
+          "pmid": "10757461",
+          "pub_year": 2000,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's own cited hamster study showing bromocriptine is a D2 agonist that INCREASED dark-phase SCN extracellular 5-HIAA (+47%) while lowering light-phase dopamine turnover.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Martínez-de Jesús et al., 1997, Arch Med Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9078595/",
+          "doi": null,
+          "pmid": "9078595",
+          "pub_year": 1997,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "RCT (n=140 T2D foot ulcers): topical ketanserin accelerated ulcer area reduction (87% vs 63% at 12 wk, P<0.001).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Schneider et al., 1985, J Clin Pharmacol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2932476/",
+          "doi": "10.1002/j.1552-4604.1985.tb02868.x",
+          "pmid": "2932476",
+          "pub_year": 1985,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Controlled study in 18 diabetic patients showing IV ketanserin markedly increased foot blood flow and reactive hyperemia.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Harrison et al., 2019, Appetite",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30825493/",
+          "doi": "10.1016/j.appet.2019.02.012",
+          "pmid": "30825493",
+          "pub_year": 2019,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Systematic review of 46 studies (32 RCTs): antiserotonergic cyproheptadine caused significant appetite stimulation and weight gain in 39/46 studies.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kim et al., 2021, Clin Ther",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34509304/",
+          "doi": "10.1016/j.clinthera.2021.08.001",
+          "pmid": "34509304",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Multicenter double-blind RCT (n=375): cyproheptadine significantly increased appetite, body weight, and BMI vs placebo.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Reynolds et al., 2006, J Psychopharmacol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16785265/",
+          "doi": "10.1177/1359786806066040",
+          "pmid": "16785265",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Reviews mechanistic and genetic proof that central 5-HT2C receptor antagonism drives antipsychotic-induced weight gain and obesity.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "De Luca et al., 2007, Int J Neuropsychopharmacol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17291373/",
+          "doi": "10.1017/S1461145707007547",
+          "pmid": "17291373",
+          "pub_year": 2007,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_mechanism",
+          "notes": "Meta-analysis linking HTR2C receptor genetics and 5-HT2C antagonism to weight gain/obesity.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(bromocriptine[ti] AND \"type 2 diabetes\"[tiab] AND (\"randomized\"[tiab] OR \"meta-analysis\"[pt] OR Gaziano[au]))",
+          "result_count": 5,
+          "summary": "Retrieved Liang 2015, Yanto 2024, Dara 2025, and Shivaprasad & Kalra 2011."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Gaziano[au] AND bromocriptine[ti] AND 2010[dp]) OR (ketanserin[ti] AND (\"diabetic foot\"[tiab] OR \"ulcer\"[ti]) AND (\"randomized\"[tiab] OR \"controlled\"[tiab]))",
+          "result_count": 3,
+          "summary": "Retrieved Gaziano 2010 Cycloset Safety Trial, Martinez-de Jesus 1997 ketanserin RCT, and Schneider 1985."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "((ketanserin[ti] OR sarpogrelate[ti] OR cyproheptadine[ti]) AND (diabetes[tiab] OR \"foot ulcer\"[tiab] OR \"diabetic\"[tiab] OR obesity[tiab] OR \"weight gain\"[tiab]) AND (\"randomized\"[tiab] OR \"clinical trial\"[pt] OR \"meta-analysis\"[pt]))",
+          "result_count": 5,
+          "summary": "Retrieved Harrison 2019 systematic review and Kim 2021 RCT proving antiserotonin cyproheptadine causes weight gain."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "site:accessdata.fda.gov \"Cycloset\" \"bromocriptine\" \"2009\" \"type 2 diabetes\" \"dopamine\" OR \"mechanism of action\"",
+          "result_count": 6,
+          "summary": "Verified 2009 FDA approval of Cycloset (bromocriptine mesylate) as a central dopamine D2 receptor agonist for T2D."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0012",
+      "proposed_mechanism": "Serotonin activates the adrenal cortex directly, via pituitary ACTH release, and via the renin-angiotensin system to drive cortisol and aldosterone secretion.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Acute serotonergic stimulation genuinely activates the HPA axis and adrenal steroidogenesis, but Peat's extrapolation that PROLONGED serotonergic signaling drives self-perpetuating hypercortisolemia and catabolism is contradicted by human clinical trials of chronic SSRIs. Acute administration of central 5-HT precursors, releasers, or direct 5-HT1A/5-HT2A/2C agonists reliably increases hypothalamic CRH, pituitary ACTH, and plasma cortisol/corticosterone in rodents and humans ([Fuller, 1992, Front Neuroendocrinol](https://pubmed.ncbi.nlm.nih.gov/1334001/); [Fuller, 1996, Behav Brain Res](https://pubmed.ncbi.nlm.nih.gov/8788505/)). In addition, local serotonin released by adrenal subcapsular mast cells directly stimulates human zona glomerulosa aldosterone secretion via 5-HT4 receptors, and oral 5-HT4 agonists raise plasma aldosterone in healthy humans ([Lefebvre et al., 1995, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/7852511/); [Lefebvre et al., 2001, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/11600577/); [Lefebvre et al., 2015, Mol Cell Endocrinol](https://pubmed.ncbi.nlm.nih.gov/25433205/)). However, in healthy humans 5-HT4 stimulation elevates aldosterone WITHOUT raising plasma cortisol ([Lefebvre et al., 2015, Mol Cell Endocrinol](https://pubmed.ncbi.nlm.nih.gov/25433205/)). More importantly, prolonging synaptic serotonergic signaling clinically with selective serotonin reuptake inhibitors (SSRIs) does NOT perpetuate hypercortisolemia: in a 12-week double-blind RCT of older adults with generalized anxiety disorder, escitalopram significantly REDUCED peak and total salivary cortisol compared with placebo ([Lenze et al., 2011, Am J Geriatr Psychiatry](https://pubmed.ncbi.nlm.nih.gov/20808146/)), and 12 weeks of paroxetine significantly decreased awakening baseline cortisol and cortisol AUC in major depression ([Ruhé et al., 2015, Psychoneuroendocrinology](https://pubmed.ncbi.nlm.nih.gov/25544738/)).",
+      "mechanism_rationale": "Two of Peat's three proposed mechanisms are well-established, while the third (renin-angiotensin mediation of aldosterone) and his cited female-estrogen ACTH pathway fail. Serotonin genuinely activates pituitary ACTH via hypothalamic PVN 5-HT1A/5-HT2 receptors ([Fuller, 1992, Front Neuroendocrinol](https://pubmed.ncbi.nlm.nih.gov/1334001/)) and directly activates the adrenal cortex via paracrine mast-cell 5-HT4/5-HT7 receptors ([Lefebvre et al., 2001, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/11600577/); [Bauer & Currie, 2024, Vitam Horm](https://pubmed.ncbi.nlm.nih.gov/38408804/)). However, in humans, serotonergic stimulation of aldosterone does NOT operate via the renin-angiotensin system: the 5-HT4 agonist cisapride raised human plasma aldosterone without altering plasma renin and did not potentiate angiotensin II (exerting merely additive effects; [Lefebvre et al., 1995, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/7852511/); [Lefebvre et al., 2002, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/11889190/)). Additionally, Peat's own cited study ([Figueiredo et al., 2007, Am J Physiol Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/17179393/)) directly refuted his claim that estrogen/serotonin raises ACTH: estradiol actually INHIBITED stress-induced PVN activation and plasma ACTH (mimicked by progesterone), acting instead via peripheral adrenal ACTH hypersensitivity with zero serotonin involvement.",
+      "field_first_primary_year": 1988,
+      "field_consensus_year": 2001,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "The confirmed physiological mechanisms—acute central 5-HT stimulation of CRH/ACTH/cortisol and direct paracrine adrenocortical 5-HT4 stimulation of aldosterone—were established primary neuroendocrinology throughout 1988–2001 ([Delarue et al., 1988, J Steroid Biochem](https://pubmed.ncbi.nlm.nih.gov/3164084/); [Fuller, 1992, Front Neuroendocrinol](https://pubmed.ncbi.nlm.nih.gov/1334001/); [Lefebvre et al., 1995, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/7852511/); [Lefebvre et al., 2001, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/11600577/)), prior to Peat's 2000–2006 essays. Conversely, his claim that prolonged serotonergic signaling makes stress catabolism self-perpetuating was refuted by chronic SSRI RCTs lowering cortisol ([Lenze et al., 2011, Am J Geriatr Psychiatry](https://pubmed.ncbi.nlm.nih.gov/20808146/)).",
+      "own_source_contradiction_note": "[SRC-0047] Figueiredo et al. (2007, Am J Physiol Endocrinol Metab, PMID 17179393), cited non-adversarially for reduced serotonin uptake increasing glucocorticoids and ACTH, never measured serotonin and directly contradicted Peat on both phenomenon and mechanism: estradiol INHIBITED stress-induced plasma ACTH and PVN activation (mimicked by progesterone), raising corticosterone purely via peripheral adrenal ACTH sensitivity.",
+      "evidence": [
+        {
+          "citation_label": "Fuller, 1992, Front Neuroendocrinol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1334001/",
+          "doi": null,
+          "pmid": "1334001",
+          "pub_year": 1992,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Foundational review establishing central 5-HT1A/5-HT2 stimulation of hypothalamic CRF, pituitary ACTH, and glucocorticoids in rats and humans.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Fuller, 1996, Behav Brain Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8788505/",
+          "doi": "10.1016/0166-4328(96)00099-x",
+          "pmid": "8788505",
+          "pub_year": 1996,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Confirms central 5-HT1A and 5-HT2A/2C receptors mediate acute ACTH and cortisol/corticosterone elevation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Delarue et al., 1988, J Steroid Biochem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3164084/",
+          "doi": "10.1016/0022-4731(88)90187-2",
+          "pmid": "3164084",
+          "pub_year": 1988,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Early demonstration of direct paracrine 5-HT stimulation of adrenal corticosterone and aldosterone secretion.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lefebvre et al., 1995, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7852511/",
+          "doi": "10.1210/jcem.80.2.7852511",
+          "pmid": "7852511",
+          "pub_year": 1995,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Human trial showing 5-HT4 agonist cisapride stimulates aldosterone directly without changing plasma renin and without potentiating Ang II.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lefebvre et al., 2001, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11600577/",
+          "doi": "10.1210/jcem.86.10.7917",
+          "pmid": "11600577",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Proved human adrenal mast-cell 5-HT stimulates aldosterone directly via 5-HT4 receptors.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lefebvre et al., 2002, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11889190/",
+          "doi": "10.1210/jcem.87.3.8327",
+          "pmid": "11889190",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Confirmed cisapride raises aldosterone in aldosteronoma patients without altering renin, cortisol, or K+.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lefebvre et al., 2015, Mol Cell Endocrinol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25433205/",
+          "doi": "10.1016/j.mce.2014.11.013",
+          "pmid": "25433205",
+          "pub_year": 2015,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Review establishing human adrenal mast-cell 5-HT4 stimulation elevates plasma aldosterone without changing plasma cortisol in healthy humans.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bauer & Currie, 2024, Vitam Horm",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38408804/",
+          "doi": "10.1016/bs.vh.2023.06.002",
+          "pmid": "38408804",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Modern review of adrenal 5-HT/SERT: paracrine cortical 5-HT4/5-HT7 stimulates aldosterone/cortisol while medullary 5-HT1A inhibits catecholamine secretion.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lenze et al., 2011, Am J Geriatr Psychiatry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20808146/",
+          "doi": "10.1097/JGP.0b013e3181ec806c",
+          "pmid": "20808146",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "12-week double-blind RCT in older GAD adults: chronic SSRI (escitalopram) significantly REDUCED peak and total cortisol vs placebo.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ruhé et al., 2015, Psychoneuroendocrinology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25544738/",
+          "doi": "10.1016/j.psyneuen.2014.10.024",
+          "pmid": "25544738",
+          "pub_year": 2015,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "12-week longitudinal MDD study: chronic SSRI (paroxetine) decreased baseline awakening cortisol and cortisol AUC (P<=0.007).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Figueiredo et al., 2007, Am J Physiol Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17179393/",
+          "doi": "10.1152/ajpendo.00102.2006",
+          "pmid": "17179393",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's own cited source proving estradiol INHIBITED stress-induced ACTH and PVN c-fos (mimicked by progesterone) and enhanced corticosterone via peripheral adrenal sensitivity without serotonin.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Jorgensen[au] AND serotonin[ti] AND 2007[dp]) OR (Fuller[au] AND serotonin[ti] AND ACTH[tiab]) OR (Lefebvre[au] AND serotonin[ti] AND aldosterone[tiab] AND 1992[dp]:2001[dp])",
+          "result_count": 5,
+          "summary": "Retrieved Fuller 1992/1996 (5-HT -> CRF/ACTH/cortisol) and Lefebvre 1995/2001 (direct adrenal 5-HT4 -> aldosterone independent of renin)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(SSRI*[tiab] OR \"selective serotonin reuptake\"[tiab]) AND cortisol[ti] AND (\"meta-analysis\"[pt] OR \"systematic review\"[pt] OR \"randomized\"[tiab])",
+          "result_count": 5,
+          "summary": "Retrieved Lenze 2011 RCT and Ruhe 2015 proving chronic SSRI therapy reduces elevated human cortisol."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(serotonin[ti] OR \"5-HT\"[ti]) AND (\"HPA axis\"[tiab] OR ACTH[tiab] OR cortisol[tiab]) AND (Jorgensen[au] OR Fuller[au] OR review[pt])",
+          "result_count": 5,
+          "summary": "Retrieved Bauer & Currie 2024 and Lefebvre 2015 modern reviews of adrenal serotonergic signaling."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0564",
+      "proposed_mechanism": "Cortisol inhibits mitochondrial oxidative respiration (e.g., cytochrome c oxidase) and suppresses sodium-pump/thermogenic responses to sodium, driving intracellular calcium accumulation, cellular damage, circulating FFAs, and abdominal adiposity.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Chronic cortisol excess genuinely promotes visceral/abdominal fat accumulation, elevated circulating free fatty acids (FFAs), skeletal muscle proteolysis, and—at high chronic exposures—mitochondrial dysfunction and neuronal Ca2+ vulnerability in aging, but Peat's claims that cortisol uniformly suppresses mitochondrial respiration, raises body heat only via protein turnover rather than fuel oxidation, and 'blocks sodium's thermogenic protection' are refuted by human metabolic and molecular studies. Clinical endocrinology thoroughly confirms that excess glucocorticoids drive visceral obesity, adipose lipolysis/elevated FFAs, hepatic insulin resistance, and ubiquitin-proteasome skeletal muscle atrophy ([Schakman et al., 2013, Int J Biochem Cell Biol](https://pubmed.ncbi.nlm.nih.gov/23806868/); [Cho & Suh, 2024, Endocrinol Metab (Seoul)](https://pubmed.ncbi.nlm.nih.gov/38532282/); [Polyzos & Targher, 2024, Curr Obes Rep](https://pubmed.ncbi.nlm.nih.gov/38459229/)). In neurons, prolonged high-dose glucocorticoids impair mitochondrial quality control, promote mPTP opening and Tau/excitotoxic damage, and interact with age-related Ca2+ dysregulation ([Thibault et al., 2007, Aging Cell](https://pubmed.ncbi.nlm.nih.gov/17465978/); [Choi & Han, 2021, Neurobiol Dis](https://pubmed.ncbi.nlm.nih.gov/33609641/); [Du et al., 2023, Brain](https://pubmed.ncbi.nlm.nih.gov/37070763/)). However, glucocorticoid effects on mitochondrial respiration are strictly BIPHASIC (inverted-U): physiological/low doses ENHANCE mitochondrial oxidation, membrane potential, and Ca2+ buffering capacity, whereas only chronic high doses impair them ([Du et al., 2009, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/19202080/)). Crucially, Peat's assertion that cortisol raises heat solely by accelerating protein breakdown/resynthesis rather than fuel/O2 oxidation was directly refuted in healthy humans: overnight hydrocortisone infusion increased resting energy expenditure by 9–15%, amino acid/protein cycling accounted for ONLY 1–2% of REE, and respiratory quotient fell—proving hypercortisolemia elevated metabolic rate primarily through increased oxidative FAT oxidation ([Brillon et al., 1995, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/7900796/)). Finally, no clinical evidence supports cortisol blocking systemic 'sodium thermogenic protection' (even Peat's cited [Namba et al., 2002, Brain Res](https://pubmed.ncbi.nlm.nih.gov/12445969/) found dexamethasone had zero effect on Na+,K+-ATPase at physiological pH 7.4).",
+      "mechanism_rationale": "Peat's mechanism is partially right regarding chronic high-dose glucocorticoid impairment of mitochondrial respiration and Ca2+ homeostasis, but wrong regarding protein-turnover thermogenesis and sodium-pump thermogenic blockade. High-dose glucocorticoids can inhibit Complex IV (cytochrome c oxidase) in isolated kidney mitochondria ([Simon et al., 1998, FEBS Lett](https://pubmed.ncbi.nlm.nih.gov/9755852/)), deplete mitochondrial GR/Bcl-2 complexes to lower Ca2+ holding capacity ([Du et al., 2009, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/19202080/)), and transcriptionally upregulate cyclophilin D to trigger mPTP opening ([Du et al., 2023, Brain](https://pubmed.ncbi.nlm.nih.gov/37070763/)); mitochondrial GR also directly regulates mtDNA OXPHOS transcription ([Kokkinopoulou & Moutsatsou, 2021, Int J Mol Sci](https://pubmed.ncbi.nlm.nih.gov/34205227/)). Conversely, Simon et al. (1998) explicitly ruled out any direct glucocorticoid effect on mitochondrial Ca2+ fluxes, Namba et al. (2002) proved dexamethasone did not suppress Na+,K+-ATPase at normal pH 7.4 (only in severe ischemic acidosis pH 6.8), and Brillon et al. (1995) disproved protein-turnover cycling as the main driver of cortisol-induced energy expenditure.",
+      "field_first_primary_year": 1995,
+      "field_consensus_year": 2009,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Glucocorticoid induction of visceral fat, lipolysis, and proteolysis was established mid-20th-century endocrinology, while human isotopic tracer work had already refuted Peat's protein-turnover-only thermogenesis claim in 1995 ([Brillon et al., 1995, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/7900796/)). Around the time of Peat's 2007–2011 essays, primary mitochondrial neurobiology established the biphasic GR–Bcl-2 inverted-U model ([Du et al., 2009, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/19202080/)), whereas Peat's core contrarian thesis—that cortisol uniformly blocks mitochondrial O2 oxidation and 'sodium's thermogenic protection'—was never adopted by mainstream physiology.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Du et al., 2009, Proc Natl Acad Sci U S A",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19202080/",
+          "doi": "10.1073/pnas.0812671106",
+          "pmid": "19202080",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Proved biphasic (inverted-U) glucocorticoid regulation of mitochondrial oxidation, membrane potential, and Ca2+ holding capacity via GR/Bcl-2 translocation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Brillon et al., 1995, Am J Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7900796/",
+          "doi": "10.1152/ajpendo.1995.268.3.E501",
+          "pmid": "7900796",
+          "pub_year": 1995,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Human hydrocortisone infusion trial proving hypercortisolemia raised REE 9–15% mainly via oxidative fat oxidation (lower RQ), with protein breakdown/resynthesis contributing only 1–2%.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Du et al., 2023, Brain",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37070763/",
+          "doi": "10.1093/brain/awad127",
+          "pmid": "37070763",
+          "pub_year": 2023,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Demonstrated prolonged glucocorticoids trigger mitochondrial damage and Tau pathology via cyclophilin D upregulation and mPTP opening.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Choi & Han, 2021, Neurobiol Dis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33609641/",
+          "doi": "10.1016/j.nbd.2021.105301",
+          "pmid": "33609641",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Reviews how chronic high glucocorticoids impair neuronal mitochondrial biogenesis, trafficking, and mitophagy.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kokkinopoulou & Moutsatsou, 2021, Int J Mol Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34205227/",
+          "doi": "10.3390/ijms22116054",
+          "pmid": "34205227",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Reviews mitochondrial glucocorticoid receptors directly regulating OXPHOS gene expression and Bcl-2 interactions.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Cho & Suh, 2024, Endocrinol Metab (Seoul)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38532282/",
+          "doi": "10.3803/EnM.2024.1951",
+          "pmid": "38532282",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Reviews glucocorticoid-induced visceral obesity, adipose lipolysis, proteolysis, insulin resistance, and hyperglycemia.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Polyzos & Targher, 2024, Curr Obes Rep",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38459229/",
+          "doi": "10.1007/s13679-024-00556-1",
+          "pmid": "38459229",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Confirms glucocorticoids elevate adipose lipolysis, FFAs, visceral fat, and hepatic steatosis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Schakman et al., 2013, Int J Biochem Cell Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23806868/",
+          "doi": "10.1016/j.biocel.2013.05.036",
+          "pmid": "23806868",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Reviews glucocorticoid-induced muscle proteolysis via FOXO/Atrogin-1/MuRF-1 and mTOR inhibition.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Simon et al., 1998, FEBS Lett",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9755852/",
+          "doi": "10.1016/s0014-5793(98)01033-3",
+          "pmid": "9755852",
+          "pub_year": 1998,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Isolated rat kidney mitochondria: glucocorticoids decreased cytochrome c oxidase/state-3 respiration while ruling out direct effects on mitochondrial Ca2+ fluxes.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Namba et al., 2002, Brain Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12445969/",
+          "doi": "10.1016/s0006-8993(02)03579-5",
+          "pmid": "12445969",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Mouse brain study showing dexamethasone had NO effect on Na+,K+-ATPase at physiological pH 7.4, suppressing it only under ischemic acidosis (pH 6.8).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Thibault et al., 2007, Aging Cell",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17465978/",
+          "doi": "10.1111/j.1474-9726.2007.00295.x",
+          "pmid": "17465978",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Reviews heightened vulnerability of aging neurons to Ca2+ dysregulation via L-VGCC and RyR amplification.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(glucocorticoid*[ti] AND mitochondria*[ti] AND (Du[au] OR Picard[au] OR Kokkinopoulou[au] OR review[pt]))",
+          "result_count": 5,
+          "summary": "Retrieved Du 2009 PNAS (biphasic inverted-U), Du 2023 Brain (cyclophilin D/mPTP), Choi & Han 2021, Kokkinopoulou 2021, and Picard 2014."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Du[au] AND glucocorticoids[ti] AND mitochondrial[ti] AND 2009[dp]) OR (Brillon[au] AND cortisol[tiab] AND \"energy expenditure\"[tiab])",
+          "result_count": 2,
+          "summary": "Retrieved Brillon et al. 1995 proving cortisol raises human REE 9-15% via fat oxidation rather than protein cycling (only 1-2%)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "((cortisol[ti] OR hydrocortisone[ti] OR glucocorticoid*[ti]) AND (\"energy expenditure\"[tiab] OR \"protein turnover\"[tiab] OR \"visceral fat\"[tiab] OR lipolysis[tiab]) AND human[mh] AND (\"clinical trial\"[pt] OR review[pt]))",
+          "result_count": 5,
+          "summary": "Retrieved Cho & Suh 2024, Polyzos & Targher 2024, and Schakman 2013 confirming cortisol-induced visceral fat, lipolysis, and proteolysis."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0772",
+      "proposed_mechanism": "Dietary protein stimulates physiological insulin secretion, which acts anabolically on bone (per cited ref [28], by promoting osteoblastic collagen synthesis and antagonizing PTH activation of protein kinase C in osteoblasts).",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Insulin genuinely exerts a direct anabolic effect on bone formation and insulin-deficient type 1 diabetes (T1D) strongly increases bone loss and fractures, whereas Peat's extrapolation that insulin explains lower fractures in 'heavier, fatter women' is severely contradicted by modern fracture epidemiology in both obesity and hyperinsulinemic type 2 diabetes (T2D). Landmark mouse genetic studies proved osteoblast insulin-receptor signaling is essential for postnatal bone acquisition and bone formation ([Fulzele et al., 2010, Cell](https://pubmed.ncbi.nlm.nih.gov/20655471/); [Ferron et al., 2010, Cell](https://pubmed.ncbi.nlm.nih.gov/20655470/)), matching clinical meta-analyses showing T1D reduces spine/hip BMD and increases hip fracture risk nearly 7-fold (RR 6.94, 95% CI 3.25–14.78; [Vestergaard, 2007, Osteoporos Int](https://pubmed.ncbi.nlm.nih.gov/17068657/)). Higher dietary protein intake also shows modest bone-protective associations, with a National Osteoporosis Foundation meta-analysis finding +0.52% higher lumbar spine BMD in RCTs ([Shams-White et al., 2017, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/28404575/)) and 16% lower hip fracture risk in prospective cohorts ([Wallace & Frankenfeld, 2017, J Am Coll Nutr](https://pubmed.ncbi.nlm.nih.gov/28686536/)), though another 40-year meta-analysis found no significant overall fracture reduction ([Darling et al., 2019, Osteoporos Int](https://pubmed.ncbi.nlm.nih.gov/30903209/)). However, two major clinical facts refute Peat's blanket 'fatter/insulin-protected' framing: first, hyperinsulinemic T2D PARADOXICALLY INCREASES hip fracture risk (RR 1.38, 95% CI 1.25–1.53; [Vestergaard, 2007, Osteoporos Int](https://pubmed.ncbi.nlm.nih.gov/17068657/)) and overall fracture risk (RR 1.21, 95% CI 1.09–1.31; [Cao et al., 2025, Medicine (Baltimore)](https://pubmed.ncbi.nlm.nih.gov/39928813/)) despite higher BMD—because hyperglycemia/insulin resistance degrades bone quality; second, a meta-analysis of 8 cohorts comprising 671,532 postmenopausal women proved obesity INCREASES all-cause fracture risk (RR 1.18, 95% CI 1.09–1.28) and vertebral fractures (RR 1.15), protecting only against pelvic fractures (RR 0.58; [Liu et al., 2023, Ann Med](https://pubmed.ncbi.nlm.nih.gov/37190975/)).",
+      "mechanism_rationale": "Peat's mechanism (derived from McCarty's 1995 Medical Hypotheses essay) is partially right on direct osteoblast anabolism but wrong on osteoclastic resorption and oversimplifies dietary protein and adiposity. Osteoblast insulin-receptor signaling genuinely stimulates osteoblast differentiation, collagen/matrix synthesis, and osteocalcin by suppressing the Runx2 inhibitor Twist2 ([Fulzele et al., 2010, Cell](https://pubmed.ncbi.nlm.nih.gov/20655471/); [Fulzele & Clemens, 2012, Bone](https://pubmed.ncbi.nlm.nih.gov/21723973/)). However, directly contradicting McCarty/Peat's premise that insulin protects bone by antagonizing PTH-driven bone resorption, [Ferron et al. (2010, Cell)](https://pubmed.ncbi.nlm.nih.gov/20655470/) proved that osteoblast insulin signaling PROMOTES osteoclastic bone resorption (via reduced osteoprotegerin) to generate the acidic resorption lacuna required to decarboxylate and activate osteocalcin. Moreover, dietary protein supports bone health primarily via IGF-1, intestinal calcium absorption, and muscle-derived mechanical loading rather than insulin alone ([Shams-White et al., 2017, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/28404575/)), and lower hip/pelvic fracture rates in heavier vs frail underweight women reflect mechanical loading, soft-tissue padding, and adipose estrogen production—not insulin alone (note even Peat's misquoted [Weiss et al., 1980, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/7421945/) showed postmenopausal estrogen cut hip/forearm fractures by 50–60%).",
+      "field_first_primary_year": 1977,
+      "field_consensus_year": 2010,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "In his 1997–2006 essays, Peat explicitly drew on established 1977–1995 diabetes-osteopenia studies ([Rosenbloom et al., 1977, Diabetes](https://pubmed.ncbi.nlm.nih.gov/913894/); [McNair et al., 1978, Diabetologia](https://pubmed.ncbi.nlm.nih.gov/700276/); [McCarty, 1995, Med Hypotheses](https://pubmed.ncbi.nlm.nih.gov/8569546/)). While 2010 molecular genetics later confirmed direct osteoblast insulin-receptor anabolism ([Fulzele et al., 2010, Cell](https://pubmed.ncbi.nlm.nih.gov/20655471/)), clinical epidemiology from 2007 onward overturned his assumption that hyperinsulinemia and adiposity broadly prevent fractures ([Vestergaard, 2007, Osteoporos Int](https://pubmed.ncbi.nlm.nih.gov/17068657/); [Liu et al., 2023, Ann Med](https://pubmed.ncbi.nlm.nih.gov/37190975/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Fulzele et al., 2010, Cell",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20655471/",
+          "doi": "10.1016/j.cell.2010.06.002",
+          "pmid": "20655471",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Landmark genetic proof that osteoblast insulin receptor signaling promotes postnatal bone acquisition and osteoblast differentiation by suppressing Twist2.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ferron et al., 2010, Cell",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20655470/",
+          "doi": "10.1016/j.cell.2010.06.003",
+          "pmid": "20655470",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Proved osteoblast insulin signaling stimulates—rather than antagonizes—osteoclastic bone resorption to decarboxylate/activate osteocalcin.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Fulzele & Clemens, 2012, Bone",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21723973/",
+          "doi": "10.1016/j.bone.2011.06.018",
+          "pmid": "21723973",
+          "pub_year": 2012,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Reviews overlapping skeletal anabolic roles of insulin and IGF-1 in osteoblasts.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Vestergaard, 2007, Osteoporos Int",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17068657/",
+          "doi": "10.1007/s00198-006-0253-4",
+          "pmid": "17068657",
+          "pub_year": 2007,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Meta-analysis confirming T1D lowers BMD and raises hip fracture RR 6.94, while T2D paradoxically raises hip fracture RR 1.38 despite higher BMD.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Cao et al., 2025, Medicine (Baltimore)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39928813/",
+          "doi": "10.1097/MD.0000000000041444",
+          "pmid": "39928813",
+          "pub_year": 2025,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Meta-analysis confirming T2D significantly increases overall fracture risk (RR 1.21, 95% CI 1.09–1.31) and osteoporosis risk (RR 1.84).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Liu et al., 2023, Ann Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37190975/",
+          "doi": "10.1080/07853890.2023.2203515",
+          "pmid": "37190975",
+          "pub_year": 2023,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Meta-analysis of 8 cohorts (n=671,532 postmenopausal women): obesity INCREASED all-cause fractures (RR 1.18) and vertebral fractures (RR 1.15), protecting only pelvic fractures (RR 0.58).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Shams-White et al., 2017, Am J Clin Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28404575/",
+          "doi": "10.3945/ajcn.116.145110",
+          "pmid": "28404575",
+          "pub_year": 2017,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "National Osteoporosis Foundation meta-analysis: moderate evidence that higher dietary protein increases lumbar spine BMD (+0.52%).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Wallace & Frankenfeld, 2017, J Am Coll Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28686536/",
+          "doi": "10.1080/07315724.2017.1322924",
+          "pmid": "28686536",
+          "pub_year": 2017,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Meta-analysis showing protein intake above RDA associated with 16% lower hip fracture risk in cohorts.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Darling et al., 2019, Osteoporos Int",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30903209/",
+          "doi": "10.1007/s00198-019-04933-8",
+          "pmid": "30903209",
+          "pub_year": 2019,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "40-year systematic review/meta-analysis finding no adverse effect of higher protein but null pooled association with osteoporotic fractures (RR 0.94).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Rosenbloom et al., 1977, Diabetes",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/913894/",
+          "doi": "10.2337/diab.26.11.1052",
+          "pmid": "913894",
+          "pub_year": 1977,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Early clinical report of forearm bone mineral diminution in childhood insulin-dependent diabetes.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "McNair et al., 1978, Diabetologia",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/700276/",
+          "doi": "10.1007/BF00422250",
+          "pmid": "700276",
+          "pub_year": 1978,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Early study of 215 insulin-treated diabetic outpatients showing 9.8% bone deficit coinciding with clinical onset.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "McCarty, 1995, Med Hypotheses",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8569546/",
+          "doi": "10.1016/0306-9877(95)90112-4",
+          "pmid": "8569546",
+          "pub_year": 1995,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Speculative Medical Hypotheses essay proposing insulin antagonizes PTH-PKC in osteoblasts.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Weiss et al., 1980, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7421945/",
+          "doi": "10.1056/NEJM198011203032102",
+          "pmid": "7421945",
+          "pub_year": 1980,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Case-control study (327 cases vs 567 random community controls) proving >=6 years postmenopausal estrogen lowered hip/forearm fractures by 50–60%.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Fulzele[au] AND insulin[ti] AND osteoblast*[tiab] AND 2010[dp]) OR (Ferron[au] AND insulin[ti] AND bone[tiab] AND 2010[dp]) OR (Vestergaard[au] AND diabetes[ti] AND fracture[ti] AND 2007[dp])",
+          "result_count": 3,
+          "summary": "Retrieved Fulzele 2010 Cell, Ferron 2010 Cell, and Vestergaard 2007 Osteoporos Int meta-analysis."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "((\"type 2 diabetes\"[ti] AND fracture[ti] AND \"meta-analysis\"[pt]) OR (obesity[ti] AND fracture[ti] AND (\"meta-analysis\"[pt] OR Johansson[au] OR Compston[au])))",
+          "result_count": 5,
+          "summary": "Retrieved Cao 2025 T2D fracture meta-analysis and Liu 2023 obesity fracture meta-analysis (n=671,532 postmenopausal women)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"dietary protein\"[ti] AND (\"bone\"[ti] OR fracture[ti] OR osteoporosis[ti]) AND (\"meta-analysis\"[pt] OR \"systematic review\"[pt] OR \"IGF-1\"[tiab]))",
+          "result_count": 5,
+          "summary": "Retrieved Shams-White 2017 NOF meta-analysis, Wallace & Frankenfeld 2017, and Darling 2019."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0871",
+      "proposed_mechanism": "High altitude and lower oxygen tension increase tissue carbon dioxide, which may protect lens protein amino groups against glycation.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat's flagship epidemiological and therapeutic assertions—that high altitude protects against cataracts despite UV sunlight and that elevated CO2 prevents corneal edema or treats cataracts—are REFUTED by modern epidemiology and his own cited cornea experiments, while two narrower local ocular findings (low intraocular oxygen tension protecting the lens and acute 5% CO2 attenuating hypoxic corneal swelling) are genuinely confirmed. First, high altitude does NOT protect against cataracts: Peat's primary source ([Brilliant et al., 1983, Am J Epidemiol](https://pubmed.ncbi.nlm.nih.gov/6603790/)) explicitly explained that lower cataract rates in high-altitude Nepali valleys resulted from tall surrounding mountains BLOCKING sunlight—sunlight hours strongly INCREASED cataract risk (3.8-fold at 12 h vs 7 h, r=+0.563). When ethnicity and unshaded UV-B exposure are controlled, high altitude markedly INCREASES cataract prevalence: comparing Tibetan/Thakali populations in high-altitude Mustang vs Kathmandu Valley revealed 4.05-fold HIGHER cataract prevalence at high altitude (31.5% vs 10.2%, P<0.001; [Shrestha et al., 2016, J Nepal Health Res Counc](https://pubmed.ncbi.nlm.nih.gov/27885287/)), consistent with high Tibetan cataract prevalence ([Bassett et al., 2005, Br J Ophthalmol](https://pubmed.ncbi.nlm.nih.gov/15615736/)) and 30-million-beneficiary U.S. Medicare UV-B latitude analyses ([Javitt & Taylor, 1994-1995, Doc Ophthalmol](https://pubmed.ncbi.nlm.nih.gov/7634999/)). Second, CO2 alone does NOT prevent corneal swelling: Peat's own cited [Riley et al. (1995, Invest Ophthalmol Vis Sci)](https://pubmed.ncbi.nlm.nih.gov/7822137/) proved 5% CO2 failed to prevent swelling in deepithelialized corneas without >20 mM extracellular HCO3-, and while 5% CO2 + stromal acidosis modestly reduced acute hypoxic goggle-induced swelling (29.9 vs 37.1 um; [McNamara et al., 1994, Invest Ophthalmol Vis Sci](https://pubmed.ncbi.nlm.nih.gov/8125747/)), acidosis slows subsequent edema recovery and does not alter steady-state corneal thickness. Conversely, low INTRAOCULAR oxygen tension genuinely protects lens clarity against nuclear cataract: healthy human lenses reside in a hypoxic ~8.7 mmHg O2 niche, whereas vitrectomy raises lens O2 ~8-fold to 69.6 mmHg, driving rapid nuclear cataract ([Holekamp et al., 2005, Am J Ophthalmol](https://pubmed.ncbi.nlm.nih.gov/15733992/); [Shui et al., 2006, Invest Ophthalmol Vis Sci](https://pubmed.ncbi.nlm.nih.gov/16565394/); [Kubota et al., 2016, Free Radic Biol Med](https://pubmed.ncbi.nlm.nih.gov/27445101/)).",
+      "mechanism_rationale": "Peat's proposed mechanism—that high altitude increases tissue CO2, which protects lens proteins against glycation and directly suppresses hydrophilic corneal glycoprotein swelling—is inverted on basic respiratory physiology and refuted by ocular cell biology. High altitude causes HYPOCAPNIA (lowered—not elevated—arterial and tissue PaCO2) due to hypoxic hyperventilation: mean PaCO2 plunges to 13.3 mmHg on Mount Everest ([Grocott et al., 2009, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/19129527/)) and end-tidal CO2 drops 4.5–8.5 mmHg at 3,500 m ([Scrase et al., 2009, Arch Dis Child](https://pubmed.ncbi.nlm.nih.gov/19395400/); [Wolff, 2000, High Alt Med Biol](https://pubmed.ncbi.nlm.nih.gov/11258585/)). Low intraocular O2 preserves lens transparency by limiting reactive oxygen species oxidation of nuclear crystallins and activating PKCepsilon signaling ([Shui et al., 2006, Invest Ophthalmol Vis Sci](https://pubmed.ncbi.nlm.nih.gov/16565394/); [Akoyev et al., 2009, Invest Ophthalmol Vis Sci](https://pubmed.ncbi.nlm.nih.gov/18997087/)), not via elevated CO2 preventing amino-group glycation. Likewise, corneal deturgescence is maintained by active, ouabain-sensitive endothelial Na+,K+-ATPase and HCO3-/lactate-H+ fluid transport—not passive CO2 shrinking stromal glycoproteins ([Riley et al., 1995, Invest Ophthalmol Vis Sci](https://pubmed.ncbi.nlm.nih.gov/7822137/); [Bonanno, 2003, Prog Retin Eye Res](https://pubmed.ncbi.nlm.nih.gov/12597924/); [Li et al., 2020, Exp Eye Res](https://pubmed.ncbi.nlm.nih.gov/32818510/)).",
+      "field_first_primary_year": 1983,
+      "field_consensus_year": 2005,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Before Peat's 1997–2007 assertions, high-altitude hypocapnia was a century-old physiological fact, [Brilliant et al. (1983, Am J Epidemiol)](https://pubmed.ncbi.nlm.nih.gov/6603790/) had already attributed Nepal's altitude-cataract pattern to mountain shading reducing sunlight hours, [Javitt & Taylor (1994-1995, Doc Ophthalmol)](https://pubmed.ncbi.nlm.nih.gov/7634999/) had confirmed UV-B latitude cataract risk across 30 million U.S. Medicare enrollees, and [Riley et al. (1995, Invest Ophthalmol Vis Sci)](https://pubmed.ncbi.nlm.nih.gov/7822137/) plus [Bonanno (2003, Prog Retin Eye Res)](https://pubmed.ncbi.nlm.nih.gov/12597924/) had proven active endothelial HCO3- pumping rather than passive CO2 prevents corneal swelling. Intraocular hypoxia protecting against nuclear cataract was established by [Holekamp et al. (2005, Am J Ophthalmol)](https://pubmed.ncbi.nlm.nih.gov/15733992/) via oxidative/ROS—not CO2—mechanisms.",
+      "own_source_contradiction_note": "[SRC-2767] Brilliant et al. (1983, Am J Epidemiol, PMID 6603790) contradict Peat's 'despite higher UV at altitude' causal premise by proving tall surrounding mountains blocked sunlight at high-altitude Nepali sites and longer sunlight hours increased cataracts 3.8-fold (r=+0.563). [SRC-2782] Riley et al. (1995, IOVS, PMID 7822137) contradict Peat on both phenomenon and mechanism by proving 5% CO2 failed to prevent swelling in deepithelialized corneas and >20 mM extracellular HCO3- driving active ouabain-sensitive endothelial pumping is required.",
+      "evidence": [
+        {
+          "citation_label": "Shrestha et al., 2016, J Nepal Health Res Counc",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27885287/",
+          "doi": null,
+          "pmid": "27885287",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Ethnically matched Nepal survey (Tibetans & Thakalis): cataract prevalence was 4.05-fold HIGHER at high-altitude Mustang (31.5%) vs Kathmandu Valley (10.2%, P<0.001).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Brilliant et al., 1983, Am J Epidemiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6603790/",
+          "doi": "10.1093/oxfordjournals.aje.a113632",
+          "pmid": "6603790",
+          "pub_year": 1983,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's own cited Nepal survey (n=30,565): mountain shading reduced sunlight at high-altitude sites, while sunlight duration strongly predicted cataracts (3.8x higher at 12 h vs 7 h, r=+0.563).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bassett et al., 2005, Br J Ophthalmol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15615736/",
+          "doi": "10.1136/bjo.2004.048744",
+          "pmid": "15615736",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Population survey of high-altitude Tibet (n=12,644): high cataract prevalence (13.8% in age >=50) driving 85–90% of blindness.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Javitt & Taylor, 1994-1995, Doc Ophthalmol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7634999/",
+          "doi": "10.1007/BF01203684",
+          "pmid": "7634999",
+          "pub_year": 1994,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "U.S. Medicare analysis (30 million enrollees): latitude/UV-B exposure strongly predicts cataract surgery (+3% per 1 degree more southerly latitude).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Holekamp et al., 2005, Am J Ophthalmol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15733992/",
+          "doi": "10.1016/j.ajo.2004.09.046",
+          "pmid": "15733992",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Human intraoperative optode study (69 eyes): healthy lens sits at hypoxic 8.7 mmHg O2; vitrectomy raises O2 to 69.6 mmHg, driving nuclear cataract.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Shui et al., 2006, Invest Ophthalmol Vis Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16565394/",
+          "doi": "10.1167/iovs.05-1475",
+          "pmid": "16565394",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Rabbit intraocular O2 mapping showing excessive lens O2 exposure drives ROS production and nuclear cataract risk.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kubota et al., 2016, Free Radic Biol Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27445101/",
+          "doi": "10.1016/j.freeradbiomed.2016.07.016",
+          "pmid": "27445101",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Primary human lens epithelial cells (n=69 donors): lower epithelial O2 consumption with age/diabetes reduces lens hypoxia and may promote cataract.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Akoyev et al., 2009, Invest Ophthalmol Vis Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18997087/",
+          "doi": "10.1167/iovs.08-2599",
+          "pmid": "18997087",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's cited mouse lens study proving 1–5% O2 hypoxia maintains clarity specifically via PKCepsilon activation (not CO2/anti-glycation).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Grocott et al., 2009, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19129527/",
+          "doi": "10.1056/NEJMoa0801581",
+          "pmid": "19129527",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Direct arterial blood gas measurements on Mount Everest proving profound high-altitude HYPOCAPNIA (mean PaCO2 13.3 mmHg), opposite to Peat's elevated-CO2 mechanism.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Scrase et al., 2009, Arch Dis Child",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19395400/",
+          "doi": "10.1136/adc.2008.150516",
+          "pmid": "19395400",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Trekking study to 3,500 m proving end-tidal CO2 drops 4.5–8.5 mmHg at moderate-high altitude.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Wolff, 2000, High Alt Med Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11258585/",
+          "doi": "10.1089/152702900320667",
+          "pmid": "11258585",
+          "pub_year": 2000,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Reviews hypoxic hyperventilation and consequent hypocapnia during altitude acclimatization.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Riley et al., 1995, Invest Ophthalmol Vis Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7822137/",
+          "doi": null,
+          "pmid": "7822137",
+          "pub_year": 1995,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Peat's own cited cornea study proving 5% CO2 failed to prevent swelling in deepithelialized corneas and >20 mM HCO3- driving active ouabain-sensitive endothelial pumping is required.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "McNamara et al., 1994, Invest Ophthalmol Vis Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8125747/",
+          "doi": null,
+          "pmid": "8125747",
+          "pub_year": 1994,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Human goggle study (n=10): 5% CO2/acidosis modestly reduced acute hypoxic swelling (29.9 vs 37.1 um) while noting acidosis slows edema recovery and does not alter steady-state thickness.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bonanno, 2003, Prog Retin Eye Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12597924/",
+          "doi": "10.1016/s1350-9462(02)00059-9",
+          "pmid": "12597924",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Reviews active corneal endothelial HCO3-/Cl- ion and fluid transport mechanisms maintaining corneal deturgescence.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Li et al., 2020, Exp Eye Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32818510/",
+          "doi": "10.1016/j.exer.2020.108193",
+          "pmid": "32818510",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Demonstrates bicarbonate-dependent lactate-coupled water efflux drives the corneal endothelial fluid pump.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "((\"high altitude\"[tiab] OR Tibet[tiab] OR Qinghai[tiab] OR altitude[ti]) AND cataract[ti] AND (prevalence[tiab] OR ultraviolet[tiab] OR UV[tiab]))",
+          "result_count": 5,
+          "summary": "Retrieved Shrestha 2016 (4.05x higher cataract at high altitude in Nepal), Bassett 2005 (Tibet), Javitt & Taylor 1994-95 (Medicare UV-B), and Brilliant 1983."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "((oxygen[ti] OR hypoxia[ti]) AND (lens[ti] OR cataract[ti]) AND (Holekamp[au] OR Beebe[au] OR Shui[au]))",
+          "result_count": 5,
+          "summary": "Retrieved Holekamp 2005, Shui 2006/2008, and Kubota 2016 confirming physiological intraocular hypoxia protects against nuclear cataract via limiting ROS."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(West[au] AND \"high altitude\"[ti] AND (PaCO2[tiab] OR hypocapnia[tiab] OR alkalosis[tiab])) OR (Grocott[au] AND Everest[ti] AND 2009[dp])",
+          "result_count": 3,
+          "summary": "Retrieved Grocott 2009 NEJM (mean PaCO2 13.3 mmHg on Everest) and Scrase 2009 proving high altitude causes hypocapnia."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Bonanno[au] AND corneal[ti] AND (bicarbonate[tiab] OR \"fluid transport\"[tiab] OR hydration[tiab])) OR (\"high altitude\"[ti] AND hypocapnia[tiab] AND acclimatization[tiab] AND review[pt])",
+          "result_count": 5,
+          "summary": "Retrieved Bonanno 2003, Li et al. 2020, and Wolff 2000."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0405",
+      "proposed_mechanism": "Excess lactic acid drives hyperventilated, low-CO2 physiology and mitochondrial respiratory failure, impairing cellular energy and disrupting vascular and organ integrity.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "While two specific clinical/experimental phenomena partially overlap Peat's claim—intravenous sodium lactate reliably provokes panic attacks in panic-disorder patients, and severe hyperlactatemia strongly predicts mortality in sepsis (with recent murine data implicating impaired lactate clearance plus glucocorticoid resistance in VEGF-mediated vascular leak)—Peat's overarching thesis that lactic acid drives systemic collapse, shock lung (ARDS), brain swelling, and multiple organ failure is refuted by modern bioenergetics and landmark critical-care randomized trials. Sodium lactate infusion provokes panic in ~58–70% of patients with panic disorder (but rarely in healthy controls; [Pitts & McClure, 1967, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/6081131/); [Gorman et al., 1988, Arch Gen Psychiatry](https://pubmed.ncbi.nlm.nih.gov/2827599/); [Eser et al., 2006, Neuroscience](https://pubmed.ncbi.nlm.nih.gov/16310959/)). In septic mice with defective glucocorticoid receptor signaling, unbuffered hyperlactatemia exacerbated VEGF-driven vascular leakage and shock ([Vandewalle et al., 2021, Cell Metab](https://pubmed.ncbi.nlm.nih.gov/34302744/)). However, in general human physiology and critical illness, lactate is NOT a toxic waste driving shock lung or organ failure: Lactate Shuttle physiology demonstrates that lactate is continuously generated aerobically and serves as a preferred oxidative mitochondrial fuel for heart, brain, and muscle ([Brooks, 1986, Med Sci Sports Exerc](https://pubmed.ncbi.nlm.nih.gov/3523107/); [Brooks, 2018, Cell Metab](https://pubmed.ncbi.nlm.nih.gov/29617642/); [Leija et al., 2024, Nat Metab](https://pubmed.ncbi.nlm.nih.gov/38388706/)). Modern critical-care consensus treats sepsis-associated hyperlactatemia as an adaptive stress/strain biomarker driven largely by beta-2 adrenergic aerobic glycolysis and impaired clearance rather than the upstream cause of multiple organ failure ([Garcia-Alvarez et al., 2014, Crit Care](https://pubmed.ncbi.nlm.nih.gov/25394679/); [Kraut & Madias, 2014, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/25494270/)). Decisively, in the landmark SMART (n=15,802 ICU adults) and SALT-ED (n=13,347 ED adults) randomized trials, administering exogenous lactate via balanced crystalloids (lactated Ringer's/Plasma-Lyte) REDUCED major adverse kidney events and mortality compared with 0.9% NaCl ([Semler et al., 2018, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/29485925/); [Self et al., 2018, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/29485926/)).",
+      "mechanism_rationale": "Every core pillar of Peat's causal mechanism—that lactic acid causes hyperventilated low-CO2 collapse, impairs tissue oxygen extraction, induces mitochondrial respiratory failure, and causes pulmonary edema via hypocapnia—is refuted by primary physiology and by Peat's own cited papers. First, intravenous sodium lactate used in panic challenges is ALKALINIZING (metabolized to bicarbonate, not lactic acid), and 5% CO2 inhalation ALSO triggers panic in 39% of panic-disorder patients (more than room-air hyperventilation at 23%), supporting Klein's hypersensitive CO2/suffocation-alarm mechanism rather than Peat's low-CO2 lactic-acid thesis ([Gorman et al., 1988, Arch Gen Psychiatry](https://pubmed.ncbi.nlm.nih.gov/2827599/); [Klein, 1993, Arch Gen Psychiatry](https://pubmed.ncbi.nlm.nih.gov/8466392/)). Second, lactate does NOT poison mitochondria or impair oxygen extraction: mitochondria actively import and oxidize lactate ([Brooks, 2018, Cell Metab](https://pubmed.ncbi.nlm.nih.gov/29617642/)), and Peat's own cited [Stringer et al. (1994, J Appl Physiol)](https://pubmed.ncbi.nlm.nih.gov/8045820/) proved lactic acidosis FACILITATED virtually all capillary oxyhemoglobin unloading during heavy exercise (enabling VO2 to double to 3.91 L/min). Third, Peat's own cited [Oyarzún et al. (1986, Respiration)](https://pubmed.ncbi.nlm.nih.gov/3083486/) directly disproved his hypocapnia-edema mechanism by showing that restoring CO2 with 5% inspired CO2 did NOT alter FFA-induced pulmonary edema.",
+      "field_first_primary_year": 1967,
+      "field_consensus_year": 2014,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Before Peat's 1999–2007 assertions, [Brooks (1986, Med Sci Sports Exerc)](https://pubmed.ncbi.nlm.nih.gov/3523107/) had already overturned the classical 'toxic anaerobic waste' model of lactate with Lactate Shuttle physiology, [Gorman et al. (1988, Arch Gen Psychiatry)](https://pubmed.ncbi.nlm.nih.gov/2827599/) and [Klein (1993, Arch Gen Psychiatry)](https://pubmed.ncbi.nlm.nih.gov/8466392/) had shown CO2 hypersensitivity—not low CO2—mediates panic provocation, and Peat's own cited 1986–1994 studies had already refuted hypocapnic pulmonary edema and lactate-impaired O2 unloading. Subsequent critical-care reviews and the 2018 SMART/SALT-ED trials further cemented that lactate is a metabolic fuel/strain marker rather than the driver of systemic organ collapse ([Garcia-Alvarez et al., 2014, Crit Care](https://pubmed.ncbi.nlm.nih.gov/25394679/); [Semler et al., 2018, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/29485925/)).",
+      "own_source_contradiction_note": "[SRC-4056] Oyarzún et al. (1986, Respiration, PMID 3083486) directly refute Peat's low-CO2 pulmonary edema mechanism by proving 5% CO2 prevented hypocapnia but did NOT change FFA-induced pulmonary edema. [SRC-4057] Stringer et al. (1994, J Appl Physiol, PMID 8045820) directly refute Peat's impaired-oxygen-extraction mechanism by proving exercise lactic acidosis facilitated virtually all capillary oxyhemoglobin dissociation/O2 unloading above the lactate threshold.",
+      "evidence": [
+        {
+          "citation_label": "Brooks, 2018, Cell Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29617642/",
+          "doi": "10.1016/j.cmet.2018.03.008",
+          "pmid": "29617642",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Comprehensive synthesis of Lactate Shuttle Theory proving lactate is a major aerobic oxidative fuel, gluconeogenic precursor, and strain biomarker rather than toxic anaerobic waste.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Brooks, 1986, Med Sci Sports Exerc",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3523107/",
+          "doi": "10.1249/00005768-198606000-00019",
+          "pmid": "3523107",
+          "pub_year": 1986,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Foundational Lactate Shuttle paper showing >75% of lactate formed during exercise is removed via direct mitochondrial oxidation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Leija et al., 2024, Nat Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38388706/",
+          "doi": "10.1038/s42255-024-00993-1",
+          "pmid": "38388706",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Human tracer study confirming aerobic enteric and systemic postprandial lactate shuttling in healthy humans.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Garcia-Alvarez et al., 2014, Crit Care",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25394679/",
+          "doi": "10.1186/s13054-014-0503-3",
+          "pmid": "25394679",
+          "pub_year": 2014,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Critical-care review establishing sepsis-associated hyperlactatemia reflects beta-adrenergic aerobic glycolysis and adaptive bioenergetic shuttling rather than causing organ failure.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kraut & Madias, 2014, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25494270/",
+          "doi": "10.1056/NEJMra1309483",
+          "pmid": "25494270",
+          "pub_year": 2014,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Authoritative NEJM clinical review of lactic acidosis as a consequence of shock, hypoperfusion, or impaired clearance rather than primary causal toxin.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Semler et al., 2018, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29485925/",
+          "doi": "10.1056/NEJMoa1711584",
+          "pmid": "29485925",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "SMART pragmatic RCT (n=15,802 ICU adults): balanced crystalloids (lactated Ringer's/Plasma-Lyte) significantly reduced MAKE30 vs 0.9% NaCl (OR 0.90, P=0.04).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Self et al., 2018, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29485926/",
+          "doi": "10.1056/NEJMoa1711586",
+          "pmid": "29485926",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "SALT-ED trial (n=13,347 non-ICU adults): balanced crystalloids reduced MAKE30 vs saline (4.7% vs 5.6%, OR 0.82, P=0.01).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Vandewalle et al., 2021, Cell Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34302744/",
+          "doi": "10.1016/j.cmet.2021.07.002",
+          "pmid": "34302744",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Murine sepsis study showing combined glucocorticoid receptor resistance and impaired lactate clearance drives VEGF-mediated vascular leakage and lethal shock.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Pitts & McClure, 1967, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6081131/",
+          "doi": "10.1056/NEJM196712212772502",
+          "pmid": "6081131",
+          "pub_year": 1967,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Original clinical trial showing sodium lactate infusion precipitates panic attacks in anxiety neurosis/panic disorder.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gorman et al., 1988, Arch Gen Psychiatry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2827599/",
+          "doi": "10.1001/archpsyc.1988.01800250035006",
+          "pmid": "2827599",
+          "pub_year": 1988,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Challenge trial: 58% of panic-disorder patients panicked with sodium lactate, 39% with 5% CO2, and only 23% with room-air hyperventilation, pointing to CO2 hypersensitivity rather than low CO2.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Klein, 1993, Arch Gen Psychiatry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8466392/",
+          "doi": "10.1001/archpsyc.1993.01820160076009",
+          "pmid": "8466392",
+          "pub_year": 1993,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Integrative false-suffocation-alarm theory explaining panic via CO2/suffocation hypersensitivity rather than lactic acid-driven hypocapnia.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Eser et al., 2006, Neuroscience",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16310959/",
+          "doi": "10.1016/j.neuroscience.2005.07.007",
+          "pmid": "16310959",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Confirms sodium lactate panic lowers 3alpha-reduced neuroactive steroids in panic-disorder patients but not healthy controls.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Oyarzún et al., 1986, Respiration",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3083486/",
+          "doi": "10.1159/000194878",
+          "pmid": "3083486",
+          "pub_year": 1986,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's own cited rabbit study proving 5% CO2 prevented hypocapnia but did NOT alter FFA-induced pulmonary edema.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Stringer et al., 1994, J Appl Physiol (1985)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8045820/",
+          "doi": "10.1152/jappl.1994.76.4.1462",
+          "pmid": "8045820",
+          "pub_year": 1994,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's own cited human exercise study proving lactic acidosis facilitated virtually all capillary O2 unloading above the lactate threshold.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(lactate[ti] AND (sepsis[ti] OR \"lactic acidosis\"[ti] OR shuttle[ti]) AND (Brooks[au] OR \"Garcia-Alvarez\"[au] OR Kraut[au]))",
+          "result_count": 5,
+          "summary": "Retrieved Brooks 1986/2018/2022 and Leija 2024 Nat Metab."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(hyperlactatemia[ti] OR hyperlactataemia[ti]) AND sepsis[ti] AND (2014[dp]:2024[dp])",
+          "result_count": 4,
+          "summary": "Retrieved Garcia-Alvarez 2014 Crit Care and Vandewalle 2021 Cell Metab."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Semler[au] AND \"Balanced Crystalloids\"[ti] AND 2018[dp]) OR (\"lactated Ringer\"[tiab] AND \"normal saline\"[tiab] AND sepsis[tiab] AND \"meta-analysis\"[pt])",
+          "result_count": 4,
+          "summary": "Retrieved SMART (Semler 2018 NEJM) and SALT-ED (Self 2018 NEJM) RCTs."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Pitts[au] AND McClure[au] AND 1967[dp] AND lactate[ti]) OR (Klein[au] AND \"False suffocation alarms\"[ti] AND 1993[dp])",
+          "result_count": 2,
+          "summary": "Retrieved Pitts & McClure 1967 NEJM and Klein 1993 Arch Gen Psychiatry alongside Gorman 1988."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0560",
+      "proposed_mechanism": "Continuous inward sodium movement in resting cells activates Na+-K+-ATPase to hydrolyze ATP into ADP and phosphate, stimulating mitochondrial fuel and oxygen consumption and CO2 generation; the increased CO2 in turn enables cells to expel excitatory, toxic intracellular calcium and prevent inflammation and degeneration.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "The narrow cellular premise of this claim—that Na+,K+-ATPase ion pumping consumes a substantial fraction of resting cellular ATP and oxygen—is textbook bioenergetics, and severe dietary sodium restriction genuinely elevates counter-regulatory stress hormones (renin, aldosterone, catecholamines) in humans; however, Peat's clinical and metabolic extrapolation that extra dietary sodium increases systemic energy metabolism/CO2 while protecting against lactic acid shift, inflammation, and cellular degeneration is directly REFUTED by modern immunology, ultra-long-term human metabolic balance trials, and landmark cardiovascular RCTs. At the cellular level, Na+,K+-ATPase accounts for ~19–28% of mammalian ATP-coupled resting O2 consumption ([Rolfe & Brown, 1997, Physiol Rev](https://pubmed.ncbi.nlm.nih.gov/9234964/)), and Na+-free incubation abolishes Na+-dependent respiration in rat muscle ([Asano et al., 1976, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/130385/)). In humans, a Cochrane review of 195 RCTs confirmed that lowering sodium intake from ~203 to 65 mmol/day lowers blood pressure (especially in hypertension, SBP -5.71 mmHg) while consistently elevating renin, aldosterone, noradrenaline (+62.3 pg/mL), adrenaline (+7.55 pg/mL), cholesterol, and triglycerides ([Graudal et al., 2020, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/33314019/)). Yet high dietary sodium chloride does NOT prevent inflammation, stress catabolism, or degeneration—it actively DRIVES them: elevated physiological NaCl potently induces pro-inflammatory, pathogenic Th17 autoimmune T cells ([Kleinewietfeld et al., 2013, Nature](https://pubmed.ncbi.nlm.nih.gov/23467095/)); ultra-long-term controlled human balance trials (105–205 days at 6, 9, and 12 g/d salt) plus mechanistic rodent studies proved high salt intake ELEVATES rhythmical glucocorticoid excretion and triggers glucocorticoid-driven skeletal muscle catabolism and hepatic ketogenesis to synthesize urea for water conservation ([Rakova et al., 2017, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/28414302/); [Kitada et al., 2017, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/28414295/)); and the landmark SSaSS cluster-RCT of 20,995 adults proved replacing 25% of NaCl with KCl significantly REDUCED stroke (RR 0.86, P=0.006), major cardiovascular events (RR 0.87, P<0.001), and all-cause mortality (RR 0.88, P<0.001; [Neal et al., 2021, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/34459569/)). Moreover, in preeclampsia—Peat's flagship example of salt-deprivation lactate shift—hyperlactatemia is driven by placental hypoxia and HIF-1alpha/LDHA upregulation, not low dietary sodium ([Kay et al., 2007, Placenta](https://pubmed.ncbi.nlm.nih.gov/17275903/)).",
+      "mechanism_rationale": "While passive Na+ entry driving Na+,K+-ATPase ATP hydrolysis into ADP+Pi does couple to ~19–28% of basal mitochondrial respiration ([Rolfe & Brown, 1997, Physiol Rev](https://pubmed.ncbi.nlm.nih.gov/9234964/)), Peat's downstream causal mechanism—that raising dietary/extracellular sodium accelerates cellular CO2 production and that 'increased CO2 enables cells to expel toxic intracellular calcium and prevent inflammation'—is physiologically wrong on three levels. First, renal osmoregulation holds extracellular [Na+] within ~135–145 mEq/L across wide dietary salt intakes, so eating more salt does not linearly boost basal cellular Na+,K+-ATPase respiration or CO2 production; instead, high salt increases glucocorticoid-driven ureagenesis and muscle catabolism ([Kitada et al., 2017, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/28414295/)) and induces hyperchloremic low-grade acidosis ([Frassetto et al., 2007, Am J Physiol Renal Physiol](https://pubmed.ncbi.nlm.nih.gov/17522265/)). Second, cells expel intracellular Ca2+ via plasma-membrane Ca2+-ATPase (PMCA) and the Na+/Ca2+ exchanger (NCX) powered by the transmembrane Na+ electrochemical gradient—NOT by CO2; excessive Na+ influx actually dissipates the Na+ gradient and promotes Ca2+ overload. Third, high interstitial NaCl activates pro-inflammatory p38/MAPK–NFAT5–SGK1 signaling driving Th17 immunity rather than CO2-mediated anti-inflammation ([Kleinewietfeld et al., 2013, Nature](https://pubmed.ncbi.nlm.nih.gov/23467095/)).",
+      "field_first_primary_year": 1976,
+      "field_consensus_year": 2013,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Na+,K+-ATPase's contribution to basal cellular respiration was well-characterized decades before Peat's 2002–2009 essays ([Asano et al., 1976, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/130385/); [Rolfe & Brown, 1997, Physiol Rev](https://pubmed.ncbi.nlm.nih.gov/9234964/)), as was low-sodium RAAS activation ([Graudal et al., 2020, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/33314019/)). Peat fused that established ion-pump bioenergetics into an idiosyncratic contrarian hypothesis—that high dietary salt increases CO2 to expel intracellular Ca2+ and suppress inflammation—which mainstream immunology, nephrology, and cardiology never adopted and subsequent landmark studies contradicted ([Kleinewietfeld et al., 2013, Nature](https://pubmed.ncbi.nlm.nih.gov/23467095/); [Kitada et al., 2017, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/28414295/); [Neal et al., 2021, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/34459569/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Rolfe & Brown, 1997, Physiol Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9234964/",
+          "doi": "10.1152/physrev.1997.77.3.731",
+          "pmid": "9234964",
+          "pub_year": 1997,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Authoritative bioenergetics review quantifying Na+,K+-ATPase at 19–28% of mammalian ATP-coupled standard metabolic rate (vs ~25–30% protein synthesis and ~20% mitochondrial proton leak).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Asano et al., 1976, J Clin Invest",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/130385/",
+          "doi": "10.1172/JCI108288",
+          "pmid": "130385",
+          "pub_year": 1976,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Classic rat muscle study demonstrating T3-stimulated Na+,K+-ATPase-dependent O2 consumption (QO2(t)).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Graudal et al., 2020, Cochrane Database Syst Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33314019/",
+          "doi": "10.1002/14651858.CD004022.pub5",
+          "pmid": "33314019",
+          "pub_year": 2020,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Cochrane meta-analysis of 195 RCTs: low-sodium diets lower BP (SBP -5.71 mmHg in hypertension) while increasing renin, aldosterone, noradrenaline, adrenaline, cholesterol, and triglycerides.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kleinewietfeld et al., 2013, Nature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23467095/",
+          "doi": "10.1038/nature11868",
+          "pmid": "23467095",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Landmark immunology proof that elevated physiological NaCl drives pro-inflammatory pathogenic Th17 cells via p38/MAPK–NFAT5–SGK1 and worsens autoimmune EAE.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kitada et al., 2017, J Clin Invest",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28414295/",
+          "doi": "10.1172/JCI88532",
+          "pmid": "28414295",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Human and mouse balance studies proving high salt intake drives hepatic ketogenesis and glucocorticoid-mediated skeletal muscle catabolism to synthesize urea for water conservation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Rakova et al., 2017, J Clin Invest",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28414302/",
+          "doi": "10.1172/JCI88530",
+          "pmid": "28414302",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "105–205 day controlled human trials (6, 9, 12 g/d salt): higher salt intake elevated rhythmical glucocorticoid excretion while lowering mineralocorticoid release.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Neal et al., 2021, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34459569/",
+          "doi": "10.1056/NEJMoa2105675",
+          "pmid": "34459569",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "SSaSS cluster-RCT (n=20,995 adults, 4.74 yr): reducing NaCl via 25% KCl substitution significantly reduced stroke (RR 0.86), MACE (RR 0.87), and all-cause death (RR 0.88, P<0.001).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Frassetto et al., 2007, Am J Physiol Renal Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17522265/",
+          "doi": "10.1152/ajprenal.00048.2007",
+          "pmid": "17522265",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Human study proving higher dietary NaCl lowers plasma HCO3- and promotes hyperchloremic metabolic acidosis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kay et al., 2007, Placenta",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17275903/",
+          "doi": "10.1016/j.placenta.2006.11.011",
+          "pmid": "17275903",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's own bibliography source proving elevated preeclamptic lactate arises from placental hypoxia and HIF-1alpha/LDHA induction rather than salt deprivation.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Rolfe[au] AND Brown[au] AND 1997[dp] AND \"Physiol Rev\"[ta]) OR (Clausen[au] AND \"Na+,K+-pump\"[tiab] AND thermogenesis[tiab])",
+          "result_count": 1,
+          "summary": "Retrieved Rolfe & Brown 1997 Physiol Rev quantifying Na+,K+-ATPase at 19–28% of coupled BMR."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Kleinewietfeld[au] AND \"sodium chloride\"[ti] AND 2013[dp]) OR (Neal[au] AND \"Salt Substitution\"[ti] AND 2021[dp]) OR (Graudal[au] AND sodium[ti] AND Cochrane[ta])",
+          "result_count": 2,
+          "summary": "Retrieved Kleinewietfeld 2013 Nature (NaCl drives Th17 inflammation) and Neal 2021 NEJM SSaSS trial."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Graudal[au] AND 2020[dp] AND sodium[ti] AND \"Cochrane Database Syst Rev\"[ta]",
+          "result_count": 1,
+          "summary": "Retrieved Graudal 2020 Cochrane review of 195 sodium RCTs (BP, RAAS, catecholamines, lipids)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Kitada[au] AND 2017[dp] AND salt[ti] AND \"J Clin Invest\"[ta]) OR (\"sodium intake\"[ti] AND \"energy expenditure\"[tiab] AND human[mh])",
+          "result_count": 3,
+          "summary": "Retrieved Kitada 2017 JCI and Rakova 2017 JCI proving high salt elevates glucocorticoids and muscle catabolism."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "site:fda.gov OR site:who.int \"sodium\" \"blood pressure\" OR \"hypertension\" \"cardiovascular\" guideline 2000 2012 2023",
+          "result_count": 6,
+          "summary": "Confirmed WHO (<2 g/d Na) and FDA (<2,300 mg/d Na) cardiovascular sodium reduction consensus."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0817",
+      "proposed_mechanism": "Adenosine scavenges hydroxyl radicals, inhibits presynaptic glutamate release and calcium excitotoxicity via A1 signaling, limits CO2-wasting hyperventilation, and mediates sleep-associated glycogen restoration, while endotoxin interferes with its protective action.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Although five of Peat's six prioritized citations for this claim are unindexed 1970 conference abstracts or paywalled/unretrievable texts, modern primary neuroscience thoroughly evaluates every sub-claim—confirming adenosine's core role in homeostatic sleep and A1-receptor neuroprotection while directly refuting Peat's claims regarding human hyperventilation, universal sleep glycogen replenishment, inosiplex anti-senility efficacy, and uniformly protective endotoxin interactions. Confirmed: Extracellular adenosine genuinely accumulates during prolonged wakefulness in the basal forebrain and mediates homeostatic NREM sleep pressure ([Benington et al., 1995, Brain Res](https://pubmed.ncbi.nlm.nih.gov/8548323/); [Porkka-Heiskanen et al., 1997, Science](https://pubmed.ncbi.nlm.nih.gov/9157887/); [Dunwiddie & Masino, 2001, Annu Rev Neurosci](https://pubmed.ncbi.nlm.nih.gov/11283304/)). Via A1 receptors, adenosine hyperpolarizes neurons, inhibits presynaptic glutamate release, and confers acute hypoxic neuroprotection—demonstrated in A1R-knockout mice ([Johansson et al., 2001, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/11470917/))—and at high experimental concentrations (5 mM) scavenges hydroxyl radicals in vitro and suppresses iron-induced rat seizures ([Yokoi et al., 1995, Free Radic Biol Med](https://pubmed.ncbi.nlm.nih.gov/7590396/)). Refuted or unestablished: (1) In humans, adenosine does NOT limit CO2-wasting hyperventilation; intravenous adenosine is a potent RESPIRATORY STIMULANT via carotid chemoreceptors and pulmonary vagal C-fibers that increases minute ventilation, causes dyspnea, and provokes AROUSAL from sleep ([Griffiths et al., 1990, Clin Sci (Lond)](https://pubmed.ncbi.nlm.nih.gov/2153491/); [Gleeson & Zwillich, 1992, Am Rev Respir Dis](https://pubmed.ncbi.nlm.nih.gov/1736756/); [Burki et al., 2005, J Appl Physiol (1985)](https://pubmed.ncbi.nlm.nih.gov/15377651/)). (2) The Benington–Heller brain-glycogen-restoration hypothesis failed generalization when Heller's own group proved cortical glycogen actually INCREASED 40% after sleep deprivation in C57BL/6J mice, concluding brain glycogen is unlikely to be sleep's universal homeostatic endpoint ([Franken et al., 2003, Am J Physiol Regul Integr Comp Physiol](https://pubmed.ncbi.nlm.nih.gov/12730076/)). (3) Inosine pranobex (inosiplex/isoprinosine) is an antiviral immunomodulator licensed outside the U.S. since 1971 with NO established clinical anti-senility or dementia efficacy ([Sliva et al., 2019, Adv Ther](https://pubmed.ncbi.nlm.nih.gov/31168764/)). (4) Adenosine signaling is double-edged in neurodegeneration and endotoxemia: blockade—not activation—of adenosine A2A receptors is neuroprotective (leading to 2019 FDA approval of istradefylline in Parkinson's disease; [Chen & Cunha, 2020, Purinergic Signal](https://pubmed.ncbi.nlm.nih.gov/32236790/); [Lopes et al., 2021, Biochem Pharmacol](https://pubmed.ncbi.nlm.nih.gov/33333075/)), and peripheral LPS endotoxin rapidly elevates adenosine which activates astrocytic A1R to PROVOKE neuroinflammation and sepsis-associated encephalopathy ([Guo et al., 2024, Nat Commun](https://pubmed.ncbi.nlm.nih.gov/39068155/)).",
+      "mechanism_rationale": "Peat's mechanism is partially right on canonical presynaptic A1-receptor neuroinhibition—adenosine A1 signaling genuinely increases K+ conductance (hyperpolarization) and inhibits presynaptic Ca2+ influx and glutamate release ([Dunwiddie & Masino, 2001, Annu Rev Neurosci](https://pubmed.ncbi.nlm.nih.gov/11283304/); [Johansson et al., 2001, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/11470917/)). However, four mechanistic legs fail: (1) direct hydroxyl-radical scavenging required 5 mM adenosine in vitro ([Yokoi et al., 1995, Free Radic Biol Med](https://pubmed.ncbi.nlm.nih.gov/7590396/)), orders of magnitude above nanomolar-to-low-micromolar extracellular brain concentrations; (2) in humans with intact carotid bodies, adenosine stimulates rather than suppresses ventilation ([Griffiths et al., 1990, Clin Sci (Lond)](https://pubmed.ncbi.nlm.nih.gov/2153491/); [Burki et al., 2005, J Appl Physiol (1985)](https://pubmed.ncbi.nlm.nih.gov/15377651/)); (3) sleep does not uniformly restore depleted whole-brain glycogen ([Franken et al., 2003, Am J Physiol Regul Integr Comp Physiol](https://pubmed.ncbi.nlm.nih.gov/12730076/)); and (4) rather than endotoxin simply 'interfering' with uniformly protective adenosine, LPS-induced adenosine surges actively drive early astrocytic neuroinflammation via A1R ([Guo et al., 2024, Nat Commun](https://pubmed.ncbi.nlm.nih.gov/39068155/)) while synaptic ATP-derived adenosine promotes neurodegeneration via A2AR ([Lopes et al., 2021, Biochem Pharmacol](https://pubmed.ncbi.nlm.nih.gov/33333075/)).",
+      "field_first_primary_year": 1990,
+      "field_consensus_year": 2001,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Peat's 1995–2006 essays explicitly quoted Benington & Heller's 1995 sleep-adenosine review ([Benington & Heller, 1995, Prog Neurobiol](https://pubmed.ncbi.nlm.nih.gov/7624482/)) and [Yokoi et al. (1995, Free Radic Biol Med)](https://pubmed.ncbi.nlm.nih.gov/7590396/) for the confirmed sleep/A1R-neuroinhibition core—which became consensus physiology by 1997–2001 ([Porkka-Heiskanen et al., 1997, Science](https://pubmed.ncbi.nlm.nih.gov/9157887/); [Dunwiddie & Masino, 2001, Annu Rev Neurosci](https://pubmed.ncbi.nlm.nih.gov/11283304/)). Meanwhile, his anti-hyperventilation claim contradicted 1990–1992 human studies ([Griffiths et al., 1990, Clin Sci (Lond)](https://pubmed.ncbi.nlm.nih.gov/2153491/); [Gleeson & Zwillich, 1992, Am Rev Respir Dis](https://pubmed.ncbi.nlm.nih.gov/1736756/)), and the universal glycogen hypothesis was qualified in 2003 ([Franken et al., 2003, Am J Physiol Regul Integr Comp Physiol](https://pubmed.ncbi.nlm.nih.gov/12730076/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Porkka-Heiskanen et al., 1997, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9157887/",
+          "doi": "10.1126/science.276.5316.1265",
+          "pmid": "9157887",
+          "pub_year": 1997,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Landmark microdialysis proof that basal forebrain extracellular adenosine rises with prolonged wakefulness and mediates homeostatic sleep.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Benington et al., 1995, Brain Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8548323/",
+          "doi": "10.1016/0006-8993(95)00590-m",
+          "pmid": "8548323",
+          "pub_year": 1995,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Showed A1 adenosine receptor agonist CPA mimics sleep-deprivation EEG slow-wave activity in rats.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Benington & Heller, 1995, Prog Neurobiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7624482/",
+          "doi": "10.1016/0301-0082(94)00057-o",
+          "pmid": "7624482",
+          "pub_year": 1995,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Original 1995 review proposing brain glycogen restoration via adenosine as the function of sleep (quoted directly by Peat).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Dunwiddie & Masino, 2001, Annu Rev Neurosci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11283304/",
+          "doi": "10.1146/annurev.neuro.24.1.31",
+          "pmid": "11283304",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Authoritative consensus review establishing tonic adenosine A1/A2A inhibition, sleep regulation, and neuroprotection.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Johansson et al., 2001, Proc Natl Acad Sci U S A",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11470917/",
+          "doi": "10.1073/pnas.161292398",
+          "pmid": "11470917",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "A1R-knockout mice lost adenosine inhibition of glutamatergic transmission and showed impaired hypoxic neuroprotection.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Yokoi et al., 1995, Free Radic Biol Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7590396/",
+          "doi": "10.1016/0891-5849(95)00050-8",
+          "pmid": "7590396",
+          "pub_year": 1995,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's cited study confirming 5 mM adenosine quenches Fenton hydroxyl radicals in vitro and delays rat FeCl3 epileptic discharges.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Griffiths et al., 1990, Clin Sci (Lond)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2153491/",
+          "doi": "10.1042/cs0780025",
+          "pmid": "2153491",
+          "pub_year": 1990,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Human carotid-endarterectomy study proving IV adenosine stimulates ventilation via peripheral carotid chemoreceptors.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gleeson & Zwillich, 1992, Am Rev Respir Dis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1736756/",
+          "doi": "10.1164/ajrccm/145.2_Pt_1.453",
+          "pmid": "1736756",
+          "pub_year": 1992,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Human sleep lab study proving IV adenosine stimulates ventilation and causes AROUSAL from NREM sleep.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Burki et al., 2005, J Appl Physiol (1985)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15377651/",
+          "doi": "10.1152/japplphysiol.00913.2004",
+          "pmid": "15377651",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Double-blind placebo-controlled study (n=21 normal humans): IV adenosine caused dyspnea and significantly increased ventilation and heart rate.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Franken et al., 2003, Am J Physiol Regul Integr Comp Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12730076/",
+          "doi": "10.1152/ajpregu.00668.2002",
+          "pmid": "12730076",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Follow-up from Heller's lab proving cortical glycogen increased +40% after sleep deprivation in B6 mice, concluding glycogen is unlikely to be sleep's universal homeostatic endpoint.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Sliva et al., 2019, Adv Ther",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31168764/",
+          "doi": "10.1007/s12325-019-00995-6",
+          "pmid": "31168764",
+          "pub_year": 2019,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "50-year clinical review of inosine pranobex (inosiplex): immunomodulatory antiviral licensed since 1971 with no established clinical anti-senility/dementia indication.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Chen & Cunha, 2020, Purinergic Signal",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32236790/",
+          "doi": "10.1007/s11302-020-09694-2",
+          "pmid": "32236790",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Documents 2019 FDA approval of adenosine A2A receptor ANTAGONIST istradefylline for Parkinson's disease and neuroprotective rationale of A2AR blockade.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lopes et al., 2021, Biochem Pharmacol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33333075/",
+          "doi": "10.1016/j.bcp.2020.114367",
+          "pmid": "33333075",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Knockout-mouse synthesis showing extra-striatal A2A receptors—activated by ATP-derived adenosine—drive neurodegeneration rather than uniform neuroprotection.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Guo et al., 2024, Nat Commun",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39068155/",
+          "doi": "10.1038/s41467-024-50466-y",
+          "pmid": "39068155",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Proved peripheral LPS rapidly elevates plasma/central adenosine which activates astrocytic A1R to PROVOKE early neuroinflammation, BBB disruption, and sepsis-associated encephalopathy.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Porkka-Heiskanen[au] AND adenosine[ti] AND 1997[dp]) OR (Dunwiddie[au] AND Masino[au] AND adenosine[ti]) OR (Cunha[au] AND adenosine[ti] AND neuroprotection[tiab] AND review[pt])",
+          "result_count": 5,
+          "summary": "Retrieved Porkka-Heiskanen 1997 Science, Dunwiddie & Masino 2001, Johansson 2001 PNAS, Lopes 2021, and Chen & Cunha 2020."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(adenosine[ti] AND (ventilation[ti] OR hyperventilation[tiab] OR dyspnea[ti] OR carotid[ti]) AND human[mh])",
+          "result_count": 5,
+          "summary": "Retrieved Griffiths 1990, Gleeson & Zwillich 1992, and Burki 2005 proving IV adenosine stimulates human ventilation and causes dyspnea/arousal."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Benington[au] AND Heller[au] AND 1995[dp]) OR (Franken[au] AND glycogen[ti] AND sleep[ti]) OR (Kong[au] AND \"brain glycogen\"[ti] AND sleep[ti])",
+          "result_count": 4,
+          "summary": "Retrieved Benington & Heller 1995, Benington et al. 1995, and Franken et al. 2003 qualifying the sleep-glycogen hypothesis."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(adenosine[ti] AND (endotoxin[tiab] OR lipopolysaccharide[tiab]) AND (brain[tiab] OR sleep[tiab] OR sepsis[tiab]))",
+          "result_count": 4,
+          "summary": "Retrieved Guo et al. 2024 Nat Commun proving LPS-induced adenosine triggers astrocytic A1R neuroinflammation."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0505",
+      "proposed_mechanism": "Chronic fructose/sucrose intake raises the respiratory quotient and CO2 production to promote renal phosphate excretion and lower serum phosphate while improving systemic retention of magnesium, calcium, and trace minerals.",
+      "phenomenon_status": "refuted",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat's thesis that chronic dietary fructose and sucrose lower serum phosphate, enhance systemic retention of calcium, magnesium, and copper, and improve bone mineralization (even during vitamin D deficiency) is REFUTED across calcium/vitamin D homeostasis, copper status, steady-state serum phosphate, kidney stone risk, and human bone mineral density. While isolated older or short-term studies noted specific positive fragments—68% sucrose maintained normocalcemia (with lighter femurs) in vitamin D-deficient weanling rats ([Artus, 1975, Ann Nutr Aliment](https://pubmed.ncbi.nlm.nih.gov/1221903/)), a 6-week low-copper 20%-fructose diet yielded more positive mineral balances in 19 men ([Holbrook et al., 1989, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/2729168/)), and high fructose raised Mg balance and urinary phosphorus excretion in 11 men ([Milne & Nielsen, 2000, J Am Coll Nutr](https://pubmed.ncbi.nlm.nih.gov/10682873/))—the broader controlled experimental and human clinical evidence establishes the OPPOSITE direction for every major endpoint: (1) Calcium, Vitamin D, and Bone: Controlled rodent experiments proved chronic high fructose INHIBITS intestinal and renal Ca2+ transport, SUPPRESSES renal 1alpha-hydroxylase (CYP27B1) and active 1,25-(OH)2D3 levels even on calcium-sufficient diets, and REDUCES bone length and total bone ash weight ([Douard et al., 2010, J Am Soc Nephrol](https://pubmed.ncbi.nlm.nih.gov/19959720/); [Douard et al., 2013, Am J Physiol Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/23571713/); [Douard et al., 2014, PLoS One](https://pubmed.ncbi.nlm.nih.gov/24718641/)). In humans, even Peat's own cited metabolic-ward study found high fructose DEPRESSED calcium balance and elevated serum alkaline phosphatase (P<0.005; [Milne & Nielsen, 2000, J Am Coll Nutr](https://pubmed.ncbi.nlm.nih.gov/10682873/)). A systematic review and meta-analysis of 26 human studies (n=124,691) demonstrated a significant INVERSE association between sugar-sweetened beverage intake and adult BMD (ES -0.66, 95% CI -1.01 to -0.31; whole-body BMD ES -0.97; [Ahn & Park, 2021, Nutr J](https://pubmed.ncbi.nlm.nih.gov/33952276/)). (2) Copper: Controlled nutrition trials established that dietary fructose IMPAIRS intestinal copper absorption and dramatically EXACERBATES copper deficiency (causing 40% mortality in Cu-deficient male rats vs starch; [Fields et al., 1986, J Nutr](https://pubmed.ncbi.nlm.nih.gov/3958809/); [Fields et al., 1986, Proc Soc Exp Biol Med](https://pubmed.ncbi.nlm.nih.gov/3749032/)). (3) Phosphate & Nephrolithiasis: Chronic high fructose does NOT lower steady-state serum phosphate with intact kidneys ([Kirchner et al., 2008, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/18400728/); [Douard et al., 2014, PLoS One](https://pubmed.ncbi.nlm.nih.gov/24718641/)) and WORSENS hyperphosphatemia in CKD ([Douard et al., 2010, J Am Soc Nephrol](https://pubmed.ncbi.nlm.nih.gov/19959720/)), while prospective cohorts (n=241,538) proved higher fructose intake independently INCREASES incident kidney stones ([Taylor & Curhan, 2008, Kidney Int](https://pubmed.ncbi.nlm.nih.gov/17928824/); [Prochaska et al., 2024, Kidney360](https://pubmed.ncbi.nlm.nih.gov/39012708/)).",
+      "mechanism_rationale": "Peat's proposed mechanism—that chronic fructose/sucrose raises respiratory quotient and CO2 production to drive renal phosphate excretion while enhancing mineral retention and bone mineralization—is biochemically wrong. Where luminal fructose acutely suppresses intestinal phosphate uptake, it does so via enterocyte energy/AMPK signaling downregulating the NaPi-2b cotransporter (without lowering steady-state plasma phosphate in normal kidneys; [Kirchner et al., 2008, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/18400728/)). Chronically, excess fructose disrupts mineral homeostasis by UP-REGULATING osteocyte FGF23, suppressing renal CYP27B1 (1alpha-hydroxylase) and inducing CYP24A1 (24-hydroxylase), thereby lowering active 1,25-(OH)2D3 and impairing intestinal and renal Ca2+ transport ([Douard et al., 2013, Am J Physiol Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/23571713/); [Douard et al., 2014, PLoS One](https://pubmed.ncbi.nlm.nih.gov/24718641/)). Meanwhile, fructose exacerbates copper deficiency via impaired gut copper absorption and heightened hepatic/extrahepatic copper demand ([Fields et al., 1986, J Nutr](https://pubmed.ncbi.nlm.nih.gov/3958809/); [Holbrook et al., 1986, J Nutr](https://pubmed.ncbi.nlm.nih.gov/3701460/)).",
+      "field_first_primary_year": 1986,
+      "field_consensus_year": 2013,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Prior to Peat's 2008–2012 essays, controlled studies had already established that dietary fructose worsens copper deficiency ([Fields et al., 1986, J Nutr](https://pubmed.ncbi.nlm.nih.gov/3958809/)), depresses human calcium balance and elevates alkaline phosphatase ([Milne & Nielsen, 2000, J Am Coll Nutr](https://pubmed.ncbi.nlm.nih.gov/10682873/)), increases human kidney stone risk ([Taylor & Curhan, 2008, Kidney Int](https://pubmed.ncbi.nlm.nih.gov/17928824/)), fails to lower plasma phosphate in normal kidneys ([Kirchner et al., 2008, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/18400728/)), and inhibits intestinal calcium absorption and vitamin D status ([Douard et al., 2010, J Am Soc Nephrol](https://pubmed.ncbi.nlm.nih.gov/19959720/)). Subsequent mechanistic proof of FGF23/CYP27B1 suppression ([Douard et al., 2013, Am J Physiol Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/23571713/)) and human BMD meta-analysis ([Ahn & Park, 2021, Nutr J](https://pubmed.ncbi.nlm.nih.gov/33952276/)) further refuted Peat's pro-fructose mineral-retention thesis.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Douard et al., 2010, J Am Soc Nephrol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19959720/",
+          "doi": "10.1681/ASN.2009080795",
+          "pmid": "19959720",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Proved dietary fructose inhibits intestinal Ca2+ transport (downregulating calbindin-9k), induces marked 25(OH)D and 1,25(OH)2D3 insufficiency, and worsens hyperphosphatemia in CKD rats.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Douard et al., 2013, Am J Physiol Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23571713/",
+          "doi": "10.1152/ajpendo.00582.2012",
+          "pmid": "23571713",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Proved chronic fructose upregulates FGF23 and CYP24A1, suppresses CYP27B1 and 1,25(OH)2D3, inhibits intestinal/renal Ca2+ transport, and reduces bone length and ash weight in growing rats.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Douard et al., 2014, PLoS One",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24718641/",
+          "doi": "10.1371/journal.pone.0093611",
+          "pmid": "24718641",
+          "pub_year": 2014,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Proved 3-month high fructose reduces CYP27B1 and serum 1,25(OH)2D3 even in calcium-sufficient adult rodents, with unchanged steady-state serum phosphate.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ahn & Park, 2021, Nutr J",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33952276/",
+          "doi": "10.1186/s12937-021-00698-1",
+          "pmid": "33952276",
+          "pub_year": 2021,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Systematic review and meta-analysis of 26 studies (n=124,691): sugar-sweetened beverage intake significantly inversely associated with adult BMD (ES -0.66; whole-body BMD ES -0.97).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Milne & Nielsen, 2000, J Am Coll Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10682873/",
+          "doi": "10.1080/07315724.2000.10718911",
+          "pmid": "10682873",
+          "pub_year": 2000,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Peat's cited human balance trial (n=11 men): high fructose increased Mg balance and urinary P loss, but DEPRESSED calcium balance and raised serum alkaline phosphatase (P<0.005).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kirchner et al., 2008, Am J Clin Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18400728/",
+          "doi": "10.1093/ajcn/87.4.1028",
+          "pmid": "18400728",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's cited rat study proving luminal fructose inhibits intestinal NaPi-2b via enterocyte AMPK signaling without lowering steady-state plasma phosphate in normal kidneys.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Taylor & Curhan, 2008, Kidney Int",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17928824/",
+          "doi": "10.1038/sj.ki.5002588",
+          "pmid": "17928824",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Prospective analysis of NHS I, NHS II, and HPFS (n=241,538; 4,902 kidney stones): total and free fructose intake independently increased incident kidney stone risk.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Prochaska et al., 2024, Kidney360",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39012708/",
+          "doi": "10.34067/KID.0000000000000508",
+          "pmid": "39012708",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "24-hour urine study (n=6,457): chronic fructose/sucrose associated with slightly higher calcium phosphate and calcium oxalate urinary supersaturation despite lower 24-h urine Ca.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Fields et al., 1986, J Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3958809/",
+          "doi": "10.1093/jn/116.4.625",
+          "pmid": "3958809",
+          "pub_year": 1986,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Radiolabeled 67Cu rat study proving fructose impairs intestinal copper absorption and exacerbates copper deficiency vs starch.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Fields et al., 1986, Proc Soc Exp Biol Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3749032/",
+          "doi": "10.3181/00379727-183-1-rc2",
+          "pmid": "3749032",
+          "pub_year": 1986,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Demonstrated 40% mortality, cardiac hypertrophy, and anemia in copper-deficient male rats fed fructose vs zero mortality on starch.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Holbrook et al., 1986, J Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3701460/",
+          "doi": "10.1093/jn/116.5.831",
+          "pmid": "3701460",
+          "pub_year": 1986,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Bypassing the gut via i.p. 67Cu showed impaired intestinal absorption and altered Cu requirements mediate fructose-exacerbated copper deficiency.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Holbrook et al., 1989, Am J Clin Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2729168/",
+          "doi": "10.1093/ajcn/49.6.1290",
+          "pmid": "2729168",
+          "pub_year": 1989,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Short 6-week low-Cu study (n=19 men) reporting more positive Cu, Zn, Ca, Mg, Fe balances on 20% fructose vs cornstarch (without measuring P, CO2, or BMD).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Artus, 1975, Ann Nutr Aliment",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1221903/",
+          "doi": null,
+          "pmid": "1221903",
+          "pub_year": 1975,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's cited weanling rat study: 68% sucrose without vitamin D maintained normocalcemia vs 68% starch, though femurs were lighter than vitamin D-replete controls.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Douard[au] AND fructose[ti] AND (calcium[tiab] OR phosphate[tiab] OR \"vitamin D\"[tiab] OR bone[tiab]))",
+          "result_count": 5,
+          "summary": "Retrieved Douard 2010 JASN, Douard 2013 AJPEM, Douard 2014 PLoS One, and Kirchner 2008 AJCN proving chronic fructose suppresses 1,25(OH)2D3 and Ca2+ transport via FGF23/CYP27B1."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Reiser[au] AND fructose[ti] AND copper[ti]) OR (Fields[au] AND fructose[ti] AND copper[ti] AND 1984[dp]:1987[dp])",
+          "result_count": 4,
+          "summary": "Retrieved Fields 1986 J Nutr, Fields 1986 PSEBM, and Holbrook 1986 proving fructose impairs gut Cu absorption and exacerbates copper deficiency."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "((\"sugar-sweetened\"[ti] OR \"soft drinks\"[ti] OR fructose[ti]) AND (\"bone mineral density\"[tiab] OR fracture[ti] OR osteoporosis[tiab]) AND (\"meta-analysis\"[pt] OR \"systematic review\"[pt]))",
+          "result_count": 1,
+          "summary": "Retrieved Ahn & Park 2021 Nutr J meta-analysis (26 studies, n=124,691) proving inverse association between SSBs and adult BMD."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Fields[au] AND fructose[ti] AND copper[ti]) OR (Taylor[au] AND Curhan[au] AND fructose[ti] AND \"kidney stones\"[tiab])",
+          "result_count": 5,
+          "summary": "Retrieved Taylor & Curhan 2008 Kidney Int and Prochaska 2024 Kidney360 on fructose and kidney stone risk."
+        }
+      ]
+    }
+  ]
+}

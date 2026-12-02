@@ -1,0 +1,909 @@
+{
+  "sources": [
+    {
+      "source_id": "SRC-0378",
+      "doi": "10.1073/pnas.96.26.14706",
+      "pmid": "10611277",
+      "pmcid": "PMC24712",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/10611277/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "McAuley KE, Fyfe PK, Ridge JP, Isaacs NW, Cogdell RJ, Jones MR (1999, Proc Natl Acad Sci U S A 96(26):14706-14711) solved a 2.1-Angstrom X-ray crystal structure of cardiolipin bound to the bacterial photosynthetic reaction center of Rhodobacter sphaeroides, detailing ionic headgroup interactions with polar residues/water and van der Waals acyl-tail contacts in hydrophobic surface grooves. The study did not examine mammalian mitochondria, palmitic acid vs PUFA acyl-chain composition of cardiolipin, cytochrome c oxidase activation, glycolysis/lactate suppression, or thyroid hormone.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 10611277",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract, DOI 10.1073/pnas.96.26.14706, and PMCID PMC24712."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0414",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Demonstrates high-resolution structural binding of cardiolipin to a bacterial photosynthetic reaction center, which Peat extrapolates to claim palmitic acid maintains mammalian mitochondrial cardiolipin integrity and activates cytochrome c oxidase to inhibit glycolysis without inhibiting glucose oxidation."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0434",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Unspecified inline historical mention of Soviet developmental biologist Lev V. Polezhaev (tissue-bound-estrogen#p11) as a pioneer of cell/tissue transplantation for regeneration. PubMed indexes multiple Polezhaev regeneration reviews/papers (e.g., PMID 768857, Ontogenez 1975 on myocardial regeneration; PMID 1124421, Sov J Dev Biol 1975 on regeneration by induction of cranial bone in dogs), but Peat cited no specific work and Polezhaev's regeneration research does not address thyroid/steroid free-hormone assays.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Polezhaev[Author] AND regeneration",
+          "result_count": 3,
+          "summary": "Confirmed PubMed-indexed regeneration literature by LV Polezhaev (e.g., PMIDs 768857, 1124421, 6126968); no specific paper cited by Peat."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Polezhaev\" regeneration \"Filatov\" tissue therapy cell transplantation",
+          "result_count": 5,
+          "summary": "Confirmed historical biography and mammalian inductive regeneration work of L.V. Polezhaev."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0660",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Bare inline name mention without a specific publication title, year, or volume (metadata_only); Polezhaev's mammalian regeneration literature is unrelated to the free-hormone hypothesis or thyroid/progesterone blood assays."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0634",
+      "doi": "10.1152/ajpregu.1989.257.4.R717",
+      "pmid": "2679150",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/2679150/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Dulloo AG & Girardier L (1989, Am J Physiol 257(4 Pt 2):R717-R725) studied chronic high-dose insulin in rats and found energy expenditure rose linearly with hyperphagia (r=0.963, ~50% of excess calories dissipated as heat) while insulin without hyperphagia had no effect on energy expenditure or partitioning, refuting insulin suppression of thermogenesis. Note: SRC-0634 was linked to CLM-0499 via a parser concatenation artifact in sugar-issues ref_index 9, where Peat merged ~8 citations into one paragraph ending with Ishiguro K (1998, Rinsho Byori 46(10):1003-1007, PMID 9816911), which Peat actually cited inline as '(Ishiguro, 1998)' for TPK I/GSK-3beta phosphorylation and inactivation of pyruvate dehydrogenase in amyloid-beta neuronal models of Alzheimer's disease.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 2679150",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract for Dulloo & Girardier (1989), PMID 2679150."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Ishiguro[Author] AND \"tau protein kinase\" AND 1998[dp]",
+          "result_count": 2,
+          "summary": "Also retrieved Peat's actual inline target from concatenated ref_index 9: Ishiguro K (1998, Rinsho Byori, PMID 9816911) and Imahori et al. (1998, Neurobiol Aging, PMID 9562476), confirming TPK I/GSK-3beta phosphorylates/inactivates PDH in Abeta cell-culture AD models."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0499",
+          "citation_fidelity": "tangential",
+          "contradiction_axis": "none",
+          "fidelity_note": "SRC-0634 (Dulloo & Girardier 1989) examines insulin-induced hyperphagia and diet-induced thermogenesis in rats and does not study pyruvate dehydrogenase, fatty-acid PDH inhibition, cancer, DCA, or Alzheimer's disease (linked due to Peat's concatenated ref_index 9 block). Peat's actual inline target at the tail of ref_index 9—Ishiguro K (1998, Rinsho Byori 46:1003-1007, PMID 9816911)—does support the narrow sub-claim that TPK I/GSK-3beta phosphorylates and inactivates PDH in amyloid-beta neuronal culture models of AD, without addressing fatty acids, cancer, or DCA."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0639",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Unspecified inline historical attribution to Otto Warburg (sugar-issues#p1: 'This was Otto Warburg's discovery, that was rejected by official medicine for 75 years'). Warburg's landmark synthesis 'On the origin of cancer cells' (Science 1956;123(3191):309-314, PMID 13298683, DOI 10.1126/science.123.3191.309) is indexed in PubMed without an abstract, and Peat cited no specific publication.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Warburg[Author] AND \"On the origin of cancer cells\" AND 1956[dp]",
+          "result_count": 2,
+          "summary": "Confirmed PubMed metadata for Warburg O (1956, Science 123:309-314, PMID 13298683, abstract=null); no specific citation given by Peat."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0499",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Unnamed inline historical attribution to Otto Warburg without a specific paper/edition, and Warburg's 1956 Science paper has metadata only on PubMed (no abstract or open full text retrieved)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1245",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "McGavack TH (1951), The Thyroid, St. Louis: C.V. Mosby Co., 646 pp. Historical endocrinology monograph verified via National Library of Medicine catalog metadata (call number WK 200 M145t 1951); full text is not openly digitized or accessible online.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"McGavack\" \"The Thyroid\" 1951 Mosby \"WK200\" OR \"646\"",
+          "result_count": 1,
+          "summary": "Confirmed NLM bibliographic catalog record (Thomas Hodge McGavack, The Thyroid, St. Louis: Mosby, 1951, 646 pp., WK 200 M145t 1951); full text not retrievable."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0664",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "1951 monograph verified at bibliographic catalog level only (metadata_only); full text not openly available to audit Peat's specific attributions regarding pre-1945 diagnostic indicators."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1257",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "The Merck Index entry for thyroxine (Monograph M10840; corroborated by PubChem CID 5819 chemical data) describes free-acid thyroxine as practically insoluble / very slightly soluble in neutral water (~0.1-0.15 mg/L), while soluble in alkaline or alcoholic-alkaline solutions. Exact edition/text of the copyrighted Merck Index monograph cited by Peat was not retrieved directly.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"thyroxine\" \"Merck Index\" \"insoluble in water\" OR \"solubility\" PubChem",
+          "result_count": 6,
+          "summary": "Confirmed Merck Index Monograph M10840 and chemical solubility metadata describing thyroxine as practically insoluble / very slightly soluble in neutral water (~0.1-0.15 mg/L); paywalled monograph text not retrieved directly."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0660",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Secondary chemical reference monograph verified at metadata level only (metadata_only, edition unspecified by Peat); chemical data confirm low aqueous solubility of free-acid thyroxine (~0.1-0.15 mg/L, still vastly exceeding physiological picomolar free T4 concentrations ~10-25 pmol/L)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1264",
+      "doi": "10.1210/endo-121-3-1185",
+      "pmid": "3622378",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/3622378/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Terasaki T & Pardridge WM (1987, Endocrinology 121(3):1185-1191) studied single-pass [125I]L-T3 and D-T3 transport in rat brain, salivary gland, and liver. In 5 g/dL bovine albumin, 50-100% of circulating albumin-bound L-T3/D-T3 was available for hepatic uptake (far exceeding the ~2% in vitro free fraction), and L-T3-bound albumin had a slightly higher isoelectric point (pI 5.1) than D-T3-bound albumin (pI 5.0). Crucially, the authors explicitly concluded that plasma protein-mediated T3 transport 'is believed to represent a process of enhanced dissociation of T3 from the albumin-binding site, since the plasma protein per se is not significantly taken up by liver on a single pass,' attributing enhanced dissociation to electrostatic interactions between albumin and the hepatic microcirculation surface.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 3622378",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and DOI 10.1210/endo-121-3-1185."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0660",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "mechanism",
+          "fidelity_note": "Peat cites Terasaki & Pardridge (1987) in thyroid#p25 to argue that T3 binding makes albumin electrically more positive so that albumin enters cells carrying T3, unloads T3, becomes negative, and exits. While confirming high hepatic availability of albumin-bound T3 and a slightly higher pI for L-T3-albumin (5.1 vs 5.0 for D-T3), Terasaki & Pardridge explicitly rule out Peat's cellular albumin-entry mechanism: 'the plasma protein per se is not significantly taken up by liver on a single pass,' concluding instead that electrostatic surface interactions promote enhanced dissociation of free T3 from albumin prior to cellular uptake."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1272",
+      "doi": "10.1210/endo-120-4-1590",
+      "pmid": "3830062",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/3830062/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Goumaz MO, Kaiser CA, Burger AG (1987, Endocrinology 120(4):1590-1596) infused hypothyroid rats for 7 days with [125I]T4 alone (12 pmol/day/100 g BW) or with 400 pmol T4/day/100 g BW, and separately infused [125I]rT3 for 4 days. Under steady-state T4-only infusion (400 pmol/day), brain cortex T3 reached 6 times serum T3 and even exceeded local brain cortex T4—demonstrating vigorous local cerebral conversion of T4 to T3. Brain cortex rT3 reached 6-10.5% of local T4 during T4 infusion, whereas only ~3% of infused serum rT3 entered cortex, proving brain cortex rT3 is locally generated from T4.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 3830062",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and DOI 10.1210/endo-120-4-1590."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0662",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "mechanism",
+          "fidelity_note": "Peat cites Goumaz et al. (1987) in thyroid#p36-37 to argue that 'most T3 is produced from T4 in the liver, not in the brain,' that T4 has an antithyroid effect in brain, and that 'the brain concentrates T3 from the serum' to 6x serum levels while expelling T4. In fact, Goumaz et al. observed the 6-fold brain-cortex-to-serum T3 ratio (exceeding local T4) during steady-state T4-ONLY infusion in hypothyroid rats—directly contradicting Peat's premise that the brain fails to convert T4 rapidly to T3 and instead concentrates preformed serum T3 while expelling T4 (though it does confirm minimal serum rT3 BBB entry and local cerebral rT3 production from T4)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1273",
+      "doi": "10.1152/jn.1994.72.1.380",
+      "pmid": "7965021",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7965021/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Cheng LY, Outterbridge LV, Covatta ND, Martens DA, Gordon JT, Dratman MB (1994, J Neurophysiol 72(1):380-391) used film autoradiography after IV vs ICV [125I]-iodothyronine administration in rats. They showed that both thyroxine (T4) and triiodothyronine (T3) are mainly transported across the blood-brain barrier (BBB) by similar mechanisms (putatively in the free state relative to binding proteins), whereas reverse T3 (rT3) is excluded by the BBB and shows only limited CSF-mediated periventricular/circumventricular penetration.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 7965021",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and DOI 10.1152/jn.1994.72.1.380."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0662",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's narrow sub-point in thyroid#p37 that circulating rT3 is largely excluded from the brain across the BBB, but does not test T4 monotherapy inferiority, antithyroid T4 actions, or T4:T3 dosing ratios—and notes in tension with Peat's 'expels T4' framing that both T4 and T3 cross the BBB via main parenchymal transport."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1274",
+      "doi": "10.1016/0006-8993(91)90194-z",
+      "pmid": "1933305",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/1933305/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Dratman MB, Crutchfield FL, Schoenhoff MB (1991, Brain Res 554(1-2):229-236) compared IV vs ICV [125I]-thyroid hormone delivery in rats by autoradiography, showing that choroid plexus/CSF entry yields a restricted periventricular/circumventricular distribution whereas BBB entry distributes hormone broadly to brain parenchyma and nuclear T3 receptor regions.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 1933305",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and DOI 10.1016/0006-8993(91)90194-z."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0662",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Maps BBB vs choroid plexus/CSF thyroid hormone entry routes in rats without comparing T4 monotherapy against T4:T3 combinations, demonstrating antithyroid T4 effects, or showing brain expulsion of T4."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1275",
+      "doi": "10.1210/endo-96-6-1357",
+      "pmid": "165057",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/165057/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Gordon A & Spira O (1975, Endocrinology 96(6):1357-1365) measured steady-state [125I]L-T3 exchange and RIA tissue/plasma ratios in rats, finding T3 concentration ordered anterior pituitary > posterior pituitary > median eminence > frontal brain lobes, with saturable high-affinity T3 binding detected in anterior and posterior pituitary but not frontal lobes or median eminence.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 165057",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and DOI 10.1210/endo-96-6-1357."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0662",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Characterizes rat pituitary vs frontal brain T3 uptake/binding (finding frontal lobes had the lowest T3 ratio and no saturable high-affinity binding in this assay) and does not investigate T4 monotherapy inferiority, T4 antithyroid actions, cerebral rT3, or T4:T3 ratios."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1340",
+      "doi": "10.1152/ajpendo.1998.275.3.E392",
+      "pmid": "9725804",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9725804/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Liu Q, Clanachan AS, Lopaschuk GD (1998, Am J Physiol 275(3 Pt 1):E392-E399) perfused isolated working rat hearts with 5.5 mM glucose and 1.2 mM palmitate subjected to 30 min no-flow ischemia. Acute pretreatment with 10 nM T3 increased PDH activity and glucose oxidation during reperfusion without altering MVO2, glycolysis, or palmitate oxidation, reducing uncoupled glycolytic H+ production and boosting postischemic cardiac work 3.2-fold and efficiency 2.3-fold.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 9725804",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and DOI 10.1152/ajpendo.1998.275.3.E392."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0688",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Accurately supports Peat's narrow inline clause in glucose-sucrose-diabetes#p0 that acute T3 improves postischemic cardiac recovery by stimulating PDH-mediated glucose oxidation in isolated rat hearts, but does not study diabetes, hepatic glucose-dependent T4-to-T3 conversion, or prevention of human diabetic complications."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1404",
+      "doi": "10.1111/j.1532-5415.1984.tb02043.x",
+      "pmid": "6715765",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/6715765/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Kabadi UM & Premachandra BN (1984, J Am Geriatr Soc 32(5):375-379) examined 220 patients aged 40-85 with type 2 diabetes vs 37 young healthy controls. Serum T4, free T4, T3 resin uptake, and TSH did not differ significantly from controls regardless of age or glycemic control; however, worsening metabolic control progressively lowered serum T3 and raised reverse T3 (rT3), whereas well-controlled diabetics showed values comparable to controls.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 6715765",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and DOI 10.1111/j.1532-5415.1984.tb02043.x."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0688",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports the observation that poorly controlled diabetes lowers serum T3 and raises rT3 (a nonthyroidal-illness pattern), but found normal T4, free T4, and TSH regardless of glycemic control, did not find universal hypothyroidism across well-controlled diabetics, and did not test whether thyroid supplementation prevents diabetic complications."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1405",
+      "doi": "10.1016/s0891-5849(99)00135-5",
+      "pmid": "10515595",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/10515595/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Pamplona R et al. (1999, Free Radic Biol Med 27(7-8):901-910) measured hepatic protein glycation (fructoselysine, AGEs) and glycoxidation/lipoxidation markers (CML, MDA-lysine) by GC/MS in euthyroid, hyperthyroid, and hypothyroid rats. Remarkably, these adducts decreased significantly in hyperthyroid rats AND ALSO decreased (less acutely) in hypothyroid rats alongside increased cytosolic proteolysis in both states, while DNA 8-oxodG was unchanged.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 10515595",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and DOI 10.1016/s0891-5849(99)00135-5."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0688",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Does not study diabetes, hepatic T4-to-T3 conversion, or diabetic complications; moreover, although hyperthyroidism reduced hepatic protein glycoxidation/lipoxidation markers more acutely, hypothyroidism also decreased rather than elevated these markers in rat liver."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1452",
+      "doi": "10.1007/BF00581045",
+      "pmid": "7612918",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7612918/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Bianchi G, Montanari P, Fabbri A, Gamberini A, Zoli M (1995, Acta Diabetol 32(1):49-52) performed thyroid ultrasonography and hormone assays in 45 type 1 diabetes patients without known thyroid disease vs 45 matched controls. Mean thyroid volume was 46% larger in T1DM patients, thyroid-microsomal autoantibodies were more prevalent, average free T4 was INCREASED with NORMAL T3, and 4 patients were frankly HYPERTHYROID. Authors attributed these alterations to organ-specific autoimmune thyroid involvement accompanying autoimmune islet destruction.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Bianchi[Author] AND \"Thyroid volume in type 1 diabetes\" AND 1995[dp]",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract, PMID 7612918, and DOI 10.1007/BF00581045."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0688",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "both",
+          "fidelity_note": "Linked in diabetes#p13 to Peat's thesis that 'diabetes almost by definition will produce hypothyroidism, since in diabetes glucose can't be absorbed efficiently by cells.' Bianchi et al.'s actual measurements directly contradict both the phenomenon and mechanism: T1DM patients had normal T3, INCREASED average free T4, and 4 cases of frank HYPERTHYROIDISM (not universal hypothyroidism), which the authors attributed to coexisting autoimmune thyroiditis (microsomal autoantibodies) rather than intracellular glucose deprivation."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1453",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Unspecified inline clinical anecdote attributed to physician Broda O. Barnes (diabetes#p22: 'Broda Barnes gave all of his diabetic patients a thyroid supplement, and found that none of them developed the expected complications of diabetes'). PubMed indexes several papers by BO Barnes (e.g., 1933 dog hypophysectomy/experimental diabetes PMID 17814070; 1959-1975 ischemic heart disease, atherosclerosis, hypertension, and prednisone papers without abstracts), but zero peer-reviewed controlled trials substantiating prevention of human diabetic complications; web search confirmed the claim stems from his 1976 popular book 'Hypothyroidism: The Unsuspected Illness' (not openly retrievable).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"Barnes BO\"[Author] AND (diabetes OR diabetic OR thyroid)",
+          "result_count": 5,
+          "summary": "Found 5 historical papers (1933-1975, all lacking abstracts), none reporting a controlled clinical trial of thyroid supplementation preventing diabetic complications."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Broda Barnes\" diabetes \"thyroid\" \"complications\" \"Hypothyroidism: The Unsuspected Illness\"",
+          "result_count": 6,
+          "summary": "Confirmed Broda Barnes's 1976 popular book promoted thyroid extract to prevent atherosclerotic/vascular complications in diabetics; no peer-reviewed primary trial retrieved."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0688",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Informal inline attribution without a specific publication; no peer-reviewed primary clinical study by Barnes documenting complication-free diabetic cohorts was retrievable (metadata_only)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1454",
+      "doi": "10.1007/BF02537030",
+      "pmid": "7651083",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7651083/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Mercure F & Van Der Kraak G (1995, Lipids 30(6):547-554) showed in isolated goldfish and rainbow trout ovarian follicles that EPA, DHA, linoleic, and linolenic acids reversibly inhibited gonadotropin- and cAMP-stimulated testosterone production at a post-cAMP site regulating cholesterol availability (bypassed by 25-OH-cholesterol), while arachidonic acid alone stimulated testosterone via cAMP and inhibited only at 400 uM.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Mercure[Author] AND \"polyunsaturated fatty acids\" AND 1995[dp]",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract, PMID 7651083, and DOI 10.1007/BF02537030."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0688",
+          "citation_fidelity": "tangential",
+          "contradiction_axis": "none",
+          "fidelity_note": "Examines in vitro PUFA inhibition of gonadotropin-stimulated testosterone production in teleost fish ovarian follicles; does not address human diabetes, hypothyroidism, hepatic T4-to-T3 conversion, or diabetic complications."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1878",
+      "doi": "10.1139/y92-255",
+      "pmid": "1295664",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/1295664/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Swanson RA (1992, Can J Physiol Pharmacol 70 Suppl:S138-S144) reviewed astrocytic/glial brain glycogen metabolism, demonstrating that brain glycogen resides almost exclusively in glia, is mobilized during increased sensory/neuronal activity (e.g., rat vibrissae stimulation), increases during decreased activity (hibernation, anesthesia), and buffers abrupt focal glial metabolic demands before blood-flow/oxidative compensation. The review did not examine adenosine maintaining glycogen, aging-related glycogen loss, insomnia, estrogen, thyroid hormone, or progesterone.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Swanson[Author] AND \"glial glycogen metabolism\" AND 1992[dp]",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract, PMID 1295664, and DOI 10.1139/y92-255."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0734",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Establishes physiological coupling of glial brain glycogen turnover to neuronal activity, but does not address adenosine preservation of glycogen, aging/stress glycogen depletion causing insomnia, estrogen-induced glycogen depletion, or thyroid/progesterone glycogen maintenance."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1932",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "unretrievable",
+      "source_findings_summary": "Self-citation in tissue-bound-estrogen#p14 to 'the newsletter on thyroid tests (May, 2000)' by Ray Peat. Not indexed in PubMed/MEDLINE or open peer-reviewed scientific archives; web search returned only secondary fan-site references to May 2000 Peat newsletter themes without primary peer-reviewed archival full text.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Ray Peat\" newsletter \"May 2000\" OR \"May, 2000\" \"thyroid tests\"",
+          "result_count": 5,
+          "summary": "Confirmed self-published May 2000 Ray Peat newsletter is unindexed in biomedical databases and unavailable in authoritative open archives."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0660",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Non-peer-reviewed self-citation to Peat's own unindexed May 2000 newsletter; primary newsletter text unretrievable from authoritative repositories."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1933",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Unspecified inline historical mention of physiologist Charles-Édouard Brown-Séquard (1817-1894) regarding his 1889 self-injection of aqueous animal testicular extracts (originally reported in Comptes Rendus Soc Biol and The Lancet 1889). Original 1889 full text was not retrieved directly; notably, modern biochemical replication of Brown-Séquard's exact aqueous dog-testis extraction (Cussons et al., 2002, Med J Aust, PMID 12463999) demonstrated testosterone concentrations four orders of magnitude below physiological activity, attributing his reported rejuvenation to placebo.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Brown-Séquard\" 1889 testicular extract water \"Lancet\" OR \"Comptes Rendus\" \"testosterone\" solubility",
+          "result_count": 5,
+          "summary": "Confirmed 1889 historical publication metadata and modern biochemical replication showing negligible testosterone in aqueous testicular extract."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"Brown-Sequard\"[ti] AND (testicular OR testosterone) AND (water OR solubility OR placebo)",
+          "result_count": 1,
+          "summary": "Retrieved Cussons et al. (2002, Med J Aust, PMID 12463999) empirically replicating Brown-Sequard's aqueous extraction and finding testosterone 4 orders of magnitude below physiological threshold."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0660",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Bare inline historical mention without a specific 1889 citation retrieved directly (metadata_only); notably, Peat's contention that Brown-Séquard's aqueous extract solubilized biologically active hormone is refuted by modern experimental replication (Cussons et al., 2002, PMID 12463999)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1934",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Unspecified inline historical mention of Soviet ophthalmologist Vladimir P. Filatov (1875-1956) regarding 'tissue therapy' with preserved/stressed tissue grafts (tissue-bound-estrogen#p11). PubMed indexes several Filatov tissue-therapy papers (1947-1951, e.g., PMIDs 18914745, 14815007, 14907181), all lacking abstracts and open full text, and unrelated to free-hormone thyroid/progesterone assays.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Filatov[Author] AND \"tissue therapy\"",
+          "result_count": 3,
+          "summary": "Confirmed MEDLINE indexing of VP Filatov's 1947-1951 tissue-therapy papers (PMIDs 14815007, 14907181, 18914745), all metadata-only without abstracts."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0660",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Bare inline historical name mention without a specific publication cited; indexed Filatov tissue-therapy papers lack abstracts/full text (metadata_only) and do not evaluate the free-hormone hypothesis."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2219",
+      "doi": "10.1016/s0168-0102(99)00132-7",
+      "pmid": "10771104",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/10771104/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Tsutsui K, Ukena K, Usui M, Sakamoto H, Takase M (2000, Neurosci Res 36(4):261-273) reviewed de novo neuronal neurosteroidogenesis from cholesterol in cerebellar Purkinje neurons (pregnenolone sulfate, and neonatal progesterone) and hippocampal pyramidal neurons. The review did not investigate thyroid hormone or vitamin A requirements for cholesterol side-chain cleavage or propose that age- or stress-related hypercholesterolemia is a compensatory adaptation to sustain neurosteroid synthesis.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 10771104",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and DOI 10.1016/s0168-0102(99)00132-7."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0795",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Confirms de novo synthesis of neurosteroids (pregnenolone sulfate and neonatal progesterone) from cholesterol in brain neurons, but does not address thyroid/vitamin A requirements for side-chain cleavage or interpret elevated serum cholesterol in aging/stress as a protective adaptation."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2396",
+      "doi": "10.1016/0960-0760(95)00074-a",
+      "pmid": "7626480",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7626480/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Robel P, Young J, Corpéchot C, Mayo W, Perché F et al. (1995, J Steroid Biochem Mol Biol 53(1-6):355-360) reviewed rodent de novo brain pregnenolone synthesis (persisting after adrenalectomy+gonadectomy), precursor-product conversion to progesterone and neuroactive metabolites, DHEA suppression of aggression, memory enhancement by pregnenolone sulfate (correlating positively with recognition-task performance in 2-year-old rats), and memory disruption by GABAergic tetrahydroprogesterone. Did not investigate thyroid hormone, vitamin A, or adaptive hypercholesterolemia.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Robel[Author] AND \"Biosynthesis and assay of neurosteroids\" AND 1995[dp]",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract, PMID 7626480, and DOI 10.1016/0960-0760(95)00074-a."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0795",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports brain pregnenolone synthesis from cholesterol as precursor to progesterone/pregnenolone sulfate with memory correlates in aged rats, but does not examine thyroid hormone or vitamin A dependence of cholesterol cleavage or adaptive serum cholesterol elevation."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2457",
+      "doi": null,
+      "pmid": "7616121",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7616121/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Williams DL, Wong JS, Wissig SL, Hamilton RL (1995, J Lipid Res 36(4):745-758) used immunogold light and electron microscopy to show apolipoprotein E is abundantly expressed in rat adrenocortical zona fasciculata and zona reticularis cytoplasm and coats all parenchymal cell surfaces as a 'blanket,' consistent with facilitating lipoprotein-cholesterol uptake via endocytic or selective uptake pathways. Did not examine thyroid hormone, vitamin A, neurosteroids, or age/stress-induced hypercholesterolemia.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Williams[Author] AND \"blanket\" AND \"apolipoprotein E\" AND 1995[dp]",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and PMID 7616121."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0795",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's narrower mechanistic detail in alzheimers2#p46 that adrenocortical ApoE facilitates lipoprotein-cholesterol uptake for steroidogenesis, but does not test thyroid/vitamin A requirements for side-chain cleavage or adaptive hypercholesterolemia."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2458",
+      "doi": "10.1016/0006-2952(90)90079-z",
+      "pmid": "2268363",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/2268363/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "McEwen BS & Gould E (1990, Biochem Pharmacol 40(11):2393-2402, 'Adrenal steroid influences on the survival of hippocampal neurons'). Verified MEDLINE/DOI bibliographic indexing; review carries no abstract on PubMed or Elsevier/ScienceDirect and full text is paywalled.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "McEwen[Author] AND Gould[Author] AND \"Biochem Pharmacol\"[ta] AND 1990[dp]",
+          "result_count": 1,
+          "summary": "Confirmed PMID 2268363 and DOI 10.1016/0006-2952(90)90079-z; PubMed record has abstract=null."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Adrenal steroid influences on the survival of hippocampal neurons\" McEwen Gould 1990 abstract",
+          "result_count": 5,
+          "summary": "Confirmed 1990 Biochem Pharmacol review lacks a published abstract and open full text."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0795",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Bibliographic record confirmed (PMID 2268363, DOI 10.1016/0006-2952(90)90079-z), but neither abstract nor open full text could be retrieved (metadata_only)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2459",
+      "doi": "10.1126/science.715460",
+      "pmid": "715460",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/715460/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Landfield PW, Waymire JC, Lynch G (1978, Science 202(4372):1098-1101) reported positive quantitative correlations among age, hippocampal astrocyte reactivity, plasma adrenocorticoids, and adrenal weight across three rat age groups, noting the correlational data are consistent with endocrine changes as either cause or effect of brain aging. Does not investigate cholesterol, thyroid hormone, vitamin A, or pregnenolone biosynthesis.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Landfield[Author] AND \"Hippocampal aging and adrenocorticoids\" AND 1978[dp]",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract, PMID 715460, and DOI 10.1126/science.715460."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0795",
+          "citation_fidelity": "tangential",
+          "contradiction_axis": "none",
+          "fidelity_note": "Correlates plasma adrenocorticoids with hippocampal astrocyte reactivity in aging rats (background context for cortisol in aging in alzheimers2#p33), but does not test cholesterol/thyroid/vitamin A conversion to pregnenolone or adaptive hypercholesterolemia."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2460",
+      "doi": null,
+      "pmid": "8123816",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8123816/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Dudchenko AM, Goriacheva TV, Eliseev AL, Mikhal'skaia IO, Spasskaia ME (1993, Biull Eksp Biol Med 116(12):1505-1508; Russian with verified English PubMed abstract) exposed rat hippocampal slices to hypoxia (100 uM O2) and found 160 uM corticosterone acetate DOUBLED ATP and creatine phosphate levels (an antihypoxic bioenergetic effect) alongside 2-fold higher CPK membrane permeability, concluding that membrane labilization was NOT a reflection of corticosterone neurotoxicity in hypoxia. Does not study cholesterol, thyroid hormone, vitamin A, or pregnenolone.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Dudchenko[Author] AND corticosterone AND hippocampus AND 1993[dp]",
+          "result_count": 1,
+          "summary": "Retrieved verified English PubMed abstract and PMID 8123816."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0795",
+          "citation_fidelity": "tangential",
+          "contradiction_axis": "none",
+          "fidelity_note": "Studies acute corticosterone bioenergetic effects in hypoxic rat hippocampal slices (concluding an antihypoxic doubling of ATP/CP rather than neurotoxicity) and does not investigate cholesterol, thyroid hormone, vitamin A, pregnenolone synthesis, or adaptive hypercholesterolemia."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3212",
+      "doi": "10.1016/s0029-7844(99)00266-5",
+      "pmid": "10432132",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/10432132/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Leonetti HB, Longo S, Anasti JN (1999, Obstet Gynecol 94(2):225-228) conducted a 1-year double-blind RCT in 102 healthy postmenopausal women randomized to 20 mg/day transdermal progesterone cream vs placebo (with calcium/multivitamin). Vasomotor symptoms improved or resolved in 25/30 (83%) treated vs 5/26 (19%) placebo symptomatic women (P < 0.001), whereas bone mineral density gain did not differ between groups. Did not evaluate ovarian steroidogenesis stimulation, thyroid function restoration, or blood sugar stabilization.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 10432132",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and DOI 10.1016/s0029-7844(99)00266-5."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0672",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Accurately supports Peat's inline reference in hot-flashes-energy-aging#p0 that 20 mg/day transdermal progesterone reduced hot flashes in this 1999 RCT (note subsequent RCTs failed to replicate transdermal cream efficacy), but does not test or support Peat's broader thesis that progesterone stimulates intact ovaries to synthesize estrogen/progesterone, restores thyroid function, or acts by stabilizing blood sugar."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3213",
+      "doi": "10.3109/09513590.2012.705390",
+      "pmid": "22849758",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/22849758/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Prior JC & Hitchcock CL (2012, Gynecol Endocrinol 28 Suppl 2:7-11) reported a severe-vasomotor-symptom subgroup (n=46) and 1-month withdrawal substudy (n=34) from an RCT of 300 mg/day oral micronized progesterone at bedtime in 133 healthy early postmenopausal women. Progesterone significantly reduced severe VMS vs placebo (5.5/day vs 8.0/day; ANCOVA -2.0, 95% CI -3.5 to -0.4), and at week 4 post-discontinuation VMS frequency remained below baseline (78%, -3.0 to -0.8) without withdrawal rebound. Did not test ovarian steroidogenesis, thyroid restoration, or blood-glucose mechanisms.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Prior[Author] AND Hitchcock[Author] AND \"Gynecol Endocrinol\"[ta] AND 2012[dp]",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract, PMID 22849758, and DOI 10.3109/09513590.2012.705390."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0672",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Accurately supports Peat's inline summary in hot-flashes-energy-aging#p0 that 300 mg oral micronized progesterone reduced severe hot flashes without 1-month withdrawal rebound, but does not support his wider claims that progesterone stimulates intact ovaries to produce estrogen/progesterone, activates thyroid function, or prevents hot flashes by stabilizing blood sugar."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3307",
+      "doi": null,
+      "pmid": "9013040",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9013040/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Mallie JP, Bichet DG, Halperin ML (1997, Clin Invest Med 20(1):16-24) studied acute water loading (20 mL/kg) in 4 healthy controls, 10 advanced CHF patients, and 5 SIADH patients, demonstrating that electrolyte-free water clearance ('effective water clearance', EWC) and tonicity balance (Na+K+water) explain changes in natremia better than classic free-water clearance. Did not study hypothyroidism, CO2, intracellular pH, estrogen, prolactin, or sugars.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 9013040",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and PMID 9013040."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0948",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Establishes general renal physiology of electrolyte-free water excretion in CHF and SIADH, without investigating hypothyroidism, low respiratory CO2, intracellular alkalinization, sweat salt wasting, or fructose/progesterone."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3308",
+      "doi": "10.1007/s00063-002-1184-2",
+      "pmid": "12229248",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/12229248/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Schmitt R, Dittrich AM, Groneberg D, Griethe W (2002, Med Klin 97(8):484-487; German with verified English PubMed abstract) reported a 75-year-old man presenting with severe hypo-osmolar hyponatremia and normal-range urinary sodium initially presumed to be SIADH, ultimately diagnosed with significant hypothyroidism; fluid restriction and thyroid hormone replacement rapidly corrected both hyponatremia and cognitive decline.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 12229248",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and DOI 10.1007/s00063-002-1184-2."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0948",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports the clinical phenomenon that severe hypothyroidism can cause hypo-osmolar hyponatremia corrected by thyroid replacement, but noted normal urinary sodium (not rapid renal salt wasting) and did not investigate CO2-dependent intracellular alkalinization, sweat sodium loss, magnesium wasting, or estrogen/prolactin."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3323",
+      "doi": null,
+      "pmid": "3823017",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/3823017/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Nazarov AN, Lobachik VI, Zhidkov VV, Borisov GI, Abrosimov SV (1987, Probl Endokrinol (Mosk) 33(1):18-21; Russian with verified English PubMed abstract) assessed body fluid compartments in 15 hypothyroid patients via nuclear-physical methods and found pronounced extracellular hyperhydration predominantly in the interstitial space, scaling with age and disease severity. Did not measure urinary/sweat sodium wasting, magnesium, prolactin, CO2, or intracellular pH.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 3823017",
+          "result_count": 1,
+          "summary": "Retrieved verified English PubMed abstract and PMID 3823017."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0948",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports extracellular/interstitial fluid accumulation in clinical hypothyroidism, but does not measure renal or sweat salt wasting, magnesium loss, hyponatremia, prolactin, or low-CO2 intracellular alkalinization."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3398",
+      "doi": "10.1172/JCI106336",
+      "pmid": "5422024",
+      "pmcid": "PMC322588",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/5422024/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Holmes EW Jr & DiScala VA (1970, J Clin Invest 49(6):1224-1236) infused 5% hypertonic saline into hypothyroid rats and observed an exaggerated natriuretic response (3.4-fold faster rise in fractional Na+ excretion; >45% vs <12% filtered Na+ excreted), unaltered by D-aldosterone, with 36.6% lower GFR (inulin clearance), reflecting impaired tubular sodium reabsorptive capacity. Crucially, baseline extracellular fluid volume was CONTRACTED by 17.1% (P < 0.01) and plasma sodium did not differ significantly from euthyroid controls.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 5422024",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract, DOI 10.1172/JCI106336, and PMCID PMC322588."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0948",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Confirms diminished renal tubular Na+ reabsorptive capacity during hypertonic saline loading in hypothyroid rats, but found contracted extracellular fluid volume (-17.1%) and normal plasma sodium (not water retention or hyponatremia) and did not attribute tubular Na+ transport defects to reduced respiratory CO2 or cytoplasmic alkalinization."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3399",
+      "doi": "10.1007/s00232-001-0092-3",
+      "pmid": "11891556",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/11891556/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Palmer LG (2001, J Membr Biol 184(3):305-311) reviewed intracellular pH regulation of epithelial Na+ transport in tight epithelia (frog skin, toad urinary bladder). Explicitly showed that acidifying the intracellular compartment via acute hypercapnia (elevated CO2 / LOW intracellular pH) SHUTS DOWN both apical Na+ channels and basolateral K+ channels, inhibiting transepithelial Na+ reabsorption, whereas intracellular alkalinization stimulates Na+ transport (proposed as a second messenger for rapid aldosterone effects).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 11891556",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and DOI 10.1007/s00232-001-0092-3."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0948",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "mechanism",
+          "fidelity_note": "Peat invokes intracellular pH regulation of Na+ transport (water#p20, p54; edema-heart-failure-hypertension-sarcopenia#p0) to claim that reduced CO2 production in hypothyroidism makes cells more ALKALINE, driving renal sodium wasting, whereas thyroid-supported CO2 preserves sodium retention. Palmer (2001) demonstrates the exact opposite direction: raising CO2 (acute hypercapnia, lowering intracellular pH) SHUTS DOWN apical Na+ channels and basolateral K+ channels to inhibit Na+ reabsorption, whereas cytoplasmic alkalinization promotes Na+ retention."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3400",
+      "doi": "10.1093/ajcn/38.1.84",
+      "pmid": "6344611",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/6344611/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Rebello T, Hodges RE, Smith JL (1983, Am J Clin Nutr 38(1):84-94) conducted an RCT in 20 orally hydrated normotensive young men and showed that ingestion of glucose, fructose, sucrose, or lactose (but not galactose or water) rapidly abolished water-loading natriuresis and kaliuresis, with fructose proving the most potent acute antinatriuretic sugar; glucose and sucrose also transiently elevated systolic blood pressure.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 6344611",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and DOI 10.1093/ajcn/38.1.84."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0948",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports Peat's inline clause in edema-heart-failure-hypertension-sarcopenia#p0 that carbohydrates—especially fructose—acutely promote renal sodium retention in hydrated humans, but does not test hypothyroidism, diabetes, hyperestrogenism, elevated free fatty acids, or low-CO2 intracellular alkalinization."
+        }
+      ]
+    }
+  ]
+}

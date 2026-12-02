@@ -1,0 +1,1344 @@
+{
+  "sources": [
+    {
+      "source_id": "SRC-0605",
+      "doi": null,
+      "pmid": "21079578",
+      "pmcid": "PMC3729592",
+      "canonical_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3729592/",
+      "retrieval_status": "full_text",
+      "source_findings_summary": "Cortez V, Mann M, Brann DW, Vadlamudi RK (2010, Minerva Ginecol 62(6):573-83; full text PMC3729592). Reviews extranuclear (cytoplasmic/membrane) rapid signaling by estrogen in breast cancer. Demonstrates that rapid nongenomic estrogen actions are mediated by cytoplasmic/membrane estrogen receptor alpha (ERalpha) recruiting adaptor proteins and cytosolic kinases (Src, MAPK, AKT, PI3K), not by receptor-independent transhydrogenase or steroid dehydrogenase electron transfer (zero mention of transhydrogenases).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 21079578",
+          "result_count": 1,
+          "summary": "Retrieved PubMed metadata, abstract, and PMCID PMC3729592."
+        },
+        {
+          "tool_or_db": "NCBI PMC efetch",
+          "query": "db=pmc&id=PMC3729592",
+          "result_count": 1,
+          "summary": "Retrieved full text XML (22,758 chars); verified ERalpha-mediated kinase signaling and zero mention of transhydrogenase."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0482",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "mechanism",
+          "fidelity_note": "Non-adversarial bibliography citation in cancer-disorder-energy. While confirming that estrogen triggers rapid extranuclear signaling prior to transcription, Cortez et al. (2010) explicitly establish that these rapid effects are mediated by cytoplasmic/membrane ERalpha activating cytosolic kinase cascades (Src/MAPK/AKT/PI3K), directly contradicting Peat's proposed receptor-independent pyridine-nucleotide transhydrogenase/steroid-dehydrogenase mechanism."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0606",
+      "doi": "10.1139/o72-062",
+      "pmid": "4337568",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/4337568/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "De Luca C, Gioeli RP (1972, Can J Biochem 50(5):447-56). Bibliographic record confirmed on PubMed (PMID 4337568, DOI 10.1139/o72-062) regarding pyridine-adenine dinucleotide transhydrogenase activity in cultured rat hepatoma cells, but no PubMed abstract or open-access full text is available.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 4337568",
+          "result_count": 1,
+          "summary": "Confirmed MEDLINE bibliographic record and DOI; no abstract present in PubMed."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Hershey\" 1958 \"estradiol sensitive transhydrogenase\" \"Surgical Forum\" OR \"De Luca\" \"Gioeli\" 1972 transhydrogenase",
+          "result_count": 4,
+          "summary": "Confirmed citation metadata; full text paywalled and not retrieved."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0482",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "1972 Canadian Journal of Biochemistry paper indexed without PubMed abstract and full text not retrieved (metadata_only); cannot verify whether findings support estrogen activation or hypoxic electron diversion."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0607",
+      "doi": "10.1172/JCI105433",
+      "pmid": "5223965",
+      "pmcid": "PMC292802",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/5223965/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Evans AE, Kaplan NO (1966, J Clin Invest 45(8):1268-72; PMID 5223965, PMCID PMC292802). Bibliographic indexing confirmed for pyridine nucleotide transhydrogenase in normal human and leukemic leukocytes, but PubMed holds no abstract and PMC XML full-text download is restricted by publisher.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 5223965",
+          "result_count": 1,
+          "summary": "Confirmed MEDLINE record, DOI, and PMCID PMC292802; no PubMed abstract."
+        },
+        {
+          "tool_or_db": "NCBI PMC efetch",
+          "query": "db=pmc&id=PMC292802",
+          "result_count": 0,
+          "summary": "Publisher restricts XML full-text download on PMC; metadata only retrieved."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Evans\" \"Kaplan\" 1966 \"Pyridine nucleotide transhydrogenase in normal human and leukemic leukocytes\" JCI",
+          "result_count": 2,
+          "summary": "Verified citation details; full text not retrieved."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0482",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "1966 JCI paper lacks a PubMed abstract and publisher blocks PMC XML download (metadata_only); exact experimental findings on transhydrogenase activity could not be directly verified."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0608",
+      "doi": null,
+      "pmid": "13635463",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/13635463/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Hershey FB (1958, Surg Forum 9:614-9; PMID 13635463). Historical pre-abstract MEDLINE record for an estradiol-sensitive transhydrogenase assay in normal and malignant breast tissue; neither abstract nor digitized full text is retrievable.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 13635463",
+          "result_count": 1,
+          "summary": "Confirmed 1958 MEDLINE record without abstract or DOI."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Hershey\" 1958 \"estradiol sensitive transhydrogenase\" \"Surgical Forum\" OR \"De Luca\" \"Gioeli\" 1972 transhydrogenase",
+          "result_count": 4,
+          "summary": "Confirmed bibliographic citation only; no digitized full text retrieved."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0482",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "1958 Surgical Forum paper has MEDLINE title indexing only without abstract or retrievable full text (metadata_only)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0639",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Author-level citation to Otto Warburg without a specific paper or page reference (Peat asserts in prostate-cancer that Warburg observed all carcinogenic factors caused tissue atrophy before cancer appeared). Warburg's landmark 1956 Science papers (PMIDs 13298683, 13351639) are indexed without PubMed abstracts and focus on irreversible respiratory impairment/aerobic glycolysis rather than age-related estrogen dominance.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Warburg[au] AND 1956[dp] AND Science[ta]",
+          "result_count": 2,
+          "summary": "Confirmed Warburg 1956 Science PMIDs 13298683 and 13351639 (both metadata-only without PubMed abstracts)."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Szent-Györgyi\" OR \"Szent-Gyorgyi\" \"Bioenergetics\" 1957 structured water living state OR \"Otto Warburg\" tissue atrophy cancer",
+          "result_count": 9,
+          "summary": "Confirmed Warburg's respiratory-injury carcinogenesis framework; no specific primary passage on 'all carcinogenic factors cause tissue atrophy' retrieved."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0733",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Bare author-level reference to Otto Warburg without a specific work or retrievable primary text supporting either estrogen dominance in aging or the specific atrophy-before-cancer quotation (metadata_only)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0807",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Author-level reference to Constance R. Martin (1970s), author of Textbook of Endocrine Physiology (1976, Williams & Wilkins / Oxford Univ Press). Bibliographic existence of the textbook confirmed, but the specific 1976 edition passage Peat paraphrases regarding estrogen, soft-tissue calcium, and bone strength was not directly retrievable.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Constance Martin\" OR \"Constance R. Martin\" \"Textbook of Endocrine Physiology\" estrogen calcium bone soft tissue",
+          "result_count": 6,
+          "summary": "Confirmed bibliographic existence of Constance R. Martin's Textbook of Endocrine Physiology (1976); specific 1976 book page text not directly retrievable."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0543",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Book/author-level citation to Constance Martin (1970s) without page reference; primary text of the 1976 Textbook of Endocrine Physiology passage could not be directly retrieved (metadata_only)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0972",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Author-level citation to Albert Szent-Györgyi (Peat asserts Szent-Györgyi compared estrogen and progesterone on rabbit hearts and found estrogen decreased while progesterone increased the staircase effect). Primary 1952-1953 works by Hajdu & Szent-Györgyi (Am J Physiol 1952, PMIDs 14903124/14903125; Chemical Physiology of Contraction in Body and Heart Muscle, 1953) studied DOC/serum/digitalis on frog hearts, while Szent-Györgyi's collaborator A.I. Csapó & G.W. Corner (Endocrinology 1952, PMID 13010191) studied estrogen vs progesterone on the staircase phenomenon in rabbit UTERUS (where estrogen promoted and progesterone inhibited staircase); none of these pre-1960 texts have retrievable PubMed abstracts or open full text.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Hajdu[au] AND 1952[dp] AND \"Am J Physiol\"[ta]",
+          "result_count": 2,
+          "summary": "Retrieved metadata-only MEDLINE records for Hajdu & Szent-Gyorgyi 1952 frog heart studies (PMIDs 14903124, 14903125; no abstracts)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Csapo[au] AND Corner[au] AND staircase",
+          "result_count": 1,
+          "summary": "Retrieved metadata-only record for Csapo & Corner 1952 Endocrinology (PMID 13010191) on estrogen/progesterone antagonism of uterine staircase."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Szent-Gyorgyi\" OR \"Szent-Györgyi\" staircase progesterone estrogen heart OR uterus OR rabbit",
+          "result_count": 7,
+          "summary": "Confirmed Csapo & Corner (1952) rabbit uterus staircase study and Hajdu/Szent-Gyorgyi frog heart staircase studies; primary full texts not directly retrieved."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0779",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Author-level citation without specific paper or page; related 1952-1953 primary texts (Hajdu & Szent-Gyorgyi; Csapo & Corner) lack PubMed abstracts and open full text (metadata_only), though bibliographic titles suggest Peat may have conflated frog-heart staircase studies with Csapo & Corner's rabbit-uterus estrogen/progesterone staircase experiment."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1001",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Author-level reference to Elwood V. Jensen (landmark 1962 Jensen & Jacobson tritiated-estradiol tracing work in Recent Prog Horm Res 18:387-414 establishing selective uterine retention of chemically unaltered estradiol via 'estrophilin'/estrogen receptor rather than redox/transhydrogenase conversion). Bibliographic and historical record confirmed, but primary 1962 chapter full text was not directly retrieved.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Jensen[au] AND Jacobson[au] AND \"Recent Prog Horm Res\"[ta]",
+          "result_count": 0,
+          "summary": "1962 book-series chapter not indexed with abstract in PubMed."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"E.V. Jensen\" OR \"Elwood Jensen\" \"Jacobson\" 1962 estrogen receptor uterus oxidation reduction transhydrogenase",
+          "result_count": 7,
+          "summary": "Verified historical scope of Jensen & Jacobson (1962) refuting direct redox/transhydrogenase conversion of estradiol in rat uterus; full text not retrieved."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0482",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Adversarial citation: Peat explicitly names E.V. Jensen to argue against Jensen's nuclear receptor doctrine ('his claim has turned out to be false'). Primary 1962 Jensen & Jacobson text not directly retrieved (metadata_only); adversarial citations are not scored as own-source contradictions."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1039",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Author-level citation to Hans Selye's 1940s steroid/stress studies (Peat cites Selye for reporting that estrogen causes shock and progesterone protects against stress-related problems). Early 1941-1942 Science notes by Selye on steroid/luteoid anesthetic and hormonal activity are indexed without abstracts (PMIDs 17774030, 17843907), and no specific 1940s primary full text was retrieved.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Selye[au] AND (progesterone OR anesthetic OR steroid) AND (1941[dp] OR 1942[dp])",
+          "result_count": 2,
+          "summary": "Confirmed 1941-1942 Selye Science records (PMIDs 17774030, 17843907) without abstracts."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Hans Selye\" estrogen shock progesterone 1940s OR 1941 OR 1942",
+          "result_count": 7,
+          "summary": "Confirmed historical context of Selye's 1940s GAS/steroid research; primary 1940s papers not directly retrieved."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0779",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Author-level reference to Hans Selye's 1940s work without specific citation; primary 1940s papers lack PubMed abstracts and were not directly retrieved (metadata_only)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1344",
+      "doi": "10.1007/s00198-008-0764-2",
+      "pmid": "18825300",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/18825300/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Kuwabara A et al. (2009 [Epub Sep 2008], Osteoporos Int 20(6):935-42; PMID 18825300). Cross-sectional study of 70 patients with inflammatory bowel disease (IBD). Crohn's disease patients had significantly lower plasma vitamin K and 25(OH)D, higher serum PTH, PIVKA-II, and undercarboxylated osteocalcin, and lower BMD despite adequate dietary intake. Concluded that intestinal malabsorption of fat-soluble vitamins K and D in IBD causes hypovitaminosis K/D, secondary PTH elevation, and decreased BMD. Does not attribute IBD inflammation, lipolysis, or diabetes to PTH.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Kuwabara[au] AND \"inflammatory bowel disease\" AND \"vitamin K\" AND Osteoporos Int[ta]",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract, PMID 18825300, DOI 10.1007/s00198-008-0764-2."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0541",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "mechanism",
+          "fidelity_note": "Peat explicitly cites Kuwabara (2008) in glucose-sucrose-diabetes as acknowledging 'the contribution of PTH to inflammation and degeneration... the mechanism undoubtedly involves the fact that it is lipolytic.' Kuwabara et al. directly invert that causal arrow: intestinal malabsorption in pre-existing IBD caused vitamin K and D deficiency, secondary PTH elevation, and low BMD, with zero mention of PTH causing inflammation, lipolysis, or diabetes."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1641",
+      "doi": "10.1210/jcem.81.4.8636357",
+      "pmid": "8636357",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8636357/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Santoro N, Brown JR, Adel T, Skurnick JH (1996, J Clin Endocrinol Metab 81(4):1495-501; PMID 8636357). Daily urinary/serum hormone monitoring in 11 cycling perimenopausal women (aged 43-47+) vs younger controls. Found elevated mean estrone conjugate excretion (76.9 vs 40.7 ng/mg Cr, P=0.023), elevated gonadotropins, and decreased luteal pregnanediol (progesterone metabolite) excretion during perimenopause, concluding that perimenopausal ovarian transition exhibits hyperestrogenism and diminished luteal progesterone.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 8636357",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract and DOI 10.1210/jcem.81.4.8636357."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0733",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Accurately supports transient perimenopausal hyperestrogenism (high estrone conjugates) and decreased luteal progesterone in still-cycling women aged 43-47+, but Peat extrapolates this transitional pre-menopausal phase to claim that aging itself (including postmenopause) involves progressive estrogen elevation across the lifespan."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1670",
+      "doi": "10.1073/pnas.96.8.4686",
+      "pmid": "10200323",
+      "pmcid": "PMC16393",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/10200323/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Improta-Brears T, Whorton AR, Codazzi F, York JD, Meyer T (1999, Proc Natl Acad Sci U S A 96(8):4686-91; PMID 10200323). Demonstrated in MCF-7 breast cancer cells that 17beta-estradiol rapidly activates MAPK independently of transcription/protein synthesis, preceded by rapid mobilization of intracellular Ca2+, and specifically requires endogenous estrogen receptor (ER) via a nongenomic ER mechanism.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Improta-Brears[au] AND 1999[dp]",
+          "result_count": 2,
+          "summary": "Retrieved full PubMed abstract for PMID 10200323 (PNAS 1999, DOI 10.1073/pnas.96.8.4686)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0482",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports rapid, transcription-independent E2 induction of intracellular Ca2+ mobilization and MAPK phosphorylation, which Peat cites while explicitly hedging on ER involvement ('Some experiments suggest... Whether or not it does...'). However, Improta-Brears et al. established nongenomic estrogen receptor signaling rather than receptor-independent transhydrogenase/steroid-dehydrogenase activation or 'demise' of the ER paradigm."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1755",
+      "doi": "10.1016/0378-5122(84)90043-4",
+      "pmid": "6542621",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/6542621/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Simpkins JW (1984, Maturitas 6(3):269-78; PMID 6542621). Reported spontaneous tail skin temperature (TST) flushing episodes in aging female rats in senescent reproductive states (persistent estrus) with moderately elevated serum estrogen, abolished by ovariectomy. Explicitly notes by contrast that human menopausal hot flushes follow 'the loss of gonadal function' and calls the rat elevated-estrogen state 'paradoxical.'",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 6542621",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract and DOI 10.1016/0378-5122(84)90043-4."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0733",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports moderately elevated serum estrogen during persistent estrus in aging female rats, but Simpkins explicitly calls this rodent state 'paradoxical' in contrast to human menopause ('loss of gonadal function'), so generalizing it to progressive postmenopausal estrogen elevation in humans overreaches the source."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1756",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "unretrievable",
+      "source_findings_summary": "Unpublished personal communication ('Terry Parkening, who had worked in the same lab, sent me data from rats'). Cannot be retrieved or audited. Notably, Parkening's related published 1978 aging-rodent study (Parkening et al., 1978, J Gerontol 33(2):191-6, PMID 564363) in C57BL/6 mice actually showed plasma estradiol was significantly LOWER on day 1 and higher on day 4 of pregnancy in aged vs young mice, with no difference in progesterone or estrone.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Parkening[au] AND 1978[dp] AND (estradiol OR estrogen)",
+          "result_count": 2,
+          "summary": "Located published 1978 Parkening papers (PMID 564363 in aged C57BL/6 mice, PMID 681868 in hamsters), confirming the specific 'rat data sent personally' cited by Peat is unpublished and unretrievable."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0733",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Explicitly cited as unpublished personal communication ('sent me data from rats'), which is unretrievable; Parkening's published 1978 mouse study (PMID 564363) showed mixed day-dependent E2 changes (lower day 1, higher day 4) and unchanged progesterone."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1863",
+      "doi": "10.1006/exnr.1994.1147",
+      "pmid": "7925843",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7925843/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Roof RL, Duvdevani R, Braswell L, Stein DG (1994, Exp Neurol 129(1):64-9; PMID 7925843). Post-injury progesterone injections reduced cerebral edema, decreased secondary neuronal degeneration in the medial dorsal thalamic nucleus, and improved Morris water maze spatial recovery after frontal cortical contusion in male rats. Did not measure mitochondrial function or estrogen antagonism.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 7925843",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract and DOI 10.1006/exnr.1994.1147."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0412",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports progesterone reducing cerebral edema, secondary neuronal loss, and cognitive deficits after rat traumatic brain injury, but did not test mitochondrial function or blocking estrogen's mitochondrial effects (tested in male rats)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1864",
+      "doi": "10.1006/exnr.1996.0063",
+      "pmid": "8620923",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8620923/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Roof RL, Duvdevani R, Heyburn JW, Stein DG (1996, Exp Neurol 138(2):246-51; PMID 8620923). Demonstrated that progesterone injections rapidly decreased cerebral edema within 6 h of medial frontal cortex contusion in male and female rats and remained effective even when treatment was delayed up to 24 h post-injury. Did not evaluate mitochondrial pathways or estrogen antagonism.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Roof[au] AND 1996[dp] AND \"Exp Neurol\"[ta] AND 246[pg]",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract, PMID 8620923, DOI 10.1006/exnr.1996.0063."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0412",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports rapid anti-edema neuroprotection by progesterone in rat cortical contusion injury, but does not investigate mitochondrial restoration or antiestrogenic mitochondrial mechanisms."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1865",
+      "doi": "10.1007/BF02815156",
+      "pmid": "9271001",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9271001/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Roof RL, Hoffman SW, Stein DG (1997, Mol Chem Neuropathol 31(1):1-11; PMID 9271001). Showed progesterone treatment in male rats reduced brain levels of the lipid peroxidation marker 8-isoprostaglandin F2alpha to approximately one-third of oil-treated controls 24-72 h after cortical contusion, suggesting antioxidant neuroprotection. Did not measure mitochondrial respiration or estrogen effects.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 9271001",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract, PMID 9271001, DOI 10.1007/BF02815156."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0412",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's narrower statement that progesterone prevents lipid peroxidation after rat brain trauma, but extrapolates to mitochondrial restoration and blocking estrogen's mitochondrial disruption, neither of which was tested."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1866",
+      "doi": "10.1016/0006-8993(96)00605-1",
+      "pmid": "8905174",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8905174/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Jiang N, Chopp M, Stein D, Feit H (1996, Brain Res 735(1):101-7; PMID 8905174). Showed pre- or 2-hour delayed DMSO-dissolved progesterone reduced cerebral infarct volume by 34-39% and improved neurological deficit 48 h after transient MCAO stroke in male rats (water-soluble progesterone showed no statistically significant reduction). Did not assess mitochondria or estrogen.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Jiang[au] AND progesterone AND \"Brain Res\"[ta] AND 1996[dp]",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract, PMID 8905174, DOI 10.1016/0006-8993(96)00605-1."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0412",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports progesterone reducing infarct volume in male rat transient MCAO stroke (when DMSO-dissolved, though not water-soluble), but does not test mitochondrial function or estrogen antagonism."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1867",
+      "doi": "10.1089/neu.1995.12.65",
+      "pmid": "7783233",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7783233/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Duvdevani R, Roof RL, Fülöp Z, Hoffman SW, Stein DG (1995, J Neurotrauma 12(1):65-75; PMID 7783233). Evaluated blood-brain barrier (BBB) breakdown and edema after frontal cortical contusion in rats. While noting prior evidence that pseudopregnancy reduces day-1 cerebral edema, authors explicitly found NO evidence that pseudopregnancy was associated with BBB repair. Did not study mitochondria or estrogen antagonism.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 7783233",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract, PMID 7783233, DOI 10.1089/neu.1995.12.65."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0412",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Notes prior finding that pseudopregnancy reduced early rat cerebral edema, but found no evidence of blood-brain barrier repair and did not test mitochondrial function or estrogen antagonism."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1868",
+      "doi": "10.1006/exnr.1994.1147",
+      "pmid": "7925843",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7925843/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Grouped inline author citation to Roof RL & Stein DG (1994, 1996, 1997; PMIDs 7925843, 8620923, 9271001). Collectively demonstrated in rat cortical contusion models that progesterone reduces cerebral edema, brain lipid peroxidation (8-isoPGF2alpha), secondary thalamic neuron loss, and spatial memory impairment. None of the three studies measured mitochondrial bioenergetics or antiestrogenic mitochondrial mechanisms.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 7925843,8620923,9271001",
+          "result_count": 3,
+          "summary": "Retrieved abstracts for all three Roof & Stein papers (1994, 1996, 1997)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0412",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports preclinical neuroprotection by progesterone against rat TBI edema, lipid peroxidation, and secondary neuronal loss, but extrapolates to mitochondrial restoration and blocking estrogen's mitochondrial disruption, which Roof & Stein (1994-1997) did not test."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1871",
+      "doi": "10.1038/34651",
+      "pmid": "9440691",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9440691/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Bezzi P et al. (1998, Nature 391(6664):281-5; PMID 9440691). Demonstrated that prostaglandins (specifically PGE2) mediate Ca2+-dependent glutamate release from astrocytes in culture and acute brain slices, triggering neuronal Ca2+ elevations via glutamate receptors; pharmacological inhibition of prostaglandin synthesis prevented this astrocytic glutamate release. Did not study aspirin clinically, Alzheimer's disease incidence, or estrogen.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 9440691",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract, PMID 9440691, DOI 10.1038/34651."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0740",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports the specific cellular sub-claim that prostaglandins (PGE2) stimulate Ca2+-dependent astrocytic glutamate release blocked by PG-synthesis inhibitors, but extrapolates to clinical Alzheimer's disease prevention by aspirin and antiestrogenic protection."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1872",
+      "doi": "10.1016/s0301-0082(97)00052-x",
+      "pmid": "9460796",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9460796/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Minghetti L, Levi G (1998, Prog Neurobiol 54(1):99-125; PMID 9460796). Reviews microglial production of prostanoids (via COX) and nitric oxide (via NOS) in brain inflammation, injury, and repair. Explicitly notes that some prostaglandins have a neuroprotective role and that the balance between prostanoids and nitric oxide orients microglial responses toward either neuroprotection or neurotoxicity. Does not test aspirin for Alzheimer's prevention or estrogen antagonism.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Minghetti[au] AND Levi[au] AND 1998[dp] AND \"Prog Neurobiol\"[ta]",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract, PMID 9460796, DOI 10.1016/s0301-0082(97)00052-x."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0740",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Confirms activated microglia produce COX-derived prostanoids and NO in brain inflammation, but explicitly emphasizes that some prostaglandins are neuroprotective and that prostanoid/NO balance governs protection vs toxicity—more nuanced than Peat's blanket 'neurotoxic prostaglandins' framing—and does not address aspirin clinical efficacy or estrogen."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1873",
+      "doi": "10.1007/s11626-998-0133-7",
+      "pmid": "9557945",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9557945/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Prasad KN, La Rosa FG, Prasad JE (1998, In Vitro Cell Dev Biol Anim 34(3):265-74; PMID 9557945). In cultured differentiated murine neuroblastoma cells, PGA1 and PGE1 caused degeneration and increased intracellular immunostaining for ubiquitin and beta-amyloid prior to cell death. In vitro cell-line study only; did not test aspirin, clinical AD, or estrogen.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Prasad[au] AND 1998[dp] AND \"In Vitro Cell Dev Biol Anim\"[ta]",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract, PMID 9557945, DOI 10.1007/s11626-998-0133-7."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0740",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports the in vitro observation that PGA1/PGE1 elevate ubiquitin and beta-amyloid in cultured neuroblastoma cells, but extrapolates from a tumor cell line to human Alzheimer's disease prevention by aspirin and antiestrogenic protection."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1874",
+      "doi": "10.3181/00379727-219-44323",
+      "pmid": "9790168",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9790168/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Prasad KN, Hovland AR, La Rosa FG, Hovland PG (1998, Proc Soc Exp Biol Med 219(2):120-5; PMID 9790168). Hypothesis review proposing that prostaglandins (PGA1, PGE1) act as neurotoxic extracellular signals elevating beta-amyloid and ubiquitin via cAMP in cultured neuroblastoma and fetal rat hippocampal cells, and hypothesizing that NSAIDs plus antioxidant vitamins might aid AD prevention/treatment. Does not test aspirin clinically or mention estrogen.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Prasad[au] AND 1998[dp] AND \"Proc Soc Exp Biol Med\"[ta]",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract, PMID 9790168, DOI 10.3181/00379727-219-44323."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0740",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports the 1998 mechanistic hypothesis linking inflammatory prostaglandins to Abeta/ubiquitin elevation and proposing NSAIDs + antioxidants for AD, but is a speculative review based on in vitro assays and does not establish aspirin clinical efficacy or antiestrogenic neuroprotection."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1896",
+      "doi": "10.1016/s0002-9378(87)80159-x",
+      "pmid": "3618679",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/3618679/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Musey VC et al. (1987, Am J Obstet Gynecol 157(2):312-7; PMID 3618679). Compared nulliparous premenopausal women aged 18-23 vs 29-40 years. Older reproductive-aged women had higher basal/stimulated FSH and higher serum/urinary 17beta-estradiol, while serum estrone sulfate, prolactin, DHEA, and DHEA-S DECREASED and other estrogens and testosterone were unchanged. Did not study postmenopausal women or men.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 3618679",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract and DOI 10.1016/s0002-9378(87)80159-x."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0733",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports higher serum 17beta-estradiol in women aged 29-40 vs 18-23 (while estrone sulfate and prolactin actually fell), but Peat extrapolates this premenopausal reproductive-age shift to claim lifelong progressive estrogen dominance across aging and postmenopause."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1909",
+      "doi": "10.1097/00042737-199801000-00007",
+      "pmid": "9512951",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9512951/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Lewis SJ, Oakey RE, Heaton KW (1998, Eur J Gastroenterol Hepatol 10(1):33-9; PMID 9512951). Crossover study in 20 healthy postmenopausal women testing wheat bran, senna, loperamide, and bran-shaped plastic flakes on oral estradiol glucuronide absorption. Wheat bran and senna shortened the duration estradiol was detectable in serum, whereas transit-accelerating plastic flakes had NO effect, and overall serum estrogen areas under the curve (AUC) did NOT change significantly with any intervention.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 9512951",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract and DOI 10.1097/00042737-199801000-00007."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0720",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports a modest effect of wheat bran and senna shortening serum detectability duration after oral estradiol glucuronide, but overall AUC did not change significantly, inert transit-accelerating plastic flakes had no effect (challenging a pure transit-speed mechanism), and raw carrots, potatoes, milk, or hypothyroidism were never tested."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1910",
+      "doi": "10.1038/bjc.1997.397",
+      "pmid": "9252210",
+      "pmcid": "PMC2224051",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9252210/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Lewis SJ, Heaton KW, Oakey RE, McGarrigle HH (1997, Br J Cancer 76(3):395-400; PMID 9252210). Randomized crossover trial in 40 premenopausal women taking senna, wheat bran (~19.8 g/d), or loperamide for two menstrual cycles. Senna accelerated transit and lowered serum estrone sulfate and total/free estrone; wheat bran showed only a trend toward faster transit and lowered serum estrone sulfate (no reported drop in estradiol); loperamide slowed transit with NO significant change in serum estrogens.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 9252210",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract and DOI 10.1038/bjc.1997.397."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0720",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports senna and wheat bran reducing serum estrone sulfate (and senna lowering estrone) in premenopausal women, though estradiol reduction was not shown, transit-slowing loperamide caused no serum estrogen rise, and raw carrots, potatoes, milk, soy, or thyroid status were not tested."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1911",
+      "doi": "10.1016/0960-0760(91)90063-b",
+      "pmid": "1653593",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/1653593/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Arts CJ et al. (1991, J Steroid Biochem Mol Biol 38(4):495-503; PMID 1653593). Fed female rats a high-fiber (11% wheat bran) vs low-fiber (0.5%) diet. High wheat-bran fiber tripled fecal excretion of free and conjugated estrogens and modestly lowered basal urinary estrone, but the authors explicitly concluded that 'plasma levels [of estrogen] are not affected' and mammary tumor incidence (90% vs 80%) and latency (121 vs 128 days) did not improve (lower tumor weight attenuated after body-weight adjustment).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 1653593",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract and DOI 10.1016/0960-0760(91)90063-b."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0720",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "phenomenon",
+          "fidelity_note": "While confirming Peat's enterohepatic interruption step (3-fold increase in fecal estrogen excretion with wheat bran), Arts et al. explicitly concluded that 'plasma levels are not affected' and found no reduction in NMU-induced mammary tumor incidence (90% HF vs 80% LF) or latency, directly contradicting Peat's claim that dietary bulk reduces systemic serum estrogen exposure and breast cancer risk."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1922",
+      "doi": null,
+      "pmid": "6453335",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/6453335/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Anisimov VN, Okulov VB (1981, Probl Endokrinol (Mosk) 27(2):48-52; PMID 6453335). Reported higher serum 17beta-estradiol across estrous cycle phases in middle-aged (14-16 mo) regularly cycling female rats compared to young (3-4 mo) rats, along with lower vaginal G2-chalone content and age-altered chalone response to estradiol benzoate. Did not study senescent/post-reproductive animals or humans.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 6453335",
+          "result_count": 1,
+          "summary": "Retrieved English PubMed abstract for PMID 6453335."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0733",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports higher serum 17beta-estradiol in regularly cycling 14-16 month middle-aged female rats vs 3-4 month young rats, but Peat extrapolates this cycling rodent comparison to lifelong progressive estrogen dominance across postmenopause and both sexes in humans."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2096",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Ashley Montagu (1953), The Natural Superiority of Women (Macmillan). Cultural/physical anthropology monograph arguing for female biological robustness and longevity advantages; does not contain cardiac pharmacology or progesterone/estrogen myocardial data. Bibliographic record verified; book text not directly retrieved.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Ashley Montagu\" \"The Natural Superiority of Women\" 1953 OR \"Troshin\" \"Problems of Cell Permeability\" 1966 cell water",
+          "result_count": 5,
+          "summary": "Confirmed bibliographic existence and anthropological scope of Montagu (1953); full book text not retrieved."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0779",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Popular anthropological monograph cited only as background historical context for female longevity; full text not retrieved (metadata_only)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2128",
+      "doi": "10.1152/ajpcell.00193.2008",
+      "pmid": "19336623",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/19336623/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Tsang S, Wong SS, Wu S, Kravtsov GM, Wong TM (2009, Am J Physiol Cell Physiol 296(4):C766-82; PMID 19336623). Demonstrated in isolated perfused rat hearts and ventricular myocytes that physiological testosterone replacement in orchiectomized male rats enhanced positive inotropic and lusitropic responses to alpha1- and beta1-adrenoceptor stimulation via the androgen receptor, increasing RyR Ca2+ release and SERCA/NCX cytosolic Ca2+ clearance. Did not test progesterone, estrogen, or coronary vasospasm.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 19336623",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract and DOI 10.1152/ajpcell.00193.2008."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0779",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports Peat's sub-claim that physiological testosterone enhances adrenergic positive inotropy and lusitropy in rat myocardium, but did not test progesterone, estrogen cardiotoxicity, coronary spasm, or human heart-attack protection."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2129",
+      "doi": "10.1159/000331712",
+      "pmid": "21865847",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/21865847/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Filice E et al. (2011, Cell Physiol Biochem 28(1):41-52; PMID 21865847). Demonstrated in isolated Langendorff-perfused male rat hearts and cardiomyocytes that acute 17beta-estradiol elicited negative lusitropism (and cited prior negative inotropism via ERalpha/ERbeta/GPR30) mediated by ERbeta -> PI3K -> eNOS-NO-cGMP-PKG signaling and phospholamban phosphorylation/S-nitrosylation. Framed this as normal endocrine/physiological modulation of ventricular relaxation, not cardiotoxicity, and did not test progesterone.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Filice\" 2011 estradiol OR estrogen lusitropic OR inotropic heart OR cardiac",
+          "result_count": 3,
+          "summary": "Identified exact citation Filice et al. (2011, Cell Physiol Biochem 28:41-52)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Filice[au] AND phospholamban AND estradiol AND 2011[dp]",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract, PMID 21865847, DOI 10.1159/000331712."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0779",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports the specific experimental observation that acute 17beta-estradiol induces negative lusitropism in isolated male rat hearts via ERbeta/eNOS/NO/phospholamban signaling, but extrapolates an ex vivo physiological signaling study in male rat hearts into claiming estrogen is 'directly heart-toxic' and causes human heart attacks."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2130",
+      "doi": "10.1111/j.1476-5381.1996.tb15675.x",
+      "pmid": "8872355",
+      "pmcid": "PMC1915748",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8872355/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Sitzler G et al. (1996, Br J Pharmacol 119(1):43-8; PMID 8872355). In isolated human atrial and ventricular myocardium, supraphysiological micromolar 17beta-estradiol (IC50 4.6-10.8 micromol/L, >10,000-fold above physiological serum estradiol) exerted a negative inotropic effect and at 30 micromol/L antagonized the L-type Ca2+ channel agonist Bay K 8644; by contrast, progesterone (30 micromol/L) and testosterone (30 micromol/L) had NO significant effect on Bay K 8644 responses.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 8872355",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract, PMID 8872355, DOI 10.1111/j.1476-5381.1996.tb15675.x."
+        },
+        {
+          "tool_or_db": "NCBI PMC efetch",
+          "query": "db=pmc&id=PMC1915748",
+          "result_count": 0,
+          "summary": "XML full text unavailable on PMC; scored from complete structured PubMed abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0779",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports negative inotropy of 17beta-estradiol in human isolated myocardium, but only at extreme pharmacologic concentrations (IC50 4.6-10.8 uM, >10,000x physiological E2) via calcium-channel antagonism—whereas progesterone (30 uM) showed no Bay K 8644 Ca2+-channel modulation in human myocardium and no positive inotropy was demonstrated."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2372",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Zotin AI (1970, Priroda 9:49-55, 'Aging and rejuvenation from the standpoint of the thermodynamics of irreversible processes'). Soviet non-MEDLINE popular-science/theoretical biology paper proposing that somatic aging involves decreasing specific entropy production while oogenesis/regeneration reverses entropy production. Bibliographic record and conceptual scope confirmed via secondary references; original 1970 Russian text not directly retrieved, and it does not establish estrogen-induced water-structure disordering.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Zotin\" 1970 \"Priroda\" \"Aging and rejuvenation\" OR \"oogenesis\" thermodynamics entropy",
+          "result_count": 4,
+          "summary": "Confirmed bibliographic citation and irreversible-thermodynamics ontogenesis framework of A.I. Zotin (1970 Priroda); original 1970 Russian text not retrieved."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0814",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "1970 Russian Priroda article verified bibliographically only (metadata_only); original Russian full text was not directly retrieved to audit Peat's translation or linkage to estrogen."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2596",
+      "doi": "10.1523/JNEUROSCI.05-05-01222.1985",
+      "pmid": "3998818",
+      "pmcid": "PMC6565052",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/3998818/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Combined citation to Sapolsky RM, Krey LC, McEwen BS (1985, J Neurosci 5(5):1222-7; PMID 3998818) and Sapolsky RM, Pulsinelli WA (1985, Science 229(4720):1397-400; PMID 4035356). Demonstrated in rats that 3-month high-physiological corticosterone accelerated hippocampal CA3 neuron loss and that elevated glucocorticoids potentiated post-ischemic neuronal injury (attenuated by adrenalectomy). Neither paper studied multiple sclerosis, human clinical corticosteroid therapy, muscle cysteine/tryptophan catabolism, or local estrogen formation.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Sapolsky[au] AND 1985[dp] AND \"J Neurosci\"[ta] AND 1222[pg]",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract for PMID 3998818."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 4035356",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract for Sapolsky & Pulsinelli 1985 Science (PMID 4035356)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0842",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Accurately supports prolonged glucocorticoid-induced hippocampal CA3 neuron loss and potentiation of ischemic neuronal injury in rats, but extrapolates these rodent stress/ischemia models to claim that clinical corticosteroid pulse therapy worsens multiple sclerosis brain damage via muscle cysteine/tryptophan liberation and local estrogen formation."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2787",
+      "doi": null,
+      "pmid": "2977778",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/2977778/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Avarachan PJ, Rawal UM (1987, Indian J Ophthalmol 35(5-6):235-41; PMID 2977778). Investigated electrolytes, osmotic balance, and ATPase activity in selenite-induced cataracts in rodent lenses, finding multi-fold calcium elevation, magnesium/potassium loss, sodium elevation, and reduced ATPase activity. Makes zero mention of estrogen, steroid hormones, or bone mineralization.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 2977778",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract for PMID 2977778."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0543",
+          "citation_fidelity": "tangential",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports only Peat's incidental clause that selenite-induced cataracts accumulate high lens calcium; completely silent on estrogen, hormonal soft-tissue calcification, or bone strength."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2788",
+      "doi": null,
+      "pmid": "7056640",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7056640/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Hightower KR, Reddy VN (1982, Invest Ophthalmol Vis Sci 22(2):263-7; PMID 7056640). Demonstrated that experimentally elevating internal Ca2+ in cultured rabbit lenses induced cataracts with increased calcium bound to membranes and water-insoluble lens proteins. Makes zero mention of estrogen, hormones, or bone calcification.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Hightower[au] AND Reddy[au] AND 1982[dp] AND cataract",
+          "result_count": 2,
+          "summary": "Retrieved full PubMed abstract for PMID 7056640."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0543",
+          "citation_fidelity": "tangential",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports only the narrow ophthalmic finding that elevated internal lens Ca2+ induces cataracts in vitro; does not address estrogen, soft-tissue hormonal calcification, or skeletal bone density."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2964",
+      "doi": "10.1046/j.1471-4159.2001.00205.x",
+      "pmid": "11259508",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/11259508/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Asanuma M et al. (2001, J Neurochem 76(6):1895-904; PMID 11259508). Showed via ESR and neuronal cell viability assays that aspirin, mefenamic acid, indomethacin, and ketoprofen directly scavenged nitric oxide radicals and protected against NOC18-induced apoptosis without altering iNOS induction, whereas classic COX inhibitors ibuprofen and naproxen (and steroids) showed almost no protection. Concluded protection was mainly via direct NO radical scavenging rather than generic COX/prostaglandin inhibition.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 11259508",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract and DOI 10.1046/j.1471-4159.2001.00205.x."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0740",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "mechanism",
+          "fidelity_note": "While supporting in vitro neuronal protection by aspirin against NO-donor toxicity, Asanuma et al. showed that potent COX/prostaglandin inhibitors (ibuprofen, naproxen) failed to protect and attributed aspirin's neuroprotection to direct NO-radical scavenging without affecting iNOS, contradicting Peat's proposed COX-prostaglandin inhibition mechanism (and providing no support for antiestrogenic protection)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2965",
+      "doi": "10.1046/j.1471-4159.1998.71041635.x",
+      "pmid": "9751197",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9751197/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Aubin N, Curet O, Deffois A, Carter C (1998, J Neurochem 71(4):1635-42; PMID 9751197). Demonstrated that systemic aspirin and salicylate prevented MPTP-induced striatal dopamine depletion in mice, but explicitly concluded that 'the protective effects of aspirin are unlikely to be related to cyclooxygenase inhibition' because four COX inhibitors (paracetamol, diclofenac, ibuprofen, indomethacin) and dexamethasone were all completely ineffective; attributed protection to hydroxyl radical scavenging.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 9751197",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract and DOI 10.1046/j.1471-4159.1998.71041635.x."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0740",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "mechanism",
+          "fidelity_note": "Directly contradicts CLM-0740's proposed COX/prostaglandin-inhibition mechanism: Aubin et al. explicitly ruled out cyclooxygenase inhibition (diclofenac, ibuprofen, indomethacin, and paracetamol all failed) and attributed aspirin's protection against MPTP neurotoxicity in mice to direct hydroxyl radical scavenging."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3267",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Author-level reference to Albert Szent-Györgyi's monographs Bioenergetics (1957) and Introduction to a Submolecular Biology (1960) proposing protein-ordered intracellular water and electronic semiconduction in the 'living state'. Bibliographic scope verified; primary book full text not directly retrieved, and Szent-Györgyi did not establish estrogen-induced water-melting erasure of cellular differentiation into stem cells.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Szent-Györgyi\" OR \"Szent-Gyorgyi\" \"Bioenergetics\" 1957 structured water living state OR \"Otto Warburg\" tissue atrophy cancer",
+          "result_count": 9,
+          "summary": "Verified historical scope of Szent-Gyorgyi's 1957 Bioenergetics; primary book text not directly retrieved."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0814",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Broad author-level reference to Szent-Gyorgyi's 1957-1960 structured-water monographs without specific passage; primary text not retrieved (metadata_only)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3268",
+      "doi": null,
+      "pmid": "4376841",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/4376841/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Self-citation to Ray Peat's 1971-1972 doctoral/early work: Peat R & Soderwall AL (1972, Physiol Chem Phys 4(3):295-300, 'Estrogen stimulated pathway changes and cold-inactivated enzymes', PMID 4376841) and 1972 Univ. of Oregon Ph.D. dissertation 'Age-Related Oxidative Changes in the Hamster Uterus'. PubMed indexes PMID 4376841 without an abstract, and neither the 1972 journal text nor dissertation NMR data were directly retrieved.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Peat[au] AND (1971[dp] OR 1972[dp] OR 1973[dp]) AND \"Physiol Chem Phys\"[ta]",
+          "result_count": 1,
+          "summary": "Confirmed PMID 4376841 (Peat 1972 Physiol Chem Phys) without abstract."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Ray Peat\" OR \"Peat R\" \"1972\" \"Physiol Chem Phys\" OR \"dissertation\" uterus water estrogen NMR",
+          "result_count": 6,
+          "summary": "Verified dissertation title (Univ of Oregon 1972) and 1972 Physiol Chem Phys bibliographic details; primary text not retrieved."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0814",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Self-citation to Peat's 1971-1972 work (PMID 4376841 lacks PubMed abstract; 1972 dissertation full text not directly retrieved, metadata_only)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3269",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Author-level citation to Soviet physiologist A.S. Troshin's monograph Problems of Cell Permeability (1956 Russian; 1966 English ed., Pergamon Press), advancing sorption theory of protoplasm and bound intracellular water versus bulk liquid water. Bibliographic details confirmed via web search; book full text not directly retrieved.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Ashley Montagu\" \"The Natural Superiority of Women\" 1953 OR \"Troshin\" \"Problems of Cell Permeability\" 1966 cell water",
+          "result_count": 5,
+          "summary": "Verified bibliographic details and sorption-theory scope of Troshin (1966); full book text not retrieved."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0814",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Author-level reference to Troshin's 1956/1966 cell-permeability monograph; full text not retrieved (metadata_only)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3270",
+      "doi": "10.1016/S0006-3495(69)86388-5",
+      "pmid": "5780710",
+      "pmcid": "PMC1367527",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/5780710/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Cope FW (1969, Biophys J 9(3):303-19; PMID 5780710). Used D2O nuclear magnetic resonance relaxation times (T1, T2) in rat muscle and brain to argue that tissue water exhibits shortened relaxation times compared with liquid water, interpreted by Cope as evidence of structured intracellular water. Did not study estrogen, differentiation erasure, or stem-cell generation.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Cope[au] AND 1969[dp] AND \"Biophys J\"[ta]",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract for Cope 1969 Biophys J (PMID 5780710)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0814",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports only the historical biophysical hypothesis (since largely revised by modern two-state/fast-exchange hydration models) that intracellular water has shorter NMR relaxation times than bulk water; completely silent on estrogen, dedifferentiation, or stem cells."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3271",
+      "doi": "10.1126/science.171.3976.1151",
+      "pmid": "5544870",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/5544870/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Damadian R (1971, Science 171(3976):1151-3; PMID 5544870). Landmark spin-echo NMR paper showing malignant rat tumors (Walker sarcoma, Novikoff hepatoma) had longer T1 and T2 relaxation times than six normal tissues and benign fibroadenomas, which Damadian interpreted as greater motional freedom of water in tumors. Did not test estrogen, water-disordering differentiation erasure, or stem-cell recycling.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Damadian[au] AND 1971[dp] AND Science[ta]",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract for Damadian 1971 Science (PMID 5544870)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0814",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports the observation that malignant rat tumors have longer NMR water relaxation times than normal tissues, but does not test or support estrogen-driven water 'melting', erasure of cellular differentiation, or stem-cell generation."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3292",
+      "doi": "10.1523/JNEUROSCI.06-08-02240.1986",
+      "pmid": "3746406",
+      "pmcid": "PMC6568731",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/3746406/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Author-level citation to Robert Sapolsky's 1985-1988 hippocampal glucocorticoid neurotoxicity studies (PMIDs 3998818, 4035356, 3746406, 3401775). Showed in rats and cultured fetal rat hippocampal neurons that glucocorticoids impair neuronal glucose utilization, sensitize CA3 neurons to excitotoxins (kainic acid) and ischemia, and are partially rescued by energy fuels (mannose, beta-hydroxybutyrate, and less effectively glucose in vivo; glucose in vitro). Notably, in Sapolsky (1988, PMID 3401775), glucocorticoids alone were NOT directly toxic without an added metabolic/excitotoxic insult, and none of Sapolsky's studies evaluated MS glucocorticoid pulse therapy, skeletal muscle cysteine/tryptophan catabolism, or local estrogen formation.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Sapolsky[au] AND glucose AND glucocorticoid AND (1985[dp] OR 1986[dp] OR 1988[dp])",
+          "result_count": 2,
+          "summary": "Retrieved full abstracts for Sapolsky 1986 J Neurosci (PMID 3746406) and Sapolsky 1988 Brain Res (PMID 3401775)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0842",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Accurately supports Sapolsky's rodent hippocampal findings that glucocorticoids impair neuronal glucose utilization, potentiate excitotoxic/ischemic injury, and can be mitigated by supplemental energy fuels (though in vivo mannose/ketones outperformed glucose and GCs alone were not acutely lethal in vitro). Extrapolates heavily beyond Sapolsky to claim clinical corticosteroids worsen multiple sclerosis brain injury via muscle cysteine/tryptophan liberation and local estrogen synthesis."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3511",
+      "doi": "10.1159/000334588",
+      "pmid": "22179481",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/22179481/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Emam AA, Mousa SG, Ahmed KY, Al-Azab AA (2012 [Epub Dec 2011], Med Princ Pract 21(3):249-53; PMID 22179481). Cross-sectional study of 26 patients with asymptomatic primary hyperparathyroidism (PHPT) vs 22 controls. Found significantly elevated hs-CRP and IL-6 in PHPT patients strongly correlated with serum PTH (r=0.820 and r=0.787, P<0.001), suggesting subclinical inflammation. Did not test dietary calcium/magnesium deficiency, serotonin/prolactin/estrogen loops, cardiac fibrosis, or diabetes reversal.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 22179481",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract, PMID 22179481, DOI 10.1159/000334588."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0541",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports a strong cross-sectional correlation between elevated PTH and serum IL-6/hs-CRP in primary hyperparathyroidism, but extrapolates far beyond this small observational study to claim positive-feedback loops with serotonin/prolactin/estrogen, tissue fibrosis, paralysis, and diabetes cure by parathyroidectomy."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3512",
+      "doi": "10.1371/journal.pgen.1002726",
+      "pmid": "22615584",
+      "pmcid": "PMC3355080",
+      "canonical_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3355080/",
+      "retrieval_status": "full_text",
+      "source_findings_summary": "Yuan Q et al. (2012, PLoS Genet 8(5):e1002726; PMID 22615584, full text PMC3355080). Demonstrated that Klotho-/- mice exhibit hypercalcemia, hyperphosphatemia, hypervitaminosis D, SUPPRESSED PTH levels, and severe osteomalacia (mineralization defect, not osteoporosis). Deleting PTH in Klotho-/- mice normalized osteopontin and completely rescued skeletal osteomalacia, but explicitly FAILED to prevent severe soft-tissue calcifications in kidney and lung—all double-knockout (Kl-/-;PTH-/-) mice still died before 16 weeks of age probably due to severe soft-tissue calcifications.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 22615584",
+          "result_count": 1,
+          "summary": "Retrieved PubMed metadata, abstract, and PMCID PMC3355080."
+        },
+        {
+          "tool_or_db": "NCBI PMC efetch",
+          "query": "db=pmc&id=PMC3355080",
+          "result_count": 1,
+          "summary": "Retrieved full text XML (27,275 chars); verified Klotho-/- mice have suppressed PTH and severe kidney/lung soft-tissue calcifications persisted in Kl-/-;PTH-/- DKO mice causing death <16 weeks."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0541",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "both",
+          "fidelity_note": "Peat cites Yuan et al. (2012) as showing that deleting PTH compensates for 'accelerated calcification and osteoporosis' in Klotho-/- mice. The full text directly contradicts both the phenomenon and mechanism: (1) Klotho-/- mice already had SUPPRESSED (not elevated) PTH levels, and (2) PTH deletion rescued osteomalacia (not osteoporosis) but FAILED to rescue severe soft-tissue calcifications in kidney and lung, from which all Kl-/-;PTH-/- mice still died before 16 weeks."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3729",
+      "doi": "10.1111/j.1365-2265.2009.03558.x",
+      "pmid": "19250270",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/19250270/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Ahlström T et al. (2009, Clin Endocrinol (Oxf) 71(5):673-8; PMID 19250270). Cross-sectional cohort of 1,016 healthy 70-year-old seniors (PIVUS). Found plasma PTH positively correlated with BMI, waist circumference, systolic/diastolic BP, triglycerides, insulin resistance, and number of metabolic syndrome criteria, and negatively correlated with HDL, with mild PHPT linked to more MetS criteria. Cross-sectional only; did not establish causality, diabetes cure, or serotonin/IL-6/fibrosis pathways.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 19250270",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract and DOI 10.1111/j.1365-2265.2009.03558.x."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0541",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports cross-sectional correlation between higher serum PTH and metabolic syndrome components (BP, triglycerides, insulin resistance, BMI) in 70-year-olds, but cannot establish causal pathogenesis of diabetes, tissue fibrosis, or cure by parathyroidectomy."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3730",
+      "doi": "10.1186/1475-2840-8-7",
+      "pmid": "19187564",
+      "pmcid": "PMC2644287",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/19187564/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Hjelmesaeth J et al. (2009, Cardiovasc Diabetol 8:7; PMID 19187564). Cross-sectional study of 1,017 morbidly obese patients. Higher PTH quartiles independently predicted prevalent metabolic syndrome (OR 2.09-2.33) and systolic/diastolic BP (P<0.001) AFTER adjustment for insulin resistance, type 2 diabetes, CRP, 25(OH)D, and magnesium. However, PTH did NOT correlate with non-BP MetS components (including hyperglycemia/diabetes), neither 25(OH)D nor magnesium was associated with MetS in multivariate models, and authors explicitly noted RCTs are needed to test causality.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 19187564",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract and DOI 10.1186/1475-2840-8-7."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0541",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports an independent cross-sectional association between PTH and prevalent metabolic syndrome / blood pressure in morbidly obese adults, but PTH was NOT correlated with non-BP components (including hyperglycemia/diabetes), neither vitamin D nor magnesium predicted MetS in multivariate analysis, and the authors explicitly caution against causal inference."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3731",
+      "doi": "10.1136/jnnp.2006.105320",
+      "pmid": "17578859",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/17578859/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Soilu-Hänninen M et al. (2008, J Neurol Neurosurg Psychiatry 79(2):152-7; PMID 17578859). One-year longitudinal study of 23 MS patients and 23 controls. Found lower 25(OH)D and higher intact PTH during MS relapses vs remission, with all 21 relapses occurring at iPTH > 20 ng/L (2.2 pmol/L, well within normal reference limits), whereas 38% of patients in remission had iPTH <= 20 ng/L (meaning 62% of remissions also had iPTH > 20 ng/L). Notably, MS patients exhibited relative hypocalcemia with a BLUNTED (not elevated) PTH response in winter.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 17578859",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract and DOI 10.1136/jnnp.2006.105320."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0541",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "phenomenon",
+          "fidelity_note": "Peat explicitly asserts that 'Multiple sclerosis relapses consistently occur at times of high PTH, and remissions consistently occur at times of low PTH (Soilu-Hänninen, et al., 2008).' The paper's own data negate this: 20 ng/L is a low-normal iPTH cutoff (not high PTH), 62% of patients in remission ALSO had iPTH > 20 ng/L (only 38% were <= 20 ng/L), and MS patients actually had a BLUNTED PTH response in winter."
+        }
+      ]
+    }
+  ]
+}

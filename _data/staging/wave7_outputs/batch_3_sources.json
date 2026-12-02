@@ -1,0 +1,1076 @@
+{
+  "sources": [
+    {
+      "source_id": "SRC-0195",
+      "doi": "10.1002/neu.480070108",
+      "pmid": "1249575",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/1249575/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "[CONCATENATED REF NOTE: sugar-issues ref_index 8 merges Diamond et al. (1976, J Neurobiol 7(1):75-85, PMID 1249575, DB head record) with the Czech DA author tail and DiBattista D (1984, Physiol Behav 33(1):13-20, PMID 6390472), which Peat actually cites inline as 'DiBattista, 1983'.] Diamond et al. (1976, PMID 1249575) examined occipital cortical thickness changes in rats exposed to enriched vs impoverished environments (unrelated to carbohydrates/insulin). The actual inline-cited study, DiBattista (1984, PMID 6390472), showed that exogenous insulin injections induced hyperphagia and accelerated gastric emptying in golden hamsters, while finding that plasma glucose fluctuations did not trigger meal onset and that a simple glucostatic explanation of insulin-induced hyperphagia was inadequate.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 1249575",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract for Diamond et al. (1976) cortical morphology study (DB head record of concatenated ref_index 8)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "DiBattista[au] AND 1984[dp] AND hamster",
+          "result_count": 3,
+          "summary": "Retrieved PubMed abstract for DiBattista (1984, PMID 6390472), the insulin-injected hamster study embedded in sugar-issues ref_index 8."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0503",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "DB head record Diamond et al. (1976, PMID 1249575) is unrelated rat cortical morphology merged via bibliography concatenation. Peat's actual inline-cited study in ref_index 8 is DiBattista (1984, PMID 6390472), which shows pharmacological exogenous insulin injections induce hyperphagia in hamsters; Peat extrapolates from exogenous insulin injection in hamsters to physiological postprandial insulin from dietary starch vs sucrose."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0393",
+      "doi": "10.2527/1995.7371982x",
+      "pmid": "7592082",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7592082/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Romans et al. (1995, J Anim Sci 73(7):1982-1986, PMID 7592082; paired with Part II, J Anim Sci 73(7):1987-1999, PMID 7592083). Fed pigs 0-15% ground flaxseed for 7-28 days before slaughter. Production traits and carcass firmness were unaffected, while alpha-linolenic acid (18:3n-3) and EPA (20:5n-3) increased significantly in pork backfat, leaf fat, belly, bacon, loin, and liver (and persisted in microwaved bacon). In Part II (PMID 7592083), thiobarbituric acid (TBA) lipid oxidation values remained <1.0 during 6 wk frozen storage and showed no dietary flaxseed effect after microwaving (~2.0), though panelists noted more flavor defects and dislikes at 15% flaxseed.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 7592082",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract for Romans et al. (1995) Part I."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Romans[au] AND flaxseed AND 1987[pg] AND 1995[dp]",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract for Romans et al. (1995) Part II (PMID 7592083) also listed in meat-physiology-stress ref 39."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0428",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports that swine deposit dietary PUFAs (here flaxseed n-3 ALA/EPA, not grain/soy n-6 LA) into pork fat and bacon, but extrapolates far beyond the data to claim grain/soy feeding loads meat with toxic oxidative degradation products (isoprene, acrolein, isoprostanes) or stimulates polyamine synthesis; Part II (PMID 7592083) actually found no increase in TBA lipid oxidation from 15% flaxseed."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0394",
+      "doi": "10.1016/s0006-291x(03)00716-2",
+      "pmid": "12732208",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/12732208/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Sakata et al. (2003, Biochem Biophys Res Commun 305(1):143-149, PMID 12732208). Investigated polyamines, amine oxidase, and acrolein in plasma of patients with chronic renal failure. Found elevated putrescine, decreased spermine, increased serum amine oxidase activity, and a 6-fold increase in protein-conjugated acrolein (180 uM) correlating with renal failure severity; polyamine oxidase generated cytotoxic acrolein from spermine. Contains zero data on livestock feed, meat, dietary PUFAs, or lipid-peroxidation-induced polyamine synthesis.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 12732208",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract for Sakata et al. (2003)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0428",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Confirms the narrow biochemical step that enzymatic oxidation of polyamines (spermine by polyamine/amine oxidase) generates toxic acrolein, but studied uremic plasma in chronic kidney failure patients and provides zero evidence that grain/soy livestock meat induces defensive tissue polyamine synthesis or acrolein accumulation in meat consumers."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0525",
+      "doi": "10.1016/0006-2952(93)90500-v",
+      "pmid": "8373441",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8373441/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Krcmery & Zakim (1993, Biochem Pharmacol 46(5):897-904, PMID 8373441). Demonstrated that adding oleoyl-CoA to liver microsomes at physiological concentrations INHIBITED UDP-glucuronosyltransferase (assayed with 1-naphthol or p-nitrophenol), and in the absence of substrates 1-naphthol UGT activity decayed irreversibly to zero. Only when oleoyl-CoA was added in the presence of substrates and subsequently REMOVED by albumin did UGT adopt a functional state more active than native enzyme.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 8373441",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract for Krcmery & Zakim (1993)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0463",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "both",
+          "fidelity_note": "Peat explicitly cites Krcmery & Zakim (1993) to claim oleic acid increases glucuronidation ~8-fold. In direct contradiction, Krcmery & Zakim found that adding physiological oleoyl-CoA INHIBITED liver microsomal UGT (and caused irreversible loss of 1-naphthol UGT activity to zero without substrates); increased activity occurred only after stripping oleoyl-CoA away with albumin in the presence of substrate, negating both the claimed direct activating phenomenon and mechanism."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0526",
+      "doi": "10.1016/j.bbrc.2006.05.089",
+      "pmid": "16737684",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/16737684/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Okamura et al. (2006, Biochem Biophys Res Commun 345(4):1649-1656, PMID 16737684). Studied acyl-CoA modulation of rat hepatic microsomal UGT toward 4-methylumbelliferone. In untreated microsomes, 15 uM oleoyl-CoA maximally activated UGT ~8-fold via a sulfhydryl-dependent mechanism without ER membrane permeabilization, and palmitoyl-CoA and other medium- and long-chain acyl-CoAs produced similar effects. However, >=50 uM oleoyl-CoA INHIBITED UGT (perturbing ER membranes), and in Brij 58-treated microsomes both oleoyl- and palmitoyl-CoA inhibited UGT.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 16737684",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract for Okamura et al. (2006)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0463",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports the specific ~8-fold activation figure at 15 uM oleoyl-CoA in untreated rat liver microsomes, but Peat omits that this effect is shared across saturated/medium/long-chain acyl-CoAs (e.g., palmitoyl-CoA), reverses to inhibition at >=50 uM oleoyl-CoA or in detergent-treated microsomes, and reflects acyl-CoA rather than free oleic acid; does not test DHA clearance, PUFAs, or aging."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0527",
+      "doi": "10.1016/j.bcp.2003.08.025",
+      "pmid": "14667942",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/14667942/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Tsoutsikos et al. (2004, Biochem Pharmacol 67(1):191-199, PMID 14667942). Investigated C2:0-C20:5 fatty acids on 4-methylumbelliferone glucuronidation in human kidney cortical microsomes (HKCM) and recombinant UGT1A9 and UGT2B7. Unsaturated fatty acids across C16:1-C20:5 (spanning monounsaturated palmitoleic C16:1 and oleic acid C18:1 as well as polyunsaturated LA C18:2 and AA C20:4) inhibited 4-MU glucuronidation by 25-93%, with LA (Ki 4.06-6.34 uM) and AA (Ki 0.15 uM in HKCM) acting as potent inhibitors. Framed specifically around renal ischemia impairing renal drug glucuronidation; no estrogen or aging data.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 14667942",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract for Tsoutsikos et al. (2004)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Knights[au] OR Miners[au] OR Rowland[au]) AND (\"oleic acid\" OR \"fatty acids\") AND (UGT1A9 OR UGT2B7) AND inhib*",
+          "result_count": 5,
+          "summary": "Confirmed via same group's follow-ups (Rowland et al. 2007 PMID 17237258, 2008 PMID 18362158) that oleic, linoleic, and arachidonic acids all inhibit human UGT1A9 and UGT2B7 in albumin-free microsomes."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0463",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "both",
+          "fidelity_note": "While confirming in vitro that linoleic and arachidonic acids potently inhibit human renal microsomal UGT1A9/UGT2B7 toward 4-MU, Tsoutsikos et al. explicitly showed unsaturated fatty acids across the entire range C16:1-C20:5—including monounsaturated oleic acid (C18:1)—inhibited UGT by 25-93%, directly negating Peat's proposed dichotomy between activating oleic acid and inhibiting PUFAs (and did not test estrogen elimination or aging)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0528",
+      "doi": "10.1016/s0006-2952(96)00793-9",
+      "pmid": "9105408",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9105408/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Yamashita et al. (1997, Biochem Pharmacol 53(4):561-570, PMID 9105408). Demonstrated that fatty acyl-CoAs concentration-dependently inhibit rat liver microsomal and purified UGT isoforms across multiple substrates by binding specifically via the intact acyl-CoA moiety (acyl-3-dephosphoCoA had no effect) and inducing conformational changes. Does not demonstrate inhibition by free arachidonic acid or selective PUFA inhibition vs monounsaturated/saturated acyl-CoAs.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 9105408",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract for Yamashita et al. (1997)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Yamashita[au] AND \"acyl-CoA\" AND glucuronosyltransferase",
+          "result_count": 2,
+          "summary": "Retrieved Yamashita et al. (1995 PMID 7492328 and 1997 PMID 9105408) confirming mechanism is intact fatty acyl-CoA binding/conformational change."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0463",
+          "citation_fidelity": "misrepresents",
+          "contradiction_axis": "none",
+          "fidelity_note": "Peat cites Yamashita et al. (1997) as showing UGT is inhibited specifically by 'the PUFA, arachidonic acid' in contrast to oleic acid, whereas the study investigated general fatty acyl-CoA binding/conformational inhibition requiring the intact CoA moiety (acyl-3-dephosphoCoA failed to inhibit), not free arachidonic acid selectively."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0529",
+      "doi": "10.1124/dmd.30.5.531",
+      "pmid": "11950783",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/11950783/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Little et al. (2002, Drug Metab Dispos 30(5):531-533, PMID 11950783). Showed that phytanic acid and docosahexaenoic acid (DHA) are effective in vitro substrates for glucuronidation by human liver microsomes (DHA Km 460 uM), recombinant UGT2B7 (DHA Km 168 uM), and human gastric/intestinal microsomes (lowest in stomach, highest in small intestine, large interindividual variability). Authors proposed glucuronidation may modulate availability of these fatty acids as nuclear receptor ligands, not urinary detoxification of toxic DHA or age-related PUFA accumulation.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 11950783",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract for Little et al. (2002)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0463",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports the narrow statement that human hepatic and GI microsomes (including UGT2B7) glucuronidate DHA in vitro, but Peat extrapolates this in vitro nuclear-receptor-ligand modulation pathway into a urinary DHA detoxification mechanism whose age-related decline drives progressive PUFA accumulation."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0632",
+      "doi": "10.1042/bj1020177",
+      "pmid": "4291557",
+      "pmcid": "PMC1270225",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/4291557/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "[CONCATENATED REF NOTE: sugar-issues ref_index 22 merges 13 papers led by Thieden & Lundquist (1967, Biochem J 102(1):177-180, PMID 4291557, DB head record: fructose increases pyruvate and ethanol oxidation in rat liver slices) and explicitly includes Peat's inline-cited papers Thresher et al. (2000, Am J Physiol Regul Integr Comp Physiol 279(4):R1334-R1340, PMID 11004002) and Villaume et al. (1984, Diabete Metab 10(3):206-210, PMID 6489578).] Thresher et al. (2000, PMID 11004002) fed rats 68% starch (ST), 68% sucrose (SU), 34/34% fructose/glucose (F/G), or 34/34% fructose/starch (F/ST) for 5 wk and found that SU, F/G, and F/ST produced 61% GREATER incremental glucose AUC, 29% GREATER insulin AUC, and severe hepatic + peripheral insulin resistance on euglycemic clamps (GIR 13.4, 9.5, 11.3 vs 22.8 mg/kg/min for ST, p<0.05), concluding fructose is the primary nutrient mediator of sucrose-induced insulin resistance and glucose intolerance. Villaume et al. (1984, PMID 6489578) tested 50 g sucrose vs 100 g white bread in 10 controlled type 1 diabetics and observed delayed (30 min) but longer hyperglycemia (>2.5 g/L) after white bread (reflecting higher available glucose in 100 g bread vs 50 g sucrose) with unchanged C-peptide.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 4291557",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract for Thieden & Lundquist (1967, DB head record of ref_index 22)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Thresher[au] AND Pagliassotti[au] AND 2000[dp]",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract for Thresher et al. (2000, PMID 11004002), explicitly cited and summarized by Peat in sugar-issues."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Villaume[au] AND 206[pg] AND 1984[dp]",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract for Villaume et al. (1984, PMID 6489578), explicitly cited by Peat in sugar-issues."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0503",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "both",
+          "fidelity_note": "While Villaume et al. (1984, PMID 6489578, embedded in ref_index 22) found longer hyperglycemia after 100 g white bread than 50 g sucrose in 10 T1D patients (unequal available glucose), Peat's flagship inline-cited rat feeding study in this same block—Thresher et al. (2000, PMID 11004002)—directly CONTRADICTS both Peat's phenomenon and mechanism: Peat cherry-picked 5-week weight gain to claim fructose protected against starch/insulin harm, whereas Thresher et al. found sucrose and fructose diets caused 61% higher glucose AUC, 29% higher insulin AUC, and severe clamp-verified insulin resistance vs starch (GIR 9.5-13.4 vs 22.8, p<0.05), concluding fructose is the primary mediator of sucrose-induced insulin resistance and glucose intolerance."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0634",
+      "doi": "10.1152/ajpregu.1989.257.4.R717",
+      "pmid": "2679150",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/2679150/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Dulloo & Girardier (1989, Am J Physiol 257(4 Pt 2):R717-R725, PMID 2679150; concatenated ref_index 9 also embeds Peat's inline-cited Godbole & York 1978, Diabetologia 14(3):191-197, PMID 566233). Dulloo & Girardier treated rats chronically with high-dose exogenous long-acting insulin and found body fat and energy expenditure rose linearly with insulin-induced hyperphagia (~50% of excess calories dissipated as heat); critically, in the absence of hyperphagia, insulin had no effect on energy expenditure or energy partitioning. Godbole & York (1978, PMID 566233) showed excess hepatic lipogenesis in genetically obese Zucker (fa/fa) rats was abolished by pair-feeding or streptozotocin.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 2679150",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract for Dulloo & Girardier (1989)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Godbole[au] AND York[au] AND 1978[dp]",
+          "result_count": 2,
+          "summary": "Retrieved PubMed abstract for Godbole & York (1978, PMID 566233) embedded in ref_index 9."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0503",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports that chronic high-dose exogenous insulin injections in rats (Dulloo & Girardier 1989) or genetic hyperinsulinemia in Zucker fa/fa rats (Godbole & York 1978) drive hyperphagia and fat gain, but extrapolates from pharmacological insulin injections/genetic obesity to dietary starch vs sucrose—and Dulloo & Girardier explicitly showed insulin did not alter energy partitioning absent hyperphagia."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0636",
+      "doi": "10.1016/s0895-7061(97)00411-1",
+      "pmid": "9633792",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9633792/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "[CONCATENATED REF NOTE: sugar-issues ref_index 7 merges Chakir et al. (1998, Am J Hypertens 11(5):563-569, PMID 9633792, DB head record) with Peat's inline-cited Chance et al. (1986, J Natl Cancer Inst 77(2):497-503, PMID 3525958) and Czech (1988, Physiol Behav 43(6):765-769, PMID 3070582).] Chance et al. (1986) showed daily exogenous insulin injections reversed cancer anorexia and catabolism in sarcoma-bearing rats; Czech (1988) showed exogenous insulin injections (1-50 U/kg) modestly increased feeding in spiny mice despite concluding reduced glucose may not account for it. Meanwhile, the DB head paper Chakir et al. (1998) explicitly used a 60% fructose diet as a standard rat model of hypertension and insulin resistance (reducing muscle capillary permeability 51-56%).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 9633792",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract for Chakir et al. (1998, DB head record of ref_index 7)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Chance[au] AND insulin AND tumor AND 1986[dp]",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract for Chance et al. (1986, PMID 3525958) embedded in ref_index 7."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Czech[au] AND 765[pg] AND 1988[dp]",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract for Czech (1988, PMID 3070582) embedded in ref_index 7."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0503",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Peat's inline citations in ref_index 7 are Chance et al. (1986, PMID 3525958) and Czech (1988, PMID 3070582), which show exogenous insulin injections increase feeding in anorectic tumor-bearing rats and spiny mice—an extrapolation to dietary starch vs sucrose. Notably, the DB head record Chakir et al. (1998, PMID 9633792) in the same concatenated bibliography block treats high-fructose feeding as an established model of insulin resistance and hypertension."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0644",
+      "doi": "10.1016/0031-9384(83)90133-6",
+      "pmid": "6346354",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/6346354/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Sonoda (1983, Physiol Behav 30(3):325-329, PMID 6346354). Showed that electrolytic lesions of the ventromedial hypothalamus caused hyperphagia and persistent hyperinsulinemia in cockerels, and suppressing insulin with diazoxide interrupted the lesion-induced hyperphagia. No dietary starch, sucrose, or fructose comparisons.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 6346354",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract for Sonoda (1983)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0503",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Shows hyperinsulinemia helps maintain ventromedial hypothalamic-lesion hyperphagia in brain-lesioned chickens; extrapolates far beyond its model to claim physiological postprandial insulin from dietary starch drives greater appetite and fat gain than sucrose/fructose in healthy mammals."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0947",
+      "doi": "10.1007/s00216-007-1682-4",
+      "pmid": "17965853",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/17965853/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Li et al. (2008, Anal Bioanal Chem 390(2):679-688, PMID 17965853). In vitro analytical chemistry study demonstrating that methylglyoxal and glyoxal—which the authors explicitly state are generated from oxidation of carbohydrates and lipids (like D-glucose)—nonenzymatically react with 2'-deoxyguanosine via the Amadori pathway to form DNA nucleoside AGE adducts, with methylglyoxal more reactive than glyoxal. Contains zero mention of CO2, carbamino protein shielding, metabolic rate, PUFA accumulation, or longevity.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Li[au] AND \"deoxyguanosine\" AND \"methylglyoxal\" AND 2008[dp]",
+          "result_count": 1,
+          "summary": "Resolved PMID 17965853 and retrieved PubMed abstract for Li et al. (2008)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0465",
+          "citation_fidelity": "tangential",
+          "contradiction_axis": "none",
+          "fidelity_note": "Bibliography-inferred support in co2 confirming in vitro that methylglyoxal and glyoxal (from carbohydrate and lipid oxidation) form glycation adducts with 2'-deoxyguanosine, but wholly silent on carbon dioxide, carbamino bonding on proteins, oxidative metabolic rate, PUFA accumulation, or longevity (and notes carbohydrates/D-glucose themselves generate glycation AGEs)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1132",
+      "doi": "10.1007/s11745-997-0095-z",
+      "pmid": "9252963",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9252963/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Huang et al. (1997, Lipids 32(7):745-751, PMID 9252963). In stroke-prone spontaneously hypertensive (SHRSP) rats, low-erucic rapeseed oil, high-oleate safflower/sunflower oil, olive oil, and evening primrose oil shortened survival by ~40% compared with n-3 PUFA-rich perilla oil and fish oil (lard, soybean, and safflower oil shortened survival by ~10%). Authors concluded these vegetable oils contain detrimental non-fatty-acid factor(s) beyond fatty acid composition.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 9252963",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract for Huang et al. (1997)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0627",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's narrow cited point that non-fatty-acid minor components in some vegetable oils can confound dietary oil comparisons in SHRSP rats, but extrapolates to vitamin A/D/E/K confounding and fish-oil toxicity—notably, fish oil and n-3 perilla oil produced the LONGEST survival in this study, outperforming lard and vegetable oils."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1133",
+      "doi": "10.1007/s11745-998-0253-3",
+      "pmid": "9688167",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9688167/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Miyazaki et al. (1998, Lipids 33(7):655-661, PMID 9688167). Showed that lipase-derived free fatty acid fractions from rapeseed oil, high-oleate oil mixtures, and partially hydrogenated soybean oil largely lost the ~40% survival-shortening effect seen with the intact oils in SHRSP rats (relative to perilla, soybean, and fish oil), confirming non-fatty-acid minor components or hydrogenation contaminants caused the SHRSP toxicity.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 9688167",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract for Miyazaki et al. (1998)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0627",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports the narrow point that minor non-fatty-acid components in certain vegetable and partially hydrogenated oils confound SHRSP rat survival studies, while providing no evidence of fish-oil toxicity, vitamin A/D/E/K confounding, or a requirement for EFA-deficient controls (and fish oil again belonged to the longest-surviving diet group)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1322",
+      "doi": "10.1126/science.105.2734.548",
+      "pmid": "17752774",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/17752774/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Houssay & Martinez (1947, Science 105(2734):548-549, PMID 17752774). Investigated dietary effects on alloxan-induced and subtotal-pancreatectomy diabetes in rats: (1) alloxan toxicity/diabetogenicity increased on low-protein diets and even more severely on high LARD or high OX FAT (beef tallow) diets; (2) methionine, thiouracil, or coconut oil corrected this; (3) olive oil and BUTTER did not modify alloxan action, high oleomargarine or CORN OIL slightly DIMINISHED alloxan action, and high coconut oil gave complete protection; (4) high lard also worsened pancreatectomy diabetes while high protein and thiouracil were favorable.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Houssay[au] AND Martinez[au] AND 1947[dp]",
+          "result_count": 1,
+          "summary": "Resolved PMID 17752774 and retrieved complete 5-point Science 1947 summary abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0685",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "both",
+          "fidelity_note": "Although Houssay & Martinez (1947) did report complete alloxan protection by coconut oil vs severe toxicity on lard, their own dietary comparisons directly CONTRADICT Peat's claim that unsaturation drove lard's diabetogenicity and saturation conferred protection: highly saturated ox fat (beef tallow) worsened alloxan diabetes just as badly as lard, saturated butter offered zero protection, and high-PUFA corn oil slightly DIMINISHED alloxan action."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1323",
+      "doi": "10.1042/BST0360930",
+      "pmid": "18793163",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/18793163/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "[DB RESOLUTION NOTE: Automated resolver originally mis-linked Peat's inline quote 'Li, et al., recently (2008)' to Reyes et al. 2008 PMID 18802987 'Influenza in Canada'; the actual verbatim-quoted paper in glucose-sucrose-diabetes is Li N, Frigerio F, Maechler P (2008, Biochem Soc Trans 36(Pt 5):930-934, PMID 18793163, DOI 10.1042/BST0360930).] Reviews how obesity-associated lipotoxicity and oxidative stress injure pancreatic beta-cell mitochondria in Type 2 diabetes, stating verbatim that mitochondria are the cellular link between fatty acids and ROS and both the main source and target of oxidative attacks. Does not attribute beta-cell toxicity selectively to PUFAs over saturated fats (nor to Type 1 diabetes or coconut oil protection).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 18802987",
+          "result_count": 1,
+          "summary": "Verified DB-assigned PMID 18802987 is an unrelated Canadian influenza surveillance report (Reyes et al. 2008)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Li[au] AND \"mitochondrion\" AND \"insulin secretion\" AND \"reactive oxygen species\" AND 2008[dp]",
+          "result_count": 1,
+          "summary": "Located exact verbatim-quoted paper Li, Frigerio & Maechler (2008, Biochem Soc Trans, PMID 18793163) and retrieved PubMed abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0685",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Auditing the actual verbatim-quoted paper Li, Frigerio & Maechler (2008, PMID 18793163; DB had mis-resolved to Reyes 2008 influenza PMID 18802987): the review supports that lipotoxicity and mitochondrial ROS contribute to beta-cell dysfunction in obesity-associated Type 2 diabetes, but Peat extrapolates from general fatty-acid lipotoxicity in T2D to claim PUFAs specifically kill beta-cells in T1D/T2D while saturated fats protect."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1324",
+      "doi": "10.1073/pnas.85.16.6137",
+      "pmid": "3045812",
+      "pmcid": "PMC281920",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/3045812/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Wright et al. (1988, Proc Natl Acad Sci U S A 85(16):6137-6141, PMID 3045812). Demonstrated that essential fatty acid deficiency (EFAD) prevented multiple low-dose streptozotocin (STZ)-induced insulitis and diabetes in male CD-1 mice (1/13 vs 19/19 controls). Crucially, repleting EFAD mice with pure methyl linoleate starting 3 days AFTER the final STZ dose rapidly restored insulitis and diabetes (4/4), proving EFAD did not block direct STZ beta-cell toxicity but suppressed macrophage- and lipid-mediator-driven autoimmune insulitis.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 3045812",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract for Wright et al. (1988)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0685",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "mechanism",
+          "fidelity_note": "While confirming that EFAD prevents multiple low-dose STZ diabetes in CD-1 mice (1/13 vs 19/19), Wright et al.'s post-STZ linoleate repletion experiment directly CONTRADICTS Peat's proposed mechanism: EFAD did not prevent direct beta-cell chemical injury or non-autoimmune metabolic toxicity, but prevented macrophage- and eicosanoid-mediated autoimmune insulitis targeting STZ-injured islets."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1325",
+      "doi": null,
+      "pmid": "2166763",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/2166763/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Lefkowith et al. (1990, J Immunol 145(5):1523-1529, PMID 2166763). Compared EFAD vs dietary n-3 PUFA supplementation in zymosan-induced acute peritonitis in mice. Both reduced tissue n-6 fatty acids and inflammation, with EFAD more strongly depleting resident peritoneal macrophages, abolishing LTB4/thromboxane synthesis, and suppressing neutrophil influx than n-3 supplementation (which cut LTB4 by 50%). Contains zero data on pancreatic beta-cells, insulin secretion, or diabetes.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 2166763",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract for Lefkowith et al. (1990)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0685",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's narrow inline statement that EFAD increases resistance to acute inflammation (via macrophage depletion and LTB4 blockade in mouse peritonitis), but extrapolates to pancreatic beta-cell protection and diabetes (neither studied), and notably found dietary n-3 PUFAs also attenuated LTB4 and acute inflammation."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1326",
+      "doi": "10.1097/00006676-199507000-00003",
+      "pmid": "7667243",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7667243/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Benhamou et al. (1995, Pancreas 11(1):26-37, PMID 7667243). Randomized female nonobese diabetic (NOD) mice to control vs EFAD diet for 6 months. Cumulative diabetes incidence fell from 68.75% to 20% (p<0.01)—not 0%—explicitly WITHOUT affecting the insulitis process. Mechanistically, EFAD shifted autoimmunity toward Th2-like T-cell responses (increased IL-4, decreased IFN-gamma, 29-fold baseline MLR increase) and altered APC/macrophage function (decreased PGE2, increased TNF-alpha and IL-1).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 7667243",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract for Benhamou et al. (1995)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0685",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "mechanism",
+          "fidelity_note": "Peat overstates the outcome ('NOD mice didn't develop diabetes', whereas 20% still developed diabetes and insulitis persisted) and directly contradicts the paper's mechanism: Benhamou et al. showed EFAD lowered diabetes incidence via Th2/IL-4 and APC/eicosanoid immunoregulation in a genetically autoimmune model—NOT because unsaturated fats alone directly poison beta-cells with antibodies merely clearing damaged cells."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1356",
+      "doi": "10.2337/diab.44.6.718",
+      "pmid": "7789638",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7789638/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Kusunoki et al. (1995, Diabetes 44(6):718-720, PMID 7789638). Fed rats 70% starch vs 59% fat diets for 4 wk with or without the glucocorticoid receptor antagonist RU486. High-fat feeding caused whole-body and skeletal-muscle insulin resistance on euglycemic clamp (GIR 68.3 vs 182.6), and RU486 ameliorated 62-68% of hindlimb skeletal muscle insulin resistance without affecting starch-fed rats. Did not investigate beta-cell death, insulin secretion, type 1 diabetes, or PUFA vs saturated fat differences.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Kusunoki[au] AND 718[pg] AND 1995[dp]",
+          "result_count": 1,
+          "summary": "Resolved PMID 7789638 and retrieved PubMed abstract for Kusunoki et al. (1995)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0685",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports that high-fat feeding causes skeletal muscle insulin resistance partially mediated by glucocorticoids (reversed ~65% by RU486), but extrapolates far beyond the paper to claim PUFAs selectively kill beta-cells, cause type 1 diabetes, or are opposed by coconut oil."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1360",
+      "doi": "10.2337/diacare.7.5.465",
+      "pmid": "6389060",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/6389060/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Nuttall et al. (1984, Diabetes Care 7(5):465-470, PMID 6389060). Randomized crossover trial in type 2 diabetic subjects comparing 50 g protein, 50 g glucose, and 50 g glucose + 50 g protein. Protein alone elicited an insulin AUC (83 uU*h/mL) nearly as large as glucose alone (97 uU*h/mL), while plasma glucose remained stable for 2 h and then declined from diabetic baseline (no acute hypoglycemia or stress hormones measured). Co-ingesting glucose with protein synergistically tripled the insulin AUC (247 uU*h/mL) and reduced postprandial hyperglycemia by 34%.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 6389060",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract for Nuttall et al. (1984)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0699",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports only the narrow premise that 50 g protein stimulates substantial insulin secretion (83 vs 97 uU*h/mL for glucose) in T2D patients; Peat extrapolates from this to claim protein alone causes an acute hypoglycemic drop and adrenaline/cortisol/FFA surges in healthy humans, whereas Nuttall found stable glucose for 2 h after protein alone and a 3-fold HIGHER insulin response (247 uU*h/mL) when glucose was added."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2266",
+      "doi": null,
+      "pmid": "8312536",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8312536/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Gorbunov (1993, Biull Eksp Biol Med 116(11):509-511 [Bull Exp Biol Med 116(11):1364-1367], PMID 8312536). Used tryptophan-to-pyrene FRET, merocyanine 540, and spin probes in human erythrocyte membranes treated with diamide, N-ethylmaleimide (NEM), or t-butyl hydroperoxide. Structural modification of membrane proteins by NEM and t-butyl hydroperoxide increased pyrene mobility specifically within the immediate protein microenvironment, while NO detectable changes occurred in the bulk lipid matrix. Did not test dietary PUFAs, unsaturated oils, or premature hemolysis.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Gorbunov[au] AND erythrocyte AND membrane AND 1993[dp]",
+          "result_count": 2,
+          "summary": "Resolved PMID 8312536 and retrieved PubMed abstract for Gorbunov (1993)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0805",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports the narrow in vitro biophysical finding that chemical sulfhydryl/oxidant modification of erythrocyte membrane proteins (NEM, t-butyl hydroperoxide) increases probe mobility in the annular lipid zone adjacent to proteins, while explicitly finding bulk lipid fluidity unchanged; Peat extrapolates heavily from chemical oxidants to dietary PUFAs and dismisses bulk membrane fluidity."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2267",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "[CONCATENATED REF NOTE: oils-in-context ref_index 1 concatenates ~75 citations beginning with Sinclair H (1986, Prog Lipid Res 25:667-672, 'History of EFA & their prostanoids'); Peat's inline ref [20] in CLM-0428 is 'Ellis and Isbell, cited in McHenry and Cornett, p. 23', corresponding to Ellis NR & Isbell HS (1926, J Biol Chem 69:239-248, 'Soft Pork Studies. III. The Effect of Food Fat Upon Body Fat...') cited in McHenry & Cornett (1944, Vitam Horm 2:1-27).] Bibliographic existence confirmed for both Sinclair (1986) and Ellis & Isbell (1926) (which secondary meat-science literature confirms reported hog backfat linoleic acid rising up to 30.6% on high-soybean diets), but neither primary abstract nor full text was directly retrievable via PubMed or open APIs.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Sinclair[au] AND \"Prog Lipid Res\"[ta] AND 1986[dp]",
+          "result_count": 0,
+          "summary": "Sinclair (1986, Prog Lipid Res 25:667-72) not indexed in PubMed."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"Ellis\"[au] AND \"Isbell\"[au] AND fat",
+          "result_count": 0,
+          "summary": "Ellis & Isbell (1926, J Biol Chem 69:239-248) predates PubMed JBC coverage."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Soft Pork Studies. III\" \"Ellis\" \"Isbell\" 1926 \"239\" \"soybeans\" \"linoleic acid\" percentage",
+          "result_count": 3,
+          "summary": "Confirmed bibliographic record of Ellis & Isbell (1926, J Biol Chem 69:239-248) and secondary citations reporting soybean-fed hog backfat linoleic acid up to 30.6%, without direct primary full-text retrieval."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0428",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Primary abstract and full text of the concatenated bibliography block's head record (Sinclair 1986) and inline-cited sub-reference [20] (Ellis & Isbell 1926 via McHenry & Cornett 1944) were not directly retrieved from PubMed or open primary archives; secondary literature confirms Ellis & Isbell (1926) documented ~30.6% linoleic acid in soybean-fed swine backfat."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2324",
+      "doi": "10.1007/978-1-4684-3273-2_59",
+      "pmid": "1015431",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/1015431/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Bicher et al. (1976, Adv Exp Med Biol 75:497-502, PMID 1015431). Measured platelet aggregation/adhesiveness, coagulation, and tissue pO2 hypoxia responses in beagle dogs given 4,600 rads Co-60 gamma irradiation over 5 weeks, concluding radiation liver damage is partly mediated by microcirculatory disturbances. No mention of PUFAs or lipid peroxidation.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 1015431",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract for Bicher et al. (1976)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0809",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports that high-dose gamma irradiation disturbs coagulation and liver microcirculation in dogs, but contains zero evidence linking radiation injury to polyunsaturated fatty acids or equating PUFA toxicity with X-rays."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2325",
+      "doi": null,
+      "pmid": "69565",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/69565/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Krantz & Lober (1977, Folia Haematol Int Mag Klin Morphol Blutforsch 104(1):1-10, PMID 69565; German review with English PubMed abstract). Reviews acute radiation hemorrhagic diathesis, noting acute radiopathy symptoms are chiefly characterized by a severe blood coagulation disorder. No mention of PUFAs or lipid peroxidation.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Krantz[au] AND 1977[dp] AND radiation",
+          "result_count": 1,
+          "summary": "Resolved PMID 69565 and retrieved English PubMed abstract for Krantz & Lober (1977)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0809",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports that acute high-dose ionizing radiation induces severe hemorrhagic coagulopathy, but provides zero evidence implicating PUFAs or linking PUFA biology to radiation toxicity."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2326",
+      "doi": null,
+      "pmid": "4080994",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/4080994/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Pozharisskaia et al. (1985, Radiobiologiia 25(6):763-767, PMID 4080994; Russian study with English PubMed abstract). Reported pathoanatomical microcirculatory changes and signs of disseminated intravascular coagulation (DIC) in animals exposed to high doses of ionizing radiation (intestinal and cerebral forms of acute radiation sickness). No mention of PUFAs.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Pozharisskaia[au] AND 1985[dp]",
+          "result_count": 1,
+          "summary": "Resolved PMID 4080994 and retrieved English PubMed abstract for Pozharisskaia et al. (1985)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0809",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports high-dose radiation-induced DIC and microcirculatory disorders in acute radiation sickness, with zero data on PUFAs, lipid peroxidation, or shared PUFA-radiation pathogenesis."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2426",
+      "doi": "10.1016/0891-5849(94)00106-t",
+      "pmid": "7744296",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7744296/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Choi & Yu (1995, Free Radic Biol Med 18(2):133-139, PMID 7744296). Examined frontal-cortex synaptosomal membranes of 6- and 24-month-old Fischer 344 rats on ad libitum vs 40% dietary restriction (DR). Aging increased ROS and significantly DECREASED membrane fluidity in ad lib rats, whereas DR suppressed ROS and prevented fluidity loss despite equal cholesterol/phospholipid increases in both groups; authors concluded lipid peroxidation drives age-related loss of membrane fluidity.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Choi[au] AND Yu[au] AND 133[pg] AND 1995[dp]",
+          "result_count": 1,
+          "summary": "Resolved PMID 7744296 and retrieved PubMed abstract for Choi & Yu (1995)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0805",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "both",
+          "fidelity_note": "Although Peat quotes Choi & Yu's remark on peroxidation altering fluidity in alzheimers2, the study directly CONTRADICTS CLM-0805's core phenomenon and mechanism: Choi & Yu found lipid peroxidation DECREASED (did not chaotropically increase) synaptosomal membrane fluidity during aging, and treated preserving higher membrane fluidity (via dietary restriction) as beneficial rather than structural chaos."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2427",
+      "doi": "10.1016/0891-5849(95)00038-y",
+      "pmid": "7590402",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7590402/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Parasassi et al. (1995, Free Radic Biol Med 19(4):511-516, PMID 7590402). Demonstrated in model phospholipid bilayers that ionizing radiation generates acyl-chain double-bond hydroperoxides, increasing upper-bilayer disorder and water penetration, and that physiological cholesterol dramatically reduces hydroperoxide formation via its classic bilayer-packing/ordering effect and steric hindrance of radical chain propagation. Pure lipid bilayer study with no proteins, alveolar cells, or dietary PUFA claims.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Parasassi[au] AND 511[pg] AND 1995[dp]",
+          "result_count": 1,
+          "summary": "Resolved PMID 7590402 and retrieved PubMed abstract for Parasassi et al. (1995)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0805",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports that cholesterol protects unsaturated phospholipid bilayers against radiation-induced hydroperoxide formation and upper-bilayer disorder, but works explicitly via cholesterol's classical lipid-bilayer packing/ordering mechanism (with zero protein skeleton, no evidence cholesterol raises lung alveolar fluidity, and no claim that membrane PUFAs are toxic/unnecessary)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2428",
+      "doi": "10.1016/0166-2236(95)93902-a",
+      "pmid": "7610488",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7610488/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Roth, Joseph & Mason (1995, Trends Neurosci 18(5):203-206, PMID 7610488). Review reporting small-angle X-ray diffraction findings in Alzheimer's disease brain showing thinner cell membranes correlating with a 30% decrease in molar cholesterol:phospholipid ratio, disrupting G-protein/receptor coupling and signal transduction. Does not argue that PUFAs are harmful or that physiological membrane fluidity is misleading.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Roth[au] AND \"Trends Neurosci\"[ta] AND 1995[dp]",
+          "result_count": 1,
+          "summary": "Resolved PMID 7610488 and retrieved PubMed abstract for Roth et al. (1995)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0805",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports Peat's narrow citation of a 30% molar cholesterol:phospholipid reduction and membrane thinning in Alzheimer's brain, but extrapolates from Alzheimer's cholesterol depletion to dismiss the concept of beneficial membrane fluidity and argue PUFAs disrupt a sponge-like protein cytoskeleton."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2498",
+      "doi": "10.1016/0360-3016(94)E0305-4",
+      "pmid": "7527800",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7527800/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Siegal & Pfeffer (1995, Int J Radiat Oncol Biol Phys 31(1):57-64, PMID 7527800). Irradiated rat thoraco-lumbar spinal cord with 15 Gy and followed biochemical/vascular changes over 8 months: immediate 3-24 h surge in PGE2, TXB2, prostacyclin, and 104% rise in microvessel permeability (normalizing by day 3), followed by depressed prostaglandins at days 7-14 and late (28-240 d) escalated TXB2, -88% prostacyclin, elevated serotonin (120-240 d), and persistent 73-98% hyperpermeability. Did not manipulate dietary or tissue PUFAs.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 7527800",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract for Siegal & Pfeffer (1995)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0809",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports that high-dose (15 Gy) spinal cord irradiation causes an acute prostaglandin and vascular-permeability surge plus late TXB2/prostacyclin imbalance and persistent hyperpermeability, but did not test low-dose radiation, dietary PUFAs, or tissue PUFA load as a determinant of radiation susceptibility."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2505",
+      "doi": null,
+      "pmid": "2371388",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/2371388/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Kulagina (1990, Radiobiologiia 30(3):317-320, PMID 2371388; Russian paper with English PubMed abstract). Measured total free fatty acids (FFA) and cholesterol in rat thymus homogenate, nuclei, and chromatin after fractionated gamma irradiation (2 Gy x 3). Total FFAs spiked sharply at 60 min; nuclear/chromatin FFAs normalized by 1 month while homogenate FFAs remained elevated and rose again at 3 months; cholesterol was unchanged. Did not separate PUFAs from saturated/monounsaturated FFAs or test dietary PUFA modulation.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 2371388",
+          "result_count": 1,
+          "summary": "Retrieved English PubMed abstract for Kulagina (1990)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0809",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports acute and prolonged total FFA elevation in irradiated rat thymus, but did not identify PUFAs specifically, measure reactive lipid aldehydes, or test whether tissue PUFA content determines radiation susceptibility."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2941",
+      "doi": "10.1096/fj.01-0390rev",
+      "pmid": "11641233",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/11641233/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Tegeder, Pfeilschifter & Geisslinger (2001, FASEB J 15(12):2057-2072, PMID 11641233). Authoritative review showing sodium salicylate and certain NSAIDs (sulindac, ibuprofen, flurbiprofen) exert COX-independent anti-inflammatory and antiproliferative actions primarily via inhibition of transcription factors (NF-kappaB, AP-1) and cellular kinases (IKKbeta, Erk, p38 MAPK, Cdks); aspirin and salicylate do not activate PPARgamma. Does not address glycolysis/GAPDH, mitochondrial substrate shifts, aromatase, menorrhagia, or cataract prevention.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 11641233",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract for Tegeder et al. (2001)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0892",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Strongly supports the core premise that sodium salicylate and aspirin possess COX-independent anti-inflammatory and antiproliferative actions (via IKKbeta/NF-kappaB, AP-1, MAPK/Cdk inhibition), while Peat extrapolates broadly beyond this review to GAPDH/glycolysis activation, mitochondrial glucose-oxidation shift, aromatase suppression, and broad clinical disease prevention."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2942",
+      "doi": "10.1073/pnas.96.9.5292",
+      "pmid": "10220459",
+      "pmcid": "PMC21857",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/10220459/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Xu et al. (1999, Proc Natl Acad Sci U S A 96(9):5292-5297, PMID 10220459). Demonstrated that aspirin and sodium salicylate at therapeutic concentrations equipotently suppressed IL-1beta- and PMA-induced COX-2 promoter activity, nascent mRNA transcription, and protein in human endothelial cells and fibroblasts, and aspirin (10-30 mg/kg) suppressed LPS-induced macrophage COX-2 mRNA in mice—reducing proinflammatory prostaglandin synthesis via transcriptional repression rather than enzyme acetylation.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 10220459",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract for Xu et al. (1999)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0892",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports the specific sub-mechanism that aspirin and non-acetylated sodium salicylate equipotently suppress COX-2 gene transcription independently of COX acetylation, though Xu et al. still link this to reducing prostaglandins and provide no evidence for glycolysis/GAPDH, mitochondrial glucose oxidation, lipolysis, aromatase, or clinical protection."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2943",
+      "doi": "10.1073/pnas.92.17.7926",
+      "pmid": "7544010",
+      "pmcid": "PMC41259",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7544010/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Amin et al. (1995, Proc Natl Acad Sci U S A 92(17):7926-7930, PMID 7544010). Showed in LPS-stimulated murine macrophages that therapeutic aspirin (IC50 3 mM) and the acetylating agent N-acetylimidazole inhibited iNOS protein expression and directly inhibited iNOS catalytic activity independently of COX-2. Crucially, non-acetylated sodium salicylate (1-3 mM) had NO significant effect on nitrite production at pharmacological concentrations (requiring suprapharmacological IC50 = 20 mM) and failed to directly inhibit iNOS catalytic activity.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 7544010",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract for Amin et al. (1995)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0892",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "mechanism",
+          "fidelity_note": "Although confirming aspirin inhibits iNOS independently of COX-2, Amin et al. directly CONTRADICT Peat's claim that aspirin and salicylic acid share iNOS inhibition independently of the acetyl group: non-acetylated sodium salicylate failed at pharmacological doses (1-3 mM; IC50 = 20 mM) and lacked direct iNOS catalytic inhibition, whereas aspirin and the acetylating agent N-acetylimidazole succeeded."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2944",
+      "doi": null,
+      "pmid": "9874284",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9874284/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Saini et al. (1998, Res Commun Mol Pathol Pharmacol 101(3):259-268, PMID 9874284). Showed in cultured J774A.1 murine macrophage cells exposed to 13.25 cGy radiation that preincubation with aspirin (0.05-0.50 mM) dose-dependently reduced free radical production (superoxide/chemiluminescence) and radiation-induced DNA damage in vitro.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 9874284",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract for Saini et al. (1998)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0892",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports in vitro free-radical scavenging by aspirin in irradiated cultured macrophages, but extrapolates far beyond cell culture to systemic in vivo antioxidant protection, mitochondrial respiration shifts, and clinical prevention of cataracts, heart/lung disease, or neurodegeneration."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2945",
+      "doi": "10.1023/a:1006934612368",
+      "pmid": "10544957",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/10544957/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Shi et al. (1999, Mol Cell Biochem 199(1-2):93-102, PMID 10544957). ESR study demonstrating aspirin rapidly scavenges Fenton-generated hydroxyl radicals (*OH, k = 3.6e10 M^-1 s^-1), though not superoxide or H2O2, and inhibits silica-induced lipid peroxidation, DNA strand breaks, and NF-kappaB activation in vitro.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 10544957",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract for Shi et al. (1999)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0892",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports in vitro hydroxyl-radical scavenging and inhibition of silica-induced lipid peroxidation and NF-kappaB activation by aspirin, while Peat extrapolates broadly to mitochondrial substrate switching, normal cell proliferation, bleeding normalization, and systemic clinical disease prevention."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2946",
+      "doi": "10.1016/0378-4347(95)00119-4",
+      "pmid": "7581919",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7581919/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Tsai, Tsai & Chen (1995, J Chromatogr B Biomed Appl 669(2):404-407, PMID 7581919). Developed a microbore HPLC-ECD assay for platelet serotonin and showed aspirin significantly inhibits collagen-induced serotonin release from rabbit platelet suspensions (classic COX-1/TXA2-dependent antiplatelet effect). No data on menstrual bleeding, COX-independent actions, or systemic disease prevention.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 7581919",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract for Tsai et al. (1995)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0892",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports aspirin's inhibition of collagen-induced platelet serotonin release/aggregation in vitro (classically mediated by acetyl-COX-1 inactivation), but extrapolates without basis to COX-independent mechanisms, reducing excessive menstrual bleeding, or systemic organ protection."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3745",
+      "doi": null,
+      "pmid": "15255650",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/15255650/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Biswas, Chattopadhyay & Sarkar (2003, Indian J Exp Biol 41(4):367-369, PMID 15255650). Showed that 1 h of ether anesthesia significantly elevated adrenal delta5-3beta-HSD activity and serum corticosterone in protein-deficient rats (5% casein or 4% albumin diets), whereas rats fed an adequate 20% casein diet showed no change vs 20% casein controls. Demonstrates an effect of adequate (20%) vs deficient (4-5%) dietary protein rather than a unique casein property or meal-pairing effect.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 15255650",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract for Biswas et al. (2003)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0699",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's narrow remark in milk that a 20% casein diet blunted ether-anesthesia corticosterone elevation relative to low-protein (5% casein/4% albumin) diets in rats, but actually reflects adequate vs deficient protein rather than a unique casein antistress action, and does not test amino-acid hypoglycemia, human meals, or carbohydrate/coconut oil/salt pairing."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-4070",
+      "doi": null,
+      "pmid": "8475257",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8475257/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Franken et al. (1993, Radiat Res 134(1):79-85, PMID 8475257). Measured myocardial adenosine nucleotides and mitochondrial respiration 0-16 months after 20 Gy local rat heart irradiation. State-3 oxidative respiration declined significantly from 2 months onward (paralleling a significant age-dependent decline in both irradiated and control hearts, p<0.001) and myocardial LDH, CK, citrate synthase, and cytochrome c oxidase dropped at 6 months, while RCI and P/O ratio were unchanged. No mention of PUFAs, lipid peroxidation, or 20-30% tissue edema.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 8475257",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract for Franken et al. (1993)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0809",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's observation in altitude-mortality that local heart irradiation (20 Gy) impairs mitochondrial state-3 oxidative respiration and cytochrome c oxidase in an aging-like pattern, but contains zero evidence linking this mitochondrial injury to PUFAs, lipid peroxidation, or 20-30% radiation edema."
+        }
+      ]
+    }
+  ]
+}
