@@ -10,11 +10,11 @@ from typing import Any
 from init_db import ROOT, get_conn
 
 
-def plan_interleaved_wave(wave_size: int = 30, bare_ratio: float = 0.5) -> dict[str, Any]:
+def plan_interleaved_wave(wave_size: int = 30, bare_ratio: float | None = None) -> dict[str, Any]:
     """
     Build a stratified, interleaved verification wave mixing bare/vague claims and cited claims
-    evenly across claim_type and asserting articles so running metrics aren't biased toward
-    Peat's best-cited claims.
+    proportionally to the remaining unverified pool (when bare_ratio is None) and balanced
+    across claim_type and asserting articles.
     """
     conn = get_conn()
     try:
@@ -71,7 +71,10 @@ def plan_interleaved_wave(wave_size: int = 30, bare_ratio: float = 0.5) -> dict[
                     break
             return picked
 
-        target_bare = min(len(bare_pool), int(round(wave_size * bare_ratio)))
+        effective_bare_ratio = (
+            bare_ratio if bare_ratio is not None else (len(bare_pool) / len(rows) if rows else 0.0)
+        )
+        target_bare = min(len(bare_pool), int(round(wave_size * effective_bare_ratio)))
         target_cited = min(len(cited_pool), wave_size - target_bare)
         if target_bare + target_cited < wave_size:
             rem = wave_size - (target_bare + target_cited)
@@ -112,6 +115,8 @@ def plan_interleaved_wave(wave_size: int = 30, bare_ratio: float = 0.5) -> dict[
 
         return {
             "wave_size": len(interleaved),
+            "weighting_mode": "proportional_to_remaining_pool" if bare_ratio is None else f"fixed_{bare_ratio:.2f}",
+            "effective_bare_ratio": round(effective_bare_ratio, 4),
             "bare_count": len(sel_bare),
             "cited_count": len(sel_cited),
             "remaining_unverified_total": len(rows),
@@ -157,7 +162,7 @@ def saturation_report() -> None:
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description="Stratified interleaved wave planner & saturation tracker")
     ap.add_argument("--wave-size", type=int, default=30)
-    ap.add_argument("--bare-ratio", type=float, default=0.5)
+    ap.add_argument("--bare-ratio", type=float, default=None, help="Optional fixed bare ratio; defaults to proportional to remaining unverified pool")
     ap.add_argument("--saturation", action="store_true")
     args = ap.parse_args()
     if args.saturation:
@@ -165,8 +170,8 @@ if __name__ == "__main__":
     else:
         plan = plan_interleaved_wave(args.wave_size, args.bare_ratio)
         print(
-            f"Interleaved wave preview: {plan['wave_size']} claims "
-            f"(bare={plan['bare_count']}, cited={plan['cited_count']}, "
+            f"Interleaved wave preview ({plan['weighting_mode']}, bare_ratio={plan['effective_bare_ratio']*100:.1f}%): "
+            f"{plan['wave_size']} claims (bare={plan['bare_count']}, cited={plan['cited_count']}, "
             f"unaudited_sources_needed={plan['unaudited_sources_needed']})"
         )
         print("  type_mix:", plan["type_mix"])

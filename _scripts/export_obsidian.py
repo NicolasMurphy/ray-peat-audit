@@ -632,6 +632,27 @@ views:
         contra_claims_all = sum(1 for c in thesis_claims if c["own_source_contradiction_count"] > 0)
         contra_links = conn.execute("SELECT COUNT(*) FROM claim_source_links WHERE citation_fidelity = 'contradicts'").fetchone()[0]
 
+        bare_theses = conn.execute(
+            """
+            SELECT COUNT(*) FROM claims c
+            WHERE c.claim_tier = 'thesis'
+              AND NOT EXISTS (SELECT 1 FROM claim_source_links l WHERE l.claim_id = c.claim_id)
+            """
+        ).fetchone()[0]
+        cited_theses = len(thesis_claims) - bare_theses
+        bare_thesis_pct = (bare_theses / len(thesis_claims) * 100.0) if thesis_claims else 0.0
+
+        thesis_occ_tot = conn.execute(
+            "SELECT COUNT(*) FROM claim_occurrences co JOIN claims c ON c.claim_id = co.claim_id WHERE c.claim_tier = 'thesis'"
+        ).fetchone()[0]
+        thesis_occ_bare = conn.execute(
+            """
+            SELECT COUNT(*) FROM claim_occurrences co JOIN claims c ON c.claim_id = co.claim_id
+            WHERE c.claim_tier = 'thesis' AND co.attribution_status IN ('asserted_bare', 'vague_attribution')
+            """
+        ).fetchone()[0]
+        bare_occ_pct = (thesis_occ_bare / thesis_occ_tot * 100.0) if thesis_occ_tot else 0.0
+
         readme = f"""---
 type: index
 tags:
@@ -640,12 +661,12 @@ tags:
 
 # Ray Peat Audit — Index
 
-## Status Snapshot
-- **Articles Ingested:** `{len(articles)}`
-- **Canonical Theses:** `{len(thesis_claims)}` (`{verified_theses}` verified; backed by `{total_occs}` occurrences incl. adduced single-study evidence)
+## Headline Corpus Stats
+- **Bare Assertion Rate (Full Corpus):** **`{bare_theses} / {len(thesis_claims)}` canonical theses (`{bare_thesis_pct:.1f}%`)** have **zero** Peat-cited sources anywhere (`own_source_contradicts = not_applicable`); at the individual passage level, **`{thesis_occ_bare} / {thesis_occ_tot}` thesis occurrences (`{bare_occ_pct:.1f}%`)** are asserted bare or with vague attribution only.
+- **Canonical Theses:** `{len(thesis_claims)}` (`{verified_theses}` verified; `{cited_theses}` cited / `{bare_theses}` bare; backed by `{thesis_occ_tot}` thesis + adduced-evidence occurrences across `{len(articles)}` articles)
+- **Own-Source Contradictions:** `{contra_claims_ver}` verified thesis(es) (`{contra_claims_all}` total incl. pre-audited Wave 2+ links; `{contra_links}` contradicting `claim → source` links)
 - **Background Trivia (tagged separately):** `{len(bg_claims)}` | **Dropped Rhetoric (archived):** `{dropped_cnt}`
 - **Canonical Peat-Cited Sources:** `{total_sources}` (`{audited_sources}` audited; `{total_links}` claim→source citation edges)
-- **Own-Source Contradictions:** `{contra_claims_ver}` verified thesis(es) (`{contra_claims_all}` total incl. pre-audited links; `{contra_links}` contradicting `claim → source` links)
 
 ## Dashboards (Obsidian Bases)
 - [[Views/Claims Dashboard.base|Claims Dashboard]] — Dual verdicts (Phenomenon vs. Mechanism), Timing vs. Field, Bare vs. Cited

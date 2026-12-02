@@ -6,12 +6,12 @@ tags:
 
 # Ray Peat Audit — Index
 
-## Status Snapshot
-- **Articles Ingested:** `3`
-- **Canonical Theses:** `114` (`20` verified; backed by `378` occurrences incl. adduced single-study evidence)
+## Headline Corpus Stats
+- **Bare Assertion Rate (Full Corpus):** **`49 / 114` canonical theses (`43.0%`)** have **zero** Peat-cited sources anywhere (`own_source_contradicts = not_applicable`); at the individual passage level, **`177 / 324` thesis occurrences (`54.6%`)** are asserted bare or with vague attribution only.
+- **Canonical Theses:** `114` (`20` verified; `65` cited / `49` bare; backed by `324` thesis + adduced-evidence occurrences across `3` articles)
+- **Own-Source Contradictions:** `3` verified thesis(es) (`4` total incl. pre-audited Wave 2+ links; `6` contradicting `claim → source` links)
 - **Background Trivia (tagged separately):** `54` | **Dropped Rhetoric (archived):** `17`
 - **Canonical Peat-Cited Sources:** `192` (`39` audited; `216` claim→source citation edges)
-- **Own-Source Contradictions:** `3` verified thesis(es) (`4` total incl. pre-audited links; `6` contradicting `claim → source` links)
 
 ## Dashboards (Obsidian Bases)
 - [[Views/Claims Dashboard.base|Claims Dashboard]] — Dual verdicts (Phenomenon vs. Mechanism), Timing vs. Field, Bare vs. Cited
