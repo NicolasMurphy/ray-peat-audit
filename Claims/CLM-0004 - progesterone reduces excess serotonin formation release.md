@@ -6,6 +6,8 @@ biological_context: mammalian_general
 verification_status: unverified
 phenomenon_status: null
 mechanism_status: null
+own_source_contradicts: contradicts_phenomenon
+own_source_contradiction_count: 1
 evidence_scope: null
 confidence: null
 timing_vs_field: null
@@ -32,10 +34,11 @@ tags:
 - **First Asserted:** `2001–2006` (date_range) — Earliest verified in tryptophan-serotonin-aging (floor Oct 2001, Wayback 2006-07-16); repeated in serotonin-disease-aging-inflammation.
 - **Citation Status:** `mixed` (5 Peat-cited source(s) across 2 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
+- **Own Cited Source Contradicts Claim:** `contradicts_phenomenon` (`1` contradicting source(s)) — Bethea et al. (2000), explicitly cited by Peat to show progesterone counters estrogen-promoted serotonin, found the opposite for bioidentical progesterone: low-dose progesterone alone increased macaque dorsal raphe TPH protein 2-fold and adding progesterone to estradiol did not attenuate estradiol's 4- to 6-fold TPH increase.
 
 ## Peat's Cited Sources
 - [[SRC-0046 - Farmer (1996)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
-- [[SRC-0034 - Bethea (2000)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `misrepresents`, in [[serotonin-disease-aging-inflammation]]) — Peat explicitly cites Bethea et al. (2000) to support progesterone countering estrogen-promoted serotonin, yet Bethea et al. found the opposite for bioidentical progesterone: low-dose progesterone alone increased macaque dorsal raphe TPH protein 2-fold, and adding progesterone to estradiol did not attenuate estradiol's 4- to 6-fold TPH increase (only synthetic medroxyprogesterone acetate blocked conjugated equine estrogens).
+- [[SRC-0034 - Bethea (2000)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `contradicts/phenomenon`, in [[serotonin-disease-aging-inflammation]]) — Peat explicitly cites Bethea et al. (2000) to support progesterone countering estrogen-promoted serotonin, yet Bethea et al. found the opposite for bioidentical progesterone: low-dose progesterone alone increased macaque dorsal raphe TPH protein 2-fold, and adding progesterone to estradiol did not attenuate estradiol's 4- to 6-fold TPH increase (only synthetic medroxyprogesterone acetate blocked conjugated equine estrogens).
 - [[SRC-0033 - Berman (2006)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `tangential`, in [[serotonin-disease-aging-inflammation]]) — Explicitly cited in Peat's sentence proposing progesterone protects against estrogen-promoted serotonin, yet Berman et al. (2006) never administered or evaluated progesterone, comparing only natural rodent estrous stages and in vitro 17beta-estradiol.
 - [[SRC-0068 - Hiroi (2006)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[serotonin-disease-aging-inflammation]]) — Adding progesterone to estrogen prevented the estrogen-induced elevation of rat raphe TPH2 mRNA relative to ovariectomized controls, partially consistent with progesterone antagonizing estrogen-driven TPH2 transcription in rats; however, Hiroi et al. (2006) did not measure serotonin levels, release, or elimination, and linked caudal DRN TPH2 induction to lower rather than higher anxiety.
 - [[SRC-0043 - Donner (2009)]] (`explicitly_cited`, retrieval: `full_text`, fidelity: `tangential`, in [[serotonin-disease-aging-inflammation]]) — Explicitly cited in Peat's sentence proposing progesterone protects against estrogen-promoted serotonin, yet full-text verification (PMC2740745) confirms Donner & Handa (2009) never tested progesterone experimentally and their sole mention of progesterone cites Sanchez et al. (2005) showing combined estradiol plus progesterone elevated DRN tph2 mRNA in macaques.

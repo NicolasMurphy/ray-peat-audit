@@ -6,6 +6,8 @@ biological_context: mammalian_general
 verification_status: verified
 phenomenon_status: partially_confirmed
 mechanism_status: none_proposed
+own_source_contradicts: not_applicable
+own_source_contradiction_count: 0
 evidence_scope: in_vitro_only
 confidence: medium
 timing_vs_field: divergent_no_consensus
@@ -32,6 +34,7 @@ tags:
 - **First Asserted:** `2001–2006` (date_range) — Earliest verified in tryptophan-serotonin-aging (floor Oct 2001, Wayback 2006-07-16); repeated in serotonin-disease-aging-inflammation.
 - **Citation Status:** `always_bare` (0 Peat-cited source(s) across 2 article(s))
 - **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `none_proposed` | **Timing vs. Field:** `divergent_no_consensus`
+- **Own Cited Source Contradicts Claim:** `not_applicable` (`0` contradicting source(s))
 
 ## Verdict Analysis
 ### Phenomenon

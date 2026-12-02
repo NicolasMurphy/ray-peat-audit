@@ -129,6 +129,8 @@ def export_all() -> None:
                     "verification_status": c["verification_status"],
                     "phenomenon_status": c["phenomenon_status"],
                     "mechanism_status": c["mechanism_status"],
+                    "own_source_contradicts": c["own_source_contradicts"],
+                    "own_source_contradiction_count": c["own_source_contradiction_count"],
                     "evidence_scope": c["evidence_scope"],
                     "confidence": c["confidence"],
                     "timing_vs_field": c["timing_vs_field"],
@@ -154,6 +156,8 @@ def export_all() -> None:
                 f"- **First Asserted:** `{c['first_asserted_date'] or 'TBD'}` ({c['date_precision'] or 'pending'}) — {c['date_provenance'] or ''}",
                 f"- **Citation Status:** `{c['citation_rollup']}` ({len(src_ids)} Peat-cited source(s) across {len(art_ids)} article(s))",
                 f"- **Phenomenon Verdict:** `{c['phenomenon_status'] or 'unverified'}` | **Mechanism Verdict:** `{c['mechanism_status'] or 'unverified'}` | **Timing vs. Field:** `{c['timing_vs_field'] or 'unverified'}`",
+                f"- **Own Cited Source Contradicts Claim:** `{c['own_source_contradicts']}` (`{c['own_source_contradiction_count']}` contradicting source(s))"
+                + (f" — {c['own_source_contradiction_note']}" if c["own_source_contradiction_note"] else ""),
                 "",
             ]
 
@@ -194,8 +198,9 @@ def export_all() -> None:
                 for lk in links:
                     sname = source_names[lk["source_id"]]
                     fid = lk["citation_fidelity"] or "pending"
+                    ax_bit = f"/{lk['contradiction_axis']}" if lk["contradiction_axis"] and lk["contradiction_axis"] != "none" else ""
                     parts.append(
-                        f"- [[{sname}]] (`{lk['attribution_type']}`, retrieval: `{lk['retrieval_status']}`, fidelity: `{fid}`, in [[{lk['article_id']}]])"
+                        f"- [[{sname}]] (`{lk['attribution_type']}`, retrieval: `{lk['retrieval_status']}`, fidelity: `{fid}{ax_bit}`, in [[{lk['article_id']}]])"
                         + (f" — {lk['fidelity_note']}" if lk["fidelity_note"] else "")
                     )
             else:
@@ -304,8 +309,10 @@ def export_all() -> None:
             if dep_links:
                 for dl in dep_links:
                     cname = claim_names[dl["claim_id"]]
+                    fid = dl["citation_fidelity"] or "pending"
+                    ax_bit = f"/{dl['contradiction_axis']}" if dl["contradiction_axis"] and dl["contradiction_axis"] != "none" else ""
                     parts.append(
-                        f"- [[{cname}]] (`{dl['attribution_type']}`, fidelity: `{dl['citation_fidelity'] or 'pending'}`, in [[{dl['article_id']}]])"
+                        f"- [[{cname}]] (`{dl['attribution_type']}`, fidelity: `{fid}{ax_bit}`, in [[{dl['article_id']}]])"
                         + (f" — {dl['fidelity_note']}" if dl["fidelity_note"] else "")
                     )
             else:
@@ -405,6 +412,10 @@ properties:
     displayName: "Phenomenon"
   mechanism_status:
     displayName: "Mechanism"
+  own_source_contradicts:
+    displayName: "Own Source Contradicts"
+  own_source_contradiction_count:
+    displayName: "Contradicting Sources"
   timing_vs_field:
     displayName: "Timing vs Field"
   first_asserted_date:
@@ -425,12 +436,25 @@ views:
       - file.name
       - phenomenon_status
       - mechanism_status
+      - own_source_contradicts
       - timing_vs_field
       - first_asserted_date
       - field_consensus_year
       - citation_rollup
       - article_count
       - cited_source_count
+  - type: table
+    name: "Own Source Contradicts Claim"
+    filters:
+      and:
+        - 'own_source_contradiction_count > 0'
+    order:
+      - file.name
+      - own_source_contradicts
+      - own_source_contradiction_count
+      - phenomenon_status
+      - mechanism_status
+      - first_asserted_date
   - type: table
     name: "Phenomenon Real, Mechanism Diverges"
     filters:
@@ -558,6 +582,11 @@ views:
         audited_sources = sum(1 for s in sources.values() if s["retrieval_status"] != "pending")
         total_occs = conn.execute("SELECT COUNT(*) FROM claim_occurrences").fetchone()[0]
         total_links = conn.execute("SELECT COUNT(*) FROM claim_source_links").fetchone()[0]
+        contra_claims_ver = sum(
+            1 for c in claims.values() if c["verification_status"] == "verified" and c["own_source_contradiction_count"] > 0
+        )
+        contra_claims_all = sum(1 for c in claims.values() if c["own_source_contradiction_count"] > 0)
+        contra_links = conn.execute("SELECT COUNT(*) FROM claim_source_links WHERE citation_fidelity = 'contradicts'").fetchone()[0]
 
         readme = f"""---
 type: index
@@ -571,6 +600,7 @@ tags:
 - **Articles Ingested:** `{len(articles)}`
 - **Canonical Claims:** `{total_claims}` (collapsed from `{total_occs}` article occurrences; `{verified_claims}` verified)
 - **Canonical Peat-Cited Sources:** `{total_sources}` (`{audited_sources}` audited; `{total_links}` claim→source citation edges)
+- **Own-Source Contradictions:** `{contra_claims_ver}` verified claim(s) (`{contra_claims_all}` total incl. pre-audited Wave 2+ links; `{contra_links}` contradicting `claim → source` links)
 
 ## Dashboards (Obsidian Bases)
 - [[Views/Claims Dashboard.base|Claims Dashboard]] — Dual verdicts (Phenomenon vs. Mechanism), Timing vs. Field, Bare vs. Cited

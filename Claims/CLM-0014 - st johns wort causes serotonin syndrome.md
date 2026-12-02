@@ -6,6 +6,8 @@ biological_context: human_clinical
 verification_status: verified
 phenomenon_status: confirmed
 mechanism_status: none_proposed
+own_source_contradicts: not_applicable
+own_source_contradiction_count: 0
 evidence_scope: human_rct_or_regulator
 confidence: high
 timing_vs_field: concurrent
@@ -32,6 +34,7 @@ tags:
 - **First Asserted:** `2000–2006` (date_range) — Asserted in both serotonin-depression-aggression (floor Jul 2000, web 2012-06-13) and tryptophan-serotonin-aging (floor Oct 2001, Wayback verified 2006-07-16).
 - **Citation Status:** `vague_only` (0 Peat-cited source(s) across 2 article(s))
 - **Phenomenon Verdict:** `confirmed` | **Mechanism Verdict:** `none_proposed` | **Timing vs. Field:** `concurrent`
+- **Own Cited Source Contradicts Claim:** `not_applicable` (`0` contradicting source(s))
 
 ## Verdict Analysis
 ### Phenomenon

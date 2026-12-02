@@ -6,6 +6,8 @@ biological_context: rodent_experimental
 verification_status: unverified
 phenomenon_status: null
 mechanism_status: null
+own_source_contradicts: unverified
+own_source_contradiction_count: 0
 evidence_scope: null
 confidence: null
 timing_vs_field: null
@@ -31,6 +33,7 @@ tags:
 - **First Asserted:** `2001–2006` (date_range) — Latest cited ref Oct 2001 (hard floor); Wayback first capture 2006-07-16 & ©2006 (hard ceiling).
 - **Citation Status:** `inferred_only` (2 Peat-cited source(s) across 1 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
+- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
 ## Peat's Cited Sources
 - [[SRC-0149 - Segall (1978)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `tangential`, in [[tryptophan-serotonin-aging]]) — Examined pituitary structural alterations caused by growth-arresting tryptophan deficiency, caloric restriction, and PCPA during development—not early-life excess tryptophan, stress, or persistent activation of tryptophan-to-serotonin conversion in adulthood.

@@ -6,6 +6,8 @@ biological_context: mammalian_general
 verification_status: unverified
 phenomenon_status: null
 mechanism_status: null
+own_source_contradicts: unverified
+own_source_contradiction_count: 0
 evidence_scope: null
 confidence: null
 timing_vs_field: null
@@ -32,6 +34,7 @@ tags:
 - **First Asserted:** `2000–2006` (date_range) — Asserted in both serotonin-depression-aggression (floor Jul 2000, web 2012-06-13) and tryptophan-serotonin-aging (floor Oct 2001, Wayback verified 2006-07-16).
 - **Citation Status:** `mixed` (1 Peat-cited source(s) across 2 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
+- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
 ## Peat's Cited Sources
 - [[SRC-0107 - Cassaday (2000)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])

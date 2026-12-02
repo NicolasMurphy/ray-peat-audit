@@ -11,6 +11,10 @@ properties:
     displayName: "Phenomenon"
   mechanism_status:
     displayName: "Mechanism"
+  own_source_contradicts:
+    displayName: "Own Source Contradicts"
+  own_source_contradiction_count:
+    displayName: "Contradicting Sources"
   timing_vs_field:
     displayName: "Timing vs Field"
   first_asserted_date:
@@ -31,12 +35,25 @@ views:
       - file.name
       - phenomenon_status
       - mechanism_status
+      - own_source_contradicts
       - timing_vs_field
       - first_asserted_date
       - field_consensus_year
       - citation_rollup
       - article_count
       - cited_source_count
+  - type: table
+    name: "Own Source Contradicts Claim"
+    filters:
+      and:
+        - 'own_source_contradiction_count > 0'
+    order:
+      - file.name
+      - own_source_contradicts
+      - own_source_contradiction_count
+      - phenomenon_status
+      - mechanism_status
+      - first_asserted_date
   - type: table
     name: "Phenomenon Real, Mechanism Diverges"
     filters:

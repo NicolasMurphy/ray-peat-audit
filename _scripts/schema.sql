@@ -91,6 +91,10 @@ CREATE TABLE IF NOT EXISTS claims (
     timing_vs_field TEXT
         CHECK(timing_vs_field IN ('ahead_of_field', 'concurrent', 'citing_established', 'behind_or_outdated', 'divergent_no_consensus', 'indeterminate')),
     timing_rationale TEXT,
+    own_source_contradicts TEXT NOT NULL DEFAULT 'unverified'
+        CHECK(own_source_contradicts IN ('unverified', 'not_applicable', 'no', 'contradicts_phenomenon', 'contradicts_mechanism', 'contradicts_both')),
+    own_source_contradiction_count INTEGER NOT NULL DEFAULT 0,
+    own_source_contradiction_note TEXT,
     verified_at TEXT
 );
 
@@ -118,9 +122,23 @@ CREATE TABLE IF NOT EXISTS claim_source_links (
     attribution_type TEXT NOT NULL
         CHECK(attribution_type IN ('explicitly_cited', 'bibliography_inferred')),
     citation_fidelity TEXT
-        CHECK(citation_fidelity IN ('supports', 'extrapolates', 'misrepresents', 'tangential', 'unretrievable')),
+        CHECK(citation_fidelity IN ('supports', 'extrapolates', 'contradicts', 'misrepresents', 'tangential', 'unretrievable')),
+    contradiction_axis TEXT NOT NULL DEFAULT 'none'
+        CHECK(contradiction_axis IN ('none', 'phenomenon', 'mechanism', 'both')),
     fidelity_note TEXT,
     UNIQUE(claim_id, source_id, article_id)
+);
+
+CREATE TABLE IF NOT EXISTS corpus_saturation_log (
+    step_order INTEGER PRIMARY KEY,
+    article_id TEXT NOT NULL UNIQUE REFERENCES articles(article_id) ON DELETE CASCADE,
+    raw_occurrences INTEGER NOT NULL,
+    distinct_claims INTEGER NOT NULL,
+    new_claims INTEGER NOT NULL,
+    duplicate_claims INTEGER NOT NULL,
+    cumulative_claims INTEGER NOT NULL,
+    article_collapse_rate REAL NOT NULL,
+    recorded_at TEXT NOT NULL
 );
 
 CREATE TABLE IF NOT EXISTS claim_relations (

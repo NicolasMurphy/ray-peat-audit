@@ -133,6 +133,8 @@ def lint_database() -> int:
         ).fetchall()
         for c in verified_claims:
             cid = c["claim_id"]
+            if c["own_source_contradicts"] == "unverified":
+                all_errors.append(f"{cid}: verified claim still has own_source_contradicts='unverified'")
             ev = [
                 dict(r)
                 for r in conn.execute("SELECT * FROM verification_evidence WHERE claim_id = ?", (cid,)).fetchall()
@@ -147,6 +149,12 @@ def lint_database() -> int:
             rec["evidence"] = ev
             rec["search_logs"] = logs
             all_errors.extend(lint_claim_verdict(rec))
+
+        bad_links = conn.execute(
+            "SELECT claim_id, source_id FROM claim_source_links WHERE citation_fidelity = 'contradicts' AND contradiction_axis = 'none'"
+        ).fetchall()
+        for bl in bad_links:
+            all_errors.append(f"{bl['claim_id']} <- {bl['source_id']}: fidelity='contradicts' missing contradiction_axis")
 
         # Check unretrievable sources have documented search logs
         unret = conn.execute(

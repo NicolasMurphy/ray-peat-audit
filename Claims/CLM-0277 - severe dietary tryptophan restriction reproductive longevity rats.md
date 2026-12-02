@@ -6,6 +6,8 @@ biological_context: rodent_experimental
 verification_status: unverified
 phenomenon_status: null
 mechanism_status: null
+own_source_contradicts: unverified
+own_source_contradiction_count: 0
 evidence_scope: null
 confidence: null
 timing_vs_field: null
@@ -31,6 +33,7 @@ tags:
 - **First Asserted:** `2001–2006` (date_range) — Latest cited ref Oct 2001 (hard floor); Wayback first capture 2006-07-16 & ©2006 (hard ceiling).
 - **Citation Status:** `inferred_only` (3 Peat-cited source(s) across 1 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
+- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
 ## Peat's Cited Sources
 - [[SRC-0151 - Segall (1976)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[tryptophan-serotonin-aging]]) — Reports extended litter production at 17–28 months of age (not 36 months, which was reported later in Segall, Timiras & Walton 1983, PMID 6656308, not in Peat's bibliography), does not specify brief tryptophan-free or one-fourth regimens in the abstract, and notes that pair-fed controls exhibited many of the same effects.

@@ -6,6 +6,8 @@ biological_context: mammalian_general
 verification_status: unverified
 phenomenon_status: null
 mechanism_status: null
+own_source_contradicts: unverified
+own_source_contradiction_count: 0
 evidence_scope: null
 confidence: null
 timing_vs_field: null
@@ -31,6 +33,7 @@ tags:
 - **First Asserted:** `2011–2015` (date_range) — Latest cited ref Mar 2011 (hard floor); posted ©2015, Wayback first capture 2015-10-17 (hard ceiling).
 - **Citation Status:** `inferred_only` (2 Peat-cited source(s) across 1 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
+- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
 ## Peat's Cited Sources
 - [[SRC-0085 - Popova (1981)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[serotonin-disease-aging-inflammation]]) — Documents increased brain 5-HT with lowered 5-HIAA and MAO during entry into hibernation (and opposite changes during arousal) in ground squirrels, while steady-state hibernating 5-HT/5-HIAA matched active levels; it does not analogize hibernation serotonin to human stress or depressive illness.

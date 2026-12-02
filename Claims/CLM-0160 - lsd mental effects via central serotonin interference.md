@@ -6,6 +6,8 @@ biological_context: mammalian_general
 verification_status: unverified
 phenomenon_status: null
 mechanism_status: null
+own_source_contradicts: unverified
+own_source_contradiction_count: 0
 evidence_scope: null
 confidence: null
 timing_vs_field: null
@@ -31,6 +33,7 @@ tags:
 - **First Asserted:** `2011–2015` (date_range) — Latest cited ref Mar 2011 (hard floor); posted ©2015, Wayback first capture 2015-10-17 (hard ceiling).
 - **Citation Status:** `always_cited` (3 Peat-cited source(s) across 1 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
+- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
 ## Peat's Cited Sources
 - [[SRC-0052 - GADDUM (1953)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[serotonin-disease-aging-inflammation]]) — Verbatim text of Gaddum (1953) 15P was not directly retrievable from PubMed, PMC, OpenAlex, Wiley, or Internet Archive. Note that historical reviews (Green 2008 PMC2518468; Nichols 2016 PMC4813425) indicate 15P reported peripheral tissue antagonism, and Peat's exact verbatim quotation ('that the mental effects of lysergic acid diethylamide are due to interference with the normal action of this HT') actually originates from Amin, Crawford & Gaddum (1954, J Physiol 126:596–618), not Gaddum (1953) 15P.

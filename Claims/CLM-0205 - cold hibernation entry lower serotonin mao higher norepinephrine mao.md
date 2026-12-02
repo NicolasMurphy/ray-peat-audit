@@ -6,6 +6,8 @@ biological_context: mammalian_general
 verification_status: verified
 phenomenon_status: partially_confirmed
 mechanism_status: none_proposed
+own_source_contradicts: "no"
+own_source_contradiction_count: 0
 evidence_scope: animal_in_vivo
 confidence: high
 timing_vs_field: divergent_no_consensus
@@ -31,6 +33,7 @@ tags:
 - **First Asserted:** `2011–2015` (date_range) — Latest cited ref Mar 2011 (hard floor); posted ©2015, Wayback first capture 2015-10-17 (hard ceiling).
 - **Citation Status:** `inferred_only` (1 Peat-cited source(s) across 1 article(s))
 - **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `none_proposed` | **Timing vs. Field:** `divergent_no_consensus`
+- **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
 
 ## Verdict Analysis
 ### Phenomenon

@@ -67,18 +67,60 @@ def commit_source_audits(path: pathlib.Path) -> None:
                     ),
                 )
             for cf in s.get("claim_fidelities") or []:
+                fid = cf["citation_fidelity"]
+                axis = cf.get("contradiction_axis", "none")
+                if fid == "contradicts" and axis == "none":
+                    raise ValueError(f"{sid} -> {cf['claim_id']}: citation_fidelity='contradicts' requires contradiction_axis in ('phenomenon','mechanism','both')")
                 conn.execute(
                     """
                     UPDATE claim_source_links
-                    SET citation_fidelity = ?, fidelity_note = ?
+                    SET citation_fidelity = ?, contradiction_axis = ?, fidelity_note = ?
                     WHERE source_id = ? AND claim_id = ?
                     """,
-                    (cf["citation_fidelity"], cf.get("fidelity_note"), sid, cf["claim_id"]),
+                    (fid, axis, cf.get("fidelity_note"), sid, cf["claim_id"]),
                 )
         conn.commit()
         print(f"Committed {len(records)} source audits from {path.name}.")
     finally:
         conn.close()
+
+
+def _recompute_own_source_contradiction(conn, claim_id: str, explicit_note: str | None = None) -> None:
+    links = conn.execute(
+        "SELECT source_id, contradiction_axis, fidelity_note FROM claim_source_links WHERE claim_id = ?",
+        (claim_id,),
+    ).fetchall()
+    by_src: dict[str, tuple[str, str | None]] = {}
+    for lk in links:
+        sid, ax, fn = lk["source_id"], lk["contradiction_axis"], lk["fidelity_note"]
+        if sid not in by_src or (by_src[sid][0] == "none" and ax != "none"):
+            by_src[sid] = (ax, fn)
+    if not by_src:
+        status, cnt, note = "not_applicable", 0, None
+    else:
+        real = [(sid, ax, fn) for sid, (ax, fn) in by_src.items() if ax != "none"]
+        if not real:
+            status, cnt, note = "no", 0, None
+        else:
+            axes = {ax for _, ax, _ in real}
+            if "both" in axes or ("phenomenon" in axes and "mechanism" in axes):
+                status = "contradicts_both"
+            elif "phenomenon" in axes:
+                status = "contradicts_phenomenon"
+            else:
+                status = "contradicts_mechanism"
+            cnt = len(real)
+            note = explicit_note or " ".join(f"[{sid}] {fn}" for sid, _, fn in real if fn)
+    conn.execute(
+        """
+        UPDATE claims
+        SET own_source_contradicts = ?,
+            own_source_contradiction_count = ?,
+            own_source_contradiction_note = COALESCE(?, own_source_contradiction_note)
+        WHERE claim_id = ?
+        """,
+        (status, cnt, note, claim_id),
+    )
 
 
 def commit_claim_verdicts(path: pathlib.Path, export: bool = True) -> None:
@@ -131,6 +173,7 @@ def commit_claim_verdicts(path: pathlib.Path, export: bool = True) -> None:
                     cid,
                 ),
             )
+            _recompute_own_source_contradiction(conn, cid, rec.get("own_source_contradiction_note"))
             conn.execute("DELETE FROM verification_evidence WHERE claim_id = ?", (cid,))
             for ev in rec.get("evidence") or []:
                 conn.execute(

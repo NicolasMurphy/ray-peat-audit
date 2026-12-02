@@ -6,6 +6,8 @@ biological_context: mammalian_general
 verification_status: unverified
 phenomenon_status: null
 mechanism_status: null
+own_source_contradicts: unverified
+own_source_contradiction_count: 0
 evidence_scope: null
 confidence: null
 timing_vs_field: null
@@ -32,6 +34,7 @@ tags:
 - **First Asserted:** `2000–2012` (date_range) — Earliest in serotonin-depression-aggression (floor Jul 2000, Wayback 2012-06-13); repeated in serotonin-disease-aging-inflammation.
 - **Citation Status:** `mixed` (2 Peat-cited source(s) across 2 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
+- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
 ## Peat's Cited Sources
 - [[SRC-0046 - Farmer (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])

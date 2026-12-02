@@ -6,6 +6,8 @@ biological_context: human_clinical
 verification_status: verified
 phenomenon_status: partially_confirmed
 mechanism_status: none_proposed
+own_source_contradicts: "no"
+own_source_contradiction_count: 0
 evidence_scope: human_rct_or_regulator
 confidence: medium
 timing_vs_field: concurrent
@@ -31,6 +33,7 @@ tags:
 - **First Asserted:** `2001–2006` (date_range) — Latest cited ref Oct 2001 (hard floor); Wayback first capture 2006-07-16 & ©2006 (hard ceiling).
 - **Citation Status:** `always_cited` (1 Peat-cited source(s) across 1 article(s))
 - **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `none_proposed` | **Timing vs. Field:** `concurrent`
+- **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
 
 ## Verdict Analysis
 ### Phenomenon

@@ -6,6 +6,8 @@ biological_context: rodent_experimental
 verification_status: verified
 phenomenon_status: partially_confirmed
 mechanism_status: none_proposed
+own_source_contradicts: contradicts_phenomenon
+own_source_contradiction_count: 1
 evidence_scope: animal_in_vivo
 confidence: high
 timing_vs_field: concurrent
@@ -31,6 +33,7 @@ tags:
 - **First Asserted:** `2000–2012` (date_range) — Cites Boston Globe May 2000 & FDA Sarafem approval Jul 2000 (hard floor, likely ~2000 newsletter); posted ©2012, Wayback first capture 2012-06-13 (hard web ceiling).
 - **Citation Status:** `always_cited` (2 Peat-cited source(s) across 1 article(s))
 - **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `none_proposed` | **Timing vs. Field:** `concurrent`
+- **Own Cited Source Contradicts Claim:** `contradicts_phenomenon` (`1` contradicting source(s)) — Ieni & Thurmond (1985), explicitly cited by Peat for elevated serotonin increasing aggressiveness, actually found that elevating serotonin with 5-HTP (100 mg/kg) INHIBITED maternal fighting (increasing attack latency and reducing attack frequency).
 
 ## Verdict Analysis
 ### Phenomenon
@@ -58,7 +61,7 @@ Although Peat misrepresented Ieni & Thurmond (1985) and extrapolated from McMill
 - [Duke et al. (2013), Psychol Bull](https://pubmed.ncbi.nlm.nih.gov/23379963/) (PMID:23379963, DOI:10.1037/a0031544) — `systematic_review_or_meta` / `qualifies_phenomenon`: Meta-analysis of 175 human samples (n>6,500) finding a small overall inverse serotonin–aggression correlation (r = -0.12) with major heterogeneity, calling for revision of simplistic deficiency models.
 
 ## Peat's Cited Sources
-- [[SRC-0025 - Ieni (1985)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `misrepresents`, in [[serotonin-depression-aggression]]) — Peat explicitly cited Ieni & Thurmond (1985) to support 'increased serotonin is associated with certain types of increased aggressiveness,' whereas the paper actually found the opposite when raising serotonin: administering the 5-HT precursor 5-HTP (100 mg/kg) INHIBITED maternal fighting (increased attack latency and decreased attack frequency). Both raising (5-HTP) and lowering/blocking (PCPA, antagonists) serotonin suppressed maternal aggression.
+- [[SRC-0025 - Ieni (1985)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `contradicts/phenomenon`, in [[serotonin-depression-aggression]]) — Peat explicitly cited Ieni & Thurmond (1985) to support 'increased serotonin is associated with certain types of increased aggressiveness,' whereas the paper actually found the opposite when raising serotonin: administering the 5-HT precursor 5-HTP (100 mg/kg) INHIBITED maternal fighting (increased attack latency and decreased attack frequency). Both raising (5-HTP) and lowering/blocking (PCPA, antagonists) serotonin suppressed maternal aggression.
 - [[SRC-0026 - McMillen (1987)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[serotonin-depression-aggression]]) — McMillen et al. (1987) did not measure elevated serotonin in aggressive mice or show that raising serotonin increased aggressiveness; they showed that inhibiting dorsal raphe 5-HT firing with gepirone (a 5-HT1A partial agonist) reduced isolation-induced aggression, from which Peat infers that increased serotonin drives aggression.
 
 ## Wording Variants & Article Occurrences

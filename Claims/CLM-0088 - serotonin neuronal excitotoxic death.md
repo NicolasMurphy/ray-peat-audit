@@ -6,6 +6,8 @@ biological_context: cellular_in_vitro
 verification_status: verified
 phenomenon_status: partially_confirmed
 mechanism_status: wrong_mechanism
+own_source_contradicts: "no"
+own_source_contradiction_count: 0
 evidence_scope: animal_in_vivo
 confidence: high
 timing_vs_field: divergent_no_consensus
@@ -31,6 +33,7 @@ tags:
 - **First Asserted:** `2000–2012` (date_range) — Cites Boston Globe May 2000 & FDA Sarafem approval Jul 2000 (hard floor, likely ~2000 newsletter); posted ©2012, Wayback first capture 2012-06-13 (hard web ceiling).
 - **Citation Status:** `inferred_only` (3 Peat-cited source(s) across 1 article(s))
 - **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `wrong_mechanism` | **Timing vs. Field:** `divergent_no_consensus`
+- **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
 
 ## Verdict Analysis
 ### Phenomenon
