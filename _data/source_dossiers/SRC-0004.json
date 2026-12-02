@@ -1,50 +1,96 @@
 {
   "source_id": "SRC-0004",
-  "dependent_claim_count": 4,
-  "sole_source_claim_count": 1,
+  "dependent_claim_count": 3,
+  "sole_source_claim_count": 0,
   "canonical_citation": "Koren-Schwartzer (1994). Serotonin-induced decrease in brain ATP, stimulation of brain anaerobic glycolysis and elevation of plasma hemoglobin; the protective action of calmodulin antagonists. General Pharmacology: The Vascular System.",
-  "pmid": null,
+  "pmid": "7875554",
   "doi": "10.1016/0306-3623(94)90147-3",
   "pmcid": null,
   "source_type": "journal_article",
-  "language": "en",
+  "language": "eng",
   "region_note": null,
-  "pubmed": null,
-  "has_abstract": false,
+  "pubmed": {
+    "pmid": "7875554",
+    "doi": "10.1016/0306-3623(94)90147-3",
+    "pmcid": null,
+    "title": "Serotonin-induced decrease in brain ATP, stimulation of brain anaerobic glycolysis and elevation of plasma hemoglobin; the protective action of calmodulin antagonists.",
+    "journal": "General pharmacology",
+    "year": "1994",
+    "language": "eng",
+    "publication_types": [
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't"
+    ],
+    "mesh_terms": [
+      "Adenosine Triphosphate",
+      "Anaerobiosis",
+      "Animals",
+      "Brain",
+      "Calmodulin",
+      "Glycolysis",
+      "Hemoglobins",
+      "Phosphofructokinase-1",
+      "Rats",
+      "Serotonin",
+      "Serotonin Antagonists",
+      "Thioridazine",
+      "Trifluoperazine"
+    ],
+    "abstract": "1. Injection of serotonin (5-hydroxytryptamine) to rats, induced a dramatic fall in brain ATP level, accompanied by an increase in P(i). Concomitant to these changes, the activity of cytosolic phosphofructokinase, the rate-limiting enzyme of glycolysis, was significantly enhanced. Stimulation of anaerobic glycolysis was also reflected by a marked increase in lactate content in brain. 2. Brain glucose 1,6-bisphosphate level was decreased, whereas fructose 2,6-bisphosphate was unaffected by serotonin. 3. All these serotonin-induced changes in brain, which are characteristic for cerebral ischemia, were prevented by treatment with the calmodulin (CaM) antagonists, trifluoperazine or thioridazine. 4. Injection of serotonin also induced a marked elevation of plasma hemoglobin, reflecting lysed erythrocytes, which was also prevented by treatment with the CaM antagonists. 5. The present results suggest that CaM antagonists may be effective drugs in treatment of many pathological conditions and diseases in which plasma serotonin levels are known to increase.",
+    "has_abstract": true
+  },
+  "has_abstract": true,
   "dependent_claims": [
     {
       "claim_id": "CLM-0001",
       "article_id": "serotonin-depression-aggression",
       "attribution_type": "bibliography_inferred",
-      "canonical_statement": "Serotonin inhibits mitochondrial respiration and oxidative metabolism, reducing cellular ATP and energy production.",
-      "proposed_mechanism": "Direct inhibition of mitochondrial respiratory enzymes by serotonin impairs oxidative phosphorylation and lowers cellular ATP generation."
+      "canonical_statement": "Serotonin inhibits mitochondrial respiration and oxidative energy metabolism across tissues (including brain, liver, and skeletal muscle), reducing cellular ATP production.",
+      "proposed_mechanism": "Serotonin directly inhibits mitochondrial respiratory enzymes, impairs oxidative phosphorylation, and reduces tissue oxygen delivery via vasoconstriction."
     },
     {
-      "claim_id": "CLM-0061",
-      "article_id": "serotonin-depression-aggression",
+      "claim_id": "CLM-0001",
+      "article_id": "thyroid-insanities",
       "attribution_type": "bibliography_inferred",
-      "canonical_statement": "Serotonin and estrogen strongly affect bioenergetic processes in the liver and brain.",
-      "proposed_mechanism": null
+      "canonical_statement": "Serotonin inhibits mitochondrial respiration and oxidative energy metabolism across tissues (including brain, liver, and skeletal muscle), reducing cellular ATP production.",
+      "proposed_mechanism": "Serotonin directly inhibits mitochondrial respiratory enzymes, impairs oxidative phosphorylation, and reduces tissue oxygen delivery via vasoconstriction."
     },
     {
       "claim_id": "CLM-0088",
       "article_id": "serotonin-depression-aggression",
       "attribution_type": "bibliography_inferred",
-      "canonical_statement": "Excitotoxic death of nerve cells involves both limitation of cellular energy production and increased cellular activation, and serotonin causes both of these actions.",
-      "proposed_mechanism": "Serotonin simultaneously restricts mitochondrial/ATP energy production and promotes excitatory cellular activation."
+      "canonical_statement": "Excess serotonin causes neurological damage, nervous dystrophy, and excitotoxic neuronal death by simultaneously limiting cellular energy production and increasing cellular activation (synergizing with ammonia).",
+      "proposed_mechanism": "Serotonin simultaneously restricts mitochondrial/ATP energy production and increases excitatory activation—synergizing with neurotoxic stress amines like ammonia and histamine—to produce excitotoxic nerve injury."
     },
     {
       "claim_id": "CLM-0118",
       "article_id": "serotonin-depression-aggression",
       "attribution_type": "bibliography_inferred",
-      "canonical_statement": "Serotonin activates glycolysis, increasing lactic acid formation.",
-      "proposed_mechanism": null
+      "canonical_statement": "Serotonin activates glycolysis, increasing lactic acid formation, and excess lactic acid impairs efficient cellular energy production by interfering with mitochondrial respiration.",
+      "proposed_mechanism": "Serotonin shifts glucose catabolism toward anaerobic glycolysis and lactate accumulation, which in turn inhibits mitochondrial oxidative phosphorylation."
+    },
+    {
+      "claim_id": "CLM-0118",
+      "article_id": "lactate",
+      "attribution_type": "explicitly_cited",
+      "canonical_statement": "Serotonin activates glycolysis, increasing lactic acid formation, and excess lactic acid impairs efficient cellular energy production by interfering with mitochondrial respiration.",
+      "proposed_mechanism": "Serotonin shifts glucose catabolism toward anaerobic glycolysis and lactate accumulation, which in turn inhibits mitochondrial oxidative phosphorylation."
     }
   ],
   "raw_peat_refs": [
     {
       "article_id": "serotonin-depression-aggression",
       "ref_index": 4,
+      "raw_text": "Gen Pharmacol 1994 Oct;25(6):1257-1262. Serotonin-induced decrease in brain ATP, stimulation of brain anaerobic glycolysis and elevation of plasma hemoglobin; the protective action of calmodulin antagonists. Koren-Schwartzer N, Chen-Zion M, Ben-Porat H, Beitner R Department of Life Sciences, Bar-Ilan University, Ramat Gan, Israel. 1. Injection of serotonin (5-hydroxytryptamine) to rats, induced a dramatic fall in brain ATP level, accompanied by an increase in P(i). Concomitant to these changes, the activity of cytosolic phosphofructokinase, the rate-limiting enzyme of glycolysis, was significantly enhanced. Stimulation of anaerobic glycolysis was also reflected by a marked increase in lactate content in brain. 2. Brain glucose 1,6-bisphosphate level was decreased, whereas fructose 2,6-bisphosphate was unaffected by serotonin. 3. All these serotonin-induced changes in brain, which are characteristic for cerebral ischemia, were prevented by treatment with the calmodulin (CaM) antagonists, trifluoperazine or thioridazine. 4. Injection of serotonin also induced a marked elevation of plasma hemoglobin, reflecting lysed erythrocytes, which was also prevented by treatment with the CaM antagonists. 5. The present results suggest that CaM antagonists may be effective drugs in treatment of many pathological conditions and diseases in which plasma serotonin levels are known to increase."
+    },
+    {
+      "article_id": "lactate",
+      "ref_index": 31,
+      "raw_text": "Gen Pharmacol. 1994 Oct;25(6):1257-62. Serotonin-induced decrease in brain ATP, stimulation of brain anaerobic glycolysis and elevation of plasma hemoglobin; the protective action of calmodulin antagonists. Koren-Schwartzer N, Chen-Zion M, Ben-Porat H, Beitner R."
+    },
+    {
+      "article_id": "thyroid-insanities",
+      "ref_index": 1,
       "raw_text": "Gen Pharmacol 1994 Oct;25(6):1257-1262. Serotonin-induced decrease in brain ATP, stimulation of brain anaerobic glycolysis and elevation of plasma hemoglobin; the protective action of calmodulin antagonists. Koren-Schwartzer N, Chen-Zion M, Ben-Porat H, Beitner R Department of Life Sciences, Bar-Ilan University, Ramat Gan, Israel. 1. Injection of serotonin (5-hydroxytryptamine) to rats, induced a dramatic fall in brain ATP level, accompanied by an increase in P(i). Concomitant to these changes, the activity of cytosolic phosphofructokinase, the rate-limiting enzyme of glycolysis, was significantly enhanced. Stimulation of anaerobic glycolysis was also reflected by a marked increase in lactate content in brain. 2. Brain glucose 1,6-bisphosphate level was decreased, whereas fructose 2,6-bisphosphate was unaffected by serotonin. 3. All these serotonin-induced changes in brain, which are characteristic for cerebral ischemia, were prevented by treatment with the calmodulin (CaM) antagonists, trifluoperazine or thioridazine. 4. Injection of serotonin also induced a marked elevation of plasma hemoglobin, reflecting lysed erythrocytes, which was also prevented by treatment with the CaM antagonists. 5. The present results suggest that CaM antagonists may be effective drugs in treatment of many pathological conditions and diseases in which plasma serotonin levels are known to increase."
     }
   ]

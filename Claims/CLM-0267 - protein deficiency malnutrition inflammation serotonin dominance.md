@@ -12,14 +12,15 @@ own_source_contradiction_count: 0
 evidence_scope: null
 confidence: null
 timing_vs_field: null
-first_asserted_date: 2001–2006
+first_asserted_date: 2002–2006
 date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: inferred_only
-article_count: 1
-cited_source_count: 2
+article_count: 2
+cited_source_count: 3
 articles:
+  - "[[calcium]]"
   - "[[tryptophan-serotonin-aging]]"
 tags:
   - ray-peat-audit
@@ -31,17 +32,22 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Protein deficiency shifts tryptophan metabolism heavily toward serotonin synthesis, depleting non-serotonergic tryptophan pathways.
-- **First Asserted:** `2001–2006` (date_range) — Latest cited ref Oct 2001 (hard floor); Wayback first capture 2006-07-16 & ©2006 (hard ceiling).
-- **Citation Status:** `inferred_only` (2 Peat-cited source(s) across 1 article(s))
+- **First Asserted:** `2002–2006` (date_range) — Earliest Wayback verified in tryptophan-serotonin-aging (latest ref: 2006, copyright: 2006, Wayback: 2006-07-16); also asserted in 1 other article(s).
+- **Citation Status:** `inferred_only` (3 Peat-cited source(s) across 2 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
 ## Peat's Cited Sources
 - [[SRC-0136 - Miller (1977)]] (`bibliography_inferred`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[tryptophan-serotonin-aging]]) — No abstract or full text could be retrieved for Miller et al. (1977, PMID 922513) across PubMed, OpenAlex, and ScienceDirect; citation fidelity is therefore unretrievable. | No abstract or full text could be retrieved for Miller et al. (1977, PMID 922513) across PubMed, OpenAlex, and ScienceDirect (and Peat's own reference list provides only the title with no excerpt); citation fidelity is therefore unretrievable.
 - [[SRC-0137 - Miller (1977)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
+- [[SRC-0811 - Wilmer (2002)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[calcium]])
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[calcium]] (¶4, `bibliography_inferred`)
+> In an extreme protein deficiency, there is a shift towards inflammation, serotonin excess, and excessive clotting, which might be related to the effect of the milder, more common protein deficiency.
+- *Attribution note:* No inline citation; ref 72 (Wilmer & Magro 2002) links protein malnutrition and hypercoagulable states to calciphylaxis, while serotonin excess is asserted bare here; matches existing canonical thesis CLM-0267.
+
 #### [[tryptophan-serotonin-aging]] (¶10, `bibliography_inferred`)
 > Malnutrition, and specifically protein deficiency, produces an inflammatory state that involves extreme serotonin dominance.
 - *Attribution note:* Miller et al. (1977, refs 41 and 42) directly document elevated brain serotonin in developmentally protein-malnourished rats (though their titles do not address an inflammatory state).

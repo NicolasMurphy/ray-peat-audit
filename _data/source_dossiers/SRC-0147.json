@@ -1,7 +1,7 @@
 {
   "source_id": "SRC-0147",
-  "dependent_claim_count": 1,
-  "sole_source_claim_count": 1,
+  "dependent_claim_count": 2,
+  "sole_source_claim_count": 0,
   "canonical_citation": "Rose (1999). Dietary glycine prevents the development of liver tumors caused by the peroxisome proliferator WY-14,643. Carcinogenesis.",
   "pmid": "10545408",
   "doi": "10.1093/carcin/20.11.2075",
@@ -42,11 +42,18 @@
   "has_abstract": true,
   "dependent_claims": [
     {
-      "claim_id": "CLM-0317",
+      "claim_id": "CLM-0328",
       "article_id": "tryptophan-serotonin-aging",
       "attribution_type": "bibliography_inferred",
-      "canonical_statement": "Glycine protects against carcinogenesis.",
-      "proposed_mechanism": null
+      "canonical_statement": "Glycine exerts broad antiserotonin, anti-inflammatory, antitoxic, and cytoprotective actions—protecting against inflammation, shock, asthma, hypertension, neurological damage, toxin injury, and carcinogenesis.",
+      "proposed_mechanism": "Glycine inhibits serotonin-stimulated TNF production, suppresses serotonin synthesis in some contexts, and is potentiated by serotonin receptor antagonists."
+    },
+    {
+      "claim_id": "CLM-0642",
+      "article_id": "gelatin",
+      "attribution_type": "bibliography_inferred",
+      "canonical_statement": "When invasive cancers enzymatically degrade extracellular collagen, breakdown factors—including glycine itself—suppress tumor invasiveness, inhibit angiogenesis (via endothelial glycine-gated chloride channels), and exert non-toxic antitumor protection in cancers such as liver cancer and melanoma (assuming intact renal ammonia clearance).",
+      "proposed_mechanism": "Collagen breakdown releases anti-invasive matrix factors, and glycine activates endothelial glycine-gated chloride channels to inhibit endothelial cell proliferation and tumor angiogenesis (without systemic toxicity when kidneys can clear amino-acid-derived ammonia)."
     }
   ],
   "raw_peat_refs": [
@@ -54,6 +61,11 @@
       "article_id": "tryptophan-serotonin-aging",
       "ref_index": 52,
       "raw_text": "Carcinogenesis 1999 Nov;20(11):2075-81. Dietary glycine prevents the development of liver tumors caused by the peroxisome proliferator WY-14,643. Rose ML, Cattley RC, Dunn C, Wong V, Li X, Thurman RG."
+    },
+    {
+      "article_id": "gelatin",
+      "ref_index": 9,
+      "raw_text": "Carcinogenesis. 1999; 20:2075-2081. Dietary glycine prevents the development of liver tumors caused by the peroxisome proliferator WY-14, 643. Rose ML, Cattley RC, Dunn C, et al."
     }
   ]
 }

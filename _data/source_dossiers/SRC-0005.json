@@ -1,6 +1,6 @@
 {
   "source_id": "SRC-0005",
-  "dependent_claim_count": 2,
+  "dependent_claim_count": 3,
   "sole_source_claim_count": 2,
   "canonical_citation": "Herneth (1998). Role of tryptophan in the elevated serotonin-turnover in hepatic encephalopathy. Journal of Neural Transmission.",
   "pmid": null,
@@ -13,11 +13,11 @@
   "has_abstract": false,
   "dependent_claims": [
     {
-      "claim_id": "CLM-0062",
-      "article_id": "serotonin-depression-aggression",
+      "claim_id": "CLM-0011",
+      "article_id": "thyroid-insanities",
       "attribution_type": "bibliography_inferred",
-      "canonical_statement": "Liver disease can increase the brain's exposure to serotonin, ammonia, and histamine.",
-      "proposed_mechanism": null
+      "canonical_statement": "Serotonin functions alongside histamine as a pro-inflammatory stress mediator (released from mast cells and platelets) that drives inflammation, edema, bronchoconstriction/asthma, urticaria, immunosuppression, alcohol-induced GI injury, and shock.",
+      "proposed_mechanism": "Mast-cell and platelet release of serotonin (alongside histamine) stimulates TNF production and inflammatory vascular/airway signaling that must be balanced by high-energy oxidative metabolism."
     },
     {
       "claim_id": "CLM-0133",
@@ -25,6 +25,13 @@
       "attribution_type": "bibliography_inferred",
       "canonical_statement": "Branched-chain amino acids (BCAAs) exhibit anti-serotonin activity by competing with tryptophan for entry into cells.",
       "proposed_mechanism": "Large neutral amino acids compete with tryptophan for cellular transport, decreasing tryptophan availability for serotonin synthesis."
+    },
+    {
+      "claim_id": "CLM-0227",
+      "article_id": "serotonin-depression-aggression",
+      "attribution_type": "bibliography_inferred",
+      "canonical_statement": "Poor nutrition, hypothyroidism, and liver disease impair hepatic detoxification of bacterial endotoxin and serotonin, increasing systemic and brain exposure to neurotoxic serotonin, ammonia, and histamine.",
+      "proposed_mechanism": "Metabolic/nutritional liver impairment disables normal hepatic clearance of gut-derived endotoxin and amines, allowing systemic and cerebral spillover."
     }
   ],
   "raw_peat_refs": [
@@ -32,6 +39,11 @@
       "article_id": "serotonin-depression-aggression",
       "ref_index": 5,
       "raw_text": "J Neural Transm 1998;105(8-9):975-86. Role of tryptophan in the elevated serotonin-turnover in hepatic encephalopathy. Herneth AM, Steindl P, Ferenci P, Roth E, Hortnagl H Department of Internal Medicine IV, Gastroenterology and Hepatology, University of Vienna, Austria. The increase of the brain levels of 5-hydroxyindoleacetic acid (5-HIAA) in hepatic encephalopathy (HE) suggests an increased turnover of serotonin (5-HT). To study the role of tryptophan on the increased brain 5-HT metabolism in HE, we attempted to monitor brain levels of tryptophan in rats with thioacetamide-induced acute liver failure by intravenous infusion of branched-chain amino acids (BCAA). The effect of this treatment on 5-HT synthesis and metabolism was investigated in five brain areas. BCAA-infusions (1 and 2 gm/kg/24 h) increased the ratio BCAA/aromatic amino acids in plasma two- and fourfold, respectively, and lowered both plasma and brain levels of tryptophan. At the higher BCAA-dose all parameters suggesting an altered brain 5-HT metabolism (increased brain levels of 5-HT and 5-HIAA, increased 5-HIAA/5-HT ratio) were almost completely normalized. These results provide further evidence for the role of tryptophan in the elevation of brain 5-HT metabolism and for a potential role of BCAA in the treatment of HE."
+    },
+    {
+      "article_id": "thyroid-insanities",
+      "ref_index": 16,
+      "raw_text": "J Neural Transm 1998;105(8-9):975-86. Role of tryptophan in the elevated serotonin-turnover in hepatic encephalopathy. Herneth AM, Steindl P, Ferenci P, Roth E, Hortnagl H. \"The increase of the brain levels of 5-hydroxyindoleacetic acid (5-HIAA) in hepatic encephalopathy (HE) suggests an increased turnover of serotonin (5-HT).\""
     }
   ]
 }

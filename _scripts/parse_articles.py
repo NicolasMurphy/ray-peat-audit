@@ -164,11 +164,29 @@ def extract_content_window(html_text: str) -> str:
 def parse_article_html(article_id: str, html_text: str) -> dict[str, Any]:
     window = extract_content_window(html_text)
 
-    # Locate reference section divider
-    ref_div = re.search(
-        r"(?:<p[^>]*>\s*(?:<[^>]+>\s*)*|\s|&nbsp;|<br\s*/?>)(REFERENCES|SOME NOTES AND SOURCES|References)\b",
-        window,
+    # Locate standalone reference section heading robustly across varied HTML wrappers
+    ref_matches = list(
+        re.finditer(
+            r"(?:>|\n|&nbsp;|\s)(?:<[^>]{1,120}>\s*)*"
+            r"(REFERENCES|SOME NOTES AND SOURCES|BIBLIOGRAPHY|References)\s*:?"
+            r"(?:\s*</[^>]{1,40}>)*"
+            r"(?=\s|&nbsp;|<|$)",
+            window,
+        )
     )
+    min_pos = int(len(window) * 0.20)
+    valid_refs = [m for m in ref_matches if m.start() >= min_pos]
+    # Filter out false hits where lowercase 'References' appears mid-sentence (preceded by a lowercase word)
+    clean_refs = []
+    for m in valid_refs:
+        if m.group(1).isupper():
+            clean_refs.append(m)
+        else:
+            prev_txt = strip_tags(window[max(0, m.start() - 30) : m.start()])
+            if not prev_txt or prev_txt[-1] in ".!?:;":
+                clean_refs.append(m)
+    upper_refs = [m for m in clean_refs if m.group(1).isupper()]
+    ref_div = upper_refs[0] if upper_refs else (clean_refs[0] if clean_refs else None)
     if ref_div:
         body_html = window[: ref_div.start()]
         refs_html = window[ref_div.end() :]
@@ -197,13 +215,13 @@ def parse_article_html(article_id: str, html_text: str) -> dict[str, Any]:
     # First trim trailing copyright footer
     refs_html = re.sub(r"(?:©|&copy;|ï¿½)\s*Ray Peat[\s\S]*$", "", refs_html, flags=re.I)
 
-    # Decide whether refs_html uses single <br> between entries
-    p_count = len(re.findall(r"<p\b", refs_html, re.I))
+    # Decide whether refs_html uses <p>, <blockquote>, <br><br>, or single <br> between entries
+    p_count = len(re.findall(r"<(?:p|blockquote)\b", refs_html, re.I))
     brbr_count = len(re.findall(r"<br\s*/?>\s*(?:&nbsp;|\s)*<br\s*/?>", refs_html, re.I))
     single_br_count = len(re.findall(r"<br\s*/?>", refs_html, re.I))
 
-    if p_count >= 15:
-        raw_ref_chunks = re.split(r"(?:</p\s*>|<p\b[^>]*>)", refs_html, flags=re.I)
+    if p_count >= 10:
+        raw_ref_chunks = re.split(r"(?:</(?:p|blockquote)\s*>|<(?:p|blockquote)\b[^>]*>)", refs_html, flags=re.I)
     elif brbr_count >= 15:
         # Also split single <br> when a new citation clearly starts on the next line (like Bethea -> Bowman)
         raw_ref_chunks = re.split(r"(?:<br\s*/?>\s*(?:&nbsp;|\s)*<br\s*/?>|</p\s*>|<p\b[^>]*>)", refs_html, flags=re.I)
@@ -285,42 +303,51 @@ def run() -> None:
 
     conn = get_conn()
     try:
-        rows = conn.execute("SELECT article_id, raw_html_path FROM articles ORDER BY article_id").fetchall()
+        rows = conn.execute("SELECT article_id, raw_html_path, extraction_status FROM articles ORDER BY article_id").fetchall()
+        total_refs = 0
+        total_words = 0
         for row in rows:
             aid = row["article_id"]
             html_path = ROOT / row["raw_html_path"]
+            if html_path.suffix.lower() == ".pdf":
+                print(f"{aid}: [PDF skipped by HTML parser — will parse via PDF extractor]")
+                continue
             parsed = parse_article_html(aid, html_path.read_text(encoding="utf-8"))
             out_path = parsed_dir / f"{aid}.json"
             out_path.write_text(json.dumps(parsed, indent=2, ensure_ascii=False), encoding="utf-8")
 
-            conn.execute("DELETE FROM article_references WHERE article_id = ?", (aid,))
-            for r in parsed["references"]:
-                conn.execute(
-                    """
-                    INSERT INTO article_references
-                        (article_id, ref_index, raw_text, parsed_authors, parsed_year, parsed_journal, parsed_title)
-                    VALUES (?, ?, ?, ?, ?, ?, ?)
-                    """,
-                    (
-                        aid,
-                        r["ref_index"],
-                        r["raw_text"],
-                        r["parsed_authors"],
-                        r["parsed_year"],
-                        r["parsed_journal"],
-                        r["parsed_title"],
-                    ),
-                )
+            # Preserve existing canonical_source_id links on already-canonicalized articles!
+            existing_count = conn.execute(
+                "SELECT COUNT(*) FROM article_references WHERE article_id = ? AND canonical_source_id IS NOT NULL",
+                (aid,),
+            ).fetchone()[0]
+            if existing_count == 0:
+                conn.execute("DELETE FROM article_references WHERE article_id = ?", (aid,))
+                for r in parsed["references"]:
+                    conn.execute(
+                        """
+                        INSERT INTO article_references
+                            (article_id, ref_index, raw_text, parsed_authors, parsed_year, parsed_journal, parsed_title)
+                        VALUES (?, ?, ?, ?, ?, ?, ?)
+                        """,
+                        (
+                            aid,
+                            r["ref_index"],
+                            r["raw_text"],
+                            r["parsed_authors"],
+                            r["parsed_year"],
+                            r["parsed_journal"],
+                            r["parsed_title"],
+                        ),
+                    )
             conn.execute(
                 "UPDATE articles SET latest_cited_year = ? WHERE article_id = ?",
                 (parsed["latest_cited_year"], aid),
             )
-            print(
-                f"{aid}: body_paragraphs={parsed['body_paragraph_count']}, "
-                f"body_words={parsed['body_word_count']}, refs={parsed['reference_count']}, "
-                f"notes={len(parsed['notes'])}, latest_cited_year={parsed['latest_cited_year']}"
-            )
+            total_refs += parsed["reference_count"]
+            total_words += parsed["body_word_count"]
         conn.commit()
+        print(f"Parsed {len(rows)} articles | total_body_words={total_words:,} | total_parsed_refs={total_refs:,}")
     finally:
         conn.close()
 

@@ -1,0 +1,40 @@
+---
+type: source
+source_id: SRC-0367
+first_author: Grishko
+year: 1999
+journal_or_venue: Nucleic acids research
+source_type: journal_article
+doi: 10.1093/nar/27.22.4510
+pmid: 10536162
+pmcid: PMC148736
+canonical_url: "https://pubmed.ncbi.nlm.nih.gov/10536162/"
+language: eng
+region_note: null
+resolution_method: pubmed
+retrieval_status: pending
+dependent_claim_count: 1
+sole_source_claim_count: 0
+listed_in_article_count: 1
+tags:
+  - ray-peat-audit
+  - source
+  - journal_article
+---
+
+# SRC-0367: Grishko (1999). Nitric oxide-induced damage to mtDNA and its subsequent repair. Nucleic acids research.
+
+## Bibliographic Metadata
+- **Authors:** Grishko VI, Druzhyna N, LeDoux SP, Wilson GL
+- **Year:** `1999` | **Venue:** Nucleic acids research
+- **Identifiers:** PMID `10536162` | DOI `10.1093/nar/27.22.4510` | PMCID `PMC148736`
+- **URL:** https://pubmed.ncbi.nlm.nih.gov/10536162/
+- **Retrieval Status:** `pending` (resolved via `pubmed`)
+- **Language / Region:** eng / Standard
+- **Citation Graph Centrality:** `1` dependent claims (`0` sole-source), listed in `1` article(s)
+
+## Dependent Claims
+- [[CLM-0407 - physiological stress causes repairable mitochondrial dna d]] (`bibliography_inferred`, fidelity: `pending`, in [[mitochondria-mortality]])
+
+## Raw Citations in Peat's Articles
+- [[mitochondria-mortality]] (ref #19): Nucleic Acids Res 1999 Nov 15;27(22):4510-6. Nitric oxide-induced damage to mtDNA and its subsequent repair. Grishko VI, Druzhyna N, LeDoux SP, Wilson GL.

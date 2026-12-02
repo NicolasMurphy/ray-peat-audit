@@ -12,16 +12,17 @@ own_source_contradiction_count: 0
 evidence_scope: human_rct_or_regulator
 confidence: high
 timing_vs_field: divergent_no_consensus
-first_asserted_date: 2001–2006
+first_asserted_date: 2005–2006
 date_precision: date_range
 field_first_primary_year: 1973
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 2
-cited_source_count: 8
+article_count: 3
+cited_source_count: 9
 articles:
   - "[[serotonin-disease-aging-inflammation]]"
   - "[[tryptophan-serotonin-aging]]"
+  - "[[unsaturatedfats]]"
 tags:
   - ray-peat-audit
   - claim
@@ -32,8 +33,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Free fatty acids (especially PUFAs) displace albumin-bound tryptophan, increasing free plasma tryptophan transport across the blood-brain barrier and upregulating tryptophan hydroxylase-mediated serotonin synthesis.
-- **First Asserted:** `2001–2006` (date_range) — Earliest verified in tryptophan-serotonin-aging (floor Oct 2001, Wayback 2006-07-16); repeated in serotonin-disease-aging-inflammation.
-- **Citation Status:** `mixed` (8 Peat-cited source(s) across 2 article(s))
+- **First Asserted:** `2005–2006` (date_range) — Earliest Wayback verified in tryptophan-serotonin-aging (latest ref: 2006, copyright: 2006, Wayback: 2006-07-16); also asserted in 2 other article(s).
+- **Citation Status:** `mixed` (9 Peat-cited source(s) across 3 article(s))
 - **Phenomenon Verdict:** `mixed_or_contested` | **Mechanism Verdict:** `partially_right` | **Timing vs. Field:** `divergent_no_consensus`
 - **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
 
@@ -80,6 +81,7 @@ The fatty acid–albumin–free tryptophan hypothesis originated nearly three de
 - [[SRC-0128 - Levine (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
 - [[SRC-0157 - Str (1999)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
 - [[SRC-0102 - B (2001)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
+- [[SRC-1512 - Yang (2003)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
 - [[SRC-0075 - McNamara (2009)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
 
 ## Wording Variants & Adduced Evidence Occurrences
@@ -100,6 +102,11 @@ The fatty acid–albumin–free tryptophan hypothesis originated nearly three de
 - *Local mechanism phrasing:* Free fatty acids liberate bound tryptophan from serum albumin, elevating free plasma tryptophan available for transport across the blood-brain barrier into brain serotonin synthesis.
 - *Attribution note:* Directly supported by Anon (1997, ref 12: lipolysis-elicited FFAs displace tryptophan from albumin, raising free tryptophan, brain uptake, and 5-HT synthesis) and Knott, Hutson, and Curzon (1977, ref 30: plasma UFA rise elevates free tryptophan, brain tryptophan, and 5-HIAA).
 - *Canonicalization note:* SDAI-090 (PUFAs promote brain tryptophan uptake and conversion to serotonin), TSA-024 (circulating free fatty acids increase brain tryptophan uptake and serotonin formation), and TSA-126 (free fatty acids, particularly PUFAs, displace tryptophan from serum albumin to raise brain tryptophan uptake and serotonin synthesis) assert the same mechanistic pathway across two articles and as a within-article elaboration in TSA.
+
+#### [[unsaturatedfats]] (¶28, `asserted_bare`)
+> The polyunsaturated fatty acids themselves directly contribute to the formation of serotonin, for example by increasing the ability of tryptophan to enter the brain.
+- *Local mechanism phrasing:* PUFAs increase tryptophan entry into the brain to boost serotonin formation, act directly on serotonergic nerves (modifying sensitivity to serotonin-acting anesthetics), and displace oleic acid required to form the antiserotonin sleep promoter oleamide.
+- *Attribution note:* Asserted directly without citation in para 28.
 
 ### Adduced Evidence & Single-Study Citations Collapsed Under This Thesis
 #### [[serotonin-disease-aging-inflammation]] (¶31, `explicitly_cited`, collapsed from `CLM-0231`)
@@ -124,6 +131,25 @@ The fatty acid–albumin–free tryptophan hypothesis originated nearly three de
 - *Local mechanism phrasing:* Darkness increases free fatty acid release, which promotes tryptophan liberation and serotonin synthesis.
 - *Attribution note:* Hery et al. (1977, ref 28) shows maximal free and total serum tryptophan and brain tryptophan during the dark phase in rats, and Levine and Duffy (1998, ref 33) shows elevated L-tryptophan during Alaskan winter darkness (neither abstract mentions free fatty acids).
 - *Collapse note:* Re-grained from CLM-0352: Trigger instantiation (Hery 1977, Levine 1998: darkness raising FFAs -> tryptophan liberation and serotonin synthesis) supporting CLM-0002.
+
+#### [[unsaturatedfats]] (¶35, `vague_attribution`)
+> Although the interplay of the various types of nerve is very complex, a variety of experiments suggest that the PUFA are acting directly on serotonergic nerves, rather than just increasing the conversion of tryptophan to serotonin.
+- *Local mechanism phrasing:* Direct action of PUFAs on serotonergic neural activity.
+- *Attribution note:* Refers vaguely to 'a variety of experiments' without citation.
+
+#### [[unsaturatedfats]] (¶36, `asserted_bare`)
+> For example, a deficiency of the so-called essential fatty acids, EFA, makes animals more sensitive to some anesthetics, and more resistant to others. It makes them resistant to the anesthetics that act by promoting the actions of serotonin
+- *Local mechanism phrasing:* Absence of PUFAs blunts serotonergic anesthetic signaling.
+- *Attribution note:* Asserted without citation.
+
+#### [[unsaturatedfats]] (¶37, `explicitly_cited`)
+> The amide of oleic acid is a sleep promoter, with apparent antiserotonin activity (Yang, et al., 2003), and since oleic acid tends to be displaced by diets high in PUFA, this suggests another way in which the highly unsaturated fatty acids could promote serotonin's effects.
+- *Local mechanism phrasing:* Displacing endogenous oleic acid reduces antiserotonin oleamide signaling.
+- *Attribution note:* Explicitly cites Yang et al. (2003) inline; absent from bottom bibliography.
+
+#### [[unsaturatedfats]] (¶51, `vague_attribution`)
+> the results of many recent publications make it look as though serotonin interacts harmfully with the EFA in most of these situations.
+- *Attribution note:* Refers vaguely to 'many recent publications' without citation.
 
 ## Related Claims
 - `upstream_of` → [[CLM-0012 - serotonin stimulates acth cortisol secretion]] (Elevated serotonin drives ACTH and cortisol secretion.)

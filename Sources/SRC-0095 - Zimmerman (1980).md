@@ -13,9 +13,9 @@ language: eng
 region_note: null
 resolution_method: pubmed
 retrieval_status: pending
-dependent_claim_count: 0
+dependent_claim_count: 1
 sole_source_claim_count: 0
-listed_in_article_count: 1
+listed_in_article_count: 2
 tags:
   - ray-peat-audit
   - source
@@ -31,10 +31,11 @@ tags:
 - **URL:** https://pubmed.ncbi.nlm.nih.gov/6255002/
 - **Retrieval Status:** `pending` (resolved via `pubmed`)
 - **Language / Region:** eng / Standard
-- **Citation Graph Centrality:** `0` dependent claims (`0` sole-source), listed in `1` article(s)
+- **Citation Graph Centrality:** `1` dependent claims (`0` sole-source), listed in `2` article(s)
 
 ## Dependent Claims
-- _Background bibliography entry (not directly mapped to an extracted body claim)_
+- [[CLM-0541 - pth excess drives calcium influx hormonal inflammatory cas]] (`bibliography_inferred`, fidelity: `pending`, in [[calcium]])
 
 ## Raw Citations in Peat's Articles
+- [[calcium]] (ref #76): J Clin Endocrinol Metab 1980 Dec;51(6):1274-8. Serotonin stimulates adenosine 3',5'-monophosphate accumulation in parathyroid adenoma. Zimmerman D, Abboud HE, George LE, Edis AJ, Dousa TP. Since cAMP acts as a mediator of parathyroid hormone (PTH) release, our results suggest that serotonin could be one of the factors regulating PTH secretion and/or contributing to PTH hypersecretion in various forms of primary hyperparathyroidism.
 - [[serotonin-disease-aging-inflammation]] (ref #69): J Clin Endocrinol Metab. 1980 Dec;51(6):1274-8. Serotonin stimulates adenosine 3',5'- monophosphate accumulation in parathyroid adenoma. Zimmerman D, Abboud HE, George LE, Edis AJ, Dousa TP.

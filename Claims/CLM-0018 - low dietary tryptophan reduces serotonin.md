@@ -12,14 +12,15 @@ own_source_contradiction_count: 0
 evidence_scope: human_rct_or_regulator
 confidence: high
 timing_vs_field: citing_established
-first_asserted_date: 2001–2006
-date_precision: date_range
+first_asserted_date: 2006
+date_precision: wayback_upper_bound
 field_first_primary_year: 1971
 field_consensus_year: 1975
 citation_rollup: mixed
-article_count: 2
+article_count: 3
 cited_source_count: 4
 articles:
+  - "[[cancer-progesterone]]"
   - "[[serotonin-disease-aging-inflammation]]"
   - "[[tryptophan-serotonin-aging]]"
 tags:
@@ -32,8 +33,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Dietary tryptophan availability controls substrate supply for central and peripheral serotonin synthesis.
-- **First Asserted:** `2001–2006` (date_range) — Earliest verified in tryptophan-serotonin-aging (floor Oct 2001, Wayback 2006-07-16); repeated in serotonin-disease-aging-inflammation.
-- **Citation Status:** `mixed` (4 Peat-cited source(s) across 2 article(s))
+- **First Asserted:** `2006` (wayback_upper_bound) — Earliest Wayback verified in tryptophan-serotonin-aging (latest ref: 2006, copyright: 2006, Wayback: 2006-07-16); also asserted in 2 other article(s).
+- **Citation Status:** `mixed` (4 Peat-cited source(s) across 3 article(s))
 - **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `none_proposed` | **Timing vs. Field:** `citing_established`
 - **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
 
@@ -73,6 +74,11 @@ Precursor control of brain serotonin by plasma tryptophan and the tryptophan-to-
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[cancer-progesterone]] (¶68, `asserted_bare`)
+> the safe way to lower serotonin is to reduce the consumption of tryptophan, and to avoid excessive cortisol production (which mobilizes tryptophan from the muscles). Pregnenolone and sucrose tend to prevent over-production of cortisol.
+- *Local mechanism phrasing:* Reducing dietary tryptophan intake and suppressing cortisol (which otherwise mobilizes tryptophan from skeletal muscle) via pregnenolone and sucrose safely lowers serotonin.
+- *Attribution note:* Asserted directly without citation.
+
 #### [[serotonin-disease-aging-inflammation]] (¶31, `asserted_bare`, from `CLM-0230`)
 > An excess of tryptophan in the diet, especially with deficiencies of other nutrients, can combine with inflammation to increase serotonin.
 - *Attribution note:* Asserted bare without inline or bibliography citation.

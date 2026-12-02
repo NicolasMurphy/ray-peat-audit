@@ -12,14 +12,15 @@ own_source_contradiction_count: 0
 evidence_scope: null
 confidence: null
 timing_vs_field: null
-first_asserted_date: 2001–2006
+first_asserted_date: 2003–2006
 date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 1
+article_count: 2
 cited_source_count: 3
 articles:
+  - "[[gelatin]]"
   - "[[tryptophan-serotonin-aging]]"
 tags:
   - ray-peat-audit
@@ -31,8 +32,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** _None proposed_
-- **First Asserted:** `2001–2006` (date_range) — Latest cited ref Oct 2001 (hard floor); Wayback first capture 2006-07-16 & ©2006 (hard ceiling).
-- **Citation Status:** `mixed` (3 Peat-cited source(s) across 1 article(s))
+- **First Asserted:** `2003–2006` (date_range) — Earliest Wayback verified in tryptophan-serotonin-aging (latest ref: 2006, copyright: 2006, Wayback: 2006-07-16); also asserted in 1 other article(s).
+- **Citation Status:** `mixed` (3 Peat-cited source(s) across 2 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
@@ -43,6 +44,10 @@ tags:
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[gelatin]] (¶29, `asserted_bare`)
+> Used as a supplement, it has helped to promote recovery from strokes and seizures, and to improve learning and memory.
+- *Attribution note:* Asserted without inline citation or matching bottom-bibliography study on learning/memory.
+
 #### [[tryptophan-serotonin-aging]] (¶30, `explicitly_cited`)
 > Increased glycine improves learning (Handlemann, et al., 1989; File, et al., 1999)
 - *Attribution note:* Explicitly cites Handelmann et al. (1989, ref 23; spelled 'Handlemann' in prose) and File et al. (1999, ref 16); Kim and Smith (2000, ref 31: glycine enhances odor-conditioned learning in honey bees) is an additional bibliography-inferred match.

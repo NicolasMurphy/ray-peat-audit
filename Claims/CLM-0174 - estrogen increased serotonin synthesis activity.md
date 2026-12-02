@@ -12,16 +12,19 @@ own_source_contradiction_count: 0
 evidence_scope: null
 confidence: null
 timing_vs_field: null
-first_asserted_date: 2000–2012
+first_asserted_date: 2000–2007
 date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 2
-cited_source_count: 5
+article_count: 5
+cited_source_count: 10
 articles:
+  - "[[cancer-progesterone]]"
+  - "[[osteoporosis-aging]]"
   - "[[serotonin-depression-aggression]]"
   - "[[serotonin-disease-aging-inflammation]]"
+  - "[[thyroid-insanities]]"
 tags:
   - ray-peat-audit
   - claim
@@ -32,12 +35,17 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Estrogen upregulates rate-limiting serotonin synthesis enzymes (tryptophan hydroxylase), inhibits serotonin degradation by MAO-A, and activates mast cells to release serotonin and histamine.
-- **First Asserted:** `2000–2012` (date_range) — Earliest in serotonin-depression-aggression (floor Jul 2000, Wayback 2012-06-13); repeated in serotonin-disease-aging-inflammation.
-- **Citation Status:** `mixed` (5 Peat-cited source(s) across 2 article(s))
+- **First Asserted:** `2000–2007` (date_range) — Earliest Wayback verified in cancer-progesterone (latest ref: 2006, copyright: 2006, Wayback: 2007-12-29); also asserted in 4 other article(s).
+- **Citation Status:** `mixed` (10 Peat-cited source(s) across 5 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
 ## Peat's Cited Sources
+- [[SRC-0266 - Eidelman (1978)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[thyroid-insanities]])
+- [[SRC-0280 - Vaccari (1981)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[thyroid-insanities]])
+- [[SRC-0279 - Luine (1983)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[thyroid-insanities]])
+- [[SRC-0278 - Ichida (1984)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[thyroid-insanities]])
+- [[SRC-0277 - Youdim (1989)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[thyroid-insanities]])
 - [[SRC-0042 - Di (1983)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
 - [[SRC-0034 - Bethea (2000)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `supports`, in [[serotonin-disease-aging-inflammation]]) — Directly demonstrates that estradiol (and conjugated equine estrogens) strongly increases dorsal raphe TPH protein mass (4- to 6-fold) in ovariectomized macaques, expanding enzymatic capacity for central serotonin synthesis. | Directly demonstrates a 4- to 6-fold upregulation of dorsal raphe tryptophan hydroxylase (TPH) protein mass after 28-day estradiol administration in ovariectomized macaques.
 - [[SRC-0033 - Berman (2006)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[serotonin-disease-aging-inflammation]]) — Observed higher TPH-1 mRNA and protein in mouse trigeminal ganglia at high-estrogen proestrus versus diestrus, consistent with ovarian-cycle regulation, but 24-hour physiological 17beta-estradiol failed to increase TPH protein in primary rat trigeminal cultures and actual serotonin synthesis/activity was not measured.
@@ -46,6 +54,16 @@ tags:
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[cancer-progesterone]] (¶44, `asserted_bare`)
+> Another enzyme system that affects the body's reactions to stress and modifies processes of inflammation and growth, the monoamino-oxidases, is affected oppositely by estrogen and progesterone. Estrogen's effects are partly mediated by increased formation of serotonin, progesterone's, by decreasing it. Histamine is another promoter of inflammation that is increased by estrogen, decreased by progesterone.
+- *Local mechanism phrasing:* Estrogen alters monoamine oxidase activity to increase serotonin formation and also elevates pro-inflammatory histamine.
+- *Attribution note:* Asserted directly without citation in this essay.
+
+#### [[osteoporosis-aging]] (¶1, `asserted_bare`)
+> Estrogen increases serotonin, which besides promoting the secretion of prolactin, also stimulates the production of parathyroid hormone and cortisol, both of which remove calcium from bone, and contribute to the calcification of blood vessels.
+- *Local mechanism phrasing:* Estrogen elevates serotonin, which stimulates prolactin, parathyroid hormone, and cortisol secretion (removing calcium from bone and promoting arterial calcification) and activates carbonic anhydrase and osteoprotegerin.
+- *Attribution note:* Asserted directly without inline citation in this article; directly matches canonical thesis CLM-0174.
+
 #### [[serotonin-depression-aggression]] (¶15, `asserted_bare`, from `CLM-0056`)
 > Serotonin and histamine are increased by estrogen
 - *Attribution note:* Asserted bare without citation.
@@ -54,6 +72,11 @@ tags:
 #### [[serotonin-disease-aging-inflammation]] (¶8, `explicitly_cited`)
 > Since estrogen promotes serotonin, progesterone is likely to be the protective factor (Donner & Handa, 2009; Hiroi, et al., 2006; Berman, et al., 2006; Bethea, et al., 2000).
 - *Attribution note:* Explicitly cites Donner & Handa (2009) [15], Hiroi et al. (2006) [40], Berman et al. (2006) [5], and Bethea et al. (2000) [6] inline; Di Paolo et al. (1983) [14] in the bibliography also directly reports estradiol increasing brain serotonin content in ovariectomized rats.
+
+#### [[thyroid-insanities]] (¶8, `bibliography_inferred`)
+> Estrogen inhibits the enzyme monoamino oxidase (MAO), and is highly associated with increased serotonin activity.
+- *Local mechanism phrasing:* Estrogen inhibits monoamine oxidase (MAO) and other monoamine-degrading enzymes, increasing serotonin and adrenaline signaling and tissue sensitivity to serotonin.
+- *Attribution note:* Matched to bottom references [10] (Youdim 1989), [12] (Luine & Rhodes 1983), and [13] (Vaccari 1981) on estradiol inhibition of MAO, plus [9] (Eidelman 1978) and [11] (Ichida 1984) on estradiol potentiating vascular/uterine serotonin responses.
 
 ### Adduced Evidence & Single-Study Citations Collapsed Under This Thesis
 #### [[serotonin-depression-aggression]] (¶17, `asserted_bare`, collapsed from `CLM-0068`)
@@ -71,6 +94,10 @@ tags:
 > and it increases the enzymes that control the rate of serotonin synthesis.
 - *Attribution note:* No inline citation in P20, but Bethea et al. (2000) [6], Donner & Handa (2009) [15], and Hiroi et al. (2006) [40] in the bibliography directly address estrogen/steroid upregulation of tryptophan hydroxylase (TPH/TPH2).
 - *Collapse note:* Re-grained from CLM-0197: Verified enzymatic sub-mechanism (estrogen upregulating rate-limiting TPH serotonin-synthesis enzymes) supporting CLM-0174.
+
+#### [[thyroid-insanities]] (¶52, `bibliography_inferred`)
+> Estrogen shifts the balance of the "neurotransmitters" in the same direction, toward increased serotonin and adrenalin, for example by inhibiting enzymes that degrade the monoamine "neurotransmitters."
+- *Attribution note:* Elaborates that estrogen raises both serotonin and adrenaline by inhibiting monoamine-degrading enzymes.
 
 ## Related Claims
 - `related_to` → [[CLM-0004 - progesterone reduces excess serotonin formation release]] (Because estrogen promotes serotonin, progesterone is deduced to be the protective pregnancy hormone.)

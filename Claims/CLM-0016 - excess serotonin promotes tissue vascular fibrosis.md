@@ -12,15 +12,16 @@ own_source_contradiction_count: 0
 evidence_scope: human_rct_or_regulator
 confidence: high
 timing_vs_field: concurrent
-first_asserted_date: 2001–2006
-date_precision: date_range
+first_asserted_date: 2006
+date_precision: wayback_upper_bound
 field_first_primary_year: 1954
 field_consensus_year: 2007
 citation_rollup: mixed
-article_count: 2
+article_count: 3
 cited_source_count: 1
 articles:
   - "[[serotonin-disease-aging-inflammation]]"
+  - "[[the-cancer-matrix]]"
   - "[[tryptophan-serotonin-aging]]"
 tags:
   - ray-peat-audit
@@ -32,8 +33,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Serotonin stimulates cell proliferation and connective-tissue/collagen deposition across vascular, capillary, cardiac, and parenchymal tissues.
-- **First Asserted:** `2001–2006` (date_range) — Earliest verified in tryptophan-serotonin-aging (floor Oct 2001, Wayback 2006-07-16); repeated in serotonin-disease-aging-inflammation.
-- **Citation Status:** `mixed` (1 Peat-cited source(s) across 2 article(s))
+- **First Asserted:** `2006` (wayback_upper_bound) — Earliest Wayback verified in tryptophan-serotonin-aging (latest ref: 2006, copyright: 2006, Wayback: 2006-07-16); also asserted in 2 other article(s).
+- **Citation Status:** `mixed` (1 Peat-cited source(s) across 3 article(s))
 - **Phenomenon Verdict:** `confirmed` | **Mechanism Verdict:** `confirmed` | **Timing vs. Field:** `concurrent`
 - **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
 
@@ -79,6 +80,11 @@ Peat asserted this claim in 2001–2006 (inferentially linked to [Kasho et al., 
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[the-cancer-matrix]] (¶28, `asserted_bare`)
+> serotonin is a major promoter of collagen synthesis and fibrosis.
+- *Local mechanism phrasing:* Platelet-released serotonin directly promotes collagen synthesis and progressive extracellular matrix fibrosis.
+- *Attribution note:* Asserted without citation in this essay.
+
 #### [[tryptophan-serotonin-aging]] (¶18, `bibliography_inferred`)
 > It contributes to the age- or stress-related thickening of blood vessels, and other fibrotic processes that impair organ function.
 - *Local mechanism phrasing:* Serotonin stimulates cell division and increases connective tissue formation.

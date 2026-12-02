@@ -12,14 +12,15 @@ own_source_contradiction_count: 0
 evidence_scope: null
 confidence: null
 timing_vs_field: null
-first_asserted_date: 2011–2015
+first_asserted_date: 2003–2010
 date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 1
+article_count: 2
 cited_source_count: 1
 articles:
+  - "[[gelatin]]"
   - "[[serotonin-disease-aging-inflammation]]"
 tags:
   - ray-peat-audit
@@ -31,8 +32,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** _None proposed_
-- **First Asserted:** `2011–2015` (date_range) — Latest cited ref Mar 2011 (hard floor); posted ©2015, Wayback first capture 2015-10-17 (hard ceiling).
-- **Citation Status:** `mixed` (1 Peat-cited source(s) across 1 article(s))
+- **First Asserted:** `2003–2010` (date_range) — Earliest Wayback verified in gelatin (latest ref: 2003, copyright: 2006, Wayback: 2010-01-19); also asserted in 1 other article(s).
+- **Citation Status:** `mixed` (1 Peat-cited source(s) across 2 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
@@ -41,6 +42,10 @@ tags:
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[gelatin]] (¶16, `asserted_bare`)
+> A cell's response to a hormone depended on the state of the cell. Nutrients and metabolites and hormones and neurotransmitters all modify the cell's sensitivity to its surroundings.
+- *Attribution note:* Asserted directly in para 16 immediately following general references to Selye, Szent-Gyorgyi, and Pavlov.
+
 #### [[serotonin-disease-aging-inflammation]] (¶3, `explicitly_cited`, from `CLM-0151`)
 > Szent-Gyorgyi showed that the state of the cell, tissue, and organism governed the effect of hormones and drugs.
 - *Attribution note:* Explicitly attributed to Albert Szent-Györgyi inline; absent from bottom references.

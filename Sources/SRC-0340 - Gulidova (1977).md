@@ -1,0 +1,41 @@
+---
+type: source
+source_id: SRC-0340
+first_author: Gulidova
+year: 1977
+journal_or_venue: "Zhurnal nevropatologii i psikhiatrii imeni S.S. Korsakova (Moscow, Russia : 1952)"
+source_type: journal_article
+doi: null
+pmid: 143178
+pmcid: null
+canonical_url: "https://pubmed.ncbi.nlm.nih.gov/143178/"
+language: rus
+region_note: null
+resolution_method: pubmed
+retrieval_status: pending
+dependent_claim_count: 2
+sole_source_claim_count: 1
+listed_in_article_count: 1
+tags:
+  - ray-peat-audit
+  - source
+  - journal_article
+---
+
+# SRC-0340: Gulidova (1977). [Effect of lithium on the energy metabolism of nervous tissue]. Zhurnal nevropatologii i psikhiatrii imeni S.S. Korsakova (Moscow, Russia : 1952).
+
+## Bibliographic Metadata
+- **Authors:** Gulidova GP, Khzardzhian VG, Mikhaĭlova NM
+- **Year:** `1977` | **Venue:** Zhurnal nevropatologii i psikhiatrii imeni S.S. Korsakova (Moscow, Russia : 1952)
+- **Identifiers:** PMID `143178` | DOI `none` | PMCID `none`
+- **URL:** https://pubmed.ncbi.nlm.nih.gov/143178/
+- **Retrieval Status:** `pending` (resolved via `pubmed`)
+- **Language / Region:** rus / Standard
+- **Citation Graph Centrality:** `2` dependent claims (`1` sole-source), listed in `1` article(s)
+
+## Dependent Claims
+- [[CLM-0402 - lithium blocks adrenaline antagonizes serotonin complexes]] (`explicitly_cited`, fidelity: `pending`, in [[thyroid-insanities]])
+- [[CLM-0403 - metabolic respiration therapies alleviate schizophrenia]] (`bibliography_inferred`, fidelity: `pending`, in [[thyroid-insanities]])
+
+## Raw Citations in Peat's Articles
+- [[thyroid-insanities]] (ref #23): Zh Nevropatol Psikhiatr Im S S Korsakova 1977;77(8):1179-86 [Effect of lithium on the energy metabolism of nervous tissue]. Gulidova GP, Khzardzhian VG, Mikhailova NM. "Lithium (0.5--4 mM) either significantly increase, either completely normalizers the intensity of the oxidative and energy metabolism of the brain mitochondria, decreased by the influence of the blood serum of patients with manic-depressive psychosis and attack like schizophrenia." "Processes of phosphorilation become normalized in a joint action on the mitochondria by lithium and antioxidants." "It is assumed that an increase in the intensity of the energy metabolism is one of the mechanisms of therapeutical and prophylactic action of lithium."

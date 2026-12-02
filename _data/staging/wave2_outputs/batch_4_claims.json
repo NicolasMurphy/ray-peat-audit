@@ -1,0 +1,1380 @@
+{
+  "verdicts": [
+    {
+      "claim_id": "CLM-0376",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "own_source_contradiction_note": "[SRC-0207] Donat et al. (2007, Brain Injury, PMID 17891565) directly contradicts Peat's mechanism that TBI consistently and persistently lowers brain acetylcholinesterase (AChE): rats showed a 30% INCREASE in basal forebrain AChE at 2–24 hours, only a transient 2-hour decrease in hippocampus/hypothalamus, and NO AChE alterations at 72 hours.",
+      "phenomenon_rationale": "Two components of Peat's phenomenon are substantiated by primary and meta-analytic evidence: (1) experimental traumatic brain injury (TBI) involves an acute surge of acetylcholine that contributes to early excitotoxic injury alongside excitatory amino acids ([Lyeth & Hayes, 1992, J Neurotrauma](https://pubmed.ncbi.nlm.nih.gov/1351951/); [Shin & Dixon, 2015, J Neurotrauma](https://pubmed.ncbi.nlm.nih.gov/25646580/)); and (2) TBI is an established epidemiological risk factor for later-life all-cause dementia, with a pooled risk ratio of 1.66 (95% CI 1.42–1.93) across 32 studies ([Gardner et al., 2023, J Neurotrauma](https://pubmed.ncbi.nlm.nih.gov/36305374/)), a pooled odds ratio of 1.81 (95% CI 1.53–2.14) across 25 studies ([Gu et al., 2022, Neuroepidemiology](https://pubmed.ncbi.nlm.nih.gov/34818648/), though Alzheimer's-specific OR was null at 1.02), and confirmation in a 45-review umbrella meta-analysis ([Jones et al., 2024, Dement Geriatr Cogn Disord](https://pubmed.ncbi.nlm.nih.gov/38346414/)). However, the claim fails on its core chronic assertion: long-term post-TBI cognitive decline and neurodegeneration are characterized by chronic cholinergic hypofunction and selective vulnerability/loss of basal forebrain cholinergic projections, NOT sustained excessive cholinergic stimulation ([Arciniegas, 2003, Curr Psychiatry Rep](https://pubmed.ncbi.nlm.nih.gov/13678561/); [Shin & Dixon, 2015, J Neurotrauma](https://pubmed.ncbi.nlm.nih.gov/25646580/)). Furthermore, while chronic TBI patients exhibit lowered neocortical [11C]MP4A AChE PET signal more than one year after injury ([Östberg et al., 2011, Neurology](https://pubmed.ncbi.nlm.nih.gov/21422456/)), this reflects loss of cholinergic fibers rather than persistent enzyme inhibition causing acetylcholine accumulation, and acute experimental AChE changes are regionally bidirectional and resolve by 72 hours ([Donat et al., 2007, Brain Injury](https://pubmed.ncbi.nlm.nih.gov/17891565/)).",
+      "mechanism_rationale": "Peat's proposed mechanism—that TBI consistently and persistently lowers brain AChE activity, causing acetylcholine to accumulate chronically and drive excitotoxic neurodegeneration—reverses the established biphasic cholinergic pathophysiology of TBI. Following brief acute trauma-induced neurotransmitter release (dominated by glutamate and accompanied by an early cholinergic surge; [Lyeth & Hayes, 1992, J Neurotrauma](https://pubmed.ncbi.nlm.nih.gov/1351951/)), chronic post-TBI cognitive impairment is driven by persistent central cholinergic deficiency due to degeneration of basal forebrain cholinergic neurons and their ascending cortical projections ([Arciniegas, 2003, Curr Psychiatry Rep](https://pubmed.ncbi.nlm.nih.gov/13678561/); [Shin & Dixon, 2015, J Neurotrauma](https://pubmed.ncbi.nlm.nih.gov/25646580/)). In vivo [11C]MP4A PET reductions in chronic TBI patients ([Östberg et al., 2011, Neurology](https://pubmed.ncbi.nlm.nih.gov/21422456/)) serve as an imaging biomarker of this presynaptic cholinergic fiber loss—the same pattern seen in Alzheimer's disease—not enzymatic blockade generating toxic excess acetylcholine. Crucially, Peat's own cited experimental AChE study ([Donat et al., 2007, Brain Injury](https://pubmed.ncbi.nlm.nih.gov/17891565/)) directly contradicts consistent/persistent AChE reduction, finding a 30% increase in basal forebrain AChE at 2–24 hours, only a transient 2-hour decrease in hippocampus/hypothalamus, and complete normalization by 72 hours.",
+      "field_first_primary_year": 1992,
+      "field_consensus_year": 2003,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Although this essay carries a copyright date of 2000 and earliest Wayback capture of 2016, the passage explicitly cites Östberg et al. (2011) and Donat et al. (2007), placing its composition in or after 2011. By 2003, clinical neuropsychiatry had already established the chronic cholinergic-deficiency model of post-TBI cognitive impairment ([Arciniegas, 2003, Curr Psychiatry Rep](https://pubmed.ncbi.nlm.nih.gov/13678561/)), building on acute cholinergic TBI work reviewed in 1992 ([Lyeth & Hayes, 1992, J Neurotrauma](https://pubmed.ncbi.nlm.nih.gov/1351951/)). Interpreting 2007–2011 AChE studies as evidence of chronic acetylcholine accumulation and persistent excitotoxicity was therefore behind and contrary to established field consensus at the time of writing ([Shin & Dixon, 2015, J Neurotrauma](https://pubmed.ncbi.nlm.nih.gov/25646580/)).",
+      "evidence": [
+        {
+          "citation_label": "Lyeth & Hayes, 1992, J Neurotrauma",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1351951/",
+          "doi": null,
+          "pmid": "1351951",
+          "pub_year": 1992,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Reviews acute experimental cholinergic excitotoxicity and opioid modulation in TBI pathophysiology.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Arciniegas, 2003, Curr Psychiatry Rep",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/13678561/",
+          "doi": "10.1007/s11920-003-0074-5",
+          "pmid": "13678561",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Establishes the cholinergic hypothesis of post-TBI cognitive impairment: selective vulnerability/damage to cholinergic neurons causes chronic cholinergic deficiency and anticholinergic sensitivity.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Donat et al., 2007, Brain Injury",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17891565/",
+          "doi": "10.1080/02699050701630359",
+          "pmid": "17891565",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's own cited rat CCI-TBI study: found +30% basal forebrain AChE increase at 2–24 h, transient 20–35% decrease in hippocampus/hypothalamus only at 2 h, and NO changes at 72 h.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Östberg et al., 2011, Neurology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21422456/",
+          "doi": "10.1212/WNL.0b013e318211c1c4",
+          "pmid": "21422456",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Human [11C]MP4A PET study showing -5.9% to -10.8% lower neocortical AChE activity >1 year post-TBI, reflecting chronic cholinergic projection dysfunction/deficit rather than ACh excess.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Shin & Dixon, 2015, J Neurotrauma",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25646580/",
+          "doi": "10.1089/neu.2014.3445",
+          "pmid": "25646580",
+          "pub_year": 2015,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Comprehensive review of cholinergic pathways after TBI confirming biphasic pathophysiology and chronic cholinergic hypofunction.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gu et al., 2022, Neuroepidemiology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34818648/",
+          "doi": "10.1159/000520966",
+          "pmid": "34818648",
+          "pub_year": 2022,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Meta-analysis of 25 studies showing TBI increases all-cause dementia risk (OR 1.81, 95% CI 1.53–2.14), though AD-specific OR was 1.02 (0.91–1.15).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gardner et al., 2023, J Neurotrauma",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36305374/",
+          "doi": "10.1089/neu.2022.0041",
+          "pmid": "36305374",
+          "pub_year": 2023,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "PRISMA meta-analysis of 32 studies confirming TBI increases all-cause dementia risk (pooled RR 1.66, 95% CI 1.42–1.93).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Jones et al., 2024, Dement Geriatr Cogn Disord",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38346414/",
+          "doi": "10.1159/000536643",
+          "pmid": "38346414",
+          "pub_year": 2024,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Umbrella review of 45 systematic reviews (212 meta-analyses) confirming TBI as a significant modifiable risk factor for major neurocognitive disorder/dementia.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed",
+          "query": "Shin Dixon cholinergic traumatic brain injury review",
+          "result_count": 1,
+          "summary": "Retrieved Shin & Dixon (2015, PMID 25646580) reviewing cholinergic alterations after TBI."
+        },
+        {
+          "tool_or_db": "pubmed",
+          "query": "Arciniegas cholinergic traumatic brain injury",
+          "result_count": 3,
+          "summary": "Retrieved Arciniegas (2003, PMID 13678561) and (2011, PMID 21734513) establishing the chronic cholinergic deficiency hypothesis after TBI."
+        },
+        {
+          "tool_or_db": "pubmed",
+          "query": "traumatic brain injury dementia risk meta-analysis systematic review",
+          "result_count": 5,
+          "summary": "Retrieved Gu et al. (2022, PMID 34818648), Gardner et al. (2023, PMID 36305374), and Jones et al. (2024, PMID 38346414) quantifying post-TBI dementia risk."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0378",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "own_source_contradiction_note": null,
+      "phenomenon_rationale": "Several specific elements of Peat's claim are confirmed by clinical trials and regulatory records: (1) Tacrine (Cognex, [FDA Drugs@FDA NDA 020070](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=020070), approved 1993 and later discontinued) caused frequent transaminase elevation/hepatotoxicity—ALT >ULN in 49%, >3× ULN in 25%, and >20× ULN in 2% of 2,446 clinical trial patients, though reversible without hepatotoxic deaths under monitoring ([Watkins et al., 1994, JAMA](https://pubmed.ncbi.nlm.nih.gov/8139084/)); (2) neither tacrine nor current acetylcholinesterase inhibitors (donepezil, rivastigmine, galantamine) slow the underlying neurodegenerative course of Alzheimer's disease—explicitly noted in the current FDA donepezil prescribing label ('no evidence that donepezil alters the course of the underlying dementing process', [FDA Donepezil Label, ANDA 202782](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=A202782)); (3) in healthy older adults without cholinergic deficiency, donepezil can impair paired-associates memory and shift resting EEG toward age-decline patterns ([Balsters et al., 2011, PLoS One](https://pubmed.ncbi.nlm.nih.gov/21931653/)); and (4) supraphysiological rat doses of tacrine or paraoxon induce NO-dependent skeletal myopathy ([Jeyarasasingam et al., 2000, Neuroreport](https://pubmed.ncbi.nlm.nih.gov/10817586/)). However, Peat's overarching clinical indictment is refuted by high-level RCT evidence: modern cholinesterase inhibitors (donepezil, rivastigmine, galantamine) produce small but reproducible symptomatic improvements in cognition (donepezil ADAS-Cog MD -2.67, MMSE +1.05), daily functioning, and global clinical state (OR 1.92) across mild-to-severe Alzheimer's disease ([Birks, 2006, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/16437532/); [Birks & Harvey, 2018, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/29923184/)), without tacrine's hepatotoxicity ([Bonner & Peskind, 2002, Med Clin North Am](https://pubmed.ncbi.nlm.nih.gov/12171061/)). In human chronic TBI, a 157-patient double-blind RCT of rivastigmine showed no cognitive worsening overall and significant memory benefit in the moderate-to-severe memory-deficit subgroup ([Silver et al., 2006, Neurology](https://pubmed.ncbi.nlm.nih.gov/16966534/)), contrary to Peat's extrapolation from rat tacrine data ([Pike et al., 1997, J Neurotrauma](https://pubmed.ncbi.nlm.nih.gov/9475371/)). Finally, bethanechol is an FDA-approved peripheral muscarinic agonist for nonobstructive urinary retention and neurogenic bladder atony that does not cross the blood-brain barrier ([FDA Bethanechol Label, ANDA 091256](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=A091256)), making blanket avoidance unsupported outside its labeled contraindications.",
+      "mechanism_rationale": "Peat's mechanism is partially supported for high-dose rodent neuromuscular toxicity: excessive AChE inhibition in rats (tacrine 15 mg/kg/day or paraoxon) causes nicotinic receptor overstimulation at the neuromuscular junction and nNOS-dependent nitric oxide generation leading to skeletal myofiber degeneration, which is attenuated by L-NAME or 7-nitroindazole ([Jeyarasasingam et al., 2000, Neuroreport](https://pubmed.ncbi.nlm.nih.gov/10817586/); [Jeyarasasingam et al., 2000, J Pharmacol Exp Ther](https://pubmed.ncbi.nlm.nih.gov/10991996/)). However, Peat overgeneralizes this mechanism to explain clinical Alzheimer's drug toxicity and efficacy: tacrine hepatotoxicity reflects compound-specific hepatocellular injury unique to tacrine's acridine chemistry (absent with donepezil, rivastigmine, and galantamine; [Bonner & Peskind, 2002, Med Clin North Am](https://pubmed.ncbi.nlm.nih.gov/12171061/)), not acetylcholine/NO excess; Anisman et al. (1981) attributed physostigmine-induced escape interference in mice to non-associative motor deficits rather than neural tissue damage ([Anisman et al., 1981, Psychopharmacology](https://pubmed.ncbi.nlm.nih.gov/6791211/)); and therapeutic AChE inhibition in Alzheimer's disease improves symptomatic cognition by partially compensating for degenerated central cholinergic transmission ([Birks & Harvey, 2018, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/29923184/)).",
+      "field_first_primary_year": 1994,
+      "field_consensus_year": 2006,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Peat's essay (2000–2016; citing 1981–2011 studies) drew on well-established 1994–2000 findings regarding tacrine hepatotoxicity ([Watkins et al., 1994, JAMA](https://pubmed.ncbi.nlm.nih.gov/8139084/)), lack of disease modification ([FDA Donepezil Label, ANDA 202782](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=A202782)), rat TBI tacrine impairment ([Pike et al., 1997, J Neurotrauma](https://pubmed.ncbi.nlm.nih.gov/9475371/)), and rat NO-mediated tacrine myopathy ([Jeyarasasingam et al., 2000, Neuroreport](https://pubmed.ncbi.nlm.nih.gov/10817586/)). By 2002–2006, clinical consensus had already superseded tacrine with non-hepatotoxic second-generation AChEIs showing modest symptomatic cognitive benefit in AD ([Bonner & Peskind, 2002, Med Clin North Am](https://pubmed.ncbi.nlm.nih.gov/12171061/); [Birks, 2006, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/16437532/)), though later human work did confirm cognitive impairment by donepezil in healthy older adults ([Balsters et al., 2011, PLoS One](https://pubmed.ncbi.nlm.nih.gov/21931653/)).",
+      "evidence": [
+        {
+          "citation_label": "Anisman et al., 1981, Psychopharmacology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6791211/",
+          "doi": "10.1007/BF00431762",
+          "pmid": "6791211",
+          "pub_year": 1981,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Physostigmine reproduced inescapable-shock escape disruption in mice via central ACh, attributed by authors to non-associative motor deficits.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "FDA Drugs@FDA NDA 020070",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=020070",
+          "doi": null,
+          "pmid": null,
+          "pub_year": 1993,
+          "source_tier": "regulator_document",
+          "stance": "establishes_timeline",
+          "notes": "FDA approval record for Cognex (tacrine hydrochloride, original approval 1993-09-09; marketing status Discontinued)."
+        },
+        {
+          "citation_label": "Watkins et al., 1994, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8139084/",
+          "doi": null,
+          "pmid": "8139084",
+          "pub_year": 1994,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Multi-trial evaluation of 2,446 AD patients showing tacrine caused ALT >ULN in 49%, >3× ULN in 25%, and >20× ULN in 2% (reversible upon discontinuation, 0 hepatotoxic deaths).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Pike et al., 1997, J Neurotrauma",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9475371/",
+          "doi": "10.1089/neu.1997.14.897",
+          "pmid": "9475371",
+          "pub_year": 1997,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Chronic tacrine impaired Morris water maze performance in both fluid-percussion TBI and sham-injured rats.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Jeyarasasingam et al., 2000, Neuroreport",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10817586/",
+          "doi": "10.1097/00001756-200004270-00006",
+          "pmid": "10817586",
+          "pub_year": 2000,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "High-dose tacrine (7.5 mg/kg BID) caused 20–30-fold increase in degenerating leg and diaphragm muscle cells in rats, attenuated by NOS inhibitor L-NAME.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Jeyarasasingam et al., 2000, J Pharmacol Exp Ther",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10991996/",
+          "doi": null,
+          "pmid": "10991996",
+          "pub_year": 2000,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Companion rat study confirming nNOS-mediated nitric oxide drives nicotinic receptor myopathy after AChE inhibition (paraoxon).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bonner & Peskind, 2002, Med Clin North Am",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12171061/",
+          "doi": "10.1016/s0025-7125(02)00007-x",
+          "pmid": "12171061",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Documents that second-generation AChEIs (donepezil, rivastigmine, galantamine) replaced tacrine as first-line AD therapies due to lack of hepatotoxicity and reproducible symptomatic benefits.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Birks, 2006, Cochrane Database Syst Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16437532/",
+          "doi": "10.1002/14651858.CD005593",
+          "pmid": "16437532",
+          "pub_year": 2006,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Cochrane meta-analysis of 13 double-blind RCTs establishing modest cognitive (-2.7 ADAS-Cog), ADL, and global symptomatic benefit for donepezil, rivastigmine, and galantamine in AD.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Silver et al., 2006, Neurology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16966534/",
+          "doi": "10.1212/01.wnl.0000234062.98062.e9",
+          "pmid": "16966534",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "157-patient randomized double-blind placebo-controlled TBI trial: rivastigmine was well tolerated, did not impair cognition, and improved memory in the moderate-to-severe memory deficit subgroup.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Balsters et al., 2011, PLoS One",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21931653/",
+          "doi": "10.1371/journal.pone.0024126",
+          "pmid": "21931653",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Double-blind placebo-controlled trials demonstrating donepezil 5 mg impaired paired-associates memory and altered EEG/fMRI markers in healthy older volunteers.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Birks & Harvey, 2018, Cochrane Database Syst Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29923184/",
+          "doi": "10.1002/14651858.CD001190.pub3",
+          "pmid": "29923184",
+          "pub_year": 2018,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Updated Cochrane meta-analysis of 30 RCTs (8,257 participants) confirming moderate-quality evidence of small symptomatic cognitive, ADL, and global clinical benefits of donepezil in AD.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "FDA Donepezil Label, ANDA 202782",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=A202782",
+          "doi": null,
+          "pmid": null,
+          "pub_year": 2024,
+          "source_tier": "regulator_document",
+          "stance": "qualifies_phenomenon",
+          "notes": "Official FDA prescribing information confirming symptomatic efficacy across mild-to-severe AD while explicitly stating no evidence that donepezil alters the underlying dementing process."
+        },
+        {
+          "citation_label": "FDA Bethanechol Label, ANDA 091256",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=A091256",
+          "doi": null,
+          "pmid": null,
+          "pub_year": 2025,
+          "source_tier": "regulator_document",
+          "stance": "refutes_phenomenon",
+          "notes": "Official FDA label approving peripheral muscarinic agonist bethanechol for nonobstructive urinary retention and neurogenic bladder atony."
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed",
+          "query": "Birks cholinesterase inhibitors Alzheimer disease Cochrane",
+          "result_count": 5,
+          "summary": "Retrieved Birks (2006, PMID 16437532) and Birks & Harvey (2018, PMID 29923184) Cochrane systematic reviews."
+        },
+        {
+          "tool_or_db": "pubmed",
+          "query": "Watkins 1994 hepatotoxic effects tacrine JAMA AND Bonner Peskind 2002",
+          "result_count": 2,
+          "summary": "Retrieved Watkins et al. (1994, PMID 8139084) quantifying tacrine ALT elevations and Bonner & Peskind (2002, PMID 12171061) on non-hepatotoxic second-generation AChEIs."
+        },
+        {
+          "tool_or_db": "pubmed",
+          "query": "Silver rivastigmine traumatic brain injury randomized AND donepezil healthy subjects cognition randomized placebo",
+          "result_count": 5,
+          "summary": "Retrieved Silver et al. (2006, PMID 16966534) TBI RCT and Balsters et al. (2011, PMID 21931653) healthy-elderly donepezil memory impairment trials."
+        },
+        {
+          "tool_or_db": "openfda",
+          "query": "drugsfda COGNEX; label donepezil; label bethanechol",
+          "result_count": 3,
+          "summary": "Verified Cognex NDA 020070 discontinuation, FDA donepezil non-disease-modifying label statement, and FDA bethanechol indications/contraindications."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0419",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "own_source_contradiction_note": null,
+      "phenomenon_rationale": "Parts of Peat's characterization of dichloroacetic acid (DCA) are substantiated by human clinical pharmacology and toxicology: (1) DCA lowers circulating lactate and stimulates pyruvate/lactate oxidation in humans ([Naito et al., 1989, Brain Dev](https://pubmed.ncbi.nlm.nih.gov/2751069/); [Stacpoole, 1989, Metabolism](https://pubmed.ncbi.nlm.nih.gov/2554095/)), and an acute intravenous study in 10 patients with NYHA class III–IV congestive heart failure demonstrated improved forward stroke volume, left ventricular minute work, and mechanical efficiency (15.2% to 20.6%, p=0.03) ([Bersin et al., 1994, J Am Coll Cardiol](https://pubmed.ncbi.nlm.nih.gov/8195522/)); and (2) DCA is a well-established rodent hepatocarcinogen—consistently inducing hepatocellular adenomas and carcinomas in rats and mice ([Richmond et al., 1990, Histochem J](https://pubmed.ncbi.nlm.nih.gov/2289893/); [Kissling et al., 2009, Toxicol Sci](https://pubmed.ncbi.nlm.nih.gov/18974089/))—and is classified by IARC (Group 2B), NTP, and U.S. EPA as a possible/likely human carcinogen based on animal liver tumorigenesis, while chronic clinical dosing can cause mild reversible hepatic transaminase elevations and reactive tyrosine-catabolite accumulation ([Stacpoole, 2023, Biochem Pharmacol](https://pubmed.ncbi.nlm.nih.gov/37742772/)). However, three major factual inaccuracies qualify the claim: (1) DCA NEVER became 'standard treatment for lactic acidosis'—in the landmark 252-patient randomized placebo-controlled trial in severe adult lactic acidosis/shock, DCA produced small reductions in lactate and rises in pH but completely FAILED to improve hemodynamics or survival (12% vs 17% hospital discharge survival; [Stacpoole et al., 1992, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/1435883/)), and a subsequent randomized trial in pediatric congenital lactic acidosis likewise found no improvement in neurologic or clinical outcomes ([Stacpoole et al., 2006, Pediatrics](https://pubmed.ncbi.nlm.nih.gov/16651305/)); (2) DCA's clinically dose-limiting human toxicity is reversible sensory/motor peripheral neuropathy—which forced early termination of the MELAS randomized trial ([Kaufmann et al., 2006, Neurology](https://pubmed.ncbi.nlm.nih.gov/16476929/); [Stacpoole et al., 2019, Int Rev Neurobiol](https://pubmed.ncbi.nlm.nih.gov/31208525/))—rather than 'eventual acidosis' (DCA chronically lowers rather than induces lactic acidosis); and (3) human carcinogenicity has not been demonstrated clinically.",
+      "mechanism_rationale": "Peat's mechanism is partially right on the downstream metabolic outcome—DCA genuinely reduces lactate accumulation and stimulates mitochondrial pyruvate oxidation, TCA-cycle flux, and ATP synthesis ([Naito et al., 1989, Brain Dev](https://pubmed.ncbi.nlm.nih.gov/2751069/); [Stacpoole et al., 2019, Int Rev Neurobiol](https://pubmed.ncbi.nlm.nih.gov/31208525/)). However, Peat's verbatim formulation in mitochondria-mortality misidentifies DCA's biochemical target as 'poisoning glycolysis' / 'toxins that block the glycolytic enzymes.' In reality, DCA does NOT inhibit glycolytic enzymes; it inhibits mitochondrial pyruvate dehydrogenase kinase (PDK), thereby keeping the pyruvate dehydrogenase complex (PDC) in its active dephosphorylated state to divert pyruvate away from lactate dehydrogenase into mitochondrial oxidation ([Bersin et al., 1994, J Am Coll Cardiol](https://pubmed.ncbi.nlm.nih.gov/8195522/); [Stacpoole et al., 2019, Int Rev Neurobiol](https://pubmed.ncbi.nlm.nih.gov/31208525/)). Furthermore, chronic DCA toxicity (primarily peripheral neuropathy and mild hepatotoxicity, not acidosis) arises from mechanism-based inactivation of glutathione transferase zeta 1 / maleylacetoacetate isomerase (GSTZ1/MAAI)—causing self-inhibition of DCA clearance and accumulation of reactive tyrosine/heme intermediates (maleylacetone, delta-aminolevulinate)—alongside Schwann-cell oxidative stress ([Stacpoole et al., 2006, Pediatrics](https://pubmed.ncbi.nlm.nih.gov/16651305/); [Stacpoole et al., 2019, Int Rev Neurobiol](https://pubmed.ncbi.nlm.nih.gov/31208525/); [Stacpoole, 2023, Biochem Pharmacol](https://pubmed.ncbi.nlm.nih.gov/37742772/)).",
+      "field_first_primary_year": 1989,
+      "field_consensus_year": 1992,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "By 1989–1994, DCA's PDK-inhibition mechanism, lactate-lowering effects, acute heart failure mechanical-efficiency improvement, and rodent hepatocarcinogenicity were already established ([Stacpoole, 1989, Metabolism](https://pubmed.ncbi.nlm.nih.gov/2554095/); [Richmond et al., 1990, Histochem J](https://pubmed.ncbi.nlm.nih.gov/2289893/); [Bersin et al., 1994, J Am Coll Cardiol](https://pubmed.ncbi.nlm.nih.gov/8195522/)). Critically, the definitive 1992 NEJM randomized trial had already disproven hemodynamic or survival efficacy in severe adult lactic acidosis at least seven years before Peat's 1999–2016 essay claimed DCA had 'become standard treatment for lactic acidosis' ([Stacpoole et al., 1992, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/1435883/)), and subsequent 2006 trials established peripheral neuropathy—not acidosis—as the dose-limiting human toxicity ([Kaufmann et al., 2006, Neurology](https://pubmed.ncbi.nlm.nih.gov/16476929/)).",
+      "evidence": [
+        {
+          "citation_label": "Naito et al., 1989, Brain Dev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2751069/",
+          "doi": "10.1016/s0387-7604(89)80098-1",
+          "pmid": "2751069",
+          "pub_year": 1989,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat's sole bibliography source: single-patient congenital lactic acidemia case showing oral DCA activated platelet PDH/TCA pyruvate decarboxylation and lowered blood/CSF lactate.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Stacpoole, 1989, Metabolism",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2554095/",
+          "doi": "10.1016/0026-0495(89)90051-6",
+          "pmid": "2554095",
+          "pub_year": 1989,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Comprehensive pharmacological review establishing PDH stimulation, lactate oxidation, and cardiac mechanical-efficiency effects of DCA.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Richmond et al., 1990, Histochem J",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2289893/",
+          "doi": "10.1007/BF01005974",
+          "pmid": "2289893",
+          "pub_year": 1990,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Early demonstration of DCA-induced hepatomas in male B6C3F1 mice.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Stacpoole et al., 1992, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1435883/",
+          "doi": "10.1056/NEJM199211263272204",
+          "pmid": "1435883",
+          "pub_year": 1992,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Definitive 252-patient randomized placebo-controlled trial: DCA modestly lowered lactate and raised pH but failed to improve hemodynamics or hospital survival (12% vs 17%).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bersin et al., 1994, J Am Coll Cardiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8195522/",
+          "doi": "10.1016/0735-1097(94)90665-3",
+          "pmid": "8195522",
+          "pub_year": 1994,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "IV DCA (50 mg/kg) in 10 NYHA III–IV CHF patients stimulated myocardial lactate consumption via PDK inhibition and improved LV stroke volume and mechanical efficiency (15.2% to 20.6%).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kaufmann et al., 2006, Neurology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16476929/",
+          "doi": "10.1212/01.wnl.0000196641.05913.27",
+          "pmid": "16476929",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "MELAS RCT terminated early because 17 of 19 DCA-treated patients developed/worsened toxic peripheral neuropathy with no clinical efficacy.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Stacpoole et al., 2006, Pediatrics",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16651305/",
+          "doi": "10.1542/peds.2005-1226",
+          "pmid": "16651305",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Pediatric congenital lactic acidosis RCT (n=43): DCA blunted postprandial lactate but did not improve clinical outcomes and increased urinary maleylacetone and delta-aminolevulinate.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kissling et al., 2009, Toxicol Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18974089/",
+          "doi": "10.1093/toxsci/kfn228",
+          "pmid": "18974089",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "NTP carcinogenicity evaluation confirming DCA consistently induces hepatocellular tumors in standard rodent bioassays.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Stacpoole et al., 2019, Int Rev Neurobiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31208525/",
+          "doi": "10.1016/bs.irn.2019.05.003",
+          "pmid": "31208525",
+          "pub_year": 2019,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Establishes DCA mechanism as PDK inhibition / PDC activation (not glycolytic poisoning) and identifies reversible peripheral neuropathy (Schwann-cell oxidative stress + tyrosine-catabolism interference) as dose-limiting toxicity.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Stacpoole, 2023, Biochem Pharmacol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37742772/",
+          "doi": "10.1016/j.bcp.2023.115818",
+          "pmid": "37742772",
+          "pub_year": 2023,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Details DCA mechanism-based inhibition of GSTZ1/MAAI, self-inhibited clearance, and reactive tyrosine intermediate accumulation.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed",
+          "query": "Stacpoole dichloroacetate lactic acidosis randomized trial",
+          "result_count": 4,
+          "summary": "Retrieved Stacpoole (1992, NEJM, PMID 1435883), Kaufmann (2006, PMID 16476929), and Stacpoole (2006, Pediatrics, PMID 16651305)."
+        },
+        {
+          "tool_or_db": "pubmed",
+          "query": "Bersin 1994 dichloroacetate heart failure AND Stacpoole dichloroacetate review pharmacology clinical",
+          "result_count": 4,
+          "summary": "Retrieved Bersin et al. (1994, PMID 8195522), Stacpoole (1989, PMID 2554095), Stacpoole et al. (2019, PMID 31208525), and Stacpoole (2023, PMID 37742772)."
+        },
+        {
+          "tool_or_db": "pubmed",
+          "query": "dichloroacetate hepatocarcinogenesis mouse rat liver tumors",
+          "result_count": 3,
+          "summary": "Retrieved Richmond et al. (1990, PMID 2289893) and NTP study Kissling et al. (2009, PMID 18974089)."
+        },
+        {
+          "tool_or_db": "web_search",
+          "query": "\"Dichloroacetic acid\" site:ntp.niehs.nih.gov OR site:iris.epa.gov OR site:monographs.iarc.who.int",
+          "result_count": 8,
+          "summary": "Verified IARC Group 2B, NTP reasonably anticipated human carcinogen, and EPA IRIS likely human carcinogen classifications based on rodent liver tumors."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0426",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "own_source_contradiction_note": "Two of Peat's own bibliography sources directly contradict this claim on both axes: [SRC-0385] Hambrecht et al. (2004, J Anim Sci, PMID 15144080) showed high preslaughter stress IMPAIRED pork water-holding capacity and increased drip loss by 56% (contradicting stress-enhanced water-holding capacity); [SRC-0386] Kuchar et al. (1982, Endokrinologie, PMID 7166161) showed estrogen treatment caused significant BODY WEIGHT LOSS and lower weight gain in male rats (contradicting estrogen-induced body weight gain via water retention).",
+      "phenomenon_rationale": "Two physiological elements embedded in Peat's claim are real: (1) severe physiological stress, trauma, and critical illness trigger a hypermetabolic neuroendocrine cascade (cortisol, catecholamines, glucagon) that accelerates skeletal muscle proteolysis and adipose lipolysis ([Meyer et al., 1994, New Horiz](https://pubmed.ncbi.nlm.nih.gov/7922445/)); and (2) estrogen alters renal fluid and sodium handling—lowering the osmotic threshold for arginine vasopressin (AVP) release and stimulating the renin-angiotensin-aldosterone system—which promotes modest fluid retention and predisposes to edema or hyponatremia under fluid/sodium loading ([Stachenfeld & Keefe, 2002, Am J Physiol Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/12217888/); [Stachenfeld, 2014, Reprod Sci](https://pubmed.ncbi.nlm.nih.gov/24492487/)). However, Peat's overarching synthesis—that every form of stress, crowding, fright, poisoning, malnutrition, injury, and excess estrogen causes massive tissue edema and weight gain without protein accretion—is directly refuted across mammalian endocrinology, animal science, and Peat's own references. First, chronic stress, crowding, poisoning, injury, and malnutrition generally cause catabolic weight loss and lean-tissue wasting rather than 'making the animal gain weight' without food. Second, in monogastric mammals (rodents and humans), estradiol suppresses hypothalamic food intake and lowers body weight/adiposity—confirmed directly by Peat's own cited rat study showing frank weight loss ([Kuchar et al., 1982, Endokrinologie](https://pubmed.ncbi.nlm.nih.gov/7166161/)) and modern reviews ([Vigil et al., 2022, Front Endocrinol](https://pubmed.ncbi.nlm.nih.gov/36419765/)). Third, in ruminants (cattle and sheep), synthetic estrogens such as DES and estradiol-17beta implants were NOT adopted merely because of empty water retention: they genuinely stimulate skeletal muscle satellite-cell proliferation, nitrogen retention, and true lean carcass protein accretion (+8–10% carcass protein while reducing fat deposition; [Chung & Johnson, 2008, J Anim Sci](https://pubmed.ncbi.nlm.nih.gov/17965330/)). Fourth, in meat physiology, acute preslaughter stress actually DECREASES muscle water-holding capacity (causing Pale, Soft, Exudative pork with 56% higher drip loss; [Hambrecht et al., 2004, J Anim Sci](https://pubmed.ncbi.nlm.nih.gov/15144080/); [Hambrecht et al., 2005, J Anim Sci](https://pubmed.ncbi.nlm.nih.gov/15753346/)). Note that Peat's older reference Sternberg & Pascoe-Dawson (1959, PMID 13646238) is metadata-only and unretrievable, so this verdict rests on retrievable primary literature.",
+      "mechanism_rationale": "Peat's mechanism is partially right insofar as stress hormones (cortisol, catecholamines, glucagon) drive catabolic lipolysis and skeletal muscle protein breakdown ([Meyer et al., 1994, New Horiz](https://pubmed.ncbi.nlm.nih.gov/7922445/)), and estrogen can promote modest renal water/sodium retention via AVP osmotic-threshold resetting and RAAS activation ([Stachenfeld & Keefe, 2002, Am J Physiol Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/12217888/)). However, Peat conflates living-animal renal/vascular edema with postmortem muscle 'water-holding capacity'—which acute preslaughter stress actually ruins via rapid postmortem glycolysis, low 30-minute pH, and protein denaturation, increasing drip loss by 56% in Peat's own cited study ([Hambrecht et al., 2004, J Anim Sci](https://pubmed.ncbi.nlm.nih.gov/15144080/))—and misattributes ruminant estrogenic growth promotion to catabolic edema when estrogenic implants in cattle actually increase lean myofiber protein accretion via satellite-cell activation ([Chung & Johnson, 2008, J Anim Sci](https://pubmed.ncbi.nlm.nih.gov/17965330/)) while lowering body weight in rats ([Kuchar et al., 1982, Endokrinologie](https://pubmed.ncbi.nlm.nih.gov/7166161/)).",
+      "field_first_primary_year": 1982,
+      "field_consensus_year": 2004,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "By 2005–2014 when Peat published meat-physiology-stress, decades of livestock physiology had established that estrogenic implants in ruminants increase true nitrogen retention and carcass protein ([Chung & Johnson, 2008, J Anim Sci](https://pubmed.ncbi.nlm.nih.gov/17965330/)), rodent and human endocrinology had shown estradiol reduces food intake/weight ([Kuchar et al., 1982, Endokrinologie](https://pubmed.ncbi.nlm.nih.gov/7166161/)) while modestly resetting AVP/RAAS fluid thresholds ([Stachenfeld & Keefe, 2002, Am J Physiol Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/12217888/)), and meat science—including Peat's own 2004 citation—demonstrated acute preslaughter stress impairs rather than increases pork water-holding capacity ([Hambrecht et al., 2004, J Anim Sci](https://pubmed.ncbi.nlm.nih.gov/15144080/)).",
+      "evidence": [
+        {
+          "citation_label": "Kuchar et al., 1982, Endokrinologie",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7166161/",
+          "doi": null,
+          "pmid": "7166161",
+          "pub_year": 1982,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Peat's own cited study showing estradiol caused significant body weight loss / reduced weight gain and lower food intake in male rats.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Meyer et al., 1994, New Horiz",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7922445/",
+          "doi": null,
+          "pmid": "7922445",
+          "pub_year": 1994,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Reviews the hypermetabolic stress response in severe injury/illness: catecholamines, cortisol, and glucagon drive lipolysis and skeletal muscle proteolysis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Stachenfeld & Keefe, 2002, Am J Physiol Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12217888/",
+          "doi": "10.1152/ajpendo.00192.2002",
+          "pmid": "12217888",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Human GnRH-suppression clamp trial demonstrating estradiol lowers osmotic AVP threshold and increases fluid/sodium retention.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hambrecht et al., 2004, J Anim Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15144080/",
+          "doi": "10.2527/2004.8251401x",
+          "pmid": "15144080",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's own cited pork study: high preslaughter stress impaired water-holding capacity and increased drip loss by 56%.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hambrecht et al., 2005, J Anim Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15753346/",
+          "doi": "10.2527/2005.834900x",
+          "pmid": "15753346",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Follow-up 384-pig factorial trial confirming differential preslaughter stress impacts on muscle glycolytic potential and pork water-holding quality.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Chung & Johnson, 2008, J Anim Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17965330/",
+          "doi": "10.2527/jas.2007-0450",
+          "pmid": "17965330",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Establishes that estrogenic/anabolic steroid implants in cattle increase skeletal muscle satellite-cell activation and true carcass protein accumulation (+8–10%) while repressing adipogenesis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Stachenfeld, 2014, Reprod Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24492487/",
+          "doi": "10.1177/1933719113518992",
+          "pmid": "24492487",
+          "pub_year": 2014,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Reviews estrogen and progestogen fluid regulation, confirming estrogen increases osmotic water retention and hyponatremia/edema risk under fluid loads.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Vigil et al., 2022, Front Endocrinol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36419765/",
+          "doi": "10.3389/fendo.2022.951186",
+          "pmid": "36419765",
+          "pub_year": 2022,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Reviews estradiol's hypothalamic anorexigenic and energy-expenditure actions that suppress food intake and defend against weight gain in women.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed",
+          "query": "Stachenfeld estrogen fluid retention sodium",
+          "result_count": 3,
+          "summary": "Retrieved Stachenfeld & Keefe (2002, PMID 12217888) and Stachenfeld (2014, PMID 24492487) on estrogen AVP/RAAS fluid retention."
+        },
+        {
+          "tool_or_db": "pubmed",
+          "query": "estradiol body weight food intake energy expenditure review",
+          "result_count": 3,
+          "summary": "Retrieved Vigil et al. (2022, PMID 36419765) reviewing estradiol's anorexigenic body-weight regulation."
+        },
+        {
+          "tool_or_db": "pubmed",
+          "query": "anabolic implants estradiol cattle protein deposition skeletal muscle review",
+          "result_count": 1,
+          "summary": "Retrieved Chung & Johnson (2008, PMID 17965330) showing estrogen/anabolic implants increase true cattle carcass protein accretion (+8–10%)."
+        },
+        {
+          "tool_or_db": "pubmed",
+          "query": "cortisol stress protein catabolism skeletal muscle lipolysis review AND preslaughter stress PSE DFD pork water holding capacity",
+          "result_count": 4,
+          "summary": "Retrieved Meyer et al. (1994, PMID 7922445) on stress proteolysis/lipolysis and Hambrecht et al. (2005, PMID 15753346) on pork water-holding capacity."
+        },
+        {
+          "tool_or_db": "web_search",
+          "query": "diethylstilbestrol cattle \"nitrogen retention\" OR \"protein\" carcass composition water 1950s OR 1960s",
+          "result_count": 6,
+          "summary": "Verified 1950s–1960s livestock trials (Clegg & Cole 1954; Ogilvie et al. 1960) showing DES increased nitrogen retention and lean muscle protein accretion rather than pure edema."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0458",
+      "phenomenon_status": "refuted",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "own_source_contradiction_note": "[SRC-0503] McNamara et al. (2009, Psychoneuroendocrinology, PMID 19046819, PMC2692269) directly contradicts Peat's estrogen-driven brain and peripheral DHA elevation mechanism: although intact female rats had +21% higher erythrocyte DHA than males, females had LOWER prefrontal cortex brain DHA (-5%) than males, and cyclic estradiol replacement failed to restore lower erythrocyte or hippocampal DHA in ovariectomized rats.",
+      "phenomenon_rationale": "Although Peat stitches together several real isolated observations—women have ~15% higher circulating DHA proportions than men ([Giltay et al., 2004, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/15531662/)), late-life oral conjugated equine estrogen plus medroxyprogesterone acetate (CEE+MPA) in women >=65 years increased probable dementia in WHIMS (HR 2.05; [Shumaker et al., 2003, JAMA](https://pubmed.ncbi.nlm.nih.gov/12771112/); pooled CEE±MPA HR 1.76; [Shumaker et al., 2004, JAMA](https://pubmed.ncbi.nlm.nih.gov/15213206/)), and higher endogenous estradiol correlated with AD risk in elderly men in one prospective cohort ([Geerlings et al., 2006, Ann Neurol](https://pubmed.ncbi.nlm.nih.gov/16865684/))—the central causal phenomenon that estrogen-induced lipolysis and circulating/brain DHA (via neuroprostanes) drive Alzheimer's disease and explain women's higher dementia burden is decisively refuted. First, rather than promoting dementia, higher omega-3/DHA exposure is consistently associated with LOWER dementia risk: in a 2023 meta-analysis of 48 longitudinal prospective cohorts (103,651 participants) plus ADNI follow-up, higher dietary DHA intake (RR 0.82, p=0.001) and higher erythrocyte DHA (RR 0.94) predicted reduced cognitive decline and dementia, and long-term omega-3 supplement users in ADNI had 64% lower incident AD (HR 0.36; [Wei et al., 2023, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/37028557/)). Similarly, a 2024 systematic review and meta-analysis of 14 clinical studies (2,766 AD patients) found omega-3/DHA supplementation reduced cognitive decline progression on CDR (SMD -0.41) with no acceleration of dementia ([Calderon Martinez et al., 2024, Neuropsychopharmacol Rep](https://pubmed.ncbi.nlm.nih.gov/38924283/)). Second, postmortem AD brain studies predominantly find lower brain DHA relative to healthy controls ([Pan et al., 2015, Curr Clin Pharmacol](https://pubmed.ncbi.nlm.nih.gov/26338174/)), with regionally complex unsaturated-fatty-acid dysregulation rather than uniform age-driven DHA overload ([Snowden et al., 2017, PLoS Med](https://pubmed.ncbi.nlm.nih.gov/28323825/)). Third, women account for roughly two-thirds of prevalent AD cases (~2:1 prevalence, not a 2–3-fold age-adjusted incidence excess driven by estrogen+DHA), primarily because women outlive men by ~4.5 years alongside sex-specific biological factors including postmenopausal estrogen LOSS (not excess) and APOE e4 interactions ([Snyder et al., 2016, Alzheimers Dement](https://pubmed.ncbi.nlm.nih.gov/27692800/); [Zhu et al., 2021, Cell Mol Life Sci](https://pubmed.ncbi.nlm.nih.gov/33844047/)). Fourth, estrogen does not mimic stress by increasing lipolysis; in human subcutaneous adipocytes, estradiol suppresses epinephrine-stimulated lipolysis ([Pedersen et al., 2004, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/15070958/)), whereas postmenopausal estrogen loss increases visceral lipolysis ([Ko & Jung, 2021, Nutrients](https://pubmed.ncbi.nlm.nih.gov/34960109/)).",
+      "mechanism_rationale": "Every major link in Peat's proposed causal chain is refuted by experimental physiology and pharmacology: (1) Estrogen does NOT raise circulating DHA by mimicking stress-induced adipose lipolysis—estradiol directly upregulates antilipolytic alpha2A-adrenergic receptors in human subcutaneous adipocytes to attenuate epinephrine-stimulated lipolysis ([Pedersen et al., 2004, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/15070958/)), while Peat's own cited trials attribute higher female DHA to hepatic desaturase/elongase synthesis from alpha-linolenic acid (supported by the fact that oral ethinyl estradiol raised DHA 42% via hepatic first-pass signaling whereas transdermal 17beta-estradiol did NOT raise DHA; [Giltay et al., 2004, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/15531662/); [Childs et al., 2008, Proc Nutr Soc](https://pubmed.ncbi.nlm.nih.gov/18234128/)). (2) Peat's own cited rodent brain study directly refutes estrogen-driven brain DHA accumulation: female rats had 5% LOWER prefrontal cortex DHA than males, and cyclic estradiol replacement failed to restore lower erythrocyte or hippocampal DHA in ovariectomized rats ([McNamara et al., 2009, Psychoneuroendocrinology](https://pubmed.ncbi.nlm.nih.gov/19046819/)). (3) F4-neuroprostanes are downstream biomarkers of free-radical neuronal lipid peroxidation ([Zanoni et al., 2007, J Org Chem](https://pubmed.ncbi.nlm.nih.gov/17994761/)), not proven primary causes of Alzheimer's disease, and large human cohorts/meta-analyses show higher DHA status correlates with lower rather than higher dementia risk ([Wei et al., 2023, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/37028557/)).",
+      "field_first_primary_year": 2003,
+      "field_consensus_year": 2016,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "When Peat published this claim in 2011–2013, the key counter-evidence against his mechanism had already been published: estradiol's antilipolytic action in human adipocytes ([Pedersen et al., 2004, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/15070958/)), hepatic synthesis (and transdermal estradiol's null effect) for female DHA ([Giltay et al., 2004, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/15531662/)), and lower female PFC brain DHA with null estradiol replacement in OVX rats ([McNamara et al., 2009, Psychoneuroendocrinology](https://pubmed.ncbi.nlm.nih.gov/19046819/)). Subsequent consensus frameworks on AD sex biology ([Snyder et al., 2016, Alzheimers Dement](https://pubmed.ncbi.nlm.nih.gov/27692800/)) and 103,651-person omega-3 meta-analyses ([Wei et al., 2023, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/37028557/)) further refuted Peat's estrogen-plus-DHA hypothesis of Alzheimer's disease.",
+      "evidence": [
+        {
+          "citation_label": "Shumaker et al., 2003, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12771112/",
+          "doi": "10.1001/jama.289.20.2651",
+          "pmid": "12771112",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "WHIMS RCT (2003, not 2002): oral CEE + MPA in women aged >=65 increased probable dementia (HR 2.05, 95% CI 1.21–3.48), but did not test endogenous estrogen or DHA.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Shumaker et al., 2004, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15213206/",
+          "doi": "10.1001/jama.291.24.2947",
+          "pmid": "15213206",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "WHIMS estrogen-alone trial in women >=65: non-significant HR 1.49 (0.83–2.66) for probable dementia alone, significant HR 1.76 (1.19–2.60) when pooled with CEE+MPA.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Pedersen et al., 2004, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15070958/",
+          "doi": "10.1210/jc.2003-031327",
+          "pmid": "15070958",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Demonstrated estradiol upregulates antilipolytic alpha2A-adrenergic receptors in human subcutaneous adipocytes, attenuating epinephrine-stimulated lipolysis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Giltay et al., 2004, Am J Clin Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15531662/",
+          "doi": "10.1093/ajcn/80.5.1167",
+          "pmid": "15531662",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Women had 15% higher plasma DHA and oral ethinyl estradiol raised DHA 42%, but transdermal 17beta-estradiol did NOT raise DHA; mechanism attributed to hepatic synthesis from ALA.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Geerlings et al., 2006, Ann Neurol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16865684/",
+          "doi": "10.1002/ana.20918",
+          "pmid": "16865684",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Honolulu-Asia Aging Study (2,974 men aged 71–93): higher endogenous estradiol associated with higher AD risk (HR 1.25/SD), without testing lipolysis or DHA.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Zanoni et al., 2007, J Org Chem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17994761/",
+          "doi": "10.1021/jo701719f",
+          "pmid": "17994761",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Total synthesis of 14-A4t-neuroprostane as an oxidative-stress biomarker; provides no causal evidence that DHA or neuroprostanes drive AD.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Childs et al., 2008, Proc Nutr Soc",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18234128/",
+          "doi": "10.1017/S0029665108005983",
+          "pmid": "18234128",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Links female plasma/tissue DHA to both estradiol AND progesterone via hepatic desaturase/elongase regulation rather than stress lipolysis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "McNamara et al., 2009, Psychoneuroendocrinology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19046819/",
+          "doi": "10.1016/j.psyneuen.2008.10.013",
+          "pmid": "19046819",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's own cited study: female rats had LOWER prefrontal cortex DHA (-5%) than males, and cyclic estradiol replacement failed to rescue lower erythrocyte or hippocampal DHA in OVX rats.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Pan et al., 2015, Curr Clin Pharmacol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26338174/",
+          "doi": "10.2174/157488471003150820151532",
+          "pmid": "26338174",
+          "pub_year": 2015,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Reviews postmortem AD brain studies generally finding lower DHA relative to healthy controls.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Snyder et al., 2016, Alzheimers Dement",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27692800/",
+          "doi": "10.1016/j.jalz.2016.08.004",
+          "pmid": "27692800",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Alzheimer's Association sex-biology consensus detailing longevity and postmenopausal biological vulnerability (not estrogen+DHA excess) behind ~two-thirds female AD prevalence.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Snowden et al., 2017, PLoS Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28323825/",
+          "doi": "10.1371/journal.pmed.1002266",
+          "pmid": "28323825",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "BLSA postmortem brain metabolomics (n=43) showing complex regional UFA dysregulation (lower LA/ALA/AA and higher MFG free DHA in AD vs controls).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Zhu et al., 2021, Cell Mol Life Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33844047/",
+          "doi": "10.1007/s00018-021-03830-w",
+          "pmid": "33844047",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Reviews ~4.5-year female longevity advantage and mixed age-matched incidence findings explaining ~two-thirds female AD prevalence.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ko & Jung, 2021, Nutrients",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34960109/",
+          "doi": "10.3390/nu13124556",
+          "pmid": "34960109",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Documents that postmenopausal estrogen LOSS—not estrogen excess—drives dysregulated visceral lipolysis and metabolic dysfunction.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Wei et al., 2023, Am J Clin Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37028557/",
+          "doi": "10.1016/j.ajcnut.2023.04.001",
+          "pmid": "37028557",
+          "pub_year": 2023,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "ADNI cohort + meta-analysis of 48 longitudinal studies (103,651 participants): higher dietary DHA (RR 0.82) and erythrocyte DHA (RR 0.94) significantly LOWER risk of dementia/cognitive decline.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Calderon Martinez et al., 2024, Neuropsychopharmacol Rep",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38924283/",
+          "doi": "10.1002/npr2.12455",
+          "pmid": "38924283",
+          "pub_year": 2024,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Meta-analysis of 14 clinical studies (2,766 AD patients) showing omega-3/DHA supplementation reduced cognitive decline progression on CDR (SMD -0.41).",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed",
+          "query": "omega-3 OR docosahexaenoic acid Alzheimer dementia meta-analysis",
+          "result_count": 3,
+          "summary": "Retrieved Wei et al. (2023, PMID 37028557) 48-cohort meta-analysis and Calderon Martinez et al. (2024, PMID 38924283) AD clinical meta-analysis."
+        },
+        {
+          "tool_or_db": "pubmed",
+          "query": "Pedersen 2004 estrogen alpha2A-adrenergic lipolysis human adipose AND estrogen OR estradiol adipose tissue lipolysis human",
+          "result_count": 4,
+          "summary": "Retrieved Pedersen et al. (2004, PMID 15070958) showing antilipolytic estradiol effect in human sc adipocytes and Ko & Jung (2021, PMID 34960109)."
+        },
+        {
+          "tool_or_db": "pubmed",
+          "query": "sex differences Alzheimer disease women longevity estrogen review AND brain docosahexaenoic acid Alzheimer aging postmortem",
+          "result_count": 5,
+          "summary": "Retrieved Snyder et al. (2016, PMID 27692800), Zhu et al. (2021, PMID 33844047), Pan et al. (2015, PMID 26338174), and Snowden et al. (2017, PMID 28323825)."
+        },
+        {
+          "tool_or_db": "pubmed",
+          "query": "Shumaker 2004 conjugated equine estrogens dementia JAMA",
+          "result_count": 2,
+          "summary": "Retrieved Shumaker et al. (2004, PMID 15213206) WHIMS estrogen-alone and pooled dementia RCT results."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0460",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "own_source_contradiction_note": "[SRC-0511] Rafael et al. (1984, J Nutr, PMID 6693988) directly contradicts Peat's claim that eliminating dietary PUFAs increases or restores mitochondrial respiration: EFA-deficient rats showed UNCHANGED isolated liver mitochondrial oxidative phosphorylation, UNCHANGED heart and skeletal muscle respiratory chain enzyme activities and mitochondrial content, and UNCHANGED per-animal basal respiration, with higher per-gram respiration arising solely from 25% growth retardation.",
+      "phenomenon_rationale": "Several specific biochemical and animal-model observations cited by Peat are confirmed: (1) rat heart mitochondrial cardiolipin declines and remodels toward higher arachidonic acid and DHA (at the expense of linoleic acid) with aging ([Lee et al., 2006, Lipids Health Dis](https://pubmed.ncbi.nlm.nih.gov/16430781/)), and exogenous unperoxidized cardiolipin restores aged rat heart cytochrome c oxidase (COX) activity in vitro ([Paradies et al., 1997, FEBS Lett](https://pubmed.ncbi.nlm.nih.gov/9109403/)); (2) supraphysiological triiodothyronine (T3) raises rat heart mitochondrial cardiolipin >50% and pyruvate-dependent respiration ([Paradies & Ruggiero, 1988, Biochim Biophys Acta](https://pubmed.ncbi.nlm.nih.gov/2841978/)); (3) reactive lipid-peroxidation aldehydes from PUFAs (acrolein, 4-hydroxy-2-hexenal [HHE]) are cytotoxic, with acrolein inhibiting state 3 respiration in isolated brain mitochondria in vitro ([Picklo & Montine, 2001, Biochim Biophys Acta](https://pubmed.ncbi.nlm.nih.gov/11342003/); [Long & Picklo, 2010, Free Radic Biol Med](https://pubmed.ncbi.nlm.nih.gov/20353821/)); and (4) extreme dietary omega-3 regimens lowered submaximal endurance relative to a high omega-6 PUFA diet in one rat trial ([Ayre & Hulbert, 1997, Lipids](https://pubmed.ncbi.nlm.nih.gov/9438236/)) and lowered hepatic cardiolipin/COX in Atlantic salmon fed 55–58% n-3 HUFA ([Kjaer et al., 2008, Lipids](https://pubmed.ncbi.nlm.nih.gov/18615261/)). However, Peat's overarching clinical/physiological generalization—that dietary PUFAs (especially omega-3s) impair human mitochondrial respiration and endurance while PUFA elimination and saturated fats preserve cardiolipin and restore respiration—is refuted by human trials and foundational cardiolipin biology. In healthy humans, 12 weeks of fish oil (2 g/d EPA + 1 g/d DHA) enriched skeletal muscle mitochondrial membranes 320–450% in EPA/DHA with NO impairment of maximal or pyruvate-supported respiration, NO increase in oxidative damage products, and IMPROVED mitochondrial ADP sensitivity ([Herbst et al., 2014, J Physiol](https://pubmed.ncbi.nlm.nih.gov/24396061/)), while a 2026 network meta-analysis of 35 RCTs in trained athletes found omega-3 improved recovery (SMD 0.40) without impairing endurance ([Wang et al., 2026, Nutrients](https://pubmed.ncbi.nlm.nih.gov/41901084/)). Equally critical, eliminating dietary PUFAs does NOT restore coupled mitochondrial respiration: Peat's own cited EFA-deficiency study found liver OxPhos and heart/muscle ETC enzymes completely unchanged alongside 25% growth stunting ([Rafael et al., 1984, J Nutr](https://pubmed.ncbi.nlm.nih.gov/6693988/)), and Yazbeck et al. (1989) documented pathological EFA deficiency (21% growth shortfall, 88% higher skin water loss, mitochondrial swelling) causing uncoupled BAT heat wasting ([Yazbeck et al., 1989, Comp Biochem Physiol A](https://pubmed.ncbi.nlm.nih.gov/2573473/)).",
+      "mechanism_rationale": "Peat's mechanism contains valid fragments—cardiolipin depletion/peroxidation impairs COX activity ([Paradies et al., 1997, FEBS Lett](https://pubmed.ncbi.nlm.nih.gov/9109403/)), T3 increases mitochondrial cardiolipin ([Paradies & Ruggiero, 1988, Biochim Biophys Acta](https://pubmed.ncbi.nlm.nih.gov/2841978/)), free linoleic acid can trigger mitochondrial Ca2+ efflux and Complex I/III peroxynitrite in diabetic/in-vitro models ([Zhang et al., 2009, PLoS One](https://pubmed.ncbi.nlm.nih.gov/19557129/)), and acrolein/HHE form protein and DNA adducts ([Long & Picklo, 2010, Free Radic Biol Med](https://pubmed.ncbi.nlm.nih.gov/20353821/)). However, three pillars of Peat's mechanism are biochemically wrong: (1) healthy mammalian heart and skeletal muscle cardiolipin SPECIFICALLY REQUIRES the omega-6 PUFA linoleic acid (18:2n-6) as tetralinoleoyl-cardiolipin remodeled by tafazzin—its deficiency causes severe mitochondrial cardiomyopathy and skeletal myopathy in human Barth syndrome ([Schlame et al., 2002, Ann Neurol](https://pubmed.ncbi.nlm.nih.gov/12112112/); [Schlame & Ren, 2006, FEBS Lett](https://pubmed.ncbi.nlm.nih.gov/16973164/); [Xu et al., 2022, J Inherit Metab Dis](https://pubmed.ncbi.nlm.nih.gov/34611930/)), and even Peat's own cited cardiolipin review ([Hoch, 1992, Biochim Biophys Acta](https://pubmed.ncbi.nlm.nih.gov/1550861/)) and aged-rat peanut-oil study ([Bronnikov et al., 2010, Biochemistry (Mosc)](https://pubmed.ncbi.nlm.nih.gov/21314620/)) showed functional restoration coincided with high or increased 18:2 linoleic acid; (2) eliminating dietary PUFAs leaves ETC enzymes and coupled OxPhos unchanged rather than enhancing respiration ([Rafael et al., 1984, J Nutr](https://pubmed.ncbi.nlm.nih.gov/6693988/)); and (3) neither acrolein nor free arachidonic acid directly inhibits cytochrome c oxidase in isolated brain mitochondria ([Picklo & Montine, 2001, Biochim Biophys Acta](https://pubmed.ncbi.nlm.nih.gov/11342003/) found no reduction in complexes I–V; [Takeuchi et al., 1991, Arch Biochem Biophys](https://pubmed.ncbi.nlm.nih.gov/1654847/) found COX scarcely inhibited).",
+      "field_first_primary_year": 1984,
+      "field_consensus_year": 2006,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "By 2011–2013 when Peat formulated this synthesis, the essential requirement of linoleic-acid PUFA for tetralinoleoyl-cardiolipin structure and OxPhos supercomplex function had already been firmly established through human Barth syndrome genetics ([Schlame et al., 2002, Ann Neurol](https://pubmed.ncbi.nlm.nih.gov/12112112/); [Schlame & Ren, 2006, FEBS Lett](https://pubmed.ncbi.nlm.nih.gov/16973164/)), and Rafael et al. (1984) had already shown decades earlier that dietary PUFA elimination does not increase mitochondrial OxPhos or respiratory chain enzymes ([Rafael et al., 1984, J Nutr](https://pubmed.ncbi.nlm.nih.gov/6693988/)). Subsequent human skeletal muscle biopsy trials directly contradicted omega-3 impairment of mitochondrial respiration ([Herbst et al., 2014, J Physiol](https://pubmed.ncbi.nlm.nih.gov/24396061/)).",
+      "evidence": [
+        {
+          "citation_label": "Rafael et al., 1984, J Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6693988/",
+          "doi": "10.1093/jn/114.2.255",
+          "pmid": "6693988",
+          "pub_year": 1984,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Peat's own cited study: EFA deficiency caused 25% growth retardation while leaving isolated liver mitochondrial OxPhos, heart/muscle ETC enzymes, and per-animal respiration completely unchanged.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Paradies & Ruggiero, 1988, Biochim Biophys Acta",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2841978/",
+          "doi": "10.1016/0005-2728(88)90110-7",
+          "pmid": "2841978",
+          "pub_year": 1988,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Hyperthyroid T3 treatment raised rat heart mitochondrial cardiolipin >50% and pyruvate-dependent O2 uptake 35–40%.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Yazbeck et al., 1989, Comp Biochem Physiol A",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2573473/",
+          "doi": "10.1016/0300-9629(89)90548-3",
+          "pmid": "2573473",
+          "pub_year": 1989,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "EFA-deficient rats suffered 21% growth shortfall, 40% lower food efficiency, 88% elevated skin water loss, mitochondrial swelling, and uncoupled BAT heat wasting.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Takeuchi et al., 1991, Arch Biochem Biophys",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1654847/",
+          "doi": "10.1016/0003-9861(91)90438-o",
+          "pmid": "1654847",
+          "pub_year": 1991,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Free AA (and MUFAs C18:1/C20:1) inhibited NAD-linked respiration and uncoupled isolated brain mitochondria in vitro, but oxidized HPETE/eicosanoids had no effect and COX was scarcely inhibited.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hoch, 1992, Biochim Biophys Acta",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1550861/",
+          "doi": "10.1016/0304-4157(92)90035-9",
+          "pmid": "1550861",
+          "pub_year": 1992,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Review noting 18:2 (linoleic acid)-rich cardiolipins strongly bind and regulate OxPhos enzymes, though DMPC supported catalytic activity of delipidated COX in vitro.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Paradies et al., 1997, FEBS Lett",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9109403/",
+          "doi": "10.1016/s0014-5793(97)00264-0",
+          "pmid": "9109403",
+          "pub_year": 1997,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Exogenous unperoxidized cardiolipin (but not peroxidized cardiolipin) restored age-linked decline of rat heart mitochondrial COX activity.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ayre & Hulbert, 1997, Lipids",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9438236/",
+          "doi": "10.1007/s11745-006-0162-5",
+          "pmid": "9438236",
+          "pub_year": 1997,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "High n-3 PUFA diet reduced rat submaximal endurance 44–50% relative to a high n-6 PUFA diet.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Picklo & Montine, 2001, Biochim Biophys Acta",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11342003/",
+          "doi": "10.1016/s0925-4439(00)00093-4",
+          "pmid": "11342003",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Acrolein inhibited state 3 respiration in isolated brain mitochondria (IC50 ~0.4 umol/mg) WITHOUT reducing activities of complexes I–V (including COX).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Schlame et al., 2002, Ann Neurol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12112112/",
+          "doi": "10.1002/ana.10176",
+          "pmid": "12112112",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Demonstrated deficiency of tetralinoleoyl-cardiolipin (four 18:2n-6 PUFA chains) in heart and skeletal muscle causes human Barth syndrome mitochondrial myopathy.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lee et al., 2006, Lipids Health Dis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16430781/",
+          "doi": "10.1186/1476-511X-5-2",
+          "pmid": "16430781",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Aged rat heart cardiolipin lost 28% linoleic acid while increasing palmitic (+46%), AA (+99%), and DHA (+195%); functional significance stated as unknown.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Schlame & Ren, 2006, FEBS Lett",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16973164/",
+          "doi": "10.1016/j.febslet.2006.07.022",
+          "pmid": "16973164",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Establishes tafazzin-mediated linoleic-acid remodeling of cardiolipin as essential for normal human mitochondrial architecture and bioenergetics.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kjaer et al., 2008, Lipids",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18615261/",
+          "doi": "10.1007/s11745-008-3208-z",
+          "pmid": "18615261",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Extreme 55–58% n-3 HUFA diets in Atlantic salmon lowered liver cardiolipin and COX and increased oxidative stress relative to 11–21% n-3 HUFA controls.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Zhang et al., 2009, PLoS One",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19557129/",
+          "doi": "10.1371/journal.pone.0006048",
+          "pmid": "19557129",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Free linoleic acid triggered mitochondrial Ca2+ efflux and Complex I/III-mediated peroxynitrite generation in human mesangial cells and diabetic db/db mouse kidneys.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Long & Picklo, 2010, Free Radic Biol Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20353821/",
+          "doi": "10.1016/j.freeradbiomed.2010.03.015",
+          "pmid": "20353821",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Reviews 4-hydroxy-2-hexenal (HHE) as a reactive aldehyde generated from n-3 PUFA peroxidation capable of forming protein/nucleic acid adducts.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bronnikov et al., 2010, Biochemistry (Mosc)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21314620/",
+          "doi": "10.1134/s0006297910120102",
+          "pmid": "21314620",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Hydrogenated peanut oil restored muscle Complex IV and I in old rats while lowering AA/EPA/DHA and INCREASING muscle linoleic acid (18:2n-6).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Herbst et al., 2014, J Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24396061/",
+          "doi": "10.1113/jphysiol.2013.267336",
+          "pmid": "24396061",
+          "pub_year": 2014,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "12-week human fish-oil trial (3 g/d EPA+DHA, n=18) enriched skeletal muscle mitochondrial EPA/DHA 320–450% with NO drop in maximal/pyruvate respiration, NO oxidative damage, and IMPROVED ADP sensitivity.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Xu et al., 2022, J Inherit Metab Dis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34611930/",
+          "doi": "10.1002/jimd.12445",
+          "pmid": "34611930",
+          "pub_year": 2022,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Modern mechanistic synthesis confirming remodeled cardiolipin alleviates inner-membrane protein-crowding packing stress to enable peak OxPhos capacity.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Wang et al., 2026, Nutrients",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41901084/",
+          "doi": "10.3390/nu18060909",
+          "pmid": "41901084",
+          "pub_year": 2026,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Network meta-analysis of 35 RCTs (1,211 trained athletes) showing omega-3 supplementation yielded top recovery benefits (SMD 0.40) without impairing endurance.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed",
+          "query": "Herbst omega-3 fatty acid mitochondrial respiration human skeletal muscle",
+          "result_count": 3,
+          "summary": "Retrieved Herbst et al. (2014, PMID 24396061) human skeletal muscle mitochondrial biopsy trial."
+        },
+        {
+          "tool_or_db": "pubmed",
+          "query": "omega-3 fatty acids endurance exercise performance systematic review meta-analysis",
+          "result_count": 1,
+          "summary": "Retrieved Wang et al. (2026, PMID 41901084) 35-RCT athlete network meta-analysis."
+        },
+        {
+          "tool_or_db": "pubmed",
+          "query": "Picklo Montine acrolein mitochondrial respiration AND 4-hydroxy-2-hexenal OR acrolein mitochondrial cytochrome c oxidase",
+          "result_count": 4,
+          "summary": "Retrieved Picklo & Montine (2001, PMID 11342003) and Long & Picklo (2010, PMID 20353821)."
+        },
+        {
+          "tool_or_db": "pubmed",
+          "query": "PMIDs 12112112, 16973164, 34611930 (Barth syndrome tetralinoleoyl-cardiolipin verification)",
+          "result_count": 3,
+          "summary": "Verified Schlame et al. (2002), Schlame & Ren (2006), and Xu et al. (2022) on essential linoleic-acid remodeling of cardiolipin."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0467",
+      "phenomenon_status": "refuted",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "own_source_contradiction_note": "[SRC-0539] Official World Health Organization global mortality reports and Fact Sheet No. 297 directly contradict Peat's claim that 'According to the World Health Organization, cancer is now the leading cause of death in the world': WHO consistently ranks cardiovascular diseases (ischaemic heart disease and stroke) #1 worldwide (~30% of deaths) and describes cancer as 'a leading cause' (#2 broad category, ~13% of deaths).",
+      "phenomenon_rationale": "All three pillars of this historical/epidemiological claim fail empirical scrutiny. First, cancer was NOT the #1 global cause of death in 2012–2013 and is still not #1 worldwide today: official WHO mortality statistics rank cardiovascular diseases (ischaemic heart disease and stroke) first globally ([WHO Top 10 Causes of Death](https://www.who.int/news-room/fact-sheets/detail/the-top-10-causes-of-death); [WHO Cancer Fact Sheet](https://www.who.int/news-room/fact-sheets/detail/cancer)). In the Global Burden of Disease 2010 study, ischaemic heart disease and stroke alone killed 12.9 million people worldwide versus 8.0 million from all cancers ([Lozano et al., 2012, Lancet](https://pubmed.ncbi.nlm.nih.gov/23245604/); cf. 7.6 million cancer deaths in 2008 in [Jemal et al., 2011, CA Cancer J Clin](https://pubmed.ncbi.nlm.nih.gov/21296855/) and 9.7 million in 2022 in [Bray et al., 2024, CA Cancer J Clin](https://pubmed.ncbi.nlm.nih.gov/38572751/)). Cancer has surpassed cardiovascular disease only in high-income countries and in 57 of 127 nations for premature mortality ([Dagenais et al., 2020, Lancet](https://pubmed.ncbi.nlm.nih.gov/31492501/); [Bray et al., 2021, Cancer](https://pubmed.ncbi.nlm.nih.gov/34086348/)). Second, while raw unadjusted U.S. annual cancer deaths did rise faster than total population size between 1971 and 2012 purely because of demographic population aging, Peat's inference that 'nothing practical has been done' is refuted by age-standardized national vital statistics: from 1969 through 2013, the U.S. age-standardized cancer death rate declined 17.9% (198.6 to 163.1 per 100,000) and age-standardized years of potential life lost before age 75 fell 40.6% ([Ma et al., 2015, JAMA](https://pubmed.ncbi.nlm.nih.gov/26505597/)), with continuous post-1991 declines averting over 4 million U.S. cancer deaths through 2021 ([Siegel et al., 2024, CA Cancer J Clin](https://pubmed.ncbi.nlm.nih.gov/38230766/)). Third, the claim that cancer has been identified in 'only one Egyptian mummy' is factually false: Peat echoed a misreading of [David & Zimmerman, 2010, Nat Rev Cancer](https://pubmed.ncbi.nlm.nih.gov/20814420/) (which noted only the first soft-tissue *histological* diagnosis in one mummy while acknowledging rarity in ancient remains), overlooking multiple peer-reviewed osteological/radiological diagnoses in ancient Egyptian mummies already published years earlier—at least 4 bone-affecting malignancies among 325 adults from Thebes-West ([Zink et al., 1999, Anticancer Res](https://pubmed.ncbi.nlm.nih.gov/10628386/)), 5 malignancies among 905 ancient Egyptians whose age- and sex-adjusted skeletal malignancy rate did NOT differ statistically from AD 1901–1905 England ([Nerlich et al., 2006, Oncol Rep](https://pubmed.ncbi.nlm.nih.gov/16786146/)), and subsequent paleopathological cases such as a c. 1200 BC Nubian metastatic carcinoma ([Binder et al., 2014, PLoS One](https://pubmed.ncbi.nlm.nih.gov/24637948/)).",
+      "mechanism_rationale": "Peat did not propose a biological mechanism within this historical/epidemiological claim (`mechanism_status`: `none_proposed`). Modern cancer epidemiology explains the apparent discrepancy between crude and age-adjusted mortality—as well as lower crude cancer prevalence in antiquity—primarily through demographic life expectancy and population age structure (age being the dominant determinant of cumulative somatic mutation burden), alongside modifiable exposures such as 20th-century tobacco epidemics, chronic infections, and declining competing infectious/cardiovascular mortality ([Nerlich et al., 2006, Oncol Rep](https://pubmed.ncbi.nlm.nih.gov/16786146/); [Lozano et al., 2012, Lancet](https://pubmed.ncbi.nlm.nih.gov/23245604/); [Ma et al., 2015, JAMA](https://pubmed.ncbi.nlm.nih.gov/26505597/)).",
+      "field_first_primary_year": 1999,
+      "field_consensus_year": 2012,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "By 2012–2013 when Peat wrote cancer-disorder-energy, multiple ancient Egyptian skeletal malignancies and age-adjusted ancient-versus-1901 comparisons had been published for 6–13 years ([Zink et al., 1999, Anticancer Res](https://pubmed.ncbi.nlm.nih.gov/10628386/); [Nerlich et al., 2006, Oncol Rep](https://pubmed.ncbi.nlm.nih.gov/16786146/)), U.S. age-adjusted cancer mortality had been declining steadily since 1991 ([Ma et al., 2015, JAMA](https://pubmed.ncbi.nlm.nih.gov/26505597/)), and WHO/GBD 2010 global data already demonstrated cardiovascular disease remained far ahead of cancer worldwide ([Lozano et al., 2012, Lancet](https://pubmed.ncbi.nlm.nih.gov/23245604/)). Even [David & Zimmerman, 2010, Nat Rev Cancer](https://pubmed.ncbi.nlm.nih.gov/20814420/) opened by noting cancer is 'second only to cardiovascular disease as a cause of death.'",
+      "evidence": [
+        {
+          "citation_label": "WHO Top 10 Causes of Death",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/the-top-10-causes-of-death",
+          "doi": null,
+          "pmid": null,
+          "pub_year": 2024,
+          "source_tier": "regulator_document",
+          "stance": "refutes_phenomenon",
+          "notes": "Official WHO global mortality ranking placing ischaemic heart disease and stroke (cardiovascular diseases) ahead of cancer worldwide."
+        },
+        {
+          "citation_label": "WHO Cancer Fact Sheet",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/cancer",
+          "doi": null,
+          "pmid": null,
+          "pub_year": 2025,
+          "source_tier": "regulator_document",
+          "stance": "refutes_phenomenon",
+          "notes": "Official WHO Fact Sheet (formerly No. 297) classifying cancer as 'a leading cause of death worldwide' (~13% of global deaths in 2008), behind cardiovascular diseases."
+        },
+        {
+          "citation_label": "Zink et al., 1999, Anticancer Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10628386/",
+          "doi": null,
+          "pmid": "10628386",
+          "pub_year": 1999,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Identified >=4 skeletal malignancies (metastatic carcinomas and multiple myeloma) among 325 ancient Egyptian adult mummies/skeletons from Thebes-West (1500–500 BC).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Nerlich et al., 2006, Oncol Rep",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16786146/",
+          "doi": null,
+          "pmid": "16786146",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Identified 5 skeletal malignancies in 905 ancient Egyptians (3200–500 BC), demonstrating age- and sex-adjusted rates did not differ statistically from AD 1901–1905 England.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "David & Zimmerman, 2010, Nat Rev Cancer",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20814420/",
+          "doi": "10.1038/nrc2914",
+          "pmid": "20814420",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Argues malignancies were rare in antiquity and notes the first histological mummy diagnosis, while opening with 'cancer is second only to cardiovascular disease as a cause of death.'",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Jemal et al., 2011, CA Cancer J Clin",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21296855/",
+          "doi": "10.3322/caac.20107",
+          "pmid": "21296855",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "GLOBOCAN 2008 IARC/WHO global estimates: ~12.7 million cancer cases and ~7.6 million cancer deaths worldwide.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lozano et al., 2012, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23245604/",
+          "doi": "10.1016/S0140-6736(12)61728-0",
+          "pmid": "23245604",
+          "pub_year": 2012,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "GBD 2010 systematic analysis of 235 causes: ischaemic heart disease and stroke alone killed 12.9 million in 2010 vs 8.0 million from all cancers combined.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Binder et al., 2014, PLoS One",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24637948/",
+          "doi": "10.1371/journal.pone.0090924",
+          "pmid": "24637948",
+          "pub_year": 2014,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Documented complete metastatic carcinoma in a c. 1200 BC young-adult male from Amara West, ancient Nubia (Sudan).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ma et al., 2015, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26505597/",
+          "doi": "10.1001/jama.2015.12319",
+          "pmid": "26505597",
+          "pub_year": 2015,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "U.S. vital statistics 1969–2013: age-standardized cancer death rate fell 17.9% (198.6 to 163.1/100,000) and age-standardized YPLL before age 75 fell 40.6%.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Dagenais et al., 2020, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31492501/",
+          "doi": "10.1016/S0140-6736(19)32007-0",
+          "pmid": "31492501",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "PURE prospective study across 21 countries (162,534 adults): CVD caused 40% of deaths globally (leading killer), though cancer exceeded CVD in high-income countries.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bray et al., 2021, Cancer",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34086348/",
+          "doi": "10.1002/cncr.33587",
+          "pmid": "34086348",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "WHO/IARC analysis showing CVD still led premature mortality in 70 countries vs cancer in 57 countries.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Siegel et al., 2024, CA Cancer J Clin",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38230766/",
+          "doi": "10.3322/caac.21820",
+          "pmid": "38230766",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "American Cancer Society / NCHS update confirming sustained U.S. age-adjusted cancer mortality decline since 1991, averting >4 million deaths through 2021.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bray et al., 2024, CA Cancer J Clin",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38572751/",
+          "doi": "10.3322/caac.21834",
+          "pmid": "38572751",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "GLOBOCAN 2022 global cancer estimate: ~20 million new cases and ~9.7 million cancer deaths worldwide.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed",
+          "query": "Lozano Global and regional mortality 2012 Lancet AND Dagenais PURE 2019 Lancet AND Bray 2021 cancer leading cause",
+          "result_count": 3,
+          "summary": "Retrieved GBD 2010 (PMID 23245604), PURE (PMID 31492501), and Bray et al. (2021, PMID 34086348) confirming CVD remains #1 globally."
+        },
+        {
+          "tool_or_db": "pubmed",
+          "query": "Ma 2015 Temporal Trends in Mortality in the United States JAMA AND Siegel 2024 cancer statistics",
+          "result_count": 2,
+          "summary": "Retrieved Ma et al. (2015, PMID 26505597) and Siegel et al. (2024, PMID 38230766) quantifying 1969–2021 U.S. age-standardized cancer mortality declines."
+        },
+        {
+          "tool_or_db": "pubmed",
+          "query": "Nerlich ancient Egypt malignant tumors AND David Zimmerman 2010 AND Binder 2014 metastatic carcinoma Amara West",
+          "result_count": 4,
+          "summary": "Retrieved Zink et al. (1999, PMID 10628386), Nerlich et al. (2006, PMID 16786146), David & Zimmerman (2010, PMID 20814420), and Binder et al. (2014, PMID 24637948)."
+        },
+        {
+          "tool_or_db": "web_search",
+          "query": "site:who.int/news-room/fact-sheets/detail/the-top-10-causes-of-death OR site:who.int/news-room/fact-sheets/detail/cancer",
+          "result_count": 3,
+          "summary": "Verified canonical WHO Fact Sheets for Top 10 Causes of Death and Cancer."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0483",
+      "phenomenon_status": "refuted",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "own_source_contradiction_note": null,
+      "phenomenon_rationale": "Each major component of Peat's dietary-immunology and cancer-stress prescription is either unsupported or directly contradicted by modern biomedical and epidemiological evidence. First, modern immunometabolism contradicts Peat's headline claim that dietary simple sugars support immunity more favorably than starches: rather than broadly enhancing protective immunity, dietary fructose reprograms human monocytes and mouse macrophages via glutaminolysis and mTORC1 to drive excessive pro-inflammatory cytokine release (elevating systemic IL-1beta after LPS challenge) while reducing cellular metabolic flexibility ([Jones et al., 2021, Nat Commun](https://pubmed.ncbi.nlm.nih.gov/33619282/)). Conversely, complex resistant starches are fermented by gut microbiota into short-chain fatty acids (butyrate, propionate, acetate) that strengthen gut barrier integrity, promote regulatory immune homeostasis, and lower systemic inflammation ([Silva et al., 2020, Front Endocrinol](https://pubmed.ncbi.nlm.nih.gov/32082260/); [Zhu et al., 2022, Front Nutr](https://pubmed.ncbi.nlm.nih.gov/35662935/)). Peat's sole cited study—showing high-fructose feeding improved acute rodent survival after LPS injection ([Harris et al., 1999, J Surg Res](https://pubmed.ncbi.nlm.nih.gov/10090849/))—neither compared sugars with starches for general or anticancer immunity nor translates to human oncology. Second, characterizing all PUFAs as broadly immunosuppressive oversimplifies distinct fatty-acid biology: while high intakes of marine omega-3 PUFAs (EPA/DHA) attenuate specific inflammatory cascades (leukocyte chemotaxis, NF-kB, Th1 reactivity, arachidonic-acid eicosanoids) and generate pro-resolving mediators ([Calder & Grimble, 2002, Eur J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/12142955/); [Calder, 2015, Biochim Biophys Acta](https://pubmed.ncbi.nlm.nih.gov/25149823/)), omega-6 arachidonic acid generates pro-inflammatory eicosanoids and moderate dietary linoleic acid does not cause clinical immune failure or cancer immunosuppression in humans ([Djuricic & Calder, 2021, Nutrients](https://pubmed.ncbi.nlm.nih.gov/34371930/)). Third, while preventing deficiencies of potassium, magnesium, and calcium supports normal physiological function, recommending 'generous sodium' in a cancer context runs counter to large-scale oncology epidemiology demonstrating that high dietary salt intake significantly increases gastric cancer risk—pooled OR 1.55 (95% CI 1.45–1.64) across 38 studies (n=37,225; [Wu et al., 2022, Nutrients](https://pubmed.ncbi.nlm.nih.gov/36296944/)), corroborated by the 25-study StoP Project pooled analysis showing elevated gastric cancer risk for salty taste preference (aOR 1.59) and always adding table salt (aOR 1.33; [Morais et al., 2022, Cancer Causes Control](https://pubmed.ncbi.nlm.nih.gov/35304655/); [D'Elia et al., 2014, Cancer Treat Res](https://pubmed.ncbi.nlm.nih.gov/24114476/)).",
+      "mechanism_rationale": "Peat's mechanistic extrapolation from [Harris et al., 1999, J Surg Res](https://pubmed.ncbi.nlm.nih.gov/10090849/) is fundamentally flawed on multiple levels. First, in Harris et al. (1999), acute LPS protection in fructose-fed rats was mediated specifically by fructose-induced pathological hypertriglyceridemia (elevated circulating triglyceride-rich lipoproteins sequestering endotoxin) and a 27-fold surge in hepatic endothelial inducible nitric oxide synthase (iNOS/NOS2) and nitric oxide production (reversed by NOS inhibitors)—ironically relying on massive nitric oxide induction that Peat elsewhere condemns as toxic, and offering no general mechanism by which sugars outperform starches in anticancer immunity. Second, in human monocytes and mouse macrophages exposed to LPS, fructose activates mTORC1-driven pro-inflammatory translation and reduces metabolic flexibility rather than optimizing immune defense ([Jones et al., 2021, Nat Commun](https://pubmed.ncbi.nlm.nih.gov/33619282/)), whereas resistant starch acts via microbiome-derived SCFA immunoregulation ([Silva et al., 2020, Front Endocrinol](https://pubmed.ncbi.nlm.nih.gov/32082260/)). Third, PUFAs modulate—rather than uniformly suppress—immunity via competing n-6 pro-inflammatory eicosanoids and n-3 GPR120/PPAR-gamma/pro-resolving lipid mediators ([Calder, 2015, Biochim Biophys Acta](https://pubmed.ncbi.nlm.nih.gov/25149823/)), and excessive dietary sodium promotes gastric mucosal inflammation, H. pylori synergy, and mutagenesis rather than benign stress dampening ([D'Elia et al., 2014, Cancer Treat Res](https://pubmed.ncbi.nlm.nih.gov/24114476/)).",
+      "field_first_primary_year": 1999,
+      "field_consensus_year": 2014,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "By 2012–2013 when Peat asserted this claim, nutritional immunology had long distinguished pro-inflammatory n-6 eicosanoids from anti-inflammatory/pro-resolving n-3 PUFAs rather than treating all PUFAs as blanket immunosuppressants ([Calder & Grimble, 2002, Eur J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/12142955/); [Calder, 2015, Biochim Biophys Acta](https://pubmed.ncbi.nlm.nih.gov/25149823/)), and cancer epidemiology had established high salt/salt-preserved diets as cocarcinogens for gastric cancer ([D'Elia et al., 2014, Cancer Treat Res](https://pubmed.ncbi.nlm.nih.gov/24114476/)). Subsequent immunometabolism work further refuted Peat's sugar-over-starch immune hypothesis ([Jones et al., 2021, Nat Commun](https://pubmed.ncbi.nlm.nih.gov/33619282/); [Zhu et al., 2022, Front Nutr](https://pubmed.ncbi.nlm.nih.gov/35662935/)).",
+      "evidence": [
+        {
+          "citation_label": "Harris et al., 1999, J Surg Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10090849/",
+          "doi": "10.1006/jsre.1999.5570",
+          "pmid": "10090849",
+          "pub_year": 1999,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's sole source: high-fructose diet reduced acute rat LPS mortality specifically via hypertriglyceridemia and massively increased hepatic endothelial iNOS/NO production.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Calder & Grimble, 2002, Eur J Clin Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12142955/",
+          "doi": "10.1038/sj.ejcn.1601478",
+          "pmid": "12142955",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Distinguishes n-6 arachidonic-acid inflammatory eicosanoids from n-3 anti-inflammatory antagonism, refuting blanket PUFA immunosuppression.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "D'Elia et al., 2014, Cancer Treat Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24114476/",
+          "doi": "10.1007/978-3-642-38007-5_6",
+          "pmid": "24114476",
+          "pub_year": 2014,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Reviews experimental and epidemiological evidence that excess dietary salt acts as a gastric cocarcinogen synergizing with H. pylori and promoting cell proliferation/mutations.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Calder, 2015, Biochim Biophys Acta",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25149823/",
+          "doi": "10.1016/j.bbalip.2014.08.010",
+          "pmid": "25149823",
+          "pub_year": 2015,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Details specific anti-inflammatory and pro-resolving (resolvins/protectins/maresins) actions of marine n-3 PUFAs rather than generalized immune collapse.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Silva et al., 2020, Front Endocrinol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32082260/",
+          "doi": "10.3389/fendo.2020.00025",
+          "pmid": "32082260",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Reviews gut microbial fermentation of dietary fibers and resistant starch into SCFAs that regulate metabolic and immune homeostasis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Jones et al., 2021, Nat Commun",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33619282/",
+          "doi": "10.1038/s41467-021-21461-4",
+          "pmid": "33619282",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Demonstrated fructose reprograms human monocytes and mouse macrophages via glutaminolysis/mTORC1 to drive pro-inflammatory IL-1beta elevation upon LPS challenge while reducing metabolic flexibility.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Djuricic & Calder, 2021, Nutrients",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34371930/",
+          "doi": "10.3390/nu13072421",
+          "pmid": "34371930",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "2021 update showing moderate omega-6 linoleic acid and omega-3 PUFAs modulate inflammation and support cardiovascular/metabolic health rather than causing clinical immunosuppression.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Zhu et al., 2022, Front Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35662935/",
+          "doi": "10.3389/fnut.2022.861854",
+          "pmid": "35662935",
+          "pub_year": 2022,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Reviews clinical and mechanistic evidence that prebiotic resistant starches restore gut-liver immune homeostasis and reduce systemic inflammation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Morais et al., 2022, Cancer Causes Control",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35304655/",
+          "doi": "10.1007/s10552-022-01565-y",
+          "pmid": "35304655",
+          "pub_year": 2022,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Individual-participant pooled meta-analysis of 25 studies (StoP Project, 10,283 cases / 24,643 controls): elevated gastric cancer risk for salty taste preference (aOR 1.59), always adding table salt (aOR 1.33), and high-salt foods (aOR 1.24).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Wu et al., 2022, Nutrients",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36296944/",
+          "doi": "10.3390/nu14204260",
+          "pmid": "36296944",
+          "pub_year": 2022,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Meta-analysis of 38 case-control studies (n=37,225) confirming high dietary salt intake increases gastric cancer risk (pooled OR 1.55, 95% CI 1.45–1.64, p<0.001).",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed",
+          "query": "Jones 2021 fructose inflammation monocytes Nature Communications",
+          "result_count": 1,
+          "summary": "Retrieved Jones et al. (2021, PMID 33619282) showing fructose drives mTORC1-dependent pro-inflammatory cytokine hyper-production in LPS-challenged monocytes/macrophages."
+        },
+        {
+          "tool_or_db": "pubmed",
+          "query": "resistant starch short-chain fatty acids immune function inflammation review",
+          "result_count": 2,
+          "summary": "Retrieved Silva et al. (2020, PMID 32082260) and Zhu et al. (2022, PMID 35662935) on resistant starch/SCFA immune benefits."
+        },
+        {
+          "tool_or_db": "pubmed",
+          "query": "Calder polyunsaturated fatty acids immune function inflammation review",
+          "result_count": 3,
+          "summary": "Retrieved Calder & Grimble (2002, PMID 12142955), Calder (2015, PMID 25149823), and Djuricic & Calder (2021, PMID 34371930)."
+        },
+        {
+          "tool_or_db": "pubmed",
+          "query": "dietary sodium salt gastric cancer meta-analysis",
+          "result_count": 3,
+          "summary": "Retrieved D'Elia et al. (2014, PMID 24114476), Morais et al. (2022, PMID 35304655), and Wu et al. (2022, PMID 36296944)."
+        }
+      ]
+    }
+  ]
+}

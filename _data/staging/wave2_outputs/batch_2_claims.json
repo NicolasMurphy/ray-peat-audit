@@ -1,0 +1,1261 @@
+{
+  "verdicts": [
+    {
+      "claim_id": "CLM-0448",
+      "phenomenon_status": "refuted",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "While mammalian cells endogenously synthesize saturated fatty acids (palmitate, stearate) and omega-9 unsaturated fatty acids (oleate and, during essential fatty acid depletion, Mead acid 20:3n-9) from carbohydrate via de novo lipogenesis, Peat's central thesis—that these endogenously made fats suffice to support normal mammalian cell structure, gene regulation, and mitochondrial energy production without requiring dietary polyunsaturated fats—is refuted by nearly a century of mammalian and human clinical evidence. Because mammals lack Δ12 and Δ15 desaturases, eliminating dietary omega-6 (linoleic acid, 18:2n-6) and omega-3 (α-linolenic acid, 18:3n-3) PUFAs causes essential fatty acid deficiency (EFAD), characterized biochemically by elevated Mead acid and triene-to-tetraene ratios and clinically by scaly dermatitis, growth faltering, hepatic and immune dysfunction, and neurodevelopmental impairment across mammals and human patients ([Hill et al., 1957, Proc Soc Exp Biol Med](https://pubmed.ncbi.nlm.nih.gov/13441709/); [Jeppesen et al., 1998, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/9665106/); [Narvaez-Rivas et al., 2023, Metabolites](https://pubmed.ncbi.nlm.nih.gov/37110148/); [Blanco et al., 2025, J Pediatr Gastroenterol Nutr](https://pubmed.ncbi.nlm.nih.gov/40415417/)). Furthermore, excessive carbohydrate-driven hepatic de novo lipogenesis (especially from fructose) causes ATP depletion, suppresses mitochondrial fatty acid oxidation, and promotes fatty liver disease rather than optimizing mitochondrial bioenergetics ([Softic et al., 2016, Dig Dis Sci](https://pubmed.ncbi.nlm.nih.gov/26856717/)). Notably, Peat's cited SfN 2004 conference abstract (Adineh et al., 2004) was unretrievable, and his cited brain plasmalogen turnover paper ([Masuzawa et al., 1984, J Neurochem](https://pubmed.ncbi.nlm.nih.gov/6699646/)) directly documented that >65% of rat brain ethanolamine plasmalogens contain tetraene, pentaene, and hexaene PUFAs rather than endogenous saturated or omega-9 chains.",
+      "mechanism_rationale": "Although specific background pieces of Peat's mechanistic narrative are real—nuclei contain detergent-resistant phosphoinositide signaling complexes ([Irvine, 2002, Sci STKE](https://pubmed.ncbi.nlm.nih.gov/12237449/)), and chromatin phospholipids resisted coconut-vs-sunflower dietary shifts in Ehrlich ascites tumor cells even though chromatin triglycerides and cholesterol esters changed ([Awad & Spector, 1976, Biochim Biophys Acta](https://pubmed.ncbi.nlm.nih.gov/990304/))—the core functional mechanism fails. Endogenously synthesized saturated and omega-9 fatty acids (including Mead acid) cannot biochemically replace essential omega-6 and omega-3 PUFAs in key cellular structures: inner mitochondrial membrane cardiolipin specifically requires linoleic acid for optimal oxidative phosphorylation ([Schlame & Hostetler, 1997, Biochim Biophys Acta](https://pubmed.ncbi.nlm.nih.gov/9370335/)), myelinating brain ethanolamine plasmalogens are >65% tetraene/pentaene/hexaene PUFAs synthesized preferentially with hexaene and tetraene chains ([Masuzawa et al., 1984, J Neurochem](https://pubmed.ncbi.nlm.nih.gov/6699646/)), and Peat's claim of non-membrane cytoskeletal phospholipids misrepresents [Shogomori et al., 1993, Zygote](https://pubmed.ncbi.nlm.nih.gov/8081818/), which actually localized M5 ganglioside (a glycosphingolipid) to endoplasmic reticulum membranes and vesicles in sea urchin eggs.",
+      "field_first_primary_year": 1929,
+      "field_consensus_year": 1970,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "The strict mammalian requirement for dietary polyunsaturated essential fatty acids (linoleic and α-linolenic acids) was discovered by Burr and Burr in 1929–1930, corroborated across mammalian models including swine by 1957 ([Hill et al., 1957, Proc Soc Exp Biol Med](https://pubmed.ncbi.nlm.nih.gov/13441709/)), and established in human clinical nutrition via parenteral-nutrition EFAD syndrome and the Holman triene:tetraene index by the 1960s–1970s ([Jeppesen et al., 1998, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/9665106/)). Asserting in 2011–2013 that mammalian cells do not require dietary PUFAs contradicts over eight decades of settled biochemistry and modern clinical trials ([Blanco et al., 2025, J Pediatr Gastroenterol Nutr](https://pubmed.ncbi.nlm.nih.gov/40415417/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Hill et al., 1957, Proc Soc Exp Biol Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/13441709/",
+          "doi": "10.3181/00379727-95-23192",
+          "pmid": "13441709",
+          "pub_year": 1957,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Classic Holman-group mammalian study demonstrating essential fatty acid deficiency in young swine.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Awad & Spector, 1976, Biochim Biophys Acta",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/990304/",
+          "doi": "10.1016/0005-2760(76)90096-5",
+          "pmid": "990304",
+          "pub_year": 1976,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Showed chromatin phospholipids were relatively diet-resistant in murine Ehrlich ascites cells, whereas nuclear membrane phospholipids and chromatin triglycerides/cholesterol esters were altered by diet.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Masuzawa et al., 1984, J Neurochem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6699646/",
+          "doi": "10.1111/j.1471-4159.1984.tb12697.x",
+          "pmid": "6699646",
+          "pub_year": 1984,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's cited turnover study showing >65% of myelinating rat brain ethanolamine plasmalogens consist of tetraene, pentaene, and hexaene PUFAs.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Shogomori et al., 1993, Zygote",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8081818/",
+          "doi": "10.1017/s0967199400001490",
+          "pmid": "8081818",
+          "pub_year": 1993,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Localized M5 ganglioside (a glycosphingolipid, not phospholipids) to ER membranes and vesicles around mitotic asters in sea urchin eggs.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Schlame & Hostetler, 1997, Biochim Biophys Acta",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9370335/",
+          "doi": "10.1016/s0005-2760(97)00119-7",
+          "pmid": "9370335",
+          "pub_year": 1997,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Reviewed mammalian mitochondrial cardiolipin, uniquely enriched in linoleic acid and essential for inner-membrane bioenergetics.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Jeppesen et al., 1998, Am J Clin Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9665106/",
+          "doi": "10.1093/ajcn/68.1.126",
+          "pmid": "9665106",
+          "pub_year": 1998,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Clinical study showing home parenteral nutrition patients develop biochemical EFAD (low 18:2n-6, 18:3n-3) requiring parenteral lipid supplementation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Irvine, 2002, Sci STKE",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12237449/",
+          "doi": "10.1126/stke.2002.150.re13",
+          "pmid": "12237449",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Reviewed intranuclear phosphoinositide signaling complexes and nuclear PKC/Ca2+ regulation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Softic et al., 2016, Dig Dis Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26856717/",
+          "doi": "10.1007/s10620-016-4054-0",
+          "pmid": "26856717",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Demonstrated carbohydrate/fructose-driven hepatic DNL causes ATP depletion, suppresses mitochondrial fatty acid oxidation, and promotes NAFLD.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Narvaez-Rivas et al., 2023, Metabolites",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37110148/",
+          "doi": "10.3390/metabo13040489",
+          "pmid": "37110148",
+          "pub_year": 2023,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Prospective cohort (n=365 infants) showing EFAD (low linoleic/n-6 PUFAs with compensatory oleic/elongase rise) associates with linear growth faltering and liver dysfunction.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Blanco et al., 2025, J Pediatr Gastroenterol Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40415417/",
+          "doi": "10.1002/jpn3.70072",
+          "pmid": "40415417",
+          "pub_year": 2025,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Multicenter pediatric RCT (n=101) evaluating olive-oil/soybean-oil ILEs confirming essential linoleic acid supply prevents EFAD and Mead acid elevation.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"essential fatty acid deficiency\"[Title] AND (human OR \"Mead acid\" OR linoleic)",
+          "result_count": 5,
+          "summary": "Retrieved clinical EFAD studies including Downs 2024, Shrestha 2022, Narvaez-Rivas 2023, Blanco 2025 RCT, and Menon 1982."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(cardiolipin[Title] AND linoleic AND mitochondrial) OR (\"de novo lipogenesis\"[Title] AND carbohydrate AND human AND review[pt])",
+          "result_count": 5,
+          "summary": "Retrieved Ameer 2014, Softic 2016, Cross 2023 (human DNL) and Schlame & Hostetler 1997 (linoleic acid in mitochondrial cardiolipin)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"essential fatty acid deficiency\"[Title] AND parenteral AND dermatitis) OR (Holman[Author] AND \"triene\" AND \"tetraene\")",
+          "result_count": 3,
+          "summary": "Retrieved Jeppesen 1998 (home parenteral nutrition EFAD) alongside Hill & Holman 1957."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Essential fatty acid\" IOM National Academy of Medicine Dietary Reference Intakes linoleic alpha-linolenic Burr Burr 1929",
+          "result_count": 6,
+          "summary": "Confirmed 1929–1930 Burr & Burr discovery timeline and IOM/NAM Adequate Intakes for linoleic and α-linolenic acid."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0468",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Two specific components of Peat's claim are confirmed, but two major assertions are refuted by randomized trial and national surveillance evidence. First, the Women's Health Initiative (WHI) randomized trial of combined conjugated equine estrogens (CEE 0.625 mg/d) plus medroxyprogesterone acetate (MPA 2.5 mg/d) in women with an intact uterus demonstrated statistically significant increases in invasive breast cancer (HR 1.26 in 2002; HR 1.28 over 20 years), coronary heart disease (HR 1.29), stroke (HR 1.41), and pulmonary embolism (HR 2.13) ([Rossouw et al., 2002, JAMA](https://pubmed.ncbi.nlm.nih.gov/12117397/); [Chlebowski et al., 2020, JAMA](https://pubmed.ncbi.nlm.nih.gov/32721007/)), while the ancillary WHIMS trials showed increased probable dementia in women aged ≥65 on CEE+MPA (HR 2.05, [Shumaker et al., 2003, JAMA](https://pubmed.ncbi.nlm.nih.gov/12771112/)) and increased combined dementia/MCI with CEE alone (HR 1.38, [Shumaker et al., 2004, JAMA](https://pubmed.ncbi.nlm.nih.gov/15213206/)), reflected in FDA boxed warnings ([FDA Prempro NDA020527 Label](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=020527); [FDA Premarin NDA004782 Label](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=004782)). Second, U.S. SEER breast cancer incidence indeed fell sharply by 6.7% (~7%) in 2003 (8.6% from 2001 to 2004, leveling off in 2004), predominantly in ER-positive cancers among women ≥50 following the post-WHI collapse in combined hormone therapy prescribing ([Ravdin et al., 2007, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/17442911/)). However, attributing breast cancer and heart attacks to 'medical estrogen' broadly is refuted by the separate WHI estrogen-alone (CEE-only) RCT in 10,739 hysterectomized women, which found NO increase in CHD (HR 0.91, [Anderson et al., 2004, JAMA](https://pubmed.ncbi.nlm.nih.gov/15082697/)) and—over 20 years of follow-up—statistically significantly LOWER breast cancer incidence (HR 0.78, P=0.005) and LOWER breast cancer mortality (HR 0.60, P=0.04) ([Chlebowski et al., 2020, JAMA](https://pubmed.ncbi.nlm.nih.gov/32721007/)), even though CEE alone still increased stroke (HR 1.39) and causes endometrial cancer if unopposed in women with a uterus. Moreover, Peat's assertion that renewed post-2005 annual increases in breast cancer followed safety reassurances and resumed estrogen use is refuted by nationally representative NHANES data showing U.S. postmenopausal MHT prevalence fell continuously from 26.9% (1999) to 4.7% (2020) without rebounding ([Yang & Toriola, 2024, JAMA Health Forum](https://pubmed.ncbi.nlm.nih.gov/39331372/)), while CDC U.S. Cancer Statistics (1999–2018) show that the slight 0.3%/yr post-2004 increase occurred among younger women aged 20–39 and Asian/Pacific Islander women, whereas rates DECREASED in women aged 50–64 and ≥75 ([Ellington et al., 2022, MMWR Morb Mortal Wkly Rep](https://pubmed.ncbi.nlm.nih.gov/35025856/)).",
+      "mechanism_rationale": "Peat did not propose an explicit biological mechanism within this claim (`mechanism_status`: `none_proposed`). Modern endocrinology explains the divergent WHI trial outcomes by distinguishing combined estrogen-plus-progestin (CEE+MPA) synergistic stimulation of mammary epithelial proliferation from the pro-apoptotic effect of estrogen alone in long-term estrogen-deprived postmenopausal breast tissue ([Chlebowski et al., 2020, JAMA](https://pubmed.ncbi.nlm.nih.gov/32721007/)), while oral first-pass hepatic estrogen action increases prothrombotic coagulation factors driving venous thromboembolism and ischemic stroke ([Anderson et al., 2004, JAMA](https://pubmed.ncbi.nlm.nih.gov/15082697/)).",
+      "field_first_primary_year": 2002,
+      "field_consensus_year": 2007,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "The WHI CEE+MPA primary report appeared in 2002 ([Rossouw et al., 2002, JAMA](https://pubmed.ncbi.nlm.nih.gov/12117397/)), WHIMS dementia findings in 2003–2004 ([Shumaker et al., 2003, JAMA](https://pubmed.ncbi.nlm.nih.gov/12771112/); [Shumaker et al., 2004, JAMA](https://pubmed.ncbi.nlm.nih.gov/15213206/)), the WHI estrogen-alone RCT showing null CHD and a trend toward lower breast cancer in 2004 ([Anderson et al., 2004, JAMA](https://pubmed.ncbi.nlm.nih.gov/15082697/)), and the ~7% SEER drop analysis in 2007 ([Ravdin et al., 2007, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/17442911/)). Writing in 2012–2013, Peat was 5–10 years behind these landmark trials and failed to incorporate the established divergence between CEE+MPA and estrogen-alone regimens later definitively confirmed at 20-year follow-up ([Chlebowski et al., 2020, JAMA](https://pubmed.ncbi.nlm.nih.gov/32721007/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Rossouw et al., 2002, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12117397/",
+          "doi": "10.1001/jama.288.3.321",
+          "pmid": "12117397",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "WHI CEE+MPA RCT (n=16,608) showing increased invasive breast cancer (HR 1.26), CHD (1.29), stroke (1.41), and PE (2.13), but lower colorectal cancer (0.63) and null total mortality (0.98).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Shumaker et al., 2003, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12771112/",
+          "doi": "10.1001/jama.289.20.2651",
+          "pmid": "12771112",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "WHIMS RCT showing CEE+MPA increased probable dementia in women aged >=65 (HR 2.05, P=0.01).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Anderson et al., 2004, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15082697/",
+          "doi": "10.1001/jama.291.14.1701",
+          "pmid": "15082697",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "WHI CEE-alone RCT (n=10,739 with hysterectomy) showing increased stroke (HR 1.39), null CHD (HR 0.91), and borderline lower breast cancer (HR 0.77, 95% CI 0.59–1.01).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Shumaker et al., 2004, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15213206/",
+          "doi": "10.1001/jama.291.24.2947",
+          "pmid": "15213206",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "WHIMS estrogen-alone RCT showing non-significant probable dementia HR 1.49 (0.83–2.66) but significant combined dementia/MCI HR 1.38 (P=0.04) in women >=65.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ravdin et al., 2007, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17442911/",
+          "doi": "10.1056/NEJMsr070105",
+          "pmid": "17442911",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "SEER analysis documenting a 6.7% drop in U.S. age-adjusted breast cancer incidence in 2003 (8.6% 2001–2004) in ER+ tumors of women >=50 temporally linked to post-WHI HRT drop.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Chlebowski et al., 2020, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32721007/",
+          "doi": "10.1001/jama.2020.9482",
+          "pmid": "32721007",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "20-year WHI RCT follow-up proving CEE alone significantly reduced breast cancer incidence (HR 0.78, P=0.005) and mortality (HR 0.60, P=0.04), opposite to CEE+MPA (HR 1.28).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ellington et al., 2022, MMWR Morb Mortal Wkly Rep",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35025856/",
+          "doi": "10.15585/mmwr.mm7102a2",
+          "pmid": "35025856",
+          "pub_year": 2022,
+          "source_tier": "regulator_document",
+          "stance": "refutes_phenomenon",
+          "notes": "CDC U.S. Cancer Statistics (1999–2018) showing slight 0.3%/yr post-2004 rise occurred in ages 20–39 while incidence decreased in ages 50–64 and >=75.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Yang & Toriola, 2024, JAMA Health Forum",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39331372/",
+          "doi": "10.1001/jamahealthforum.2024.3128",
+          "pmid": "39331372",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "NHANES 1999–2020 (n=13,048) demonstrating continuous U.S. postmenopausal MHT decline from 26.9% to 4.7% with no post-2005 prescribing rebound.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "FDA Prempro NDA020527 Label",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=020527",
+          "doi": null,
+          "pmid": null,
+          "pub_year": 2026,
+          "source_tier": "regulator_document",
+          "stance": "supports_phenomenon",
+          "notes": "Official FDA boxed warning for combined CEE+MPA listing DVT, PE, stroke, MI, invasive breast cancer, and probable dementia."
+        },
+        {
+          "citation_label": "FDA Premarin NDA004782 Label",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=004782",
+          "doi": null,
+          "pmid": null,
+          "pub_year": 2026,
+          "source_tier": "regulator_document",
+          "stance": "qualifies_phenomenon",
+          "notes": "Official FDA label for CEE-alone noting stroke, DVT, endometrial cancer (intact uterus), and probable dementia warnings, without an MI or breast cancer increase warning (and approved for selected metastatic breast cancer palliation)."
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Chlebowski[Author] AND \"conjugated equine\" AND \"breast cancer\"[Title] AND JAMA[ta]",
+          "result_count": 4,
+          "summary": "Retrieved WHI 20-year follow-up (Chlebowski 2020), Stefanick 2006, Chlebowski 2010, and Chlebowski 2003."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Shumaker[Author] AND dementia[Title] AND JAMA[ta]) OR (Ravdin[Author] AND \"breast-cancer incidence\"[Title])",
+          "result_count": 4,
+          "summary": "Retrieved Ravdin 2007 NEJM (6.7% drop in 2003), Shumaker 2003 WHIMS CEE+MPA, and Shumaker 2004 WHIMS CEE-alone."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Yang[Author] AND Toriola[Author] AND \"menopausal hormone therapy\") OR (\"breast cancer incidence\"[Title] AND SEER AND trends AND 2015:2025[dp])",
+          "result_count": 5,
+          "summary": "Retrieved Yang & Toriola 2024 (NHANES MHT decline 26.9% to 4.7%) and Ellington 2022 MMWR (1999–2018 U.S. breast cancer trends)."
+        },
+        {
+          "tool_or_db": "openfda_search.py",
+          "query": "openfda.brand_name:\"PREMPRO\" and openfda.brand_name:\"PREMARIN\"",
+          "result_count": 2,
+          "summary": "Retrieved official FDA boxed warnings and indications contrasting combined CEE+MPA vs CEE-alone."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0478",
+      "phenomenon_status": "mixed_or_contested",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Clinical trial evidence for aspirin's anticancer efficacy is highly context-dependent and contested, while Peat's claimed anticancer synergy with niacinamide, progesterone, dietary sugar/carbohydrates, carbon dioxide, and red light lacks clinical validation and conflicts with epidemiology for dietary sugar. On the positive side, randomized trials demonstrated long-term primary prevention of colorectal cancer with aspirin in hereditary Lynch syndrome (CAPP2: 600 mg/d, HR 0.65 ITT / 0.56 per-protocol over 10–20 years, [Burn et al., 2020, Lancet](https://pubmed.ncbi.nlm.nih.gov/32534647/)) and in 10–20 year follow-ups of UK cardiovascular aspirin trials (≥300 mg/d, HR 0.74 overall / 0.60 at years 10–19, [Flossmann & Rothwell, 2007, Lancet](https://pubmed.ncbi.nlm.nih.gov/17499602/)), and preclinical murine lymphoma experiments showed intratumoral/oral aspirin retarded Dalton's lymphoma growth ([Kumar et al., 2012, Biosci Rep](https://pubmed.ncbi.nlm.nih.gov/21692746/)). However, major modern RCTs directly challenge broad protective or therapeutic anticancer claims: in ASPREE (n=19,114 healthy adults ≥70), daily 100 mg aspirin significantly INCREASED cancer-related mortality (HR 1.31, 95% CI 1.10–1.56) and all-cause mortality (HR 1.14, [McNeil et al., 2018, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/30221595/)); in the Phase III Alliance A011502 adjuvant breast cancer RCT (n=3,020), daily 300 mg aspirin was stopped early for futility (iDFS HR 1.27, P=0.06; OS HR 1.19, [Chen et al., 2024, JAMA](https://pubmed.ncbi.nlm.nih.gov/38683596/)); and the 2022 USPSTF guidelines withdrew colorectal cancer primary prevention as a recommendation for initiating aspirin ([US Preventive Services Task Force, 2022, JAMA](https://pubmed.ncbi.nlm.nih.gov/35471505/)). For the claimed synergistic co-interventions, no clinical trials demonstrate anticancer synergy; high sugar-sweetened beverage intake is associated with HIGHER colorectal cancer risk in meta-analyses (RR 1.17; distal colon RR 1.41, [Feng et al., 2023, Eur J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/37438466/)); and photobiomodulation (red/NIR laser) is clinically established solely for preventing chemotherapy/radiotherapy-induced oral mucositis rather than treating tumors ([Zadik et al., 2019, Support Care Cancer](https://pubmed.ncbi.nlm.nih.gov/31286228/)).",
+      "mechanism_rationale": "Peat's proposed unifying mechanism—that aspirin, niacinamide, progesterone, dietary sugar/carbohydrates, CO2, and red light converge to suppress adipose free fatty acid (FFA) mobilization and COX-2/prostaglandin conversion—is only partially accurate. Aspirin irreversibly inhibits COX-1/COX-2 prostaglandin synthesis (and modulates tumor apoptosis and microenvironment pH/cytokines, [Kumar et al., 2012, Biosci Rep](https://pubmed.ncbi.nlm.nih.gov/21692746/)), dietary carbohydrate/insulin physiologically suppresses adipose lipolysis, and low-level NIR/red laser reduces COX-2 and cPLA2 expression/phosphorylation in non-malignant cultured periodontal and astrocyte cells ([Mayahara et al., 2010, Lasers Surg Med](https://pubmed.ncbi.nlm.nih.gov/20662025/); [Yang et al., 2010, Neuroscience](https://pubmed.ncbi.nlm.nih.gov/20884337/)). However, Peat conflates niacinamide (nicotinamide) with niacin (nicotinic acid): nicotinic acid suppresses lipolysis via the adipocyte GPR109A/HCA2 receptor and reduced HSL Ser563 phosphorylation, whereas nicotinamide does NOT activate GPR109A antilipolysis ([Kenéz et al., 2014, J Dairy Sci](https://pubmed.ncbi.nlm.nih.gov/24704242/)). Moreover, no preclinical or clinical evidence confirms that co-suppressing plasma FFAs and prostaglandins via this six-agent combination halts human malignancy.",
+      "field_first_primary_year": 2007,
+      "field_consensus_year": null,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Peat asserted this claim in 2012–2013 after landmark long-term colorectal cancer prevention data for aspirin had already been published ([Flossmann & Rothwell, 2007, Lancet](https://pubmed.ncbi.nlm.nih.gov/17499602/)). Subsequent large RCTs ([McNeil et al., 2018, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/30221595/); [Chen et al., 2024, JAMA](https://pubmed.ncbi.nlm.nih.gov/38683596/)) and the 2022 USPSTF review ([US Preventive Services Task Force, 2022, JAMA](https://pubmed.ncbi.nlm.nih.gov/35471505/)) moved consensus away from broad anticancer aspirin prescribing (retaining targeted Lynch syndrome prophylaxis, [Burn et al., 2020, Lancet](https://pubmed.ncbi.nlm.nih.gov/32534647/)), while Peat's six-agent FFA/prostaglandin anticancer synergy hypothesis remains outside clinical oncology consensus.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Flossmann & Rothwell, 2007, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17499602/",
+          "doi": "10.1016/S0140-6736(07)60747-8",
+          "pmid": "17499602",
+          "pub_year": 2007,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "20-year follow-up of British Doctors and UK-TIA RCTs showing >=300 mg/d aspirin reduced long-term colorectal cancer incidence (HR 0.74; 10–19 yr HR 0.60) with no effect on non-CRC cancers (HR 1.01).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Mayahara et al., 2010, Lasers Surg Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20662025/",
+          "doi": "10.1002/lsm.20871",
+          "pmid": "20662025",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Showed 830 nm NIR laser inhibited compression-induced COX-2 and cPLA2-alpha mRNA in cultured human periodontal ligament cells.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Yang et al., 2010, Neuroscience",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20884337/",
+          "doi": "10.1016/j.neuroscience.2010.09.025",
+          "pmid": "20884337",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Showed 632.8 nm red laser suppressed Aβ-induced cPLA2 phosphorylation, superoxide, IL-1β, and iNOS in cultured rat astrocytes.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kumar et al., 2012, Biosci Rep",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21692746/",
+          "doi": "10.1042/BSR20110027",
+          "pmid": "21692746",
+          "pub_year": 2012,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Murine Dalton's lymphoma model showing intratumoral/oral aspirin retarded tumor growth via apoptosis and microenvironment pH/cytokine modulation, without measuring FFAs or prostaglandins.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kenéz et al., 2014, J Dairy Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24704242/",
+          "doi": "10.3168/jds.2013-7662",
+          "pmid": "24704242",
+          "pub_year": 2014,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Demonstrated nicotinic acid suppresses adipose lipolysis and HSL Ser563 phosphorylation via GPR109A, whereas nicotinamide (niacinamide) does NOT.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "McNeil et al., 2018, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30221595/",
+          "doi": "10.1056/NEJMoa1803955",
+          "pmid": "30221595",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "ASPREE RCT (n=19,114 healthy older adults) showing daily 100 mg aspirin significantly increased cancer-related death (HR 1.31, 95% CI 1.10–1.56) and all-cause mortality (HR 1.14).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Zadik et al., 2019, Support Care Cancer",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31286228/",
+          "doi": "10.1007/s00520-019-04890-2",
+          "pmid": "31286228",
+          "pub_year": 2019,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "MASCC/ISOO clinical practice guidelines establishing photobiomodulation strictly for preventing cancer-therapy-induced oral mucositis, not as tumor therapy.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Burn et al., 2020, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32534647/",
+          "doi": "10.1016/S0140-6736(20)30366-4",
+          "pmid": "32534647",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "CAPP2 RCT 10–20 yr follow-up (n=861 Lynch syndrome patients) confirming 600 mg/d aspirin reduced colorectal cancer (HR 0.65 ITT, P=0.035; HR 0.56 per-protocol).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "US Preventive Services Task Force, 2022, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35471505/",
+          "doi": "10.1001/jama.2022.4983",
+          "pmid": "35471505",
+          "pub_year": 2022,
+          "source_tier": "regulator_document",
+          "stance": "qualifies_phenomenon",
+          "notes": "2022 USPSTF recommendation statement retracting colorectal cancer prevention as an indication for initiating low-dose aspirin and recommending against initiation in adults >=60.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Feng et al., 2023, Eur J Clin Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37438466/",
+          "doi": "10.1038/s41430-023-01302-x",
+          "pmid": "37438466",
+          "pub_year": 2023,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Meta-analysis of 17 studies (n=557,391) showing sugar-sweetened beverage consumption is associated with higher colorectal cancer incidence (RR 1.17; distal colon RR 1.41).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Chen et al., 2024, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38683596/",
+          "doi": "10.1001/jama.2024.4840",
+          "pmid": "38683596",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Phase III Alliance A011502 RCT (n=3,020 breast cancer survivors) stopped early for futility: daily 300 mg aspirin did not reduce recurrence (iDFS HR 1.27, P=0.06) or improve overall survival (HR 1.19).",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(McNeil[Author] AND aspirin[Title] AND cancer AND 2018[dp]) OR (Rothwell[Author] AND aspirin[Title] AND cancer[Title] AND Lancet[ta]) OR (Chen[Author] AND aspirin[Title] AND \"breast cancer\"[Title] AND 2024[dp])",
+          "result_count": 6,
+          "summary": "Retrieved ASPREE (McNeil 2018 NEJM), Flossmann & Rothwell 2007 Lancet, and Alliance A011502 breast cancer RCT (Chen 2024 JAMA)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Davidson[Author] AND aspirin[Title] AND 2022[dp] AND JAMA[ta]) AND (Burn[Author] AND aspirin[Title] AND \"Lynch syndrome\" AND 2020[dp])",
+          "result_count": 2,
+          "summary": "Retrieved USPSTF 2022 recommendation statement (PMID 35471505) and CAPP2 Lynch syndrome 10–20 yr RCT (Burn 2020 Lancet)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(nicotinamide AND \"nicotinic acid\" AND GPR109A AND lipolysis) AND (\"photobiomodulation\"[Title] AND cancer[Title] AND review[pt])",
+          "result_count": 6,
+          "summary": "Retrieved Kenéz 2014 (nicotinic acid vs inactive nicotinamide on GPR109A lipolysis) and MASCC/ISOO PBM mucositis guidelines (Zadik 2019; Campos 2020)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"added sugars\" OR \"sugar-sweetened\") AND cancer AND \"meta-analysis\"[pt] AND 2020:2025[dp]",
+          "result_count": 4,
+          "summary": "Retrieved Feng 2023, Liu 2023 Mendelian randomization, and Abebe 2025 linking sugar-sweetened beverages/refined sugar patterns to elevated GI/CRC risk."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0372",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "Extensive animal and human observational literature confirms that environmental enrichment, active exploration, and complex cognitive stimulation enhance structural brain plasticity and stress resilience, while social isolation impairs them; however, several specific claims—particularly transgenerational brain expansion and uniform hippocampal enlargement—are contradicted or qualified by Peat's own cited sources and modern studies. In rodents, enriched environments reliably thicken occipital/cerebral cortex, promote adult hippocampal neurogenesis and dendritic remodeling, improve learning, and buffer chronic stress and neurodegeneration models ([Bennett et al., 1964, Science](https://pubmed.ncbi.nlm.nih.gov/14191699/); [Diamond et al., 1976, J Neurobiol](https://pubmed.ncbi.nlm.nih.gov/1249575/); [Freund et al., 2013, Science](https://pubmed.ncbi.nlm.nih.gov/23661762/); [Smail et al., 2020, Pharmacol Biochem Behav](https://pubmed.ncbi.nlm.nih.gov/32659243/)), and isolation rearing increased vulnerability to sudden swimming death in laboratory rats ([Rosellini et al., 1976, Psychosom Med](https://pubmed.ncbi.nlm.nih.gov/943795/)). In adult humans, intensive spatial navigation training in London taxi drivers correlates with enlarged posterior hippocampi—though notably accompanied by SMALLER anterior hippocampi and reduced acquisition of new visuospatial information ([Maguire et al., 2000, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/10716738/); [Maguire et al., 2006, Hippocampus](https://pubmed.ncbi.nlm.nih.gov/17024677/)). Critically, Peat's transgenerational brain-expansion claim is directly contradicted by his own cited study ([Mychasiuk et al., 2012, Behav Brain Res](https://pubmed.ncbi.nlm.nih.gov/22173001/)), which found that paternal enrichment significantly DECREASED offspring brain weight at postnatal day 21 despite altering offspring behavior and cortical/hippocampal DNA methylation (modern rodent studies show intergenerational behavioral and epigenetic shifts rather than uniform brain enlargement, [Goli et al., 2021, Int J Dev Neurosci](https://pubmed.ncbi.nlm.nih.gov/33252826/)). Furthermore, Peat's own cited [Diamond et al., 1976, J Neurobiol](https://pubmed.ncbi.nlm.nih.gov/1249575/) explicitly found NO significant hippocampal depth differences between enriched and impoverished rats, and [Krech et al., 1960](https://pubmed.ncbi.nlm.nih.gov/13754181/) lacked a retrievable peer-reviewed abstract (`metadata_only`).",
+      "mechanism_rationale": "Peat's proposed mechanism—that environmental enrichment elevates acetylcholinesterase (AChE) to rapidly destroy acetylcholine, thereby suppressing acetylcholine-driven nitric oxide catabolism/autolysis so tissue renewal and neurogenesis can predominate over cortical thinning—is contradicted by modern neurobiology. Rather than causing catabolic cortical thinning and blocking neurogenesis, cholinergic acetylcholine signaling POSITIVELY drives cortical maturation and adult hippocampal neurogenesis: reduced basal forebrain cholinergic innervation during development causes REDUCED cortical thickness and dendritic abnormalities, while acetylcholine positively promotes proliferation, differentiation, integration, and survival of adult newborn hippocampal neurons ([Bruel-Jungerman et al., 2011, Behav Brain Res](https://pubmed.ncbi.nlm.nih.gov/21272598/); [Madrid et al., 2021, Int J Biochem Cell Biol](https://pubmed.ncbi.nlm.nih.gov/33727042/)). Modern mechanistic reviews attribute enrichment-induced structural growth and stress resilience to neurotrophic factors (BDNF, NGF), synaptic activity-dependent remodeling, angiogenesis, and epigenetic programming ([Smail et al., 2020, Pharmacol Biochem Behav](https://pubmed.ncbi.nlm.nih.gov/32659243/)), not anti-acetylcholine protection against NO-mediated autolysis.",
+      "field_first_primary_year": 1960,
+      "field_consensus_year": 1976,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Experience-dependent cortical plasticity and biochemical alterations from environmental enrichment were established by the Berkeley group between 1960 and 1976 ([Krech et al., 1960, J Comp Physiol Psychol](https://pubmed.ncbi.nlm.nih.gov/13754181/); [Bennett et al., 1964, Science](https://pubmed.ncbi.nlm.nih.gov/14191699/); [Diamond et al., 1976, J Neurobiol](https://pubmed.ncbi.nlm.nih.gov/1249575/)), isolation-induced sudden swimming death in 1976 ([Rosellini et al., 1976, Psychosom Med](https://pubmed.ncbi.nlm.nih.gov/943795/)), and adult London taxi-driver hippocampal plasticity in 2000 ([Maguire et al., 2000, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/10716738/)). Peat's 2000–2016 essay (citing up to [Freund et al., 2013, Science](https://pubmed.ncbi.nlm.nih.gov/23661762/)) compiled established neuroplasticity milestones while attaching an idiosyncratic anti-cholinergic mechanism already contradicted by contemporary neurogenesis reviews ([Bruel-Jungerman et al., 2011, Behav Brain Res](https://pubmed.ncbi.nlm.nih.gov/21272598/)).",
+      "own_source_contradiction_note": "SRC-0196 (Mychasiuk et al., 2012, Behav Brain Res, PMID 22173001) directly contradicts Peat's transgenerational brain-expansion claim, reporting that paternal environmental enrichment significantly decreased offspring brain weight at postnatal day 21 rather than enlarging offspring brains.",
+      "evidence": [
+        {
+          "citation_label": "Krech et al., 1960, J Comp Physiol Psychol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/13754181/",
+          "doi": "10.1037/h0045402",
+          "pmid": "13754181",
+          "pub_year": 1960,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Foundational Berkeley environmental complexity study (MEDLINE metadata only, no PubMed abstract).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bennett et al., 1964, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14191699/",
+          "doi": "10.1126/science.146.3644.610",
+          "pmid": "14191699",
+          "pub_year": 1964,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Landmark Science report establishing chemical and anatomical cortical plasticity from environmental enrichment.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Diamond et al., 1976, J Neurobiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1249575/",
+          "doi": "10.1002/neu.480070108",
+          "pmid": "1249575",
+          "pub_year": 1976,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Confirmed occipital cortical depth differences after 4–15 d enrichment/impoverishment but found NO significant hippocampal depth differences.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Rosellini et al., 1976, Psychosom Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/943795/",
+          "doi": "10.1097/00006842-197601000-00008",
+          "pmid": "943795",
+          "pub_year": 1976,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Showed isolation-reared rats died suddenly in stressful swimming while group-housed rats survived.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Maguire et al., 2000, Proc Natl Acad Sci U S A",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10716738/",
+          "doi": "10.1073/pnas.070039597",
+          "pmid": "10716738",
+          "pub_year": 2000,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "MRI study showing larger posterior (and smaller anterior) hippocampi in adult London taxi drivers.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Maguire et al., 2006, Hippocampus",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17024677/",
+          "doi": "10.1002/hipo.20233",
+          "pmid": "17024677",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Taxi vs bus driver MRI study confirming posterior enlargement paired with anterior reduction and reduced acquisition of new visuospatial information.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bruel-Jungerman et al., 2011, Behav Brain Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21272598/",
+          "doi": "10.1016/j.bbr.2011.01.021",
+          "pmid": "21272598",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Review demonstrating reduced cholinergic innervation leads to reduced cortical thickness and that acetylcholine positively promotes adult hippocampal neurogenesis and survival.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Mychasiuk et al., 2012, Behav Brain Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22173001/",
+          "doi": "10.1016/j.bbr.2011.11.036",
+          "pmid": "22173001",
+          "pub_year": 2012,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Peat's own cited paper reporting paternal enrichment significantly DECREASED offspring brain weight at P21.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Freund et al., 2013, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23661762/",
+          "doi": "10.1126/science.1235294",
+          "pmid": "23661762",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Demonstrated cumulative exploratory roaming entropy in genetically identical mice correlates positively with adult hippocampal neurogenesis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Smail et al., 2020, Pharmacol Biochem Behav",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32659243/",
+          "doi": "10.1016/j.pbb.2020.172993",
+          "pmid": "32659243",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Reviewed corticolimbic neurotrophic growth factor, dendritic, and neurogenesis mechanisms mediating enrichment protection against stress.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Goli et al., 2021, Int J Dev Neurosci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33252826/",
+          "doi": "10.1002/jdn.10081",
+          "pmid": "33252826",
+          "pub_year": 2021,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Systematic review/meta-analysis finding intergenerational cognitive and epigenetic hippocampal effects of paternal physical activity/enrichment.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Madrid et al., 2021, Int J Biochem Cell Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33727042/",
+          "doi": "10.1016/j.biocel.2021.105969",
+          "pmid": "33727042",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Reviewed trophic role of acetylcholine signaling in positively regulating adult hippocampal neurogenesis and cognition.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Bennett[Author] AND Rosenzweig[Author] AND (cholinesterase OR acetylcholinesterase OR \"Chemical and Anatomical Plasticity\")",
+          "result_count": 5,
+          "summary": "Retrieved Bennett et al. 1964 Science and classic Berkeley plasticity publications."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Maguire[Author] AND \"taxi drivers\"[Title]) OR (\"cholinergic\"[Title] AND \"neurogenesis\"[Title] AND review[pt])",
+          "result_count": 5,
+          "summary": "Retrieved Maguire 2000/2006 taxi-driver MRI studies and cholinergic neurogenesis reviews (Bruel-Jungerman 2011; Shabani 2020; Madrid 2021)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"environmental enrichment\"[Title] AND (BDNF OR Alzheimer OR helplessness OR depression) AND review[pt]",
+          "result_count": 5,
+          "summary": "Retrieved Liew 2022, Smail 2020, Crofton 2015, and Balietti & Conti 2022 on enrichment mechanisms and stress resilience."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(transgenerational OR intergenerational) AND \"environmental enrichment\" AND (hippocampus OR brain OR offspring)",
+          "result_count": 5,
+          "summary": "Retrieved Goli 2021 systematic review/meta-analysis and Silva-Almeida 2024 intergenerational mouse enrichment study."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0385",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "Controlled intermittent hypoxic conditioning (simulated altitude) shows neuroprotective effects in animal models and promising early cognitive signals in small human studies, but Peat's broader claims—that high-altitude adaptation stimulates mitochondrial biogenesis, elevates active T3, and serves as an established long-standing therapy for neurological disorders—are largely contradicted or overstated. In rats with experimental beta-amyloid neurotoxicity, periodic hypobaric hypoxia (4,000 m, 4 h/d for 14 d) prevented cortical neuronal loss and memory decline ([Manukhina et al., 2010, Neurosci Behav Physiol](https://pubmed.ncbi.nlm.nih.gov/20635216/)), and a 2024 PRISMA systematic review of 7 clinical studies found that structured intermittent hypoxia training (IHT/IHHT) improved cognitive performance and cerebral oxygenation/vascular conductance in older adults, though protocols remain unstandardized and investigational rather than an established neurological therapy ([Boulares et al., 2024, J Alzheimers Dis](https://pubmed.ncbi.nlm.nih.gov/39093075/)). Crucially, hypoxic effects are sharply dose- and pattern-dependent: pathological chronic intermittent hypoxia (as in obstructive sleep apnea) disrupts the blood-brain barrier, triggers oxidative stress and neuroinflammation, and accelerates Alzheimer's pathology and cognitive decline ([Jia et al., 2025, CNS Neurosci Ther](https://pubmed.ncbi.nlm.nih.gov/40260643/)). Furthermore, prolonged high-altitude exposure (>5,500 m) REDUCES skeletal muscle mitochondrial volume density and PGC-1α and lowers cardiac PCr/ATP energetic reserve ([Murray & Horscroft, 2016, J Physiol](https://pubmed.ncbi.nlm.nih.gov/26033622/)), while a 28-day sojourn at 3,454 m decreased inner mitochondrial membrane cristae surface density despite modest intermyofibrillar volume expansion ([Schytz et al., 2025, J Appl Physiol](https://pubmed.ncbi.nlm.nih.gov/40610017/)). Thyroid responses are likewise inconsistent with sustained T3 activation: brief ascent (3–4 d at 4,350 m) transiently raised thyroid hormones +16–21% ([Richalet et al., 2010, Am J Physiol Regul Integr Comp Physiol](https://pubmed.ncbi.nlm.nih.gov/20926759/)), but prolonged mountaineering induced a cortisol-linked 'low T3 condition' (lower TSH, TT3, fT3, higher rT3, [Hackney et al., 1995, Aviat Space Environ Med](https://pubmed.ncbi.nlm.nih.gov/7794224/)), progressive ascent to 4,844–7,050 m caused persistent thyroid-axis dysregulation ([von Wolff et al., 2018, Endocr Connect](https://pubmed.ncbi.nlm.nih.gov/30352395/)), and highland natives at 3,760 m vs 2,800 m showed no difference in fT3 ([Nepal et al., 2013, Kathmandu Univ Med J](https://pubmed.ncbi.nlm.nih.gov/23774407/)).",
+      "mechanism_rationale": "Peat attributes high-altitude neuroprotection to stimulated mitochondrial biogenesis and elevated active thyroid hormone (T3), but neither Peat's own cited rat study nor modern hypoxic physiology supports this mechanism. [Manukhina et al., 2010, Neurosci Behav Physiol](https://pubmed.ncbi.nlm.nih.gov/20635216/) measured neither mitochondria nor thyroid hormones, attributing neuroprotection explicitly to preventing oxidative lipid peroxidation and nitric oxide overproduction. In humans, sustained high-altitude hypoxia downregulates the mitochondrial biogenesis regulator PGC-1α, reduces mitochondrial volume or cristae density, and remodels respiratory efficiency via HIF-1α pathways rather than expanding mitochondrial mass ([Murray & Horscroft, 2016, J Physiol](https://pubmed.ncbi.nlm.nih.gov/26033622/); [Schytz et al., 2025, J Appl Physiol](https://pubmed.ncbi.nlm.nih.gov/40610017/)), while prolonged altitude stress often suppresses rather than elevates T3 ([Hackney et al., 1995, Aviat Space Environ Med](https://pubmed.ncbi.nlm.nih.gov/7794224/)). Controlled intermittent hypoxic conditioning instead improves cerebral tissue oxygen saturation, cerebrovascular conductance, and redox/HIF-adaptive signaling ([Boulares et al., 2024, J Alzheimers Dis](https://pubmed.ncbi.nlm.nih.gov/39093075/)).",
+      "field_first_primary_year": 1995,
+      "field_consensus_year": null,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "High-altitude 'low T3' expedition responses were already documented in 1995 ([Hackney et al., 1995, Aviat Space Environ Med](https://pubmed.ncbi.nlm.nih.gov/7794224/)). Peat wrote in 2000–2016 citing [Manukhina et al., 2010, Neurosci Behav Physiol](https://pubmed.ncbi.nlm.nih.gov/20635216/); while controlled IHT/IHHT for cognitive aging remains an active investigational area without mainstream clinical consensus ([Boulares et al., 2024, J Alzheimers Dis](https://pubmed.ncbi.nlm.nih.gov/39093075/)), Peat's proposed mitochondrial-biogenesis and T3-elevation mechanism diverges directly from mainstream high-altitude bioenergetics ([Murray & Horscroft, 2016, J Physiol](https://pubmed.ncbi.nlm.nih.gov/26033622/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Hackney et al., 1995, Aviat Space Environ Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7794224/",
+          "doi": null,
+          "pmid": "7794224",
+          "pub_year": 1995,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Demonstrated mountaineering altitude/cold exposure induced a cortisol-correlated 'low T3 condition' (reduced TSH, TT3, fT3; elevated rT3).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Manukhina et al., 2010, Neurosci Behav Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20635216/",
+          "doi": "10.1007/s11055-010-9320-6",
+          "pmid": "20635216",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat's sole cited study: periodic barochamber hypoxia (4,000 m) prevented Aβ-induced memory loss, lipid peroxidation, NO overproduction, and cortical neuronal death in rats.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Richalet et al., 2010, Am J Physiol Regul Integr Comp Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20926759/",
+          "doi": "10.1152/ajpregu.00484.2010",
+          "pmid": "20926759",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Showed 3–4 days at 4,350 m raised thyroid hormones +16–21% alongside elevated norepinephrine and cortisol with unchanged TSH.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Nepal et al., 2013, Kathmandu Univ Med J",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23774407/",
+          "doi": "10.3126/kumj.v11i1.11017",
+          "pmid": "23774407",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Found higher fT4 but NO difference in free T3 (P=0.345) between Nepali high-altitude natives at 3,760 m vs 2,800 m.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Murray & Horscroft, 2016, J Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26033622/",
+          "doi": "10.1113/JP270079",
+          "pmid": "26033622",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Demonstrated extreme high-altitude exposure lowers PGC-1α, decreases muscle mitochondrial volume density, lowers cardiac PCr/ATP, and downregulates ETC complexes.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "von Wolff et al., 2018, Endocr Connect",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30352395/",
+          "doi": "10.1530/EC-18-0242",
+          "pmid": "30352395",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Expedition study (n=40, up to 7,050 m) documenting persistent thyroid axis dysregulation failing to normalize even after acclimatization at 4,844 m.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Boulares et al., 2024, J Alzheimers Dis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39093075/",
+          "doi": "10.3233/JAD-240711",
+          "pmid": "39093075",
+          "pub_year": 2024,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Systematic review (7 studies, 5 trials) showing controlled IHT/IHHT improved cognitive performance and cerebral oxygenation in older adults without altering BDNF; calls for protocol standardization.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Jia et al., 2025, CNS Neurosci Ther",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40260643/",
+          "doi": "10.1111/cns.70384",
+          "pmid": "40260643",
+          "pub_year": 2025,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Review showing chronic intermittent hypoxia drives BBB breakdown, oxidative stress, neuroinflammation, and neurodegenerative progression.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Schytz et al., 2025, J Appl Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40610017/",
+          "doi": "10.1152/japplphysiol.00042.2025",
+          "pmid": "40610017",
+          "pub_year": 2025,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Human biopsy study at 3,454 m (28 days) showing increased intermyofibrillar mitochondrial volume density accompanied by decreased mitochondrial cristae density.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"high altitude\" OR \"hypobaric hypoxia\") AND (\"mitochondrial volume density\" OR \"mitochondrial biogenesis\")",
+          "result_count": 5,
+          "summary": "Retrieved Murray 2016, Murray & Horscroft 2016, and Schytz 2025 human altitude mitochondrial biopsy studies."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"high altitude\"[Title] AND (thyroid[Title] OR triiodothyronine OR T3)",
+          "result_count": 6,
+          "summary": "Retrieved von Wolff 2018, Mordes 1983 NEJM, and Ahmed 2025."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"high altitude\" OR \"hypobaric hypoxia\") AND (\"free T3\" OR triiodothyronine) AND (humans OR sojourn OR acclimatization) AND 1990:2025[dp]",
+          "result_count": 4,
+          "summary": "Retrieved Hackney 1995 (low T3 condition), Richalet 2010, Nepal 2013, and Wu 2025."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"intermittent hypoxia\"[Title] OR \"hypoxic conditioning\"[Title]) AND (Alzheimer OR cognitive OR neuroprotection) AND 2015:2025[dp]",
+          "result_count": 5,
+          "summary": "Retrieved Boulares 2024 systematic review (IHT/IHHT cognitive benefits) alongside Li & Ye 2024 and Jia 2025 (CIH neural injury)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0446",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "animal_in_vivo",
+      "confidence": "high",
+      "phenomenon_rationale": "Core elements of this claim are strongly confirmed in biogerontology, while the claim regarding estrogen is context-dependent and directly contradicted in aging brain models. Lipofuscin ('age pigment') accumulates progressively with age in postmitotic cells, originates from free-radical oxidation of polyunsaturated membrane lipids and proteins, and is markedly accelerated by vitamin E deficiency and oxidative stress—while vitamin E repletion suppresses lipofuscin accumulation in both animals and vitamin E-deficient humans ([Durand & Desnoyers, 1980, Ann Nutr Aliment](https://pubmed.ncbi.nlm.nih.gov/7001991/); [Battisti et al., 1996, J Submicrosc Cytol Pathol](https://pubmed.ncbi.nlm.nih.gov/8765578/); [Terman & Brunk, 1998, APMIS](https://pubmed.ncbi.nlm.nih.gov/9531959/); [Fattoretti et al., 2002, Arch Gerontol Geriatr](https://pubmed.ncbi.nlm.nih.gov/14764328/)). Modern mechanistic research also supports Peat's balanced reciprocal framing that lipofuscin both results from aging/impaired clearance and actively contributes to cellular degeneration by clogging lysosomes, inhibiting the proteasome, and sensitizing cells to oxidative injury ([Terman & Brunk, 2004, Int J Biochem Cell Biol](https://pubmed.ncbi.nlm.nih.gov/15147719/); [Höhn & Grune, 2013, Redox Biol](https://pubmed.ncbi.nlm.nih.gov/24024146/)). However, estrogen's effect is NOT uniformly pro-lipofuscin: while chronic supraphysiological estrogen overexpression induces lipofuscin-filled perimedullary cells in mouse adrenals ([Bernichtein et al., 2009, Mol Cell Endocrinol](https://pubmed.ncbi.nlm.nih.gov/19007852/)) and heme-rich Gomori-positive astrocytic inclusions (explicitly distinguished from true lipofuscin by [Schipper, 1991, Glia](https://pubmed.ncbi.nlm.nih.gov/1718859/)), exogenous 17β-estradiol administration in aging female rats significantly DECREASED brain lipid peroxidation and lipofuscin accumulation ([Kumar et al., 2011, Exp Gerontol](https://pubmed.ncbi.nlm.nih.gov/21377519/)).",
+      "mechanism_rationale": "Peat's mechanistic summary—unsaturated lipid peroxidation aggravated by vitamin E deficiency and stress generating insoluble lipofuscin debris in a reciprocal cycle with aging—is largely right for non-retinal somatic lipofuscin, where intralysosomal iron-catalyzed oxidation cross-links peroxidized PUFAs and damaged proteins into undegradable aggregates that impair macroautophagy, inhibit the proteasome, and promote further oxidative stress ([Terman & Brunk, 2004, Int J Biochem Cell Biol](https://pubmed.ncbi.nlm.nih.gov/15147719/); [Höhn & Grune, 2013, Redox Biol](https://pubmed.ncbi.nlm.nih.gov/24024146/)). However, Peat overgeneralizes estrogen as a uniform promoter of lipid peroxidation/lipofuscin despite estradiol's documented antioxidant antilipofuscin action in aging rat brain ([Kumar et al., 2011, Exp Gerontol](https://pubmed.ncbi.nlm.nih.gov/21377519/)), and omits that lipofuscin consists heavily of oxidized cross-linked proteins and intralysosomal Fenton iron, while retinal pigment epithelial lipofuscin is largely derived from vitamin A retinoid condensation (A2E, [Wolf, 1993, Nutr Rev](https://pubmed.ncbi.nlm.nih.gov/8414224/)).",
+      "field_first_primary_year": 1980,
+      "field_consensus_year": 1998,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Lipofuscin's origin from PUFA peroxidation and its modulation by vitamin E and stress were already textbook biochemistry in Peat's own 1980 reference ([Durand & Desnoyers, 1980, Ann Nutr Aliment](https://pubmed.ncbi.nlm.nih.gov/7001991/)), and the reciprocal lysosomal-impairment/aging framework was formalized by Terman and Brunk in 1998–2004 ([Terman & Brunk, 1998, APMIS](https://pubmed.ncbi.nlm.nih.gov/9531959/); [Terman & Brunk, 2004, Int J Biochem Cell Biol](https://pubmed.ncbi.nlm.nih.gov/15147719/)), 7 to 30+ years before Peat's 2011–2013 essay.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Durand & Desnoyers, 1980, Ann Nutr Aliment",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7001991/",
+          "doi": null,
+          "pmid": "7001991",
+          "pub_year": 1980,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat's bibliography review linking PUFA peroxidation, protein cross-linking, nutrition, and stress to cellular lipofuscin.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Schipper, 1991, Glia",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1718859/",
+          "doi": "10.1002/glia.440040404",
+          "pmid": "1718859",
+          "pub_year": 1991,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Showed chronic estrogen increases Gomori-positive astrocytic granules, but explicitly excluded lipofuscin/lysosomes in favor of heme/porphyrin gliosomes.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Wolf, 1993, Nutr Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8414224/",
+          "doi": "10.1111/j.1753-4887.1993.tb03104.x",
+          "pmid": "8414224",
+          "pub_year": 1993,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Reviewed identification of retinal RPE lipofuscin fluorophore A2E derived from retinaldehyde (vitamin A) and phosphatidylethanolamine.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Battisti et al., 1996, J Submicrosc Cytol Pathol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8765578/",
+          "doi": null,
+          "pmid": "8765578",
+          "pub_year": 1996,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Clinical case showing nerve/skin/muscle lipofuscin accumulation in severe human vitamin E deficiency resolving after parenteral vitamin E megatherapy.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Terman & Brunk, 1998, APMIS",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9531959/",
+          "doi": "10.1111/j.1699-0463.1998.tb01346.x",
+          "pmid": "9531959",
+          "pub_year": 1998,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Landmark review detailing iron-catalyzed free-radical lipofuscin genesis and both time-dependent and aging-impaired-clearance accumulation models.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Fattoretti et al., 2002, Arch Gerontol Geriatr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14764328/",
+          "doi": "10.1016/s0167-4943(02)00006-7",
+          "pmid": "14764328",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Morphometric study confirming vitamin E deficiency accelerates hippocampal ceroid/lipofuscin deposition paralleling aging.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Terman & Brunk, 2004, Int J Biochem Cell Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15147719/",
+          "doi": "10.1016/j.biocel.2003.08.009",
+          "pmid": "15147719",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Reviewed iron-catalyzed protein/lipid oxidation forming lipofuscin and its reciprocal impairment of autophagy and lysosomal oxidative resilience.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bernichtein et al., 2009, Mol Cell Endocrinol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19007852/",
+          "doi": "10.1016/j.mce.2008.10.005",
+          "pmid": "19007852",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Documented lipofuscin-filled adrenal perimedullary foamy cells in transgenic mice with chronically elevated estrogen (aromatase/LH/CG overexpression).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kumar et al., 2011, Exp Gerontol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21377519/",
+          "doi": "10.1016/j.exger.2011.02.008",
+          "pmid": "21377519",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Demonstrated 17β-estradiol administration significantly DECREASED lipid peroxidation and lipofuscin accumulation in aging female rat brain.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Höhn & Grune, 2013, Redox Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24024146/",
+          "doi": "10.1016/j.redox.2013.01.006",
+          "pmid": "24024146",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Reviewed lipofuscin formation from cross-linked oxidized proteins/lipids and its active inhibition of the proteasomal system.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "lipofuscin[Title] AND (aging[Title] OR peroxidation OR \"vitamin E\" OR autophagy) AND review[pt]",
+          "result_count": 5,
+          "summary": "Retrieved Höhn & Grune 2013, Wolf 1993, and Renteln 2024 on lipofuscin formation and proteasomal inhibition."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Terman[Author] AND Brunk[Author] AND lipofuscin[Title]) AND (\"vitamin E\"[Title] AND lipofuscin[Title])",
+          "result_count": 7,
+          "summary": "Retrieved Terman & Brunk 1998/1999/2004, Battisti 1996, Fattoretti 2002, and Asha Devi 2003."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "lipofuscin AND (estrogen OR estradiol) AND (brain OR neuron OR uterus)",
+          "result_count": 5,
+          "summary": "Retrieved Kumar 2011 (estradiol reduces brain lipofuscin), Bernichtein 2009 (adrenal lipofuscin under chronic excess estrogen), Schipper 1991, and Graham 1968."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0442",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "animal_in_vivo",
+      "confidence": "high",
+      "phenomenon_rationale": "Primary literature confirms polyamine-lowering or ODC-inhibiting effects for some of these six agents under specific experimental conditions, but reveals major gaps, supraphysiological in vitro extrapolations, and outright opposite effects in vivo for others. Aspirin clearly lowers polyamine accumulation in cold-injured rat brain ([Koenig et al., 1989, J Neurochem](https://pubmed.ncbi.nlm.nih.gov/2491756/)) and lowers cellular polyamines in human colorectal cancer cells while reducing adenoma recurrence especially in ODC A-allele carriers ([Martinez et al., 2003, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/12810952/); [Babbar et al., 2006, Biochem J](https://pubmed.ncbi.nlm.nih.gov/16262603/)). Vitamin A (retinoic acid/retinoids) potently blocks TPA-induced ODC and skin tumor promotion in mice and lymphocytes ([Kensler et al., 1978, Cancer Res](https://pubmed.ncbi.nlm.nih.gov/679197/); [Dawson et al., 2001, Int J Cancer](https://pubmed.ncbi.nlm.nih.gov/11149424/)), though it fails against DMBA-induced ODC and tumors ([Verma et al., 1980, Carcinogenesis](https://pubmed.ncbi.nlm.nih.gov/11219836/)). Procaine, lidocaine, and tetracaine (0.1–1 mM) inhibited TPA- and UV-induced ODC in mouse epidermal cells and topical mouse skin, though lidocaine did not inhibit TPA-stimulated DNA synthesis and no systemic human polyamine-protection trials exist ([Yuspa et al., 1980, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/6933562/)). By contrast, Peat's cited leukocyte study tested nicotinamide (not niacin/nicotinic acid) and caffeine only at supraphysiological 0.6–10 mM in vitro concentrations ([Johnson et al., 1990, Int J Biochem](https://pubmed.ncbi.nlm.nih.gov/2139420/)), whereas in vivo systemic caffeine actually INDUCED rat hepatic ODC ~10-fold ([Hosaka et al., 1984, Carcinogenesis](https://pubmed.ncbi.nlm.nih.gov/6697446/)). Finally, magnesium's interaction with polyamines is bidirectional rather than uniformly suppressive: in human HaCaT keratinocytes MgCl2 supplementation UPREGULATED polyamine synthases via MEK/GSK3/CREB to protect against UVB damage ([Shu et al., 2022, Cells](https://pubmed.ncbi.nlm.nih.gov/35892565/)).",
+      "mechanism_rationale": "Peat proposes that all six agents act by inhibiting ornithine decarboxylase (ODC) induction and polyamine biosynthesis. This mechanism is confirmed for retinoic acid (RAR-mediated induction of ZBP-89 repressing ODC promoter transcription, [Dawson et al., 2001, Int J Cancer](https://pubmed.ncbi.nlm.nih.gov/11149424/)), topical/in vitro local anesthetics (inhibiting ODC induction without directly inhibiting the ODC enzyme, [Yuspa et al., 1980, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/6933562/)), aspirin in cold-injured rat brain ([Koenig et al., 1989, J Neurochem](https://pubmed.ncbi.nlm.nih.gov/2491756/)), and millimolar nicotinamide/caffeine in cultured leukocytes ([Johnson et al., 1990, Int J Biochem](https://pubmed.ncbi.nlm.nih.gov/2139420/)). However, Peat's own cited human colon study ([Martinez et al., 2003, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/12810952/)) directly contradicts ODC synthesis inhibition for aspirin in human colon cancer cells, showing aspirin (>=10 µM) did NOT affect ODC promoter activity and instead lowered polyamines by activating polyamine catabolism—later shown to occur via NF-κB transcriptional induction of spermidine/spermine N1-acetyltransferase (SSAT) ([Babbar et al., 2006, Biochem J](https://pubmed.ncbi.nlm.nih.gov/16262603/)). Furthermore, magnesium can transcriptionally activate polyamine synthases ([Shu et al., 2022, Cells](https://pubmed.ncbi.nlm.nih.gov/35892565/)) and in vivo caffeine induces rather than suppresses hepatic ODC ([Hosaka et al., 1984, Carcinogenesis](https://pubmed.ncbi.nlm.nih.gov/6697446/)).",
+      "field_first_primary_year": 1978,
+      "field_consensus_year": null,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Peat asserted this list in 2005–2014, directly synthesizing already-published 1978–2003 experimental findings on retinoids ([Kensler et al., 1978, Cancer Res](https://pubmed.ncbi.nlm.nih.gov/679197/)), local anesthetics ([Yuspa et al., 1980, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/6933562/)), aspirin ([Koenig et al., 1989, J Neurochem](https://pubmed.ncbi.nlm.nih.gov/2491756/); [Martinez et al., 2003, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/12810952/)), and in vitro nicotinamide/caffeine ([Johnson et al., 1990, Int J Biochem](https://pubmed.ncbi.nlm.nih.gov/2139420/)). Rather than anticipating later discoveries, Peat missed the catabolic SSAT mechanism already reported in his own 2003 reference and confirmed by [Babbar et al., 2006, Biochem J](https://pubmed.ncbi.nlm.nih.gov/16262603/).",
+      "own_source_contradiction_note": "SRC-0443 (Martinez et al., 2003, Proc Natl Acad Sci U S A, PMID 12810952) directly contradicts Peat's proposed ODC-inhibition mechanism for aspirin, demonstrating that aspirin (>=10 µM) did not affect ODC promoter activity in human HT29 colon cancer cells and instead lowered polyamine content by activating polyamine catabolism.",
+      "evidence": [
+        {
+          "citation_label": "Kensler et al., 1978, Cancer Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/679197/",
+          "doi": null,
+          "pmid": "679197",
+          "pub_year": 1978,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Demonstrated retinoic acid antagonizes TPA-induced ODC activity in lectin-activated lymphocytes and mouse skin.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Verma et al., 1980, Carcinogenesis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11219836/",
+          "doi": "10.1093/carcin/1.7.607",
+          "pmid": "11219836",
+          "pub_year": 1980,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Showed retinoic acid inhibits TPA-induced ODC/tumors but fails to inhibit DMBA-induced ODC or skin tumors.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Yuspa et al., 1980, Proc Natl Acad Sci U S A",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6933562/",
+          "doi": "10.1073/pnas.77.9.5312",
+          "pmid": "6933562",
+          "pub_year": 1980,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Showed procaine, lidocaine, and tetracaine inhibit TPA/UV-induced ODC in mouse epidermal cells/skin without directly inhibiting ODC or blocking DNA synthesis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hosaka et al., 1984, Carcinogenesis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6697446/",
+          "doi": "10.1093/carcin/5.2.295",
+          "pmid": "6697446",
+          "pub_year": 1984,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Demonstrated intraperitoneal caffeine (150 mg/kg) induced hepatic ODC activity ~10-fold in rats in vivo.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Koenig et al., 1989, J Neurochem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2491756/",
+          "doi": "10.1111/j.1471-4159.1989.tb10903.x",
+          "pmid": "2491756",
+          "pub_year": 1989,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Showed aspirin, verapamil, and dexamethasone inhibited early and delayed ODC/polyamine surges and BBB breakdown in cold-injured rat brain.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Johnson et al., 1990, Int J Biochem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2139420/",
+          "doi": "10.1016/0020-711x(90)90079-i",
+          "pmid": "2139420",
+          "pub_year": 1990,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Showed nicotinamide (not niacin) and caffeine inhibited PHA-induced ODC in human mononuclear leukocytes only at 0.6–10 mM in vitro.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Dawson et al., 2001, Int J Cancer",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11149424/",
+          "doi": "10.1002/1097-0215(20010101)91:1<8::aid-ijc1007>3.0.co;2-h",
+          "pmid": "11149424",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Demonstrated RAR-selective retinoids inhibit TPA-induced ODC transcription via ZBP-89 repression of Sp1 on the ODC promoter.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Martinez et al., 2003, Proc Natl Acad Sci U S A",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12810952/",
+          "doi": "10.1073/pnas.1332465100",
+          "pmid": "12810952",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's cited study showing aspirin did NOT affect ODC promoter activity in HT29 colon cancer cells and instead lowered polyamines by activating polyamine catabolism.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Babbar et al., 2006, Biochem J",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16262603/",
+          "doi": "10.1042/BJ20051298",
+          "pmid": "16262603",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Demonstrated aspirin and other NSAIDs lower colon cancer cell polyamines via NF-κB-driven transcriptional induction of the catabolic enzyme SSAT.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Shu et al., 2022, Cells",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35892565/",
+          "doi": "10.3390/cells11152268",
+          "pmid": "35892565",
+          "pub_year": 2022,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Showed MgCl2 supplementation dose-dependently upregulated polyamine synthases via MEK/GSK3/CREB in human HaCaT keratinocytes.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Babbar[Author] AND aspirin AND polyamine) OR (Verma[Author] AND \"retinoic acid\" AND \"ornithine decarboxylase\"[Title])",
+          "result_count": 6,
+          "summary": "Retrieved Babbar 2006 (aspirin SSAT catabolism), Martinez 2003, Kensler 1978, Verma 1980/1988, and Dawson 2001 (retinoid ODC inhibition)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "magnesium[Title] AND (\"ornithine decarboxylase\" OR polyamine) AND (BHK OR synthesis OR inhibit)",
+          "result_count": 5,
+          "summary": "Retrieved Shu 2022 (MgCl2 upregulates polyamine synthases in human keratinocytes), Iwadate 2023, and Rowatt 1992."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(magnesium AND \"ornithine decarboxylase\" AND (\"BHK\" OR \"putrescine\" OR \"spermidine\") AND 1975:2000[dp]) OR (caffeine[Title] AND \"ornithine decarboxylase\")",
+          "result_count": 4,
+          "summary": "Retrieved Hosaka 1984 demonstrating systemic caffeine induces hepatic ODC ~10-fold in rats in vivo."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"magnesium\" \"ornithine decarboxylase\" activity inhibition OR stimulation polyamine biochemistry",
+          "result_count": 5,
+          "summary": "Confirmed bidirectional Mg2+/polyamine cation-substitution biology across cell culture and microbial models."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0432",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "confirmed",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Modern oncology confirms that polyamine biosynthesis is strongly upregulated across cancers and severe inflammatory conditions and actively drives malignant proliferation, and confirms that polyamine-targeting therapy is clinically effective in specific preventive and maintenance settings; however, Peat's broad clinical claim that blocking polyamine synthesis or depleting polyamines can halt established prostate, bowel, and breast cancers is overstated. First, tumor ODC/polyamines and circulating or urinary polyamines (especially urinary N1,N12-diacetylspermine, DiAcSpm) are reliably elevated in breast, prostate, colorectal, and pancreatobiliary cancers as well as critical illness like ARDS ([Heffner et al., 1995, Exp Lung Res](https://pubmed.ncbi.nlm.nih.gov/7774529/); [Cañizares et al., 1999, Clin Cancer Res](https://pubmed.ncbi.nlm.nih.gov/10473083/); [Velenosi et al., 2022, NPJ Precis Oncol](https://pubmed.ncbi.nlm.nih.gov/36207498/)). Yet these markers remain investigational rather than routine clinical diagnostics due to non-specificity across benign proliferation and inflammation (and [Heffner et al., 1995, Exp Lung Res](https://pubmed.ncbi.nlm.nih.gov/7774529/) found no correlation with ARDS severity or mortality). Second, single-agent ODC inhibition with difluoromethylornithine (DFMO/eflornithine) achieved only minimal therapeutic activity against established human solid tumors alongside dose-dependent reversible ototoxicity ([Meyskens & Gerner, 1999, Clin Cancer Res](https://pubmed.ncbi.nlm.nih.gov/10353725/)). In colorectal neoplasia, low-dose DFMO plus sulindac reduced sporadic premalignant adenoma recurrence by 70% (advanced adenomas >90%) in a Phase III RCT ([Meyskens et al., 2008, Cancer Prev Res](https://pubmed.ncbi.nlm.nih.gov/18841250/); meta-analysis [Yang et al., 2023, Front Oncol](https://pubmed.ncbi.nlm.nih.gov/38033490/)), whereas a Phase III RCT in familial adenomatous polyposis (FAP) failed to significantly delay disease progression vs either drug alone ([Burke et al., 2020, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/32905675/)). No Phase III trials demonstrate halting established human prostate, bowel, or breast cancers. Notably, however, polyamine synthesis blockade achieved its first FDA oncology approval in December 2023: oral eflornithine (IWILFIN) significantly reduced relapse risk as post-immunotherapy maintenance in high-risk neuroblastoma (EFS HR 0.50; OS HR 0.38, [Oesterheld et al., 2024, J Clin Oncol](https://pubmed.ncbi.nlm.nih.gov/37883734/); [FDA IWILFIN NDA215500 Approval & Label](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215500)).",
+      "mechanism_rationale": "Peat's proposed mechanism—that elevated ODC and polyamines sustain malignant cell proliferation while polyamine depletion induces cell-cycle arrest and suppresses tumor growth—is well confirmed in modern cancer biology. ODC1 is a direct transcriptional target of major oncogenes (MYC/MYCN, WNT/APC, RAS, PI3K-mTORC1), and comprehensive intracellular polyamine depletion induces p21(WAF1/CIP1)-mediated G1 cell-cycle arrest, Rb hypophosphorylation, senescence, and suppression of clonogenic tumor growth ([Kramer et al., 2001, Cancer Res](https://pubmed.ncbi.nlm.nih.gov/11691789/); [Casero et al., 2018, Nat Rev Cancer](https://pubmed.ncbi.nlm.nih.gov/30181570/); [FDA IWILFIN NDA215500 Approval & Label](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215500)). Two mechanistic refinements explain why clinical translation proved harder than Peat implied: (1) tumor cells escape single-agent ODC blockade by upregulating extracellular polyamine import, necessitating polyamine-blocking combinations targeting transport or catabolism ([Quemener et al., 1994, Anticancer Res](https://pubmed.ncbi.nlm.nih.gov/8017845/); [Casero et al., 2018, Nat Rev Cancer](https://pubmed.ncbi.nlm.nih.gov/30181570/)), and (2) polyamine depletion also remodels the immunosuppressive tumor microenvironment and restores LIN28/Let-7 balance ([FDA IWILFIN NDA215500 Approval & Label](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215500)).",
+      "field_first_primary_year": 1994,
+      "field_consensus_year": 1999,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "By 1999, oncology consensus had already established elevated ODC/polyamines across malignancies, urinary/RBC polyamine elevation, preclinical polyamine-deprivation cytostasis ([Quemener et al., 1994, Anticancer Res](https://pubmed.ncbi.nlm.nih.gov/8017845/)), and the clinical pivot from failed single-agent solid-tumor chemotherapy toward low-dose chemoprevention ([Meyskens & Gerner, 1999, Clin Cancer Res](https://pubmed.ncbi.nlm.nih.gov/10353725/)). Peat's 2005–2014 summary drew directly on this 1985–2004 literature while overstating solid-tumor clinical arrest; later breakthroughs occurred specifically in sporadic adenoma chemoprevention ([Meyskens et al., 2008, Cancer Prev Res](https://pubmed.ncbi.nlm.nih.gov/18841250/)) and high-risk neuroblastoma maintenance ([Oesterheld et al., 2024, J Clin Oncol](https://pubmed.ncbi.nlm.nih.gov/37883734/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Quemener et al., 1994, Anticancer Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8017845/",
+          "doi": null,
+          "pmid": "8017845",
+          "pub_year": 1994,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Demonstrated DFMO monotherapy fails in vivo due to extracellular polyamine uptake, whereas combined DFMO + polyamine-free diet + GI decontamination retarded rodent tumors.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Heffner et al., 1995, Exp Lung Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7774529/",
+          "doi": "10.3109/01902149509068832",
+          "pmid": "7774529",
+          "pub_year": 1995,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Found elevated urinary spermidine/spermine in ARDS patients (n=12), but NO correlation with severity of gas exchange or mortality.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Cañizares et al., 1999, Clin Cancer Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10473083/",
+          "doi": null,
+          "pmid": "10473083",
+          "pub_year": 1999,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Human breast carcinoma cohort (n=104) showing elevated tumor ODC/polyamines and independent prognostic value of ODC for recurrence and death.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Meyskens & Gerner, 1999, Clin Cancer Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10353725/",
+          "doi": null,
+          "pmid": "10353725",
+          "pub_year": 1999,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Landmark clinical review noting minimal clinical antitumor activity and ototoxicity of single-agent DFMO chemotherapy, prompting pivot to low-dose chemoprevention.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kramer et al., 2001, Cancer Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11691789/",
+          "doi": null,
+          "pmid": "11691789",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Showed combined ODC+SAMDC depletion induced p21-mediated G1 arrest and senescence in melanoma cells, whereas DFMO alone only slowed growth.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Meyskens et al., 2008, Cancer Prev Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18841250/",
+          "doi": "10.1158/1940-6207.CAPR-08-0042",
+          "pmid": "18841250",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Phase III RCT (n=375) showing 36 months of DFMO + sulindac reduced sporadic colorectal adenoma recurrence by 70% (RR 0.30) and advanced adenomas by 91.5% (RR 0.085).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Casero et al., 2018, Nat Rev Cancer",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30181570/",
+          "doi": "10.1038/s41568-018-0050-3",
+          "pmid": "30181570",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Authoritative review detailing oncogenic polyamine dysregulation (MYC, WNT, RAS, mTORC1) and the necessity of co-targeting polyamine transport alongside biosynthesis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Burke et al., 2020, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32905675/",
+          "doi": "10.1056/NEJMoa1916063",
+          "pmid": "32905675",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Phase III RCT (n=171 FAP patients) finding eflornithine + sulindac did NOT significantly lower disease progression vs sulindac (HR 0.71, P=0.29) or eflornithine alone (HR 0.66).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Velenosi et al., 2022, NPJ Precis Oncol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36207498/",
+          "doi": "10.1038/s41698-022-00313-4",
+          "pmid": "36207498",
+          "pub_year": 2022,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Validated urinary diacetylspermine in 717 breast cancer/control subjects as correlating with tumor volume, poor grade, and doxorubicin response in TNBC.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Yang et al., 2023, Front Oncol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38033490/",
+          "doi": "10.3389/fonc.2023.1281844",
+          "pmid": "38033490",
+          "pub_year": 2023,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Meta-analysis of 6 RCTs confirming DFMO+sulindac lowers recurrent sporadic colorectal adenomas (RR 0.34) while showing no significant progression reduction in FAP (RR 0.52) or with DFMO+aspirin.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Oesterheld et al., 2024, J Clin Oncol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37883734/",
+          "doi": "10.1200/JCO.22.02875",
+          "pmid": "37883734",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Externally controlled trial showing post-immunotherapy oral eflornithine maintenance improved EFS (HR 0.50, P=0.008) and OS (HR 0.38, P=0.007) in high-risk neuroblastoma.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "FDA IWILFIN NDA215500 Approval & Label",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215500",
+          "doi": null,
+          "pmid": null,
+          "pub_year": 2023,
+          "source_tier": "regulator_document",
+          "stance": "supports_phenomenon",
+          "notes": "FDA approval (Dec 13, 2023) and label for IWILFIN (eflornithine HCl), an irreversible ODC inhibitor reducing relapse risk in high-risk neuroblastoma via polyamine depletion and LIN28/Let-7 modulation."
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Casero[Author] OR Holbert[Author]) AND polyamine[Title] AND cancer[Title] AND 2018:2025[dp]",
+          "result_count": 5,
+          "summary": "Retrieved Casero et al. 2018 Nat Rev Cancer and Chin et al. 2022 reviewing polyamine oncology and transport escape."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Meyskens[Author] AND sulindac AND 2008[dp]) OR (Burke[Author] AND eflornithine AND sulindac AND 2020[dp]) OR (Oesterheld[Author] AND eflornithine AND neuroblastoma)",
+          "result_count": 4,
+          "summary": "Retrieved Meyskens 2008 Phase III adenoma RCT, Burke 2020 NEJM FAP RCT, and Oesterheld 2024 JCO neuroblastoma study."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(difluoromethylornithine[Title] OR eflornithine[Title]) AND (\"prostate\" OR \"breast\" OR \"colorectal\") AND (\"phase II\" OR \"phase III\" OR \"randomized\")",
+          "result_count": 5,
+          "summary": "Retrieved Meyskens & Gerner 1999, Pasic 1997, Meyskens 2014 prostate trials, and Yang 2023 colorectal RCT meta-analysis."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "diacetylspermine[Title] AND (urine OR urinary) AND cancer AND (review[pt] OR biomarker)",
+          "result_count": 5,
+          "summary": "Retrieved Velenosi 2022 NPJ Precis Oncol, Enjoji 2004, and Bhattacharyya 2025 on urinary DiAcSpm biomarkers."
+        },
+        {
+          "tool_or_db": "openfda_search.py",
+          "query": "openfda.generic_name:\"eflornithine\" (label and drugsfda)",
+          "result_count": 2,
+          "summary": "Retrieved FDA approval (Dec 13, 2023) and label for IWILFIN (NDA215500) in high-risk neuroblastoma."
+        }
+      ]
+    }
+  ]
+}

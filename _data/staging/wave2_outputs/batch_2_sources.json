@@ -1,0 +1,1119 @@
+{
+  "sources": [
+    {
+      "source_id": "SRC-0193",
+      "doi": "10.1126/science.1235294",
+      "pmid": "23661762",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/23661762/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Freund et al. (2013, Science) tracked 40 genetically identical inbred mice living together in one large enriched environment. Exploratory activity (cumulative roaming entropy) diverged progressively with advancing age and correlated positively with individual differences in adult hippocampal neurogenesis, demonstrating nonshared environmental contributions to behavioral and structural brain plasticity. The study did not evaluate acetylcholinesterase, acetylcholine, nitric oxide, cortical thickness, isolation deprivation, transgenerational inheritance, or learned helplessness.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Freund[Author] AND individuality AND genetically identical mice AND 2013[dp]",
+          "result_count": 1,
+          "summary": "Resolved PMID 23661762 and DOI 10.1126/science.1235294 with full peer-reviewed abstract."
+        },
+        {
+          "tool_or_db": "OpenAlex API",
+          "query": "DOI 10.1126/science.1235294",
+          "result_count": 1,
+          "summary": "Confirmed Science 2013 publication and full abstract; institutional handle listed."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0372",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports Peat's adduced detail that exploratory activity in genetically identical mice in a large enriched environment diverges with age and correlates positively with adult hippocampal neurogenesis, but provides no evidence on acetylcholinesterase, acetylcholine/NO catabolism, cortical thickening, isolation stress, transgenerational effects, or learned helplessness."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0194",
+      "doi": "10.1037/h0045402",
+      "pmid": "13754181",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/13754181/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "MEDLINE record (PMID 13754181, DOI 10.1037/h0045402) indexes Krech, Rosenzweig & Bennett (1960, J Comp Physiol Psychol 53:509-519) with MeSH terms (Brain, Brain Chemistry, Environment, Learning) and no PubMed abstract; OpenAlex confirms closed-access APA paywall with no abstract or open full text. Secondary PsycAbstracts indexing notes the study compared brain cholinesterase (ChE) in rats across three environmental complexity/training levels and found a lower cortical-to-subcortical ChE ratio with greater environmental complexity (not attributable to nutrition, handling, or locomotion), without testing transgenerational offspring or nitric oxide.",
+      "search_logs": [
+        {
+          "tool_or_db": "embedded_pubmed",
+          "query": "PMID 13754181",
+          "result_count": 1,
+          "summary": "Confirmed MEDLINE bibliographic indexing and DOI 10.1037/h0045402; PubMed abstract field is null."
+        },
+        {
+          "tool_or_db": "OpenAlex API",
+          "query": "DOI 10.1037/h0045402",
+          "result_count": 1,
+          "summary": "Confirmed is_oa=False and no OpenAlex abstract_inverted_index."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Effects of environmental complexity and training on brain chemistry\" Krech Rosenzweig Bennett 1960 abstract",
+          "result_count": 5,
+          "summary": "Confirmed 1960 JCPP article lacked a formal structured abstract and is paywalled; secondary PsycAbstracts summary notes lower cortical-to-subcortical ChE ratio in more complex environments."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0372",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Peer-reviewed abstract and full text are unavailable in PubMed and OpenAlex (closed APA 1960 paywall; metadata_only), so direct fidelity cannot be verified beyond secondary bibliographic summaries indicating altered cortical-to-subcortical cholinesterase ratio."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0195",
+      "doi": "10.1002/neu.480070108",
+      "pmid": "1249575",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/1249575/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Diamond et al. (1976, J Neurobiol) compared male rats in enriched vs impoverished environments for 1, 4, 7, or 15 days starting at weaning (25 d) or young adulthood (60 d). Significant dorsal-medial occipital cortical depth differences occurred at 4, 7, and 15 days (driven primarily by impoverishment at weaning and by enrichment in young adults), with no differences after 1 day. Crucially, the authors explicitly reported that no significant hippocampal depth differences were noted between enriched and impoverished animals.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Diamond[Author] AND morphology AND rat cerebral cortex AND hippocampus AND 1976[dp]",
+          "result_count": 1,
+          "summary": "Resolved PMID 1249575 and DOI 10.1002/neu.480070108 with complete peer-reviewed abstract."
+        },
+        {
+          "tool_or_db": "OpenAlex API",
+          "query": "DOI 10.1002/neu.480070108",
+          "result_count": 1,
+          "summary": "Confirmed closed-access Wiley record (is_oa=False) and identical abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0372",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports enrichment/impoverishment-induced cortical depth differences in rat occipital cortex over 4–15 days, but explicitly found NO significant hippocampal depth differences between enriched and impoverished animals, and did not evaluate acetylcholinesterase, nitric oxide, transgenerational inheritance, or learned helplessness."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0196",
+      "doi": "10.1016/j.bbr.2011.11.036",
+      "pmid": "22173001",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/22173001/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Mychasiuk et al. (2012, Behav Brain Res) housed Long-Evans rat sires (28 d preconception) or dams (7 d preconception through pregnancy) in enriched environments and assessed offspring through postnatal day 21 (P21). Both parental enrichment paradigms altered early offspring behavior (negative geotaxis and open-field exploration) and significantly decreased global DNA methylation in offspring hippocampus and frontal cortex. Crucially, paternal enrichment significantly DECREASED offspring brain weight at P21.",
+      "search_logs": [
+        {
+          "tool_or_db": "embedded_pubmed",
+          "query": "PMID 22173001",
+          "result_count": 1,
+          "summary": "Verified complete peer-reviewed PubMed abstract and DOI 10.1016/j.bbr.2011.11.036."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0372",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "phenomenon",
+          "fidelity_note": "Directly contradicts Peat's transgenerational brain-expansion claim: while parental enrichment altered offspring behavior and lowered cortical/hippocampal DNA methylation, paternal enrichment significantly DECREASED offspring brain weight at P21 rather than producing larger brains, and the study measured neither acetylcholinesterase nor nitric oxide."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0197",
+      "doi": "10.1097/00006842-197601000-00008",
+      "pmid": "943795",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/943795/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Rosellini, Binik & Seligman (1976, Psychosom Med) demonstrated that rats reared in isolation died suddenly when placed in a stressful swimming situation, and prior handling from days 25 to 100 potentiated sudden death in singly-housed rats, whereas group-housed rats did not die even when previously handled. The study did not evaluate brain acetylcholinesterase, acetylcholine, nitric oxide, cortical/hippocampal morphology, or cognitive decline.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Rosellini[Author] AND sudden death AND 1976[dp]",
+          "result_count": 1,
+          "summary": "Resolved PMID 943795 and DOI 10.1097/00006842-197601000-00008 with full peer-reviewed abstract."
+        },
+        {
+          "tool_or_db": "OpenAlex API",
+          "query": "DOI 10.1097/00006842-197601000-00008",
+          "result_count": 1,
+          "summary": "Confirmed closed-access record (is_oa=False) and matching abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0372",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports Peat's specific adduced observation that isolation-reared rats died suddenly during stressful swimming while group-housed rats survived, but provides no evidence on acetylcholinesterase, acetylcholine/NO catabolism, cortical or hippocampal expansion, transgenerational effects, or cognitive decline."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0244",
+      "doi": "10.1007/s11055-010-9320-6",
+      "pmid": "20635216",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/20635216/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Manukhina et al. (2010, Neurosci Behav Physiol) pre-adapted Wistar rats to periodic hypobaric hypoxia in a barochamber (simulated 4,000 m, 4 h/day for 14 days) before basal magnocellular nucleus beta-amyloid injection. Periodic hypoxia blocked Aβ-induced passive-avoidance memory impairment, limited hippocampal lipid peroxidation (TBARS), completely prevented brain NO overproduction (nitrites/nitrates), and prevented cortical neuronal death/pathomorphology. The study did not measure mitochondria, mitochondrial biogenesis, thyroid hormone (T3), or human clinical therapy.",
+      "search_logs": [
+        {
+          "tool_or_db": "embedded_pubmed",
+          "query": "PMID 20635216",
+          "result_count": 1,
+          "summary": "Verified complete peer-reviewed PubMed abstract and DOI 10.1007/s11055-010-9320-6."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0385",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports neuroprotection and memory preservation by periodic simulated-altitude hypoxia in a rat Aβ model, but provides zero evidence for Peat's proposed mitochondrial biogenesis or thyroid (T3) elevation mechanisms (attributing protection instead to blocking oxidative lipid peroxidation and NO overproduction) and does not demonstrate long-standing clinical therapy in human neurological disorders."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0399",
+      "doi": "10.1097/00008390-199408000-00003",
+      "pmid": "7950357",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7950357/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Soballe & Herlyn (1994, Melanoma Res) reviewed experimental pathways for inducing differentiation in human melanoma cells, listing polyamine antagonists alongside retinoids, tyrosine, histamine antagonists, DMSO, and butyrate as experimental differentiating agents. The authors explicitly noted pathway uncoupling (some agents simultaneously increase differentiated and transformed traits) and stated that clinical benefits of differentiation therapy had so far been sparse.",
+      "search_logs": [
+        {
+          "tool_or_db": "embedded_pubmed",
+          "query": "PMID 7950357",
+          "result_count": 1,
+          "summary": "Verified complete peer-reviewed PubMed abstract and DOI 10.1097/00008390-199408000-00003."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0429",
+          "citation_fidelity": "tangential",
+          "contradiction_axis": "none",
+          "fidelity_note": "Mentions polyamine antagonists only in passing among numerous experimental melanoma differentiating agents; contains no data on hypotonicity, estrogen, stress, ornithine decarboxylase, ODC-antizyme, or developmental imprinting."
+        },
+        {
+          "claim_id": "CLM-0432",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Lists polyamine antagonists solely as experimental differentiating agents in melanoma while explicitly stating that clinical benefits had so far been sparse; provides no evidence of halting human prostate, bowel, or breast cancers or of urinary/RBC polyamine biomarkers."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0401",
+      "doi": null,
+      "pmid": "15494691",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/15494691/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Zaletok et al. (2004, Exp Oncol) examined polyamine modulation of NF-κB in MCF-7 breast cancer cells in vitro and experimental Ca755 and Walker-256 tumors in vivo. Polyamines facilitated NF-κB p50 binding to DNA nuclear response elements; polyamine depletion increased nuclear p50 and p65 levels, whereas adding alpha-DFMO plus putrescine reduced nuclear p50/p65 in MCF-7 cells. The abstract does not report tumor arrest in patients, urine/RBC biomarkers, or histone-code interactions.",
+      "search_logs": [
+        {
+          "tool_or_db": "embedded_pubmed",
+          "query": "PMID 15494691",
+          "result_count": 1,
+          "summary": "Verified complete peer-reviewed PubMed abstract (no DOI indexed)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0430",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Shows polyamines facilitate NF-κB p50 binding to DNA nuclear response elements and modulate nuclear NF-κB subunit levels in breast cancer cells, partially supporting transcriptional regulation by polyamines, but does not study histones, the histone code, polyamine ratios, or stress-induced epigenetic regulation."
+        },
+        {
+          "claim_id": "CLM-0432",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Investigates polyamine modulation of NF-κB in cultured MCF-7 cells and rodent tumor models, but does not demonstrate urinary/RBC diagnostic markers or clinical halting of human breast, prostate, or bowel cancer."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0403",
+      "doi": "10.1111/j.1471-4159.1989.tb10903.x",
+      "pmid": "2491756",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/2491756/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Koenig, Goldstone & Lu (1989, J Neurochem) showed that cold injury in rat cerebrum evokes a biphasic increase in ODC activity (4-fold at 1–5 min via posttranslational activation of cryptic ODC; 8.8-fold peak at 48 h via transcription) and polyamine accumulation (putrescine +330%, spermidine +103%, spermine +50%). DFMO abolished polyamine accumulation, and verapamil, dexamethasone, and aspirin similarly inhibited early and delayed ODC activation and polyamine increases while attenuating perilesional blood-brain barrier breakdown (nullified by exogenous putrescine).",
+      "search_logs": [
+        {
+          "tool_or_db": "embedded_pubmed",
+          "query": "PMID 2491756",
+          "result_count": 1,
+          "summary": "Verified PubMed metadata and 250-word truncated abstract."
+        },
+        {
+          "tool_or_db": "OpenAlex API",
+          "query": "DOI 10.1111/j.1471-4159.1989.tb10903.x",
+          "result_count": 1,
+          "summary": "Retrieved untruncated continuation of abstract confirming aspirin, verapamil, and dexamethasone inhibited early/delayed ODC and polyamines and attenuated BBB breakdown, reversed by putrescine."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0431",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports ODC- and polyamine-mediated blood-brain barrier breakdown after cold brain injury in rats (blocked by DFMO/aspirin and restored by putrescine), but provides no evidence regarding estrogen, hypotonicity, seizures, excitotoxicity, or general neurodegeneration."
+        },
+        {
+          "claim_id": "CLM-0442",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports that aspirin inhibits both early and delayed ODC activation and polyamine accumulation in cold-injured rat brain (preventing polyamine-mediated BBB breakdown), though it addresses only aspirin and not procaine, magnesium, niacin, vitamin A, or caffeine."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0409",
+      "doi": null,
+      "pmid": "8374136",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8374136/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Berezov (1993, Biull Eksp Biol Med; Russian with English PubMed abstract) measured ODC activity in fetal, regenerating, and adult rat liver, hepatomas, Morris hepatoma lines, and nitrosopiperidine carcinogenesis. ODC activity was much higher in all tested tumor tissues as well as in non-malignant regenerating rat liver, and vitamin B6 deficiency reduced inductive ODC synthesis in both liver and hepatoma, suggesting ODC induction is an early event in hyperproliferative processes.",
+      "search_logs": [
+        {
+          "tool_or_db": "embedded_pubmed",
+          "query": "PMID 8374136",
+          "result_count": 1,
+          "summary": "Verified complete English PubMed abstract for Russian article."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0432",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports elevated ODC activity in experimental rat liver tumors and carcinogenesis (while noting ODC is equally elevated in normal regenerating liver), but provides no human clinical data, urine/RBC biomarkers, or therapeutic halting of prostate, bowel, or breast cancers."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0410",
+      "doi": null,
+      "pmid": "10473083",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/10473083/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Canizares et al. (1999, Clin Cancer Res) analyzed human primary breast carcinomas (n=104), benign breast disease (n=36), and adjacent tissue (n=19). Tumor ODC activity (2.42 vs 0.62 nmol CO2/h/g) and total polyamines (704 vs 296 nmol/g) were significantly higher in carcinoma, correlated with grade, vascular invasion, S-phase fraction, cathepsin D, and aneuploidy, and ODC activity was an independent prognostic factor for recurrence and death. The study did not test urine/RBC markers or polyamine-depletion therapy.",
+      "search_logs": [
+        {
+          "tool_or_db": "embedded_pubmed",
+          "query": "PMID 10473083",
+          "result_count": 1,
+          "summary": "Verified complete peer-reviewed PubMed abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0432",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports elevated ODC and polyamines and independent prognostic value in human breast carcinoma tissue, but does not measure urinary/RBC markers or demonstrate therapeutic halting of human cancers."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0411",
+      "doi": null,
+      "pmid": "1284385",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/1284385/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Cipolla et al. (1992, Prog Urol; French with English PubMed abstract) assayed erythrocyte polyamines (spermidine, spermine) in 45 controls, 66 BPH patients, and 100 prostatic adenocarcinoma patients. Erythrocyte polyamines correlated with tumor proliferation, metastases, and hormone-sensitive vs hormone-resistant status; the authors explicitly noted they are non-specific circulating proliferation markers with prognostic potential requiring further evaluation.",
+      "search_logs": [
+        {
+          "tool_or_db": "embedded_pubmed",
+          "query": "PMID 1284385",
+          "result_count": 1,
+          "summary": "Verified complete English PubMed abstract for French clinical study."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0432",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports Peat's specific adduced citation that erythrocyte polyamines correlate with prostate cancer proliferation/metastases and carry prognostic value (though authors emphasize non-specificity and need for further validation, and do not test therapeutic cancer arrest)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0412",
+      "doi": "10.3109/01902149509068832",
+      "pmid": "7774529",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7774529/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Heffner, Ali & Jeevanandam (1995, Exp Lung Res) measured 24-h urinary polyamines in intubated ARDS patients (n=12), CHF pulmonary edema patients (n=10), and normal controls (n=10). Urinary spermidine and spermine were markedly elevated in ARDS (and putrescine rose 241% over days 1–7), but urinary polyamine excretion did NOT correlate with severity of gas exchange impairment or mortality.",
+      "search_logs": [
+        {
+          "tool_or_db": "embedded_pubmed",
+          "query": "PMID 7774529",
+          "result_count": 1,
+          "summary": "Verified complete peer-reviewed PubMed abstract and DOI 10.3109/01902149509068832."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0432",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports Peat's specific adduced mention that urinary polyamines are elevated in ARDS (a severe critical illness), but explicitly found NO prognostic correlation with clinical severity or death and provides no cancer or therapeutic evidence."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0413",
+      "doi": "10.1002/bmc.1130040208",
+      "pmid": "2350602",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/2350602/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Jiang (1990, Biomed Chromatogr) described a capillary gas chromatographic assay for urinary putrescine, spermidine, and spermine and reported mean total urinary polyamines of 44.74 vs 2.01 (units misprinted as g/mg creatinine in abstract, earlier SD in µg/mg creatinine) in cancer patients vs normal humans (~22-fold higher). The abstract provides no sample sizes, cancer types, prognostic analyses, or treatment data.",
+      "search_logs": [
+        {
+          "tool_or_db": "embedded_pubmed",
+          "query": "PMID 2350602",
+          "result_count": 1,
+          "summary": "Verified complete peer-reviewed PubMed abstract and DOI 10.1002/bmc.1130040208."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0432",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly matches Peat's specific adduced citation reporting ~20-fold higher mean urinary polyamines in cancer patients than controls, though it is a small analytical-method paper lacking clinical diagnostic accuracy or therapeutic evidence."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0414",
+      "doi": null,
+      "pmid": "3917854",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/3917854/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Kovach & Svingen (1985, Cancer Treat Rep) showed in human tumor colony-formation assays in vitro that DFMO synergistically enhanced the antiproliferative activity of human type I interferons (and interferon plus doxorubicin), an effect abolished by exogenous putrescine; aspirin and indomethacin did not impair this synergy. The authors concluded such combinations merit clinical evaluation.",
+      "search_logs": [
+        {
+          "tool_or_db": "embedded_pubmed",
+          "query": "PMID 3917854",
+          "result_count": 1,
+          "summary": "Verified complete peer-reviewed PubMed abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0432",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports in vitro antiproliferative synergy of DFMO with interferon (reversed by putrescine) in tumor colony assays, but is strictly cell-culture data and does not demonstrate halting clinical human prostate, bowel, or breast cancer."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0415",
+      "doi": null,
+      "pmid": "11691789",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/11691789/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Kramer et al. (2001, Cancer Res) treated human MALME-3M melanoma cells in vitro with the ODC inhibitor DFMO or the SAMDC inhibitor MDL-73811. Neither single inhibitor induced cell-cycle arrest (only slowing growth), whereas combined inhibition depleted all three polyamine pools and triggered p21(WAF1/CIP1)-mediated G1 arrest, Rb hypophosphorylation, senescence-like changes, and loss of clonogenicity, all prevented by exogenous polyamines.",
+      "search_logs": [
+        {
+          "tool_or_db": "embedded_pubmed",
+          "query": "PMID 11691789",
+          "result_count": 1,
+          "summary": "Verified complete peer-reviewed PubMed abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0432",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports the proposed mechanism that comprehensive polyamine pool depletion induces p21-mediated G1 cell-cycle arrest in human melanoma cells in vitro, while noting single-agent ODC inhibition (DFMO) did NOT arrest the cell cycle and no clinical prostate, bowel, or breast cancer arrest was tested."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0416",
+      "doi": "10.1016/s0304-3835(03)00014-4",
+      "pmid": "14607325",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/14607325/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Lee et al. (2003, Cancer Lett) analyzed urinary polyamines and endogenous steroids in 18 cervical cancer patients, 18 benign cervical disease patients, and 25 normal female controls. Cervical cancer patients had significantly elevated ratios of putrescine/N1-acetylspermidine, 16α-OH E1/2-OH E1, and 5β-THF/5α-THF compared with controls; the authors proposed the two steroid ratios (rather than polyamines) as a potential dual discriminator between benign disease and cancer.",
+      "search_logs": [
+        {
+          "tool_or_db": "embedded_pubmed",
+          "query": "PMID 14607325",
+          "result_count": 1,
+          "summary": "Verified complete peer-reviewed PubMed abstract and DOI 10.1016/s0304-3835(03)00014-4."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0432",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's specific mention of altered urinary polyamine profiles (elevated putrescine/N1-acetylspermidine ratio) in a small cervical cancer cohort (n=18), though authors highlighted steroid ratios rather than polyamines for benign-vs-malignant discrimination and did not test therapy."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0417",
+      "doi": null,
+      "pmid": "3068151",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/3068151/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Luk et al. (1988, Gastroenterol Clin North Am) reviewed colorectal cancer biochemical markers, noting CEA and CA-19-9 lack early sensitivity/specificity and suggesting elevated mucosal polyamines and ODC as potential future markers and targets for future chemotherapy or chemoprevention in high-risk groups such as adenomatous polyposis coli, warranting further studies.",
+      "search_logs": [
+        {
+          "tool_or_db": "embedded_pubmed",
+          "query": "PMID 3068151",
+          "result_count": 1,
+          "summary": "Verified complete peer-reviewed PubMed abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0432",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports elevated polyamines and ODC in colorectal cancer and their theoretical potential as future markers and chemoprevention targets, but provides no clinical evidence of halting established bowel, prostate, or breast cancers."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0418",
+      "doi": "10.1136/bjo.87.8.1038",
+      "pmid": "12881351",
+      "pmcid": "PMC1771802",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/12881351/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Nicoletti et al. (2003, Br J Ophthalmol) measured vitreous polyamines in patients with quiescent/active proliferative diabetic retinopathy (PDR, n=30), proliferative vitreoretinopathy (PVR, n=15), and controls (n=18). Vitreous spermidine was 3–4× higher in all proliferative groups while putrescine was 3–4× LOWER; spermine was up to 15× higher specifically in PDR and correlated with VEGF and IL-8.",
+      "search_logs": [
+        {
+          "tool_or_db": "embedded_pubmed",
+          "query": "PMID 12881351 (PMCID PMC1771802)",
+          "result_count": 1,
+          "summary": "Verified complete PubMed abstract and DOI 10.1136/bjo.87.8.1038; PMC XML efetch has header only (no full-text XML body)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0432",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Shows elevated vitreous spermidine and PDR-specific spermine (alongside decreased putrescine) in non-malignant proliferative retinal disorders, providing no evidence on cancers, urine/RBC markers, or polyamine-blocking cancer therapy."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0419",
+      "doi": "10.1093/carcin/18.10.1871",
+      "pmid": "9363993",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9363993/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Paulsen et al. (1997, Carcinogenesis) added graded doses of synthetic putrescine, spermidine, and spermine to a low-polyamine diet in azoxymethane-treated F344 rats. Dietary polyamines increased the growth (size) of preneoplastic colonic aberrant crypt foci (ACF) without altering ACF initiation number; on the low-polyamine diet DFMO reduced ACF growth by 83%, an effect dose-dependently reversed and abolished by dietary polyamines.",
+      "search_logs": [
+        {
+          "tool_or_db": "embedded_pubmed",
+          "query": "PMID 9363993",
+          "result_count": 1,
+          "summary": "Verified complete peer-reviewed PubMed abstract and DOI 10.1093/carcin/18.10.1871."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0432",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports polyamine-dependent growth of carcinogen-induced preneoplastic colonic crypt foci in rats and growth suppression by DFMO on a low-polyamine diet, but examines early preneoplastic lesions in rodents rather than halting established human cancers."
+        },
+        {
+          "claim_id": "CLM-0440",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Shows supplemental purified polyamines in rat chow promote growth of azoxymethane-induced colonic aberrant crypt foci, but provides no evidence on stressed/aged meat, cold-stored vegetables, brain uptake, or general human stress-related diseases."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0420",
+      "doi": "10.1016/0959-8049(95)00584-6",
+      "pmid": "8664048",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8664048/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Quemener et al. (1996, Eur J Cancer) studied rats bearing Mat Lylu prostatic carcinoma and found anemia correlated with tumor size and red blood cell accumulation of spermidine (up to 8-fold in large tumors) and spermine, along with increased spleen weight/spermidine; splenectomy reduced tumor growth rate by 30%. No polyamine-depletion drug therapy was tested.",
+      "search_logs": [
+        {
+          "tool_or_db": "embedded_pubmed",
+          "query": "PMID 8664048",
+          "result_count": 1,
+          "summary": "Verified complete peer-reviewed PubMed abstract and DOI 10.1016/0959-8049(95)00584-6."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0432",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports elevated RBC polyamines correlating with tumor burden in a rat prostate tumor model, but does not test polyamine-blocking therapy or demonstrate clinical halting of human cancers."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0421",
+      "doi": null,
+      "pmid": "8017845",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8017845/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Quemener et al. (1994, Anticancer Res) explicitly noted that selective ODC inhibitors such as DFMO do NOT produce important antitumor effects in vivo because tumors import extracellular polyamines. Combining DFMO with a polyamine-free diet and GI tract antibiotic decontamination significantly retarded tumor growth, reduced metastases, restored NK activity, and enhanced chemotherapy lifespan extension in murine Lewis lung and rat Mat Lylu prostatic carcinoma models.",
+      "search_logs": [
+        {
+          "tool_or_db": "embedded_pubmed",
+          "query": "PMID 8017845",
+          "result_count": 1,
+          "summary": "Verified complete peer-reviewed PubMed abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0432",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports tumor growth retardation and metastasis reduction in rodent models using multi-modal polyamine deprivation (DFMO + polyamine-free diet + GI decontamination), while explicitly noting that ODC synthesis inhibitors like DFMO alone fail in vivo due to extracellular polyamine uptake, and providing no clinical proof of halting human cancers."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0422",
+      "doi": "10.1042/bst0310375",
+      "pmid": "12653642",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/12653642/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Schipper et al. (2003, Biochem Soc Trans) reviewed the ODC/polyamine system in prostate cancer, summarizing in vitro growth arrest/apoptosis by enzyme inhibitors or conformationally restricted polyamine analogues (likely via antizyme-mediated ODC degradation) and pilot in vivo animal data on tumor proliferation, perfusion, and hypoxia, concluding polyamines are potential biomarkers and promising chemotherapeutic targets.",
+      "search_logs": [
+        {
+          "tool_or_db": "embedded_pubmed",
+          "query": "PMID 12653642",
+          "result_count": 1,
+          "summary": "Verified complete peer-reviewed PubMed abstract and DOI 10.1042/bst0310375."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0432",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports preclinical rationale (in vitro prostate cancer cell lines and pilot animal data) that polyamine targeting inhibits proliferation and may yield biomarkers/chemotherapy, but does not demonstrate clinical halting of human prostate, bowel, or breast cancer."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0423",
+      "doi": "10.1006/niox.2000.0310",
+      "pmid": "11139366",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/11139366/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Schleiffer et al. (2000, Nitric Oxide) treated azoxymethane-exposed Wistar rats with the NOS inhibitor L-NAME for 5 weeks, finding an 11-fold surge in colonic mucosal ODC activity, increased SAMDC activity and putrescine concentration, and a 47% increase in preneoplastic colonic aberrant crypt foci. No polyamine-depletion therapy or clinical cancer outcome was tested.",
+      "search_logs": [
+        {
+          "tool_or_db": "embedded_pubmed",
+          "query": "PMID 11139366",
+          "result_count": 1,
+          "summary": "Verified complete peer-reviewed PubMed abstract and DOI 10.1006/niox.2000.0310."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0432",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Links stimulated colonic ODC/putrescine synthesis (triggered by NOS inhibition) to increased preneoplastic aberrant crypt foci in rats, supporting a pro-proliferative role for ODC/polyamines in colon carcinogenesis, but does not test polyamine-depletion therapy or clinical human cancer arrest."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0424",
+      "doi": null,
+      "pmid": "15164602",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/15164602/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Yamaguchi et al. (2004, Rinsho Byori; Japanese with English PubMed abstract) evaluated urinary diacetylspermine in 125 patients with pancreatobiliary tumors, finding 75% sensitivity (higher than CEA 44%, P=0.044; equal to CA19-9 75%) and 81% specificity (lower than CEA 92%; comparable to CA19-9 80%) for distinguishing malignant from benign disease.",
+      "search_logs": [
+        {
+          "tool_or_db": "embedded_pubmed",
+          "query": "PMID 15164602",
+          "result_count": 1,
+          "summary": "Verified complete English PubMed abstract for Japanese clinical study."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0432",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports Peat's specific adduced citation that urinary polyamine metabolites (diacetylspermine) serve as sensitive/specific diagnostic markers in pancreatobiliary carcinoma, though it does not test polyamine-blocking cancer therapy."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0425",
+      "doi": null,
+      "pmid": "8526767",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8526767/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Zagrebin (1995, Arkh Patol; Russian review with English PubMed abstract) summarized focal mucosal defects in colorectal precancer, listing activated cell proliferation, altered ODC activity and polyamine synthesis, blood-group/carbohydrate antigen shifts, and small adenomas as mucosal precancer markers. No urinary/RBC assays or clinical polyamine-depletion therapies are reported.",
+      "search_logs": [
+        {
+          "tool_or_db": "embedded_pubmed",
+          "query": "PMID 8526767",
+          "result_count": 1,
+          "summary": "Verified complete English PubMed abstract for Russian review."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0432",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports altered mucosal ODC/polyamine synthesis as a marker of colorectal precancer, but provides no evidence on urinary/RBC markers or therapeutic halting of established cancers."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0442",
+      "doi": "10.1016/0020-711x(90)90079-i",
+      "pmid": "2139420",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/2139420/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Johnson et al. (1990, Int J Biochem) studied cultured human mononuclear leukocytes from 46 subjects and showed that ADPRT/PARP inhibitors nicotinamide, caffeine, and benzamide concentration-dependently inhibited phytohemagglutinin (PHA)-induced ODC activity in vitro at 0.6–10 mM (supraphysiological millimolar concentrations). The study did not test niacin (nicotinic acid), magnesium, vitamin A, procaine, aspirin, or in vivo polyamine protection.",
+      "search_logs": [
+        {
+          "tool_or_db": "embedded_pubmed",
+          "query": "PMID 2139420",
+          "result_count": 1,
+          "summary": "Verified complete peer-reviewed PubMed abstract and DOI 10.1016/0020-711x(90)90079-i."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0442",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports in vitro inhibition of mitogen-induced ODC by nicotinamide and caffeine at 0.6–10 mM in cultured leukocytes, but Peat substitutes 'niacin' for nicotinamide and extrapolates supraphysiological millimolar in vitro concentrations (far above tolerable human in vivo caffeine levels) to general in vivo protection."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0443",
+      "doi": "10.1073/pnas.1332465100",
+      "pmid": "12810952",
+      "pmcid": "PMC164678",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/12810952/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Martinez et al. (2003, PNAS) showed that human colorectal adenoma patients homozygous for the minor ODC intron-1 A-allele who used aspirin had ~0.10× the adenoma recurrence risk of G-allele non-users. Crucially, in HT29 colon cancer cells, aspirin (>=10 µM) did NOT affect ODC allele-specific promoter activity, but instead activated polyamine catabolism and lowered cellular polyamine content; the authors explicitly concluded that the ODC polymorphism suppresses synthesis while aspirin independently activates catabolism.",
+      "search_logs": [
+        {
+          "tool_or_db": "embedded_pubmed",
+          "query": "PMID 12810952 (PMCID PMC164678)",
+          "result_count": 1,
+          "summary": "Verified complete peer-reviewed PubMed abstract and DOI 10.1073/pnas.1332465100; PMC XML efetch has header only (no XML body)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0442",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "mechanism",
+          "fidelity_note": "While supporting aspirin's polyamine-lowering and adenoma-preventive phenomenon, the paper directly contradicts Peat's proposed ODC-synthesis-inhibition mechanism: aspirin (>=10 µM) did NOT affect ODC promoter activity in HT29 cells and instead lowered polyamines by activating polyamine catabolism."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0444",
+      "doi": "10.1073/pnas.77.9.5312",
+      "pmid": "6933562",
+      "pmcid": "PMC350048",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/6933562/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Yuspa, Lichti & Ben (1980, PNAS) showed that lidocaine, tetracaine, and procaine (0.1–1 mM) inhibited TPA-induced ODC activity by >90% in cultured mouse epidermal cells and markedly inhibited UV-induced ODC, and topical lidocaine abolished TPA-induced ODC in mouse epidermis in vivo. Local anesthetics did not directly inhibit ODC enzyme activity in cell-free assays and lidocaine had NO effect on TPA-stimulated DNA synthesis in vitro (12-fold with or without lidocaine).",
+      "search_logs": [
+        {
+          "tool_or_db": "embedded_pubmed",
+          "query": "PMID 6933562 (PMCID PMC350048)",
+          "result_count": 1,
+          "summary": "Verified complete peer-reviewed PubMed abstract and DOI 10.1073/pnas.77.9.5312; PMC XML efetch has header only (no XML body)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0442",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports Peat's explicit inline citation that procaine, lidocaine, and tetracaine inhibit ODC induction by TPA/UV in mouse epidermal cells and mouse skin (though noting they did not directly inhibit the ODC enzyme or block TPA-stimulated DNA synthesis, and do not cover the other five claimed agents)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0446",
+      "doi": null,
+      "pmid": "7001991",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7001991/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Durand & Desnoyers (1980, Ann Nutr Aliment; French review with English PubMed abstract) reviewed lipofuscin/ceroid age pigments, attributing their common origin to free-radical peroxidation of membrane polyunsaturated fatty acids, reaction of lipid peroxidation end-products with proteins to form fluorescent polymers, and combination with peroxidized lipids. Cellular concentration correlates with physiological age and is influenced by intrinsic factors and nutrition, physical activity, stress, and hygiene; the abstract does not specifically discuss vitamin E deficiency, estrogen, or reciprocal acceleration of aging.",
+      "search_logs": [
+        {
+          "tool_or_db": "embedded_pubmed",
+          "query": "PMID 7001991",
+          "result_count": 1,
+          "summary": "Verified complete English PubMed abstract for French review."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0446",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports PUFA peroxidation into protein-lipid polymers as the biochemical origin of lipofuscin and modulation by nutrition and stress, while Peat extrapolates beyond the abstract to include vitamin E deficiency, excess estrogen, and reciprocal causation of age-related degeneration."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0456",
+      "doi": null,
+      "pmid": "634406",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/634406/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Balint & Holczinger (1978, Neoplasma) measured lipids in nuclear-envelope-free nuclei and chromatin from young and old Ehrlich ascites tumor cells in mice, finding substantial neutral lipids exceeding phospholipids (predominantly cholesterol esters in chromatin) with age-dependent accumulation. The study did not test normal mammalian cells, dietary PUFA requirement, endogenous fatty acid synthesis, or mitochondrial energy.",
+      "search_logs": [
+        {
+          "tool_or_db": "embedded_pubmed",
+          "query": "PMID 634406",
+          "result_count": 1,
+          "summary": "Verified complete peer-reviewed PubMed abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0448",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's adduced background detail that tumor cell nuclei and chromatin contain neutral lipids (especially cholesterol esters), but provides no evidence on endogenous fatty acid synthesis, dietary PUFA dispensability, gene regulation, or mitochondrial bioenergetics."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0457",
+      "doi": "10.1126/stke.2002.150.re13",
+      "pmid": "12237449",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/12237449/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Irvine (2002, Sci STKE) reviewed detergent-resistant intranuclear phospholipids (proteolipid complexes) and nuclear lipid signaling, focusing on the intranuclear polyphosphoinositol/PI-PLC pathway generating DAG and Ins(1,4,5)P3, nuclear PKC recruitment, nucleoplasmic Ca2+ mobilization, cell-cycle variations, mRNA export, and emerging sphingolipid/PLA2/3-phosphorylated inositol pathways. The review does not address endogenous fatty acid synthesis without dietary PUFAs or mitochondrial energy production.",
+      "search_logs": [
+        {
+          "tool_or_db": "embedded_pubmed",
+          "query": "PMID 12237449",
+          "result_count": 1,
+          "summary": "Verified complete peer-reviewed PubMed abstract and DOI 10.1126/stke.2002.150.re13."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0448",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's adduced detail that intranuclear phospholipids participate in cell-cycle and nuclear signaling, but provides no support for Peat's core thesis that mammalian cells synthesize all required lipids without needing dietary PUFAs."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0458",
+      "doi": "10.1017/s0967199400001490",
+      "pmid": "8081818",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8081818/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Shogomori et al. (1993, Zygote) used immunofluorescence in sea urchin (Hemicentrotus pulcherrimus) eggs to localize M5 ganglioside (a glycosphingolipid, not a phospholipid). Anti-M5 strongly stained the submembranous cortical endoplasmic reticulum membrane network, distinct vesicles, and ER/vesicles aggregating in the asters and periphery of the mitotic apparatus during mitosis.",
+      "search_logs": [
+        {
+          "tool_or_db": "embedded_pubmed",
+          "query": "PMID 8081818",
+          "result_count": 1,
+          "summary": "Verified complete peer-reviewed PubMed abstract and DOI 10.1017/s0967199400001490."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0448",
+          "citation_fidelity": "misrepresents",
+          "contradiction_axis": "none",
+          "fidelity_note": "Peat cites Shogomori et al. (1993) to claim phospholipids associate with the cytoskeleton 'rather than in membranes'; in reality, the study examined M5 ganglioside (a glycosphingolipid, not a phospholipid) in sea urchin eggs and explicitly localized it to intracellular endoplasmic reticulum membranes and vesicles around the mitotic spindle, with zero evidence on mammalian PUFA dispensability."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0459",
+      "doi": "10.1016/0005-2760(76)90096-5",
+      "pmid": "990304",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/990304/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Awad & Spector (1976, Biochim Biophys Acta) fed Ehrlich ascites tumor-bearing mice coconut oil vs sunflower oil diets. Coconut oil increased monoenoic and decreased polyenoic fatty acids in nuclear membrane phospholipids while saturated fatty acids changed only slightly and sphingomyelins were minimally altered; chromatin-associated phospholipids were relatively diet-resistant (rich in <16C fatty acids), whereas chromatin-associated nuclear triacylglycerols and cholesterol esters WERE modified by dietary lipids.",
+      "search_logs": [
+        {
+          "tool_or_db": "embedded_pubmed",
+          "query": "PMID 990304",
+          "result_count": 1,
+          "summary": "Verified complete peer-reviewed PubMed abstract and DOI 10.1016/0005-2760(76)90096-5."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0448",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Partially supports Peat's narrow adduced detail that nuclear saturated fatty acids and chromatin phospholipids resisted dietary coconut-vs-sunflower shifts in murine tumor cells (while omitting that chromatin-associated triglycerides and cholesterol esters WERE altered by diet), and provides no evidence that normal mammalian cells do not require dietary PUFAs."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0460",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "unretrievable",
+      "source_findings_summary": "Cited by Peat as Society for Neuroscience 2004 Annual Meeting Program No. 680.23 ('Postmortem rat brain analysis of phospholipid composition using P31 NMR spectroscopy', Adineh M, Kent M, Shah S, Polelstra R, White P, Simkins R). No peer-reviewed article, PubMed record, OpenAlex entry, or digitized SfN 2004 abstract text could be retrieved; web search returns only Peat's own website repeating the citation.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Adineh[Author] OR (Simkins[Author] AND phospholipid AND NMR)",
+          "result_count": 5,
+          "summary": "Returned unrelated papers by other/same authors (e.g. Lhermitte-Duclos PET/MRS 2004); no match for postmortem rat brain P31 NMR phospholipid study."
+        },
+        {
+          "tool_or_db": "OpenAlex API",
+          "query": "Postmortem rat brain analysis of phospholipid composition",
+          "result_count": 0,
+          "summary": "Zero matching records indexed in OpenAlex."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Adineh\" \"Kent\" \"Shah\" \"Simkins\" \"680.23\" OR \"Postmortem rat brain analysis of phospholipid composition\"",
+          "result_count": 1,
+          "summary": "Only raypeat.com repeats the SfN 2004 Program No. 680.23 citation; no archived SfN abstract text or published full paper retrieved."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0448",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Unpublished SfN 2004 conference poster abstract could not be retrieved in PubMed, OpenAlex, or web archives outside Peat's own article."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0461",
+      "doi": "10.1111/j.1471-4159.1984.tb12697.x",
+      "pmid": "6699646",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/6699646/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Masuzawa et al. (1984, J Neurochem) measured molecular species and turnover of ethanolamine plasmalogen in 18-day-old myelinating rat brain, reporting an observed turnover time of ~5 hours. Crucially, >65% of ethanolamine phosphoglyceride/plasmalogen species contained tetraene, pentaene, and hexaene polyunsaturated fatty chains, and synthesis rate constants were highest for hexaene (22:6) and tetraene (20:4) species rather than monoene/saturated species.",
+      "search_logs": [
+        {
+          "tool_or_db": "embedded_pubmed",
+          "query": "PMID 6699646",
+          "result_count": 1,
+          "summary": "Verified PubMed abstract (250-word MEDLINE record) and DOI 10.1111/j.1471-4159.1984.tb12697.x."
+        },
+        {
+          "tool_or_db": "OpenAlex API",
+          "query": "DOI 10.1111/j.1471-4159.1984.tb12697.x",
+          "result_count": 1,
+          "summary": "Confirmed closed-access Wiley record (is_oa=False) with matching abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0448",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's narrow adduced detail of a ~5-hour turnover time for rat brain ethanolamine plasmalogens, while omitting Masuzawa's major biochemical finding that >65% of these brain lipids consist of tetraene, pentaene, and hexaene PUFAs (arachidonic acid/DHA) with the highest synthesis rate constants for hexaene and tetraene species—undercutting Peat's broader thesis that dietary PUFAs are unnecessary."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0462",
+      "doi": "10.1016/0005-2760(90)90141-j",
+      "pmid": "2116174",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/2116174/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Vance (1990, Biochim Biophys Acta) showed cultured rat hepatocytes secrete ethanolamine plasmalogen (~20–30% of ethanolamine glycerophospholipids in nascent lipoproteins; ~36% in rat serum, ~50% in human plasma) and suggested lipoprotein plasmalogen may serve as an antioxidant preventing LDL oxidation and macrophage foam-cell uptake. The study did not examine dietary PUFA essentiality or endogenous synthesis of saturated/omega-9 lipids from carbohydrate.",
+      "search_logs": [
+        {
+          "tool_or_db": "embedded_pubmed",
+          "query": "PMID 2116174",
+          "result_count": 1,
+          "summary": "Verified complete peer-reviewed PubMed abstract and DOI 10.1016/0005-2760(90)90141-j."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0448",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's parenthetical adduced detail that liver-secreted lipoproteins contain ethanolamine plasmalogen, but provides no evidence regarding endogenous fatty acid synthesis without dietary PUFAs, nuclear lipids, or mitochondrial energy."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0500",
+      "doi": "10.1001/jama.288.3.321",
+      "pmid": "12117397",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/12117397/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Rossouw et al. (2002, JAMA), the principal Women's Health Initiative randomized controlled trial report, tested combined conjugated equine estrogens (0.625 mg/d) PLUS medroxyprogesterone acetate (2.5 mg/d) vs placebo in 16,608 postmenopausal women with an intact uterus over 5.2 years. Combined therapy increased invasive breast cancer (HR 1.26), CHD (HR 1.29), stroke (HR 1.41), and PE (HR 2.13), while reducing colorectal cancer (HR 0.63) and hip fracture (HR 0.66), with unchanged total cancer (HR 1.03) and all-cause mortality (HR 0.98). It did NOT evaluate estrogen alone, did NOT report dementia (reported later in WHIMS 2003), and did NOT examine lipolysis, DHA, neuroprostanes, or post-2002 US breast cancer trends.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Rossouw[Author] AND \"Women's Health Initiative\" AND 2002[dp] AND JAMA[ta]",
+          "result_count": 2,
+          "summary": "Resolved WHI 2002 principal trial report (PMID 12117397, DOI 10.1001/jama.288.3.321) with complete peer-reviewed abstract."
+        },
+        {
+          "tool_or_db": "OpenAlex API",
+          "query": "DOI 10.1001/jama.288.3.321",
+          "result_count": 1,
+          "summary": "Confirmed JAMA 2002 open-access PDF link and matching abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0458",
+          "citation_fidelity": "tangential",
+          "contradiction_axis": "none",
+          "fidelity_note": "The 2002 WHI principal report (Rossouw et al., 2002) did not evaluate dementia, Alzheimer's disease, lipolysis, DHA, neuroprostanes, or male cohorts (probable dementia with CEE+MPA was reported separately in WHIMS 2003, also without DHA/lipolysis data)."
+        },
+        {
+          "claim_id": "CLM-0468",
+          "citation_fidelity": "misrepresents",
+          "contradiction_axis": "none",
+          "fidelity_note": "Peat cites the 2002 WHI report as showing 'estrogen caused cancer, dementia, strokes and heart attacks'; in fact, the 2002 trial tested combined conjugated equine estrogens PLUS medroxyprogesterone acetate (not estrogen alone), showed unchanged total cancer (HR 1.03) and lower colorectal cancer (HR 0.63) alongside higher invasive breast cancer (HR 1.26), CHD (HR 1.29), and stroke (HR 1.41), did not report dementia (published in WHIMS 2003), and did not report 2002–2005 U.S. incidence trends."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0589",
+      "doi": "10.1042/BSR20110027",
+      "pmid": "21692746",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/21692746/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Kumar et al. (2012, Biosci Rep) showed that intratumoral aspirin (primed by oral prophylactic aspirin) retarded progression of transplantable murine Dalton's T-cell lymphoma, inducing G0/G1 arrest and apoptosis while altering tumor microenvironment pH, O2, glucose, lactate, NO, cytokines (IFN-γ, IL-4, IL-6, IL-10), and survival regulators (MCT-1, V-ATPase, survivin, VEGF, GLUT1, HIF-1α, PUMA). The study did not measure free fatty acids, prostaglandins, COX-2, or synergy with niacinamide, progesterone, sugar, CO2, or red light.",
+      "search_logs": [
+        {
+          "tool_or_db": "embedded_pubmed",
+          "query": "PMID 21692746",
+          "result_count": 1,
+          "summary": "Verified complete peer-reviewed PubMed abstract and DOI 10.1042/BSR20110027."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0478",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports a preclinical antineoplastic effect of intratumoral/oral aspirin in a murine T-cell lymphoma model, but does not measure free fatty acids or prostaglandins and provides zero evidence of clinical anticancer efficacy or synergy with niacinamide, progesterone, dietary sugar, CO2, or red light."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0590",
+      "doi": "10.1002/lsm.20871",
+      "pmid": "20662025",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/20662025/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Mayahara et al. (2010, Lasers Surg Med) applied 830 nm near-infrared Ga-Al-As low-level laser irradiation (3.82 J/cm²) to mechanically compressed cultured human periodontal ligament (PDL) cells and observed significant inhibition of compression-induced COX-2 and cPLA2-alpha mRNA expression (explaining prior PGE2 reduction). The study did not examine visible red light, cancer, circulating free fatty acids, or synergy with aspirin, niacinamide, progesterone, sugar, or CO2.",
+      "search_logs": [
+        {
+          "tool_or_db": "embedded_pubmed",
+          "query": "PMID 20662025",
+          "result_count": 1,
+          "summary": "Verified complete peer-reviewed PubMed abstract and DOI 10.1002/lsm.20871."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0478",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports in vitro suppression of COX-2 and cPLA2-alpha mRNA by 830 nm near-infrared laser in mechanically compressed dental periodontal cells, but provides no evidence on cancer, circulating free fatty acids, or synergy with aspirin, niacinamide, progesterone, sugar, or CO2."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0591",
+      "doi": "10.1016/j.neuroscience.2010.09.025",
+      "pmid": "20884337",
+      "pmcid": "PMC2987533",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/20884337/",
+      "retrieval_status": "full_text",
+      "source_findings_summary": "Yang et al. (2010, Neuroscience; open-access PMC2987533) exposed cultured primary rat cortical astrocytes to 632.8 nm He-Ne red laser light prior to oligomeric amyloid-beta treatment. Red laser suppressed Aβ-induced superoxide generation, NADPH oxidase subunit colocalization (gp91phox/p47phox), cPLA2 phosphorylation, and IL-1β and iNOS expression. The study did not evaluate cancer, prostaglandins/COX-2 directly, adipose lipolysis/FFAs, or synergy with aspirin, niacinamide, progesterone, sugar, or CO2.",
+      "search_logs": [
+        {
+          "tool_or_db": "embedded_pubmed",
+          "query": "PMID 20884337 (PMCID PMC2987533)",
+          "result_count": 1,
+          "summary": "Verified complete PubMed abstract, DOI 10.1016/j.neuroscience.2010.09.025, and open-access PMC full-text XML body (141 KB)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0478",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports in vitro inhibition of cPLA2 phosphorylation and inflammatory/oxidative signaling by 632.8 nm red laser in Aβ-treated rat astrocytes, but provides no evidence on cancer therapy, circulating free fatty acids, or synergy with aspirin, niacinamide, progesterone, sugar, or CO2."
+        }
+      ]
+    }
+  ]
+}

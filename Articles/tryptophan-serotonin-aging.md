@@ -5,7 +5,7 @@ title: "Tryptophan, serotonin, and aging."
 url: "https://raypeat.com/articles/aging/tryptophan-serotonin-aging.shtml"
 raw_copyright: ©2006-2025 Ray Peat and Ray Peat Publishing
 wayback_first_seen: 2006-07-16
-latest_cited_year: 2001
+latest_cited_year: 2006
 word_count: 9134
 claim_count: 77
 reference_count: 75
@@ -19,7 +19,7 @@ tags:
 
 - **URL:** https://raypeat.com/articles/aging/tryptophan-serotonin-aging.shtml
 - **Copyright Notice:** ©2006-2025 Ray Peat and Ray Peat Publishing
-- **Latest Cited Reference Year (Lower Bound):** `2001`
+- **Latest Cited Reference Year (Lower Bound):** `2006`
 - **Wayback Earliest Capture (Upper Bound):** `2006-07-16` ([snapshot](https://web.archive.org/web/20060716235623/http://raypeat.com:80/articles/aging/tryptophan-serotonin-aging.shtml))
 - **Extracted Canonical Claims:** `77` | **Bibliography Entries:** `75`
 
@@ -76,7 +76,7 @@ tags:
 - [[CLM-0313 - excess serotonin promotes cancer]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0324 - glycine improves learning and memory]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0327 - collagen glycine proportion]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0328 - glycine protective anti inflammatory effects act as antiserotonin]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0328 - glycine protective anti inflammatory effects act as antiserotonin]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
 - [[CLM-0334 - gelatin glycine proline content]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0335 - proline anti excitatory neural properties]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0337 - high altitude protects against excess serotonin release]] (`phenomenon: unverified`, `mechanism: unverified`)
@@ -95,7 +95,7 @@ tags:
 - [[CLM-0363 - radiation tissue fibrosis]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0364 - oxygen deprivation tissue fibrosis]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0365 - glycine reversal liver cirrhosis tissue fibrosis]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0366 - saturated fats reversal liver cirrhosis tissue fibrosis]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0366 - saturated fats reversal liver cirrhosis tissue fibrosis]] (`phenomenon: mixed_or_contested`, `mechanism: none_proposed`)
 - [[CLM-0367 - thyroid hormone reversal cardiac fibrosis]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0368 - excess tryptophan estrogen pufas drive aging degeneration]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0369 - dietary pufa restriction extends healthy lifespan]] (`phenomenon: unverified`, `mechanism: unverified`)

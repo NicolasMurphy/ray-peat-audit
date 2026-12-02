@@ -17,9 +17,10 @@ date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 2
-cited_source_count: 11
+article_count: 3
+cited_source_count: 12
 articles:
+  - "[[breastcancer]]"
   - "[[serotonin-disease-aging-inflammation]]"
   - "[[tryptophan-serotonin-aging]]"
 tags:
@@ -32,8 +33,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Early-life adversity or tryptophan excess durably upregulates tryptophan-to-serotonin conversion and modifies neuroendocrine pituitary regulation.
-- **First Asserted:** `2001–2006` (date_range) — Earliest verified in tryptophan-serotonin-aging (floor Oct 2001, Wayback 2006-07-16); repeated in serotonin-disease-aging-inflammation.
-- **Citation Status:** `mixed` (11 Peat-cited source(s) across 2 article(s))
+- **First Asserted:** `2001–2006` (date_range) — Earliest Wayback verified in breastcancer (latest ref: 2001, copyright: 2006, Wayback: 2006-06-07); also asserted in 2 other article(s).
+- **Citation Status:** `mixed` (12 Peat-cited source(s) across 3 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
@@ -45,6 +46,7 @@ tags:
 - [[SRC-0131 - Manjarrez (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
 - [[SRC-0109 - Chen (1997)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
 - [[SRC-0132 - Martin (1997)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
+- [[SRC-1637 - Santana (1999)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[breastcancer]])
 - [[SRC-0076 - Malick (1976)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
 - [[SRC-0072 - Knott (1977)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `tangential`, in [[serotonin-disease-aging-inflammation]]) — Investigates acute minutes-scale disturbance stress (12-min peak) when transferring 24-h fasted adult rats from group cages to individual cages; it does not examine early-life social isolation, chronic anxiety, aggression, depression, or organic disease.
 - [[SRC-0077 - Malick (1979)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
@@ -52,6 +54,11 @@ tags:
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[breastcancer]] (¶36, `bibliography_inferred`)
+> Protein deficiency prenatally or early in life causes a life-long excess of serotonin. Feeding an excess of tryptophan, the precursor of serotonin, during pregnancy produces pituitary and mammary tumors in the offspring.
+- *Local mechanism phrasing:* Prenatal protein deficiency or excess maternal tryptophan permanently increases offspring hypothalamic serotonin signaling, altering prolactin release and inducing pituitary and mammary tumors.
+- *Attribution note:* No inline citation; directly supported by ref 14 (Santana et al. 1999) in the bottom bibliography showing maternal tryptophan ingestion in pregnant rats induces permanent hypothalamic serotonin elevation, 62% pituitary prolactinomas, and 49% mammary adenomas in adult female offspring.
+
 #### [[tryptophan-serotonin-aging]] (¶10, `bibliography_inferred`)
 > Stress or malnutrition prenatally or in infancy leads to extreme serotonin dominance in adulthood.
 - *Attribution note:* Manjarrez et al. (1996, ref 36) directly shows gestational malnutrition permanently activates brain serotonin synthesis even after nutritional recovery; Chen et al. (1997, ref 13) and Miller et al. (1977, refs 41, 42) examine postnatal brain monoamine/serotonin elevation after prenatal or developmental malnutrition.

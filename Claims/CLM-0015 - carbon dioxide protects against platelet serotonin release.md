@@ -7,20 +7,23 @@ biological_context: mammalian_general
 verification_status: verified
 phenomenon_status: partially_confirmed
 mechanism_status: none_proposed
-own_source_contradicts: not_applicable
+own_source_contradicts: "no"
 own_source_contradiction_count: 0
 evidence_scope: in_vitro_only
 confidence: medium
 timing_vs_field: divergent_no_consensus
-first_asserted_date: 2001–2006
+first_asserted_date: 2000–2006
 date_precision: date_range
 field_first_primary_year: 1972
 field_consensus_year: null
-citation_rollup: always_bare
-article_count: 2
-cited_source_count: 0
+citation_rollup: mixed
+article_count: 5
+cited_source_count: 1
 articles:
+  - "[[co2]]"
   - "[[serotonin-disease-aging-inflammation]]"
+  - "[[the-cancer-matrix]]"
+  - "[[thyroid-insanities]]"
   - "[[tryptophan-serotonin-aging]]"
 tags:
   - ray-peat-audit
@@ -32,10 +35,10 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Adequate CO2 stabilizes platelet serotonin storage and pulmonary endothelial serotonin binding (proposed by Peat to enable indoleamine 2,3-dioxygenase clearance), whereas hypocapnia causes release and impaired clearance.
-- **First Asserted:** `2001–2006` (date_range) — Earliest verified in tryptophan-serotonin-aging (floor Oct 2001, Wayback 2006-07-16); repeated in serotonin-disease-aging-inflammation.
-- **Citation Status:** `always_bare` (0 Peat-cited source(s) across 2 article(s))
+- **First Asserted:** `2000–2006` (date_range) — Earliest Wayback verified in tryptophan-serotonin-aging (latest ref: 2006, copyright: 2006, Wayback: 2006-07-16); also asserted in 4 other article(s).
+- **Citation Status:** `mixed` (1 Peat-cited source(s) across 5 article(s))
 - **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `none_proposed` | **Timing vs. Field:** `divergent_no_consensus`
-- **Own Cited Source Contradicts Claim:** `not_applicable` (`0` contradicting source(s))
+- **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
 
 ## Verdict Analysis
 ### Phenomenon
@@ -65,14 +68,29 @@ The in vitro dependence of platelet aggregation and 14C-serotonin release on CO2
 - [Etulain et al., 2012, Thromb Haemost](https://pubmed.ncbi.nlm.nih.gov/22159527/) (PMID:22159527, DOI:10.1160/TH11-06-0443) — `primary_literature` / `qualifies_phenomenon`: Confirmed human extracellular acidosis (pH 7.0/6.5) suppresses platelet aggregation, thromboxane B2, and dense-granule ATP secretion, while simultaneously amplifying P-selectin-mediated platelet-neutrophil inflammation.
 
 ## Peat's Cited Sources
-- _None (asserted bare or vague attribution only)_
+- [[SRC-0267 - Kelly (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[thyroid-insanities]])
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[co2]] (¶14, `asserted_bare`)
+> A quick reduction of carbon dioxide caused by hyperventilation can provoke an epileptic seizure, and can increase muscle spasms and vascular leakiness, and (by releasing serotonin and histamine) contribute to inflammation and clotting disorders.
+- *Local mechanism phrasing:* Rapid reduction of carbon dioxide via hyperventilation triggers release of serotonin and histamine, promoting systemic inflammation and clotting disorders.
+- *Attribution note:* Asserted without inline or bibliographic citation in this article.
+
 #### [[serotonin-disease-aging-inflammation]] (¶30, `asserted_bare`)
 > A lack of carbon dioxide makes platelets release their stored serotonin
 - *Attribution note:* Asserted bare without inline or bibliography citation.
 - *Canonicalization note:* SDAI-087 (carbon dioxide deficiency causes platelets to release their stored serotonin) and TSA-112 (carbon dioxide protects against excessive serotonin release) state complementary negative and positive formulations of the same CO2-dependent serotonin-release relationship across two articles.
+
+#### [[the-cancer-matrix]] (¶28, `asserted_bare`)
+> For example, within a minute or two of hyperventilating, platelets release serotonin, and serotonin is a major promoter of collagen synthesis and fibrosis.
+- *Local mechanism phrasing:* Hyperventilation lowers carbon dioxide (producing alkalosis/hypocapnia), triggering platelets to release serotonin within one to two minutes.
+- *Attribution note:* Asserted without citation in this essay.
+
+#### [[thyroid-insanities]] (¶52, `bibliography_inferred`)
+> The simple availability of oxygen, and the ability to use it, are regulated by carbon dioxide and serotonin, which act in opposite directions. Carbon dioxide inhibits the release of serotonin.
+- *Local mechanism phrasing:* Carbon dioxide acidifies cells, suppresses serotonin secretion, and opposes serotonin's impairment of oxygen delivery and utilization.
+- *Attribution note:* Ref [79] (Kelly 1995) shows enhanced cerebrovascular hypercapnia response after central 5-HT depletion; direct cellular acidification/serotonin-inhibition claim is asserted without a specific matching reference.
 
 #### [[tryptophan-serotonin-aging]] (¶34, `asserted_bare`)
 > Carbon dioxide, high altitude, thyroid, progesterone, caffeine, aspirin, and decreased tryptophan consumption protect against excessive serotonin release.
@@ -91,6 +109,10 @@ The in vitro dependence of platelet aggregation and 14C-serotonin release on CO2
 - *Local mechanism phrasing:* Without carbon dioxide, lung endothelial cells release or fail to bind serotonin, depriving indoleamine 2,3-dioxygenase of bound substrate.
 - *Attribution note:* Asserted bare without inline or bibliography citation.
 - *Collapse note:* Re-grained from CLM-0229: Second clause of the CO2-deficiency sentence extending hypocapnic platelet serotonin release to impaired lung endothelial binding/degradation (CLM-0015).
+
+#### [[thyroid-insanities]] (¶70, `asserted_bare`)
+> Acetazolamide causes the tissues to retain carbon dioxide, and increased carbon dioxide acidifies cells, preventing serotonin secretion.
+- *Attribution note:* Explains acetazolamide's antipsychotic action via CO2 retention, cellular acidification, and inhibition of serotonin secretion.
 
 ## Verification Search Log
 - `pubmed`: `(platelets OR platelet) AND ("carbon dioxide" OR hypocapnia OR hypercapnia OR hyperventilation OR alkalosis) AND (serotonin OR "5-hydroxytryptamine" OR "5-HT")` → Retrieved Rickaby, Dawson & Linehan (1984, PMID 6420799) proving pulmonary endothelial 5-HT uptake is CO2/pH-independent.

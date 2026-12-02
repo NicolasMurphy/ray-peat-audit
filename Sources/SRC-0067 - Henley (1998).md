@@ -35,6 +35,7 @@ tags:
 
 ## Dependent Claims
 - [[CLM-0007 - hypothyroidism increases serotonin synthesis activity]] (`explicitly_cited`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
+- [[CLM-0007 - hypothyroidism increases serotonin synthesis activity]] (`explicitly_cited`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
 
 ## Raw Citations in Peat's Articles
 - [[serotonin-disease-aging-inflammation]] (ref #39): Can J Physiol Pharmacol 1998 Dec;76(12):1120-31. Bulbospinal serotonergic activity during changes in thyroid status. Henley WN, Bellush LL, Tressler M

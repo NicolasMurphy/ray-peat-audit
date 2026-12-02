@@ -3,15 +3,15 @@ type: source
 source_id: SRC-0071
 first_author: Kendler
 year: 2005
-journal_or_venue: Arch Gen Psychiatry
+journal_or_venue: Archives of general psychiatry
 source_type: book
-doi: null
-pmid: null
+doi: 10.1001/archpsyc.62.5.529
+pmid: 15867106
 pmcid: null
-canonical_url: null
-language: null
+canonical_url: "https://pubmed.ncbi.nlm.nih.gov/15867106/"
+language: eng
 region_note: null
-resolution_method: unresolved
+resolution_method: pubmed
 retrieval_status: pending
 dependent_claim_count: 1
 sole_source_claim_count: 0
@@ -22,14 +22,15 @@ tags:
   - book
 ---
 
-# SRC-0071: Kendler (2005). The interaction of stressful life events and a serotonin transporter polymorphism in the prediction of episodes of major depression: a replication. Arch Gen Psychiatry.
+# SRC-0071: Kendler (2005). The interaction of stressful life events and a serotonin transporter polymorphism in the prediction of episodes of major depression: a replication. Archives of general psychiatry.
 
 ## Bibliographic Metadata
 - **Authors:** Kendler KS, Kuhn JW, Vittum J, Prescott CA, Riley B
-- **Year:** `2005` | **Venue:** Arch Gen Psychiatry
-- **Identifiers:** PMID `none` | DOI `none` | PMCID `none`
-- **URL:** _Unresolved_
-- **Retrieval Status:** `pending` (resolved via `unresolved`)
+- **Year:** `2005` | **Venue:** Archives of general psychiatry
+- **Identifiers:** PMID `15867106` | DOI `10.1001/archpsyc.62.5.529` | PMCID `none`
+- **URL:** https://pubmed.ncbi.nlm.nih.gov/15867106/
+- **Retrieval Status:** `pending` (resolved via `pubmed`)
+- **Language / Region:** eng / Standard
 - **Citation Graph Centrality:** `1` dependent claims (`0` sole-source), listed in `1` article(s)
 
 ## Dependent Claims

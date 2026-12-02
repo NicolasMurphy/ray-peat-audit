@@ -17,10 +17,11 @@ date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 2
-cited_source_count: 4
+article_count: 3
+cited_source_count: 6
 articles:
   - "[[serotonin-depression-aggression]]"
+  - "[[thyroid-insanities]]"
   - "[[tryptophan-serotonin-aging]]"
 tags:
   - ray-peat-audit
@@ -32,12 +33,14 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Elevated central serotonergic signaling inhibits memory consolidation, whereas tryptophan depletion or serotonin receptor antagonism disinhibits learning and alertness.
-- **First Asserted:** `2000–2006` (date_range) — Asserted in both serotonin-depression-aggression (floor Jul 2000, web 2012-06-13) and tryptophan-serotonin-aging (floor Oct 2001, Wayback verified 2006-07-16).
-- **Citation Status:** `mixed` (4 Peat-cited source(s) across 2 article(s))
+- **First Asserted:** `2000–2006` (date_range) — Earliest Wayback verified in tryptophan-serotonin-aging (latest ref: 2006, copyright: 2006, Wayback: 2006-07-16); also asserted in 2 other article(s).
+- **Citation Status:** `mixed` (6 Peat-cited source(s) across 3 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
 ## Peat's Cited Sources
+- [[SRC-0335 - Barnes (1990)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[thyroid-insanities]])
+- [[SRC-0336 - Carey (1992)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[thyroid-insanities]])
 - [[SRC-0114 - Gonz (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
 - [[SRC-0013 - McEwen (1997)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[serotonin-depression-aggression]]) — McEwen et al. (1997) showed chronic restraint stress impaired initial radial-arm maze learning and that tianeptine prevented this deficit whereas fluoxetine did not; however, the authors did not directly administer serotonin to impair learning, did not report that fluoxetine impaired learning or memory consolidation, and proposed a multi-factor glucocorticoid-glutamate-serotonin interaction rather than proving increased serotonin alone interferes with consolidation.
 - [[SRC-0115 - Gonz (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
@@ -49,6 +52,10 @@ tags:
 > Increased serotonin interferes with the consolidation of learning.
 - *Attribution note:* Ref 13 (McEwen et al., 1997) reports that stress-induced serotonin release impairs radial arm maze learning in rats, prevented by the serotonin-uptake enhancer tianeptine.
 - *Canonicalization note:* SDA-078 (increased serotonin interferes with the consolidation of learning) and TSA-032 (increased serotonin impairs learning) assert the same neurobehavioral effect of elevated serotonin across two articles.
+
+#### [[thyroid-insanities]] (¶56, `bibliography_inferred`)
+> This view of sleep is consistent with observations that disturbed sleep is associated with obesity, and that the torpor-hibernation chemical, serotonin, powerfully interferes with learning.
+- *Attribution note:* Directly matched to bottom references [33] (Barnes 1990) and [34] (Carey 1992) showing the 5-HT3 antagonist ondansetron improves cognition in rodents and marmosets.
 
 #### [[tryptophan-serotonin-aging]] (¶11, `bibliography_inferred`)
 > while increased serotonin impairs learning.

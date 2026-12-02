@@ -17,10 +17,11 @@ date_precision: date_range
 field_first_primary_year: 1955
 field_consensus_year: 2013
 citation_rollup: mixed
-article_count: 2
-cited_source_count: 2
+article_count: 3
+cited_source_count: 11
 articles:
   - "[[serotonin-depression-aggression]]"
+  - "[[thyroid-insanities]]"
   - "[[tryptophan-serotonin-aging]]"
 tags:
   - ray-peat-audit
@@ -32,8 +33,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Mast-cell and platelet release of serotonin (alongside histamine) stimulates TNF production and inflammatory vascular/airway signaling that must be balanced by high-energy oxidative metabolism.
-- **First Asserted:** `2000–2006` (date_range) — Asserted in both serotonin-depression-aggression (floor Jul 2000, web 2012-06-13) and tryptophan-serotonin-aging (floor Oct 2001, Wayback verified 2006-07-16).
-- **Citation Status:** `mixed` (2 Peat-cited source(s) across 2 article(s))
+- **First Asserted:** `2000–2006` (date_range) — Earliest Wayback verified in tryptophan-serotonin-aging (latest ref: 2006, copyright: 2006, Wayback: 2006-07-16); also asserted in 2 other article(s).
+- **Citation Status:** `mixed` (11 Peat-cited source(s) across 3 article(s))
 - **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `none_proposed` | **Timing vs. Field:** `citing_established`
 - **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
 
@@ -70,8 +71,17 @@ Serotonin storage in rodent mast cells alongside histamine was discovered in 195
 - [Herr et al. (2017), Front Cardiovasc Med](https://pubmed.ncbi.nlm.nih.gov/28775986/) (PMID:28775986, DOI:10.3389/fcvm.2017.00048) — `systematic_review_or_meta` / `qualifies_phenomenon`: Reviewed bidirectional immunoregulatory roles of platelet-derived serotonin, including both neutrophil/T-cell activation and suppression of macrophage TNF-alpha/IL-1beta.
 
 ## Peat's Cited Sources
+- [[SRC-0264 - Endo (1983)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[thyroid-insanities]])
+- [[SRC-0263 - Endo (1984)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[thyroid-insanities]])
+- [[SRC-0262 - Kodama (1989)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[thyroid-insanities]])
+- [[SRC-0258 - Semenov (1990)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[thyroid-insanities]])
 - [[SRC-0021 - Joseph (1991)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[serotonin-depression-aggression]]) — Supports only the in vitro serotonin-related neuronal injury element (in a stroke hypothesis context) and provides no evidence regarding histamine, asthma, urticaria, alcohol-induced gastrointestinal damage, edema, or shock.
+- [[SRC-0265 - Grover (1993)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[thyroid-insanities]])
+- [[SRC-0010 - Sargent (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[thyroid-insanities]])
+- [[SRC-0260 - Biphasic (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[thyroid-insanities]])
 - [[SRC-0013 - McEwen (1997)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `tangential`, in [[serotonin-depression-aggression]]) — McEwen et al. (1997) examines exclusively glucocorticoid-, glutamate-, and serotonin-associated hippocampal CA3 dendritic remodeling and spatial learning in stressed rats; it does not address histamine, inflammatory mediator signaling, asthma, urticaria, alcohol-induced gastrointestinal injury, edema, or shock.
+- [[SRC-0005 - Herneth (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[thyroid-insanities]])
+- [[SRC-0261 - Bastrikova (1999)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[thyroid-insanities]])
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
@@ -84,6 +94,11 @@ Serotonin storage in rodent mast cells alongside histamine was discovered in 195
 > Serotonin, like histamine, has its proper physiological functions, but it is a mediator of stress that has to be systematically balanced by the systems that support high energy respiratory metabolism.
 - *Attribution note:* Integrative physiological assertion stated without citation.
 - *Canonicalization note:* Re-grained from CLM-0139: General restatement characterizing serotonin (like histamine) as a stress mediator requiring balance by high-energy respiratory metabolism (CLM-0011).
+
+#### [[thyroid-insanities]] (¶2, `bibliography_inferred`)
+> Serotonin, an important mediator of stress, shock, and inflammation, is a vasoconstrictor that impairs circulation in a great variety of circumstances.
+- *Local mechanism phrasing:* Excess serotonin released during stress/shock drives inflammation, impairs circulation and mitochondrial metabolism, and promotes widespread organ failure.
+- *Attribution note:* Matched to bottom references on inflammatory mediators [2], LPS-induced platelet 5-HT shock [38, 91, 92], hemorrhagic shock [56], and hepatic failure/encephalopathy [16, 90].
 
 #### [[tryptophan-serotonin-aging]] (¶29, `asserted_bare`)
 > Serotonin excess produces a broad range of harmful effects: Cancer, inflammation, fibrosis, neurological damage, shock, bronchoconstriction, and hypertension, for example.
@@ -101,6 +116,10 @@ Serotonin storage in rodent mast cells alongside histamine was discovered in 195
 - *Local mechanism phrasing:* Inflammatory mediator signaling by serotonin and histamine directly produces tissue injury and vascular/airway pathology.
 - *Attribution note:* Refs 13 and 21 directly document serotonin's involvement in nerve cell damage; asthma, hives, alcohol-induced GI damage, edema, shock, and histamine are not covered in the references.
 - *Collapse note:* Re-grained from CLM-0103: Verified disease-instantiation list (asthma, hives, alcohol GI injury, edema, shock) of serotonin/histamine inflammatory mediation supporting CLM-0011.
+
+#### [[thyroid-insanities]] (¶33, `bibliography_inferred`)
+> Excessive serotonin is a major factor in kidney and heart failure, liver and lung disease, stroke, pituitary abnormalities, inflammatory diseases, practically every kind of sickness, at the beginning, middle, and end of life.
+- *Attribution note:* Asserts excessive serotonin drives kidney/heart failure, liver/lung disease, stroke, pituitary abnormalities, and inflammatory diseases across the lifespan.
 
 #### [[tryptophan-serotonin-aging]] (¶29, `asserted_bare`, collapsed from `CLM-0315`)
 > Serotonin excess produces a broad range of harmful effects: Cancer, inflammation, fibrosis, neurological damage, shock, bronchoconstriction, and hypertension, for example.

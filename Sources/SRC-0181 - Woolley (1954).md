@@ -3,15 +3,15 @@ type: source
 source_id: SRC-0181
 first_author: Woolley
 year: 1954
-journal_or_venue: Proc Natl Acad Sci U S A
+journal_or_venue: Proceedings of the National Academy of Sciences of the United States of America
 source_type: journal_article
-doi: null
-pmid: null
-pmcid: null
-canonical_url: null
-language: null
+doi: 10.1073/pnas.40.4.228
+pmid: 16589461
+pmcid: PMC527980
+canonical_url: "https://pubmed.ncbi.nlm.nih.gov/16589461/"
+language: eng
 region_note: null
-resolution_method: inline_extracted
+resolution_method: pubmed
 retrieval_status: pending
 dependent_claim_count: 1
 sole_source_claim_count: 0
@@ -22,14 +22,15 @@ tags:
   - journal_article
 ---
 
-# SRC-0181: Woolley DW & Shaw E (1954). A biochemical and pharmacological suggestion about certain mental disorders. PNAS / Science.
+# SRC-0181: Woolley (1954). A BIOCHEMICAL AND PHARMACOLOGICAL SUGGESTION ABOUT CERTAIN MENTAL DISORDERS. Proceedings of the National Academy of Sciences of the United States of America.
 
 ## Bibliographic Metadata
-- **Authors:** Woolley
-- **Year:** `1954` | **Venue:** Proc Natl Acad Sci U S A
-- **Identifiers:** PMID `none` | DOI `none` | PMCID `none`
-- **URL:** _Unresolved_
-- **Retrieval Status:** `pending` (resolved via `inline_extracted`)
+- **Authors:** Woolley DW, Shaw E
+- **Year:** `1954` | **Venue:** Proceedings of the National Academy of Sciences of the United States of America
+- **Identifiers:** PMID `16589461` | DOI `10.1073/pnas.40.4.228` | PMCID `PMC527980`
+- **URL:** https://pubmed.ncbi.nlm.nih.gov/16589461/
+- **Retrieval Status:** `pending` (resolved via `pubmed`)
+- **Language / Region:** eng / Standard
 - **Citation Graph Centrality:** `1` dependent claims (`0` sole-source), listed in `0` article(s)
 
 ## Dependent Claims

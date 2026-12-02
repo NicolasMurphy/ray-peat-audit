@@ -12,14 +12,15 @@ own_source_contradiction_count: 1
 evidence_scope: animal_in_vivo
 confidence: high
 timing_vs_field: citing_established
-first_asserted_date: 2001–2006
+first_asserted_date: 2003–2006
 date_precision: date_range
 field_first_primary_year: 1976
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 1
-cited_source_count: 8
+article_count: 2
+cited_source_count: 9
 articles:
+  - "[[gelatin]]"
   - "[[tryptophan-serotonin-aging]]"
 tags:
   - ray-peat-audit
@@ -31,8 +32,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Reducing dietary tryptophan lowers brain serotonin, delaying neuroendocrine aging and maintaining youthful metabolism and reproductive capacity.
-- **First Asserted:** `2001–2006` (date_range) — Latest cited ref Oct 2001 (hard floor); Wayback first capture 2006-07-16 & ©2006 (hard ceiling).
-- **Citation Status:** `mixed` (8 Peat-cited source(s) across 1 article(s))
+- **First Asserted:** `2003–2006` (date_range) — Earliest Wayback verified in tryptophan-serotonin-aging (latest ref: 2006, copyright: 2006, Wayback: 2006-07-16); also asserted in 1 other article(s).
+- **Citation Status:** `mixed` (9 Peat-cited source(s) across 2 article(s))
 - **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `none_proposed` | **Timing vs. Field:** `citing_established`
 - **Own Cited Source Contradicts Claim:** `contradicts_mechanism` (`1` contradicting source(s)) — [SRC-0149] Does not report new longevity or healthspan survival experiments; merely notes in its opening background sentence that caloric restriction and tryptophan-deficient diets delay aging in immature rats while studying developing brain monoamines and pituitary morphology. | Demonstrates that tryptophan restriction alters brain serotonin and pituitary maturation, but does not assess stress responses and actually shows that caloric restriction also delays aging while increasing cerebral hemisphere serotonin—undermining a purely serotonin-mediated mechanism.
 
@@ -77,12 +78,17 @@ Peat asserted this claim in 2001–2006, 13 to 30 years after the primary rodent
 - [[SRC-0148 - Segall (1983)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
 - [[SRC-0111 - De Marte (1986)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[tryptophan-serotonin-aging]]) — Directly supports modestly extended median survival (50% survival at 683 vs 616 days) in male mice on a tryptophan-restricted diet vs ad libitum controls, but does not report maximum lifespan, healthspan, brief tryptophan-free feeding, or caloric-intake matching despite ~30% lower body weight. | Demonstrates altered growth and median survival under low-tryptophan feeding in mice, but measures neither brain serotonin nor stress responses (and the same authors' 1985 paper, PMID 3967738, concluded lifespan extension and brain serotonin lowering are unrelated).
 - [[SRC-0142 - Ooka (1988)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[tryptophan-serotonin-aging]]) — Supports reduced late-life mortality at 30% and 40% of control tryptophan in female Long-Evans rats, but Peat omits the paper's key adverse finding of increased juvenile mortality proportional to restriction severity, cites one-fourth/tryptophan-free regimens not tested here, and omits the lack of histological delay in kidney, lung, and aorta. | Shows that dietary tryptophan restriction alters mortality curves, selected organ histology, and brain serotonin in rats, but does not examine stress responses or prove serotonin mediation versus growth/caloric restriction. | Documents delayed microscopic histological aging biomarkers in selected internal organs (liver, heart, uterus, ovary, adrenal, spleen—excluding kidney, lung, and aorta), not outward youthful appearance or youthful behavior.
+- [[SRC-1203 - Clive (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[gelatin]])
 - [[SRC-0185 - Segall (1975)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
 - [[SRC-0150 - Segall (1977)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[tryptophan-serotonin-aging]]) — Reports higher mean (36.31 ± 2.26 vs 30.5 ± 1.90 mo) and maximum (45.50 vs 41.75 mo) survival, but only in the small subset of n=8 rats that survived the prolonged early tryptophan-deficiency period (survivorship bias, no statistical significance shown for maximum lifespan, no brief tryptophan-free or one-fourth dosing specified, and explicit parallel to caloric restriction). | Documents altered growth, cold-stress hypothermia recovery, reproduction, and late-life survival after early tryptophan restriction, but does not mention serotonin as the mechanism and explicitly compares the phenomenon to immature caloric restriction. | Reports litter production at 17–28 months rather than 36 months (which appeared in Segall et al. 1983, PMID 6656308), and involves 6–22 months of tryptophan-deficient feeding followed by refeeding rather than brief tryptophan-free or one-fourth regimens. | Directly reports that aged rats previously subjected to early-life tryptophan deficiency and then refed showed superior recovery from hypothermia after 3-minute whole-body ice-water immersion compared with aged controls.
 - [[SRC-0182 - Ashley (1981)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[gelatin]] (¶20, `vague_attribution`)
+> Restricting only tryptophan, or only cysteine, produces a greater extension of the life span than achieved in most of the studies of caloric restriction.
+- *Attribution note:* References 'only a few studies' earlier in para 20 and Clive McKay's 1930s caloric restriction baseline, without specific citations for the tryptophan restriction experiments.
+
 #### [[tryptophan-serotonin-aging]] (¶5, `bibliography_inferred`, from `CLM-0252`)
 > Since tryptophan is the precursor of serotonin, the amount of tryptophan in the diet can have important effects on the way the organism responds to stress, and the way it develops, adapts, and ages.
 - *Local mechanism phrasing:* Tryptophan serves as the biochemical precursor of serotonin.

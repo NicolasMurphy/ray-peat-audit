@@ -15,13 +15,18 @@ USER_AGENT = "RayPeatAuditBot/1.0 (mailto:local-research@example.org)"
 
 
 def curl_get_text(url: str, timeout: int = 25) -> str:
-    proc = subprocess.run(
-        ["curl", "-g", "-sSLf", "--max-time", str(timeout), "-A", USER_AGENT, url],
-        capture_output=True,
-        text=True,
-        check=True,
-    )
-    return proc.stdout
+    last_err = None
+    for attempt in range(4):
+        proc = subprocess.run(
+            ["curl", "-g", "-sSLf", "--max-time", str(timeout), "-A", USER_AGENT, url],
+            capture_output=True,
+            text=True,
+        )
+        if proc.returncode == 0 and proc.stdout:
+            return proc.stdout
+        last_err = proc.stderr
+        time.sleep(1.5 * (attempt + 1))
+    raise RuntimeError(f"curl failed after 4 retries: {last_err}")
 
 
 def fetch_pubmed_batch(pmids: list[str]) -> dict[str, dict[str, Any]]:
@@ -99,9 +104,26 @@ def main() -> None:
             (args.min_claims,),
         ).fetchall()
 
-        pmids = [r["pmid"] for r in rows if r["pmid"]]
-        print(f"Batch-fetching PubMed XML for {len(pmids)} PMIDs across {len(rows)} prioritized sources...")
-        pm_data = fetch_pubmed_batch(pmids) if pmids else {}
+        # Reuse already-cached PubMed XML payloads on disk so we only fetch newly resolved PMIDs
+        pm_data: dict[str, dict[str, Any]] = {}
+        missing_pmids: list[str] = []
+        for r in rows:
+            if not r["pmid"]:
+                continue
+            dp = out_dir / f"{r['source_id']}.json"
+            if dp.exists():
+                try:
+                    cached = json.loads(dp.read_text(encoding="utf-8"))
+                    if cached.get("pubmed") and cached["pubmed"].get("pmid") == r["pmid"]:
+                        pm_data[r["pmid"]] = cached["pubmed"]
+                        continue
+                except Exception:
+                    pass
+            missing_pmids.append(r["pmid"])
+        missing_pmids = sorted(set(missing_pmids))
+        print(f"Batch-fetching PubMed XML for {len(missing_pmids)} new PMIDs ({len(pm_data)} cached) across {len(rows)} prioritized sources...")
+        if missing_pmids:
+            pm_data.update(fetch_pubmed_batch(missing_pmids))
 
         dossiers = []
         with_abs = 0

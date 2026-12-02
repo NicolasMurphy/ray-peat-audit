@@ -12,14 +12,15 @@ own_source_contradiction_count: 0
 evidence_scope: animal_in_vivo
 confidence: high
 timing_vs_field: citing_established
-first_asserted_date: 2000–2012
+first_asserted_date: 2000–2009
 date_precision: date_range
 field_first_primary_year: 1959
 field_consensus_year: 2012
 citation_rollup: mixed
-article_count: 1
-cited_source_count: 1
+article_count: 2
+cited_source_count: 2
 articles:
+  - "[[lactate]]"
   - "[[serotonin-depression-aggression]]"
 tags:
   - ray-peat-audit
@@ -31,8 +32,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Serotonin shifts glucose catabolism toward anaerobic glycolysis and lactate accumulation, which in turn inhibits mitochondrial oxidative phosphorylation.
-- **First Asserted:** `2000–2012` (date_range) — Cites Boston Globe May 2000 & FDA Sarafem approval Jul 2000 (hard floor, likely ~2000 newsletter); posted ©2012, Wayback first capture 2012-06-13 (hard web ceiling).
-- **Citation Status:** `mixed` (1 Peat-cited source(s) across 1 article(s))
+- **First Asserted:** `2000–2009` (date_range) — Earliest Wayback verified in lactate (latest ref: 2008, copyright: 2006, Wayback: 2009-08-03); also asserted in 1 other article(s).
+- **Citation Status:** `mixed` (2 Peat-cited source(s) across 2 article(s))
 - **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `none_proposed` | **Timing vs. Field:** `citing_established`
 - **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
 
@@ -62,14 +63,26 @@ Serotonin-stimulated glycolysis and PFK activation were discovered four decades 
 
 ## Peat's Cited Sources
 - [[SRC-0004 - Koren-Schwartzer (1994)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `supports`, in [[serotonin-depression-aggression]]) — Directly demonstrates that serotonin injection in rats significantly enhanced brain cytosolic phosphofructokinase (PFK) activity and markedly increased brain lactate content (stimulating anaerobic glycolysis), although in the context of systemic vasoconstriction/cerebral ischemia-like brain ATP depletion.
+- [[SRC-1010 - Assouline-Cohen (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[lactate]])
+- [[SRC-0004 - Koren-Schwartzer (1994)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[lactate]])
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[lactate]] (¶41, `explicitly_cited`)
+> but the dietary protein shouldn't provide an excess of tryptophan, because of tryptophan's role as serotonin precursor--serotonin increases inflammation and glycolysis (Koren-Schwartzer, et al., 1994).
+- *Local mechanism phrasing:* Excess dietary tryptophan elevates serotonin synthesis, and serotonin directly stimulates glycolysis (lowering ATP and raising lactate) and promotes inflammation.
+- *Attribution note:* Explicitly cites Koren-Schwartzer et al. (1994) (ref 31, Gen Pharmacol 25(6):1257-62, serotonin-induced decrease in brain ATP and stimulation of anaerobic glycolysis). Bottom bibliography ref 2 (Assouline-Cohen et al. 1998) also supports serotonin-driven glycolysis (captured in adduced evidence).
+
 #### [[serotonin-depression-aggression]] (¶30, `bibliography_inferred`)
 > Serotonin activates glycolysis, forming lactic acid.
 - *Attribution note:* Directly matched to ref 4 (Koren-Schwartzer et al., 1994), showing serotonin injection in rats stimulates brain phosphofructokinase/anaerobic glycolysis and markedly increases brain lactate.
 
 ### Adduced Evidence & Single-Study Citations Collapsed Under This Thesis
+#### [[lactate]] (¶41, `bibliography_inferred`)
+> serotonin increases inflammation and glycolysis
+- *Local mechanism phrasing:* Serotonin activates membrane-skeleton-bound phosphofructokinase to sharply elevate glycolysis and lactate production.
+- *Attribution note:* Directly supported by bottom bibliography ref 2 (Assouline-Cohen et al. 1998, Mol Genet Metab 63(3):235-8, serotonin activates erythrocyte phosphofructokinase and strikes a large increase in lactate).
+
 #### [[serotonin-depression-aggression]] (¶30, `asserted_bare`, collapsed from `CLM-0119`)
 > Excess lactic acid tends to decrease efficient energy production by interfering with mitochondrial respiration.
 - *Local mechanism phrasing:* Lactic acid interferes with mitochondrial oxidative respiration.

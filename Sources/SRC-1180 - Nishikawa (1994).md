@@ -1,0 +1,40 @@
+---
+type: source
+source_id: SRC-1180
+first_author: Nishikawa
+year: 1994
+journal_or_venue: The Journal of physiology
+source_type: journal_article
+doi: 10.1113/jphysiol.1994.sp020051
+pmid: 7514666
+pmcid: PMC1160357
+canonical_url: "https://pubmed.ncbi.nlm.nih.gov/7514666/"
+language: eng
+region_note: null
+resolution_method: pubmed
+retrieval_status: pending
+dependent_claim_count: 1
+sole_source_claim_count: 0
+listed_in_article_count: 1
+tags:
+  - ray-peat-audit
+  - source
+  - journal_article
+---
+
+# SRC-1180: Nishikawa (1994). Facilitatory effect of docosahexaenoic acid on N-methyl-D-aspartate response in pyramidal neurones of rat cerebral cortex. The Journal of physiology.
+
+## Bibliographic Metadata
+- **Authors:** Nishikawa M, Kimura S, Akaike N
+- **Year:** `1994` | **Venue:** The Journal of physiology
+- **Identifiers:** PMID `7514666` | DOI `10.1113/jphysiol.1994.sp020051` | PMCID `PMC1160357`
+- **URL:** https://pubmed.ncbi.nlm.nih.gov/7514666/
+- **Retrieval Status:** `pending` (resolved via `pubmed`)
+- **Language / Region:** eng / Standard
+- **Citation Graph Centrality:** `1` dependent claims (`0` sole-source), listed in `1` article(s)
+
+## Dependent Claims
+- [[CLM-0461 - estrogen and pufa amplify neural excitotoxicity and aging]] (`explicitly_cited`, fidelity: `pending`, in [[fishoil]])
+
+## Raw Citations in Peat's Articles
+- [[fishoil]] (ref #38): J Physiol. 1994 Feb 15;475(1):83-93. Facilitatory effect of docosahexaenoic acid on N-methyl-D-aspartate response in pyramidal neurones of rat cerebral cortex. Nishikawa M, Kimura S, Akaike N.

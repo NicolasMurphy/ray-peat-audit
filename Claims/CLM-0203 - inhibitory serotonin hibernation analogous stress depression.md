@@ -12,16 +12,18 @@ own_source_contradiction_count: 0
 evidence_scope: null
 confidence: null
 timing_vs_field: null
-first_asserted_date: 2000–2012
+first_asserted_date: 2000–2008
 date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 2
-cited_source_count: 2
+article_count: 4
+cited_source_count: 6
 articles:
   - "[[serotonin-depression-aggression]]"
   - "[[serotonin-disease-aging-inflammation]]"
+  - "[[thyroid-insanities]]"
+  - "[[unsaturatedfats]]"
 tags:
   - ray-peat-audit
   - claim
@@ -32,14 +34,18 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Declining food supply, cold exposure, and high dietary PUFA increase brain tryptophan/serotonin while lowering serotonin-degrading MAO (decreasing 5-HIAA) and raising norepinephrine-degrading MAO to induce hypometabolic withdrawal.
-- **First Asserted:** `2000–2012` (date_range) — Earliest in serotonin-depression-aggression (floor Jul 2000, Wayback 2012-06-13); repeated in serotonin-disease-aging-inflammation.
-- **Citation Status:** `mixed` (2 Peat-cited source(s) across 2 article(s))
+- **First Asserted:** `2000–2008` (date_range) — Earliest Wayback verified in unsaturatedfats (latest ref: 2005, copyright: 2006, Wayback: 2008-01-19); also asserted in 3 other article(s).
+- **Citation Status:** `mixed` (6 Peat-cited source(s) across 4 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
 ## Peat's Cited Sources
+- [[SRC-0331 - Gallup (1977)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[thyroid-insanities]])
 - [[SRC-0085 - Popova (1981)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[serotonin-disease-aging-inflammation]]) — Documents increased brain 5-HT with lowered 5-HIAA and MAO during entry into hibernation (and opposite changes during arousal) in ground squirrels, while steady-state hibernating 5-HT/5-HIAA matched active levels; it does not analogize hibernation serotonin to human stress or depressive illness. | Reports decreased brain MAO activity during entry into hibernation and deep hibernation, but says nothing about high-PUFA diets, elevated brain tryptophan, or a simultaneous increase in a distinct norepinephrine-degrading MAO isoform. | Directly reports that during entry into hibernation (body temperature 11–9 °C), brain 5-HIAA decreases alongside lowered MAO activity and increased tissue 5-HT (and reverses on arousal), though it measures tissue 5-HT/5-HIAA and MAO activity rather than directly quantifying postsynaptic physiological signaling.
 - [[SRC-0084 - Popova (1993)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
+- [[SRC-0332 - Kocsard-Varo (2000)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[thyroid-insanities]])
+- [[SRC-0333 - K (2000)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[thyroid-insanities]])
+- [[SRC-0334 - Deboer (2000)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[thyroid-insanities]])
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
@@ -51,6 +57,16 @@ tags:
 #### [[serotonin-disease-aging-inflammation]] (¶22, `bibliography_inferred`)
 > The increase of inhibitory serotonin with stress and depression is probably biologically related to the role of serotonin in hibernation, which is an extreme example of "harm avoidance" by withdrawal.
 - *Attribution note:* No inline citation in P22; Popova et al. (1993) [58] ('Involvement of brain tryptophan hydroxylase in the mechanism of hibernation') and Popova & Voitenko (1981) [first citation in merged ref_index 59, 'Brain serotonin metabolism in hibernation'] directly address brain serotonin's role in hibernation.
+
+#### [[thyroid-insanities]] (¶53, `bibliography_inferred`)
+> When an animal such as a squirrel approaches hibernation and is producing less carbon dioxide, the decrease in carbon dioxide releases serotonin, which slows respiration, lowers temperature, suppresses appetite, and produces torpor.
+- *Local mechanism phrasing:* Decreased carbon dioxide triggers serotonin release, which slows respiration, lowers body temperature, suppresses appetite, and produces a hypothermic torpor-like state.
+- *Attribution note:* Matched to bottom references on torpor/hibernation [94, 95, 96] and tryptophan/serotonin-induced tonic immobility [35].
+
+#### [[unsaturatedfats]] (¶26, `asserted_bare`)
+> Even some hibernating rodents can stay alive with their body tissues close to the freezing point, and their stored fats have to be unsaturated. When their diet doesn't allow them to store enough polyunsaturated fat, they fail to go into hibernation. This is probably a clue to some of the general biological effects of the PUFA.
+- *Local mechanism phrasing:* Cold, hunger, antithyroid PUFAs, and mobilized free fatty acids suppress metabolism and increase brain serotonin formation (alongside estrogenic effects), inducing hypometabolic torpor and lowering body temperature—even in non-hibernating animals.
+- *Attribution note:* Hibernation PUFA requirement asserted without citation.
 
 ### Adduced Evidence & Single-Study Citations Collapsed Under This Thesis
 #### [[serotonin-depression-aggression]] (¶22, `asserted_bare`, collapsed from `CLM-0089`)
@@ -79,6 +95,20 @@ tags:
 - *Local mechanism phrasing:* Decreased serotonin-degrading MAO activity lowers conversion of serotonin to 5-HIAA, prolonging and amplifying serotonin action.
 - *Attribution note:* No inline citation in P22; Popova & Voitenko (1981) [first entry in merged ref_index 59, 'Brain serotonin metabolism in hibernation'] directly addresses brain serotonin metabolism in hibernation.
 - *Collapse note:* Re-grained from CLM-0206: Verified biochemical sub-step (Popova 1981: declining 5-HIAA alongside heightened serotonin action entering hibernation) supporting CLM-0203.
+
+#### [[thyroid-insanities]] (¶59, `bibliography_inferred`)
+> Torpor is the opposite of restful sleep, and with aging, depression, hypothyroidism, and a variety of brain syndromes, sleep tends toward the hypothermic torpor.
+- *Attribution note:* Equates defective sleep in aging, depression, hypothyroidism, and brain syndromes with hypothermic torpor.
+
+#### [[unsaturatedfats]] (¶28, `asserted_bare`)
+> Stress and hypothyroidism increase the formation of serotonin, which is an important factor in producing the torpor of hibernation, and lowering the body temperature.
+- *Local mechanism phrasing:* Elevated serotonin drives hypometabolic torpor and lowers body temperature.
+- *Attribution note:* Asserted without citation.
+
+#### [[unsaturatedfats]] (¶30, `asserted_bare`)
+> When a dose of PUFA is administered to a lizard, which isn't a hibernator, the lizard's body temperature is lowered by several degrees.
+- *Local mechanism phrasing:* PUFAs directly lower body temperature through serotonergic, antithyroid, and estrogen-like mechanisms.
+- *Attribution note:* Lizard PUFA temperature-lowering observation asserted without citation.
 
 ## Related Claims
 - ← `upstream_of` [[CLM-0002 - free fatty acids pufas increase brain tryptophan serotonin]] (PUFA-promoted brain tryptophan uptake and serotonin conversion underpins PUFA-promoted entry into hibernation.)

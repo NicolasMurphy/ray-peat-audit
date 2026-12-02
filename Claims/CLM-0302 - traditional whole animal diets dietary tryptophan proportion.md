@@ -7,19 +7,21 @@ biological_context: human_clinical
 verification_status: unverified
 phenomenon_status: null
 mechanism_status: null
-own_source_contradicts: not_applicable
+own_source_contradicts: unverified
 own_source_contradiction_count: 0
 evidence_scope: null
 confidence: null
 timing_vs_field: null
-first_asserted_date: 2001–2006
+first_asserted_date: 2002–2006
 date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
-citation_rollup: always_bare
-article_count: 1
-cited_source_count: 0
+citation_rollup: mixed
+article_count: 3
+cited_source_count: 2
 articles:
+  - "[[calcium]]"
+  - "[[gelatin]]"
   - "[[tryptophan-serotonin-aging]]"
 tags:
   - ray-peat-audit
@@ -31,22 +33,63 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Gelatin/collagen lacks tryptophan and cysteine while being rich in glycine, offsetting the high tryptophan and cysteine content of muscle meats.
-- **First Asserted:** `2001–2006` (date_range) — Latest cited ref Oct 2001 (hard floor); Wayback first capture 2006-07-16 & ©2006 (hard ceiling).
-- **Citation Status:** `always_bare` (0 Peat-cited source(s) across 1 article(s))
+- **First Asserted:** `2002–2006` (date_range) — Earliest Wayback verified in tryptophan-serotonin-aging (latest ref: 2006, copyright: 2006, Wayback: 2006-07-16); also asserted in 2 other article(s).
+- **Citation Status:** `mixed` (2 Peat-cited source(s) across 3 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `not_applicable` (`0` contradicting source(s))
+- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
 ## Peat's Cited Sources
-- _None (asserted bare or vague attribution only)_
+- [[SRC-1198 - Weston (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[gelatin]])
+- [[SRC-1199 - National (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[gelatin]])
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[calcium]] (¶4, `asserted_bare`)
+> Traditional meat-eating cultures efficiently use the whole animal, including blood, skin, bones, and the various organs, rather than just the muscles. That diet is favorable for calcium regulation, because it provides more vitamin A, D, E, and K, calcium, and gelatin, and less of the pro-inflammatory amino acids, tryptophan and cysteine.
+- *Local mechanism phrasing:* Consuming whole animals (blood, skin, bones, organs) supplies abundant calcium, gelatin, and vitamins A, D, E, and K while lowering the proportion of pro-inflammatory tryptophan and cysteine compared with eating only muscle meats.
+- *Attribution note:* Asserted bare without inline citation or bibliography match; directly matches existing canonical whole-animal/gelatin diet thesis CLM-0302.
+
+#### [[gelatin]] (¶28, `asserted_bare`)
+> When only the muscle meats are eaten, the amino acid balance entering our blood stream is the same as that produced by extreme stress, when cortisol excess causes our muscles to be broken down to provide energy and material for repair. The formation of serotonin is increased by the excess tryptophan in muscle, and serotonin stimulates the formation of more cortisol, while the tryptophan itself, along with the excess muscle-derived cysteine, suppresses the thyroid function.
+- *Local mechanism phrasing:* Gelatin (35% glycine, 21% proline/hydroxyproline, 11% alanine) lacks tryptophan and has very little cysteine, methionine, and histidine; consuming only muscle meat reproduces the bloodstream amino acid pattern of cortisol-driven stress proteolysis, whereas combining gelatin (e.g., 5–10 g with large meat servings or as a large share of ~100 g/day adult protein) restores whole-animal amino acid balance.
+- *Attribution note:* Asserted directly without scholarly citation; broader dietary-balance claims cite Weston Price and NAS inline in adduced_evidence.
+
 #### [[tryptophan-serotonin-aging]] (¶22, `asserted_bare`)
 > In the traditional diet, rather than just eating muscle meats, all the animal parts were used. Since collagen makes up about 50% of the protein in an animal, and is free of tryptophan, this means that people were getting about half as much tryptophan in proportion to other amino acids when they used foods such as "head cheese," ox-tails, and chicken feet.
 - *Local mechanism phrasing:* Collagen represents about 50% of total animal protein and lacks tryptophan.
 - *Attribution note:* Asserted without inline citation or matching nutritional/anthropological reference in the bibliography.
 
 ### Adduced Evidence & Single-Study Citations Collapsed Under This Thesis
+#### [[gelatin]] (¶8, `asserted_bare`)
+> In the industrialized societies, the consumption of gelatin has decreased, relative to the foods that contain an inappropriately high proportion of the antimetabolic amino acids, especially tryptophan and cysteine.
+- *Attribution note:* Asserted without citation.
+
+#### [[gelatin]] (¶9, `asserted_bare`)
+> The degenerative and inflammatory diseases can often be corrected by the use of gelatin-rich foods.
+- *Attribution note:* Programmatic summary asserted without citation.
+
+#### [[gelatin]] (¶11, `explicitly_cited`)
+> I knew of Weston Price's research on traditional diets, and his argument that the degenerative "diseases of civilization" were produced by the simplified diets that are characteristic of the highly industrialized societies.
+- *Attribution note:* Cites Weston Price inline; absent from bottom references.
+
+#### [[gelatin]] (¶22, `asserted_bare`)
+> It happens that gelatin is a protein which contains no tryptophan, and only small amounts of cysteine, methionine, and histidine. Using gelatin as a major dietary protein is an easy way to restrict the amino acids that are associated with many of the problems of aging.
+- *Local mechanism phrasing:* Substituting gelatin lowers dietary proportions of tryptophan, cysteine, methionine, and histidine.
+- *Attribution note:* Asserted directly without citation.
+
+#### [[gelatin]] (¶27, `asserted_bare`)
+> When we eat animal proteins in the traditional ways (for example, eating fish head soup, as well as the muscles, or "head-cheese" as well as pork chops, and chicken-foot soup as well as drumsticks), we assimilate a large amount of glycine and gelatin. This whole-animal balance of amino acids supports all sorts of biological process, including a balanced growth of children's tissues and organs.
+- *Attribution note:* Asserted directly without citation.
+
+#### [[gelatin]] (¶54, `explicitly_cited`)
+> For a growing child, though, such a large amount of refined gelatin would tend to displace other important foods. The National Academy of Sciences recently reviewed the requirements for working adults (male and female soldiers, in particular), and suggested that 100 grams of balanced protein was needed for efficient work. For adults, a large part of that could be in the form of gelatin.
+- *Attribution note:* Cites National Academy of Sciences inline; absent from bottom references.
+
+#### [[gelatin]] (¶55, `asserted_bare`)
+> If a person eats a large serving of meat, it's probably helpful to have 5 or 10 grams of gelatin at approximately the same time, so that the amino acids enter the blood stream in balance.
+- *Local mechanism phrasing:* Co-ingested gelatin balances the amino acid profile absorbed into blood from muscle meat.
+- *Attribution note:* Practical dietary guidance asserted without citation.
+
 #### [[tryptophan-serotonin-aging]] (¶22, `asserted_bare`, collapsed from `CLM-0300`)
 > Since collagen makes up about 50% of the protein in an animal
 - *Attribution note:* Asserted without inline citation or matching reference in the bibliography.

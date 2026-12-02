@@ -7,7 +7,7 @@ biological_context: mammalian_general
 verification_status: unverified
 phenomenon_status: null
 mechanism_status: null
-own_source_contradicts: contradicts_phenomenon
+own_source_contradicts: unverified
 own_source_contradiction_count: 1
 evidence_scope: null
 confidence: null
@@ -17,11 +17,13 @@ date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 3
-cited_source_count: 7
+article_count: 5
+cited_source_count: 9
 articles:
+  - "[[cancer-progesterone]]"
   - "[[serotonin-depression-aggression]]"
   - "[[serotonin-disease-aging-inflammation]]"
+  - "[[thyroid-insanities]]"
   - "[[tryptophan-serotonin-aging]]"
 tags:
   - ray-peat-audit
@@ -33,12 +35,14 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Progesterone activates MAO-A to accelerate serotonin catabolism, inhibits firing of serotonergic neurons, and exerts direct antiserotonin effects on vascular and neural tissues.
-- **First Asserted:** `2000–2006` (date_range) — Asserted in both serotonin-depression-aggression (floor Jul 2000, web 2012-06-13) and tryptophan-serotonin-aging (floor Oct 2001, Wayback verified 2006-07-16).
-- **Citation Status:** `mixed` (7 Peat-cited source(s) across 3 article(s))
+- **First Asserted:** `2000–2006` (date_range) — Earliest Wayback verified in tryptophan-serotonin-aging (latest ref: 2006, copyright: 2006, Wayback: 2006-07-16); also asserted in 4 other article(s).
+- **Citation Status:** `mixed` (9 Peat-cited source(s) across 5 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `contradicts_phenomenon` (`1` contradicting source(s)) — Bethea et al. (2000), explicitly cited by Peat to show progesterone counters estrogen-promoted serotonin, found the opposite for bioidentical progesterone: low-dose progesterone alone increased macaque dorsal raphe TPH protein 2-fold and adding progesterone to estradiol did not attenuate estradiol's 4- to 6-fold TPH increase.
+- **Own Cited Source Contradicts Claim:** `unverified` (`1` contradicting source(s)) — Bethea et al. (2000), explicitly cited by Peat to show progesterone counters estrogen-promoted serotonin, found the opposite for bioidentical progesterone: low-dose progesterone alone increased macaque dorsal raphe TPH protein 2-fold and adding progesterone to estradiol did not attenuate estradiol's 4- to 6-fold TPH increase.
 
 ## Peat's Cited Sources
+- [[SRC-0279 - Luine (1983)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[thyroid-insanities]])
+- [[SRC-0277 - Youdim (1989)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[thyroid-insanities]])
 - [[SRC-0191 - McCullough (1965)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
 - [[SRC-0046 - Farmer (1996)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
 - [[SRC-0034 - Bethea (2000)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `contradicts/phenomenon`, in [[serotonin-disease-aging-inflammation]]) — Peat explicitly cites Bethea et al. (2000) to support progesterone countering estrogen-promoted serotonin, yet Bethea et al. found the opposite for bioidentical progesterone: low-dose progesterone alone increased macaque dorsal raphe TPH protein 2-fold, and adding progesterone to estradiol did not attenuate estradiol's 4- to 6-fold TPH increase (only synthetic medroxyprogesterone acetate blocked conjugated equine estrogens).
@@ -49,6 +53,11 @@ tags:
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[cancer-progesterone]] (¶44, `asserted_bare`)
+> Estrogen's effects are partly mediated by increased formation of serotonin, progesterone's, by decreasing it. Histamine is another promoter of inflammation that is increased by estrogen, decreased by progesterone.
+- *Local mechanism phrasing:* Progesterone acts on monoamine oxidases oppositely to estrogen to decrease serotonin and also decreases inflammatory histamine.
+- *Attribution note:* Asserted directly without citation in this essay.
+
 #### [[serotonin-depression-aggression]] (¶19, `explicitly_cited`, from `CLM-0005`)
 > Progesterone has some specific antiserotonin actions (e.g., Wu, et al., 2000).
 - *Attribution note:* Explicitly cites Wu, et al. (2000) inline, which is absent from the bottom references list.
@@ -68,6 +77,11 @@ tags:
 > Progesterone, thyroid, and niacinamide (not nicotinic acid or inositol hexanicotinate) are other safe substances that help to reduce serotonin formation, and/or accelerate its elimination.
 - *Attribution note:* No inline citation in P35; Farmer et al. (1996) [18] in the bibliography directly demonstrates progesterone-dependent decreases in extracellular brain serotonin release.
 - *Canonicalization note:* SDAI-028 (progesterone is the protective factor counteracting serotonin excess), SDAI-098 (progesterone safely reduces serotonin formation and/or accelerates serotonin elimination), and TSA-115 (progesterone protects against excessive serotonin release) assert the same protective serotonin-lowering action of progesterone across two articles and within SDAI.
+
+#### [[thyroid-insanities]] (¶8, `bibliography_inferred`)
+> Estrogen inhibits the enzyme monoamino oxidase (MAO), and is highly associated with increased serotonin activity. Progesterone has the opposite effect on MAO.
+- *Local mechanism phrasing:* Progesterone stimulates MAO activity, opposing estrogen's inhibition of MAO and accelerating serotonin catabolism.
+- *Attribution note:* Matched to bottom references [10] (Youdim 1989, progesterone stimulates endothelial MAO 1.5–2.5-fold) and [12] (Luine & Rhodes 1983, progesterone rapidly increases hypothalamic MAO).
 
 #### [[tryptophan-serotonin-aging]] (¶34, `asserted_bare`)
 > Carbon dioxide, high altitude, thyroid, progesterone, caffeine, aspirin, and decreased tryptophan consumption protect against excessive serotonin release.

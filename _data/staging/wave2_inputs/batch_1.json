@@ -1,0 +1,780 @@
+{
+  "wave_name": "wave2",
+  "batch_index": 1,
+  "weighting_mode": "proportional_to_remaining_pool",
+  "effective_bare_ratio": 0.2881,
+  "source_count": 7,
+  "claim_count": 8,
+  "sources": [
+    {
+      "source_id": "SRC-0382",
+      "dependent_claim_count": 1,
+      "sole_source_claim_count": 1,
+      "canonical_citation": "Upton Sinclair, The Jungle (1905)",
+      "pmid": null,
+      "doi": null,
+      "pmcid": null,
+      "source_type": "journal_article",
+      "language": null,
+      "region_note": null,
+      "pubmed": null,
+      "has_abstract": false,
+      "dependent_claims": [
+        {
+          "claim_id": "CLM-0423",
+          "article_id": "meat-physiology-stress",
+          "attribution_type": "explicitly_cited",
+          "canonical_statement": "The 1906 US Pure Food and Drugs Act and Meat Inspection Act were enacted due to public and presidential (Theodore Roosevelt) pressure triggered by Upton Sinclair's 1905 novel The Jungle exposing poisonous preservatives and deodorants in rotten meat—contrary to the USDA's claim that the food industry demanded them.",
+          "proposed_mechanism": null
+        }
+      ],
+      "raw_peat_refs": []
+    },
+    {
+      "source_id": "SRC-0395",
+      "dependent_claim_count": 1,
+      "sole_source_claim_count": 0,
+      "canonical_citation": "Friedman (1977). Activation of thyroid ornithine decarboxylase (ODC) in vitro by hypotonicity; a possible mechanism for ODC induction. Biochemical and biophysical research communications.",
+      "pmid": "196601",
+      "doi": "10.1016/s0006-291x(77)80164-2",
+      "pmcid": null,
+      "source_type": "journal_article",
+      "language": "eng",
+      "region_note": null,
+      "pubmed": {
+        "pmid": "196601",
+        "doi": "10.1016/s0006-291x(77)80164-2",
+        "pmcid": null,
+        "title": "Activation of thyroid ornithine decarboxylase (ODC) in vitro by hypotonicity; a possible mechanism for ODC induction.",
+        "journal": "Biochemical and biophysical research communications",
+        "year": "1977",
+        "language": "eng",
+        "publication_types": [
+          "Journal Article",
+          "Research Support, U.S. Gov't, P.H.S."
+        ],
+        "mesh_terms": [
+          "Animals",
+          "Bucladesine",
+          "Carbon Dioxide",
+          "Carboxy-Lyases",
+          "Enzyme Activation",
+          "Enzyme Induction",
+          "Graves Disease",
+          "Hypotonic Solutions",
+          "Immunoglobulin G",
+          "Kinetics",
+          "Mice",
+          "Ornithine Decarboxylase",
+          "Osmolar Concentration",
+          "Putrescine",
+          "Thyroid Gland"
+        ],
+        "abstract": null,
+        "has_abstract": false
+      },
+      "has_abstract": false,
+      "dependent_claims": [
+        {
+          "claim_id": "CLM-0429",
+          "article_id": "meat-physiology-stress",
+          "attribution_type": "bibliography_inferred",
+          "canonical_statement": "Excess cellular water (hypotonicity), estrogen, and stress activate ornithine decarboxylase (ODC) to increase polyamine synthesis, stimulating cell division and modifying cellular differentiation and developmental imprinting.",
+          "proposed_mechanism": "Hypotonicity, estrogen, and stress induce ornithine decarboxylase (and modulate ODC-antizyme), increasing intracellular polyamines that drive cell division and alter gene expression."
+        }
+      ],
+      "raw_peat_refs": [
+        {
+          "article_id": "meat-physiology-stress",
+          "ref_index": 10,
+          "raw_text": "Biochem Biophys Res Commun. 1977 Jul 11;77(1):57-64. Activation of thyroid ornithine decarboxylase (ODC) in vitro by hypotonicity; a possible mechanism for ODC induction. Friedman Y, Park S, Levasseur S, Burke G."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0396",
+      "dependent_claim_count": 2,
+      "sole_source_claim_count": 1,
+      "canonical_citation": "Lewis (2005). Activation of cyclin D1 by estradiol and spermine in MCF-7 breast cancer cells: a mechanism involving the p38 MAP kinase and phosphorylation of ATF-2. Oncology research.",
+      "pmid": "16050133",
+      "doi": "10.3727/096504005776367924",
+      "pmcid": null,
+      "source_type": "journal_article",
+      "language": "eng",
+      "region_note": null,
+      "pubmed": {
+        "pmid": "16050133",
+        "doi": "10.3727/096504005776367924",
+        "pmcid": null,
+        "title": "Activation of cyclin D1 by estradiol and spermine in MCF-7 breast cancer cells: a mechanism involving the p38 MAP kinase and phosphorylation of ATF-2.",
+        "journal": "Oncology research",
+        "year": "2005",
+        "language": "eng",
+        "publication_types": [
+          "Journal Article",
+          "Research Support, N.I.H., Extramural",
+          "Research Support, Non-U.S. Gov't",
+          "Research Support, U.S. Gov't, P.H.S."
+        ],
+        "mesh_terms": [
+          "Activating Transcription Factor 2",
+          "Blotting, Western",
+          "Breast Neoplasms",
+          "Cell Line, Tumor",
+          "Cell Proliferation",
+          "Chromatography, High Pressure Liquid",
+          "Cyclic AMP Response Element-Binding Protein",
+          "Cyclin D1",
+          "Drug Synergism",
+          "Estradiol",
+          "Humans",
+          "Phosphorylation",
+          "Promoter Regions, Genetic",
+          "Spermine",
+          "Transcription Factors"
+        ],
+        "abstract": "Estradiol (E2) and the naturally occurring polyamines (putrescine, spermidine, and spermine) play important roles in breast cancer cell growth and differentiation. We examined the effects of E2 and spermine on the phosphorylation and DNA binding of activating transcription factor-2 (ATF-2) in MCF-7 breast cancer cells. ATF-2 is a transcription factor involved in estrogenic regulation of cyclin D1 gene, and thereby cell cycle progression. DNA affinity immunoblot assays showed a six- to eightfold increase in the binding of ATF-2 to a 74-mer ATF/CRE oligonucleotide (ODN1) from cyclin D1 promoter in the presence of 4 nM E2 and 0.5 mM spermine, compared to untreated control. Individual treatments with E2 or spermine caused a twofold or lower increase in ATF-2 binding to ODN1. Immunoblotting with phospho-ATF-2 antibody showed that increased DNA binding of ATF-2 was associated with its phosphorylation. A p38 MAP kinase inhibitor, PD169316, inhibited ATF-2 phosphorylation. In contrast, the MEK-ERK1/2 inhibitor, PD98059, or the JNK inhibitor, SP600125, had no significant effect on DNA binding of ATF-2. Cyclin D1 promoter (-1745CD1) activity increased by approximately 12-fold (above control) in the presence of E2 and spermine, compared to a sixfold increase in the presence of E2 alone and a twofold increase with spermine. Cells transfected with a dominant negative mutant of ATF-2 showed decreased transactivation of cyclin D1 promoter in response to E2 and spermine. These results indicate that spermine can enhance E2-induced cell signaling and cyclin D1 transcription by activation of the p38 MAP kinase and phosphorylation of ATF-2, contributing to breast cancer cell proliferation.",
+        "has_abstract": true
+      },
+      "has_abstract": true,
+      "dependent_claims": [
+        {
+          "claim_id": "CLM-0429",
+          "article_id": "meat-physiology-stress",
+          "attribution_type": "bibliography_inferred",
+          "canonical_statement": "Excess cellular water (hypotonicity), estrogen, and stress activate ornithine decarboxylase (ODC) to increase polyamine synthesis, stimulating cell division and modifying cellular differentiation and developmental imprinting.",
+          "proposed_mechanism": "Hypotonicity, estrogen, and stress induce ornithine decarboxylase (and modulate ODC-antizyme), increasing intracellular polyamines that drive cell division and alter gene expression."
+        },
+        {
+          "claim_id": "CLM-0444",
+          "article_id": "meat-physiology-stress",
+          "attribution_type": "bibliography_inferred",
+          "canonical_statement": "Polyamines intensify the neurotoxic and carcinogenic effects of estrogen and polyunsaturated fatty acids, making these three substances a functional unit to minimize together in food choices (favoring fresh, locally sourced grass-fed organic beef over industrial meat).",
+          "proposed_mechanism": "Polyamines amplify estrogenic and polyunsaturated-fat-mediated neurotoxicity and tumor promotion."
+        }
+      ],
+      "raw_peat_refs": [
+        {
+          "article_id": "meat-physiology-stress",
+          "ref_index": 27,
+          "raw_text": "Oncol Res. 2005;15(3):113-28. Activation of cyclin D1 by estradiol and spermine in MCF-7 breast cancer cells: a mechanism involving the p38 MAP kinase and phosphorylation of ATF-2. Lewis JS, Vijayanathan V, Thomas TJ, Pestell RG, Albanese C, Gallo MA, Thomas T."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0397",
+      "dependent_claim_count": 1,
+      "sole_source_claim_count": 0,
+      "canonical_citation": "L (1995). Regulation of mammalian ornithine decarboxylase. Studies on the induction of the enzyme by hypotonic stress. European journal of biochemistry.",
+      "pmid": "7628482",
+      "doi": null,
+      "pmcid": null,
+      "source_type": "journal_article",
+      "language": "eng",
+      "region_note": null,
+      "pubmed": {
+        "pmid": "7628482",
+        "doi": null,
+        "pmcid": null,
+        "title": "Regulation of mammalian ornithine decarboxylase. Studies on the induction of the enzyme by hypotonic stress.",
+        "journal": "European journal of biochemistry",
+        "year": "1995",
+        "language": "eng",
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "mesh_terms": [
+          "Animals",
+          "CHO Cells",
+          "Cell Line",
+          "Cricetinae",
+          "Enzyme Induction",
+          "Leukemia L1210",
+          "Ornithine Decarboxylase",
+          "Osmolar Concentration",
+          "Protein Biosynthesis",
+          "RNA, Messenger",
+          "Tumor Cells, Cultured"
+        ],
+        "abstract": "One of the cellular responses to hypotonic stress is a marked induction of a key regulatory enzyme in the polyamine biosynthetic pathway, i.e. ornithine decarboxylase (ODC). This increase in ODC activity appears to be a physiological response since the elevated putrescine production seen after the hypotonic shock renders the cells less sensitive to the decrease in osmolarity. In the present study, we have investigated the mechanisms by which the hypotonicity may induce ODC activity. We provide support for a translational mechanism, closely related to the polyamine-mediated feedback regulation of ODC synthesis. In addition, we have examined whether the long G+C-rich 5' untranslated region of the ODC mRNA, which has been demonstrated to negatively affect the translatability of the message, is of any importance for the induction of ODC by hypotonic stress. Chinese hamster ovary (CHO) cells expressing ODC mRNA, with or without the 5' untranslated region, were isolated after transfecting ODC-deficient CHO cells with the appropriate constructs. Hypotonic treatment of the stable transfectants, however, revealed no major difference in ODC induction between the cells expressing a full-length ODC mRNA and those expressing an ODC mRNA deleted of its 5' untranslated region, demonstrating that this part of the message was not essential for the osmotic effects on ODC expression.",
+        "has_abstract": true
+      },
+      "has_abstract": true,
+      "dependent_claims": [
+        {
+          "claim_id": "CLM-0429",
+          "article_id": "meat-physiology-stress",
+          "attribution_type": "bibliography_inferred",
+          "canonical_statement": "Excess cellular water (hypotonicity), estrogen, and stress activate ornithine decarboxylase (ODC) to increase polyamine synthesis, stimulating cell division and modifying cellular differentiation and developmental imprinting.",
+          "proposed_mechanism": "Hypotonicity, estrogen, and stress induce ornithine decarboxylase (and modulate ODC-antizyme), increasing intracellular polyamines that drive cell division and alter gene expression."
+        }
+      ],
+      "raw_peat_refs": [
+        {
+          "article_id": "meat-physiology-stress",
+          "ref_index": 29,
+          "raw_text": "Eur J Biochem. 1995 Jul 1;231(1):40-4. Regulation of mammalian ornithine decarboxylase. Studies on the induction of the enzyme by hypotonic stress. Lovkvist-Wallstrom E, Stjernborg-Ulvsback L, Scheffler IE, Persson L."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0398",
+      "dependent_claim_count": 1,
+      "sole_source_claim_count": 0,
+      "canonical_citation": "Mitchell (1998). Osmotic stress induces variation in cellular levels of ornithine decarboxylase-antizyme. The Biochemical journal.",
+      "pmid": "9445370",
+      "doi": "10.1042/bj3290453",
+      "pmcid": "PMC1219064",
+      "source_type": "journal_article",
+      "language": "eng",
+      "region_note": null,
+      "pubmed": {
+        "pmid": "9445370",
+        "doi": "10.1042/bj3290453",
+        "pmcid": "PMC1219064",
+        "title": "Osmotic stress induces variation in cellular levels of ornithine decarboxylase-antizyme.",
+        "journal": "The Biochemical journal",
+        "year": "1998",
+        "language": "eng",
+        "publication_types": [
+          "Journal Article",
+          "Research Support, U.S. Gov't, P.H.S."
+        ],
+        "mesh_terms": [
+          "Animals",
+          "Carcinoma, Hepatocellular",
+          "Culture Media",
+          "Energy Metabolism",
+          "Hypotonic Solutions",
+          "Mutation",
+          "Ornithine Decarboxylase",
+          "Ornithine Decarboxylase Inhibitors",
+          "Osmotic Pressure",
+          "Protein Biosynthesis",
+          "Proteins",
+          "Rats",
+          "Tumor Cells, Cultured"
+        ],
+        "abstract": "The polyamines, and especially putrescine, play an integral role in the physiological response of cells to varying extracellular osmotic conditions. Ornithine decarboxylase (ODC) synthesis and stability, as well as the activity of the polyamine transporter, had all been reported to be very sensitive to media osmolarity in different cells and tissues, yet the mechanism of this complex, co-ordinated response was not known. In this study we have determined that all these aspects of osmotic-shock response may be mediated by the common regulatory protein, ODC-antizyme. HTC cells were induced for antizyme and then exposed to media of reduced osmotic strength. Both antizyme activity and protein decreased rapidly, under these conditions, to new steady-state levels that depended upon the degree of reduction in media tonicity. This antizyme reduction was found to be due to a rapid increase in antizyme degradation, with a half-life decrease from 75 min down to 45 min occurring immediately upon exchanging media. In complementary experiments, increased media tonicity induced elevated antizyme levels and stability. The sensitivity of antizyme turnover to osmotic conditions was also observed in DH23b cells, which contain elevated levels of more stable antizyme. Interestingly, the two main antizyme proteins, AZ-1 and AZ-2 (presumably products from the first and second translational start sites), differed in their responses to these changing osmotic conditions. Just as feedback regulation of antizyme synthesis provides an effective mechanism for maintaining stable polyamine levels, these studies suggest that alteration in the rate of antizyme degradation may be the mechanism whereby cells adjust steady-state polyamine levels in response to stimulation or stress.",
+        "has_abstract": true
+      },
+      "has_abstract": true,
+      "dependent_claims": [
+        {
+          "claim_id": "CLM-0429",
+          "article_id": "meat-physiology-stress",
+          "attribution_type": "bibliography_inferred",
+          "canonical_statement": "Excess cellular water (hypotonicity), estrogen, and stress activate ornithine decarboxylase (ODC) to increase polyamine synthesis, stimulating cell division and modifying cellular differentiation and developmental imprinting.",
+          "proposed_mechanism": "Hypotonicity, estrogen, and stress induce ornithine decarboxylase (and modulate ODC-antizyme), increasing intracellular polyamines that drive cell division and alter gene expression."
+        }
+      ],
+      "raw_peat_refs": [
+        {
+          "article_id": "meat-physiology-stress",
+          "ref_index": 32,
+          "raw_text": "Biochem J. 1998 Feb 1;329 ( Pt 3):453-9. Osmotic stress induces variation in cellular levels of ornithine decarboxylase-antizyme. Mitchell JL, Judd GG, Leyser A, Choe C."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0399",
+      "dependent_claim_count": 2,
+      "sole_source_claim_count": 0,
+      "canonical_citation": "Soballe (1994). Cellular pathways leading to melanoma differentiation: therapeutic implications. Melanoma research.",
+      "pmid": "7950357",
+      "doi": "10.1097/00008390-199408000-00003",
+      "pmcid": null,
+      "source_type": "journal_article",
+      "language": "eng",
+      "region_note": null,
+      "pubmed": {
+        "pmid": "7950357",
+        "doi": "10.1097/00008390-199408000-00003",
+        "pmcid": null,
+        "title": "Cellular pathways leading to melanoma differentiation: therapeutic implications.",
+        "journal": "Melanoma research",
+        "year": "1994",
+        "language": "eng",
+        "publication_types": [
+          "Journal Article",
+          "Research Support, U.S. Gov't, Non-P.H.S.",
+          "Research Support, U.S. Gov't, P.H.S.",
+          "Review"
+        ],
+        "mesh_terms": [
+          "Cell Transformation, Neoplastic",
+          "Humans",
+          "Melanoma",
+          "Signal Transduction",
+          "Transcription, Genetic"
+        ],
+        "abstract": "The induction of differentiation, as evidenced by benign growth characteristics, dendritic morphology, pigmentation capability, and a mature antigenic phenotype, is an attractive theoretical basis for therapy in human melanoma. Melanoma differentiation can be experimentally induced by modulating intracellular pathways involving protein kinase C, tyrosine kinases, and protein kinase A, or by modulating nuclear transcription with retinoids, DNA-damaging agents, and chemotherapeutic drugs. Other experimental differentiating agents include the amino acid tyrosine, histamine receptor antagonists, polyamine antagonists, dimethylsulphoxide, caffeic acid ester, and butyrate. The mechanisms involved in the actions of many of these agents are beginning to be understood and the pathways are often intersecting; cross-talk in the form of negative and positive feedback loops is extensive. Uncoupling of pathways is also seen, with some agents leading to simultaneous increases in both differentiated and transformed characteristics. While clinical benefits of this approach have so far been sparse, greater understanding of the cellular pathways of differentiation may open new therapeutic options in melanoma.",
+        "has_abstract": true
+      },
+      "has_abstract": true,
+      "dependent_claims": [
+        {
+          "claim_id": "CLM-0429",
+          "article_id": "meat-physiology-stress",
+          "attribution_type": "bibliography_inferred",
+          "canonical_statement": "Excess cellular water (hypotonicity), estrogen, and stress activate ornithine decarboxylase (ODC) to increase polyamine synthesis, stimulating cell division and modifying cellular differentiation and developmental imprinting.",
+          "proposed_mechanism": "Hypotonicity, estrogen, and stress induce ornithine decarboxylase (and modulate ODC-antizyme), increasing intracellular polyamines that drive cell division and alter gene expression."
+        },
+        {
+          "claim_id": "CLM-0432",
+          "article_id": "meat-physiology-stress",
+          "attribution_type": "explicitly_cited",
+          "canonical_statement": "Polyamines are strongly elevated in cancers and severe stress diseases (serving as diagnostic and prognostic markers in urine and red blood cells) and drive tumor proliferation, such that therapies blocking polyamine synthesis or depleting polyamines can halt cancers including prostate, bowel, and breast cancer.",
+          "proposed_mechanism": "Elevated ODC and polyamines sustain malignant cell proliferation and tumor disorganization, whereas polyamine depletion induces cell-cycle arrest and suppresses tumor growth."
+        }
+      ],
+      "raw_peat_refs": [
+        {
+          "article_id": "meat-physiology-stress",
+          "ref_index": 45,
+          "raw_text": "Melanoma Res. 1994 Aug;4(4):213-23. Cellular pathways leading to melanoma differentiation: therapeutic implications. Soballe PW, Herlyn M."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0537",
+      "dependent_claim_count": 1,
+      "sole_source_claim_count": 1,
+      "canonical_citation": "Nanji (2001). Dietary saturated fatty acids reverse inflammatory and fibrotic changes in rat liver despite continued ethanol administration. The Journal of pharmacology and experimental therapeutics.",
+      "pmid": "11602676",
+      "doi": null,
+      "pmcid": null,
+      "source_type": "journal_article",
+      "language": "eng",
+      "region_note": null,
+      "pubmed": {
+        "pmid": "11602676",
+        "doi": null,
+        "pmcid": null,
+        "title": "Dietary saturated fatty acids reverse inflammatory and fibrotic changes in rat liver despite continued ethanol administration.",
+        "journal": "The Journal of pharmacology and experimental therapeutics",
+        "year": "2001",
+        "language": "eng",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "mesh_terms": [
+          "Aniline Hydroxylase",
+          "Animals",
+          "Central Nervous System Depressants",
+          "Chemical and Drug Induced Liver Injury",
+          "Cyclooxygenase 2",
+          "Diet",
+          "Endotoxins",
+          "Ethanol",
+          "Fatty Acids",
+          "I-kappa B Proteins",
+          "Isoenzymes",
+          "Lipid Peroxidation",
+          "Liver",
+          "Liver Cirrhosis, Alcoholic",
+          "Male"
+        ],
+        "abstract": "We investigated the potential of dietary saturated fatty acids to reverse alcoholic liver injury despite continued administration of alcohol. Five groups (six rats/group) of male Wistar rats were studied. Rats in groups 1 and 2 were fed a fish oil-ethanol diet for 8 and 6 weeks, respectively. Rats in groups 3 and 4 were fed fish oil and ethanol for 6 weeks before being switched to isocaloric diets containing ethanol with palm oil (group 3) or medium-chain triglycerides (MCTs, group 4) for 2 weeks. Rats in group 5 were fed fish oil and dextrose for 8 weeks. Liver samples were analyzed for histopathology, lipid peroxidation, nuclear factor-kappaB (NF-kappaB) activation, and mRNAs for cyclooxygenase-2 (Cox-2) and tumor necrosis factor-alpha (TNF-alpha). Endotoxin in plasma was determined. The most severe inflammation and fibrosis were detected in groups 1 and 2, as were the highest levels of endotoxin, lipid peroxidation, activation of NF-kappaB, and mRNAs for Cox-2 and TNF-alpha. After the rats were switched to palm oil or MCT, there was marked histological improvement with decreased levels of endotoxin and lipid peroxidation, absence of NF-kappaB activation, and reduced expression of TNF-alpha and Cox-2. A diet enriched in saturated fatty acids effectively reverses alcohol-induced necrosis, inflammation, and fibrosis despite continued alcohol consumption. The therapeutic effects of saturated fatty acids may be explained, at least in part, by reduced endotoxemia and lipid peroxidation, which in turn result in decreased activation of NF-kappaB and reduced levels of TNF-alpha and Cox-2.",
+        "has_abstract": true
+      },
+      "has_abstract": true,
+      "dependent_claims": [
+        {
+          "claim_id": "CLM-0366",
+          "article_id": "fats-functions-malfunctions",
+          "attribution_type": "explicitly_cited",
+          "canonical_statement": "Saturated fats can reverse established tissue fibrosis in fibrotic conditions such as liver cirrhosis.",
+          "proposed_mechanism": null
+        }
+      ],
+      "raw_peat_refs": [
+        {
+          "article_id": "fats-functions-malfunctions",
+          "ref_index": 57,
+          "raw_text": "J Pharmacol Exp Ther. 2001 Nov;299(2):638-44. Dietary saturated fatty acids reverse inflammatory and fibrotic changes in rat liver despite continued ethanol administration. Nanji AA, Jokelainen K, Tipoe GL, Rahemtulla A, Dannenberg AJ."
+        }
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "CLM-0445",
+      "canonical_statement": "Saturated fatty acids inhibit stress-hormone secretion and terminate stress reactions, whereas polyunsaturated fatty acids (PUFAs) stimulate stress hormones (ACTH, cortisol, adrenaline, glucagon, prolactin) and lipolysis, making the stress response self-amplifying.",
+      "claim_type": "physiological",
+      "biological_context": "mammalian_general",
+      "proposed_mechanism": "Free saturated fatty acids exert negative feedback inhibiting adrenaline and adrenal steroid production (keeping stress self-limiting), whereas mobilized free PUFAs (linoleic and arachidonic acids) stimulate ACTH, cortisol, adrenaline, glucagon, and prolactin, driving further lipolysis in a self-amplifying vicious circle.",
+      "citation_rollup": "always_bare",
+      "first_asserted_date": "2011–2013",
+      "date_precision": "date_range",
+      "date_provenance": "Earliest Wayback verified in cancer-disorder-energy (latest ref: 2012, copyright: 2006, Wayback: 2013-07-02); also asserted in 1 other article(s).",
+      "occurrences": [
+        {
+          "article_id": "cancer-disorder-energy",
+          "paragraph_index": 0,
+          "occurrence_role": "thesis_assertion",
+          "verbatim_quote": "The polyunsaturated fats directly stimulate the stress hormones, activate the excitatory amino acid signals, and directly excite cells, while the saturated fats have opposite effects, and are anti-inflammatory, and also don't interfere with mitochondrial function.",
+          "local_proposed_mechanism": "Polyunsaturated fats directly stimulate stress hormones, activate excitatory amino acid signaling, and excite cells, whereas saturated fats exert opposite anti-inflammatory effects without impairing mitochondrial respiration.",
+          "attribution_status": "asserted_bare",
+          "attribution_note": "Asserted bare in the dietary-cancer section; matches identical thesis extracted from fats-functions-malfunctions."
+        },
+        {
+          "article_id": "fats-functions-malfunctions",
+          "paragraph_index": 0,
+          "occurrence_role": "thesis_assertion",
+          "verbatim_quote": "Saturated fatty acids terminate the stress reactions, polyunsaturated fatty acids amplify them.",
+          "local_proposed_mechanism": "Free saturated fatty acids exert negative feedback inhibiting adrenaline and adrenal steroid production (keeping stress self-limiting), whereas mobilized free PUFAs (linoleic and arachidonic acids) stimulate ACTH, cortisol, adrenaline, glucagon, and prolactin, driving further lipolysis in a self-amplifying vicious circle.",
+          "attribution_status": "asserted_bare",
+          "attribution_note": "Asserted bare in the article's opening summary and elaborated mechanistically in the fasting/stress section without citing a primary source."
+        },
+        {
+          "article_id": "fats-functions-malfunctions",
+          "paragraph_index": 0,
+          "occurrence_role": "adduced_evidence",
+          "verbatim_quote": "In good health, especially in children, the stress hormones are produced only in the amount needed, because of negative feedback from the free saturated fatty acids, which inhibit the production of adrenalin and adrenal steroids, and eating protein and carbohydrate will quickly end the stress. But when the fat stores contain mainly PUFA, the free fatty acids in the serum will be mostly linoleic acid and arachidonic acid, and smaller amounts of other unsaturated fatty acids. These PUFA stimulate the stress hormones, ACTH, cortisol, adrenaline, glucagon, and prolactin, which increase lipolysis, producing more fatty acids in a vicious circle. In the relative absence of PUFA, the stress reaction is self limiting, but under the influence of PUFA, the stress response becomes self-amplifying.",
+          "local_proposed_mechanism": "Free saturated fatty acids provide negative feedback on adrenal/sympathetic stress hormones, whereas linoleic and arachidonic acids stimulate pituitary/adrenal/pancreatic stress hormones and further lipolysis.",
+          "attribution_status": "asserted_bare",
+          "attribution_note": "Detailed physiological elaboration asserted without inline citation or specific bibliography match."
+        },
+        {
+          "article_id": "fats-functions-malfunctions",
+          "paragraph_index": 0,
+          "occurrence_role": "adduced_evidence",
+          "verbatim_quote": "The physical and functional properties of saturated fatty acids and polyunsaturated fatty acids (PUFA) are as different from each other as day is from night. The different fatty acids are directly involved, very often with opposite effects, in cell division and growth, cell stability and dissolution, the organization of cells, tissues, and organs, the regulation of pituitary hormones, adrenalin and sympathetic nervous activation, histamine and serotonin synthesis, adrenal cortex hormones, thyroid hormones, testosterone, estrogen, activators of the immune system and inflammation (cytokines), autoimmune diseases, detoxification, obesity, diabetes, puberty, epilepsy, Parkinson's disease, other degenerative nerve diseases and Alzheimer's disease, cancer, heart failure, atherosclerosis, and strokes. In each of these situations, the PUFA have harmful effects.",
+          "local_proposed_mechanism": null,
+          "attribution_status": "asserted_bare",
+          "attribution_note": "Programmatic summary asserting systematically opposite physiological and pathological effects of SFAs vs PUFAs across endocrine, immune, neurological, metabolic, and cardiovascular systems without inline citation."
+        }
+      ],
+      "peat_cited_sources": []
+    },
+    {
+      "claim_id": "CLM-0138",
+      "canonical_statement": "Estrogen lowers cellular ATP and interferes with oxidative metabolism.",
+      "claim_type": "mechanistic",
+      "biological_context": "cellular_in_vitro",
+      "proposed_mechanism": null,
+      "citation_rollup": "always_bare",
+      "first_asserted_date": "1999–2012",
+      "date_precision": "date_range",
+      "date_provenance": "Earliest Wayback verified in serotonin-depression-aggression (latest ref: 2000, copyright: 2006, Wayback: 2012-06-13); also asserted in 2 other article(s).",
+      "occurrences": [
+        {
+          "article_id": "cancer-disorder-energy",
+          "paragraph_index": 0,
+          "occurrence_role": "thesis_assertion",
+          "verbatim_quote": "Estrogen in turn produces hypoxia, swelling, lactic acid formation, and stimulates cell multiplication.",
+          "local_proposed_mechanism": "Estrogen impairs cytochrome c oxidase and oxidative respiration, driving intracellular hypoxia, swelling, lactic acid formation, and cell proliferation.",
+          "attribution_status": "asserted_bare",
+          "attribution_note": "Asserted bare in prose; matches existing canonical thesis CLM-0138."
+        },
+        {
+          "article_id": "cancer-disorder-energy",
+          "paragraph_index": 0,
+          "occurrence_role": "adduced_evidence",
+          "verbatim_quote": "Increased estrogen exposure, decreased thyroid hormone, an increased ratio of iron to copper, and lack of light, are other factors that impair the cytochrome oxidase enzyme.",
+          "local_proposed_mechanism": "Excess estrogen impairs mitochondrial cytochrome c oxidase.",
+          "attribution_status": "asserted_bare",
+          "attribution_note": "Estrogen's impairment of cytochrome c oxidase asserted bare alongside other respiratory inhibitors."
+        },
+        {
+          "article_id": "mitochondria-mortality",
+          "paragraph_index": 8,
+          "occurrence_role": "adduced_evidence",
+          "verbatim_quote": "Estrogen is harmful to mitochondria, progesterone is beneficial.",
+          "local_proposed_mechanism": null,
+          "attribution_status": "asserted_bare",
+          "attribution_note": "Asserted bare in summary list."
+        },
+        {
+          "article_id": "mitochondria-mortality",
+          "paragraph_index": 47,
+          "occurrence_role": "thesis_assertion",
+          "verbatim_quote": "estrogen causes increased levels of free fatty acids, increases the tendency to metabolize them at the expense of glucose metabolism, increases the tissue content of unsaturated fatty acids, and inhibits thyroid functions.",
+          "local_proposed_mechanism": "Estrogen elevates circulating free fatty acids, shifts metabolism toward fat oxidation at the expense of glucose oxidation (promoting the Randle effect), increases tissue unsaturated fatty acid content, and inhibits thyroid function, disrupting mitochondrial oxidative metabolism.",
+          "attribution_status": "asserted_bare",
+          "attribution_note": "Asserted bare with no inline citation and no estrogen reference in the bottom bibliography."
+        },
+        {
+          "article_id": "serotonin-depression-aggression",
+          "paragraph_index": 38,
+          "occurrence_role": "thesis_assertion",
+          "verbatim_quote": "Serotonin, like estrogen, lowers cellular ATP and interferes with oxidative metabolism.",
+          "local_proposed_mechanism": null,
+          "attribution_status": "asserted_bare",
+          "attribution_note": "Asserted bare; none of the bibliography entries study estrogen's effects on ATP or oxidative metabolism."
+        }
+      ],
+      "peat_cited_sources": []
+    },
+    {
+      "claim_id": "CLM-0041",
+      "canonical_statement": "Statistical evidence shows that first-generation monoamine oxidase (MAO) inhibitors are safer overall than third-generation antidepressants (SSRIs).",
+      "claim_type": "clinical_outcome",
+      "biological_context": "human_clinical",
+      "proposed_mechanism": null,
+      "citation_rollup": "vague_only",
+      "first_asserted_date": "2000–2012",
+      "date_precision": "date_range",
+      "date_provenance": "Cites Boston Globe May 2000 & FDA Sarafem approval Jul 2000 (hard floor, likely ~2000 newsletter); posted ©2012, Wayback first capture 2012-06-13 (hard web ceiling).",
+      "occurrences": [
+        {
+          "article_id": "serotonin-depression-aggression",
+          "paragraph_index": 10,
+          "occurrence_role": "thesis_assertion",
+          "verbatim_quote": "In fact, statistics show that they are safer than the new generation of antidepressants.",
+          "local_proposed_mechanism": null,
+          "attribution_status": "vague_attribution",
+          "attribution_note": "Vaguely cites 'statistics show' with no matching reference in the bibliography."
+        }
+      ],
+      "peat_cited_sources": []
+    },
+    {
+      "claim_id": "CLM-0380",
+      "canonical_statement": "Estrogen decreases cholinesterase activity across tissues and raises blood growth hormone, driving cholinergic activation that contributes to Alzheimer's disease development and estrogen-induced uterine contractions/miscarriage.",
+      "claim_type": "physiological",
+      "biological_context": "mammalian_general",
+      "proposed_mechanism": "Estrogen inhibits cholinesterase activity (promoting acetylcholine accumulation) and elevates blood growth hormone, driving excessive cholinergic activation in both brain and uterus.",
+      "citation_rollup": "always_bare",
+      "first_asserted_date": "2000–2016",
+      "date_precision": "date_range",
+      "date_provenance": "Earliest Wayback verified in dark-side-of-stress-learned-helplessness (latest ref: none, copyright: 2000, Wayback: 2016-02-04).",
+      "occurrences": [
+        {
+          "article_id": "dark-side-of-stress-learned-helplessness",
+          "paragraph_index": 1,
+          "occurrence_role": "thesis_assertion",
+          "verbatim_quote": "Estrogen, which was promoted so intensively as prevention or treatment for Alzheimer's disease, was finally shown to contribute to its development. One of the characteristic effects of estrogen is to increase the level of growth hormone in the blood. This is just one of many ways that estrogen is associated with cholinergic activation.",
+          "local_proposed_mechanism": "Estrogen inhibits cholinesterase activity (promoting acetylcholine accumulation) and elevates blood growth hormone, driving excessive cholinergic activation in both brain and uterus.",
+          "attribution_status": "asserted_bare",
+          "attribution_note": "Asserted without inline citations or matching references in the embedded REFERENCES block."
+        },
+        {
+          "article_id": "dark-side-of-stress-learned-helplessness",
+          "paragraph_index": 1,
+          "occurrence_role": "adduced_evidence",
+          "verbatim_quote": "During pregnancy, it's important for the uterus not to contract. Cholinergic stimulation causes it to contract; too much estrogen activates that system, and causes miscarriage if it's excessive.",
+          "local_proposed_mechanism": null,
+          "attribution_status": "asserted_bare",
+          "attribution_note": "Excess estrogen activates cholinergic uterine contractions, causing miscarriage."
+        },
+        {
+          "article_id": "dark-side-of-stress-learned-helplessness",
+          "paragraph_index": 1,
+          "occurrence_role": "adduced_evidence",
+          "verbatim_quote": "Estrogen, with similar generality, decreases the activity of cholinesterase.",
+          "local_proposed_mechanism": null,
+          "attribution_status": "asserted_bare",
+          "attribution_note": "Estrogen generally decreases cholinesterase activity across tissues."
+        }
+      ],
+      "peat_cited_sources": []
+    },
+    {
+      "claim_id": "CLM-0451",
+      "canonical_statement": "Because polyunsaturated fatty acids are far more water-soluble than equal-chain-length saturated fatty acids, only palmitic acid functions effectively as a pulmonary surfactant keeping alveoli open, whereas unsaturated fatty acids cause pulmonary edema and respiratory failure.",
+      "claim_type": "mechanistic",
+      "biological_context": "mammalian_general",
+      "proposed_mechanism": "Lower water solubility and distinct surface-active properties allow palmitic acid to stabilize alveolar surfaces, whereas higher water solubility of unsaturated fats disrupts surfactant function and induces lung edema.",
+      "citation_rollup": "always_bare",
+      "first_asserted_date": "2011–2013",
+      "date_precision": "date_range",
+      "date_provenance": "Earliest Wayback verified in fats-functions-malfunctions (latest ref: 2011, copyright: 2006, Wayback: 2013-07-02).",
+      "occurrences": [
+        {
+          "article_id": "fats-functions-malfunctions",
+          "paragraph_index": 0,
+          "occurrence_role": "thesis_assertion",
+          "verbatim_quote": "The polyunsaturated fatty acids are many times more water soluble than saturated fatty acids of the same length. This property probably explains why only palmitic acid functions as a surfactant in the lungs, allowing the air sacs to stay open, while unsaturated fats cause lung edema and respiratory failure.",
+          "local_proposed_mechanism": "Lower water solubility and distinct surface-active properties allow palmitic acid to stabilize alveolar surfaces, whereas higher water solubility of unsaturated fats disrupts surfactant function and induces lung edema.",
+          "attribution_status": "asserted_bare",
+          "attribution_note": "Asserted bare with no inline citation or matching pulmonary surfactant entry in the bibliography."
+        }
+      ],
+      "peat_cited_sources": []
+    },
+    {
+      "claim_id": "CLM-0423",
+      "canonical_statement": "The 1906 US Pure Food and Drugs Act and Meat Inspection Act were enacted due to public and presidential (Theodore Roosevelt) pressure triggered by Upton Sinclair's 1905 novel The Jungle exposing poisonous preservatives and deodorants in rotten meat—contrary to the USDA's claim that the food industry demanded them.",
+      "claim_type": "historical_institutional",
+      "biological_context": "institutional_historical",
+      "proposed_mechanism": null,
+      "citation_rollup": "always_cited",
+      "first_asserted_date": "2005–2014",
+      "date_precision": "date_range",
+      "date_provenance": "Earliest Wayback verified in meat-physiology-stress (latest ref: 2005, copyright: 2006, Wayback: 2014-02-13).",
+      "occurrences": [
+        {
+          "article_id": "meat-physiology-stress",
+          "paragraph_index": 1,
+          "occurrence_role": "thesis_assertion",
+          "verbatim_quote": "The US Department of Agriculture claims that the Pure Food and Drugs Act of 1906 and the Meat Inspection Act of the same year were passed because the food industry demanded them. Ordinary historians believe that Upton Sinclair's 1905 serial publication of his novel about the meat industry, The Jungle, caused the public and Theodore Roosevelt to pressure Congress to pass the laws. Sinclair's descriptions of the use of poisonous preservatives and deodorants to disguise the smell of rotten meat angered the public and the president enough to overcome the industry pressure that had kept the US Congress from regulating the commercial food supply long after European governments had begun regulating food production and sales.",
+          "local_proposed_mechanism": null,
+          "attribution_status": "explicitly_cited",
+          "attribution_note": "Explicitly cites Upton Sinclair's 1905 serial publication The Jungle inline (absent from bottom bibliography)."
+        }
+      ],
+      "peat_cited_sources": [
+        {
+          "source_id": "SRC-0382",
+          "article_id": "meat-physiology-stress",
+          "attribution_type": "explicitly_cited",
+          "citation_fidelity": null,
+          "contradiction_axis": "none",
+          "fidelity_note": null,
+          "canonical_citation": "Upton Sinclair, The Jungle (1905)",
+          "pmid": null,
+          "doi": null,
+          "retrieval_status": "pending",
+          "source_findings_summary": null
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0366",
+      "canonical_statement": "Saturated fats can reverse established tissue fibrosis in fibrotic conditions such as liver cirrhosis.",
+      "claim_type": "dietary",
+      "biological_context": "mammalian_general",
+      "proposed_mechanism": null,
+      "citation_rollup": "mixed",
+      "first_asserted_date": "2006",
+      "date_precision": "wayback_upper_bound",
+      "date_provenance": "Earliest Wayback verified in tryptophan-serotonin-aging (latest ref: 2006, copyright: 2006, Wayback: 2006-07-16); also asserted in 1 other article(s).",
+      "occurrences": [
+        {
+          "article_id": "fats-functions-malfunctions",
+          "paragraph_index": 0,
+          "occurrence_role": "thesis_assertion",
+          "verbatim_quote": "Some of the clearest evidence of the protective effects of saturated fats has been published by A.A. Nanji's group, showing that they can reverse the inflammation, necrosis, and fibrosis of alcoholic liver disease, even with continued alcohol consumption, while fish oil and other unsaturated fats exacerbate the problem (Nanji, et al., 2001).",
+          "local_proposed_mechanism": "Dietary saturated fatty acids counteract lipid-peroxidation-driven hepatic inflammation, necrosis, and fibrogenesis even during continued ethanol exposure, whereas fish oil and PUFAs exacerbate injury.",
+          "attribution_status": "explicitly_cited",
+          "attribution_note": "Explicitly cites Nanji et al. 2001 (ref 57, J Pharmacol Exp Ther); directly matches existing thesis CLM-0366."
+        },
+        {
+          "article_id": "tryptophan-serotonin-aging",
+          "paragraph_index": 39,
+          "occurrence_role": "thesis_assertion",
+          "verbatim_quote": "In specific fibrotic conditions, such as cirrhosis of the liver, it is known that glycine and saturated fats can reverse the fibrosis.",
+          "local_proposed_mechanism": null,
+          "attribution_status": "vague_attribution",
+          "attribution_note": "Prose uses 'it is known that' without inline citation or any saturated-fat cirrhosis reversal study in the bibliography."
+        }
+      ],
+      "peat_cited_sources": [
+        {
+          "source_id": "SRC-0537",
+          "article_id": "fats-functions-malfunctions",
+          "attribution_type": "explicitly_cited",
+          "citation_fidelity": null,
+          "contradiction_axis": "none",
+          "fidelity_note": null,
+          "canonical_citation": "Nanji (2001). Dietary saturated fatty acids reverse inflammatory and fibrotic changes in rat liver despite continued ethanol administration. The Journal of pharmacology and experimental therapeutics.",
+          "pmid": "11602676",
+          "doi": null,
+          "retrieval_status": "pending",
+          "source_findings_summary": null
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0429",
+      "canonical_statement": "Excess cellular water (hypotonicity), estrogen, and stress activate ornithine decarboxylase (ODC) to increase polyamine synthesis, stimulating cell division and modifying cellular differentiation and developmental imprinting.",
+      "claim_type": "mechanistic",
+      "biological_context": "cellular_in_vitro",
+      "proposed_mechanism": "Hypotonicity, estrogen, and stress induce ornithine decarboxylase (and modulate ODC-antizyme), increasing intracellular polyamines that drive cell division and alter gene expression.",
+      "citation_rollup": "inferred_only",
+      "first_asserted_date": "2005–2014",
+      "date_precision": "date_range",
+      "date_provenance": "Earliest Wayback verified in meat-physiology-stress (latest ref: 2005, copyright: 2006, Wayback: 2014-02-13).",
+      "occurrences": [
+        {
+          "article_id": "meat-physiology-stress",
+          "paragraph_index": 9,
+          "occurrence_role": "thesis_assertion",
+          "verbatim_quote": "An excess of water stimulates cell division, and an important mechanism in producing that effect is the increased production of polyamines by the enzyme ornithine decarboxylase. This enzyme is activated by an excess of water (hypotonicity), by estrogen, and by stress.",
+          "local_proposed_mechanism": "Hypotonicity, estrogen, and stress induce ornithine decarboxylase (and modulate ODC-antizyme), increasing intracellular polyamines that drive cell division and alter gene expression.",
+          "attribution_status": "bibliography_inferred",
+          "attribution_note": "No inline citation; bibliography contains Friedman et al. (1977, ref 10, hypotonicity activating thyroid ODC), Lovkvist-Wallstrom et al. (1995, ref 29, hypotonic stress inducing mammalian ODC), Mitchell et al. (1998, ref 32, osmotic stress and ODC-antizyme), and Lewis et al. (2005, ref 27, estradiol and spermine activating cyclin D1 in breast cancer cells)."
+        },
+        {
+          "article_id": "meat-physiology-stress",
+          "paragraph_index": 10,
+          "occurrence_role": "adduced_evidence",
+          "verbatim_quote": "Besides stimulating cell division and modifying the cell's state of differentiation (including developmental imprinting),",
+          "local_proposed_mechanism": null,
+          "attribution_status": "bibliography_inferred",
+          "attribution_note": "No inline citation; matched to Lewis et al. (2005, ref 27) and Soballe & Herlyn (1994, ref 45)."
+        }
+      ],
+      "peat_cited_sources": [
+        {
+          "source_id": "SRC-0395",
+          "article_id": "meat-physiology-stress",
+          "attribution_type": "bibliography_inferred",
+          "citation_fidelity": null,
+          "contradiction_axis": "none",
+          "fidelity_note": null,
+          "canonical_citation": "Friedman (1977). Activation of thyroid ornithine decarboxylase (ODC) in vitro by hypotonicity; a possible mechanism for ODC induction. Biochemical and biophysical research communications.",
+          "pmid": "196601",
+          "doi": "10.1016/s0006-291x(77)80164-2",
+          "retrieval_status": "pending",
+          "source_findings_summary": null
+        },
+        {
+          "source_id": "SRC-0396",
+          "article_id": "meat-physiology-stress",
+          "attribution_type": "bibliography_inferred",
+          "citation_fidelity": null,
+          "contradiction_axis": "none",
+          "fidelity_note": null,
+          "canonical_citation": "Lewis (2005). Activation of cyclin D1 by estradiol and spermine in MCF-7 breast cancer cells: a mechanism involving the p38 MAP kinase and phosphorylation of ATF-2. Oncology research.",
+          "pmid": "16050133",
+          "doi": "10.3727/096504005776367924",
+          "retrieval_status": "pending",
+          "source_findings_summary": null
+        },
+        {
+          "source_id": "SRC-0397",
+          "article_id": "meat-physiology-stress",
+          "attribution_type": "bibliography_inferred",
+          "citation_fidelity": null,
+          "contradiction_axis": "none",
+          "fidelity_note": null,
+          "canonical_citation": "L (1995). Regulation of mammalian ornithine decarboxylase. Studies on the induction of the enzyme by hypotonic stress. European journal of biochemistry.",
+          "pmid": "7628482",
+          "doi": null,
+          "retrieval_status": "pending",
+          "source_findings_summary": null
+        },
+        {
+          "source_id": "SRC-0398",
+          "article_id": "meat-physiology-stress",
+          "attribution_type": "bibliography_inferred",
+          "citation_fidelity": null,
+          "contradiction_axis": "none",
+          "fidelity_note": null,
+          "canonical_citation": "Mitchell (1998). Osmotic stress induces variation in cellular levels of ornithine decarboxylase-antizyme. The Biochemical journal.",
+          "pmid": "9445370",
+          "doi": "10.1042/bj3290453",
+          "retrieval_status": "pending",
+          "source_findings_summary": null
+        },
+        {
+          "source_id": "SRC-0399",
+          "article_id": "meat-physiology-stress",
+          "attribution_type": "bibliography_inferred",
+          "citation_fidelity": null,
+          "contradiction_axis": "none",
+          "fidelity_note": null,
+          "canonical_citation": "Soballe (1994). Cellular pathways leading to melanoma differentiation: therapeutic implications. Melanoma research.",
+          "pmid": "7950357",
+          "doi": "10.1097/00008390-199408000-00003",
+          "retrieval_status": "pending",
+          "source_findings_summary": null
+        }
+      ]
+    }
+  ]
+}

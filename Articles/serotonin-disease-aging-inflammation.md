@@ -115,7 +115,7 @@ tags:
 41. [[SRC-0025 - Ieni (1985)]] — Ieni (1985). Maternal aggression in mice: effects of treatments with PCPA, 5-HTP and 5-HT receptor antagonists. European journal of pharmacology.
 42. [[SRC-0069 - Jacobs (1983)]] — Jacobs (1983). Raphe neurons: firing rate correlates with size of drug response. European journal of pharmacology.
 43. [[SRC-0070 - Heym (1987)]] — Heym (1987). Serotonergic mechanisms of hallucinogenic drug effects. Monographs in neural sciences.
-44. [[SRC-0071 - Kendler (2005)]] — Kendler (2005). The interaction of stressful life events and a serotonin transporter polymorphism in the prediction of episodes of major depression: a replication. Arch Gen Psychiatry.
+44. [[SRC-0071 - Kendler (2005)]] — Kendler (2005). The interaction of stressful life events and a serotonin transporter polymorphism in the prediction of episodes of major depression: a replication. Archives of general psychiatry.
 45. [[SRC-0072 - Knott (1977)]] — Knott (1977). Fatty acid and tryptophan changes on disturbing groups of rats and caging them singly. Pharmacology, biochemistry, and behavior.
 46. [[SRC-0073 - Kramarova (1991)]] — Kramarova (1991). State-dependent variation in the inhibitory effect of [D-Ala2, D-Leu5]-enkephalin on hippocampal serotonin release in ground squirrels. Life sciences.
 47. [[SRC-0074 - de Leiva (1978)]] — de Leiva (1978). Serotoninergic activation and inhibition: effects on carbohydrate tolerance and plasma insulin and glucagon. Metabolism: clinical and experimental.

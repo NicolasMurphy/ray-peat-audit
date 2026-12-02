@@ -1,0 +1,854 @@
+{
+  "checkpoint": "art20",
+  "blind_mode": true,
+  "instructions": "Score these theses from scratch using fresh live searches without inspecting existing database verdicts or Claims/*.md notes.",
+  "sample_size": 10,
+  "claims": [
+    {
+      "claim_id": "CLM-0016",
+      "canonical_statement": "Excess serotonin promotes organ-impairing tissue fibrosis, including vascular thickening, diabetic basement-membrane thickening, and right-sided cardiac valvular fibrosis in carcinoid syndrome.",
+      "claim_type": "physiological",
+      "biological_context": "mammalian_general",
+      "proposed_mechanism": "Serotonin stimulates cell proliferation and connective-tissue/collagen deposition across vascular, capillary, cardiac, and parenchymal tissues.",
+      "citation_rollup": "mixed",
+      "first_asserted_date": "2006",
+      "date_precision": "wayback_upper_bound",
+      "date_provenance": "Earliest Wayback verified in tryptophan-serotonin-aging (latest ref: 2006, copyright: 2006, Wayback: 2006-07-16); also asserted in 2 other article(s).",
+      "occurrences": [
+        {
+          "article_id": "tryptophan-serotonin-aging",
+          "paragraph_index": 18,
+          "occurrence_role": "thesis_assertion",
+          "verbatim_quote": "It contributes to the age- or stress-related thickening of blood vessels, and other fibrotic processes that impair organ function.",
+          "local_proposed_mechanism": "Serotonin stimulates cell division and increases connective tissue formation.",
+          "attribution_status": "bibliography_inferred",
+          "attribution_note": "Kasho et al. (1998, ref 29) provides direct cellular support for serotonin-enhanced collagen synthesis in microvascular/glomerular mesangial cells."
+        },
+        {
+          "article_id": "tryptophan-serotonin-aging",
+          "paragraph_index": 29,
+          "occurrence_role": "thesis_assertion",
+          "verbatim_quote": "Serotonin excess produces a broad range of harmful effects: Cancer, inflammation, fibrosis, neurological damage, shock, bronchoconstriction, and hypertension, for example.",
+          "local_proposed_mechanism": null,
+          "attribution_status": "bibliography_inferred",
+          "attribution_note": "Kasho et al. (1998, ref 29; cited explicitly in paragraph 38) shows serotonin enhances type IV collagen production by human mesangial cells."
+        },
+        {
+          "article_id": "serotonin-disease-aging-inflammation",
+          "paragraph_index": 7,
+          "occurrence_role": "adduced_evidence",
+          "verbatim_quote": "and, in late stages, very often cardiovascular disease (especially inflammation, fibroma and calcification of the valves in the right side of the heart)",
+          "local_proposed_mechanism": null,
+          "attribution_status": "asserted_bare",
+          "attribution_note": "Asserted without inline citation; Anthony (1984) [3] mentions carcinoid syndrome and vascular disease only generally without specifying right-sided valvular inflammation, fibroma, or calcification."
+        },
+        {
+          "article_id": "tryptophan-serotonin-aging",
+          "paragraph_index": 18,
+          "occurrence_role": "adduced_evidence",
+          "verbatim_quote": "Serotonin stimulates cell division and tends to increase the formation of connective tissue",
+          "local_proposed_mechanism": null,
+          "attribution_status": "asserted_bare",
+          "attribution_note": "Asserted without inline citation or direct reference to serotonin-stimulated mitogenesis in the bibliography."
+        },
+        {
+          "article_id": "tryptophan-serotonin-aging",
+          "paragraph_index": 18,
+          "occurrence_role": "adduced_evidence",
+          "verbatim_quote": "Serotonin stimulates cell division and tends to increase the formation of connective tissue",
+          "local_proposed_mechanism": null,
+          "attribution_status": "bibliography_inferred",
+          "attribution_note": "No inline citation in paragraph 18, but Kasho et al. (1998, ref 29; cited later in paragraph 38) directly reports that serotonin enhances type IV collagen production by human mesangial cells."
+        },
+        {
+          "article_id": "tryptophan-serotonin-aging",
+          "paragraph_index": 38,
+          "occurrence_role": "adduced_evidence",
+          "verbatim_quote": "In diabetes, basement membranes are thickened, and in a given volume of tissue there are fewer capillaries. This effect probably involves excessive serotonin (Kasho, et al., 1998).",
+          "local_proposed_mechanism": null,
+          "attribution_status": "explicitly_cited",
+          "attribution_note": "Explicitly cites Kasho et al. (1998, ref 29: 'Serotonin enhances the production of type IV collagen by human mesangial cells')."
+        },
+        {
+          "article_id": "tryptophan-serotonin-aging",
+          "paragraph_index": 38,
+          "occurrence_role": "adduced_evidence",
+          "verbatim_quote": "In diseases such as carcinoid, in which very large amounts of serotonin are released systemically, fibrosis is exaggerated, and may be the direct cause of death.",
+          "local_proposed_mechanism": "Systemic release of very large amounts of serotonin drives exaggerated tissue fibrosis.",
+          "attribution_status": "asserted_bare",
+          "attribution_note": "Clinical claim asserted without inline citation (ref 21 mentions carcinoid only in passing as an abnormal tryptophan metabolism syndrome, not fatal fibrosis)."
+        },
+        {
+          "article_id": "the-cancer-matrix",
+          "paragraph_index": 28,
+          "occurrence_role": "thesis_assertion",
+          "verbatim_quote": "serotonin is a major promoter of collagen synthesis and fibrosis.",
+          "local_proposed_mechanism": "Platelet-released serotonin directly promotes collagen synthesis and progressive extracellular matrix fibrosis.",
+          "attribution_status": "asserted_bare",
+          "attribution_note": "Asserted without citation in this essay."
+        }
+      ],
+      "peat_cited_sources": [
+        {
+          "source_id": "SRC-0125",
+          "article_id": "tryptophan-serotonin-aging",
+          "attribution_type": "explicitly_cited",
+          "canonical_citation": "Kasho (1998). Serotonin enhances the production of type IV collagen by human mesangial cells. Kidney international.",
+          "pmid": "9767524",
+          "doi": "10.1046/j.1523-1755.1998.00114.x",
+          "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9767524/",
+          "retrieval_status": "abstract_only",
+          "source_findings_summary": "In vitro cellular study by Kasho et al. (Kidney International, 1998) demonstrating that serotonin (5-HT) stimulates type IV collagen mRNA and protein production by cultured human glomerular mesangial cells via 5-HT2A receptors (blocked by ketanserin and sarpogrelate, not ondansetron), mediated by membrane protein kinase C (PKC) activation and subsequent elevation of active transforming growth factor-beta (TGF-beta) bioactivity (abolished by anti-TGF-beta antibody and calphostin C). Notes higher plasma 5-HT in diabetic patients and suggests 5-HT/5-HT2A signaling may contribute to glomerular mesangial matrix expansion in diabetic nephropathy."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0118",
+      "canonical_statement": "Serotonin activates glycolysis, increasing lactic acid formation, and excess lactic acid impairs efficient cellular energy production by interfering with mitochondrial respiration.",
+      "claim_type": "mechanistic",
+      "biological_context": "rodent_experimental",
+      "proposed_mechanism": "Serotonin shifts glucose catabolism toward anaerobic glycolysis and lactate accumulation, which in turn inhibits mitochondrial oxidative phosphorylation.",
+      "citation_rollup": "mixed",
+      "first_asserted_date": "2000–2009",
+      "date_precision": "date_range",
+      "date_provenance": "Earliest Wayback verified in lactate (latest ref: 2008, copyright: 2006, Wayback: 2009-08-03); also asserted in 1 other article(s).",
+      "occurrences": [
+        {
+          "article_id": "serotonin-depression-aggression",
+          "paragraph_index": 30,
+          "occurrence_role": "thesis_assertion",
+          "verbatim_quote": "Serotonin activates glycolysis, forming lactic acid.",
+          "local_proposed_mechanism": null,
+          "attribution_status": "bibliography_inferred",
+          "attribution_note": "Directly matched to ref 4 (Koren-Schwartzer et al., 1994), showing serotonin injection in rats stimulates brain phosphofructokinase/anaerobic glycolysis and markedly increases brain lactate."
+        },
+        {
+          "article_id": "serotonin-depression-aggression",
+          "paragraph_index": 30,
+          "occurrence_role": "adduced_evidence",
+          "verbatim_quote": "Excess lactic acid tends to decrease efficient energy production by interfering with mitochondrial respiration.",
+          "local_proposed_mechanism": "Lactic acid interferes with mitochondrial oxidative respiration.",
+          "attribution_status": "asserted_bare",
+          "attribution_note": "Asserted bare without citation."
+        },
+        {
+          "article_id": "lactate",
+          "paragraph_index": 41,
+          "occurrence_role": "thesis_assertion",
+          "verbatim_quote": "but the dietary protein shouldn't provide an excess of tryptophan, because of tryptophan's role as serotonin precursor--serotonin increases inflammation and glycolysis (Koren-Schwartzer, et al., 1994).",
+          "local_proposed_mechanism": "Excess dietary tryptophan elevates serotonin synthesis, and serotonin directly stimulates glycolysis (lowering ATP and raising lactate) and promotes inflammation.",
+          "attribution_status": "explicitly_cited",
+          "attribution_note": "Explicitly cites Koren-Schwartzer et al. (1994) (ref 31, Gen Pharmacol 25(6):1257-62, serotonin-induced decrease in brain ATP and stimulation of anaerobic glycolysis). Bottom bibliography ref 2 (Assouline-Cohen et al. 1998) also supports serotonin-driven glycolysis (captured in adduced evidence)."
+        },
+        {
+          "article_id": "lactate",
+          "paragraph_index": 41,
+          "occurrence_role": "adduced_evidence",
+          "verbatim_quote": "serotonin increases inflammation and glycolysis",
+          "local_proposed_mechanism": "Serotonin activates membrane-skeleton-bound phosphofructokinase to sharply elevate glycolysis and lactate production.",
+          "attribution_status": "bibliography_inferred",
+          "attribution_note": "Directly supported by bottom bibliography ref 2 (Assouline-Cohen et al. 1998, Mol Genet Metab 63(3):235-8, serotonin activates erythrocyte phosphofructokinase and strikes a large increase in lactate)."
+        }
+      ],
+      "peat_cited_sources": [
+        {
+          "source_id": "SRC-0004",
+          "article_id": "serotonin-depression-aggression",
+          "attribution_type": "bibliography_inferred",
+          "canonical_citation": "Koren-Schwartzer (1994). Serotonin-induced decrease in brain ATP, stimulation of brain anaerobic glycolysis and elevation of plasma hemoglobin; the protective action of calmodulin antagonists. General Pharmacology: The Vascular System.",
+          "pmid": "7875554",
+          "doi": "10.1016/0306-3623(94)90147-3",
+          "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7875554/",
+          "retrieval_status": "abstract_only",
+          "source_findings_summary": "Verified peer-reviewed PubMed abstract (PMID 7875554; paywalled on ScienceDirect, OpenAlex is_oa=false). Koren-Schwartzer et al. (1994) injected serotonin (5-HT) systemically into rats and observed a marked fall in brain ATP with increased inorganic phosphate (Pi), significant enhancement of brain cytosolic phosphofructokinase (PFK) activity, marked elevation of brain lactate (anaerobic glycolysis), decreased brain glucose 1,6-bisphosphate (with fructose 2,6-bisphosphate unchanged), and elevated plasma hemoglobin reflecting erythrocyte lysis. Crucially, the authors explicitly described these brain metabolic alterations as 'characteristic for cerebral ischemia' and showed all changes were prevented by phenothiazine calmodulin antagonists (trifluoperazine or thioridazine). The study did not measure isolated mitochondrial respiratory enzymes, liver bioenergetics, estrogen effects, or excitotoxic neuronal death."
+        },
+        {
+          "source_id": "SRC-0004",
+          "article_id": "lactate",
+          "attribution_type": "explicitly_cited",
+          "canonical_citation": "Koren-Schwartzer (1994). Serotonin-induced decrease in brain ATP, stimulation of brain anaerobic glycolysis and elevation of plasma hemoglobin; the protective action of calmodulin antagonists. General Pharmacology: The Vascular System.",
+          "pmid": "7875554",
+          "doi": "10.1016/0306-3623(94)90147-3",
+          "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7875554/",
+          "retrieval_status": "abstract_only",
+          "source_findings_summary": "Verified peer-reviewed PubMed abstract (PMID 7875554; paywalled on ScienceDirect, OpenAlex is_oa=false). Koren-Schwartzer et al. (1994) injected serotonin (5-HT) systemically into rats and observed a marked fall in brain ATP with increased inorganic phosphate (Pi), significant enhancement of brain cytosolic phosphofructokinase (PFK) activity, marked elevation of brain lactate (anaerobic glycolysis), decreased brain glucose 1,6-bisphosphate (with fructose 2,6-bisphosphate unchanged), and elevated plasma hemoglobin reflecting erythrocyte lysis. Crucially, the authors explicitly described these brain metabolic alterations as 'characteristic for cerebral ischemia' and showed all changes were prevented by phenothiazine calmodulin antagonists (trifluoperazine or thioridazine). The study did not measure isolated mitochondrial respiratory enzymes, liver bioenergetics, estrogen effects, or excitotoxic neuronal death."
+        },
+        {
+          "source_id": "SRC-1010",
+          "article_id": "lactate",
+          "attribution_type": "bibliography_inferred",
+          "canonical_citation": "Assouline-Cohen (1998). Activation of membrane skeleton-bound phosphofructokinase in erythrocytes induced by serotonin. Molecular genetics and metabolism.",
+          "pmid": "9608547",
+          "doi": "10.1006/mgme.1997.2673",
+          "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9608547/",
+          "retrieval_status": "pending",
+          "source_findings_summary": null
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0426",
+      "canonical_statement": "Fatigue, stress, crowding, fright, poisoning, malnutrition, injury, and excess estrogen cause massive tissue edema and water retention in living animals—increasing body weight without increasing protein content—while accelerating the breakdown of fats and proteins.",
+      "claim_type": "physiological",
+      "biological_context": "mammalian_general",
+      "proposed_mechanism": "Physiological stress and estrogen promote tissue edema/water-holding capacity while accelerating catabolic fat and protein breakdown.",
+      "citation_rollup": "mixed",
+      "first_asserted_date": "2005–2014",
+      "date_precision": "date_range",
+      "date_provenance": "Earliest Wayback verified in meat-physiology-stress (latest ref: 2005, copyright: 2006, Wayback: 2014-02-13).",
+      "occurrences": [
+        {
+          "article_id": "meat-physiology-stress",
+          "paragraph_index": 8,
+          "occurrence_role": "thesis_assertion",
+          "verbatim_quote": "Everything that causes water retention and tissue swelling in the living animal, that is, every kind of stress, fatigue, poisoning, malnutrition and injury, will make the animal gain weight, without consuming expensive nutritious food. Crowding, fright, and other suffering increase water retention and accelerate the breakdown of fats and proteins.",
+          "local_proposed_mechanism": "Physiological stress and estrogen promote tissue edema/water-holding capacity while accelerating catabolic fat and protein breakdown.",
+          "attribution_status": "bibliography_inferred",
+          "attribution_note": "No inline citation; bibliography contains Hambrecht et al. (2004, ref 15, preslaughter stress and pork quality), Young et al. (2004, ref 55, chicken breast water-holding capacity), Sternberg & Pascoe-Dawson (1959, ref 46, catabolic action of estrogens), and Kuchar et al. (1982, duplicate refs 24 & 25, androgen/estrogen effects on rat food intake and body weight)."
+        },
+        {
+          "article_id": "meat-physiology-stress",
+          "paragraph_index": 5,
+          "occurrence_role": "adduced_evidence",
+          "verbatim_quote": "Muscle physiologists and endocrine physiologists know that fatigue, stress and excess estrogen can cause the tissues to swell hugely, increasing their weight and water content without increasing their protein content.",
+          "local_proposed_mechanism": null,
+          "attribution_status": "bibliography_inferred",
+          "attribution_note": "No inline citation; matched to Sternberg & Pascoe-Dawson (1959, ref 46) and Kuchar et al. (1982, refs 24 & 25)."
+        },
+        {
+          "article_id": "meat-physiology-stress",
+          "paragraph_index": 6,
+          "occurrence_role": "adduced_evidence",
+          "verbatim_quote": "As soon as cheap synthetic estrogens, such as DES, became available in the 1940s, their use in animals was promoted because it was clear that they caused massive water retention.",
+          "local_proposed_mechanism": null,
+          "attribution_status": "asserted_bare",
+          "attribution_note": "Asserted bare without inline or bibliography citation."
+        }
+      ],
+      "peat_cited_sources": [
+        {
+          "source_id": "SRC-0385",
+          "article_id": "meat-physiology-stress",
+          "attribution_type": "bibliography_inferred",
+          "canonical_citation": "Hambrecht (2004). Preslaughter stress and muscle energy largely determine pork quality at two commercial processing plants. Journal of animal science.",
+          "pmid": "15144080",
+          "doi": "10.2527/2004.8251401x",
+          "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/15144080/",
+          "retrieval_status": "abstract_only",
+          "source_findings_summary": "Hambrecht et al. (2004, J Anim Sci) exposed 192 crossbred halothane-free pigs at two commercial plants to minimal vs high immediate preslaughter stress. High preslaughter stress increased blood cortisol and lactate, raised 30-min muscle temperature, lowered 30-min muscle pH, raised ultimate pH, decreased muscle glycolytic potential, and significantly IMPAIRED pork water-holding capacity, increasing drip losses by 56% (with blood lactate and glycolytic potential accounting for 52% of drip-loss variation)."
+        },
+        {
+          "source_id": "SRC-0386",
+          "article_id": "meat-physiology-stress",
+          "attribution_type": "bibliography_inferred",
+          "canonical_citation": "Kuch (1982). The effect of androgen and estrogen on food intake and body weight in rats--age dependency. Endokrinologie.",
+          "pmid": "7166161",
+          "doi": null,
+          "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7166161/",
+          "retrieval_status": "abstract_only",
+          "source_findings_summary": "Kuchar et al. (1982, Endokrinologie) tested age-dependent effects of androgen (nandrolone) in female Wistar rats and estrogen (estradiol) in male Wistar rats over 20–25 days. Androgen increased weight gains and body weight in post-weaning female rats. Conversely, estrogen treatment in male rats caused marked decreases in weight gain after weaning and frank BODY WEIGHT LOSS in older rats (significantly lower body weight than controls on day 20, worsening with age), alongside substantially decreased food intake. Authors inferred primary anabolic (androgen) and catabolic (estrogen) actions secondarily altering food intake."
+        },
+        {
+          "source_id": "SRC-0387",
+          "article_id": "meat-physiology-stress",
+          "attribution_type": "bibliography_inferred",
+          "canonical_citation": "STERNBERG (1959). Studies on the mechanism of the catabolic action of estrogens. Revue canadienne de biologie.",
+          "pmid": "13646238",
+          "doi": null,
+          "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/13646238/",
+          "retrieval_status": "metadata_only",
+          "source_findings_summary": "Bibliographic indexing confirmed in PubMed/MEDLINE (PMID 13646238): Sternberg J & Pascoe-Dawson E (1959), 'Studies on the mechanism of the catabolic action of estrogens', Revue canadienne de biologie 18(1):23-52. No abstract is indexed in PubMed, no DOI/PMCID exists, and no digitized abstract or full text could be retrieved across OpenAlex, Europe PMC, Internet Archive, HathiTrust, or web searches."
+        },
+        {
+          "source_id": "SRC-0388",
+          "article_id": "meat-physiology-stress",
+          "attribution_type": "bibliography_inferred",
+          "canonical_citation": "Young (2004). Water-holding capacity in chicken breast muscle is enhanced by pyruvate and reduced by creatine supplements. Poultry science.",
+          "pmid": "15049492",
+          "doi": "10.1093/ps/83.3.400",
+          "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/15049492/",
+          "retrieval_status": "abstract_only",
+          "source_findings_summary": "Young, Karlsson & Henckel (2004, Poultry Science) noted that commercial preslaughter feed withdrawal and transport stress deplete chicken glycogen and harm meat quality. Supplementing female Ross 208 broilers via drinking water during fasting with pyruvate + glucose (42 h) raised 45-min postmortem pH (+0.25) and ENHANCED water-holding capacity (reducing breast muscle drip loss 50–65%), whereas creatine + glucose lowered 3–4 h pH and increased drip loss 51–137%."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0474",
+      "canonical_statement": "The Gompertzian Law of Tumor Growth widely used in oncology to guide post-surgical chemotherapy and radiation was inappropriately extrapolated from human actuarial mortality (Gompertz 1825) and rests on minimal animal evidence (Laird's 1964 analysis of only 19 tumors from 10 mice, 8 rats, and 1 rabbit).",
+      "claim_type": "historical_institutional",
+      "biological_context": "institutional_historical",
+      "proposed_mechanism": null,
+      "citation_rollup": "always_cited",
+      "first_asserted_date": "2012–2013",
+      "date_precision": "date_range",
+      "date_provenance": "Earliest Wayback verified in cancer-disorder-energy (latest ref: 2012, copyright: 2006, Wayback: 2013-07-02).",
+      "occurrences": [
+        {
+          "article_id": "cancer-disorder-energy",
+          "paragraph_index": 0,
+          "occurrence_role": "thesis_assertion",
+          "verbatim_quote": "Gompertz' reasoning that the probability of a person's dying increases with age has nothing to do with cancer cells, and there is very little evidence that his law of growth is useful for describing tumors. Laird's evidence consisted of 19 tumor samples, taken from 10 mice, 8 rats, and a rabbit. Her suggestion that the continuing deceleration of the growth rate might represent a natural growth regulating process wasn't influential, but her use of an actuarial formula, suggesting certain properties of cancer cells, has been extremely influential.",
+          "local_proposed_mechanism": null,
+          "attribution_status": "explicitly_cited",
+          "attribution_note": "Explicitly discusses Benjamin Gompertz (1825, inline only) and A.K. Laird (1964, matched to ref 25 Br J Cancer 1964 and companion ref 24 ANL Rep 1963, both titled 'Dynamics of tumor growth')."
+        }
+      ],
+      "peat_cited_sources": [
+        {
+          "source_id": "SRC-0576",
+          "article_id": "cancer-disorder-energy",
+          "attribution_type": "explicitly_cited",
+          "canonical_citation": "LAIRD (1963). DYNAMICS OF TUMOR GROWTH. ANL-6723. ANL.",
+          "pmid": "14131019",
+          "doi": null,
+          "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/14131019/",
+          "retrieval_status": "metadata_only",
+          "source_findings_summary": "PubMed PMID 14131019 indexes Anna K. Laird's May 1963 Argonne National Laboratory technical report ('Dynamics of tumor growth. ANL-6723', pp. 216–222 in the Biological and Medical Research Division Semiannual Report), a precursor to her 1964 British Journal of Cancer paper, with no PubMed abstract and no retrievable open-access full text of pp. 216–222 across OSTI, HathiTrust, UNT Digital Library, or Internet Archive."
+        },
+        {
+          "source_id": "SRC-0577",
+          "article_id": "cancer-disorder-energy",
+          "attribution_type": "explicitly_cited",
+          "canonical_citation": "LAIRD (1964). DYNAMICS OF TUMOR GROWTH. British journal of cancer.",
+          "pmid": "14219541",
+          "doi": "10.1038/bjc.1964.55",
+          "canonical_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2071101/",
+          "retrieval_status": "full_text",
+          "source_findings_summary": "Laird (1964, British Journal of Cancer 18(3):490–502, PMC2071101, open-access CC BY 4.0 scanned article) fit the Gompertz function to 19 published experimental tumor growth datasets ('19 examples of 12 different tumors'—transplanted and primary tumor series such as Walker 256, Ehrlich, Flexner-Jobling, Yoshida, Krebs-2, and Brown-Pearce—compiled across mice, rats, and rabbits). Laird concluded that continuous exponential deceleration described by the Gompertz curve is a general biological characteristic of tumor growth reflecting natural growth-regulating processes."
+        },
+        {
+          "source_id": "SRC-0578",
+          "article_id": "cancer-disorder-energy",
+          "attribution_type": "explicitly_cited",
+          "canonical_citation": "Benjamin Gompertz (1825)",
+          "pmid": null,
+          "doi": "10.1098/rstl.1825.0026",
+          "canonical_url": "https://doi.org/10.1098/rstl.1825.0026",
+          "retrieval_status": "full_text",
+          "source_findings_summary": "Benjamin Gompertz (1825, Philosophical Transactions of the Royal Society of London, Vol. 115, pp. 513–583, DOI 10.1098/rstl.1825.0026) derived a mathematical law of human adult mortality showing that the age-specific mortality hazard increases exponentially with age, establishing the Gompertz function for actuarial life contingencies and demography."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0015",
+      "canonical_statement": "Carbon dioxide protects against excessive serotonin release and supports pulmonary endothelial serotonin clearance, whereas hypocapnia triggers platelet serotonin release and impairs lung serotonin degradation.",
+      "claim_type": "physiological",
+      "biological_context": "mammalian_general",
+      "proposed_mechanism": "Adequate CO2 stabilizes platelet serotonin storage and pulmonary endothelial serotonin binding (proposed by Peat to enable indoleamine 2,3-dioxygenase clearance), whereas hypocapnia causes release and impaired clearance.",
+      "citation_rollup": "mixed",
+      "first_asserted_date": "2000–2006",
+      "date_precision": "date_range",
+      "date_provenance": "Earliest Wayback verified in tryptophan-serotonin-aging (latest ref: 2006, copyright: 2006, Wayback: 2006-07-16); also asserted in 4 other article(s).",
+      "occurrences": [
+        {
+          "article_id": "serotonin-disease-aging-inflammation",
+          "paragraph_index": 30,
+          "occurrence_role": "thesis_assertion",
+          "verbatim_quote": "A lack of carbon dioxide makes platelets release their stored serotonin",
+          "local_proposed_mechanism": null,
+          "attribution_status": "asserted_bare",
+          "attribution_note": "Asserted bare without inline or bibliography citation."
+        },
+        {
+          "article_id": "tryptophan-serotonin-aging",
+          "paragraph_index": 34,
+          "occurrence_role": "thesis_assertion",
+          "verbatim_quote": "Carbon dioxide, high altitude, thyroid, progesterone, caffeine, aspirin, and decreased tryptophan consumption protect against excessive serotonin release.",
+          "local_proposed_mechanism": null,
+          "attribution_status": "asserted_bare",
+          "attribution_note": "Asserted without inline citation or matching CO2-serotonin reference in the bibliography."
+        },
+        {
+          "article_id": "serotonin-disease-aging-inflammation",
+          "paragraph_index": 30,
+          "occurrence_role": "adduced_evidence",
+          "verbatim_quote": "The lung can bind and destroy any excess serotonin that reaches it.",
+          "local_proposed_mechanism": "Pulmonary endothelial cells bind circulating serotonin, enabling indoleamine 2,3-dioxygenase to destroy it.",
+          "attribution_status": "asserted_bare",
+          "attribution_note": "Asserted bare; ref_index 4 (Bazarevich et al., 1976) concerns serotonin producing 'shock lung' syndrome rather than physiological pulmonary binding and IDO degradation of serotonin."
+        },
+        {
+          "article_id": "serotonin-disease-aging-inflammation",
+          "paragraph_index": 30,
+          "occurrence_role": "adduced_evidence",
+          "verbatim_quote": "and it probably has the same effect in the lung endothelial cells. Without being able to bind the serotonin, the enzyme (indoleamine 2,3-dioxygenase) would be unable to destroy it.",
+          "local_proposed_mechanism": "Without carbon dioxide, lung endothelial cells release or fail to bind serotonin, depriving indoleamine 2,3-dioxygenase of bound substrate.",
+          "attribution_status": "asserted_bare",
+          "attribution_note": "Asserted bare without inline or bibliography citation."
+        },
+        {
+          "article_id": "thyroid-insanities",
+          "paragraph_index": 52,
+          "occurrence_role": "thesis_assertion",
+          "verbatim_quote": "The simple availability of oxygen, and the ability to use it, are regulated by carbon dioxide and serotonin, which act in opposite directions. Carbon dioxide inhibits the release of serotonin.",
+          "local_proposed_mechanism": "Carbon dioxide acidifies cells, suppresses serotonin secretion, and opposes serotonin's impairment of oxygen delivery and utilization.",
+          "attribution_status": "bibliography_inferred",
+          "attribution_note": "Ref [79] (Kelly 1995) shows enhanced cerebrovascular hypercapnia response after central 5-HT depletion; direct cellular acidification/serotonin-inhibition claim is asserted without a specific matching reference."
+        },
+        {
+          "article_id": "thyroid-insanities",
+          "paragraph_index": 70,
+          "occurrence_role": "adduced_evidence",
+          "verbatim_quote": "Acetazolamide causes the tissues to retain carbon dioxide, and increased carbon dioxide acidifies cells, preventing serotonin secretion.",
+          "local_proposed_mechanism": null,
+          "attribution_status": "asserted_bare",
+          "attribution_note": "Explains acetazolamide's antipsychotic action via CO2 retention, cellular acidification, and inhibition of serotonin secretion."
+        },
+        {
+          "article_id": "co2",
+          "paragraph_index": 14,
+          "occurrence_role": "thesis_assertion",
+          "verbatim_quote": "A quick reduction of carbon dioxide caused by hyperventilation can provoke an epileptic seizure, and can increase muscle spasms and vascular leakiness, and (by releasing serotonin and histamine) contribute to inflammation and clotting disorders.",
+          "local_proposed_mechanism": "Rapid reduction of carbon dioxide via hyperventilation triggers release of serotonin and histamine, promoting systemic inflammation and clotting disorders.",
+          "attribution_status": "asserted_bare",
+          "attribution_note": "Asserted without inline or bibliographic citation in this article."
+        },
+        {
+          "article_id": "the-cancer-matrix",
+          "paragraph_index": 28,
+          "occurrence_role": "thesis_assertion",
+          "verbatim_quote": "For example, within a minute or two of hyperventilating, platelets release serotonin, and serotonin is a major promoter of collagen synthesis and fibrosis.",
+          "local_proposed_mechanism": "Hyperventilation lowers carbon dioxide (producing alkalosis/hypocapnia), triggering platelets to release serotonin within one to two minutes.",
+          "attribution_status": "asserted_bare",
+          "attribution_note": "Asserted without citation in this essay."
+        }
+      ],
+      "peat_cited_sources": [
+        {
+          "source_id": "SRC-0267",
+          "article_id": "thyroid-insanities",
+          "attribution_type": "bibliography_inferred",
+          "canonical_citation": "Kelly (1995). Enhanced cerebrovascular responsiveness to hypercapnia following depletion of central serotonergic terminals. Journal of cerebral blood flow and metabolism : official journal of the International Society of Cerebral Blood Flow and Metabolism.",
+          "pmid": "7790420",
+          "doi": "10.1038/jcbfm.1995.87",
+          "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7790420/",
+          "retrieval_status": "pending",
+          "source_findings_summary": null
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0065",
+      "canonical_statement": "Serotonin contributes to cerebral hypometabolism, defensive energy shutdown, and nerve damage in Alzheimer's disease and dementia.",
+      "claim_type": "mechanistic",
+      "biological_context": "human_clinical",
+      "proposed_mechanism": "Elevated serotonergic activity (reflected in harm-avoidance traits) suppresses cerebral energy expenditure as a hibernation-like defensive shutdown and elevates cortisol, impairing brain glucose metabolism and destroying neurons.",
+      "citation_rollup": "mixed",
+      "first_asserted_date": "2000–2012",
+      "date_precision": "date_range",
+      "date_provenance": "Earliest in serotonin-depression-aggression (floor Jul 2000, Wayback 2012-06-13); repeated in serotonin-disease-aging-inflammation.",
+      "occurrences": [
+        {
+          "article_id": "serotonin-depression-aggression",
+          "paragraph_index": 16,
+          "occurrence_role": "thesis_assertion",
+          "verbatim_quote": "There are good reasons for thinking that serotonin contributes to the nerve damage seen in multiple sclerosis and Alzheimer's disease.",
+          "local_proposed_mechanism": null,
+          "attribution_status": "bibliography_inferred",
+          "attribution_note": "Ref 13 (McEwen et al., 1997) links stress-released serotonin to hippocampal dendritic atrophy in rats and discusses implications for aging-related hippocampal atrophy and dementia."
+        },
+        {
+          "article_id": "serotonin-disease-aging-inflammation",
+          "paragraph_index": 25,
+          "occurrence_role": "adduced_evidence",
+          "verbatim_quote": "and high cortisol contributes to the altered glucose metabolism, and to the destruction of nerve cells.",
+          "local_proposed_mechanism": null,
+          "attribution_status": "asserted_bare",
+          "attribution_note": "Asserted bare without inline or bibliography citation."
+        },
+        {
+          "article_id": "serotonin-disease-aging-inflammation",
+          "paragraph_index": 25,
+          "occurrence_role": "adduced_evidence",
+          "verbatim_quote": "People with Cloninger's \"harm avoidance\" personality trait, which is closely associated with serotonin (Hansenne, et al., 1999), are more likely to develop dementia (Clément, et al., 2010).",
+          "local_proposed_mechanism": "High serotonin exposure increases stress susceptibility and cortisol elevation, impairing neuronal glucose-derived energy production and damaging nerve cells.",
+          "attribution_status": "explicitly_cited",
+          "attribution_note": "Explicitly cites Clément et al. (2010) [10] inline."
+        },
+        {
+          "article_id": "serotonin-disease-aging-inflammation",
+          "paragraph_index": 27,
+          "occurrence_role": "adduced_evidence",
+          "verbatim_quote": "The protective, defensive reactions involving serotonin's blocking of certain types of reaction to ordinary stresses, are similar to the effects of serotonin in hibernation and in Alzheimer's disease (Mamelak, 1997; Heininger, 2000; Perry, et al., 2002). In those extreme conditions, serotonin reduces energy expenditure, eliminating all brain functions except those needed for simple survival.",
+          "local_proposed_mechanism": "Serotonin suppresses metabolic energy expenditure as a defensive survival withdrawal response.",
+          "attribution_status": "explicitly_cited",
+          "attribution_note": "Explicitly cites Mamelak (1997) [51], Heininger (2000) [38], and Perry et al. (2002) [split across ref_index 56 (journal/year/pages) and ref_index 57 (title/authors)]. Note that tying these Alzheimer's hypometabolism hypotheses directly to serotonin is Peat's synthesis."
+        }
+      ],
+      "peat_cited_sources": [
+        {
+          "source_id": "SRC-0013",
+          "article_id": "serotonin-depression-aggression",
+          "attribution_type": "bibliography_inferred",
+          "canonical_citation": "McEwen (1997). Prevention of stress-induced morphological and cognitive consequences. European neuropsychopharmacology : the journal of the European College of Neuropsychopharmacology.",
+          "pmid": "9405958",
+          "doi": "10.1016/s0924-977x(97)00064-3",
+          "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9405958/",
+          "retrieval_status": "abstract_only",
+          "source_findings_summary": "Review of McEwen's rat model of chronic stress-induced hippocampal plasticity (3 weeks of repeated restraint stress), which causes suppression of 5-HT1A receptor binding, reversible atrophy of hippocampal CA3 pyramidal neuron dendrites, and impaired initial learning on a radial-arm maze. Tianeptine (10 mg/kg/day, then characterized as a serotonin uptake enhancer) prevented both CA3 dendritic atrophy and radial-maze learning impairment, whereas fluoxetine (10 mg/kg/day) and desipramine (10 mg/kg/day) had no protective effect (and were not reported to worsen atrophy or learning). Because phenytoin (an inhibitor of excitatory amino acid/glutamate release and actions) also blocked stress- and corticosterone-induced CA3 atrophy, the authors hypothesized that stress-released serotonin interacts pre- or post-synaptically with glutamate on CA3 dendrites, and discussed potential implications for age-related cognitive decline and dementia risk."
+        },
+        {
+          "source_id": "SRC-0038",
+          "article_id": "serotonin-disease-aging-inflammation",
+          "attribution_type": "explicitly_cited",
+          "canonical_citation": "Cl (2010). [Personality and risk of dementia]. Psychologie & neuropsychiatrie du vieillissement.",
+          "pmid": "21147663",
+          "doi": "10.1684/pnv.2010.0227",
+          "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/21147663/",
+          "retrieval_status": "pending",
+          "source_findings_summary": null
+        },
+        {
+          "source_id": "SRC-0066",
+          "article_id": "serotonin-disease-aging-inflammation",
+          "attribution_type": "explicitly_cited",
+          "canonical_citation": "Heininger (2000). A unifying hypothesis of Alzheimer's disease. IV. Causation and sequence of events. Reviews in the neurosciences.",
+          "pmid": "11065271",
+          "doi": "10.1515/revneuro.2000.11.s1.213",
+          "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/11065271/",
+          "retrieval_status": "pending",
+          "source_findings_summary": null
+        },
+        {
+          "source_id": "SRC-0078",
+          "article_id": "serotonin-disease-aging-inflammation",
+          "attribution_type": "explicitly_cited",
+          "canonical_citation": "Mamelak (1997). Neurodegeneration, sleep, and cerebral energy metabolism: a testable hypothesis. Journal of geriatric psychiatry and neurology.",
+          "pmid": "9100156",
+          "doi": "10.1177/089198879701000106",
+          "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9100156/",
+          "retrieval_status": "pending",
+          "source_findings_summary": null
+        },
+        {
+          "source_id": "SRC-0083",
+          "article_id": "serotonin-disease-aging-inflammation",
+          "attribution_type": "explicitly_cited",
+          "canonical_citation": "Perry (2002). Comparative biology and pathology of oxidative stress in Alzheimer and other neurodegenerative diseases: beyond damage and response. Comparative biochemistry and physiology. Toxicology & pharmacology : CBP.",
+          "pmid": "12458179",
+          "doi": "10.1016/s1532-0456(02)00119-9",
+          "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/12458179/",
+          "retrieval_status": "pending",
+          "source_findings_summary": null
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0445",
+      "canonical_statement": "Saturated fatty acids inhibit stress-hormone secretion and terminate stress reactions, whereas polyunsaturated fatty acids (PUFAs) stimulate stress hormones (ACTH, cortisol, adrenaline, glucagon, prolactin) and lipolysis, making the stress response self-amplifying.",
+      "claim_type": "physiological",
+      "biological_context": "mammalian_general",
+      "proposed_mechanism": "Free saturated fatty acids exert negative feedback inhibiting adrenaline and adrenal steroid production (keeping stress self-limiting), whereas mobilized free PUFAs (linoleic and arachidonic acids) stimulate ACTH, cortisol, adrenaline, glucagon, and prolactin, driving further lipolysis in a self-amplifying vicious circle.",
+      "citation_rollup": "always_bare",
+      "first_asserted_date": "2006–2008",
+      "date_precision": "date_range",
+      "date_provenance": "Earliest Wayback verified in unsuitablefats (latest ref: 2006, copyright: 2006, Wayback: 2008-02-06); also asserted in 2 other article(s).",
+      "occurrences": [
+        {
+          "article_id": "fats-functions-malfunctions",
+          "paragraph_index": 0,
+          "occurrence_role": "thesis_assertion",
+          "verbatim_quote": "Saturated fatty acids terminate the stress reactions, polyunsaturated fatty acids amplify them.",
+          "local_proposed_mechanism": "Free saturated fatty acids exert negative feedback inhibiting adrenaline and adrenal steroid production (keeping stress self-limiting), whereas mobilized free PUFAs (linoleic and arachidonic acids) stimulate ACTH, cortisol, adrenaline, glucagon, and prolactin, driving further lipolysis in a self-amplifying vicious circle.",
+          "attribution_status": "asserted_bare",
+          "attribution_note": "Asserted bare in the article's opening summary and elaborated mechanistically in the fasting/stress section without citing a primary source."
+        },
+        {
+          "article_id": "fats-functions-malfunctions",
+          "paragraph_index": 0,
+          "occurrence_role": "adduced_evidence",
+          "verbatim_quote": "In good health, especially in children, the stress hormones are produced only in the amount needed, because of negative feedback from the free saturated fatty acids, which inhibit the production of adrenalin and adrenal steroids, and eating protein and carbohydrate will quickly end the stress. But when the fat stores contain mainly PUFA, the free fatty acids in the serum will be mostly linoleic acid and arachidonic acid, and smaller amounts of other unsaturated fatty acids. These PUFA stimulate the stress hormones, ACTH, cortisol, adrenaline, glucagon, and prolactin, which increase lipolysis, producing more fatty acids in a vicious circle. In the relative absence of PUFA, the stress reaction is self limiting, but under the influence of PUFA, the stress response becomes self-amplifying.",
+          "local_proposed_mechanism": "Free saturated fatty acids provide negative feedback on adrenal/sympathetic stress hormones, whereas linoleic and arachidonic acids stimulate pituitary/adrenal/pancreatic stress hormones and further lipolysis.",
+          "attribution_status": "asserted_bare",
+          "attribution_note": "Detailed physiological elaboration asserted without inline citation or specific bibliography match."
+        },
+        {
+          "article_id": "fats-functions-malfunctions",
+          "paragraph_index": 0,
+          "occurrence_role": "adduced_evidence",
+          "verbatim_quote": "The physical and functional properties of saturated fatty acids and polyunsaturated fatty acids (PUFA) are as different from each other as day is from night. The different fatty acids are directly involved, very often with opposite effects, in cell division and growth, cell stability and dissolution, the organization of cells, tissues, and organs, the regulation of pituitary hormones, adrenalin and sympathetic nervous activation, histamine and serotonin synthesis, adrenal cortex hormones, thyroid hormones, testosterone, estrogen, activators of the immune system and inflammation (cytokines), autoimmune diseases, detoxification, obesity, diabetes, puberty, epilepsy, Parkinson's disease, other degenerative nerve diseases and Alzheimer's disease, cancer, heart failure, atherosclerosis, and strokes. In each of these situations, the PUFA have harmful effects.",
+          "local_proposed_mechanism": null,
+          "attribution_status": "asserted_bare",
+          "attribution_note": "Programmatic summary asserting systematically opposite physiological and pathological effects of SFAs vs PUFAs across endocrine, immune, neurological, metabolic, and cardiovascular systems without inline citation."
+        },
+        {
+          "article_id": "cancer-disorder-energy",
+          "paragraph_index": 0,
+          "occurrence_role": "thesis_assertion",
+          "verbatim_quote": "The polyunsaturated fats directly stimulate the stress hormones, activate the excitatory amino acid signals, and directly excite cells, while the saturated fats have opposite effects, and are anti-inflammatory, and also don't interfere with mitochondrial function.",
+          "local_proposed_mechanism": "Polyunsaturated fats directly stimulate stress hormones, activate excitatory amino acid signaling, and excite cells, whereas saturated fats exert opposite anti-inflammatory effects without impairing mitochondrial respiration.",
+          "attribution_status": "asserted_bare",
+          "attribution_note": "Asserted bare in the dietary-cancer section; matches identical thesis extracted from fats-functions-malfunctions."
+        },
+        {
+          "article_id": "unsuitablefats",
+          "paragraph_index": 17,
+          "occurrence_role": "thesis_assertion",
+          "verbatim_quote": "Another situation in which fatty acids participate in a positive feedback system is the stress reaction, in which the released fatty acids impair mitochondrial energy production, increasing the stress and leading to further release of fatty acids.",
+          "local_proposed_mechanism": "Fatty acids released during stress impair mitochondrial energy production, deepening the stress state and triggering further free fatty acid release in a positive feedback loop.",
+          "attribution_status": "asserted_bare",
+          "attribution_note": "Asserted directly without citation in para 17."
+        }
+      ],
+      "peat_cited_sources": []
+    },
+    {
+      "claim_id": "CLM-0378",
+      "canonical_statement": "Pro-cholinergic cholinesterase-inhibiting drugs promoted for Alzheimer's disease (such as Tacrine/tetrahydroaminoacridine and current anticholinesterases) fail to slow dementia, impair cognition in both brain-injured and normal subjects, and cause serious toxicities including liver damage and nitric-oxide-mediated myopathy; drugs intended to increase acetylcholine (e.g., bethanechol, benzpyrinium) should be avoided.",
+      "claim_type": "pharmacological",
+      "biological_context": "human_clinical",
+      "proposed_mechanism": "Inactivating cholinesterase causes acetylcholine accumulation, mimicking inescapable stress/learned helplessness and stimulating excessive nitric oxide formation that damages muscle and neural tissues.",
+      "citation_rollup": "mixed",
+      "first_asserted_date": "2000–2016",
+      "date_precision": "date_range",
+      "date_provenance": "Earliest Wayback verified in dark-side-of-stress-learned-helplessness (latest ref: none, copyright: 2000, Wayback: 2016-02-04).",
+      "occurrences": [
+        {
+          "article_id": "dark-side-of-stress-learned-helplessness",
+          "paragraph_index": 1,
+          "occurrence_role": "thesis_assertion",
+          "verbatim_quote": "Drugs to increase the stimulating effects of acetylcholine in the brain (by inactivating cholinesterase) were promoted as treatment for Alzheimer's disease. Although herbal inhibitors were well known, profitable new drugs, starting with Tacrine, were put into use. It was soon evident that Tacrine was causing serious liver damage, but wasn't slowing the rate of mental deterioration.",
+          "local_proposed_mechanism": "Inactivating cholinesterase causes acetylcholine accumulation, mimicking inescapable stress/learned helplessness and stimulating excessive nitric oxide formation that damages muscle and neural tissues.",
+          "attribution_status": "asserted_bare",
+          "attribution_note": "Tacrine hepatotoxicity and lack of clinical efficacy in Alzheimer's asserted bare; experimental cognitive impairment and myopathy are cited in adduced_evidence."
+        },
+        {
+          "article_id": "dark-side-of-stress-learned-helplessness",
+          "paragraph_index": 1,
+          "occurrence_role": "adduced_evidence",
+          "verbatim_quote": "This kind of experiment would suggest that the anticholinesterase drugs still being used for Alzheimer's disease treatment aren't biologically helpful.",
+          "local_proposed_mechanism": null,
+          "attribution_status": "explicitly_cited",
+          "attribution_note": "Infers from physostigmine inducing learned helplessness in Anisman et al. (1981) that Alzheimer's anticholinesterase drugs are biologically unhelpful."
+        },
+        {
+          "article_id": "dark-side-of-stress-learned-helplessness",
+          "paragraph_index": 1,
+          "occurrence_role": "adduced_evidence",
+          "verbatim_quote": "In 1997, a group (Pike, et al.) created brain injuries in rats to test the idea that a cholinesterase inhibitor would improve their recovery and ability to move through a maze. They found instead that it reduced the cognitive ability of both the injured and normal rats.",
+          "local_proposed_mechanism": null,
+          "attribution_status": "explicitly_cited",
+          "attribution_note": "Tetrahydroaminoacridine (Tacrine) impaired Morris water maze cognition in both brain-injured and sham-injured rats."
+        },
+        {
+          "article_id": "dark-side-of-stress-learned-helplessness",
+          "paragraph_index": 1,
+          "occurrence_role": "adduced_evidence",
+          "verbatim_quote": "Hypothyroidism and excess cholinergic tone have many similarities, including increased formation of nitric oxide, so that similar symptoms, such as muscle inflammation, can be produced by cholinesterase inhibitors such as Tacrine, by increased nitric oxide, or by simple hypothyroidism (Jeyarasasingam, et al., 2000; Franco, et al., 2006).",
+          "local_proposed_mechanism": null,
+          "attribution_status": "explicitly_cited",
+          "attribution_note": "Tacrine induces rat skeletal myopathy via a nitric-oxide-dependent mechanism."
+        },
+        {
+          "article_id": "dark-side-of-stress-learned-helplessness",
+          "paragraph_index": 1,
+          "occurrence_role": "adduced_evidence",
+          "verbatim_quote": "And, obviously, drugs that are intended to increase the effects of nitric oxide (asparagine, zildenafil/Viagra, minoxidil/Rogaine) and acetylcholine (bethanechol, benzpyrinium, etc.) should be avoided.",
+          "local_proposed_mechanism": null,
+          "attribution_status": "asserted_bare",
+          "attribution_note": "Recommends avoiding cholinomimetic/anticholinesterase drugs such as bethanechol and benzpyrinium."
+        }
+      ],
+      "peat_cited_sources": [
+        {
+          "source_id": "SRC-0209",
+          "article_id": "dark-side-of-stress-learned-helplessness",
+          "attribution_type": "explicitly_cited",
+          "canonical_citation": "Anisman, et al., 1981 (embedded in body_paragraphs[1] REFERENCES: Psychopharmacology (Berl). 1981;74(1):81-7.)",
+          "pmid": "6791211",
+          "doi": "10.1007/BF00431762",
+          "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/6791211/",
+          "retrieval_status": "abstract_only",
+          "source_findings_summary": "Anisman, Glazier & Sklar (1981, Psychopharmacology) examined acetylcholine involvement in inescapable-shock escape interference in mice. The anticholinesterase physostigmine mimicked inescapable shock by disrupting escape only when escape was delayed by 6 s (requiring sustained active motor responding), not when immediate escape was available. Central scopolamine hydrobromide—but not peripheral scopolamine methylbromide—antagonized both physostigmine and inescapable-shock deficits. Authors argued the deficit reflected non-associative motor disruption rather than cognitive decline."
+        },
+        {
+          "source_id": "SRC-0210",
+          "article_id": "dark-side-of-stress-learned-helplessness",
+          "attribution_type": "explicitly_cited",
+          "canonical_citation": "Pike (1997). Effect of tetrahydroaminoacridine, a cholinesterase inhibitor, on cognitive performance following experimental brain injury. Journal of neurotrauma.",
+          "pmid": "9475371",
+          "doi": "10.1089/neu.1997.14.897",
+          "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9475371/",
+          "retrieval_status": "abstract_only",
+          "source_findings_summary": "Pike et al. (1997, J Neurotrauma) administered daily IP tetrahydroaminoacridine (THA / tacrine; 0, 1, 3, or 9 mg/kg) for 15 days starting 24 h after moderate fluid-percussion TBI or sham injury in Sprague-Dawley rats. Chronic THA produced dose-related impairment of Morris water maze performance in both TBI and sham rats (1 and 3 mg/kg impaired maze performance without slowing swim speed). Authors concluded THA is not supported for post-TBI cognitive deficits, while noting background evidence of post-TBI cholinergic deficits and other cholinomimetics improving rat TBI cognition."
+        },
+        {
+          "source_id": "SRC-0211",
+          "article_id": "dark-side-of-stress-learned-helplessness",
+          "attribution_type": "explicitly_cited",
+          "canonical_citation": "Jeyarasasingam, et al., 2000 (embedded in body_paragraphs[1] REFERENCES: Neuroreport. 2000 Apr 27;11(6):1173-6. Tacrine, a reversible acetylcholinesterase inhibitor, induces myopathy; and J Pharmacol Exp Ther. 2000 Oct;295(1):314-20. Nitric oxide is involved in acetylcholinesterase inhibitor-induced myopathy in rats. Jeyarasasingam G, Yeluashvili M, Quik M.)",
+          "pmid": "10817586",
+          "doi": "10.1097/00001756-200004270-00006",
+          "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/10817586/",
+          "retrieval_status": "abstract_only",
+          "source_findings_summary": "Peat's citation bundles two companion 2000 rat papers by Jeyarasasingam, Yeluashvili & Quik: (1) Neuroreport 11(6):1173-6 (PMID 10817586, DOI 10.1097/00001756-200004270-00006) showed high-dose tacrine (7.5 mg/kg twice daily = 15 mg/kg/day) produced a 20- and 30-fold increase in degenerating leg and diaphragm muscle fibers in rats, significantly attenuated by the NOS inhibitor L-NAME; (2) J Pharmacol Exp Ther 295(1):314-20 (PMID 10991996) showed the organophosphate AChE inhibitor paraoxon caused a 90-fold rise in degenerating rat muscle fibers via excessive neuromuscular nicotinic receptor stimulation, reduced ~80% by L-NAME or the nNOS inhibitor 7-nitroindazole."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0458",
+      "canonical_statement": "Estrogen mimics stress by increasing lipolysis and circulating DHA (higher in women than in men), and—together with age-accumulated brain DHA and its neuroprostane breakdown products—drives Alzheimer's disease and dementia (accounting for the 2-to-3-fold higher incidence in women and higher estrogen in demented men).",
+      "claim_type": "clinical_outcome",
+      "biological_context": "human_clinical",
+      "proposed_mechanism": "Estrogen stimulates lipolysis and raises serum/tissue DHA while mimicking PUFA cellular actions (water and calcium uptake); brain DHA accumulation and peroxidation into neuroprostanes promote neurodegeneration and dementia.",
+      "citation_rollup": "mixed",
+      "first_asserted_date": "2011–2013",
+      "date_precision": "date_range",
+      "date_provenance": "Earliest Wayback verified in fats-functions-malfunctions (latest ref: 2011, copyright: 2006, Wayback: 2013-07-02).",
+      "occurrences": [
+        {
+          "article_id": "fats-functions-malfunctions",
+          "paragraph_index": 0,
+          "occurrence_role": "thesis_assertion",
+          "verbatim_quote": "Long before the Women's Health Initiative reported in 2002 that the use of estrogen increased the risk of dementia, it was known that the incidence of Alzhemer's disease was 2 or 3 times higher in women than in men. Men with Alzheimer's disease have higher levels of estrogen than normal men (Geerlings, et al., 2006). The amount of DHA in the brain (and other tissues) increases with aging, and its breakdown products, including neuroprostanes, are associated with dementia. Higher levels of DHA and total PUFA are found in the plasma of demented patients (Laurin, et al., 2003).",
+          "local_proposed_mechanism": "Estrogen stimulates lipolysis and raises serum/tissue DHA while mimicking PUFA cellular actions (water and calcium uptake); brain DHA accumulation and peroxidation into neuroprostanes promote neurodegeneration and dementia.",
+          "attribution_status": "explicitly_cited",
+          "attribution_note": "Explicitly cites Geerlings et al. 2006 (ref 29), Laurin et al. 2003 (ref 45), and the Women's Health Initiative 2002 report (inline only)."
+        },
+        {
+          "article_id": "fats-functions-malfunctions",
+          "paragraph_index": 0,
+          "occurrence_role": "adduced_evidence",
+          "verbatim_quote": "Women are known to have a greater susceptibility than men to lipolysis, with higher levels of free fatty acids in the serum and liver, because of the effects of estrogen and related hormones. Women on average have more DHA circulating in the serum than men (Giltay, et al., 2004; McNamara, et al., 2008; Childs, et al., 2008). This highly unsaturated fatty acid is the first to be liberated from the fat stores under stress, and, biologically, the meaning of estrogen is to mimic stress. Estrogen and polyunsaturated fatty acids have similar actions on cells, increasing their water content and calcium uptake.",
+          "local_proposed_mechanism": "Estrogen elevates lipolysis and circulating DHA in women and mirrors PUFA effects on cellular hydration and calcium uptake.",
+          "attribution_status": "explicitly_cited",
+          "attribution_note": "Explicitly cites Giltay et al. 2004 (ref 30), McNamara et al. 2008 (ref 54), and Childs et al. 2008 (ref 17)."
+        },
+        {
+          "article_id": "fats-functions-malfunctions",
+          "paragraph_index": 0,
+          "occurrence_role": "adduced_evidence",
+          "verbatim_quote": "The amount of DHA in the brain (and other tissues) increases with aging, and its breakdown products, including neuroprostanes, are associated with dementia.",
+          "local_proposed_mechanism": "Peroxidative breakdown of accumulated brain DHA into neuroprostanes is linked to neurodegenerative dementia.",
+          "attribution_status": "bibliography_inferred",
+          "attribution_note": "No inline pointer on the neuroprostanes clause, directly matched to uncited ref 98 (Zanoni et al. 2007, J Org Chem: neuroprostanes as biomarkers for Alzheimer's and Parkinson's)."
+        }
+      ],
+      "peat_cited_sources": [
+        {
+          "source_id": "SRC-0498",
+          "article_id": "fats-functions-malfunctions",
+          "attribution_type": "explicitly_cited",
+          "canonical_citation": "Geerlings (2006). Endogenous sex hormones, cognitive decline, and future dementia in old men. Annals of neurology.",
+          "pmid": "16865684",
+          "doi": "10.1002/ana.20918",
+          "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/16865684/",
+          "retrieval_status": "abstract_only",
+          "source_findings_summary": "Geerlings et al. (2006, Ann Neurol) followed 2,974 initially non-demented men aged 71–93 years over ~6 years in the Honolulu-Asia Aging Study (134 incident AD cases, 44 vascular dementia cases). Adjusting for age and covariates, endogenous bioavailable testosterone was not associated with dementia or cognitive decline, whereas higher endogenous estradiol was associated with increased risk of AD (HR per SD = 1.25, 95% CI 1.05–1.47), AD with cerebrovascular disease (HR 1.19, 95% CI 1.02–1.38), and steeper annual CASI decline."
+        },
+        {
+          "source_id": "SRC-0499",
+          "article_id": "fats-functions-malfunctions",
+          "attribution_type": "explicitly_cited",
+          "canonical_citation": "Laurin (2003). Omega-3 fatty acids and risk of cognitive impairment and dementia. Journal of Alzheimer's disease : JAD.",
+          "pmid": "14624027",
+          "doi": "10.3233/jad-2003-5407",
+          "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/14624027/",
+          "retrieval_status": "abstract_only",
+          "source_findings_summary": "Laurin et al. (2003, J Alzheimers Dis) examined baseline plasma phospholipid omega-3 PUFA concentrations and cognitive impairment/dementia in adults >=65 years in the Canadian Study of Health and Aging (adjusted for age, sex, education, smoking, alcohol, BMI, CVD, APOE e4). Cross-sectionally, NO significant differences were seen between controls and prevalent cognitive impairment or dementia. Prospectively, incident cognitive impairment had higher baseline EPA (p<0.01) and incident dementia had higher total omega-3 (p<0.04), total PUFA (p<0.03), and a borderline non-significant trend for DHA (p<0.07). Authors concluded findings did not support a protective role for omega-3 PUFAs."
+        },
+        {
+          "source_id": "SRC-0500",
+          "article_id": "fats-functions-malfunctions",
+          "attribution_type": "explicitly_cited",
+          "canonical_citation": "Women's Health Initiative (2002)",
+          "pmid": "12117397",
+          "doi": "10.1001/jama.288.3.321",
+          "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/12117397/",
+          "retrieval_status": "abstract_only",
+          "source_findings_summary": "Women's Health Initiative (WHI) 2002 principal report (Rossouw et al., 2002, JAMA 288:321-33, PMID 12117397) randomized 16,608 postmenopausal women aged 50–79 with an intact uterus to oral conjugated equine estrogens (CEE 0.625 mg/d) PLUS medroxyprogesterone acetate (MPA 2.5 mg/d) vs placebo (stopped at 5.2 y mean follow-up). Combined CEE+MPA increased invasive breast cancer (HR 1.26, 95% CI 1.00–1.59), CHD (HR 1.29), stroke (HR 1.41), and pulmonary embolism (HR 2.13), reduced colorectal cancer (HR 0.63) and hip fracture (HR 0.66), and did not alter total mortality (HR 0.98). Dementia was NOT reported in 2002; the companion WHI Memory Study (Shumaker et al., 2003, JAMA 289:2651-62, PMID 12771112) in women >=65 y found CEE+MPA increased probable dementia (HR 2.05, 95% CI 1.21–3.48, p=0.01)."
+        },
+        {
+          "source_id": "SRC-0501",
+          "article_id": "fats-functions-malfunctions",
+          "attribution_type": "explicitly_cited",
+          "canonical_citation": "Childs (2008). Gender differences in the n-3 fatty acid content of tissues. The Proceedings of the Nutrition Society.",
+          "pmid": "18234128",
+          "doi": "10.1017/S0029665108005983",
+          "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/18234128/",
+          "retrieval_status": "abstract_only",
+          "source_findings_summary": "Childs et al. (2008, Proc Nutr Soc) review sex differences in long-chain n-3 PUFA status in humans and rats. Females exhibit greater capacity to synthesize EPA and DHA from alpha-linolenic acid (ALA) and higher circulating DHA concentrations than males. In rats, plasma and tissue long-chain n-3 PUFAs correlate positively with BOTH estradiol AND progesterone and negatively with testosterone. Authors attribute these differences to sex-hormone regulation of hepatic desaturase and elongase enzyme expression, while emphasizing beneficial health effects of dietary n-3 PUFAs."
+        },
+        {
+          "source_id": "SRC-0502",
+          "article_id": "fats-functions-malfunctions",
+          "attribution_type": "explicitly_cited",
+          "canonical_citation": "Giltay (2004). Docosahexaenoic acid concentrations are higher in women than in men because of estrogenic effects. The American journal of clinical nutrition.",
+          "pmid": "15531662",
+          "doi": "10.1093/ajcn/80.5.1167",
+          "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/15531662/",
+          "retrieval_status": "abstract_only",
+          "source_findings_summary": "Giltay et al. (2004, Am J Clin Nutr) compared plasma DHA on rigidly controlled diets (72 men, 103 women) and conducted randomized sex-hormone interventions in transsexual subjects. Women had 15 +/- 4% higher DHA proportions than men (p<0.0005). In male-to-female subjects, oral ethinyl estradiol increased DHA by 42 +/- 8% (p<0.0005), whereas TRANSDERMAL 17beta-estradiol did NOT increase DHA; parenteral testosterone reduced DHA by 22% (p<0.0005) in female-to-male subjects. Authors concluded estrogens raise female DHA likely by upregulating hepatic DHA synthesis from plant precursors to meet fetal brain demand."
+        },
+        {
+          "source_id": "SRC-0503",
+          "article_id": "fats-functions-malfunctions",
+          "attribution_type": "explicitly_cited",
+          "canonical_citation": "Unknown (2008). Psychoneuroendocrinology. 2008 Nov 27. Gender differences in rat erythrocyte and brain docosahexaenoic acid composition: Role of ovarian hor.",
+          "pmid": "19046819",
+          "doi": "10.1016/j.psyneuen.2008.10.013",
+          "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/19046819/",
+          "retrieval_status": "full_text",
+          "source_findings_summary": "McNamara et al. (2009 [epub Nov 2008], Psychoneuroendocrinology; PMC2692269 full text verified) measured erythrocyte and regional brain DHA in intact male, intact female, and ovariectomized (OVX) rats +/- cyclic estradiol replacement (2 ug/4d) on ALA+ or ALA- diets. On ALA+ diet, intact females had +21% higher erythrocyte DHA than males and +19% higher than OVX rats, BUT females had significantly LOWER prefrontal cortex brain DHA than males (-5%), and cyclic estradiol replacement FAILED to prevent or restore the lower erythrocyte or hippocampal DHA in OVX rats. Authors framed DHA deficiency (not excess) as a potential contributor to female depression risk."
+        },
+        {
+          "source_id": "SRC-0497",
+          "article_id": "fats-functions-malfunctions",
+          "attribution_type": "bibliography_inferred",
+          "canonical_citation": "Zanoni (2007). Asymmetric synthesis of 14-A4t-neuroprostane: hunting for a suitable biomarker for neurodegenerative diseases. The Journal of organic chemistry.",
+          "pmid": "17994761",
+          "doi": "10.1021/jo701719f",
+          "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/17994761/",
+          "retrieval_status": "abstract_only",
+          "source_findings_summary": "Zanoni et al. (2007, J Org Chem) is an organic synthesis study describing the first enantioselective and stereoselective total synthesis of 14-A4t-neuroprostane (14-A4t-NeuroP). Its background notes that neuroprostanes are prostaglandin-like isoprostane derivatives formed in vivo by ROS peroxidation of neuronal docosahexaenoic acid (DHA) phospholipids and are envisioned as specific oxidative-stress biomarkers for Alzheimer's and Parkinson's diseases."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0424",
+      "canonical_statement": "USDA rules legally permit commercial meat producers to inflate meat weight (by 8% or more) by soaking meat in water with swelling chemicals such as trisodium phosphate (up to 12%) and sodium citrate, while deodorizing meat with ozone and hydrogen peroxide instantaneously causes lipid peroxidation, protein carbonyl formation, and increased water retention.",
+      "claim_type": "dietary",
+      "biological_context": "institutional_historical",
+      "proposed_mechanism": "Alkaline/salt soaking agents such as trisodium phosphate induce tissue swelling and water retention, while ozone and hydrogen peroxide directly oxidize tissue lipids and proteins.",
+      "citation_rollup": "inferred_only",
+      "first_asserted_date": "2005–2014",
+      "date_precision": "date_range",
+      "date_provenance": "Earliest Wayback verified in meat-physiology-stress (latest ref: 2005, copyright: 2006, Wayback: 2014-02-13).",
+      "occurrences": [
+        {
+          "article_id": "meat-physiology-stress",
+          "paragraph_index": 2,
+          "occurrence_role": "thesis_assertion",
+          "verbatim_quote": "At present, the US Department of Agriculture, through the mass media and funding the training of food technologists and \"meat scientists,\" now takes the position that it is natural for meat to leak water after it is packaged, and says it is perfectly legal for meat producers to soak the meat in water with chemicals until it has increased its weight by 8%. The chemicals, such as trisodium phosphate (in a solution strength as high as 12%), are chosen because they powerfully stimulate swelling and water retention. Considerable amounts of some chemicals, such as sodium citrate, are allowed to add to the weight of the meat. The use of ozone and hydrogen peroxide to deodorize meat causes instantaneous oxidative changes, including lipid peroxidation and protein carbonyl formation, as well as increasing water retention.",
+          "local_proposed_mechanism": "Alkaline/salt soaking agents such as trisodium phosphate induce tissue swelling and water retention, while ozone and hydrogen peroxide directly oxidize tissue lipids and proteins.",
+          "attribution_status": "bibliography_inferred",
+          "attribution_note": "No inline citation; bibliography contains the USDA FSIS webpage on water in meat and poultry (ref 47) and Greene/AP (1994, ref 14) citing Elaine Dodge (GAP) on chickens absorbing up to 12% water weight. Claims regarding trisodium phosphate concentration, sodium citrate, ozone, and hydrogen peroxide lack bibliography matches."
+        }
+      ],
+      "peat_cited_sources": [
+        {
+          "source_id": "SRC-0383",
+          "article_id": "meat-physiology-stress",
+          "attribution_type": "bibliography_inferred",
+          "canonical_citation": "Unknown (1994). THE DAILY CITIZEN, April 5, 1994. Robert Greene, \"Soggy Chickens,\" AP, April 2, 1994; \"Interview with Elaine Dodge,\" \"The chickens soak up t.",
+          "pmid": null,
+          "doi": null,
+          "canonical_url": null,
+          "retrieval_status": "metadata_only",
+          "source_findings_summary": "Archival web/newspaper searches confirm an April 2, 1994 Associated Press report by farm writer Robert Greene (syndicated under headlines such as 'Why that rosy liquid in your package of chicken?' / 'Soggy Chickens', reprinted in local papers around April 5, 1994) covering a USDA-commissioned Research Triangle Institute study on post-slaughter water absorption in commercial poultry versus stricter red-meat rules, citing consumer/watchdog critiques including Elaine Dodge of the Government Accountability Project. Full original newspaper text is behind paywalls (NewspaperArchive) and could not be retrieved verbatim."
+        },
+        {
+          "source_id": "SRC-0384",
+          "article_id": "meat-physiology-stress",
+          "attribution_type": "bibliography_inferred",
+          "canonical_citation": "Unknown (n.d.). http://www.fsis.usda.gov/wps/portal/fsis/topics/food-safety-education/get-answers/food-safety-fact-sheets/meat-preparation/water-in-meat-and.",
+          "pmid": null,
+          "doi": null,
+          "canonical_url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/water-meat-poultry",
+          "retrieval_status": "full_text",
+          "source_findings_summary": "The USDA FSIS 'Water in Meat and Poultry' fact sheet (reflecting federal rule 9 CFR 441.10, published Jan 9, 2001, 66 FR 1750) explains that raw muscle naturally consists of ~75% water (which naturally weeps on thawing/packaging), explicitly prohibits raw single-ingredient meat and poultry from retaining post-evisceration processing water UNLESS proven unavoidable to meet food-safety/chilling requirements under a written Retained Water Protocol (RWP), requires prominent label disclosure of any retained water (e.g., 8%–12% in water-chilled poultry), and requires multi-ingredient 'enhanced' products injected with water/salt/phosphate solutions to declare the solution percentage and all ingredients on the label."
+        }
+      ]
+    }
+  ]
+}

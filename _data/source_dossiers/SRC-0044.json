@@ -1,7 +1,7 @@
 {
   "source_id": "SRC-0044",
   "dependent_claim_count": 2,
-  "sole_source_claim_count": 1,
+  "sole_source_claim_count": 0,
   "canonical_citation": "DUBACH (1962). Carcinoid syndrome: alleviation of diarrhoea and flushing with \"Deseril\" and Ro 5-1025. British medical journal.",
   "pmid": "13888007",
   "doi": "10.1136/bmj.1.5289.1390",
@@ -35,18 +35,18 @@
   "has_abstract": false,
   "dependent_claims": [
     {
+      "claim_id": "CLM-0108",
+      "article_id": "serotonin-disease-aging-inflammation",
+      "attribution_type": "explicitly_cited",
+      "canonical_statement": "Methysergide and related non-LSD ergot derivatives are potent serotonin antagonists that block peripheral serotonin effects even more effectively than LSD.",
+      "proposed_mechanism": null
+    },
+    {
       "claim_id": "CLM-0168",
       "article_id": "serotonin-disease-aging-inflammation",
       "attribution_type": "bibliography_inferred",
-      "canonical_statement": "Excess circulating serotonin in carcinoid syndrome produces flushing, sweating (sometimes dark-colored), diarrhea, nausea, anxiety, reduced urination, and muscle and joint pains.",
-      "proposed_mechanism": "High systemic blood serotonin acts directly on vascular, gastrointestinal, renal, and neural tissues (including stimulating small intestinal smooth muscle while inhibiting large intestinal smooth muscle)."
-    },
-    {
-      "claim_id": "CLM-0172",
-      "article_id": "serotonin-disease-aging-inflammation",
-      "attribution_type": "explicitly_cited",
-      "canonical_statement": "Other ergot derivatives (such as Deseril/methysergide) are more effective than LSD at blocking the physiological effects of serotonin.",
-      "proposed_mechanism": null
+      "canonical_statement": "Excess circulating or exogenous serotonin produces carcinoid-like systemic symptoms—flushing, sweating, diarrhea, nausea, anxiety, antidiuresis, muscle/joint pains, and clotting—which are prevented by pharmacological serotonin synthesis blockers.",
+      "proposed_mechanism": "High systemic serotonin directly drives vascular flushing, clotting, renal antidiuresis, neural anxiety, and small-versus-large intestinal smooth-muscle dysregulation."
     }
   ],
   "raw_peat_refs": [

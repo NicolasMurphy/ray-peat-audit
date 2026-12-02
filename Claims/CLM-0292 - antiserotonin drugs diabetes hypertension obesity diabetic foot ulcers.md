@@ -17,9 +17,10 @@ date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 2
+article_count: 3
 cited_source_count: 1
 articles:
+  - "[[glycemia]]"
   - "[[serotonin-depression-aggression]]"
   - "[[tryptophan-serotonin-aging]]"
 tags:
@@ -32,8 +33,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Antagonizing serotonin or shifting monoamine balance away from serotonin improves glucose tolerance, lowers insulin and free fatty acids, and relieves diabetic vascular/metabolic complications.
-- **First Asserted:** `2000–2006` (date_range) — Asserted in both serotonin-depression-aggression (floor Jul 2000, web 2012-06-13) and tryptophan-serotonin-aging (floor Oct 2001, Wayback verified 2006-07-16).
-- **Citation Status:** `mixed` (1 Peat-cited source(s) across 2 article(s))
+- **First Asserted:** `2000–2006` (date_range) — Earliest Wayback verified in tryptophan-serotonin-aging (latest ref: 2006, copyright: 2006, Wayback: 2006-07-16); also asserted in 2 other article(s).
+- **Citation Status:** `mixed` (1 Peat-cited source(s) across 3 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
@@ -42,6 +43,11 @@ tags:
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[glycemia]] (¶39, `asserted_bare`)
+> Antiserotonin drugs can sometimes alleviate stress and normalize blood sugar.
+- *Local mechanism phrasing:* Antagonizing serotonin reduces serotonergic stress-axis activation and relieves serotonin-mediated inhibition of glucose oxidation.
+- *Attribution note:* Asserted directly without citation.
+
 #### [[tryptophan-serotonin-aging]] (¶19, `asserted_bare`)
 > and several drugs with antiserotonin actions are being used to treat diabetes and its complications, such as hypertension, obesity, and foot ulcers.
 - *Attribution note:* Asserted without inline citation or matching clinical reference in the bibliography.

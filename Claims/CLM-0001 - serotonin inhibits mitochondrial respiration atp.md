@@ -17,11 +17,12 @@ date_precision: date_range
 field_first_primary_year: 1964
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 3
-cited_source_count: 9
+article_count: 4
+cited_source_count: 11
 articles:
   - "[[serotonin-depression-aggression]]"
   - "[[serotonin-disease-aging-inflammation]]"
+  - "[[thyroid-insanities]]"
   - "[[tryptophan-serotonin-aging]]"
 tags:
   - ray-peat-audit
@@ -33,8 +34,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Serotonin directly inhibits mitochondrial respiratory enzymes, impairs oxidative phosphorylation, and reduces tissue oxygen delivery via vasoconstriction.
-- **First Asserted:** `2000–2006` (date_range) — Asserted in both serotonin-depression-aggression (floor Jul 2000, web 2012-06-13) and tryptophan-serotonin-aging (floor Oct 2001, Wayback verified 2006-07-16).
-- **Citation Status:** `mixed` (9 Peat-cited source(s) across 3 article(s))
+- **First Asserted:** `2000–2006` (date_range) — Earliest Wayback verified in tryptophan-serotonin-aging (latest ref: 2006, copyright: 2006, Wayback: 2006-07-16); also asserted in 3 other article(s).
+- **Citation Status:** `mixed` (11 Peat-cited source(s) across 4 article(s))
 - **Phenomenon Verdict:** `mixed_or_contested` | **Mechanism Verdict:** `wrong_mechanism` | **Timing vs. Field:** `divergent_no_consensus`
 - **Own Cited Source Contradicts Claim:** `contradicts_both` (`3` contradicting source(s)) — Mahler & Humoller (1968): MAO blockade completely abolished respiratory/P:O inhibition and 3-indole-acetaldehyde reproduced it, directly contradicting Peat's direct intact-serotonin respiratory enzyme inhibition mechanism. Medvedev & Gorkin (1991), explicitly cited inline by Peat for direct ETC enzyme inhibition, showed MAO inhibitors (clorgyline + deprenyl) completely prevented inhibition, proving MAO-generated reactive aldehyde mediation rather than direct inhibition by serotonin. Watanabe et al. (1969) showed serotonin-induced rat liver mitochondrial swelling REQUIRED active NAD-linked electron transport (prevented by rotenone, amytal, antimycin A, cyanide, and DNP) and prevented ascorbate lysis—directly contradicting inhibition of mitochondrial respiration.
 
@@ -86,7 +87,12 @@ In vitro studies testing serotonin on isolated mammalian liver and brain mitocho
 - [[SRC-0008 - Watanabe (1969)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `contradicts/both`, in [[serotonin-depression-aggression]]) — Demonstrated reversible, ATP-contractible swelling of isolated rat liver mitochondria down to 5 uM serotonin that required active NAD-linked electron transport (prevented by rotenone, amytal, antimycin A, cyanide, and DNP) and prevented ascorbate-induced lysis; it did NOT demonstrate inhibition of mitochondrial respiration or cellular ATP depletion. | Shows serotonin affects isolated rat liver mitochondrial volume/permeability in vitro in a respiration-dependent manner, but provides no evidence on intact liver bioenergetics in vivo, brain bioenergetics, or estrogen.
 - [[SRC-0007 - Kurskii (1970)]] (`bibliography_inferred`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[serotonin-depression-aggression]]) — Only MEDLINE bibliographic metadata and MeSH terms (PMID 4324481) exist; neither an abstract nor digitized full text of this 1970 Ukrainian paper could be retrieved across PubMed, OpenAlex, biochemistry.org.ua, CyberLeninka, or web archives.
 - [[SRC-0006 - Tugai (1973)]] (`bibliography_inferred`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[serotonin-depression-aggression]]) — Only MEDLINE bibliographic metadata and MeSH terms (PMID 4767154) exist; neither an abstract nor digitized full text of this 1973 Ukrainian paper could be retrieved after searching PubMed, OpenAlex, Palladin Institute (biochemistry.org.ua), CyberLeninka, and web archives.
+- [[SRC-0080 - Medvedev (1990)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[thyroid-insanities]])
+- [[SRC-0258 - Semenov (1990)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[thyroid-insanities]])
+- [[SRC-0079 - Medvedev (1991)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[thyroid-insanities]])
 - [[SRC-0004 - Koren-Schwartzer (1994)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[serotonin-depression-aggression]]) — Demonstrates a pronounced fall in rat brain ATP after systemic serotonin injection, but did not measure mitochondrial respiratory chain enzymes or demonstrate direct inhibition of mitochondrial respiration; the authors explicitly characterized the brain ATP drop and lactate surge as characteristic of cerebral ischemia (accompanied by hemolysis), whereas Peat extrapolates this whole-animal ischemic response to direct mitochondrial respiratory inhibition. | Shows exogenous systemic serotonin alters rat brain ATP, PFK, and lactate (plus erythrocyte lysis), but contains no data on liver bioenergetics or estrogen.
+- [[SRC-0004 - Koren-Schwartzer (1994)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[thyroid-insanities]])
+- [[SRC-0259 - Dora (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[thyroid-insanities]])
 - [[SRC-0080 - Medvedev (1990)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[serotonin-disease-aging-inflammation]]) — Closest of Peat's verified sources to direct serotonin-membrane inhibition (occurring in MAO-blocked isolated rat liver mitochondrial membranes), but Peat extrapolates significantly: the effect was nonspecific across biogenic amines/polyamines (with spermine more potent than serotonin), abolished by Triton X-100 (pointing to nonspecific membrane surface-charge perturbation rather than direct catalytic enzyme inhibition), framed by the author as relevant to pathological accumulation or MAOI drug blockade, and did not test intact cellular respiration or ATP production.
 - [[SRC-0079 - Medvedev (1991)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `contradicts/mechanism`, in [[serotonin-disease-aging-inflammation]]) — Peat explicitly cites Medvedev (1990, 1991) inline for serotonin directly inhibiting mitochondrial respiratory enzymes to reduce energy production. While Medvedev & Gorkin (1991) did show serotonin inhibited SDH and cytochrome c reductases in ALDH-free isolated rat liver mitochondria, the effect was completely prevented by MAO inhibitors (clorgyline + deprenyl), shared with other monoamines, and attributed to MAO-generated reactive aldehyde metabolites rather than direct inhibition by serotonin itself; cellular respiration and ATP generation were not measured.
 
@@ -108,6 +114,11 @@ In vitro studies testing serotonin on isolated mammalian liver and brain mitocho
 - *Attribution note:* Explicitly cites Medvedev (1990, 1991) inline, matching Medvedev (1990) [53] and Medvedev & Gorkin (1991) [52].
 - *Canonicalization note:* SDA-071 (inhibits mitochondrial respiration), SDA-127 (lowers cellular ATP and interferes with oxidative metabolism), and SDAI-065 (reduces cellular energy production by inhibiting mitochondrial respiratory enzymes) assert the same bioenergetic proposition across two articles and within SDA.
 
+#### [[thyroid-insanities]] (¶3, `bibliography_inferred`)
+> Stress impairs metabolism, and serotonin suppresses mitochondrial energy production.
+- *Local mechanism phrasing:* Serotonin directly inhibits mitochondrial respiratory enzymes, depresses brain ATP while stimulating anaerobic glycolysis, and impairs tissue oxygen delivery via vasoconstriction.
+- *Attribution note:* No inline citation; directly supported by bottom references [1] (Koren-Schwartzer 1994, brain ATP fall), [2] (Semenov 1990, liver mitochondria), [3] (Medvedev 1990, biogenic amines inhibit mitochondrial enzymes), [4] (Medvedev & Gorkin 1991), and [78] (Dora 1994, aerobic muscle contraction impaired by serotonin).
+
 ### Adduced Evidence & Single-Study Citations Collapsed Under This Thesis
 #### [[serotonin-depression-aggression]] (¶15, `bibliography_inferred`, collapsed from `CLM-0061`)
 > and serotonin and estrogen strongly affect the energetic processes in these organs.
@@ -119,6 +130,10 @@ In vitro studies testing serotonin on isolated mammalian liver and brain mitocho
 - *Local mechanism phrasing:* Serotonin-induced vasoconstriction lowers blood flow and oxygen supply to tissues.
 - *Attribution note:* Asserted without citation in P24 (Aleksandrin et al., 2005 [2] reports serotonin decreasing rat cerebral blood flow by ~30%, already linked in P20, but does not directly address systemic vasoconstriction reducing tissue oxygen delivery and energy production).
 - *Collapse note:* Re-grained from CLM-0209: Secondary vascular mechanism (vasoconstriction reducing tissue oxygen delivery) supporting serotonin energy-suppression thesis CLM-0001.
+
+#### [[thyroid-insanities]] (¶33, `bibliography_inferred`)
+> In the brain, serotonin regulates circulation and mitochondrial function, temperature, respiration and appetite, alertness and learning, secretion of prolactin, growth hormones and stress hormones, and participates in the most complex biochemical webs.
+- *Attribution note:* Reiterates that serotonin regulates brain circulation and mitochondrial function.
 
 #### [[tryptophan-serotonin-aging]] (¶7, `vague_attribution`, collapsed from `CLM-0256`)
 > the evidence increasingly suggests that excessive serotonin, interfering with muscle mitochondria, is a major factor in the development of that syndrome.
