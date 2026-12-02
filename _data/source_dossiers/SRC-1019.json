@@ -1,6 +1,6 @@
 {
   "source_id": "SRC-1019",
-  "dependent_claim_count": 1,
+  "dependent_claim_count": 2,
   "sole_source_claim_count": 0,
   "canonical_citation": "Bundgaard (2003). Epub 2002 Nov 21. Endotoxemia stimulates skeletal muscle Na+-K+-ATPase and raises blood lactate under aerobic conditions in humans. Am J Physiol Heart Circ Physiol.",
   "pmid": null,
@@ -13,6 +13,13 @@
   "has_abstract": false,
   "dependent_claims": [
     {
+      "claim_id": "CLM-0455",
+      "article_id": "bleeding-clotting-cancer",
+      "attribution_type": "bibliography_inferred",
+      "canonical_statement": "Polyunsaturated fatty acids (linoleic acid, arachidonic acid, EPA, and DHA) bind intracellular structural proteins to increase whole-cell and tissue-barrier (vascular, blood-brain, intestinal) permeability, cause cytoplasmic and mitochondrial swelling, elevate intracellular calcium, and drive inflammation, peroxidation, or cell death—whereas saturated fats like stearic acid do not.",
+      "proposed_mechanism": "PUFAs bind structural proteins throughout the cell to raise water affinity, producing cellular and mitochondrial swelling, impaired oxidation, calcium entry, excitation, and a pro-inflammatory redox shift."
+    },
+    {
       "claim_id": "CLM-0587",
       "article_id": "lactate",
       "attribution_type": "explicitly_cited",
@@ -21,6 +28,11 @@
     }
   ],
   "raw_peat_refs": [
+    {
+      "article_id": "bleeding-clotting-cancer",
+      "ref_index": 6,
+      "raw_text": "Am J Physiol Heart Circ Physiol. 2003 Mar;284(3):H1028-34. Epub 2002 Nov 21. Endotoxemia stimulates skeletal muscle Na+-K+-ATPase and raises blood lactate under aerobic conditions in humans. Bundgaard H, Kjeldsen K, Suarez Krabbe K, van Hall G, Simonsen L, Qvist J, Hansen CM, Moller K, Fonsmark L, Lav Madsen P, Klarlund Pedersen B."
+    },
     {
       "article_id": "lactate",
       "ref_index": 9,

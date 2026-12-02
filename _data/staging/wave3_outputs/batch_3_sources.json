@@ -1,0 +1,854 @@
+{
+  "sources": [
+    {
+      "source_id": "SRC-0146",
+      "doi": "10.1096/fasebj.8.15.8001743",
+      "pmid": "8001743",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8001743/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Richie JP Jr, Leutzinger Y, Parthasarathy S, Malloy V, Orentreich N, Zimmerman JA (1994, FASEB J 8(15):1302-1307) evaluated lifelong dietary methionine restriction in male Fischer 344 rats. Chronic methionine restriction produced a 42% increase in mean lifespan and a 44% increase in maximum lifespan alongside a 43% lower body weight compared with controls (P < 0.001). Blood glutathione (GSH) increased by 81% in mature and 164% in old methionine-restricted rats (P < 0.001), accompanied by a reduction in hepatic GSH to 40% of controls and a 25% reduction in renal GSH, with other tissue GSH conserved during aging.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_embedded",
+          "query": "PMID 8001743 (pre-embedded PubMed record in batch_3.json)",
+          "result_count": 1,
+          "summary": "Verified complete PubMed abstract, DOI 10.1096/fasebj.8.15.8001743, and MeSH metadata."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0279",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports the claim that dietary methionine restriction produces dramatic increases in rodent longevity, reporting 42% mean and 44% maximum lifespan extension in male F344 rats."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0476",
+      "doi": "10.1007/BF00687397",
+      "pmid": "2735186",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/2735186/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Liu HM, Atack JR, Rapoport SI (1989, Acta Neuropathol 78(1):16-21) performed peroxidase-antiperoxidase immunohistochemistry on postmortem normal human CNS tissues (ages 18-78). Many neurons in the spinal cord, cranial nerve nuclei, pontine nuclei, cerebellar dentate nucleus, red nucleus, thalamus, and hypothalamus immunostained strongly for albumin and moderately to strongly for alpha-1-acid glycoprotein, IgG, transferrin, and haptoglobin, with weaker staining for other plasma proteins; motor and sensory long-tract axons also stained positively. Crucially, most cerebral cortical neurons were negative (except scattered pyramidal neurons in hippocampus and motor/sensory/association layers III and V). The authors proposed that plasma proteins enter peripherally projecting nerve terminals and reach brainstem/spinal cord and relay CNS neurons via anterograde and retrograde axonal and transneuronal transport—not nonspecific membrane diffusion across the blood-brain barrier.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_embedded",
+          "query": "PMID 2735186 (pre-embedded PubMed record in batch_3.json)",
+          "result_count": 1,
+          "summary": "Verified complete PubMed abstract, DOI 10.1007/BF00687397, and MeSH metadata."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0453",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "mechanism",
+          "fidelity_note": "Supports Peat's narrow factual statement that albumin, IgG, transferrin, and haptoglobin immunoreactivity was detected inside selected human CNS neurons, but directly contradicts CLM-0453's anti-barrier bulk-lipophilic-phase mechanism: most cerebral cortical neurons were negative (consistent with an intact blood-brain barrier and selective membrane exclusion), and Liu et al. explicitly attributed brainstem and spinal cord neuronal accumulation to uptake by peripherally projecting nerves followed by retrograde and anterograde transneuronal axonal transport."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0656",
+      "doi": "10.1001/jama.288.3.321",
+      "pmid": "12117397",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/12117397/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Rossouw JE et al., Writing Group for the Women's Health Initiative Investigators (2002, JAMA 288(3):321-333) reported principal results of the WHI randomized placebo-controlled trial of combined conjugated equine estrogens (CEE 0.625 mg/d) plus medroxyprogesterone acetate (MPA 2.5 mg/d; Prempro) in 16,608 postmenopausal women aged 50-79 with an intact uterus. Stopped early after 5.2 years' mean follow-up because invasive breast cancer exceeded stopping boundaries and overall risks exceeded benefits: HRs (nominal 95% CIs) were 1.29 (1.02-1.63) for CHD, 1.26 (1.00-1.59) for invasive breast cancer, 1.41 (1.07-1.85) for stroke, 2.13 (1.39-3.25) for pulmonary embolism, 0.63 (0.43-0.92) for colorectal cancer, 0.66 (0.45-0.98) for hip fracture, and 0.98 (0.82-1.18) for all-cause mortality. The 2002 paper did not test estrogen alone, did not report dementia (published in WHIMS 2003), did not report post-2002 SEER breast cancer trends, and did not address Wyeth pricing, FDA compounding petitions, or California Proposition 65.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Rossouw[Author] AND JAMA[Journal] AND 2002[dp] AND \"estrogen plus progestin\"",
+          "result_count": 1,
+          "summary": "Resolved Women's Health Initiative (2002) to Rossouw JE et al., JAMA 2002;288(3):321-333 (PMID 12117397, DOI 10.1001/jama.288.3.321) with complete abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0468",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Confirms that combined CEE + MPA (Prempro) increased invasive breast cancer (HR 1.26), CHD (HR 1.29), stroke (HR 1.41), and PE (HR 2.13). However, Peat extrapolates by attributing these harms solely to 'medical estrogen' (WHI 2002 tested combined CEE+MPA, not unopposed estrogen), and this 2002 trial report did not report dementia outcomes or 2002-2005 U.S. SEER breast cancer incidence declines."
+        },
+        {
+          "claim_id": "CLM-0525",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Confirms that the 2002 WHI trial tested combined CEE + MPA (Prempro) and demonstrated excess breast cancer and cardiovascular risks, providing the clinical trigger for the post-2002 decline in HRT prescribing. However, the 2002 trial report does not document 60 years of industry PR, retail-to-bulk pricing ratios, Wyeth's sales losses, Wyeth's 2005 FDA citizen petition, or blame-shifting campaigns."
+        },
+        {
+          "claim_id": "CLM-0527",
+          "citation_fidelity": "tangential",
+          "contradiction_axis": "none",
+          "fidelity_note": "The 2002 WHI clinical trial paper contains no information on California Proposition 65, USC committee membership (Anna Wu, Thomas Mack, Malcolm Pike), Balance Pharmaceuticals, Larta Institute, or Juliet Singh/Trans Pharma Corporation."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0720",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": "https://web.archive.org/web/20060905132706/http://leda.law.harvard.edu/leda/data/711/Rothenberg05.pdf",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Bibliographic indexing confirmed via web/archive search: Carla J. Rothenberg (Harvard Law School, Class of 2005, April 25, 2005), 'The Rise and Fall of Estrogen Therapy: The History of HRT,' originally posted in Harvard Law School's LEDA student paper repository (http://leda.law.harvard.edu/leda/data/711/Rothenberg05.pdf). The original Harvard LEDA URL is defunct and direct HTTP retrieval from the Wayback Machine archive returned HTTP 403, so the full PDF text could not be directly inspected to verify Peat's specific claims regarding a 1940s industry conspiracy.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Carla Rothenberg\" \"History of Hormone Therapy\" OR \"Rothenberg05.pdf\" Harvard Law LEDA",
+          "result_count": 2,
+          "summary": "Confirmed exact title ('The Rise and Fall of Estrogen Therapy: The History of HRT'), author (Carla J. Rothenberg, Harvard Law School Class of 2005), and date (April 25, 2005)."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Rothenberg\" \"The Rise and Fall of Estrogen Therapy\" site:dash.harvard.edu OR site:nrs.harvard.edu OR site:harvard.edu",
+          "result_count": 6,
+          "summary": "Confirmed Harvard student paper status and general HRT historical scope; no open full-text PDF hosted on DASH."
+        },
+        {
+          "tool_or_db": "curl_archive_check",
+          "query": "HEAD https://web.archive.org/web/20060905132706/http://leda.law.harvard.edu/leda/data/711/Rothenberg05.pdf",
+          "result_count": 0,
+          "summary": "Wayback archive returned HTTP 403; full PDF text not directly retrievable."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0525",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Bibliographic record confirmed (Carla J. Rothenberg, Harvard Law School student paper, April 25, 2005, LEDA #711), but the original LEDA URL is dead and the archived PDF could not be retrieved open-access (HTTP 403), preventing direct verification of Peat's characterization of her 1940s conspiracy claims."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0948",
+      "doi": "10.1096/fasebj.8.15.8001743",
+      "pmid": "8001743",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8001743/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Inline citation duplicate of SRC-0146: Richie JP Jr, Leutzinger Y, Parthasarathy S, Malloy V, Orentreich N, Zimmerman JA (1994, FASEB J 8(15):1302-1307, PMID 8001743). Lifelong dietary methionine restriction in male F344 rats increased mean lifespan by 42% and maximum lifespan by 44% (P < 0.001), reduced body weight by 43%, and elevated blood glutathione by 81% in mature and 164% in old rats.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_embedded",
+          "query": "Resolved inline 'Richie, et al., 1994' to PMID 8001743 (identical to SRC-0146 in batch_3.json)",
+          "result_count": 1,
+          "summary": "Matched exact 42% average and 44% maximum rat longevity statistics in Richie et al., 1994 (FASEB J, PMID 8001743)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0279",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports Peat's exact figures in co2 para 17 ('increased average (42%) and maximum (44%) longevity in rats')."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0949",
+      "doi": "10.1080/07315724.2001.10719183",
+      "pmid": "11603655",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/11603655/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Epner DE (2001, J Am Coll Nutr 20(5 Suppl):443S-449S; sole 2001 PubMed-indexed paper by Epner) is a review evaluating dietary methionine restriction as an adjunct to chemotherapy in advanced metastatic cancer. It summarizes preclinical tumor methionine-dependence studies and preliminary phase I human trial safety/feasibility findings (one prostate cancer patient with a 25% PSA drop after 12 weeks and one renal cell carcinoma radiographic response). The abstract does not discuss lifespan extension, aging, or DNA demethylation.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Epner[Author] AND 2001[dp]",
+          "result_count": 1,
+          "summary": "Resolved Epner (2001) to Epner DE, J Am Coll Nutr 2001;20(5 Suppl):443S-449S (PMID 11603655, DOI 10.1080/07315724.2001.10719183); confirmed no other 2001 PubMed papers by Epner."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Can dietary methionine restriction increase the effectiveness of chemotherapy\" \"Epner\" \"methylation\" OR \"demethylation\" OR \"DNA\"",
+          "result_count": 7,
+          "summary": "Confirmed Epner (2001) is an oncology methionine-restriction review (paywalled full text); PubMed abstract covers cancer chemotherapy sensitization and phase I feasibility, not aging/longevity."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0279",
+          "citation_fidelity": "tangential",
+          "contradiction_axis": "none",
+          "fidelity_note": "Epner (2001) reviews dietary methionine restriction as a cancer therapy adjunct in preclinical tumor models and a preliminary phase I human oncology trial; its abstract does not study longevity extension or report DNA demethylation as an anti-aging mechanism."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0950",
+      "doi": "10.1016/j.regg.2009.01.003",
+      "pmid": "19577342",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/19577342/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Caro P, Gómez J, Sánchez I, López-Torres M, Barja G (2009, Rev Esp Geriatr Gerontol 44(4):194-199; Spanish article with verified English PubMed abstract) fed male Wistar rats (n=16) a 40% restriction of all dietary amino acids EXCEPT methionine for 7 weeks. Unlike methionine restriction, restricting all other amino acids did not lower hepatic mitochondrial ROS production (with complex I or II substrates), did not alter state 3 or state 4 oxygen consumption, and did not reduce mitochondrial DNA oxidative damage (8-oxodG). Combined with prior methionine-restriction studies, the authors concluded that reduced ingestion of methionine specifically drives the reduction in mitochondrial ROS and mtDNA oxidative damage linked to dietary-restriction longevity.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Caro[Author] AND Barja[Author] AND 2009[dp] AND methionine",
+          "result_count": 4,
+          "summary": "Resolved exact Spanish article Caro et al., Rev Esp Geriatr Gerontol 2009;44(4):194-199 (PMID 19577342, DOI 10.1016/j.regg.2009.01.003) with full English abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0279",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's adduced mitochondrial evidence under CLM-0279: Caro et al. (2009) note in background/conclusions that dietary methionine restriction extends rodent maximum longevity and show experimentally that restricting all amino acids except methionine fails to decrease hepatic mitochondrial ROS or mtDNA oxidative damage, isolating methionine as the specific amino acid responsible."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0951",
+      "doi": "10.1007/s10863-009-9229-3",
+      "pmid": "19633937",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/19633937/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Gomez J, Caro P, Sanchez I, Naudi A, Jove M, Portero-Otin M, Lopez-Torres M, Pamplona R, Barja G (2009, J Bioenerg Biomembr 41(3):309-321) fed male Wistar rats an L-methionine-supplemented diet (2.5 vs 0.86 g/100 g) for 7 weeks. Methionine supplementation elevated methionine, SAM, and SAH in both organs and significantly increased mitochondrial ROS generation, percent free radical leak, and mtDNA oxidative damage in rat liver mitochondria—but NOT in rat heart mitochondria—with no change in respiratory chain complex content, AIF, or five markers of protein oxidation. The authors contextualized this against prior findings that methionine restriction without energy restriction extends rodent maximum longevity.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Gomez[Author] AND Barja[Author] AND 2009[dp] AND methionine",
+          "result_count": 4,
+          "summary": "Resolved Gomez et al., J Bioenerg Biomembr 2009;41(3):309-321 (PMID 19633937, DOI 10.1007/s10863-009-9229-3) with complete PubMed abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0279",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's adduced claim that excess dietary methionine increases mitochondrial ROS and oxidative mtDNA damage (in rat liver, though not in rat heart) and affirms in its background that methionine restriction extends rodent maximum longevity; it did not directly measure lifespan or thyroid function."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1039",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/15426759/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Unspecified bare author reference ('Hans Selye') cited across four disparate Peat articles without any title, year, journal, or book page. Hans Selye (1907-1982) published over 1,700 papers and 39 monographs establishing the General Adaptation Syndrome (e.g., Nature 1936; Br Med J 1950, PMID 15426759/PMC2038162; Science 1955, PMID 13255902), steroid anesthesia/progesterone sedation (1941-1942), experimental stress-induced GI/adrenal/thymic hemorrhagic lesions, and calciphylaxis/iron-challenger cutaneous sclerosis models (Calciphylaxis, 1962). Because Peat cites no specific work or passage for any of the four linked claims, exact bibliographic text verification is impossible.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Selye[Author] AND (scleroderma OR calciphylaxis OR collagen OR \"general adaptation\")",
+          "result_count": 6,
+          "summary": "Confirmed bibliographic records for Selye's canonical stress articles (BMJ 1950 PMID 15426759, Science 1955 PMID 13255902, JCEM 1946 PMID 21025115); no specific publication was cited by Peat."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Hans Selye\" \"receptors\" OR \"scleroderma\" \"calciphylaxis\" \"iron\" OR \"capillary\" \"hemorrhage\" \"progesterone\" \"stress\"",
+          "result_count": 10,
+          "summary": "Confirmed Selye's overarching work on General Adaptation Syndrome, calciphylaxis (1962) with iron challengers, and progesterone anesthetic/stress-buffering properties; unable to map Peat's bare author mentions to single verifiable texts."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0047",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Bare author name ('Hans Selye') without specific title, year, or page reference; cannot verify what specific Selye passage Peat invokes against conventional receptor-ligand theory."
+        },
+        {
+          "claim_id": "CLM-0360",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Bare author name ('Selye') invoked generically in diabetes para 4 regarding connective-tissue changes in stress and aging without citing a specific study showing estrogen stiffens tendons or collagen."
+        },
+        {
+          "claim_id": "CLM-0592",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Bare author name ('Hans Selye') without a specific publication citation; while Selye's 1962 calciphylaxis monograph used iron preparations as challengers in experimental cutaneous calcification/sclerosis models, no specific Selye text comparing stored iron to ionizing radiation or showing vitamin E prevention of experimental scleroderma could be retrieved for fidelity scoring."
+        },
+        {
+          "claim_id": "CLM-0649",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Bare author name ('Hans Selye') without a specific paper or monograph citation; although Selye classically described stress-induced GI ulceration, thymic involution, and adrenal hemorrhage in the General Adaptation Syndrome and progesterone's stress-buffering effects, no specific cited work is identified to score fidelity against Peat's comprehensive clotting/bleeding thesis."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1090",
+      "doi": null,
+      "pmid": "5334763",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/5334763/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Unspecified historical author/decade reference ('Fritz Verzar (c. 1950)') without a specific paper citation. PubMed confirms Fritz Verzár's classic collagen-aging publications measuring thermal contraction and cross-linking of rat tail tendons—e.g., Helv Physiol Pharmacol Acta 1956 (PMID 13345221), Sci Am 1963 (PMID 13996928), Int Rev Connect Tissue Res 1964 (PMID 5334763), Verzár & Spichtin, Gerontologia 1966 ('The role of the pituitary in the aging of collagen', PMID 5918515), and Takács & Verzár, Gerontologia 1968 ('Stimulation of collagen production in the skin and uterus', PMID 5760507). None of these 1956-1968 records have PubMed abstracts or open-access full text, and no specific Verzár study demonstrating estrogen-induced elevation of tendon thermal melting temperature was retrievable.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Verzar[Author] AND (collagen OR tendon) AND (estrogen OR oestrogen OR hypophysectomy OR aging)",
+          "result_count": 5,
+          "summary": "Confirmed metadata-only MEDLINE entries for Verzár (1956, 1963, 1964) and Takács & Verzár (1968), all lacking abstracts."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Verzar[Author] AND (hypophysectomy OR oestrogen OR estrogen OR estradiol OR cortisone)",
+          "result_count": 6,
+          "summary": "Confirmed Verzár & Spichtin 1966 (PMID 5918515, pituitary/collagen aging) without abstract; no PubMed entry for Verzár testing estrogen on rat tail tendon thermal contraction."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Verzár\" OR \"Verzar\" \"tail tendon\" \"estrogen\" OR \"oestrogen\" OR \"estradiol\" \"hypophysectomy\" \"aging\"",
+          "result_count": 8,
+          "summary": "Confirmed Verzár's rat tail tendon thermal contraction aging assay and pituitary/hypophysectomy retardation of collagen aging; no retrievable Verzár full text or abstract documenting estrogen increasing tendon melting temperature."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0360",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "No specific Verzár paper is cited by Peat, and Verzár's 1956-1968 MEDLINE records on collagen thermal aging and pituitary/hypophysectomy effects (e.g., PMIDs 13345221, 5334763, 5918515, 5760507) are metadata-only without abstracts or open full text; thus Peat's specific claim that Verzár found estrogen increased tendon stiffness and melting temperature cannot be verified from a retrieved primary text."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1091",
+      "doi": "10.2527/1990.6841044x",
+      "pmid": "2332382",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/2332382/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Miller LF, Judge MD, Schanbacher BD (1990, J Anim Sci 68(4):1044-1048) examined intramuscular collagen concentration, solubility, thermal shrinkage temperature, and serum hydroxyproline in rams, castrated wethers, and wethers implanted with testosterone, dihydrotestosterone (DHT), or 17beta-estradiol. Intramuscular collagen was higher in rams than wethers (P < 0.05); high-dose testosterone raised total and insoluble intramuscular collagen to ram levels (P < 0.05); DHT had no effect; and estradiol-17beta 'tended to raise concentrations of intramuscular collagen so that they were no longer lower (P < 0.05) than those in rams.' Crucially, collagen stability as measured by BOTH solubility AND thermal shrinkage temperature did NOT differ among rams, wethers, or hormone-implanted wethers (P > 0.05).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_embedded",
+          "query": "PMID 2332382 (pre-embedded PubMed record in batch_3.json)",
+          "result_count": 1,
+          "summary": "Verified complete PubMed abstract, DOI 10.2527/1990.6841044x, and MeSH metadata."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0360",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "phenomenon",
+          "fidelity_note": "Partially supports Peat's narrow observation that non-aromatizable DHT did not raise sheep intramuscular collagen while testosterone raised it and estradiol-17beta 'tended' to raise it (which Peat overstates as 'produced the same increase'). However, Miller et al. directly measured collagen stability by solubility and thermal shrinkage temperature—the exact physical property Peat highlighted immediately prior in osteoporosis-aging para 1—and explicitly found NO statistically significant difference (P > 0.05) among rams, wethers, and estradiol-implanted wethers, directly contradicting CLM-0360's claim that estrogen increases collagen thermal rigidity/stiffening."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1130",
+      "doi": "10.1056/NEJM198908173210708",
+      "pmid": "2761580",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/2761580/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Unspecified inline reference to 'Marcia Angell, former editor of the NEJM' regarding publication bias against negative studies. Corresponds most closely to Angell M, 'Negative studies' (N Engl J Med 1989 Aug 17;321(7):464-466, PMID 2761580, DOI 10.1056/NEJM198908173210708) and her later writings on commercial suppression of unfavorable clinical trials (e.g., The Truth About the Drug Companies, 2004). PubMed indexes PMID 2761580 as an editorial with no abstract, and the NEJM full text is paywalled, so Peat's paraphrased quotation could not be verified verbatim; moreover, Angell's critiques addressed clinical medical publishing broadly, not lipid-journal editorial boards or fish oil regulation.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "PMID 2761580 (Angell M, Negative studies, N Engl J Med 1989)",
+          "result_count": 1,
+          "summary": "Confirmed PubMed metadata and DOI 10.1056/NEJM198908173210708 for Angell (1989) NEJM editorial 'Negative studies'; confirmed no PubMed abstract."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Marcia Angell\" \"Negative studies\" 1989 NEJM \"opposite results\" OR \"rejected\" OR \"file drawer\"",
+          "result_count": 5,
+          "summary": "Confirmed editorial addressed publication bias and the file-drawer problem in medical journals; full text paywalled behind NEJM/Ovid."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0626",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Peat named Marcia Angell without citing a specific editorial or book; her landmark NEJM editorial 'Negative studies' (1989, PMID 2761580) is metadata-only in PubMed and paywalled, preventing verbatim verification of the paraphrased quotation (and it did not address omega-3 lipid journals, FDA menhaden GRAS policy, or Texas school lunches)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1131",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Regional business journalism article by Jenna Colley in the Houston Business Journal (circa 2005) reporting that Houston-based Omega Protein Inc. (CEO Joseph von Rosenberg; historically spun off from George H.W. Bush's Zapata Corp.) signed an agreement via Mercedes, TX distributor H&H Foods to supply its OmegaPure menhaden fish oil for school lunches in 38 South Texas school districts, alongside a $16.5M fish-oil refinery investment in Reedville, Virginia. Multiple web searches confirmed the article's existence and subject matter via secondary citations/excerpts, but the original Houston Business Journal URL on bizjournals.com is paywalled/unretrievable open-access, so the original full article could not be independently verified verbatim outside Peat's excerpt.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Jenna Colley\" \"Houston Business Journal\" \"Omega Protein\" \"school\" OR \"Zapata\"",
+          "result_count": 2,
+          "summary": "Confirmed secondary mirrors referencing Jenna Colley's Houston Business Journal report on Omega Protein, H&H Foods, 38 South Texas school districts, and Zapata Corp."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Jenna Colley\" \"Houston Business Journal\" \"OmegaPure\" OR \"Omega Protein\" date 2004 OR 2005 OR 2006",
+          "result_count": 2,
+          "summary": "Confirmed details regarding CEO Joseph von Rosenberg and the $16.5M Reedville, VA refinery; no open-access publisher copy on bizjournals.com retrieved."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0626",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "While web searches confirm the existence and core facts of Jenna Colley's Houston Business Journal report on Omega Protein's OmegaPure contract with 38 South Texas school districts via H&H Foods, the original publisher text on bizjournals.com could not be retrieved directly open-access outside secondary mirrors of Peat's essay to verify full verbatim fidelity."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1259",
+      "doi": "10.1006/gcen.1996.0111",
+      "pmid": "8812373",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8812373/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "McLeese JM, Eales JG (1996, Gen Comp Endocrinol 103(2):200-208) characterized uptake of [125I]T3 and [125I]T4 into washed rainbow trout red blood cells (RBCs) in vitro. Nonsaturable uptake behaved like diffusion, whereas saturable T3 uptake was Na+-independent and UNAFFECTED by an 80% cyanide/iodoacetate-induced reduction in cellular ATP/nucleotide triphosphate content, but was strongly depressed by protein-binding inhibitors, sulfhydryl blockers, aromatic amino acids (tryptophan, phenylalanine), reverse T3, and endocytotic inhibitors (chloroquine, colchicine, monodansylcadaverine). The authors concluded that T3 and T4 enter trout RBCs by TWO SEPARATE specific transport systems—rapid T3 uptake via a system comparable to the T-system aromatic amino acid membrane transporter—and explicitly stated that 'participation of receptor-mediated endocytosis cannot be excluded.'",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_embedded",
+          "query": "PMID 8812373 (pre-embedded PubMed record in batch_3.json)",
+          "result_count": 1,
+          "summary": "Verified complete PubMed abstract, DOI 10.1006/gcen.1996.0111, and MeSH metadata."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0453",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "both",
+          "fidelity_note": "Directly contradicts Peat's claim in thyroid para 33 that McLeese & Eales (1996) rejected endocytosis/membrane transporters in favor of simple diffusion/absorption governed by cellular energetic state. McLeese & Eales demonstrated saturable, carrier-mediated transport via two distinct membrane systems (comparing T3 uptake to the T-system aromatic amino acid transporter), showed inhibition by endocytotic blockers (chloroquine, colchicine, monodansylcadaverine) concluding 'participation of receptor-mediated endocytosis cannot be excluded,' and found saturable T3 uptake was unaffected by an 80% drop in cellular nucleotide triphosphates."
+        },
+        {
+          "claim_id": "CLM-0660",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Shows that free [125I]T3 and [125I]T4 can be transported into washed rainbow trout erythrocytes in vitro via saturable carrier-mediated and nonsaturable pathways, but does not test human blood, does not report that ~95% of blood T3 resides in RBCs, does not invalidate clinical serum free-hormone assays, and does not show direct delivery of albumin- or RBC-tethered T3 into target-cell nuclei."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1265",
+      "doi": "10.1084/jem.79.2.137",
+      "pmid": "19871359",
+      "pmcid": "PMC2135445",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/19871359/",
+      "retrieval_status": "full_text",
+      "source_findings_summary": "Avery OT, MacLeod CM, McCarty M (1944, J Exp Med 79(2):137-158; open-access PMC2135445) isolated and purified the transforming principle from heat-killed Type III pneumococci and demonstrated by chemical, enzymatic, serological, electrophoretic, ultracentrifugation, and UV spectroscopic analyses that highly polymerized deoxyribonucleic acid (DNA)—free of detectable protein, unbound lipid, or capsular polysaccharide—induces heritable, type-specific transformation of unencapsulated R Type II pneumococci 'under appropriate cultural conditions.' The paper established DNA as the genetic transforming substance in bacteria and did not examine or critique eukaryotic semipermeable cell membranes, ion pumps, or bulk-phase lipophilic uptake.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Avery[Author] AND MacLeod[Author] AND McCarty[Author] AND 1944[dp]",
+          "result_count": 1,
+          "summary": "Verified Avery, MacLeod & McCarty (1944), J Exp Med 79(2):137-158 (PMID 19871359, DOI 10.1084/jem.79.2.137, open-access PMCID PMC2135445) with full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0453",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Massively extrapolates from Avery et al.'s (1944) landmark demonstration of bacterial DNA transformation in competent pneumococci ('under appropriate cultural conditions'—a specialized, tightly regulated bacterial DNA-uptake system) to argue that eukaryotic cells lack semipermeable barrier membranes and active ion pumps and absorb large macromolecules via bulk lipophilicity."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1266",
+      "doi": null,
+      "pmid": "6093898",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/6093898/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Azimova ShS, Umarova GD, Petrova OS, Tukhtaev KR, Abdukarimov A (1984 Aug, Biokhimiia 49(8):1350-1356; Russian with verified English PubMed abstract) studied in vivo translocation of blood serum thyroxine-binding prealbumin (TBPA, i.e., transthyretin). They reported that the TBPA-hormone complex penetrated the plasma membrane into the cytoplasm of target cells without structural alteration, localizing by EM autoradiography to ribosomes, mitochondria, lipid droplets, and Golgi complex, while negligible amounts entered lysosomes of hormone-insensitive spleen macrophages; rat liver cytosolic T4/T3-binding protein shared antigenic determinants with TBPA. The paper did not measure immediate mitochondrial respiration activation, nuclear chromatin remodeling, or estrogen/progesterone signaling.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_embedded",
+          "query": "PMID 6093898 (pre-embedded PubMed record in batch_3.json)",
+          "result_count": 1,
+          "summary": "Verified complete English PubMed abstract and MeSH terms for Azimova et al., Biokhimiia 1984 Aug;49(8):1350-1356."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0453",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's narrow report that Azimova et al. (1984) described in vivo plasma-membrane translocation of TBPA-hormone complex into target-cell cytoplasm and mitochondria, but Peat extrapolates far beyond this Soviet study to invalidate semipermeable membranes and ion pumps (Azimova et al. specifically observed selective target-cell uptake vs exclusion in spleen macrophages, indexed under Receptors, Cell Surface, not nonspecific lipophilic bulk absorption)."
+        },
+        {
+          "claim_id": "CLM-0661",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports intracellular and mitochondrial localization of translocated TBPA in rat target cells, but did not test immediate mitochondrial respiration activation, nuclear histone H1 chromatin remodeling (reported separately in Azimova et al. 1985, PMID 2415173), or non-genomic actions of progesterone and estrogen."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1267",
+      "doi": "10.1152/ajpcell.1997.273.3.C859",
+      "pmid": "9316406",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9316406/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Luxon BA, Milliano MT (1997, Am J Physiol 273(3 Pt 1):C859-C867) used fluorescence recovery after photobleaching (FRAP) to measure INTRACELLULAR cytoplasmic diffusion of fluorescent NBD-stearate in a model cytoplasm and in normal versus chemically permeabilized HepG2 cells. Permeabilizing the plasma membrane caused cytosolic binding proteins (FABP) to leak out, reducing intracellular NBD-stearate diffusion to <5% of controls; incubating permeabilized cells with FABP or BSA restored concentration-dependent cytoplasmic codiffusion (with BSA more effective than FABP). Note: Peat's bibliography ref 22 accidentally concatenated Luxon (1997) with Azimova et al. (1985, Biokhimiia 50(11):1926-1932, PMID 2415173), causing the database link to CLM-0661; Luxon (1997) itself never studied thyroid hormone, transthyretin, mitochondria, or chromatin.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_embedded",
+          "query": "PMID 9316406 (pre-embedded PubMed record in batch_3.json)",
+          "result_count": 1,
+          "summary": "Verified complete PubMed abstract and DOI 10.1152/ajpcell.1997.273.3.C859 for Luxon & Milliano (1997)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Azimova[Author] AND Biokhimiia[Journal]",
+          "result_count": 5,
+          "summary": "Confirmed the second half of Peat's ref 22 is a distinct paper: Azimova et al., Biokhimiia 1985 Nov;50(11):1926-32 (PMID 2415173)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0453",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "both",
+          "fidelity_note": "Directly contradicts Peat's use of Luxon (1997) in thyroid para 33 to deny the barrier membrane and claim proteins enter intact cells by simple diffusion/codiffusion. Luxon & Milliano studied intracellular cytoplasmic codiffusion of a fatty acid and explicitly relied on chemically permeabilizing the HepG2 plasma membrane to wash out endogenous FABP (cutting diffusion to <5% of controls) and allow extracellular BSA/FABP to enter—demonstrating that intact HepG2 plasma membranes act as a barrier retaining intracellular proteins and excluding extracellular albumin."
+        },
+        {
+          "claim_id": "CLM-0661",
+          "citation_fidelity": "tangential",
+          "contradiction_axis": "none",
+          "fidelity_note": "Luxon & Milliano (1997) investigated intracellular fatty-acid codiffusion with FABP/BSA in HepG2 cells and contains zero mention of thyroid hormone, transthyretin, mitochondria, chromatin, progesterone, or estrogen. It was linked to CLM-0661 only because Peat's ref 22 concatenated Luxon (1997) with Azimova et al. (1985, Biokhimiia 50(11):1926-32, PMID 2415173), which reported TBPA-T3 histone H1-dependent chromatin conformational changes."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1268",
+      "doi": null,
+      "pmid": "6097306",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/6097306/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Parser-split title fragment (part 1 of 3, alongside SRC-1269 and SRC-1270) of Azimova ShS, Umarova GD, Petrova OS, Tukhtaev KR, Abdukarimov A (1984 Sep, Biokhimiia 49(9):1478-1485, PMID 6097306; Russian with verified English PubMed abstract): '[The nature of thyroid hormone receptors. Thyroxine- and triiodothyronine-binding proteins of mitochondria].' The authors reported that rat liver outer mitochondrial membranes and matrix contain a T4/T3-binding protein immunoprecipitated by anti-TBPA antibodies, that inner mitochondrial membranes contain a T3-only protein and a T4-binding TBPA-antigenic protein, and that 125I-TBPA translocated in vivo across the outer membrane to inner mitochondrial membranes and matrix. No measurements of immediate mitochondrial oxygen consumption, nuclear chromatin remodeling, or sex steroids were reported.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Azimova[Author] AND Biokhimiia[Journal]",
+          "result_count": 5,
+          "summary": "Resolved split ref fragments SRC-1268, SRC-1269, and SRC-1270 to single PubMed record PMID 6097306 (Biokhimiia 1984 Sep;49(9):1478-1485) with full English abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0453",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's narrow report that Azimova et al. (1984) observed in vivo translocation of 125I-TBPA into rat liver cytoplasm and mitochondrial inner membrane/matrix, but Peat extrapolates far beyond this single Soviet autoradiographic study to declare the semipermeable barrier-membrane and active ion-pump model of the cell invalid."
+        },
+        {
+          "claim_id": "CLM-0661",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports mitochondrial localization of TBPA-immunoreactive thyroid-hormone-binding proteins in rat liver, but did not demonstrate immediate mitochondrial respiratory activation, generalized nuclear chromatin remodeling, secondary transcriptional recruitment, or non-genomic actions of estrogen and progesterone."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1269",
+      "doi": null,
+      "pmid": "6097306",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/6097306/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Parser-split abstract fragment (part 2 of 3, identical underlying paper to SRC-1268 and SRC-1270) of Azimova ShS et al. (1984 Sep, Biokhimiia 49(9):1478-1485, PMID 6097306). Reports rat liver mitochondrial T4- and T3-binding proteins sharing electrophoretic mobility and immunoreactivity with serum thyroxine-binding prealbumin (TBPA) and in vivo translocation of 125I-TBPA to submitochondrial fractions, without testing mitochondrial respiration rate, chromatin structure, or progesterone/estrogen signaling.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Azimova[Author] AND Biokhimiia[Journal]",
+          "result_count": 5,
+          "summary": "Confirmed exact match of Peat's ref 24 text to the first half of the PubMed English abstract of PMID 6097306 (Biokhimiia 1984 Sep;49(9):1478-1485)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0453",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports the narrow report of 125I-TBPA localization in rat liver mitochondria, but Peat extrapolates far beyond this paper to reject semipermeable membranes, ion pumps, and membrane transporters."
+        },
+        {
+          "claim_id": "CLM-0661",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports mitochondrial TBPA/T3/T4-binding protein localization in rat liver, but does not measure immediate mitochondrial respiration activation, nuclear chromatin remodeling, or estrogen/progesterone nongenomic effects."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1270",
+      "doi": null,
+      "pmid": "6097306",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/6097306/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Parser-split abstract fragment (part 3 of 3, identical underlying paper to SRC-1268 and SRC-1269) of Azimova ShS et al. (1984 Sep, Biokhimiia 49(9):1478-1485, PMID 6097306). Reports radioimmunoprecipitation of mitochondrial hormone-binding proteins with anti-TBPA antibodies and EM autoradiographic localization of 125I-TBPA on internal mitochondrial membrane and matrix after in vivo administration.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Azimova[Author] AND Biokhimiia[Journal]",
+          "result_count": 5,
+          "summary": "Confirmed exact match of Peat's ref 25 text to the second half of the PubMed English abstract of PMID 6097306 (Biokhimiia 1984 Sep;49(9):1478-1485)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0453",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports the narrow report of 125I-TBPA translocation into rat liver cytoplasm and mitochondrial inner membrane/matrix, but Peat extrapolates far beyond it to invalidate the semipermeable membrane and active ion-pump model."
+        },
+        {
+          "claim_id": "CLM-0661",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports submitochondrial localization of 125I-TBPA in rat liver, but does not test immediate stimulation of mitochondrial respiration, nuclear chromatin remodeling, or progesterone/estrogen signaling."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1271",
+      "doi": null,
+      "pmid": "6093898",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/6093898/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Duplicate split entry of SRC-1266: Azimova ShS, Umarova GD, Petrova OS, Tukhtaev KR, Abdukarimov A (1984 Aug, Biokhimiia 49(8):1350-1356, PMID 6093898). Reports in vivo translocation of intact serum TBPA-hormone complex into target-cell cytoplasm, ribosomes, mitochondria, lipid droplets, and Golgi complex, with minimal entry into hormone-insensitive spleen macrophages.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Azimova[Author] AND Biokhimiia[Journal]",
+          "result_count": 5,
+          "summary": "Confirmed Peat's ref 27 is a verbatim duplicate of the PubMed English abstract of PMID 6093898 (identical to SRC-1266)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0453",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Duplicate of SRC-1266: supports the narrow report of target-cell intracellular TBPA translocation in a 1984 Soviet study, but extrapolates far beyond the source to reject semipermeable membranes and ion pumps (especially since Azimova et al. reported target-cell specificity rather than nonspecific lipophilic diffusion)."
+        },
+        {
+          "claim_id": "CLM-0661",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Duplicate of SRC-1266: supports mitochondrial/cytoplasmic localization of TBPA in target cells, but did not measure immediate mitochondrial respiration activation, chromatin remodeling, or estrogen/progesterone nongenomic effects."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1419",
+      "doi": "10.1111/j.1365-2133.1995.tb16962.x",
+      "pmid": "7662581",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7662581/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Varga J, Gotta S, Li L, Sollberg S, Di Leonardo M (1995, Br J Dermatol 132(6):992-999) reported a case study of long-standing scleredema adultorum in a single patient with NO history of diabetes mellitus or preceding febrile illness. Forearm skin biopsy showed marked dermal thickening, accumulation of mucin between collagen bundles, and elevated alpha-1(I) procollagen mRNA in dermal fibroblasts; cultured scleredema fibroblasts showed 44-97% higher total protein production, glucosamine incorporation, and collagen synthesis, plus elevated procollagen I/III and fibronectin mRNAs. The paper contains zero mention of estrogen, tendons, or thermal rigidity.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Varga[Author] AND scleredema",
+          "result_count": 3,
+          "summary": "Resolved exact match to Varga et al., Br J Dermatol 1995;132(6):992-999 (PMID 7662581, DOI 10.1111/j.1365-2133.1995.tb16962.x) matching Peat's exact phrasing ('accumulation of mucin between collagen bundles' and overactive collagen-producing fibroblasts)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0360",
+          "citation_fidelity": "tangential",
+          "contradiction_axis": "none",
+          "fidelity_note": "Accurately supports Peat's background description in diabetes para 4 of scleredema histology (dermal mucin between collagen bundles and fibroblast collagen overproduction in a single non-diabetic patient), but provides zero evidence regarding estrogen stimulating collagen formation or increasing connective-tissue/tendon rigidity."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1420",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": "https://archive.org/details/prolongationofli00metciala",
+      "retrieval_status": "full_text",
+      "source_findings_summary": "Bare historical author reference ('Elie Metchnikov') in diabetes para 4 regarding connective-tissue changes in stress and aging. Corresponds to Élie Metchnikoff's classic monograph The Prolongation of Life: Optimistic Studies (1907/1908 English edition, public-domain full text on Internet Archive), in which Metchnikoff proposed that senescence involves phagocytic macrophages ('macrophags') destroying specialized parenchymal cells (nerve, muscle, renal, hepatic) and replacing them with fibrous/connective tissue (sclerosis). Metchnikoff died in 1916—13 years before estrogen was isolated—and wrote nothing about estrogen stimulating collagen synthesis or tendon rigidity.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"The Prolongation of Life\" \"Metchnikoff\" connective tissue macrophages aging full text archive.org OR gutenberg",
+          "result_count": 7,
+          "summary": "Verified public-domain full text of Metchnikoff's The Prolongation of Life (1908, archive.org/details/prolongationofli00metciala) and his macrophage/fibrous-tissue replacement theory of senescence."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0360",
+          "citation_fidelity": "tangential",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports only the broad historical theme that fibrous connective-tissue replacement accompanies organ aging (Metchnikoff, 1908); completely tangential to CLM-0360's thesis that estrogen stimulates collagen formation and increases connective-tissue and tendon rigidity (Metchnikoff died in 1916, prior to the discovery of estrogens)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1653",
+      "doi": null,
+      "pmid": "14850955",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/14850955/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Bibliographic indexing confirmed: Hertz R, Cromer JK, Young JP, Westfall BB, 'Observations on the effect of progesterone on carcinoma of the cervix,' published in J Natl Cancer Inst 1951 Apr;11(5):867-875 (PMID 14850955) and reprinted pp. 366-374 in Symposium on Steroids in Experimental and Clinical Practice, ed. Abraham White (Blakiston, 1951). Neither PubMed nor open-access web archives provide an abstract or digitized full text of the 1951 JNCI article or Blakiston symposium chapter, so exact patient outcomes, histologic regression rates, funding disclosures, and the verbatim concluding sentence quoted by Peat could not be independently verified.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Hertz[Author] AND Cromer[Author] AND cervix",
+          "result_count": 2,
+          "summary": "Confirmed PMID 14850955 (Hertz et al., J Natl Cancer Inst 1951 Apr;11(5):867-875) with no abstract indexed."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Symposium on Steroids in Experimental and Clinical Practice\" \"Hertz\" \"Cromer\" \"366\" progesterone carcinoma cervix",
+          "result_count": 7,
+          "summary": "Confirmed the Blakiston 1951 symposium republication (pp. 366-374) of Hertz et al. (1951 JNCI); no open-access full text retrieved."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Observations on the Effect of Progesterone on Carcinoma of the Cervix\" site:academic.oup.com/jnci OR \"10.1093/jnci\"",
+          "result_count": 1,
+          "summary": "Confirmed metadata-only JNCI 1951 record; full text behind paywall/print archive."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0514",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Bibliographic existence of Hertz et al. (1951, JNCI PMID 14850955; Blakiston symposium pp. 366-374) is confirmed, but no abstract or open-access full text could be retrieved to verify the extent of cervical tumor regression or continuous-vs-intermittent dosing claims."
+        },
+        {
+          "claim_id": "CLM-0525",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Because neither an abstract nor digitized full text of Hertz et al. (1951) is retrievable open-access, Peat's verbatim quotation ('We do not consider the regressive changes observed to be sufficient...') and his framing of it as evidence of anti-progesterone institutional bias cannot be independently verified against the primary text."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1709",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": "https://web.archive.org/web/20060905132706/http://leda.law.harvard.edu/leda/data/711/Rothenberg05.pdf",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Duplicate entry of SRC-0720: Carla J. Rothenberg (Harvard Law School, Class of 2005, April 25, 2005), 'The Rise and Fall of Estrogen Therapy: The History of HRT' (formerly hosted at http://leda.law.harvard.edu/leda/data/711/Rothenberg05.pdf). Bibliographic metadata and archival existence confirmed, but the original LEDA URL is defunct and the Wayback Machine PDF copy returned HTTP 403 on direct retrieval, preventing full-text verification.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"The Rise and Fall of Estrogen Therapy\" \"Carla\" \"Rothenberg\" OR \"Rothenberg05.pdf\" dash.harvard.edu OR archive.org OR leda.law.harvard.edu",
+          "result_count": 2,
+          "summary": "Confirmed exact title, author, date (April 25, 2005), and Wayback archive URL for LEDA #711; direct PDF download returned HTTP 403."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0525",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Duplicate of SRC-0720: bibliographic metadata for Carla J. Rothenberg's 2005 Harvard Law student paper is confirmed, but the full PDF text could not be retrieved open-access (original URL defunct; Wayback copy HTTP 403), preventing direct fidelity verification."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1734",
+      "doi": "10.1002/jcp.22874",
+      "pmid": "21678409",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/21678409/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Balestrieri ML, Dicitore A, Benevento R, Di Maio M, Santoriello A, Canonico S, Giordano A, Stiuso P (2012, J Cell Physiol 227(4):1577-1582) measured oxidative stress biomarkers, tissue transglutaminase (t-TGase) activity, ubiquitin, and COX-2 in normal breast tissue adjoining fibroadenoma (nFA), atypical ductal hyperplasia (nADH), and invasive ductal carcinoma (nIDC) from 45 patients. Lipid peroxidation and nitric oxide increased in nIDC vs nFA/nADH (P < 0.005) and correlated with tumor estrogen receptor expression (R^2 = 0.89); nIDC and IDC showed 10-fold higher t-TGase activity than nFA/nADH, while COX-2 decreased (P < 0.001). This observational tissue study did NOT administer estrogen, did NOT establish that estrogen induces t-TGase or lysyl oxidase, and did NOT measure collagen synthesis, cross-linking, or tissue/tendon rigidity.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_embedded",
+          "query": "PMID 21678409 (pre-embedded PubMed record in batch_3.json)",
+          "result_count": 1,
+          "summary": "Verified complete PubMed abstract, DOI 10.1002/jcp.22874, and MeSH metadata."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0360",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Extrapolates from an observational study of 45 human breast-lesion specimens (showing elevated t-TGase activity in IDC/adjoining tissue and correlation between lipid peroxidation and tumor ER status) to claim causal evidence that estrogen induces collagen-cross-linking enzymes and stiffens connective tissue; Balestrieri et al. neither manipulated estrogen nor measured lysyl oxidase, collagen synthesis, or tissue/tendon rigidity."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1735",
+      "doi": "10.1002/jnr.21579",
+      "pmid": "18041095",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/18041095/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Campisi A, Bramanti V, Caccamo D, Li Volti G, Cannavò G, Currò M, Raciti G, Galvano F, Amenta F, Vanella A, Ientile R, Avola R (2008, J Neurosci Res 86(6):1297-1305) — FORMALLY RETRACTED IN 2025 (PMID 40260576, DOI 10.1002/jnr.70037) after publisher investigation confirmed image duplication and manipulation in Figures 1 and 8 (including reuse from an earlier paper by the same group) with no author response. Even prior to retraction, the paper studied type-2 transglutaminase (TG-2) in cultured primary rat astroglial cells (not breast stroma, fibroblasts, or tendons), measured neither lysyl oxidase nor collagen cross-linking/stiffness, and reported that while 48 h priming with dexamethasone or 17beta-estradiol increased astroglial TG-2, adding growth factors (IGF-I, EGF, insulin) during the final 24 h REDUCED TG-2 expression and activity.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_embedded",
+          "query": "PMID 18041095 (pre-embedded PubMed record in batch_3.json showing Retracted Publication)",
+          "result_count": 1,
+          "summary": "Verified abstract, DOI 10.1002/jnr.21579, and 'Retracted Publication' flag."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"18041095\"[All Fields] OR (\"Effect of growth factors and steroids on transglutaminase\" AND retraction)",
+          "result_count": 2,
+          "summary": "Retrieved 2025 Retraction Notice (PMID 40260576, DOI 10.1002/jnr.70037) confirming image duplication and manipulation in Figures 1 and 8."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0360",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Even before its 2025 retraction for confirmed image duplication/manipulation (PMID 40260576), this in vitro study of rat brain astroglial cultures neither examined breast/tendon connective tissue nor measured lysyl oxidase, collagen synthesis, or collagen stiffening—and showed that growth factors reversed the 48 h estradiol-induced rise in astroglial TG-2. Citing it for estrogen-driven collagen cross-linking and rigidity is a major extrapolation on now-retracted data."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1736",
+      "doi": "10.1016/0304-4165(78)90199-x",
+      "pmid": "27234",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/27234/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Sanada H, Shikata J, Hamamoto H, Ueba Y, Yamamuro T, Takeda T (1978, Biochim Biophys Acta 541(3):408-413) measured dermal collagen solubility and bone lysyl oxidase activity in aging DDD mice and in estrogen-treated experimental animals. Insoluble dermal collagen increased faster in female than male mice after 5 weeks of age, and bone lysyl oxidase activity was higher in females after 4 weeks. Exogenous estrogen treatment markedly decreased dermal collagen solubility and strongly activated lysyl oxidase in both skin and bone, leading the authors to conclude that estrogen activates lysyl oxidase and accelerates extracellular collagen and elastin maturation in skin and bone (tendons and breast tissue were not studied).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_embedded",
+          "query": "PMID 27234 (pre-embedded PubMed record in batch_3.json)",
+          "result_count": 1,
+          "summary": "Verified complete PubMed abstract, DOI 10.1016/0304-4165(78)90199-x, and MeSH metadata."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0360",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports Peat's specific mechanistic citation that estrogen activated lysyl oxidase and reduced dermal collagen solubility (indicating increased cross-linking/maturation) in mouse skin and bone, although it did not examine tendons, breast tissue, or human connective-tissue rigidity."
+        }
+      ]
+    }
+  ]
+}

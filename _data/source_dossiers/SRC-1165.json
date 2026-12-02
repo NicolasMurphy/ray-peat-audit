@@ -1,6 +1,6 @@
 {
   "source_id": "SRC-1165",
-  "dependent_claim_count": 1,
+  "dependent_claim_count": 3,
   "sole_source_claim_count": 0,
   "canonical_citation": "Kelley (1989). Enhancement of immunosuppression by substitution of fish oil for olive oil as a vehicle for cyclosporine. Transplantation.",
   "pmid": null,
@@ -13,11 +13,25 @@
   "has_abstract": false,
   "dependent_claims": [
     {
+      "claim_id": "CLM-0415",
+      "article_id": "immunodeficiency",
+      "attribution_type": "bibliography_inferred",
+      "canonical_statement": "Unsaturated oils (polyunsaturated fatty acids) inhibit thyroid function and mitochondrial respiration—progressively displacing palmitic acid in cardiolipin during aging (accompanied by copper loss from the cytochrome oxidase system)—and play a causal role in diabetes, cancer, estrogen-promoted autoimmune diseases, and other degenerative aging disorders.",
+      "proposed_mechanism": "Polyunsaturated fatty acids suppress thyroid function and displace palmitic acid from cardiolipin alongside copper loss from cytochrome oxidase, disrupting respiratory metabolism and cellular water structure."
+    },
+    {
       "claim_id": "CLM-0635",
       "article_id": "fishoil",
       "attribution_type": "bibliography_inferred",
       "canonical_statement": "Fish oils and omega-3 PUFAs are more strongly immunosuppressive than seed oils—blocking lymphocyte cortisol inactivation to accelerate cortisol-induced thymocyte death (as in AIDS and leukemia), killing macrophages independently of vitamin E, triggering activation-induced T-cell death, disrupting the immune synapse, depleting NK cells while raising suppressor cells, worsening bacterial infection mortality relative to coconut oil or fat-free diets, and failing to improve 1-year organ transplant survival.",
       "proposed_mechanism": "PUFAs block cellular glucose oxidation and inhibit lymphocyte inactivation of cortisol—potentiating cortisol-mediated thymocyte apoptosis—while EPA directly kills macrophages (unaffected by vitamin E), PUFA incorporation triggers activation-induced T-cell death, and PUFAs disrupt immune-synapse signaling."
+    },
+    {
+      "claim_id": "CLM-0905",
+      "article_id": "immunodeficiency",
+      "attribution_type": "bibliography_inferred",
+      "canonical_statement": "Stress, cortisol, estrogen (notably beginning at puberty), polyunsaturated fatty acids, ionizing radiation, and dioxins cause thymic atrophy and deficient thymus-dependent (T-cell) immunity—mimicking and accelerating immunosenescence—by blocking mitochondrial respiratory energy production in stimulated thymus cells (excitotoxic energy-deficit death) while leaving B-cell antibody production intact.",
+      "proposed_mechanism": "Blocking mitochondrial oxidative energy production in stimulated lymphocytes/thymocytes induces excitotoxic cell death and rapid thymic involution, eroding T-cell immune regulation while B cells survive."
     }
   ],
   "raw_peat_refs": [
@@ -25,6 +39,11 @@
       "article_id": "fishoil",
       "ref_index": 28,
       "raw_text": "Transplantation. 1989 Jul;48(1):98-102. Enhancement of immunosuppression by substitution of fish oil for olive oil as a vehicle for cyclosporine. Kelley VE, Kirkman RL, Bastos M, Barrett LV, Strom TB."
+    },
+    {
+      "article_id": "immunodeficiency",
+      "ref_index": 32,
+      "raw_text": "Transplantation 1989 Jul;48(1):98-102 Enhancement of immunosuppression by substitution of fish oil for olive oil as a vehicle for cyclosporine. Kelley VE, Kirkman RL, Bastos M, Barrett LV, Strom TB."
     }
   ]
 }

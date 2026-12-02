@@ -1,0 +1,1452 @@
+{
+  "verdicts": [
+    {
+      "claim_id": "CLM-0422",
+      "phenomenon_status": "mixed_or_contested",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "medium",
+      "phenomenon_rationale": "Controlled human and animal studies show conflicting effects of low dietary protein on estrogen metabolism versus actual systemic bioactive estrogen exposure, providing no clinical evidence that protein deficiency raises circulating free or total estradiol in humans. On one hand, classic rodent experiments showed that severe dietary protein depletion impairs hepatic inactivation of exogenous estrogen ([Jailer & Seaman, 1950, Proc Soc Exp Biol Med](https://pubmed.ncbi.nlm.nih.gov/15402523/)), and a controlled human metabolic-ward crossover trial in 8 healthy men demonstrated that switching from a high-protein diet (44% kcal protein) to an isocaloric low-protein/high-carbohydrate diet (10% kcal protein) significantly reduced hepatic cytochrome P450-mediated 2-hydroxylation of estradiol from 44% to 33% (P < 0.005) without altering 16-alpha-hydroxylation ([Anderson et al., 1984, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/6725517/)), shifting oxidative catabolism away from weakly estrogenic 2-hydroxyestrogens. On the other hand, human studies contradict the claim that lower protein intake or protein deficiency increases systemic bioactive estrogen exposure: in a controlled feeding study in healthy men, the low-protein/high-carbohydrate diet significantly increased serum sex hormone-binding globulin (SHBG; 32.5 vs 23.4 nmol/L, P < 0.01) ([Anderson et al., 1987, Life Sci](https://pubmed.ncbi.nlm.nih.gov/3573976/)), an inverse protein-SHBG relationship confirmed across 1,552 men in the Massachusetts Male Aging Study (P < 0.03) ([Longcope et al., 2000, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/10634401/)) and in women with protein-energy malnutrition/anorexia nervosa—whose elevated SHBG occurred without any increase in plasma estradiol and normalized upon refeeding ([Barbe et al., 1993, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/8438764/)). Because SHBG binds estradiol with nanomolar affinity to gatekeep its bioavailable free fraction ([Hammond, 2016, J Endocrinol](https://pubmed.ncbi.nlm.nih.gov/27113851/)), elevated SHBG opposes rather than increases estrogen bioavailability. Furthermore, severe human protein-calorie malnutrition causes hypogonadism and hypothalamic-pituitary-gonadal dysfunction rather than hyperestrogenism ([Smith et al., 1975, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/807594/)), and premenopausal vegetarian women consuming less animal protein/fat and more fiber showed higher fecal estrogen excretion and lower urinary/plasma estrogen indices ([Goldin et al., 1982, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/7144835/)).",
+      "mechanism_rationale": "The canonical claim does not specify a formal proposed mechanism (hence mechanism_status is none_proposed). However, Peat's local prose across occurrences posits two pathways: impaired hepatic metabolic elimination of estrogen (breastcancer para 32) and protein-deficiency-induced hypothyroidism causing relative estrogen excess (salt para 16). Primary physiological evidence partly validates the hepatic-enzyme premise—dietary protein stimulates hepatic CYP-dependent estradiol 2-hydroxylation in humans ([Anderson et al., 1984, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/6725517/)) and sustains liver estrogen inactivation in rats ([Jailer & Seaman, 1950, Proc Soc Exp Biol Med](https://pubmed.ncbi.nlm.nih.gov/15402523/))—and severe protein-energy malnutrition alters thyroid hormone transport and peripheral T3 generation ([Ingenbleek, 2018, Front Endocrinol](https://pubmed.ncbi.nlm.nih.gov/30233492/)). Yet in intact humans, low protein intake concurrently elevates hepatic SHBG synthesis ([Anderson et al., 1987, Life Sci](https://pubmed.ncbi.nlm.nih.gov/3573976/); [Longcope et al., 2000, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/10634401/); [Barbe et al., 1993, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/8438764/)), lowering free steroid bioavailability ([Hammond, 2016, J Endocrinol](https://pubmed.ncbi.nlm.nih.gov/27113851/)), while clinical protein-energy malnutrition suppresses gonadal steroidogenesis ([Smith et al., 1975, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/807594/)), preventing simple linear translation into systemic hyperestrogenism.",
+      "field_first_primary_year": 1950,
+      "field_consensus_year": null,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Peat asserted this bare thesis in 1999-2006—decades after rodent hepatic-inactivation studies ([Jailer & Seaman, 1950, Proc Soc Exp Biol Med](https://pubmed.ncbi.nlm.nih.gov/15402523/)) and controlled human dietary protein/estradiol 2-hydroxylation and SHBG trials ([Anderson et al., 1984, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/6725517/); [Anderson et al., 1987, Life Sci](https://pubmed.ncbi.nlm.nih.gov/3573976/); [Longcope et al., 2000, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/10634401/)). Mainstream clinical endocrinology and nutrition have never reached consensus that dietary protein deficiency increases systemic estrogen exposure in humans, given the counteracting effects of elevated SHBG and malnutrition-induced HPG-axis suppression.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Jailer & Seaman, 1950, Proc Soc Exp Biol Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15402523/",
+          "doi": "10.3181/00379727-73-17578",
+          "pmid": "15402523",
+          "pub_year": 1950,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Classic rodent demonstration that severe dietary protein depletion impairs hepatic inactivation of estrogen.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Smith et al., 1975, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/807594/",
+          "doi": "10.1210/jcem-41-1-60",
+          "pmid": "807594",
+          "pub_year": 1975,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Clinical study of 28 men with severe protein-calorie malnutrition demonstrating hypogonadism and impaired gonadal steroidogenesis reversible with refeeding.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Goldin et al., 1982, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7144835/",
+          "doi": "10.1056/NEJM198212163072502",
+          "pmid": "7144835",
+          "pub_year": 1982,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Showed premenopausal vegetarian women (lower animal protein/fat, higher fiber) had higher fecal estrogen excretion and lower urinary estriol, with plasma estrone/estradiol inversely correlated with fecal estrogen excretion.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Anderson et al., 1984, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6725517/",
+          "doi": "10.1210/jcem-59-1-103",
+          "pmid": "6725517",
+          "pub_year": 1984,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Controlled human crossover metabolic trial (n=8 men) showing 10% low-protein/high-carb vs 44% high-protein isocaloric diet reduced hepatic CYP-mediated estradiol 2-hydroxylation (33% vs 44%, P < 0.005) without changing 16-alpha-hydroxylation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Anderson et al., 1987, Life Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3573976/",
+          "doi": "10.1016/0024-3205(87)90086-5",
+          "pmid": "3573976",
+          "pub_year": 1987,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Controlled human feeding trial (n=7 men) demonstrating that low-protein/high-carbohydrate diets significantly increased serum SHBG (32.5 vs 23.4 nmol/L, P < 0.01) relative to high-protein diets.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Barbe et al., 1993, Am J Clin Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8438764/",
+          "doi": "10.1093/ajcn/57.3.319",
+          "pmid": "8438764",
+          "pub_year": 1993,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Women with anorexia nervosa/protein-energy malnutrition had elevated serum SHBG without any elevation in plasma estradiol, normalizing after weight gain.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Longcope et al., 2000, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10634401/",
+          "doi": "10.1210/jcem.85.1.6291",
+          "pmid": "10634401",
+          "pub_year": 2000,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Massachusetts Male Aging Study (n=1,552 men) showing dietary protein intake is inversely associated with serum SHBG (P < 0.03), meaning low protein increases SHBG and lowers bioavailable sex steroid fractions.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hammond, 2016, J Endocrinol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27113851/",
+          "doi": "10.1530/JOE-16-0070",
+          "pmid": "27113851",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Review establishing that SHBG binds estrogens and androgens with nanomolar affinity as a primary gatekeeper regulating bioavailable free steroid access to tissues.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ingenbleek, 2018, Front Endocrinol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30233492/",
+          "doi": "10.3389/fendo.2018.00487",
+          "pmid": "30233492",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Reviews protein-energy malnutrition effects on transthyretin and thyroid hormone transport/homeostasis.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(dietary protein OR low-protein OR protein deficiency) AND (estradiol OR estrogen) AND (clearance OR metabolism OR SHBG OR \"2-hydroxylation\")",
+          "result_count": 6,
+          "summary": "Retrieved SHBG steroid-gatekeeping review (Hammond 2016, PMID 27113851) and related hormone-diet literature."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Longcope[Author] AND protein AND SHBG AND estradiol",
+          "result_count": 6,
+          "summary": "Retrieved Longcope et al. 2000 (PMID 10634401) demonstrating inverse correlation between dietary protein and SHBG in 1,552 men."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Anderson[Author] AND Kappas[Author] AND estrogen AND protein",
+          "result_count": 6,
+          "summary": "Retrieved Anderson et al. 1984 (PMID 6725517) human metabolic-ward trial showing low-protein/high-carb lowered estradiol 2-hydroxylation."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Smith[Author] AND \"protein-calorie malnutrition\" AND (testosterone OR estradiol OR gonadotropin); Anderson[Author] AND Rosner[Author] AND \"protein\" AND \"carbohydrate\" AND hormone; Goldin[Author] AND Adlercreutz[Author] AND estrogen AND 1982[dp]",
+          "result_count": 4,
+          "summary": "Retrieved Smith et al. 1975 (PMID 807594), Anderson et al. 1987 (PMID 3573976), Goldin et al. 1982 (PMID 7144835), plus Jailer & Seaman 1950 (PMID 15402523) and Barbe et al. 1993 (PMID 8438764)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0365",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "animal_in_vivo",
+      "confidence": "high",
+      "phenomenon_rationale": "Preclinical animal studies confirm the first half of Peat's claim—that high-dose dietary glycine attenuates experimental toxin- and ischemia-induced liver and renal injury and blunts the development of fibrosis in rodents—but do NOT confirm that glycine universally prevents fibrosis across all organs or reverses established human liver cirrhosis. In rats, 5% dietary glycine administered concurrently with carbon tetrachloride markedly attenuated hepatic fibrosis scores, collagen mRNA/protein accumulation, TGF-beta-1 induction, and hepatic stellate cell activation ([Rivera et al., 2001, Am J Physiol Gastrointest Liver Physiol](https://pubmed.ncbi.nlm.nih.gov/11408273/)); accelerated histological recovery after 6 weeks of intragastric ethanol-induced steatosis, inflammation, and necrosis ([Yin et al., 1998, J Pharmacol Exp Ther](https://pubmed.ncbi.nlm.nih.gov/9694963/)); blunted acute cholestatic necrosis after bile duct ligation ([Froh et al., 2008, World J Gastroenterol](https://pubmed.ncbi.nlm.nih.gov/18932277/)); and prevented renal interstitial fibrosis and hypoxia after ischemia-reperfusion ([Yin et al., 2002, Am J Physiol Renal Physiol](https://pubmed.ncbi.nlm.nih.gov/11832421/)) and cyclosporin A nephrotoxicity ([Zhong et al., 1998, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/9755131/)). More recently, the glycine-based tripeptide DT-109 (Gly-Gly-Leu) attenuated diet-induced steatohepatitis and hepatic fibrosis in mice ([Rom et al., 2020, Sci Transl Med](https://pubmed.ncbi.nlm.nih.gov/33268508/)) and prevented fibrosis progression in nonhuman primates with NASH ([Qu et al., 2023, Cell Metab](https://pubmed.ncbi.nlm.nih.gov/37040763/)). However, two critical limitations refute Peat's broad clinical generalization: first, no randomized controlled clinical trials in humans demonstrate that oral glycine reverses established liver cirrhosis (and even DT-109 in primates prevented progression rather than reversing established cirrhosis); second, in lung and vascular myofibroblasts—where glycine accounts for one-third of collagen residues—recent mechanistic studies prove that TGF-beta and YAP/TAZ drive de novo glycine biosynthesis to fuel pathological collagen deposition, and inhibiting glycine anabolism or restricting glycine/proline supply REDUCES pulmonary and vascular fibrosis in vivo ([Rachedi et al., 2024, Cell Metab](https://pubmed.ncbi.nlm.nih.gov/38701775/); [Sun et al., 2025, Adv Sci](https://pubmed.ncbi.nlm.nih.gov/39721015/); [Meliton et al., 2025, Nat Commun](https://pubmed.ncbi.nlm.nih.gov/41115888/)).",
+      "mechanism_rationale": "The canonical claim lists no proposed mechanism (mechanism_status is none_proposed). In local prose (gelatin para 52), Peat remarks that anti-inflammatory glycine suppresses stress/hypoxia-stimulated fibroblast collagen overproduction. Modern primary literature establishes a specific upstream anti-inflammatory mechanism in toxic liver injury: glycine activates strychnine-sensitive glycine-gated chloride channels on Kupffer cells (hepatic macrophages), hyperpolarizing the plasma membrane, blocking LPS- and agonist-induced intracellular Ca2+ surges, and suppressing TNF-alpha and TGF-beta-1 release that otherwise activate hepatic stellate cells into collagen-producing myofibroblasts ([Ikejima et al., 1997, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/9227496/); [Rivera et al., 2001, Am J Physiol Gastrointest Liver Physiol](https://pubmed.ncbi.nlm.nih.gov/11408273/); [Qu et al., 2002, Am J Physiol Gastrointest Liver Physiol](https://pubmed.ncbi.nlm.nih.gov/12388211/)). In metabolic steatohepatitis models, glycine-based compounds also restore hepatic fatty acid beta-oxidation and de novo glutathione synthesis ([Rom et al., 2020, Sci Transl Med](https://pubmed.ncbi.nlm.nih.gov/33268508/); [Qu et al., 2023, Cell Metab](https://pubmed.ncbi.nlm.nih.gov/37040763/)). Conversely, inside already-activated fibrogenic fibroblasts, glycine is a rate-limiting biosynthetic substrate for collagen synthesis ([Guillard & Schwörer, 2024, Matrix Biol](https://pubmed.ncbi.nlm.nih.gov/39084474/); [Meliton et al., 2025, Nat Commun](https://pubmed.ncbi.nlm.nih.gov/41115888/)).",
+      "field_first_primary_year": 1997,
+      "field_consensus_year": null,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Peat made these bare/vaguely attributed assertions in 2003-2006, shortly after Ronald Thurman's laboratory had published the foundational 1997-2002 rodent studies showing glycine activates Kupffer-cell chloride channels and prevents ethanol-, CCl4-, and ischemia-induced liver and kidney injury/fibrosis ([Ikejima et al., 1997, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/9227496/); [Yin et al., 1998, J Pharmacol Exp Ther](https://pubmed.ncbi.nlm.nih.gov/9694963/); [Rivera et al., 2001, Am J Physiol Gastrointest Liver Physiol](https://pubmed.ncbi.nlm.nih.gov/11408273/); [Yin et al., 2002, Am J Physiol Renal Physiol](https://pubmed.ncbi.nlm.nih.gov/11832421/)). While preclinical interest in glycine-based NASH drugs later expanded to nonhuman primates ([Qu et al., 2023, Cell Metab](https://pubmed.ncbi.nlm.nih.gov/37040763/)), clinical hepatology has never reached consensus that glycine reverses established human liver cirrhosis, and modern pulmonary/vascular fibrosis research targets glycine anabolism for inhibition rather than supplementation ([Meliton et al., 2025, Nat Commun](https://pubmed.ncbi.nlm.nih.gov/41115888/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Ikejima et al., 1997, Am J Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9227496/",
+          "doi": "10.1152/ajpgi.1997.272.6.G1581",
+          "pmid": "9227496",
+          "pub_year": 1997,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Demonstrated Kupffer cells contain a strychnine-sensitive glycine-gated chloride channel that hyperpolarizes the membrane and blocks LPS-induced Ca2+ surge and TNF-alpha release.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Yin et al., 1998, J Pharmacol Exp Ther",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9694963/",
+          "doi": null,
+          "pmid": "9694963",
+          "pub_year": 1998,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Showed 2 weeks of dietary glycine accelerated biochemical and histological recovery from early ethanol-induced liver injury in Wistar rats.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Zhong et al., 1998, Am J Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9755131/",
+          "doi": "10.1152/ajprenal.1998.275.4.F595",
+          "pmid": "9755131",
+          "pub_year": 1998,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Showed dietary glycine prevented cyclosporin A-induced renal hypoxia, free radical production, and nephrotoxicity in rats.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Rivera et al., 2001, Am J Physiol Gastrointest Liver Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11408273/",
+          "doi": "10.1152/ajpgi.2001.281.1.G200",
+          "pmid": "11408273",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Showed concurrent dietary glycine blunted CCl4-induced hepatic fibrosis scores, collagen expression, TGF-beta-1 elevation, and alpha-SMA stellate cell activation in Wistar rats.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Yin et al., 2002, Am J Physiol Renal Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11832421/",
+          "doi": "10.1152/ajprenal.00011.2001",
+          "pmid": "11832421",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Showed 5% dietary glycine protected rats from renal ischemia-reperfusion injury, hypoxia, and subsequent 2-week interstitial fibrosis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Qu et al., 2002, Am J Physiol Gastrointest Liver Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12388211/",
+          "doi": "10.1152/ajpgi.00197.2002",
+          "pmid": "12388211",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Showed glycine blocks vasoactive mediator-induced intracellular Ca2+ elevation in rat hepatic parenchymal cells.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Froh et al., 2008, World J Gastroenterol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18932277/",
+          "doi": "10.3748/wjg.14.5996",
+          "pmid": "18932277",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Showed 5% dietary glycine blunted acute cholestatic liver enzyme release and focal necrosis 1-3 days after bile duct ligation in rats.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Rom et al., 2020, Sci Transl Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33268508/",
+          "doi": "10.1126/scitranslmed.aaz2841",
+          "pmid": "33268508",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Showed glycine-based tripeptide DT-109 attenuated established diet-induced NASH and hepatic fibrosis in mice by restoring hepatic FAO and glutathione synthesis and suppressing NF-kB and TGF-beta/SMAD signaling.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Qu et al., 2023, Cell Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37040763/",
+          "doi": "10.1016/j.cmet.2023.03.013",
+          "pmid": "37040763",
+          "pub_year": 2023,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Showed glycine-based tripeptide DT-109 reversed hepatic steatosis and prevented fibrosis progression in nonhuman primates with NASH, while explicitly noting clinical evaluation in humans is still needed.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Guillard & Schwörer, 2024, Matrix Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39084474/",
+          "doi": "10.1016/j.matbio.2024.07.003",
+          "pmid": "39084474",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Review explaining how fibrotic fibroblasts rewire amino acid metabolism (including glycine/proline biomass supply) to sustain aberrant collagen overproduction.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Rachedi et al., 2024, Cell Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38701775/",
+          "doi": "10.1016/j.cmet.2024.04.010",
+          "pmid": "38701775",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Showed YAP/TAZ-activated vascular fibroblasts drive proline and glycine anabolism to synthesize collagen, and dietary/pharmacologic restriction of proline/glycine demand decreases pathological vascular stiffening.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Sun et al., 2025, Adv Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39721015/",
+          "doi": "10.1002/advs.202407134",
+          "pmid": "39721015",
+          "pub_year": 2025,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Demonstrated in silica-induced pulmonary fibrosis that suppressing glycolysis reduces insoluble ECM deposition partly by decreasing myofibroblast glycine synthesis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Meliton et al., 2025, Nat Commun",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41115888/",
+          "doi": "10.1038/s41467-025-64320-2",
+          "pmid": "41115888",
+          "pub_year": 2025,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Demonstrated that TGF-beta-induced de novo glycine synthesis via mitochondrial one-carbon metabolism (MTHFD2/SHMT2) is required for human lung fibroblast collagen production and bleomycin pulmonary fibrosis.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "glycine AND (liver fibrosis OR hepatic fibrosis OR cirrhosis) AND (reversal OR regression OR treatment OR prevention)",
+          "result_count": 6,
+          "summary": "Retrieved Qu et al. 2023 (DT-109 primate NASH, PMID 37040763), Rachedi et al. 2024 (PMID 38701775), Sun et al. 2025 (PMID 39721015), Guillard & Schwörer 2024 (PMID 39084474)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Thurman[Author] AND glycine AND (fibrosis OR cirrhosis)",
+          "result_count": 2,
+          "summary": "Retrieved Rivera et al. 2001 (CCl4 hepatic fibrosis, PMID 11408273) and Yin et al. 2002 (renal ischemia fibrosis, PMID 11832421)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"dietary glycine\" OR \"glycine\") AND (\"liver fibrosis\" OR \"hepatic fibrosis\" OR \"pulmonary fibrosis\" OR \"renal fibrosis\") AND (rat OR mouse OR mice)",
+          "result_count": 4,
+          "summary": "Retrieved Rom et al. 2020 (Sci Transl Med, PMID 33268508) and Meliton et al. 2025 (Nat Commun, PMID 41115888)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Yin[Author] AND Thurman[Author] AND glycine AND 1998[dp]; Froh[Author] AND glycine AND \"bile duct\"; Ikejima[Author] AND Qu[Author] AND Thurman[Author] AND glycine AND 1997[dp]",
+          "result_count": 4,
+          "summary": "Retrieved Yin et al. 1998 (PMID 9694963), Zhong et al. 1998 (PMID 9755131), Froh et al. 2008 (PMID 18932277), and Ikejima et al. 1997 (PMID 9227496)."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"glycine\" \"liver cirrhosis\" OR \"established cirrhosis\" reversal clinical trial OR rat Yin 1998 OR Rivera 2001 OR Froh 2008",
+          "result_count": 7,
+          "summary": "Confirmed zero human clinical RCTs showing oral glycine reverses established human liver cirrhosis."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0657",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Historical medical and regulatory records confirm three specific analytical/regulatory critiques embedded in Peat's account, while decisively refuting his overarching thesis that 30-40% U.S. hypothyroidism prevalence was artificially suppressed to ~5% and that the 8-to-10-fold TSH reference interval is an unphysiological statistical fabrication. Confirmed kernels: (1) The 1940s-1960s serum protein-bound iodine (PBI) test was indeed frequently confounded by exogenous iodine contamination (affecting 17.5% of euthyroid patients and yielding falsely normal results in hypothyroid patients) and was abandoned once direct T4/T3 immunoassays and TSH RIA became available ([Pannall et al., 1974, J Clin Pathol](https://pubmed.ncbi.nlm.nih.gov/4136836/); [McAninch & Bianco, 2016, Ann Intern Med](https://pubmed.ncbi.nlm.nih.gov/26747302/)). (2) Until the 1985 USP XXI revision instituted direct T4 and T3 assays, Thyroid USP was indeed standardized solely by total organic iodine content (0.17-0.23%), a vulnerability criticized for permitting biologically inconsistent potency or iodinated-protein adulterants such as iodinated casein across generic brands—even though Armour Thyroid lots themselves showed <=10% lot-to-lot T3/T4 variation in 1977 RIA testing ([Rees-Jones & Larsen, 1977, Metabolism](https://pubmed.ncbi.nlm.nih.gov/909397/); [Rees-Jones et al., 1980, JAMA](https://pubmed.ncbi.nlm.nih.gov/7351788/)). (3) Synthetic levothyroxine sodium was likewise plagued by real potency and shelf-life stability defects for decades until the FDA's August 14, 1997 Federal Register notice (62 FR 43535) declared oral levothyroxine a 'new drug' requiring NDAs ([FDA, 1997, 62 FR 43535](https://www.govinfo.gov/content/pkg/FR-1997-08-14/html/97-21575.htm); [Mateo & Hennessey, 2019, Endocrine](https://pubmed.ncbi.nlm.nih.gov/31321670/); [Dong et al., 1997, JAMA](https://pubmed.ncbi.nlm.nih.gov/9103344/)). Refuted core claims: (1) Mainstream U.S. medicine never accepted a 30-40% prevalence of hypothyroidism prior to 1950 (that figure originated from Broda Barnes's fringe basal-temperature criteria, whereas BMR itself lacked specificity in euthyroid/hypothyroid diagnosis; [Gudmundsson, 2005, Laeknabladid](https://pubmed.ncbi.nlm.nih.gov/16155304/)). The ~4.6% U.S. prevalence (0.3% overt, 4.3% subclinical) derives from direct population-representative probability sampling of 17,353 Americans in NHANES III ([Hollowell et al., 2002, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/11836274/)). (2) The ~8-to-10-fold TSH reference interval (~0.4-4.5 mIU/L) is NOT an arbitrary statistical fudge: it arises from the steep inverse log-linear pituitary-thyroid feedback relationship in which modest physiological variation in free T4 drives exponential changes in TSH ([Rothacker et al., 2016, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/26735261/)), empirically observed in 13,344 strictly thyroid-antibody-negative, disease-free NHANES III reference subjects ([Hollowell et al., 2002, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/11836274/); [Spencer et al., 2007, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/17684054/)) and shifting even higher in healthy centenarians ([Atzmon et al., 2009, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/19158193/)). (3) The 1970s clinical shift from desiccated thyroid to levothyroxine monotherapy was driven primarily by the 1970 discovery of peripheral T4-to-T3 deiodination, TSH-RIA evidence of frequent thyrotoxic overtreatment on desiccated extracts, and post-absorptive T3 surges from animal glands, rather than merely marketing propaganda ([McAninch & Bianco, 2016, Ann Intern Med](https://pubmed.ncbi.nlm.nih.gov/26747302/); [Cobb & Jackson, 1978, Am J Hosp Pharm](https://pubmed.ncbi.nlm.nih.gov/341699/); [Jonklaas et al., 2014, Thyroid](https://pubmed.ncbi.nlm.nih.gov/25266247/)).",
+      "mechanism_rationale": "The canonical historical/institutional claim posits no biological mechanism (mechanism_status is none_proposed). Regarding the physiological basis of the ~8-to-10-fold TSH reference range that Peat characterizes as unphysiological, clinical endocrinology demonstrates that pituitary thyrotrophs amplify small physiological differences in circulating free T4 via an inverse log-linear negative-feedback loop ([Rothacker et al., 2016, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/26735261/)), explaining why a ~2-fold physiological free-T4 span corresponds naturally to an ~8-to-10-fold TSH distribution across healthy antibody-negative populations ([Hollowell et al., 2002, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/11836274/)).",
+      "field_first_primary_year": 1974,
+      "field_consensus_year": 2014,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Peat wrote this institutional narrative in 1999-2007—after PBI flaws ([Pannall et al., 1974, J Clin Pathol](https://pubmed.ncbi.nlm.nih.gov/4136836/)), desiccated thyroid USP standardization issues ([Rees-Jones & Larsen, 1977, Metabolism](https://pubmed.ncbi.nlm.nih.gov/909397/)), the 1985 USP T3/T4 overhaul, and FDA's 1997 levothyroxine NDA mandate ([FDA, 1997, 62 FR 43535](https://www.govinfo.gov/content/pkg/FR-1997-08-14/html/97-21575.htm)) were already established history, and concurrent with NHANES III confirming ~4.6% U.S. hypothyroidism prevalence ([Hollowell et al., 2002, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/11836274/)). Mainstream endocrinology and historical scholarship ([Jonklaas et al., 2014, Thyroid](https://pubmed.ncbi.nlm.nih.gov/25266247/); [McAninch & Bianco, 2016, Ann Intern Med](https://pubmed.ncbi.nlm.nih.gov/26747302/)) reject Peat's 30-40% prevalence and arbitrary-TSH-range claims.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Pannall et al., 1974, J Clin Pathol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/4136836/",
+          "doi": "10.1136/jcp.27.4.319",
+          "pmid": "4136836",
+          "pub_year": 1974,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Demonstrated exogenous iodine contamination confounded serum PBI in 17.5% of euthyroid patients and produced normal PBI in hypothyroid patients, rendering PBI unacceptable compared to direct T4 assays.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Rees-Jones & Larsen, 1977, Metabolism",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/909397/",
+          "doi": "10.1016/0026-0495(77)90113-5",
+          "pmid": "909397",
+          "pub_year": 1977,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Direct RIA testing of Armour desiccated thyroid showed <=10% lot-to-lot variation in T3 (12 +/- 1 mcg) and T4 (64 +/- 3 mcg) per grain, while other generic desiccated preparations varied more widely.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Cobb & Jackson, 1978, Am J Hosp Pharm",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/341699/",
+          "doi": null,
+          "pmid": "341699",
+          "pub_year": 1978,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Contemporaneous clinical review documenting why levothyroxine became preferred: uniform circulating T4/T3 without the post-absorptive T3 thyrotoxic spikes caused by T3-containing animal thyroid extracts.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Rees-Jones et al., 1980, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7351788/",
+          "doi": null,
+          "pmid": "7351788",
+          "pub_year": 1980,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Documented hormonal content variability across commercial thyroid replacement preparations under pre-1985 USP iodine-only standards.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Dong et al., 1997, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9103344/",
+          "doi": null,
+          "pmid": "9103344",
+          "pub_year": 1997,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Four-way randomized crossover bioequivalence trial of Synthroid, Levoxyl, and generic levothyroxine products contextualizing the 1997 levothyroxine standardization controversy.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "FDA, 1997, 62 FR 43535",
+          "url": "https://www.govinfo.gov/content/pkg/FR-1997-08-14/html/97-21575.htm",
+          "doi": null,
+          "pmid": null,
+          "pub_year": 1997,
+          "source_tier": "regulator_document",
+          "stance": "supports_phenomenon",
+          "notes": "August 14, 1997 FDA Federal Register notice declaring oral levothyroxine sodium a 'new drug' due to widespread lot-to-lot potency and stability failures, requiring NDAs."
+        },
+        {
+          "citation_label": "Hollowell et al., 2002, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11836274/",
+          "doi": "10.1210/jcem.87.2.8182",
+          "pmid": "11836274",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "NHANES III (n=17,353 representative U.S. residents) established 4.6% total hypothyroidism prevalence (0.3% clinical, 4.3% subclinical) and empirical reference TSH distributions in 13,344 antibody-negative disease-free subjects.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gudmundsson, 2005, Laeknabladid",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16155304/",
+          "doi": null,
+          "pmid": "16155304",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Reprint of 1964 clinical comparison demonstrating BMR had no correlation with thyroid I-131 uptake in euthyroid or hypothyroid patients.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Spencer et al., 2007, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17684054/",
+          "doi": "10.1210/jc.2007-0287",
+          "pmid": "17684054",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "NHANES III analysis of 14,202 subjects showing TSH reference percentiles reflect physiological antibody-negative distributions and occult autoimmune thyroiditis rather than an arbitrary 1940s PBI quota.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Atzmon et al., 2009, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19158193/",
+          "doi": "10.1210/jc.2008-2325",
+          "pmid": "19158193",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Showed thyroid disease-free centenarians exhibit an even wider/higher physiological TSH distribution (0.42-7.15 mIU/L) inversely correlated with FT4, linked with exceptional longevity.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Jonklaas et al., 2014, Thyroid",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25266247/",
+          "doi": "10.1089/thy.2014.0028",
+          "pmid": "25266247",
+          "pub_year": 2014,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "American Thyroid Association Task Force guidelines detailing clinical evidence for levothyroxine monotherapy, TSH-guided titration, and limitations of desiccated thyroid extracts.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "McAninch & Bianco, 2016, Ann Intern Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26747302/",
+          "doi": "10.7326/M15-1799",
+          "pmid": "26747302",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Comprehensive historical review documenting how 1970s TSH RIA (revealing widespread overtreatment) and discovery of peripheral T4-to-T3 conversion drove transition to levothyroxine monotherapy.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Rothacker et al., 2016, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26735261/",
+          "doi": "10.1210/jc.2015-4011",
+          "pmid": "26735261",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Intra-individual analysis of 13,379 patients confirming the predominantly log-linear TSH-free T4 feedback relationship that physiologically generates an ~8-to-10-fold normal TSH span.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Mateo & Hennessey, 2019, Endocrine",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31321670/",
+          "doi": "10.1007/s12020-019-02006-8",
+          "pmid": "31321670",
+          "pub_year": 2019,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Seven-decade regulatory history covering pre-1970 desiccated extracts, 1949 sodium levothyroxine, 1997 FDA new-drug designation for LT4, and 95-105% shelf-life potency rules.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Hollowell[Author] AND NHANES AND TSH AND hypothyroidism",
+          "result_count": 3,
+          "summary": "Retrieved Hollowell et al. 2002 (PMID 11836274), Spencer et al. 2007 (PMID 17684054), and Atzmon et al. 2009 (PMID 19158193)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"protein-bound iodine\" OR PBI) AND hypothyroidism AND history",
+          "result_count": 5,
+          "summary": "Retrieved McAninch & Bianco 2016 (PMID 26747302), Pannall et al. 1974 (PMID 4136836), and Gudmundsson 1964/2005 (PMID 16155304)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Rees-Jones[Author] AND thyroid; Jonklaas[Author] AND Bianco[Author] AND Thyroid[Journal] AND 2014[dp]; Dong[Author] AND JAMA[Journal] AND 1997[dp] AND levothyroxine; Hadlow[Author] AND TSH AND \"free T4\" AND \"log-linear\"",
+          "result_count": 6,
+          "summary": "Retrieved Rees-Jones & Larsen 1977 (PMID 909397), Rees-Jones et al. 1980 (PMID 7351788), Cobb & Jackson 1978 (PMID 341699), Dong et al. 1997 (PMID 9103344), Jonklaas et al. 2014 (PMID 25266247), Rothacker et al. 2016 (PMID 26735261), and Mateo & Hennessey 2019 (PMID 31321670)."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"desiccated thyroid\" \"USP\" \"iodinated casein\" OR \"iodine content\" FDA 1985 levothyroxine standardization history; \"62 FR 43535\" levothyroxine FDA August 14 1997",
+          "result_count": 10,
+          "summary": "Verified 1936-1985 USP total-iodine (0.17-0.23%) standard, 1985 USP XXI T4/T3 assay overhaul, and FDA 62 FR 43535 (Aug 14, 1997) levothyroxine NDA mandate."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0453",
+      "phenomenon_status": "refuted",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat's thesis that the semipermeable plasma membrane and active ion-pump model of the cell is invalid—and that ions and large plasma proteins freely enter cells governed by bulk cellular lipophilicity rather than membrane barriers, pumps, and transporters—is decisively refuted across electrophysiology, structural biochemistry, cell biology, and human Mendelian genetics, and is directly contradicted by three of Peat's own cited papers. First, active ATP-driven transmembrane ion pumping by Na+/K+-ATPase (3 Na+ out, 2 K+ in per ATP) is proven beyond dispute: discovered by Skou ([Skou, 1957, Biochim Biophys Acta](https://pubmed.ncbi.nlm.nih.gov/13412736/)), purified Na+/K+-ATPase reconstituted into artificial phospholipid vesicles performs ATP-dependent active Na+/K+ pumping with zero cytoplasm ([Goldin & Sweadner, 1975, Ann N Y Acad Sci](https://pubmed.ncbi.nlm.nih.gov/130820/); [Jørgensen, 1985, Biochem Soc Symp](https://pubmed.ncbi.nlm.nih.gov/2428372/)), and atomic X-ray crystal structures directly resolve its transmembrane cation-occlusion cavity ([Morth et al., 2007, Nature](https://pubmed.ncbi.nlm.nih.gov/18075585/)). Second, bulk-cytoplasm sorption models (Gilbert Ling's Association-Induction hypothesis, which Peat echoes) were directly refuted in squid giant axons from which >95% of the axoplasm was extruded and replaced with simple aqueous salt solutions: the isolated plasma membrane alone sustained normal resting potentials and hundreds of thousands of action potentials ([Baker et al., 1962a, J Physiol](https://pubmed.ncbi.nlm.nih.gov/13969166/); [Baker et al., 1962b, J Physiol](https://pubmed.ncbi.nlm.nih.gov/13969165/)). Third, while selected cells do internalize plasma proteins such as albumin and transferrin, they do so across an intact membrane barrier via specific receptor-mediated endocytosis (e.g., megalin/LRP2, cubilin, TfR1) rather than nonspecific diffusion ([Saito et al., 2010, J Biomed Biotechnol](https://pubmed.ncbi.nlm.nih.gov/20011067/); [Eshbach & Weisz, 2017, Annu Rev Physiol](https://pubmed.ncbi.nlm.nih.gov/27813828/)); genetic disruption of endolysosomal trafficking (TRPML-1) or megalin/cubilin selectively blocks cellular uptake of albumin and transferrin ([Grieco et al., 2025, J Am Soc Nephrol](https://pubmed.ncbi.nlm.nih.gov/40168161/); [Garcia et al., 2025, Am J Physiol Renal Physiol](https://pubmed.ncbi.nlm.nih.gov/40875392/)). Fourth, thyroid hormone entry into the human brain is NOT passive lipophilic absorption: loss-of-function mutations in the plasma-membrane solute-carrier transporter MCT8 (SLC16A2) ([Friesema et al., 2003, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/12871948/)) cause Allan-Herndon-Dudley syndrome, producing devastating cerebral hypothyroidism despite high circulating T3 ([Dumitrescu et al., 2004, Am J Hum Genet](https://pubmed.ncbi.nlm.nih.gov/14661163/); [Ge et al., 2025, Cell](https://pubmed.ncbi.nlm.nih.gov/40680733/)), now treated in the EU with the MCT8-independent T3 analog tiratricol ([Lamb, 2025, Drugs](https://pubmed.ncbi.nlm.nih.gov/40549098/)).",
+      "mechanism_rationale": "Peat's proposed mechanism—that cells act as lipophilic bulk phases absorbing ions, hormones, and lipid-loaded albumin or transthyretin in proportion to lipophilicity and cellular energy state without membrane pumps or selective barriers—is refuted at every step. Reconstituted Na+/K+-ATPase in protein-free lipid liposomes ([Goldin & Sweadner, 1975, Ann N Y Acad Sci](https://pubmed.ncbi.nlm.nih.gov/130820/); [Morth et al., 2007, Nature](https://pubmed.ncbi.nlm.nih.gov/18075585/)) and axoplasm-depleted perfused giant axons ([Baker et al., 1962a, J Physiol](https://pubmed.ncbi.nlm.nih.gov/13969166/)) prove transmembrane ion gradients depend on membrane pumps and lipid-bilayer selectivity, not bulk cytoplasmic phase binding. Recent microperfusion and knockout experiments directly refute Peat's lipid-loaded-albumin mechanism, proving that albumin (via megalin/cubilin receptor-mediated endocytosis) and fatty acids (via apical FATP2) are transported by distinct mechanisms with divergent kinetics after fatty acids dissociate from albumin ([Garcia et al., 2025, Am J Physiol Renal Physiol](https://pubmed.ncbi.nlm.nih.gov/40875392/)). Cryo-EM structures of T3-bound MCT8 and T4-bound OATP1C1 ([Ge et al., 2025, Cell](https://pubmed.ncbi.nlm.nih.gov/40680733/)) confirm dedicated transmembrane carrier transport across the blood-brain barrier. Moreover, Peat's own cited papers contradict his mechanism: [Luxon & Milliano, 1997, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/9316406/) had to chemically permeabilize HepG2 plasma membranes to remove FABP and admit BSA; [McLeese & Eales, 1996, Gen Comp Endocrinol](https://pubmed.ncbi.nlm.nih.gov/8812373/) found saturable carrier-mediated T3 uptake inhibited by amino-acid and endocytotic blockers and unaffected by 80% ATP/NTP depletion; and [Liu et al., 1989, Acta Neuropathol](https://pubmed.ncbi.nlm.nih.gov/2735186/) found most cerebral cortical neurons excluded plasma proteins and attributed brainstem/spinal staining to retrograde peripheral axonal transport.",
+      "field_first_primary_year": 1957,
+      "field_consensus_year": 1975,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Peat advanced this anti-membrane-pump bulk-phase critique in 1999-2007—three to four decades after Na+/K+-ATPase discovery ([Skou, 1957, Biochim Biophys Acta](https://pubmed.ncbi.nlm.nih.gov/13412736/)), axoplasm-free perfused squid axons ([Baker et al., 1962a, J Physiol](https://pubmed.ncbi.nlm.nih.gov/13969166/)), and liposome reconstitution of active Na+/K+ pumping ([Goldin & Sweadner, 1975, Ann N Y Acad Sci](https://pubmed.ncbi.nlm.nih.gov/130820/)) had already established modern membrane physiology, and precisely as human MCT8 deficiency ([Friesema et al., 2003, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/12871948/); [Dumitrescu et al., 2004, Am J Hum Genet](https://pubmed.ncbi.nlm.nih.gov/14661163/)) and the atomic crystal structure of Na+/K+-ATPase ([Morth et al., 2007, Nature](https://pubmed.ncbi.nlm.nih.gov/18075585/)) definitively closed the question.",
+      "own_source_contradiction_note": "Three of Peat's own explicitly cited papers directly contradict CLM-0453: [SRC-1259] McLeese & Eales (1996, PMID 8812373) concluded T3/T4 enter trout RBCs via two separate saturable carrier systems comparable to the T-system aromatic amino acid transporter, showed inhibition by endocytotic blockers ('participation of receptor-mediated endocytosis cannot be excluded'), and found saturable T3 uptake was unaffected by an 80% ATP/NTP drop (contradicting both phenomenon and mechanism); [SRC-1267] Luxon & Milliano (1997, PMID 9316406) studied intracellular cytoplasmic fatty-acid codiffusion and had to chemically permeabilize HepG2 plasma membranes to leak out endogenous FABP (<5% diffusion) and admit extracellular BSA (directly proving an intact plasma-membrane protein barrier); and [SRC-0476] Liu et al. (1989, PMID 2735186) found most human cerebral cortical neurons negative for plasma proteins and attributed brainstem/spinal neuronal staining to retrograde axonal transport along peripherally projecting nerves rather than bulk lipophilic diffusion.",
+      "evidence": [
+        {
+          "citation_label": "Skou, 1957, Biochim Biophys Acta",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/13412736/",
+          "doi": "10.1016/0006-3002(57)90343-8",
+          "pmid": "13412736",
+          "pub_year": 1957,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Nobel Prize-winning discovery of the membrane-bound Na+/K+-activated ATPase (sodium-potassium pump).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Baker et al., 1962a, J Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/13969166/",
+          "doi": "10.1113/jphysiol.1962.sp007025",
+          "pmid": "13969166",
+          "pub_year": 1962,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Replaced >95% of squid giant axon axoplasm with artificial salt solutions and proved the plasma membrane alone maintains normal resting and action potentials, refuting bulk-cytoplasm sorption theories.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Baker et al., 1962b, J Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/13969165/",
+          "doi": "10.1113/jphysiol.1962.sp007026",
+          "pmid": "13969165",
+          "pub_year": 1962,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Demonstrated quantitative dependence of membrane potential on transmembrane K+/Na+ ion gradients across axoplasm-free perfused squid giant axon membranes.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Goldin & Sweadner, 1975, Ann N Y Acad Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/130820/",
+          "doi": "10.1111/j.1749-6632.1975.tb31498.x",
+          "pmid": "130820",
+          "pub_year": 1975,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Reconstituted purified kidney and brain Na+/K+-ATPase into synthetic phospholipid vesicles, directly demonstrating active ion transport without cytoplasm.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Jørgensen, 1985, Biochem Soc Symp",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2428372/",
+          "doi": null,
+          "pmid": "2428372",
+          "pub_year": 1985,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Established molecular basis of primary active Na+/K+ transport by purified alpha/beta-subunit Na,K-ATPase membrane crystals.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Liu et al., 1989, Acta Neuropathol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2735186/",
+          "doi": "10.1007/BF00687397",
+          "pmid": "2735186",
+          "pub_year": 1989,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's own cited source: most cerebral cortical neurons were negative for plasma proteins, and brainstem/spinal staining was attributed to retrograde axonal/transneuronal transport from peripheral nerves.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "McLeese & Eales, 1996, Gen Comp Endocrinol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8812373/",
+          "doi": "10.1006/gcen.1996.0111",
+          "pmid": "8812373",
+          "pub_year": 1996,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's own cited source: proved saturable carrier-mediated T3 uptake via a T-system-like transporter inhibited by endocytotic blockers and unaffected by 80% ATP/NTP depletion.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Luxon & Milliano, 1997, Am J Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9316406/",
+          "doi": "10.1152/ajpcell.1997.273.3.C859",
+          "pmid": "9316406",
+          "pub_year": 1997,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's own cited source: required chemical plasma-membrane permeabilization of HepG2 cells to wash out endogenous FABP and allow BSA entry, demonstrating intact membrane barrier function.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Friesema et al., 2003, J Biol Chem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12871948/",
+          "doi": "10.1074/jbc.M300909200",
+          "pmid": "12871948",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Identified plasma-membrane solute carrier MCT8 (SLC16A2) as a specific high-affinity thyroid hormone (T3/T4) transmembrane transporter (~10-fold increased uptake).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Dumitrescu et al., 2004, Am J Hum Genet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14661163/",
+          "doi": "10.1086/380999",
+          "pmid": "14661163",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Human Mendelian genetic proof (Allan-Herndon-Dudley syndrome): X-linked MCT8 mutations cause severe neurodevelopmental cerebral hypothyroidism despite high serum T3.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Morth et al., 2007, Nature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18075585/",
+          "doi": "10.1038/nature06419",
+          "pmid": "18075585",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "3.5-angstrom X-ray crystal structure of pig renal Na+,K+-ATPase resolving transmembrane helices and cation-occlusion pocket.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Saito et al., 2010, J Biomed Biotechnol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20011067/",
+          "doi": "10.1155/2010/403272",
+          "pmid": "20011067",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Review establishing clathrin-coated-pit megalin-mediated receptor endocytosis of plasma proteins and carrier-bound ligands.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Eshbach & Weisz, 2017, Annu Rev Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27813828/",
+          "doi": "10.1146/annurev-physiol-022516-034234",
+          "pmid": "27813828",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Annual Review detailing multiligand receptor-mediated endocytosis of filtered plasma proteins and inherited proteinuria syndromes when receptors fail.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Grieco et al., 2025, J Am Soc Nephrol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40168161/",
+          "doi": "10.1681/ASN.0000000567",
+          "pmid": "40168161",
+          "pub_year": 2025,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Demonstrated that TRPML-1 mutations trap megalin subapically and specifically block cellular uptake of albumin and transferrin.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lamb, 2025, Drugs",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40549098/",
+          "doi": "10.1007/s40265-025-02197-7",
+          "pmid": "40549098",
+          "pub_year": 2025,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Documents first EU regulatory approval (Feb 2025) of tiratricol (Emcitate), a T3 analog that bypasses MCT8, for human MCT8-deficiency syndrome.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ge et al., 2025, Cell",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40680733/",
+          "doi": "10.1016/j.cell.2025.06.032",
+          "pmid": "40680733",
+          "pub_year": 2025,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "2.9- and 2.3-angstrom cryo-EM structures of blood-brain-barrier transporters MCT8 bound to T3 and OATP1C1 bound to T4, defining structural thyroid-hormone transport mechanisms.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Garcia et al., 2025, Am J Physiol Renal Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40875392/",
+          "doi": "10.1152/ajprenal.00168.2025",
+          "pmid": "40875392",
+          "pub_year": 2025,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Microperfusion and knockout experiments proving albumin (megalin/cubilin endocytosis) and fatty acids (FATP2) enter cells via distinct mechanisms after dissociation, refuting intact lipid-loaded albumin bulk uptake.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Na,K-ATPase OR \"Na+/K+-ATPase\") AND (liposomes OR vesicles OR reconstituted) AND \"active transport\"",
+          "result_count": 5,
+          "summary": "Retrieved Goldin & Sweadner 1975 (PMID 130820) and Jørgensen 1985 (PMID 2428372)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "MCT8 AND (\"thyroid hormone\" OR triiodothyronine) AND (transporter OR \"Allan-Herndon\"); Dumitrescu[Author] AND 2004[dp] AND MCT8; Friesema[Author] AND 2003[dp] AND MCT8",
+          "result_count": 6,
+          "summary": "Retrieved Friesema et al. 2003 (PMID 12871948), Dumitrescu et al. 2004 (PMID 14661163), Ge et al. 2025 (Cell, PMID 40680733), and Lamb 2025 (Drugs, PMID 40549098)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(albumin OR transferrin OR transthyretin) AND \"receptor-mediated endocytosis\" AND (megalin OR FcRn OR gp60)",
+          "result_count": 5,
+          "summary": "Retrieved Saito et al. 2010 (PMID 20011067), Eshbach & Weisz 2017 (PMID 27813828), Grieco et al. 2025 (PMID 40168161), and Garcia et al. 2025 (PMID 40875392)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Skou[Author] AND 1957[dp] AND adenosinetriphosphatase; Baker[Author] AND Hodgkin[Author] AND Shaw[Author] AND axon; Morth[Author] AND \"Na+,K+-ATPase\" AND Nature[Journal] AND 2007[dp]",
+          "result_count": 4,
+          "summary": "Retrieved Skou 1957 (PMID 13412736), Baker, Hodgkin & Shaw 1962a/b (PMIDs 13969166, 13969165), and Morth et al. 2007 (PMID 18075585)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0525",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Major historical and regulatory elements of Peat's institutional critique are strongly confirmed by unsealed litigation records, prescribing data, and FDA actions, while his claim that attributing Prempro's excess breast cancer risk to the progestin component was merely an industry blame-shifting campaign—as well as his bare retail-to-bulk pricing and >100-fold sales figures—are refuted or unverified. Confirmed core facts: (1) Peer-reviewed analysis of ~1,500 unsealed Wyeth litigation documents proved that Wyeth systematically contracted medical-communication agencies (e.g., DesignWrite) to place dozens of ghostwritten reviews and articles in mainstream medical journals promoting Premarin/Prempro, downplaying breast cancer and cardiovascular toxicity, and attacking competing products ([Fugh-Berman, 2010, PLoS Med](https://pubmed.ncbi.nlm.nih.gov/20838656/); [Fugh-Berman, 2013, PLoS Biol](https://pubmed.ncbi.nlm.nih.gov/24260026/)). (2) Following the July 2002 Women's Health Initiative (WHI) combined CEE+MPA report ([Rossouw et al., 2002, JAMA](https://pubmed.ncbi.nlm.nih.gov/12117397/)), U.S. prescriptions fell 66% for Prempro and 33% for Premarin within one year (from ~90 million to a projected 57 million annual HRT prescriptions), inflicting multibillion-dollar revenue losses on Wyeth ([Hersh et al., 2004, JAMA](https://pubmed.ncbi.nlm.nih.gov/14709575/)). (3) In October 2005, Wyeth indeed filed an FDA Citizen Petition (Docket No. 2005P-0411) requesting enforcement against compounding pharmacies marketing compounded bioidentical hormone therapy (cBHT), preceding the FDA's January 2008 warning letters targeting compounded estriol/bioidentical hormone claims ([Goodrum, 2008, Int J Pharm Compd](https://pubmed.ncbi.nlm.nih.gov/23969764/); [Stuenkel, 2021, Climacteric](https://pubmed.ncbi.nlm.nih.gov/33073628/)). Refuted/unverified elements: (1) Distinguishing combined CEE+MPA from estrogen alone regarding breast cancer was NOT an industry fabrication: the randomized WHI estrogen-alone trial in 10,739 hysterectomized women showed a trend toward LOWER invasive breast cancer during intervention (HR 0.77, 95% CI 0.59-1.01; [Anderson et al., 2004, JAMA](https://pubmed.ncbi.nlm.nih.gov/15082697/)) and, over >20 years of cumulative follow-up, a statistically significant 22% reduction in breast cancer incidence (HR 0.78, P = 0.005) and 40% reduction in breast cancer mortality (HR 0.60, P = 0.04)—directly opposite the 28% increased incidence seen with CEE + medroxyprogesterone acetate (HR 1.28, P < 0.001; [Chlebowski et al., 2020, JAMA](https://pubmed.ncbi.nlm.nih.gov/32721007/)). Note that WHI implicated the synthetic progestin MPA (not natural micronized progesterone), which Peat conflates when framing clinical progestin concerns as a pure PR attack on progesterone. (2) Independent regulatory evaluation—not solely Wyeth lobbying—found compounded hormones posed real potency, quality, and unsubstantiated-claim risks alongside FDA-approved bioidentical estradiol and progesterone alternatives ([National Academies, 2020, Clinical Utility of cBHT](https://www.ncbi.nlm.nih.gov/books/NBK562865/)). (3) Peat's specific '~1000:1 vs <10:1' pricing ratios and '>100-fold' U.S. progesterone sales growth figures lack verifiable primary economic sources, and Peat's cited sources Rothenberg (2005, SRC-0720/SRC-1709) and Hertz et al. (1951, SRC-1653) were unretrievable in full text.",
+      "mechanism_rationale": "The canonical historical/institutional claim posits no biological mechanism (mechanism_status is none_proposed). Regarding the underlying endocrine distinction between WHI's two trial arms, long-term WHI RCT follow-up confirms that adding synthetic medroxyprogesterone acetate to conjugated equine estrogens drove the excess breast cancer incidence (HR 1.28), whereas conjugated equine estrogens alone reduced breast cancer incidence (HR 0.78) and mortality (HR 0.60) in postmenopausal women with prior hysterectomy ([Chlebowski et al., 2020, JAMA](https://pubmed.ncbi.nlm.nih.gov/32721007/)).",
+      "field_first_primary_year": 2002,
+      "field_consensus_year": 2010,
+      "timing_vs_field": "concurrent",
+      "timing_rationale": "Peat wrote these essays in 2006-2007—immediately after WHI 2002 ([Rossouw et al., 2002, JAMA](https://pubmed.ncbi.nlm.nih.gov/12117397/)), the 2004 prescription-collapse documentation ([Hersh et al., 2004, JAMA](https://pubmed.ncbi.nlm.nih.gov/14709575/)), and Wyeth's October 2005 FDA citizen petition, and three to four years BEFORE Fugh-Berman's landmark 2010 PLoS Medicine exposé of unsealed Wyeth ghostwriting documents ([Fugh-Berman, 2010, PLoS Med](https://pubmed.ncbi.nlm.nih.gov/20838656/))—making him concurrent with (and prescient regarding) the Wyeth ghostwriting and compounding-petition controversies, though already lagging behind the 2004 WHI estrogen-alone breast cancer divergence ([Anderson et al., 2004, JAMA](https://pubmed.ncbi.nlm.nih.gov/15082697/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Rossouw et al., 2002, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12117397/",
+          "doi": "10.1001/jama.288.3.321",
+          "pmid": "12117397",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "WHI combined CEE + MPA trial stopped early for excess invasive breast cancer (HR 1.26), CHD (HR 1.29), stroke (HR 1.41), and PE (HR 2.13).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hersh et al., 2004, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14709575/",
+          "doi": "10.1001/jama.291.1.47",
+          "pmid": "14709575",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Documented rapid post-WHI U.S. prescription collapse: Prempro fell 66% and Premarin fell 33% within one year (Jan-Jun 2003 vs Jan-Jun 2002).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Anderson et al., 2004, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15082697/",
+          "doi": "10.1001/jama.291.14.1701",
+          "pmid": "15082697",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "WHI estrogen-alone (CEE 0.625 mg/d) trial in 10,739 hysterectomized women showed stroke increase (HR 1.39) but NO breast cancer excess (HR 0.77, 95% CI 0.59-1.01), providing randomized trial evidence—not mere industry PR—distinguishing CEE alone from CEE+MPA.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Goodrum, 2008, Int J Pharm Compd",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23969764/",
+          "doi": null,
+          "pmid": "23969764",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Documents Wyeth's FDA citizen petition targeting compounded bioidentical hormones (estriol/natural hormones) and subsequent 2008 FDA enforcement actions.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Fugh-Berman, 2010, PLoS Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20838656/",
+          "doi": "10.1371/journal.pmed.1000335",
+          "pmid": "20838656",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Analysis of unsealed Prempro litigation documents confirming Wyeth's extensive ghostwriting campaign placing promotional HRT manuscripts in peer-reviewed medical journals.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Fugh-Berman, 2013, PLoS Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24260026/",
+          "doi": "10.1371/journal.pbio.1001716",
+          "pmid": "24260026",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Perspective further detailing pharmaceutical selective publication and ghostwriting practices in marketing hormone therapy.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Chlebowski et al., 2020, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32721007/",
+          "doi": "10.1001/jama.2020.9482",
+          "pmid": "32721007",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "20-year cumulative WHI RCT follow-up (n=27,347) proving CEE alone significantly reduced breast cancer incidence (HR 0.78, P=0.005) and mortality (HR 0.60, P=0.04), whereas CEE+MPA significantly increased incidence (HR 1.28, P<0.001).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "National Academies, 2020, Clinical Utility of cBHT",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK562865/",
+          "doi": "10.17226/25791",
+          "pmid": null,
+          "pub_year": 2020,
+          "source_tier": "regulator_document",
+          "stance": "qualifies_phenomenon",
+          "notes": "FDA-commissioned National Academies consensus report concluding compounded bioidentical hormones lack quality/efficacy oversight and recommending FDA-approved bioidentical estradiol/progesterone products instead.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Stuenkel, 2021, Climacteric",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33073628/",
+          "doi": "10.1080/13697137.2020.1825668",
+          "pmid": "33073628",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Reviews the post-2002 WHI surge in compounded bioidentical hormone prescribing and independent clinical/regulatory concerns summarized in the 2020 NASEM report.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Fugh-Berman[Author] AND \"PLoS Med\"[Journal] AND 2010[dp]; Fugh-Berman[Author] AND Wyeth AND ghostwriting",
+          "result_count": 2,
+          "summary": "Retrieved Fugh-Berman 2010 (PLoS Med, PMID 20838656) and Fugh-Berman 2013 (PLoS Biol, PMID 24260026)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Hersh[Author] AND Stefanick[Author] AND JAMA[Journal] AND 2004[dp]; Anderson[Author] AND JAMA[Journal] AND 2004[dp] AND \"Women's Health Initiative\" AND hysterectomy; Chlebowski[Author] AND JAMA[Journal] AND 2020[dp] AND \"conjugated equine estrogen\"",
+          "result_count": 3,
+          "summary": "Retrieved Hersh et al. 2004 (PMID 14709575), Anderson et al. 2004 (PMID 15082697), and Chlebowski et al. 2020 (PMID 32721007)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "PMIDs 23969764, 33073628 (Wyeth compounding citizen petition and NASEM cBHT review)",
+          "result_count": 2,
+          "summary": "Retrieved Goodrum 2008 (PMID 23969764) and Stuenkel 2021 (PMID 33073628)."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Wyeth\" \"citizen petition\" FDA 2005 \"compounding\" OR \"2005P-0411\" bioidentical hormones 2008 warning letters; \"The Clinical Utility of Compounded Bioidentical Hormone Therapy\" \"10.17226\" OR \"NBK562865\"",
+          "result_count": 10,
+          "summary": "Verified Wyeth's October 2005 FDA Citizen Petition (Docket 2005P-0411), FDA's Jan 10, 2008 warning letters, and NASEM 2020 report (NBK562865, DOI 10.17226/25791)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0279",
+      "phenomenon_status": "confirmed",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "animal_in_vivo",
+      "confidence": "high",
+      "phenomenon_rationale": "In rodent models—the explicit biological context of this claim—dietary methionine restriction (typically ~80% reduction, from ~0.86% to ~0.15-0.17% of diet) is robustly and reproducibly confirmed to produce dramatic increases in both mean and maximum lifespan independently of total calorie restriction. First demonstrated by Orentreich et al. (~30% lifespan extension in male F344 rats despite higher food intake per unit body weight; [Orentreich et al., 1993, J Nutr](https://pubmed.ncbi.nlm.nih.gov/8429371/)) and extended by Peat's cited study Richie et al. (+42% mean and +44% maximum lifespan in F344 rats; [Richie et al., 1994, FASEB J](https://pubmed.ncbi.nlm.nih.gov/8001743/)), the longevity effect was subsequently replicated in genetically diverse F1 mice—extending maximum lifespan while slowing T-cell and lens aging and enhancing oxidative stress resistance ([Miller et al., 2005, Aging Cell](https://pubmed.ncbi.nlm.nih.gov/15924568/))—as well as across yeast, nematodes, and flies ([Lee et al., 2016, Ann N Y Acad Sci](https://pubmed.ncbi.nlm.nih.gov/26663138/); [Ekmekcioglu, 2020, Crit Rev Food Sci Nutr](https://pubmed.ncbi.nlm.nih.gov/31631676/); [Green et al., 2022, Nat Rev Mol Cell Biol](https://pubmed.ncbi.nlm.nih.gov/34518687/)). Important clinical scope caveat: while short-term controlled human trials confirm conserved metabolic responses—increased fat oxidation and reduced intrahepatic lipid over 16 weeks in adults with metabolic syndrome ([Plaisance et al., 2011, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/21346062/)) and conserved one-carbon metabolomic remodeling ([Gao et al., 2019, Nature](https://pubmed.ncbi.nlm.nih.gov/31367041/))—no human longevity trial exists, and overly severe protein or SAM depletion carries clinical risks including sarcopenia/frailty ([Kitada et al., 2019, EBioMedicine](https://pubmed.ncbi.nlm.nih.gov/30975545/)) and RIPK1-mediated inflammation/apoptosis under severe SAM scarcity ([Chen et al., 2025, Cell Metab](https://pubmed.ncbi.nlm.nih.gov/40570842/)).",
+      "mechanism_rationale": "The canonical claim carries no formal proposed mechanism (mechanism_status is none_proposed). In co2 para 17, Peat locally speculates that methionine restriction acts via DNA demethylation, preventing mitochondrial oxidative damage, and avoiding methionine-induced thyroid inhibition. Primary experimental literature strongly supports reduced complex I mitochondrial ROS generation and mtDNA oxidative damage ([Caro et al., 2009a, Rev Esp Geriatr Gerontol](https://pubmed.ncbi.nlm.nih.gov/19577342/); [Caro et al., 2009b, Rejuvenation Res](https://pubmed.ncbi.nlm.nih.gov/20041736/); [Gomez et al., 2009, J Bioenerg Biomembr](https://pubmed.ncbi.nlm.nih.gov/19633937/)), alongside conserved geroprotective signaling via endogenous transsulfuration-derived hydrogen sulfide (H2S) ([Hine et al., 2015, Cell](https://pubmed.ncbi.nlm.nih.gov/25542313/)), FGF21, reduced mTORC1/IGF-1/insulin signaling, and autophagy ([Green et al., 2022, Nat Rev Mol Cell Biol](https://pubmed.ncbi.nlm.nih.gov/34518687/)), as well as glycine-N-methyltransferase (GNMT)-mediated methionine clearance ([Johnson & Cuellar, 2023, Ageing Res Rev](https://pubmed.ncbi.nlm.nih.gov/37004845/)). Crucially, however, Peat's local remark that methionine 'inhibits thyroid function' (implying methionine restriction works by elevating thyroid hormone) runs directly opposite to experimental measurements in long-lived methionine-restricted mice, which exhibit significantly LOWER serum thyroid hormone (T4) alongside reduced IGF-1 and insulin ([Miller et al., 2005, Aging Cell](https://pubmed.ncbi.nlm.nih.gov/15924568/)).",
+      "field_first_primary_year": 1993,
+      "field_consensus_year": 2005,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Peat first asserted this in 2006 directly citing [Richie et al., 1994, FASEB J](https://pubmed.ncbi.nlm.nih.gov/8001743/)—13 years after the landmark discovery by [Orentreich et al., 1993, J Nutr](https://pubmed.ncbi.nlm.nih.gov/8429371/) and one year after cross-species mammalian replication in mice established broad gerontological consensus ([Miller et al., 2005, Aging Cell](https://pubmed.ncbi.nlm.nih.gov/15924568/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Orentreich et al., 1993, J Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8429371/",
+          "doi": "10.1093/jn/123.2.269",
+          "pmid": "8429371",
+          "pub_year": 1993,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "First demonstration that lifelong dietary methionine restriction (0.17% vs 0.86%) extends male F344 rat lifespan by ~30% independently of calorie restriction.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Richie et al., 1994, FASEB J",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8001743/",
+          "doi": "10.1096/fasebj.8.15.8001743",
+          "pmid": "8001743",
+          "pub_year": 1994,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat's cited source: replicated methionine restriction in male F344 rats showing +42% mean and +44% maximum lifespan extension and elevated blood GSH.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Miller et al., 2005, Aging Cell",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15924568/",
+          "doi": "10.1111/j.1474-9726.2005.00152.x",
+          "pmid": "15924568",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Confirmed methionine restriction extends maximal lifespan and slows immune/lens aging in genetically diverse F1 mice, while significantly LOWERING serum T4, IGF-1, insulin, and glucose.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Caro et al., 2009a, Rev Esp Geriatr Gerontol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19577342/",
+          "doi": "10.1016/j.regg.2009.01.003",
+          "pmid": "19577342",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Showed restricting all amino acids except methionine failed to reduce hepatic mitochondrial ROS or mtDNA oxidative damage in rats, isolating methionine.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gomez et al., 2009, J Bioenerg Biomembr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19633937/",
+          "doi": "10.1007/s10863-009-9229-3",
+          "pmid": "19633937",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Showed dietary methionine supplementation increased mitochondrial ROS and mtDNA oxidative damage in rat liver (though not heart).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Caro et al., 2009b, Rejuvenation Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20041736/",
+          "doi": "10.1089/rej.2009.0902",
+          "pmid": "20041736",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Demonstrated 40% methionine restriction reduced rat brain and kidney complex I mitochondrial ROS leak by 62-71% without stunting body weight growth.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Plaisance et al., 2011, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21346062/",
+          "doi": "10.1210/jc.2010-2493",
+          "pmid": "21346062",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "16-week human proof-of-concept RCT (n=26 obese adults with metabolic syndrome) showing dietary methionine restriction increased fat oxidation and reduced intrahepatic lipid; no lifespan endpoint.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hine et al., 2015, Cell",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25542313/",
+          "doi": "10.1016/j.cell.2014.11.048",
+          "pmid": "25542313",
+          "pub_year": 2015,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Proved evolutionarily conserved transsulfuration-pathway endogenous H2S production mediates sulfur amino acid restriction longevity and stress resistance across yeast, worms, flies, and mice.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lee et al., 2016, Ann N Y Acad Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26663138/",
+          "doi": "10.1111/nyas.12973",
+          "pmid": "26663138",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Review summarizing reproducible lifespan extension from methionine restriction across model organisms.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gao et al., 2019, Nature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31367041/",
+          "doi": "10.1038/s41586-019-1437-3",
+          "pmid": "31367041",
+          "pub_year": 2019,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Demonstrated conserved systemic one-carbon metabolomic remodeling from short-term dietary methionine restriction in humans and therapeutic sensitization in mouse tumor models.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kitada et al., 2019, EBioMedicine",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30975545/",
+          "doi": "10.1016/j.ebiom.2019.04.005",
+          "pmid": "30975545",
+          "pub_year": 2019,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Review highlighting human translational uncertainty and risks of sarcopenia/frailty from inadequate protein/amino-acid intake.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ekmekcioglu, 2020, Crit Rev Food Sci Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31631676/",
+          "doi": "10.1080/10408398.2019.1676698",
+          "pmid": "31631676",
+          "pub_year": 2020,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Umbrella review confirming methionine restriction as a major life-extending dietary intervention in model organisms and rodents while noting human evidence remains indirect.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Green et al., 2022, Nat Rev Mol Cell Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34518687/",
+          "doi": "10.1038/s41580-021-00411-4",
+          "pmid": "34518687",
+          "pub_year": 2022,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Authoritative review detailing AKT, FOXO, mTOR, AMPK, NAD+, and FGF21 pathways mediating methionine and dietary restriction longevity.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Johnson & Cuellar, 2023, Ageing Res Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37004845/",
+          "doi": "10.1016/j.arr.2023.101922",
+          "pmid": "37004845",
+          "pub_year": 2023,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Reviews evidence that glycine extends rodent lifespan partly by mimicking methionine restriction via GNMT-mediated SAM/methionine clearance.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Chen et al., 2025, Cell Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40570842/",
+          "doi": "10.1016/j.cmet.2025.05.014",
+          "pmid": "40570842",
+          "pub_year": 2025,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Shows RIPK1 senses severe methionine/SAM scarcity to trigger apoptosis and inflammation, illustrating biological bounds on extreme methionine depletion.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Orentreich[Author] AND methionine AND lifespan AND 1993[dp]; Miller[Author] AND \"methionine-deficient\"[Title] AND 2005[dp]",
+          "result_count": 2,
+          "summary": "Retrieved Orentreich et al. 1993 (PMID 8429371) and Miller et al. 2005 (PMID 15924568)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(methionine restriction) AND (lifespan OR longevity) AND (mice OR rats OR review) AND (2005:2024[dp])",
+          "result_count": 5,
+          "summary": "Retrieved Lee et al. 2016 (PMID 26663138), Kitada et al. 2019 (PMID 30975545), Ekmekcioglu 2020 (PMID 31631676), Green et al. 2022 (PMID 34518687), and Johnson & Cuellar 2023 (PMID 37004845)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(methionine restriction) AND human AND (\"clinical trial\" OR randomized OR metabolism); Plaisance[Author] AND \"methionine restriction\" AND 2011[dp]; Hine[Author] AND \"hydrogen sulfide\" AND \"Cell\"[Journal] AND 2015[dp]",
+          "result_count": 5,
+          "summary": "Retrieved Plaisance et al. 2011 (PMID 21346062), Gao et al. 2019 (PMID 31367041), Hine et al. 2015 (PMID 25542313), and Chen et al. 2025 (PMID 40570842)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0360",
+      "phenomenon_status": "mixed_or_contested",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Estrogen's effects on collagen and connective-tissue mechanics are sharply tissue-specific—confirming collagen stimulation in skin and certain animal connective tissues, yet directly REFUTING Peat's claim that estrogen increases tendon rigidity like aged or partially cooked tissue. In human skin, estrogen deficiency after menopause causes collagen atrophy and fragility, whereas systemic or topical estrogen stimulates dermal collagen synthesis and increases skin thickness and ELASTICITY (reversing rather than mimicking aged stiffness) ([Calleja-Agius et al., 2007, Menopause Int](https://pubmed.ncbi.nlm.nih.gov/17540135/); [Archer, 2012, Gynecol Endocrinol](https://pubmed.ncbi.nlm.nih.gov/22849791/); [Viscomi et al., 2025, J Cosmet Dermatol](https://pubmed.ncbi.nlm.nih.gov/40847905/)). In rodent skin/bone and castrated sheep muscle, estrogen activated dermal/bone lysyl oxidase and reduced dermal collagen solubility ([Sanada et al., 1978, Biochim Biophys Acta](https://pubmed.ncbi.nlm.nih.gov/27234/)) and tended to raise intramuscular collagen ([Miller et al., 1990, J Anim Sci](https://pubmed.ncbi.nlm.nih.gov/2332382/))—yet Miller et al. (Peat's own cited source!) explicitly found NO change in collagen solubility or thermal shrinkage temperature (P > 0.05). Crucially, in human TENDONS AND LIGAMENTS, modern sports-medicine and tissue-engineering research proves the exact opposite of Peat's claim: high physiological estrogen DECREASES tendon and ligament stiffness and increases joint laxity (raising female ACL rupture risk) ([Hansen & Kjaer, 2014, Exerc Sport Sci Rev](https://pubmed.ncbi.nlm.nih.gov/25062001/); [Lee et al., 2015, J Appl Physiol](https://pubmed.ncbi.nlm.nih.gov/25979936/); [Hansen & Kjaer, 2016, Adv Exp Med Biol](https://pubmed.ncbi.nlm.nih.gov/27535256/); [Chidi-Ogbolu & Baar, 2018, Front Physiol](https://pubmed.ncbi.nlm.nih.gov/30697162/)). Transdermal estrogen in postmenopausal women enhanced exercised skeletal-muscle PINP collagen synthesis without altering patellar tendon collagen turnover ([Pingel et al., 2012, J Appl Physiol](https://pubmed.ncbi.nlm.nih.gov/22773769/)), estrogen-containing oral contraceptives did not increase patellar tendon stiffness ([Vesterhus et al., 2025, PeerJ](https://pubmed.ncbi.nlm.nih.gov/40525110/)), systemic estrogen improved tendon enthesis healing histology in mice without altering biomechanical stiffness ([Tashjian et al., 2024, J Orthop Res](https://pubmed.ncbi.nlm.nih.gov/37756152/)), and severe estrogen depletion via aromatase inhibitors actually produces joint stiffness, tendinitis, and tendon tears ([Christensen Holz, 2023, Curr Oncol Rep](https://pubmed.ncbi.nlm.nih.gov/37052869/)). Finally, regarding breast density, WHI showed combined estrogen+progestin (CEE+MPA) strongly increased mammographic density mediating breast cancer risk ([Byrne et al., 2017, J Natl Cancer Inst](https://pubmed.ncbi.nlm.nih.gov/28376149/)), whereas CEE alone lowered breast cancer risk ([Chlebowski et al., 2020, JAMA](https://pubmed.ncbi.nlm.nih.gov/32721007/)).",
+      "mechanism_rationale": "Peat's proposed mechanism—that excess estrogen universally accelerates collagen deposition and structural stiffening via induction of cross-linking enzymes lysyl oxidase (LOX) and transglutaminase—is only partially right because enzyme regulation is strictly tissue-dependent and reverses in tendons and ligaments. In mouse skin and bone, estrogen did activate lysyl oxidase and decrease dermal collagen solubility ([Sanada et al., 1978, Biochim Biophys Acta](https://pubmed.ncbi.nlm.nih.gov/27234/)). However, in engineered human ACL ligaments, physiological follicular-phase estrogen surges directly INHIBITED lysyl oxidase activity by 61.7% (24 h) and 76.9% (48 h), reducing mechanical stiffness identically to the chemical LOX inhibitor BAPN even when total collagen content was unchanged or higher ([Lee et al., 2015, J Appl Physiol](https://pubmed.ncbi.nlm.nih.gov/25979936/); [Baar, 2017, Sports Med](https://pubmed.ncbi.nlm.nih.gov/28332110/); [Chidi-Ogbolu & Baar, 2018, Front Physiol](https://pubmed.ncbi.nlm.nih.gov/30697162/)). Moreover, [Miller et al., 1990, J Anim Sci](https://pubmed.ncbi.nlm.nih.gov/2332382/) found estradiol did not alter collagen thermal shrinkage temperature or solubility in sheep muscle, and Peat's sole experimental transglutaminase citation—[Campisi et al., 2008, J Neurosci Res](https://pubmed.ncbi.nlm.nih.gov/18041095/) (an in vitro rat astroglial study where growth factors actually reversed estradiol's TG-2 increase)—was formally retracted in 2025 for confirmed image duplication and manipulation ([Retraction Notice, 2025, J Neurosci Res](https://pubmed.ncbi.nlm.nih.gov/40260576/)).",
+      "field_first_primary_year": 1978,
+      "field_consensus_year": 2016,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Peat extrapolated 1950s-1978 rodent skin/bone observations ([Sanada et al., 1978, Biochim Biophys Acta](https://pubmed.ncbi.nlm.nih.gov/27234/)) and misread [Miller et al., 1990, J Anim Sci](https://pubmed.ncbi.nlm.nih.gov/2332382/) in 1995-2006 to claim estrogen causes aged/cooked tendon rigidity. Subsequent human tendon and engineered-ligament studies (2012-2018) established the opposite consensus: physiological estrogen inhibits tendon/ligament lysyl oxidase and reduces mechanical stiffness while preserving elastic collagen in postmenopausal skin ([Lee et al., 2015, J Appl Physiol](https://pubmed.ncbi.nlm.nih.gov/25979936/); [Hansen & Kjaer, 2016, Adv Exp Med Biol](https://pubmed.ncbi.nlm.nih.gov/27535256/); [Chidi-Ogbolu & Baar, 2018, Front Physiol](https://pubmed.ncbi.nlm.nih.gov/30697162/)).",
+      "own_source_contradiction_note": "One of Peat's explicitly cited sources directly contradicts CLM-0360's collagen-rigidity/thermal-shrinkage phenomenon: [SRC-1091] Miller et al. (1990, PMID 2332382), cited in osteoporosis-aging para 1 immediately after invoking thermal melting/contracting temperature, directly measured collagen stability by solubility and thermal shrinkage temperature and found NO statistically significant difference (P > 0.05) among rams, wethers, and estradiol-17beta-implanted wethers. Additionally, [SRC-1735] Campisi et al. (2008, PMID 18041095)—cited for estrogen-induced transglutaminase—was formally retracted in 2025 (PMID 40260576) due to confirmed image duplication and manipulation in Figures 1 and 8.",
+      "evidence": [
+        {
+          "citation_label": "Sanada et al., 1978, Biochim Biophys Acta",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27234/",
+          "doi": "10.1016/0304-4165(78)90199-x",
+          "pmid": "27234",
+          "pub_year": 1978,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Peat's cited source: showed estrogen activated lysyl oxidase and reduced dermal collagen solubility in mouse skin and bone (did not study tendons).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Miller et al., 1990, J Anim Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2332382/",
+          "doi": "10.2527/1990.6841044x",
+          "pmid": "2332382",
+          "pub_year": 1990,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Peat's own cited source: estradiol tended to raise sheep intramuscular collagen concentration, but collagen solubility and thermal shrinkage temperature did NOT differ among rams, wethers, or estradiol-implanted wethers (P > 0.05).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Calleja-Agius et al., 2007, Menopause Int",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17540135/",
+          "doi": "10.1258/175404507780796325",
+          "pmid": "17540135",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Shows postmenopausal estrogen deficiency drives dermal collagen loss, while estrogen therapy increases skin collagen content, thickness, and elasticity (not aged rigidity).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Campisi et al., 2008, J Neurosci Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18041095/",
+          "doi": "10.1002/jnr.21579",
+          "pmid": "18041095",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Peat's cited source for estrogen-induced transglutaminase in cultured rat astrocytes; formally retracted in 2025 for image manipulation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Archer, 2012, Gynecol Endocrinol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22849791/",
+          "doi": "10.3109/09513590.2012.705392",
+          "pmid": "22849791",
+          "pub_year": 2012,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Review confirming systemic and topical estrogens increase postmenopausal skin collagen content, thickness, hydration, and elasticity.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Pingel et al., 2012, J Appl Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22773769/",
+          "doi": "10.1152/japplphysiol.01463.2011",
+          "pmid": "22773769",
+          "pub_year": 2012,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Randomized crossover trial in 11 postmenopausal women showing transdermal estrogen enhanced skeletal-muscle PINP collagen synthesis after exercise but had no effect on peritendinous patellar tendon collagen synthesis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hansen & Kjaer, 2014, Exerc Sport Sci Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25062001/",
+          "doi": "10.1249/JES.0000000000000026",
+          "pmid": "25062001",
+          "pub_year": 2014,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Review synthesizing human musculoskeletal trials showing estrogen tends to REDUCE tendon stiffness.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lee et al., 2015, J Appl Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25979936/",
+          "doi": "10.1152/japplphysiol.00823.2014",
+          "pmid": "25979936",
+          "pub_year": 2015,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Human engineered ACL ligament experiments proving physiological high estrogen INHIBITS lysyl oxidase activity by 61.7-76.9% and DECREASES mechanical stiffness without lowering collagen content.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hansen & Kjaer, 2016, Adv Exp Med Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27535256/",
+          "doi": "10.1007/978-3-319-33943-6_13",
+          "pmid": "27535256",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Review establishing that high physiological estrogen reduces fibrillar cross-linking and enhances joint laxity in active women, opposing tendon stiffening.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Baar, 2017, Sports Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28332110/",
+          "doi": "10.1007/s40279-017-0719-x",
+          "pmid": "28332110",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Review of engineered human tendon/ligament studies confirming estrogen reduces sinew stiffness via decreased cross-linking.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Byrne et al., 2017, J Natl Cancer Inst",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28376149/",
+          "doi": "10.1093/jnci/djx001",
+          "pmid": "28376149",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "WHI nested case-control study showing combined CEE+MPA increased mammographic breast density, mediating breast cancer risk.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Chidi-Ogbolu & Baar, 2018, Front Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30697162/",
+          "doi": "10.3389/fphys.2018.01834",
+          "pmid": "30697162",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Review confirming that while estrogen increases connective-tissue collagen content, in tendons and ligaments it DECREASES mechanical stiffness and increases catastrophic ligament injury risk.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Chlebowski et al., 2020, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32721007/",
+          "doi": "10.1001/jama.2020.9482",
+          "pmid": "32721007",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "WHI 20-year follow-up showing estrogen alone reduced breast cancer incidence and mortality, contrasting with combined CEE+MPA.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Christensen Holz, 2023, Curr Oncol Rep",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37052869/",
+          "doi": "10.1007/s11912-023-01413-5",
+          "pmid": "37052869",
+          "pub_year": 2023,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Documents that pharmacologic estrogen depletion via aromatase inhibitors causes severe joint stiffness, tendinitis, and tendon tears in 20-60% of breast cancer patients.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Tashjian et al., 2024, J Orthop Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37756152/",
+          "doi": "10.1002/jor.25695",
+          "pmid": "37756152",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Mouse rotator cuff repair experiment showing systemic estrogen improved enthesis healing histology with no increase in biomechanical tendon stiffness.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Retraction Notice, 2025, J Neurosci Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40260576/",
+          "doi": "10.1002/jnr.70037",
+          "pmid": "40260576",
+          "pub_year": 2025,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Formal 2025 retraction of Campisi et al. (2008, PMID 18041095) for confirmed image duplication and manipulation in Figures 1 and 8.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Vesterhus et al., 2025, PeerJ",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40525110/",
+          "doi": "10.7717/peerj.19581",
+          "pmid": "40525110",
+          "pub_year": 2025,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Controlled training trial in young women finding combined estrogen-containing oral contraceptives did not increase patellar tendon tensile stiffness or shear-wave velocity.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Viscomi et al., 2025, J Cosmet Dermatol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40847905/",
+          "doi": "10.1111/jocd.70393",
+          "pmid": "40847905",
+          "pub_year": 2025,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Narrative review confirming menopause-related estrogen loss lowers skin collagen and elasticity, while HRT enhances dermal collagen synthesis and elasticity.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "estrogen AND tendon AND (stiffness OR \"lysyl oxidase\" OR collagen) AND (Hansen[Author] OR Baar[Author] OR Lee[Author] OR Chidi-Ogbolu[Author]); Lee[Author] AND Baar[Author] AND estrogen AND \"lysyl oxidase\"",
+          "result_count": 6,
+          "summary": "Retrieved Lee et al. 2015 (PMID 25979936), Baar 2017 (PMID 28332110), Chidi-Ogbolu & Baar 2018 (PMID 30697162), Vesterhus et al. 2025 (PMID 40525110)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "estrogen AND (tendon OR ligament) AND stiffness AND (review OR human); Hansen[Author] AND estrogen AND patellar AND tendon",
+          "result_count": 6,
+          "summary": "Retrieved Pingel et al. 2012 (PMID 22773769), Hansen & Kjaer 2014 (PMID 25062001), Hansen & Kjaer 2016 (PMID 27535256), Christensen Holz 2023 (PMID 37052869), Tashjian et al. 2024 (PMID 37756152)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "estrogen AND skin AND collagen AND (postmenopausal OR Brincat[Author] OR synthesis)",
+          "result_count": 5,
+          "summary": "Retrieved Calleja-Agius et al. 2007 (PMID 17540135), Archer 2012 (PMID 22849791), and Viscomi et al. 2025 (PMID 40847905)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "McTiernan[Author] AND \"mammographic density\" AND \"Women's Health Initiative\"; \"18041095\"[All Fields] OR (\"Effect of growth factors and steroids on transglutaminase\" AND retraction)",
+          "result_count": 4,
+          "summary": "Retrieved Byrne et al. 2017 (PMID 28376149) and 2025 Retraction Notice for Campisi et al. 2008 (PMID 40260576)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0626",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Official U.S. regulatory records, journalism archives, and clinical meta-analyses confirm several factual elements of Peat's historical/institutional account while directly refuting his central regulatory claim that the FDA 'reversed' its 3 g/person/day EPA+DHA ceiling to grant GRAS status and his premise of suppressed clinical toxicity in infant formula and general adult intake. Confirmed historical facts: (1) The FDA did affirm menhaden fish oil as GRAS in 1997 ([FDA, 1997, 62 FR 30751](https://www.govinfo.gov/content/pkg/FR-1997-06-05/html/97-14683.htm)) with amended food-category allocations in 2005 ([FDA, 2005, 70 FR 14530](https://www.federalregister.gov/d/05-5641)), and issued a 'no questions' GRAS response in May 2001 for adding DHA and ARA to term infant formula ([FDA, 2001, GRN 41](https://www.cfsanappsexternal.fda.gov/scripts/fdcc/index.cfm?set=GRASNotices&id=41)). (2) Regional business reporting (Jenna Colley, Houston Business Journal) confirms that Houston-based Omega Protein Inc. (historically spun off from George H.W. Bush's Zapata Corp.) partnered with Mercedes, TX distributor H&H Foods to supply OmegaPure menhaden oil for school lunches in 38 South Texas school districts. (3) Fish and marine oils historically served as drying oils in paints/varnishes prior to petrochemical resins and, after hydrogenation, as solid fats substituting for declining whale oil in mid-20th-century European margarine. (4) Publication bias against negative results is a real documented concern in medical publishing ([Angell, 1989, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/2761580/)), and subsequent large RCT meta-analyses substantially deflated broad omega-3 cardiovascular hype—finding little or no effect on all-cause mortality or total cardiovascular events across 86 RCTs (162,796 participants; [Abdelhamid et al., 2020, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/32114706/))—while uncovering a dose-dependent increase in atrial fibrillation risk, particularly above 1 g/day (HR 1.49 vs 1.12 at <=1 g/day; [Gencer et al., 2021, Circulation](https://pubmed.ncbi.nlm.nih.gov/34612056/)). Refuted regulatory and clinical claims: (1) The FDA did NOT reverse its 3.0 g/person/day combined EPA+DHA ceiling—on the contrary, the exact phrasing Peat quoted came FROM 21 CFR 184.1472 itself, which affirmed menhaden oil as GRAS ONLY under strict food-category percentage caps and oil-combination prohibitions explicitly engineered to keep combined daily EPA+DHA intake at or below 3.0 g/person/day due to bleeding-time and glycemic considerations ([FDA, 1997, 62 FR 30751](https://www.govinfo.gov/content/pkg/FR-1997-06-05/html/97-14683.htm); [FDA, 2005, 70 FR 14530](https://www.federalregister.gov/d/05-5641)). (2) Infant-formula DHA cleared under GRN 41 was algal single-cell oil (DHASCO from Crypthecodinium cohnii) paired with fungal ARA oil (ARASCO), NOT menhaden fish oil ([FDA, 2001, GRN 41](https://www.cfsanappsexternal.fda.gov/scripts/fdcc/index.cfm?set=GRASNotices&id=41)); Cochrane meta-analysis of 15 term-infant RCTs (N=1,889) found no consistent neurodevelopmental benefit AND no clinical harm on growth or neurodevelopment ([Jasani et al., 2017, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/28281303/)), and the 86-trial adult Cochrane review found no excess serious adverse events ([Abdelhamid et al., 2020, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/32114706/)).",
+      "mechanism_rationale": "The canonical historical/institutional claim does not propose a biological mechanism (mechanism_status is none_proposed). In FDA's regulatory safety evaluations under 21 CFR 184.1472, the 3.0 g/person/day combined EPA+DHA ceiling was explicitly maintained to prevent prolonged bleeding time, impaired glycemic control in diabetics, and elevated LDL cholesterol at excessive intakes ([FDA, 1997, 62 FR 30751](https://www.govinfo.gov/content/pkg/FR-1997-06-05/html/97-14683.htm); [FDA, 2005, 70 FR 14530](https://www.federalregister.gov/d/05-5641)), while later cardiovascular trials additionally identified dose-dependent atrial fibrillation risk at pharmacological supplementation doses >1 g/day ([Gencer et al., 2021, Circulation](https://pubmed.ncbi.nlm.nih.gov/34612056/)).",
+      "field_first_primary_year": 1997,
+      "field_consensus_year": 2020,
+      "timing_vs_field": "concurrent",
+      "timing_rationale": "Peat published this essay in 2005-2008—concurrently with the March 2005 FDA menhaden-oil GRAS amendment ([FDA, 2005, 70 FR 14530](https://www.federalregister.gov/d/05-5641)) and Omega Protein's South Texas school-lunch contract. While he accurately noted the corporate deal and historical industrial uses of fish oil, he misread 21 CFR 184.1472 as reversing the 3.0 g/day cap that it actually enforced. Later Cochrane syntheses ([Jasani et al., 2017, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/28281303/); [Abdelhamid et al., 2020, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/32114706/)) and AF meta-analyses ([Gencer et al., 2021, Circulation](https://pubmed.ncbi.nlm.nih.gov/34612056/)) moderated earlier promotional claims about routine omega-3 supplementation while confirming general safety within regulatory limits.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Angell, 1989, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2761580/",
+          "doi": "10.1056/NEJM198908173210708",
+          "pmid": "2761580",
+          "pub_year": 1989,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Landmark NEJM editorial documenting systemic publication bias against negative studies in medical publishing.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "FDA, 1997, 62 FR 30751",
+          "url": "https://www.govinfo.gov/content/pkg/FR-1997-06-05/html/97-14683.htm",
+          "doi": null,
+          "pmid": null,
+          "pub_year": 1997,
+          "source_tier": "regulator_document",
+          "stance": "refutes_phenomenon",
+          "notes": "Final rule affirming menhaden oil as GRAS (21 CFR 184.1472) subject to explicit food-category limits ensuring combined daily EPA+DHA intake does NOT exceed 3.0 g/person/day—directly refuting Peat's claim that FDA reversed the 3 g/day cap."
+        },
+        {
+          "citation_label": "FDA, 2001, GRN 41",
+          "url": "https://www.cfsanappsexternal.fda.gov/scripts/fdcc/index.cfm?set=GRASNotices&id=41",
+          "doi": null,
+          "pmid": null,
+          "pub_year": 2001,
+          "source_tier": "regulator_document",
+          "stance": "qualifies_phenomenon",
+          "notes": "May 17, 2001 FDA 'no questions' GRAS letter for Martek Biosciences' algal DHA (DHASCO) and fungal ARA (ARASCO) single-cell oils in term infant formula (<=1.25% fat each), not menhaden fish oil."
+        },
+        {
+          "citation_label": "FDA, 2005, 70 FR 14530",
+          "url": "https://www.federalregister.gov/d/05-5641",
+          "doi": null,
+          "pmid": null,
+          "pub_year": 2005,
+          "source_tier": "regulator_document",
+          "stance": "refutes_phenomenon",
+          "notes": "March 23, 2005 FDA final rule amending 21 CFR 184.1472 use levels to reallocate food categories and explicitly preserve the 3.0 g/person/day combined EPA+DHA ceiling across multiple omega-3 sources."
+        },
+        {
+          "citation_label": "Jasani et al., 2017, Cochrane Database Syst Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28281303/",
+          "doi": "10.1002/14651858.CD000376.pub4",
+          "pmid": "28281303",
+          "pub_year": 2017,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Cochrane meta-analysis of 15 term-infant RCTs (N=1,889) finding LCPUFA/DHA-supplemented infant formula produced neither consistent neurodevelopmental benefit nor clinical harms on growth or development.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Abdelhamid et al., 2020, Cochrane Database Syst Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32114706/",
+          "doi": "10.1002/14651858.CD003177.pub5",
+          "pmid": "32114706",
+          "pub_year": 2020,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Cochrane systematic review of 86 RCTs (162,796 participants) showing little or no effect of long-chain omega-3s on all-cause mortality or total CVD events, slight CHD reduction, ~15% triglyceride lowering, and no increase in serious adverse events.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gencer et al., 2021, Circulation",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34612056/",
+          "doi": "10.1161/CIRCULATIONAHA.121.055654",
+          "pmid": "34612056",
+          "pub_year": 2021,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Meta-analysis of 7 large cardiovascular RCTs (n=81,210) showing marine omega-3 supplementation dose-dependently increases atrial fibrillation risk (HR 1.49 at >1 g/d vs 1.12 at <=1 g/d; P for interaction <0.001).",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"21 CFR 184.1472\" \"menhaden oil\" \"3 grams\" FDA 1997 2004 2005 GRAS; \"62 FR 30751\" \"menhaden oil\"; \"70 FR 14530\" \"menhaden oil\"",
+          "result_count": 8,
+          "summary": "Verified 21 CFR 184.1472 (62 FR 30751, June 5, 1997; amended 70 FR 14530, March 23, 2005) maintained rather than reversed the 3.0 g/person/day EPA+DHA ceiling."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"GRN 41\" OR \"GRAS Notice 41\" Martek DHA infant formula DHASCO ARASCO; \"fish oil\" \"whale oil\" \"margarine\" Europe 1950s hydrogenated varnish paint history",
+          "result_count": 10,
+          "summary": "Verified FDA GRN 41 (May 17, 2001) for algal DHASCO/fungal ARASCO in infant formula and historical industrial uses of marine/fish oils in varnish, paint, and hydrogenated European margarine."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Abdelhamid[Author] AND Cochrane AND \"omega-3\"; Gencer[Author] AND \"atrial fibrillation\" AND \"omega-3\"; Jasani[Author] AND 2017[dp] AND Cochrane AND polyunsaturated",
+          "result_count": 3,
+          "summary": "Retrieved Abdelhamid et al. 2020 (PMID 32114706), Gencer et al. 2021 (PMID 34612056), and Jasani et al. 2017 (PMID 28281303)."
+        }
+      ]
+    }
+  ]
+}

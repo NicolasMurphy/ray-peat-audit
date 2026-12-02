@@ -1,6 +1,6 @@
 {
   "source_id": "SRC-1182",
-  "dependent_claim_count": 2,
+  "dependent_claim_count": 4,
   "sole_source_claim_count": 0,
   "canonical_citation": "Chan (1988). Induction of intracellular superoxide radical formation by arachidonic acid and by polyunsaturated fatty acids in primary astrocytic cultures. Journal of neurochemistry.",
   "pmid": "2831299",
@@ -51,6 +51,27 @@
       "proposed_mechanism": "Polyunsaturated fatty acids suppress thyroid function and displace palmitic acid from cardiolipin alongside copper loss from cytochrome oxidase, disrupting respiratory metabolism and cellular water structure."
     },
     {
+      "claim_id": "CLM-0415",
+      "article_id": "ms",
+      "attribution_type": "bibliography_inferred",
+      "canonical_statement": "Unsaturated oils (polyunsaturated fatty acids) inhibit thyroid function and mitochondrial respiration—progressively displacing palmitic acid in cardiolipin during aging (accompanied by copper loss from the cytochrome oxidase system)—and play a causal role in diabetes, cancer, estrogen-promoted autoimmune diseases, and other degenerative aging disorders.",
+      "proposed_mechanism": "Polyunsaturated fatty acids suppress thyroid function and displace palmitic acid from cardiolipin alongside copper loss from cytochrome oxidase, disrupting respiratory metabolism and cellular water structure."
+    },
+    {
+      "claim_id": "CLM-0455",
+      "article_id": "ms",
+      "attribution_type": "explicitly_cited",
+      "canonical_statement": "Polyunsaturated fatty acids (linoleic acid, arachidonic acid, EPA, and DHA) bind intracellular structural proteins to increase whole-cell and tissue-barrier (vascular, blood-brain, intestinal) permeability, cause cytoplasmic and mitochondrial swelling, elevate intracellular calcium, and drive inflammation, peroxidation, or cell death—whereas saturated fats like stearic acid do not.",
+      "proposed_mechanism": "PUFAs bind structural proteins throughout the cell to raise water affinity, producing cellular and mitochondrial swelling, impaired oxidation, calcium entry, excitation, and a pro-inflammatory redox shift."
+    },
+    {
+      "claim_id": "CLM-0460",
+      "article_id": "aging-eyes",
+      "attribution_type": "bibliography_inferred",
+      "canonical_statement": "Accumulation of polyunsaturated fatty acids—especially highly unsaturated omega-3 fats—and their lipid peroxidation breakdown products (such as acrolein, HHE, neuroprostanes, and isoprostanes) impairs mitochondrial cytochrome c oxidase, oxidative glucose/oxygen utilization, and physical endurance (including via age-related PUFA remodeling of cardiolipin), whereas eliminating dietary PUFAs, supplying saturated fats, or supplementing thyroid hormone increases cardiolipin and restores mitochondrial respiration.",
+      "proposed_mechanism": "PUFAs remodel mitochondrial cardiolipin toward unstable highly unsaturated fatty acids and break down into reactive aldehydes (acrolein, HHE) and neuroprostanes/isoprostanes that inhibit cytochrome c oxidase, glucose/oxygen utilization, and damage proteins and DNA, whereas PUFA elimination, saturated fats, and thyroid hormone preserve cardiolipin and restore respiration."
+    },
+    {
       "claim_id": "CLM-0461",
       "article_id": "fishoil",
       "attribution_type": "explicitly_cited",
@@ -60,6 +81,11 @@
   ],
   "raw_peat_refs": [
     {
+      "article_id": "aging-eyes",
+      "ref_index": 9,
+      "raw_text": "J Neurochem 1988 Apr;50(4):1185-93. Induction of intracellular superoxide radical formation by arachidonic acid and by polyunsaturated fatty acids in primary astrocytic cultures. Chan PH, Chen SF, Yu AC."
+    },
+    {
       "article_id": "fishoil",
       "ref_index": 9,
       "raw_text": "J Neurochem 1988 Apr;50(4):1185-93. Induction of intracellular superoxide radical formation by arachidonic acid and by polyunsaturated fatty acids in primary astrocytic cultures. Chan PH, Chen SF, Yu AC."
@@ -68,6 +94,11 @@
       "article_id": "glycemia",
       "ref_index": 6,
       "raw_text": "J Neurochem 1988 Apr;50(4):1185-93. Induction of intracellular superoxide radical formation by arachidonic acid and by polyunsaturated fatty acids in primary astrocytic cultures. Chan PH, Chen SF, Yu AC. \"Other PUFAs, including linoleic acid, linolenic acid, and docosahexaenoic acid, were also effective in stimulating NBF formation in astrocytes, whereas saturated palmitic acid and monounsaturated oleic acid were ineffective. Similar effects of these PUFAs were observed in malondialdehyde formation in cells and lactic acid accumulation in incubation medium. These data indicate that both membrane integrity and cellular metabolism were perturbed by arachidonic acid and by other PUFAs.\""
+    },
+    {
+      "article_id": "ms",
+      "ref_index": 10,
+      "raw_text": "J Neurochem 1988 Apr;50(4):1185-93. Induction of intracellular superoxide radical formation by arachidonic acid and by polyunsaturated fatty acids in primary astrocytic cultures. Chan PH, Chen SF, Yu AC \"Other PUFAs, including linoleic acid, linolenic acid, and docosahexaenoic acid, were also effective in stimulating NBF formation in astrocytes, whereas saturated palmitic acid and monounsaturated oleic acid were ineffective. Similar effects of these PUFAs were observed in malondialdehyde formation in cells and lactic acid accumulation in incubation medium. These data indicate that both membrane integrity and cellular metabolism were perturbed by arachidonic acid and by other PUFAs.\""
     }
   ]
 }

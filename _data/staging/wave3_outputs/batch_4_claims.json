@@ -1,0 +1,1235 @@
+{
+  "verdicts": [
+    {
+      "claim_id": "CLM-0469",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Modern cancer genomics and microenvironmental biology confirm half of Peat's claim while decisively refuting the other half. First, somatic mutations are indeed NOT sufficient by themselves to cause cancer: ultra-deep sequencing proves that histologically normal human tissues routinely accumulate high burdens of canonical cancer driver mutations without becoming malignant, including NOTCH1 (12–80% of cells) and TP53 (2–37%) mutations in normal aged human esophagus ([Martincorena et al., 2018, Science](https://pubmed.ncbi.nlm.nih.gov/30337457/)), widespread somatic driver mutations in normal human colorectal crypts ([Lee-Six et al., 2019, Nature](https://pubmed.ncbi.nlm.nih.gov/31645730/)), 1,000–10,000 smoking-induced mutations per cell in normal bronchial epithelium ([Yoshida et al., 2020, Nature](https://pubmed.ncbi.nlm.nih.gov/31996850/)), and oncogenic EGFR (18%) and KRAS (53%) mutations in healthy human lung tissue ([Hill et al., 2023, Nature](https://pubmed.ncbi.nlm.nih.gov/37020004/)). Likewise, experimental normalization of the 3D extracellular matrix and stromal microenvironment—or blocking aberrant beta1-integrin signaling—can induce phenotypic reversion of malignant human breast cancer cells into polarized acinar or duct-like structures in vitro and suppress tumorigenicity in nude mice ([Weaver et al., 1997, J Cell Biol](https://pubmed.ncbi.nlm.nih.gov/9105051/); [Krause et al., 2010, BMC Cancer](https://pubmed.ncbi.nlm.nih.gov/20529269/)). Second, however, Peat's assertion that genetic mutations are NOT necessary and occur only as late secondary byproducts of tumors is refuted by comprehensive cancer genome sequencing and clinical targeted therapy. Typical human solid tumors require two to eight causal driver-gene mutations among ~140 validated driver genes ([Vogelstein et al., 2013, Science](https://pubmed.ncbi.nlm.nih.gov/23539594/)). Most decisively, pharmacologically inhibiting the single founding somatic driver mutation BCR-ABL with imatinib (STI571) produces dramatic, durable hematologic and cytogenetic remissions in human chronic myeloid leukemia—proof that a specific somatic mutation directly drives the malignant phenotype ([Druker et al., 2001, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/11287972/)). Moreover, landmark mechanistic work on non-mutagenic environmental carcinogenesis (PM2.5 air pollution) proved that non-mutagenic inflammatory promoters cause lung adenocarcinoma precisely by expanding epithelial cells that ALREADY harbor pre-existing oncogenic EGFR mutations ([Hill et al., 2023, Nature](https://pubmed.ncbi.nlm.nih.gov/37020004/)).",
+      "mechanism_rationale": "Peat's proposed mechanism is partially right regarding tissue-level restraint and inflammatory promotion, but wrong in treating somatic mutations as mere late secondary chromosomal collapse driven by excitotoxic energy deprivation. Intimate cell-cell adhesion, intact basement membrane architecture, and stromal fibroblast cues genuinely suppress neoplastic behavior in mutated or transformed cells ([Weaver et al., 1997, J Cell Biol](https://pubmed.ncbi.nlm.nih.gov/9105051/); [Krause et al., 2010, BMC Cancer](https://pubmed.ncbi.nlm.nih.gov/20529269/)), and chronic inflammation clearly accelerates somatic mutagenesis and tumor promotion—for example, increasing the somatic mutation rate 2.4-fold in non-neoplastic colonic crypts of inflammatory bowel disease patients before neoplasia ([Olafsson et al., 2020, Cell](https://pubmed.ncbi.nlm.nih.gov/32697969/)) and triggering macrophage IL-1beta release that unlocks a progenitor state in EGFR-mutant lung cells ([Hill et al., 2023, Nature](https://pubmed.ncbi.nlm.nih.gov/37020004/)). However, modern oncology integrates genetic and microenvironmental causality rather than opposing them ([Alexander & Cukierman, 2020, Matrix Biol](https://pubmed.ncbi.nlm.nih.gov/32450219/)): non-genotoxic carcinogens operate through specific nuclear-receptor signaling, macrophage/cytokine inflammation, epigenetic remodeling, and clonal expansion of pre-existing mutant clones rather than nonspecific bioenergetic starvation. Peat's subsidiary dismissal of tumor monoclonality via X-chromosome inactivation also over-extrapolates developmental mouse imprinting: his own cited review explicitly notes that after transient pre-implantation paternal-X imprinting in mice, somatic tissues undergo random X inactivation ([Heard, 2004, Curr Opin Cell Biol](https://pubmed.ncbi.nlm.nih.gov/15145348/)).",
+      "field_first_primary_year": 1997,
+      "field_consensus_year": null,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "When Peat asserted this claim in 2001–2006, 3D microenvironmental tumor reversion ([Weaver et al., 1997, J Cell Biol](https://pubmed.ncbi.nlm.nih.gov/9105051/)) and the Tissue Organization Field Theory were already published, and clinical proof that a single somatic driver mutation (BCR-ABL) drives human malignancy had just been established by imatinib trials ([Druker et al., 2001, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/11287972/)). Although later ultra-deep sequencing of normal human tissues ([Martincorena et al., 2018, Science](https://pubmed.ncbi.nlm.nih.gov/30337457/)) and air-pollution tumor-promotion studies ([Hill et al., 2023, Nature](https://pubmed.ncbi.nlm.nih.gov/37020004/)) confirmed that driver mutations alone are insufficient without permissive tissue promotion, mainstream oncology never adopted Peat's core thesis that mutations are unnecessary or merely secondary late consequences of energy impairment, instead converging on a dual mutation-plus-microenvironment synthesis ([Vogelstein et al., 2013, Science](https://pubmed.ncbi.nlm.nih.gov/23539594/); [Alexander & Cukierman, 2020, Matrix Biol](https://pubmed.ncbi.nlm.nih.gov/32450219/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Weaver et al., 1997, J Cell Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9105051/",
+          "doi": "10.1083/jcb.137.1.231",
+          "pmid": "9105051",
+          "pub_year": 1997,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Demonstrated that inhibitory beta1-integrin antibodies reverted malignant human breast cells to growth-arrested, polarized acinar structures in 3D culture and reduced tumor formation in nude mice.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Druker et al., 2001, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11287972/",
+          "doi": "10.1056/NEJM200104053441401",
+          "pmid": "11287972",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Phase 1 clinical trial proving specific pharmacological inhibition of the single somatic driver tyrosine kinase BCR-ABL (imatinib/STI571) induces dramatic clinical remissions in chronic-phase CML.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Heard, 2004, Curr Opin Cell Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15145348/",
+          "doi": "10.1016/j.ceb.2004.03.005",
+          "pmid": "15145348",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Review of X-chromosome inactivation clarifying that paternal-X imprinting occurs transiently in early mouse pre-implantation cleavage stages, 'with random X inactivation occurring thereafter' in embryonic/somatic tissues.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Krause et al., 2010, BMC Cancer",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20529269/",
+          "doi": "10.1186/1471-2407-10-263",
+          "pmid": "20529269",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Showed 3D co-culture of human MCF7 breast cancer cells with normal breast fibroblasts, collagen I, and reconstituted basement membrane restored polarity and lumen formation (near-complete phenotypic reversion in vitro).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Vogelstein et al., 2013, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23539594/",
+          "doi": "10.1126/science.1235122",
+          "pmid": "23539594",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Landmark synthesis of cancer genome sequencing identifying ~140 validated driver genes and showing typical human solid tumors contain 2–8 causal driver-gene mutations.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Martincorena et al., 2018, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30337457/",
+          "doi": "10.1126/science.aau3879",
+          "pmid": "30337457",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Ultra-deep sequencing of normal human esophageal epithelium showed age-accumulated clones carrying cancer-associated mutations (NOTCH1 in 12–80% and TP53 in 2–37% of normal cells), proving driver mutations alone are not sufficient for malignancy.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lee-Six et al., 2019, Nature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31645730/",
+          "doi": "10.1038/s41586-019-1672-7",
+          "pmid": "31645730",
+          "pub_year": 2019,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Whole-genome sequencing of hundreds of morphologically normal human colorectal crypts demonstrating pervasive somatic mutations in phenotypically normal epithelium.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Yoshida et al., 2020, Nature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31996850/",
+          "doi": "10.1038/s41586-020-1961-1",
+          "pmid": "31996850",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Whole-genome sequencing of 632 single-cell colonies from normal human bronchial epithelium showing tobacco adds 1,000–10,000 mutations per normal cell while also directly driving lung carcinogenesis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Olafsson et al., 2020, Cell",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32697969/",
+          "doi": "10.1016/j.cell.2020.06.036",
+          "pmid": "32697969",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Whole-genome sequencing of 446 non-neoplastic colonic crypts in IBD patients showing chronic inflammation accelerates somatic mutation rates 2.4-fold relative to healthy colon.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Alexander & Cukierman, 2020, Matrix Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32450219/",
+          "doi": "10.1016/j.matbio.2020.05.004",
+          "pmid": "32450219",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Review synthesizing Somatic Mutation Theory and Tissue Organization Field Theory as mutually inclusive rather than opposing paradigms in tumorigenesis and stroma-tumor interactions.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hill et al., 2023, Nature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37020004/",
+          "doi": "10.1038/s41586-023-05874-3",
+          "pmid": "37020004",
+          "pub_year": 2023,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Demonstrated oncogenic EGFR (18%) and KRAS (53%) mutations in healthy human lung tissue and proved non-mutagenic PM2.5 air pollution promotes lung adenocarcinoma via macrophage IL-1beta acting specifically on pre-existing EGFR-mutant cells.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed",
+          "query": "Martincorena[Author] AND (\"normal\" OR \"somatic mutations\") AND (esophagus OR skin OR tissue) AND 2015:2024[dp]",
+          "result_count": 5,
+          "summary": "Retrieved landmark human normal-tissue sequencing papers (Martincorena 2018, Lee-Six 2019, Yoshida 2020, Olafsson 2020, Abascal 2021) showing widespread driver mutations in phenotypically normal tissues and 2.4-fold mutation acceleration in IBD."
+        },
+        {
+          "tool_or_db": "pubmed",
+          "query": "(Vogelstein[Author] AND \"Cancer genome landscapes\"[Title]) OR (Hill W[Author] AND Swanton[Author] AND \"air pollution\"[Title/Abstract] AND 2023[dp])",
+          "result_count": 2,
+          "summary": "Retrieved Vogelstein et al. (2013, Science) on ~140 driver genes (2-8 per tumor) and Hill et al. (2023, Nature) on PM2.5 macrophage/IL-1beta promotion of pre-existing EGFR-mutant cells in normal lung."
+        },
+        {
+          "tool_or_db": "pubmed",
+          "query": "Weaver VM[Author] AND Bissell[Author] AND 1997[dp] AND reversion; Druker BJ[Author] AND 2001[dp] AND STI571 AND \"N Engl J Med\"[Journal]",
+          "result_count": 3,
+          "summary": "Retrieved Weaver et al. (1997, J Cell Biol) on 3D beta1-integrin tumor reversion and Druker et al. (2001, NEJM) clinical trials proving BCR-ABL inhibition induces CML remission."
+        },
+        {
+          "tool_or_db": "web_search",
+          "query": "\"IARC\" OR \"EFSA\" OR \"OECD\" \"non-genotoxic carcinogens\" mechanism inflammation epigenetic receptor proliferation",
+          "result_count": 10,
+          "summary": "Verified IARC/EFSA/OECD mechanistic consensus on non-genotoxic carcinogens acting via receptor activation, chronic inflammation/ROS, epigenetic remodeling, and clonal proliferation."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0721",
+      "phenomenon_status": "mixed_or_contested",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Large prospective cohort meta-analyses and randomized clinical trials provide only weak, subgroup-specific support for glycemic carbohydrates while contradicting Peat's sweeping contrast that dietary starch—rather than dietary fat—drives breast cancer. In the WCRF/AICR Continuous Update Project dose-response meta-analysis of 19 prospective publications, total carbohydrate intake (RR 1.00, 95% CI 0.96–1.05 per 50 g/day) and glycemic load (RR 1.01, 95% CI 0.98–1.04) had NO overall association with breast cancer, and glycemic index showed only a borderline +4% risk (RR 1.04, 95% CI 1.00–1.07) ([Schlesinger et al., 2017, Nutr Rev](https://pubmed.ncbi.nlm.nih.gov/28969357/)). Similarly, an earlier cohort meta-analysis reported modest summary RRs of 1.05 for high GI and 1.06 for high GL ([Mullie et al., 2016, Crit Rev Food Sci Nutr](https://pubmed.ncbi.nlm.nih.gov/25747120/)), and the most comprehensive updated meta-analysis (26 prospective cohorts, 2.21 million women, 79,777 breast cancer cases) confirmed a small 5% risk elevation for high GI (RR 1.05, 95% CI 1.01–1.09) but a non-significant association for glycemic load (RR 1.05, 95% CI 0.97–1.13) ([Pomares-Millan et al., 2025, Nutr Rev](https://pubmed.ncbi.nlm.nih.gov/40181593/)). In the 334,849-woman EPIC cohort, overall GI, GL, and total carbohydrate intake were unrelated to total breast cancer, with significant risk elevations confined to postmenopausal estrogen-receptor-negative (ER-) tumors (HR 1.36–1.48 for GL; HR 1.41–1.62 for carbohydrates) ([Romieu et al., 2012, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/22760570/)). Even the prominent Mexican case-control study linking high carbohydrate (not fat) intake to breast cancer (RR 2.22) explicitly found that sucrose and fructose—not starch—drove the strongest risk ([Romieu et al., 2004, Cancer Epidemiol Biomarkers Prev](https://pubmed.ncbi.nlm.nih.gov/15298947/)). Conversely, while pooled observational cohorts found no association between total fat intake and breast cancer incidence (RR 1.05; [Hunter et al., 1996, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/8538706/)), the Women's Health Initiative Dietary Modification randomized controlled trial (48,835 postmenopausal women, 19.6-year median follow-up) demonstrated that a low-fat dietary pattern (reducing fat toward 20% energy while increasing grains, fruits, and vegetables) statistically significantly reduced deaths from breast cancer (HR 0.79, 95% CI 0.64–0.97, P = 0.02) and deaths after breast cancer (HR 0.85, P = 0.01) ([Chlebowski et al., 2020, J Clin Oncol](https://pubmed.ncbi.nlm.nih.gov/32031879/)). Peat's own sole bibliography-matched source ([Stoll, 1999, Eur J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/10099938/)) likewise argued dietary fatty acids favor breast cancer and recommended reduced fat intake without mentioning starch.",
+      "mechanism_rationale": "Peat's mechanistic pathway is partially right on hyperinsulinemia and IGF-1, but wrong or inverted regarding starch-stimulated estrogen synthesis as the principal mediator. Prospective case-cohort data from the Women's Health Initiative confirm that elevated fasting serum insulin is a strong independent risk factor for postmenopausal breast cancer among non-users of hormone therapy—even after adjusting for estradiol (HR 2.40, 95% CI 1.30–4.41, P trend < 0.001; [Gunter et al., 2009, J Natl Cancer Inst](https://pubmed.ncbi.nlm.nih.gov/19116382/)), replicated in longitudinal repeated-measure analyses (HR 2.22–3.15; [Kabat et al., 2009, Int J Cancer](https://pubmed.ncbi.nlm.nih.gov/19588485/)). Likewise, observational and Mendelian randomization analyses across ~430,000 women support a probable causal role for circulating IGF-1 in breast cancer (UK Biobank HR 1.11 per 5 nmol/L; MR OR 1.05, P = 0.02; [Murphy et al., 2020, Ann Oncol](https://pubmed.ncbi.nlm.nih.gov/32169310/)). However, three findings contradict Peat's claim that dietary starch acts chiefly by making insulin stimulate estrogen formation: (1) fasting insulin predicted breast cancer independently of circulating estradiol ([Gunter et al., 2009, J Natl Cancer Inst](https://pubmed.ncbi.nlm.nih.gov/19116382/)), acting directly via mitogenic insulin/IGF-1 receptors and by suppressing hepatic SHBG to increase free sex-steroid bioavailability rather than merely driving de novo estrogen synthesis; (2) in both EPIC and the WCRF/AICR meta-analysis, high glycemic load and carbohydrate intake were linked specifically to ER-negative rather than ER-positive estrogen-dependent breast cancer ([Romieu et al., 2012, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/22760570/); [Schlesinger et al., 2017, Nutr Rev](https://pubmed.ncbi.nlm.nih.gov/28969357/)); and (3) simple sugars (sucrose and fructose) rather than starch showed the strongest carbohydrate association in high-carb case-control data ([Romieu et al., 2004, Cancer Epidemiol Biomarkers Prev](https://pubmed.ncbi.nlm.nih.gov/15298947/)).",
+      "field_first_primary_year": 1996,
+      "field_consensus_year": null,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Peat asserted this claim in 2001–2006, shortly after pooled cohort analyses questioned total dietary fat's link to breast cancer incidence ([Hunter et al., 1996, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/8538706/)) and reviews proposed hyperinsulinemia and IGF-1 as mammary promoters ([Stoll, 1999, Eur J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/10099938/)). While subsequent prospective and Mendelian randomization studies validated hyperinsulinemia ([Gunter et al., 2009, J Natl Cancer Inst](https://pubmed.ncbi.nlm.nih.gov/19116382/)) and IGF-1 ([Murphy et al., 2020, Ann Oncol](https://pubmed.ncbi.nlm.nih.gov/32169310/)) as causal/independent breast cancer risk factors, nutritional oncology never reached consensus indicting dietary starch over dietary fat: WCRF/AICR meta-analyses found null overall carbohydrate/GL risk ([Schlesinger et al., 2017, Nutr Rev](https://pubmed.ncbi.nlm.nih.gov/28969357/)), and the WHI randomized trial found a low-fat, higher-grain dietary pattern reduced breast cancer mortality ([Chlebowski et al., 2020, J Clin Oncol](https://pubmed.ncbi.nlm.nih.gov/32031879/)).",
+      "own_source_contradiction_note": "Peat's sole bibliography-matched source (SRC-1634, Stoll 1999) contradicts his claim that dietary starch rather than dietary fat drives breast cancer: Stoll never mentions starch or insulin-stimulated estrogen formation, instead attributing mammary cancer promotion to specific dietary fatty acids and visceral adiposity and explicitly recommending reduced dietary fat intake alongside a lower n-6/n-3 PUFA ratio.",
+      "evidence": [
+        {
+          "citation_label": "Hunter et al., 1996, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8538706/",
+          "doi": "10.1056/NEJM199602083340603",
+          "pmid": "8538706",
+          "pub_year": 1996,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Pooled analysis of 7 prospective cohorts (337,819 women, 4,980 BC cases) finding no positive association between total dietary fat intake and breast cancer incidence (RR 1.05, 95% CI 0.94–1.16).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Stoll, 1999, Eur J Clin Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10099938/",
+          "doi": "10.1038/sj.ejcn.1600700",
+          "pmid": "10099938",
+          "pub_year": 1999,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Peat's own bibliography source: links insulin resistance and IGF-1 to breast cancer, but explicitly implicates dietary fatty acids and recommends reduced fat intake without mentioning starch.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Romieu et al., 2004, Cancer Epidemiol Biomarkers Prev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15298947/",
+          "doi": null,
+          "pmid": "15298947",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Mexican population case-control study (475 cases, 1,391 controls) showing high total carbohydrate (RR 2.22), not fat, associated with BC—but specifically driven most strongly by sucrose and fructose rather than starch.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gunter et al., 2009, J Natl Cancer Inst",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19116382/",
+          "doi": "10.1093/jnci/djn415",
+          "pmid": "19116382",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "WHI prospective case-cohort study showing elevated fasting insulin independently predicted postmenopausal breast cancer in non-HT users (HR 2.40, P < 0.001) even after controlling for estradiol.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kabat et al., 2009, Int J Cancer",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19588485/",
+          "doi": "10.1002/ijc.24609",
+          "pmid": "19588485",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "WHI longitudinal repeated-measures cohort (n = 5,450) confirming highest-tertile fasting serum insulin was associated with a 2- to 3-fold increased postmenopausal breast cancer risk (HR 2.22–3.15), while glucose showed no association.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Romieu et al., 2012, Am J Clin Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22760570/",
+          "doi": "10.3945/ajcn.111.026724",
+          "pmid": "22760570",
+          "pub_year": 2012,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "EPIC prospective cohort (334,849 women, 11,576 invasive BC cases) finding overall GI, GL, and total carbohydrates unrelated to overall BC, with positive GL/carbohydrate risk restricted to postmenopausal ER-negative (not ER-positive) BC.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Mullie et al., 2016, Crit Rev Food Sci Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25747120/",
+          "doi": "10.1080/10408398.2012.718723",
+          "pmid": "25747120",
+          "pub_year": 2016,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Meta-analysis of prospective cohort studies finding only modest associations for high GI (SRR 1.05, 95% CI 1.00–1.11) and high GL (SRR 1.06, 95% CI 1.00–1.13) with breast cancer.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Schlesinger et al., 2017, Nutr Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28969357/",
+          "doi": "10.1093/nutrit/nux010",
+          "pmid": "28969357",
+          "pub_year": 2017,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "WCRF/AICR Continuous Update Project dose-response meta-analysis (19 prospective publications) finding null overall associations for total carbohydrates (RR 1.00) and GL (RR 1.01), borderline GI (RR 1.04), and positive GL risk only in postmenopausal ER-negative tumors (RR 1.28).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Chlebowski et al., 2020, J Clin Oncol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32031879/",
+          "doi": "10.1200/JCO.19.00435",
+          "pmid": "32031879",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "19.6-year follow-up of the WHI Dietary Modification RCT (48,835 postmenopausal women) proving a low-fat dietary pattern with increased grains, fruits, and vegetables significantly lowered deaths from breast cancer (HR 0.79, P = 0.02).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Murphy et al., 2020, Ann Oncol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32169310/",
+          "doi": "10.1016/j.annonc.2020.01.066",
+          "pmid": "32169310",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "UK Biobank observational (n = 206,263) and Mendelian randomization (~430,000 women) study supporting a probable causal relationship between circulating IGF-1 and breast cancer (especially ER+ tumors).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Pomares-Millan et al., 2025, Nutr Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40181593/",
+          "doi": "10.1093/nutrit/nuaf038",
+          "pmid": "40181593",
+          "pub_year": 2025,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Updated meta-analysis of 26 prospective cohorts (2.21 million women, 79,777 BC cases) finding a small +5% risk for high GI (RR 1.05, P = 0.007), non-significant GL (RR 1.05, P = 0.24), and protective fiber (RR 0.93).",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed",
+          "query": "(\"dietary starch\"[Title/Abstract] OR \"glycemic load\"[Title/Abstract] OR \"glycemic index\"[Title/Abstract]) AND \"breast cancer\"[Title/Abstract] AND meta-analysis[pt] AND 2010:2025[dp]",
+          "result_count": 5,
+          "summary": "Retrieved WCRF/AICR CUP (Schlesinger 2017), Mullie 2016, Dong & Qin 2011, Long 2022, and Pomares-Millan 2025 (2.21M women) prospective meta-analyses."
+        },
+        {
+          "tool_or_db": "pubmed",
+          "query": "Chlebowski[Author] AND \"low-fat dietary pattern\" AND \"breast cancer\"; Hunter DJ[Author] AND fat[Title] AND \"breast cancer\"[Title] AND 1996[dp]",
+          "result_count": 6,
+          "summary": "Retrieved WHI DM RCT long-term follow-up (Chlebowski 2017, 2018, 2020) showing significant breast cancer mortality reduction from low-fat/higher-grain diet, plus Hunter 1996 NEJM pooled cohort study."
+        },
+        {
+          "tool_or_db": "pubmed",
+          "query": "Gunter MJ[Author] AND insulin[Title] AND \"breast cancer\"[Title] AND 2009[dp]; Key TJ / Murphy N IGF-1 breast cancer; Romieu 2004 and 2012 EPIC",
+          "result_count": 6,
+          "summary": "Retrieved Gunter 2009 JNCI, Kabat 2009 Int J Cancer, Murphy 2020 Ann Oncol (MR IGF-1), Romieu 2004 CEBP (sucrose/fructose strongest), and Romieu 2012 EPIC (ER-negative restriction)."
+        },
+        {
+          "tool_or_db": "web_search",
+          "query": "\"WCRF\" OR \"AICR\" \"Breast cancer\" \"glycemic load\" \"starch\" \"dietary fat\" Continuous Update Project 2017 2018",
+          "result_count": 7,
+          "summary": "Verified WCRF/AICR 2018 Third Expert Report findings classifying GI/GL evidence as limited/inconclusive while identifying adult body fatness, weight gain, and alcohol as convincing/probable drivers."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0718",
+      "phenomenon_status": "refuted",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat's thesis that official declines in U.S. cancer mortality are statistical artifacts of deceptive 1940 age-restandardization and nuclear-peak baselines without reducing age-specific mortality is refuted by federal vital statistics and cancer registry surveillance—even though one embedded critique (mammography-driven overdiagnosis of ductal carcinoma in situ inflating apparent survival rates) is genuinely documented. First, Peat's demographic claim about 1940 age-standardization is mathematically and historically inverted: the 1940 U.S. standard population was markedly YOUNGER (only 6.8% aged 65+), NOT older, than the Year 2000 population (12.6% aged 65+), and when CDC/NCHS replaced the 1940 standard with the Year 2000 standard starting with data year 1999, age-adjusted cancer death rates became substantially LARGER rather than smaller ([Anderson & Rosenberg, 1998, Natl Vital Stat Rep](https://pubmed.ncbi.nlm.nih.gov/9796247/)). Moreover, direct age-standardization applies identical fixed age weights across all calendar years, so downward trends reflect real reductions in age-specific death rates. Second, U.S. cancer mortality has genuinely fallen across almost all major sites: starting after the 1991 peak ([Cole & Rodu, 1996, Cancer](https://pubmed.ncbi.nlm.nih.gov/8918396/); [Rodu & Cole, 2001, J Clin Oncol](https://pubmed.ncbi.nlm.nih.gov/11134218/)), declining cancer death rates through 2021 averted over 4 million U.S. cancer deaths ([Siegel et al., 2024, CA Cancer J Clin](https://pubmed.ncbi.nlm.nih.gov/38230766/)). Between 2010 and 2014 alone, age-standardized death rates fell in 11 of 16 common male cancers and 13 of 18 common female cancers, and 5-year relative survival even for distant-stage metastatic female breast cancer nearly doubled from 18.7% (1975–1977) to 33.6% (2006–2012)—an improvement immune to DCIS reclassification ([Jemal et al., 2017, J Natl Cancer Inst](https://pubmed.ncbi.nlm.nih.gov/28376154/)). Seven independent CISNET models confirmed genuine breast cancer mortality declines (1975–2000) attributable to both adjuvant therapy (~54%) and screening (~46%) ([Berry et al., 2005, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/16251534/)). Third, Peat's childhood-leukemia claim—that mortality fell only because incidence fell after atmospheric nuclear testing stopped—is flatly contradicted by SEER/CDC data: from 1975 through 2006, childhood acute lymphoblastic leukemia (ALL) INCIDENCE significantly INCREASED while childhood cancer mortality dropped by more than 50%, averting ~38,000 U.S. childhood deaths via improved multiagent chemotherapy that now cures ~90% of pediatric ALL ([Smith et al., 2010, J Clin Oncol](https://pubmed.ncbi.nlm.nih.gov/20404250/); [Hunger et al., 2013, Pediatr Blood Cancer](https://pubmed.ncbi.nlm.nih.gov/23255467/)). The sole genuine kernel in Peat's critique is substantial mammography-driven overdiagnosis: SEER data (1976–2008) showed screening doubled early-stage breast cancer diagnoses (DCIS and localized) while reducing late-stage presentation by only 8%, producing an estimated 1.3 million overdiagnosed cases (~31% of 2008 diagnoses) that inflate apparent survival statistics without invalidating real age-specific mortality reductions ([Bleyer & Welch, 2012, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/23171096/)).",
+      "mechanism_rationale": "No biological mechanism was proposed for this epidemiological and institutional claim (`mechanism_status: none_proposed`). Epidemiologically, the documented decline in U.S. age-specific cancer mortality since 1991 stems from primary prevention (principally declining smoking prevalence reducing lung and tobacco-related cancer mortality), earlier detection for selected malignancies, and substantive therapeutic advances including adjuvant systemic breast cancer therapy, targeted therapies, and combination pediatric leukemia regimens ([Berry et al., 2005, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/16251534/); [Smith et al., 2010, J Clin Oncol](https://pubmed.ncbi.nlm.nih.gov/20404250/); [Siegel et al., 2024, CA Cancer J Clin](https://pubmed.ncbi.nlm.nih.gov/38230766/)). Separately, screening-induced lead-time bias and overdiagnosis of indolent lesions such as DCIS genuinely inflate 5-year survival percentages—which is precisely why cancer epidemiologists prioritize age-specific and age-standardized mortality rates rather than raw survival proportions to track real progress ([Bleyer & Welch, 2012, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/23171096/); [Jemal et al., 2017, J Natl Cancer Inst](https://pubmed.ncbi.nlm.nih.gov/28376154/)).",
+      "field_first_primary_year": 1996,
+      "field_consensus_year": 1998,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Peat published this claim in 2001–2006, years AFTER CDC/NCHS had formally retired the younger 1940 standard population in favor of the Year 2000 standard—explicitly documenting that the 2000 standard raised rather than lowered age-adjusted cancer rates ([Anderson & Rosenberg, 1998, Natl Vital Stat Rep](https://pubmed.ncbi.nlm.nih.gov/9796247/))—and after U.S. vital statistics had documented real, sustained post-1991 declines in age-adjusted cancer mortality and non-lead-time-biased case fatality ([Cole & Rodu, 1996, Cancer](https://pubmed.ncbi.nlm.nih.gov/8918396/); [Rodu & Cole, 2001, J Clin Oncol](https://pubmed.ncbi.nlm.nih.gov/11134218/)). Subsequent SEER/NCHS reports and CISNET models further widened the gap between Peat's artifact claim and empirical mortality reductions ([Berry et al., 2005, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/16251534/); [Smith et al., 2010, J Clin Oncol](https://pubmed.ncbi.nlm.nih.gov/20404250/); [Siegel et al., 2024, CA Cancer J Clin](https://pubmed.ncbi.nlm.nih.gov/38230766/)).",
+      "own_source_contradiction_note": "Peat explicitly cites SRC-1616 (Cole & Rodu 1996) and SRC-1618 (Rodu & Cole 2001) adversarially as targets of critique, yet both papers directly contradict CLM-0718 by documenting genuine, accelerating declines in U.S. cancer mortality (-3.1% overall 1990–1995; -25% non-lung 1950–1998) and declining 5-year case fatality even for cancers where lead-time bias could be largely excluded.",
+      "evidence": [
+        {
+          "citation_label": "Cole & Rodu, 1996, Cancer",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8918396/",
+          "doi": "10.1002/(sici)1097-0142(19961115)78:10<2045::aid-cncr3>3.0.co;2-n",
+          "pmid": "8918396",
+          "pub_year": 1996,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Documented the 1991 inflection point reversing U.S. age-adjusted cancer mortality (-3.1% from 1990 to 1995) and a 0.5%/year drop in 5-year case fatality (1950–1991) excluding lead-time bias.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Anderson & Rosenberg, 1998, Natl Vital Stat Rep",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9796247/",
+          "doi": null,
+          "pmid": "9796247",
+          "pub_year": 1998,
+          "source_tier": "regulator_document",
+          "stance": "refutes_phenomenon",
+          "notes": "CDC/NCHS official report implementing the Year 2000 standard population replacing the younger 1940 standard (starting data year 1999), proving the Year 2000 standard yields substantially LARGER age-adjusted death rates than the 1940 standard.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Rodu & Cole, 2001, J Clin Oncol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11134218/",
+          "doi": "10.1200/JCO.2001.19.1.239",
+          "pmid": "11134218",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "NCHS mortality analysis showing U.S. non-lung cancer mortality fell continuously by 25% from 1950 to 1998, accelerating to -2.2%/year in 1996–1998.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Berry et al., 2005, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16251534/",
+          "doi": "10.1056/NEJMoa050518",
+          "pmid": "16251534",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Seven independent CISNET statistical models confirming real reductions in U.S. breast cancer death rates (1975–2000) driven by both screening mammography (median 46%) and adjuvant systemic therapy (median 54%).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Smith et al., 2010, J Clin Oncol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20404250/",
+          "doi": "10.1200/JCO.2009.27.0421",
+          "pmid": "20404250",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "SEER/CDC analysis proving U.S. childhood cancer incidence (especially ALL) significantly INCREASED from 1975 to 2006 while childhood cancer mortality dropped >50% (~38,000 deaths averted relative to 1975 age-specific rates).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bleyer & Welch, 2012, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23171096/",
+          "doi": "10.1056/NEJMoa1206809",
+          "pmid": "23171096",
+          "pub_year": 2012,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "SEER analysis (1976–2008) validating Peat's sub-claim of massive screening overdiagnosis (early-stage breast cancer diagnoses doubled from 112 to 234/100,000 vs only an 8% drop in late-stage disease; ~1.3 million women overdiagnosed).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hunger et al., 2013, Pediatr Blood Cancer",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23255467/",
+          "doi": "10.1002/pbc.24420",
+          "pmid": "23255467",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Children's Oncology Group blueprint documenting ~90% cure rates in pediatric acute lymphoblastic leukemia driven by risk-stratified multiagent chemotherapy.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Jemal et al., 2017, J Natl Cancer Inst",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28376154/",
+          "doi": "10.1093/jnci/djx030",
+          "pmid": "28376154",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "ACS/CDC/NCI/NAACCR Annual Report documenting sustained declines in U.S. cancer mortality across men (-1.8%/yr), women (-1.4%/yr), and children (-1.6%/yr), and a near-doubling of distant-stage breast cancer 5-year relative survival (18.7% to 33.6%).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Siegel et al., 2024, CA Cancer J Clin",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38230766/",
+          "doi": "10.3322/caac.21820",
+          "pmid": "38230766",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "NCHS/ACS national cancer statistics confirming continuous U.S. cancer mortality decline from 1991 through 2021, averting over 4 million cancer deaths.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed",
+          "query": "(Anderson RN[Author] AND Rosenberg HM[Author] AND \"Age standardization\"[Title]) OR (Jemal A[Author] AND \"Annual Report to the Nation\"[Title] AND 2017[dp])",
+          "result_count": 2,
+          "summary": "Retrieved Anderson & Rosenberg (1998, NCHS) on the 1940-to-2000 standard population switch and Jemal et al. (2017, JNCI) Annual Report on U.S. mortality and distant-stage survival gains."
+        },
+        {
+          "tool_or_db": "pubmed",
+          "query": "Siegel RL[Author] AND 2024[dp] AND \"Cancer statistics\"; Berry DA[Author] AND 2005[dp] AND \"N Engl J Med\"[Journal]; Bleyer A[Author] AND Welch HG[Author] AND 2012[dp]",
+          "result_count": 4,
+          "summary": "Retrieved Siegel et al. (2024; >4M deaths averted since 1991), Berry et al. (2005; CISNET breast cancer mortality models), and Bleyer & Welch (2012; 31% mammography overdiagnosis)."
+        },
+        {
+          "tool_or_db": "pubmed",
+          "query": "Smith MA[Author] AND Seibel[Author] AND 2010[dp] AND \"J Clin Oncol\"[Journal]; Hunger[Author] AND 2012[dp] AND \"acute lymphoblastic leukemia\"",
+          "result_count": 3,
+          "summary": "Retrieved Smith et al. (2010, JCO) showing rising childhood ALL incidence alongside >50% mortality drop and Hunger et al. (2013) documenting ~90% COG pediatric ALL cure rate."
+        },
+        {
+          "tool_or_db": "web_search",
+          "query": "\"Age Standardization of Death Rates: Implementation of the Year 2000 Standard\" Anderson Rosenberg 1998 CDC NCHS 1940 cancer",
+          "result_count": 6,
+          "summary": "Verified 1940 standard population age structure (6.8% aged 65+ vs 12.6% in Year 2000 standard) and higher absolute age-adjusted rates under the Year 2000 standard."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0538",
+      "phenomenon_status": "mixed_or_contested",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "Epidemiological evidence linking hard drinking water to lower mortality is substantially weaker, narrower, and more inconsistent than Peat's assertion that statistics have 'clearly shown' lower mortality from heart disease, cancer, and other diseases in hard-water regions rich in calcium or magnesium. Specifically, analytical observational meta-analyses support a modest inverse association ONLY for drinking-water MAGNESIUM and cardiovascular/coronary heart disease (CHD) mortality—NOT consistently for calcium or total water hardness: a systematic review of analytical observational studies found a pooled inverse odds ratio for drinking-water magnesium in case-control studies (OR 0.75, 95% CI 0.68–0.82, P < 0.001), whereas evidence for drinking-water calcium was unclear (only 2 of 7 studies significant, too heterogeneous to pool) and prospective cohort studies showed NO association between total water hardness and cardiovascular or stroke mortality ([Catling et al., 2008, J Water Health](https://pubmed.ncbi.nlm.nih.gov/18401109/)). A subsequent meta-analysis of 10 studies (77,821 CHD cases) similarly reported a modest inverse association for drinking-water magnesium and CHD mortality (RR 0.89, 95% CI 0.79–0.99; high heterogeneity I^2 = 70.6%; [Jiang et al., 2016, Nutrients](https://pubmed.ncbi.nlm.nih.gov/26729158/)). However, the largest individual-level prospective cohort specifically testing tap water hardness, calcium, and magnesium—120,852 Dutch adults aged 55–69 followed for 10 years—found NO overall association between tap water hardness, magnesium, or calcium and ischemic heart disease mortality (hard vs soft HR 1.03 in men, 0.93 in women) or stroke mortality (HR 0.90 in men, 0.86 in women) ([Leurs et al., 2010, Environ Health Perspect](https://pubmed.ncbi.nlm.nih.gov/20064792/)). Even Peat's own cited Dutch study reported that the earlier 1958–1970 correlation disappeared across 30 municipalities in 1970–1977 and concluded water softening probably has no observable effect on IHD mortality ([Zielhuis & Haring, 1981, Sci Total Environ](https://pubmed.ncbi.nlm.nih.gov/7233174/)), contrasting with earlier U.S. ecological correlations ([Hopps & Feder, 1986, Sci Total Environ](https://pubmed.ncbi.nlm.nih.gov/3810127/)). The World Health Organization expert consensus concluded that while epidemiological studies suggest a modest protective association for drinking-water magnesium against CVD mortality, causality remains unproven due to confounding and insufficient evidence exists to set a health-based water hardness standard ([WHO, 2009, Calcium and Magnesium in Drinking-water](https://iris.who.int/handle/10665/43836)). For cancer mortality, evidence consists mainly of regional matched death-certificate case-control studies (e.g., Taiwanese gastric and colon cancer studies examining water Ca/Mg and nitrate interaction; [Yang et al., 1998, Jpn J Cancer Res](https://pubmed.ncbi.nlm.nih.gov/9548438/); [Chiu et al., 2011, J Water Health](https://pubmed.ncbi.nlm.nih.gov/21976196/)), with no established prospective or regulatory consensus showing hard water lowers cancer or all-cause mortality broadly.",
+      "mechanism_rationale": "Peat did not propose a specific physiological mechanism within this claim (`mechanism_status: none_proposed`). In the public health and cardiovascular epidemiology literature, any modest protective effect of hard water is attributed primarily to highly bioavailable dissolved magnesium ions (contributing to vascular tone regulation, anti-arrhythmic myocardial electrical stability, and reduced inflammation in marginally magnesium-deficient populations) and secondarily to reduced leaching of corrosive heavy metals (e.g., lead and cadmium) from distribution plumbing compared with acidic soft water, rather than drinking-water calcium directly preventing atherosclerosis or cancer ([Hopps & Feder, 1986, Sci Total Environ](https://pubmed.ncbi.nlm.nih.gov/3810127/); [WHO, 2009, Calcium and Magnesium in Drinking-water](https://iris.who.int/handle/10665/43836)).",
+      "field_first_primary_year": 1981,
+      "field_consensus_year": 2009,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Peat asserted this claim in 2002–2010 by citing established 1980s ecological literature ([Zielhuis & Haring, 1981, Sci Total Environ](https://pubmed.ncbi.nlm.nih.gov/7233174/); [Hopps & Feder, 1986, Sci Total Environ](https://pubmed.ncbi.nlm.nih.gov/3810127/)) on a 'hard water hypothesis' dating back to the late 1950s–1970s. By the time Peat wrote, systematic reviews, the WHO consensus report, and large prospective cohorts had already moved past simple ecological correlations to conclude that total hardness and calcium lacked consistent prospective cardiovascular protection, leaving only a modest, confounded observational signal for drinking-water magnesium ([Catling et al., 2008, J Water Health](https://pubmed.ncbi.nlm.nih.gov/18401109/); [WHO, 2009, Calcium and Magnesium in Drinking-water](https://iris.who.int/handle/10665/43836); [Leurs et al., 2010, Environ Health Perspect](https://pubmed.ncbi.nlm.nih.gov/20064792/)).",
+      "own_source_contradiction_note": "Peat selectively excerpted SRC-0770 (Zielhuis & Haring 1981) while omitting its central empirical finding and conclusion: across 30 Dutch municipalities in 1970–1977 NO significant association existed between drinking-water hardness and IHD mortality, and the Dutch Working Group concluded that other factors largely overrule water hardness and central water softening probably has no observable effect on mortality.",
+      "evidence": [
+        {
+          "citation_label": "Zielhuis & Haring, 1981, Sci Total Environ",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7233174/",
+          "doi": "10.1016/s0048-9697(81)80048-4",
+          "pmid": "7233174",
+          "pub_year": 1981,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Peat's own cited Dutch report finding NO significant association between water hardness and IHD mortality across 30 municipalities (1970–1977) and concluding water softening likely has no observable mortality effect.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hopps & Feder, 1986, Sci Total Environ",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3810127/",
+          "doi": "10.1016/0048-9697(86)90266-4",
+          "pmid": "3810127",
+          "pub_year": 1986,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "U.S. ecological review showing geographic correlation between higher drinking-water Ca/Mg, lower cardiovascular mortality, and greater longevity (without cancer data).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Yang et al., 1998, Jpn J Cancer Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9548438/",
+          "doi": "10.1111/j.1349-7006.1998.tb00539.x",
+          "pmid": "9548438",
+          "pub_year": 1998,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Taiwanese matched death-certificate case-control study investigating drinking-water calcium, magnesium, and nitrate in relation to gastric cancer mortality.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Catling et al., 2008, J Water Health",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18401109/",
+          "doi": "10.2166/wh.2008.054",
+          "pmid": "18401109",
+          "pub_year": 2008,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Systematic review and meta-analysis (14 analytical studies) finding a significant inverse association for water magnesium in case-control studies (OR 0.75) but unclear evidence for calcium and NO association between total hardness and CVD/stroke mortality in prospective cohorts.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "WHO, 2009, Calcium and Magnesium in Drinking-water",
+          "url": "https://iris.who.int/handle/10665/43836",
+          "doi": null,
+          "pmid": null,
+          "pub_year": 2009,
+          "source_tier": "regulator_document",
+          "stance": "qualifies_phenomenon",
+          "notes": "WHO expert consensus monograph (Cotruvo & Bartram, eds.) concluding observational epidemiology suggests a modest protective link primarily for drinking-water magnesium against CVD mortality, but confounding prevents definitive causal proof or a health-based hardness guideline.",
+          "doi_pmid_validated": false
+        },
+        {
+          "citation_label": "Leurs et al., 2010, Environ Health Perspect",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20064792/",
+          "doi": "10.1289/ehp.0900782",
+          "pmid": "20064792",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Netherlands Cohort Study (120,852 adults, 10-year follow-up) finding NO overall significant association between tap water hardness, calcium, or magnesium and IHD mortality (HR 1.03 men, 0.93 women) or stroke mortality.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Chiu et al., 2011, J Water Health",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21976196/",
+          "doi": "10.2166/wh.2011.006",
+          "pmid": "21976196",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Taiwanese matched death-certificate case-control study examining whether drinking-water calcium modifies the association between drinking-water nitrate and colon cancer death.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Jiang et al., 2016, Nutrients",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26729158/",
+          "doi": "10.3390/nu8010005",
+          "pmid": "26729158",
+          "pub_year": 2016,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Meta-analysis of 10 studies (77,821 CHD cases) finding a modest inverse association between drinking-water magnesium and CHD mortality (RR 0.89, 95% CI 0.79–0.99; I^2 = 70.6%).",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed",
+          "query": "Catling[Author] AND 2008[dp] AND \"J Water Health\"[Journal]; Jiang L[Author] AND 2016[dp] AND magnesium AND coronary AND water",
+          "result_count": 2,
+          "summary": "Retrieved Catling et al. (2008) analytical systematic review (Mg OR 0.75, Ca unclear, cohorts null) and Jiang et al. (2016) CHD meta-analysis (Mg RR 0.89)."
+        },
+        {
+          "tool_or_db": "pubmed",
+          "query": "Leurs LJ[Author] AND 2010[dp] AND \"tap water\"",
+          "result_count": 1,
+          "summary": "Retrieved Leurs et al. (2010, EHP) Netherlands Cohort Study (n = 120,852) showing no overall association between tap water hardness, Ca, or Mg and IHD or stroke mortality."
+        },
+        {
+          "tool_or_db": "pubmed",
+          "query": "(\"water hardness\"[Title/Abstract] OR \"drinking water\"[Title/Abstract]) AND (calcium[Title/Abstract] OR magnesium[Title/Abstract]) AND \"cancer mortality\"[Title/Abstract] AND 1998:2024[dp]",
+          "result_count": 3,
+          "summary": "Retrieved regional Taiwanese death-certificate case-control studies on gastric and colon cancer (Yang 1998; Chiu 2011) and Guam ecological study; no prospective cohort or meta-analytic consensus for cancer."
+        },
+        {
+          "tool_or_db": "web_search",
+          "query": "site:who.int \"Calcium and Magnesium in Drinking-water: Public health significance\" 2009",
+          "result_count": 5,
+          "summary": "Verified canonical WHO IRIS publication (https://iris.who.int/handle/10665/43836) concluding weak-to-moderate observational support for Mg in CVD mortality but unproven causality and no hardness guideline."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0004",
+      "phenomenon_status": "mixed_or_contested",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "animal_in_vivo",
+      "confidence": "high",
+      "phenomenon_rationale": "Progesterone's actions on serotonergic systems are highly species-, brain-region-, and pathway-dependent, supporting specific vascular and acute rodent antiserotonin effects while directly contradicting Peat's generalization that progesterone broadly suppresses serotonin synthesis, release, and activity. On the supportive side, in ovariectomized rhesus monkeys, physiological progesterone replacement (1–2 ng/mL) completely prevented coronary vasospasm provoked by serotonin plus U-46619 (0/6 vs 6/6 untreated monkeys; [Minshall et al., 2001, Am J Physiol Heart Circ Physiol](https://pubmed.ncbi.nlm.nih.gov/11557538/)), and acute intracoronary progesterone (100 ng) rapidly reversed ongoing serotonin+U-46619 coronary vasospasm within 3–8 minutes ([Minshall et al., 2002, J Appl Physiol](https://pubmed.ncbi.nlm.nih.gov/11796684/)). In vitro, micromolar progesterone non-competitively antagonizes neuronal 5-HT3 receptor currents (EC50 = 31 uM; [Wu et al., 2000, Neurosci Lett](https://pubmed.ncbi.nlm.nih.gov/10643795/); [Wetzel et al., 1998, Mol Endocrinol](https://pubmed.ncbi.nlm.nih.gov/9731711/)—though 17beta-estradiol and testosterone share this 5-HT3 antagonism), and in estradiol-primed ovariectomized rats, acute progesterone lowers extracellular 5-HT overflow in the ventromedial hypothalamus and midbrain central grey—but not in the preoptic area ([Farmer et al., 1996, Brain Res](https://pubmed.ncbi.nlm.nih.gov/8680878/)). Directly contradicting Peat's broad antiserotonin thesis in primates and humans, however, bioidentical progesterone ALONE increased macaque dorsal raphe tryptophan hydroxylase (TPH) protein 2-fold and failed to attenuate estradiol's 4- to 6-fold TPH elevation ([Bethea et al., 2000, Biol Psychiatry](https://pubmed.ncbi.nlm.nih.gov/10715363/)); both progesterone alone and estradiol+progesterone DECREASED MAO-A mRNA in the macaque dorsal raphe and hypothalamic PVN, LH, and VMN ([Gundlah et al., 2002, Psychopharmacology](https://pubmed.ncbi.nlm.nih.gov/11889496/); [Bethea et al., 2002, Front Neuroendocrinol](https://pubmed.ncbi.nlm.nih.gov/11906203/)); neuroactive progesterone metabolites (allopregnanolone and 5beta-DHP) INCREASED rather than inhibited dorsal raphe serotonergic neuron firing in female rats ([Robichaud & Debonnel, 2005, J Neuroendocrinol](https://pubmed.ncbi.nlm.nih.gov/15796770/); [Robichaud & Debonnel, 2006, Int J Neuropsychopharmacol](https://pubmed.ncbi.nlm.nih.gov/16174428/)); and human [11C]-harmine PET imaging showed brain MAO-A binding surges +43% during the early postpartum period precisely when estrogen and progesterone plummet ([Sacher et al., 2010, Arch Gen Psychiatry](https://pubmed.ncbi.nlm.nih.gov/20439828/)).",
+      "mechanism_rationale": "Peat's three proposed mechanisms hold only selectively and fail across primate and human neurobiology. First, direct vascular and neural antiserotonin actions are partially supported: progesterone rapidly relaxes serotonin+U-46619 primate coronary vasospasm via nongenomic suppression of vascular smooth-muscle intracellular Ca2+ responses and downregulation of thromboxane A2 receptors ([Minshall et al., 2001, Am J Physiol Heart Circ Physiol](https://pubmed.ncbi.nlm.nih.gov/11557538/); [Minshall et al., 2002, J Appl Physiol](https://pubmed.ncbi.nlm.nih.gov/11796684/)), and inhibits 5-HT3 channels non-competitively at micromolar concentrations—though that channel antagonism is shared with 17beta-estradiol ([Wetzel et al., 1998, Mol Endocrinol](https://pubmed.ncbi.nlm.nih.gov/9731711/); [Wu et al., 2000, Neurosci Lett](https://pubmed.ncbi.nlm.nih.gov/10643795/)). Second, progesterone's activation of MAO-A is NOT universal: in rat hypothalamus it occurred strictly after prior estrogen priming ('without prior estrogen administration, progesterone did not affect MAO activity'; [Luine & Rhodes, 1983, Neuroendocrinology](https://pubmed.ncbi.nlm.nih.gov/6835476/)), whereas in nonhuman primates progesterone and E+P significantly DECREASED MAO-A mRNA in the dorsal raphe and hypothalamus ([Gundlah et al., 2002, Psychopharmacology](https://pubmed.ncbi.nlm.nih.gov/11889496/)), and human brain MAO-A rises markedly upon postpartum ovarian steroid withdrawal ([Sacher et al., 2010, Arch Gen Psychiatry](https://pubmed.ncbi.nlm.nih.gov/20439828/)). Third, rather than inhibiting serotonergic neuron firing, progesterone's neuroactive metabolites markedly INCREASE spontaneous dorsal raphe 5-HT neuron firing in female rats ([Robichaud & Debonnel, 2005, J Neuroendocrinol](https://pubmed.ncbi.nlm.nih.gov/15796770/); [Robichaud & Debonnel, 2006, Int J Neuropsychopharmacol](https://pubmed.ncbi.nlm.nih.gov/16174428/)).",
+      "field_first_primary_year": 1983,
+      "field_consensus_year": null,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "When Peat asserted this claim in 2000–2006, he relied on older estrogen-primed rat hypothalamus and in vitro studies ([Luine & Rhodes, 1983, Neuroendocrinology](https://pubmed.ncbi.nlm.nih.gov/6835476/); [Farmer et al., 1996, Brain Res](https://pubmed.ncbi.nlm.nih.gov/8680878/); [Wu et al., 2000, Neurosci Lett](https://pubmed.ncbi.nlm.nih.gov/10643795/)) while contemporary nonhuman primate neuroendocrinology had already demonstrated the opposite direction for serotonin synthesis and MAO-A transcription ([Bethea et al., 2000, Biol Psychiatry](https://pubmed.ncbi.nlm.nih.gov/10715363/); [Gundlah et al., 2002, Psychopharmacology](https://pubmed.ncbi.nlm.nih.gov/11889496/); [Bethea et al., 2002, Front Neuroendocrinol](https://pubmed.ncbi.nlm.nih.gov/11906203/)) and electrophysiology showed progesterone metabolites increase raphe 5-HT firing ([Robichaud & Debonnel, 2005, J Neuroendocrinol](https://pubmed.ncbi.nlm.nih.gov/15796770/)). Neuroendocrinology never converged on Peat's universal progesterone-opposes-serotonin model.",
+      "own_source_contradiction_note": "Peat explicitly cited SRC-0034 (Bethea et al., 2000) to support progesterone counteracting estrogen-promoted serotonin, yet Bethea et al. demonstrated the opposite for bioidentical progesterone: low-dose progesterone alone increased macaque dorsal raphe TPH protein 2-fold, and adding progesterone to estradiol did not attenuate estradiol's 4- to 6-fold TPH elevation.",
+      "evidence": [
+        {
+          "citation_label": "Luine & Rhodes, 1983, Neuroendocrinology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6835476/",
+          "doi": "10.1159/000123461",
+          "pmid": "6835476",
+          "pub_year": 1983,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Showed acute progesterone rapidly increased rat hypothalamic VMN and Ar-ME MAO-A activity ONLY after prior estrogen priming; without prior estrogen, progesterone had no effect.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Farmer et al., 1996, Brain Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8680878/",
+          "doi": "10.1016/0006-8993(95)01403-9",
+          "pmid": "8680878",
+          "pub_year": 1996,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "In vivo microdialysis in estradiol-pretreated ovariectomized rats showing progesterone reduced extracellular 5-HT overflow in MCG (by 20 min) and VMH (by 60 min), but not in POA.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Wetzel et al., 1998, Mol Endocrinol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9731711/",
+          "doi": "10.1210/mend.12.9.0163",
+          "pmid": "9731711",
+          "pub_year": 1998,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Showed progesterone acts as a functional antagonist at human 5-HT3 receptors in HEK293 cells—but so do 17beta-estradiol, 17alpha-estradiol, testosterone, and allopregnanolone.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Wu et al., 2000, Neurosci Lett",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10643795/",
+          "doi": "10.1016/s0304-3940(99)00883-6",
+          "pmid": "10643795",
+          "pub_year": 2000,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Showed extracellular progesterone non-competitively inhibited 5-HT3 receptor currents in dissociated rat nodose ganglion neurons (EC50 = 31 uM, max inhibition 75%).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bethea et al., 2000, Biol Psychiatry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10715363/",
+          "doi": "10.1016/s0006-3223(99)00156-0",
+          "pmid": "10715363",
+          "pub_year": 2000,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Peat's own cited macaque study demonstrating low-dose bioidentical progesterone alone INCREASED dorsal raphe TPH protein 2-fold and failed to block estradiol's 4- to 6-fold TPH increase.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Minshall et al., 2001, Am J Physiol Heart Circ Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11557538/",
+          "doi": "10.1152/ajpheart.2001.281.4.H1498",
+          "pmid": "11557538",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Demonstrated physiological progesterone (1–2 ng/mL) for 2 weeks prevented serotonin + U-46619 coronary artery vasospasm in ovariectomized rhesus monkeys (0/6 vs 6/6 controls) via TxA2 receptor and Ca2+ regulation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Minshall et al., 2002, J Appl Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11796684/",
+          "doi": "10.1152/japplphysiol.00689.2001",
+          "pmid": "11796684",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Showed intracoronary progesterone (100 ng) rapidly relaxed severe serotonin + U-46619 coronary vasospasm in rhesus monkeys within 3–8 min via nongenomic reduction of vascular smooth-muscle Ca2+.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gundlah et al., 2002, Psychopharmacology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11889496/",
+          "doi": "10.1007/s00213-001-0959-0",
+          "pmid": "11889496",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "In situ hybridization in rhesus monkeys proving progesterone alone and E+P significantly DECREASED MAO-A mRNA in the dorsal raphe nucleus and hypothalamic PVN, LH, and VMN.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bethea et al., 2002, Front Neuroendocrinol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11906203/",
+          "doi": "10.1006/frne.2001.0225",
+          "pmid": "11906203",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Authoritative nonhuman primate review summarizing that both estrogens and progestins generally promote serotonin synthesis and reduce MAO-A/autoinhibition in primate dorsal raphe neurons.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Robichaud & Debonnel, 2005, J Neuroendocrinol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15796770/",
+          "doi": "10.1111/j.1365-2826.2005.01292.x",
+          "pmid": "15796770",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Electrophysiology study noting that progesterone metabolites 5beta-DHP and allopregnanolone (3alpha,5alpha-THP) INCREASE spontaneous firing activity of dorsal raphe 5-HT neurons in female rats.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Robichaud & Debonnel, 2006, Int J Neuropsychopharmacol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16174428/",
+          "doi": "10.1017/S146114570500595X",
+          "pmid": "16174428",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Confirmed 7-day administration of the progesterone metabolite allopregnanolone drastically increases spontaneous firing of dorsal raphe nucleus serotonergic neurons in female rats.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Sacher et al., 2010, Arch Gen Psychiatry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20439828/",
+          "doi": "10.1001/archgenpsychiatry.2010.32",
+          "pmid": "20439828",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Human [11C]-harmine PET study showing whole-brain MAO-A binding surges +43% at 4–6 days postpartum when ovarian steroids (estrogen and progesterone) plummet.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed",
+          "query": "(Bethea CL[Author] AND 2002[dp] AND \"Front Neuroendocrinol\"[Journal]) OR (Gundlah C[Author] AND Bethea[Author] AND \"monoamine oxidase\")",
+          "result_count": 2,
+          "summary": "Retrieved Bethea et al. (2002) primate serotonin review and Gundlah et al. (2002) proving progesterone and E+P decrease MAO-A mRNA in macaque DRN and hypothalamus."
+        },
+        {
+          "tool_or_db": "pubmed",
+          "query": "(Wetzel CH[Author] AND 1998[dp] AND progesterone) OR (Robichaud M[Author] AND Debonnel[Author] AND 2005[dp])",
+          "result_count": 3,
+          "summary": "Retrieved Wetzel et al. (1998) on non-selective gonadal steroid 5-HT3 antagonism and Robichaud & Debonnel (2005, 2006) showing progesterone metabolites increase DRN 5-HT firing."
+        },
+        {
+          "tool_or_db": "pubmed",
+          "query": "(Minshall RD[Author] AND progesterone AND serotonin AND coronary) OR (Sacher J[Author] AND 2010[dp] AND \"monoamine oxidase A\" AND postpartum)",
+          "result_count": 5,
+          "summary": "Retrieved Minshall et al. (1998, 2001, 2002) showing progesterone prevents/reverses 5-HT+U46619 primate coronary vasospasm and Sacher et al. (2010) showing +43% postpartum human brain MAO-A surge."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0420",
+      "phenomenon_status": "refuted",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Bundling thyroid hormone, palmitate, vitamin B1 (thiamine), biotin, lipoic acid, carbon dioxide, acetazolamide, and naloxone as nontoxic equivalents that reproduce dichloroacetate's (DCA's) effects—suppressing lactic acid production while increasing glucose oxidation and cellular ATP—is refuted across both clinical trials and metabolic physiology. First, even DCA itself (a direct pyruvate dehydrogenase kinase inhibitor) lowered arterial lactate only modestly in a 252-patient adult lactic acidosis RCT without improving hemodynamics or survival (12% vs 17% hospital survival; [Stacpoole et al., 1992, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/1435883/)), failed to improve clinical or neurologic outcomes in a pediatric congenital lactic acidosis RCT ([Stacpoole et al., 2006, Pediatrics](https://pubmed.ncbi.nlm.nih.gov/16651305/)), and caused toxic peripheral neuropathy in MELAS ([Kaufmann et al., 2006, Neurology](https://pubmed.ncbi.nlm.nih.gov/16476929/)). Second, among Peat's proposed substitutes, several produce the OPPOSITE metabolic effect: palmitate and long-chain fatty acids INHIBIT glucose oxidation via the classic Randle glucose-fatty acid cycle ([Hue & Taegtmeyer, 2009, Am J Physiol Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/19531645/)), and Peat's own cited renal-cell study explicitly showed palmitate cut lactate by decreasing net glucose uptake via the Randle effect rather than raising glucose oxidation ([Bolon et al., 1997, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/9374661/)). Thyroid hormone (T3/hyperthyroidism) INCREASES rather than suppresses skeletal-muscle lactate formation and systemic Cori-cycle lactate flux ([Dimitriadis et al., 1991, Biochem J](https://pubmed.ncbi.nlm.nih.gov/1680321/); [Mitrou et al., 2010, Endocr Rev](https://pubmed.ncbi.nlm.nih.gov/20519325/)). Acetazolamide—though blunting post-hypercapnic alkalosis-induced lactate peaks in dogs ([Saunier et al., 1977, Respir Physiol](https://pubmed.ncbi.nlm.nih.gov/609852/))—causes renal bicarbonate wasting and clinically induces hyperchloremic metabolic acidosis ([Filippi et al., 2002, J Investig Med](https://pubmed.ncbi.nlm.nih.gov/11928941/)) without increasing glucose oxidation or ATP. Third, in human randomized controlled trials, high-dose intravenous thiamine (vitamin B1) FAILED to lower lactate or improve clinical outcomes in overall septic shock patients (median 24-h lactate 2.5 vs 2.6 mmol/L, P = 0.40)—lowering lactate only in the 35% subgroup with baseline thiamine deficiency (2.1 vs 3.1 mmol/L, P = 0.03; [Donnino et al., 2016, Crit Care Med](https://pubmed.ncbi.nlm.nih.gov/26771781/))—and failed to lower post-operative lactate in cardiac surgery patients (2.0 vs 2.0 mmol/L, P = 0.75; [Andersen et al., 2016, Crit Care](https://pubmed.ncbi.nlm.nih.gov/27044557/)). Naloxone modestly raised blood pressure (+9.3 mmHg) in small shock RCTs without proven survival benefit or PDH activation ([Boeuf et al., 2003, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/14584016/)). Only correcting actual cofactor deficiencies (thiamine or biotin in biotin-compromised inbred rats; [Marshall et al., 1976, Nutr Metab](https://pubmed.ncbi.nlm.nih.gov/958648/)) restores impaired oxidative metabolism, which does not generalize into universal DCA-like suppression of lactate in cofactor-replete humans.",
+      "mechanism_rationale": "Peat's mechanistic premise is partially right solely for the PDH enzyme cofactors (thiamine and lipoic acid) and acid-base PFK modulation by CO2, but mechanistically inverted for palmitate, thyroid hormone, acetazolamide, and naloxone. Thiamine pyrophosphate and covalently attached lipoic acid are indeed indispensable cofactors of the pyruvate dehydrogenase (PDH) complex—as proven by severe congenital lactic acidosis in human lipoylation defects such as NFU1 mutations ([Nizon et al., 2014, Mitochondrion](https://pubmed.ncbi.nlm.nih.gov/24462778/)) and lactate reduction by thiamine strictly in thiamine-deficient shock ([Donnino et al., 2016, Crit Care Med](https://pubmed.ncbi.nlm.nih.gov/26771781/))—and respiratory acidosis/CO2 suppresses alkalosis-driven phosphofructokinase (PFK) glycolysis ([Saunier et al., 1977, Respir Physiol](https://pubmed.ncbi.nlm.nih.gov/609852/)). However, none of these agents replicate DCA's pharmacological inhibition of pyruvate dehydrogenase kinase (PDK): palmitate actually ACTIVATES PDK and INHIBITS PDH and glucose uptake via the Randle cycle ([Bolon et al., 1997, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/9374661/); [Hue & Taegtmeyer, 2009, Am J Physiol Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/19531645/)), thyroid hormone accelerates glycolytic lactate production and Cori cycling alongside basal oxygen consumption ([Dimitriadis et al., 1991, Biochem J](https://pubmed.ncbi.nlm.nih.gov/1680321/); [Mitrou et al., 2010, Endocr Rev](https://pubmed.ncbi.nlm.nih.gov/20519325/)), acetazolamide inhibits carbonic anhydrase causing renal bicarbonate loss and systemic acidosis ([Filippi et al., 2002, J Investig Med](https://pubmed.ncbi.nlm.nih.gov/11928941/)), and naloxone blocks opioid receptors to raise mean arterial pressure without directly activating mitochondrial glucose oxidation ([Boeuf et al., 2003, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/14584016/)).",
+      "field_first_primary_year": 1991,
+      "field_consensus_year": null,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "When Peat asserted this claim in 1999–2007, clinical and biochemical literature had already shown that DCA failed to improve survival in adult lactic acidosis ([Stacpoole et al., 1992, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/1435883/)), that palmitate suppressed glycolysis by reducing glucose uptake via the Randle effect ([Bolon et al., 1997, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/9374661/)), that T3/hyperthyroidism increased muscle lactate formation ([Dimitriadis et al., 1991, Biochem J](https://pubmed.ncbi.nlm.nih.gov/1680321/)), and that acetazolamide induced symptomatic metabolic acidosis ([Filippi et al., 2002, J Investig Med](https://pubmed.ncbi.nlm.nih.gov/11928941/)). Subsequent randomized trials of thiamine in septic shock and cardiac surgery ([Donnino et al., 2016, Crit Care Med](https://pubmed.ncbi.nlm.nih.gov/26771781/); [Andersen et al., 2016, Crit Care](https://pubmed.ncbi.nlm.nih.gov/27044557/)) confirmed that cofactor supplementation only lowers lactate in deficient patients, and medicine never adopted Peat's heterogeneous bundle as a DCA equivalent.",
+      "own_source_contradiction_note": "Peat cited SRC-0377 (Bolon et al., 1997) to support palmitate reproducing DCA's shift toward glucose oxidation, yet Bolon et al. explicitly demonstrated that palmitate suppressed glycolysis and lactate in renal cells by DECREASING net glucose uptake via the classic Randle effect—mechanistically suppressing rather than increasing glucose utilization.",
+      "evidence": [
+        {
+          "citation_label": "Marshall et al., 1976, Nutr Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/958648/",
+          "doi": "10.1159/000175686",
+          "pmid": "958648",
+          "pub_year": 1976,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Showed 300 ug biotin injection lowered elevated plasma lactate and pyruvate in adult obese inbred male BHE rats.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Saunier et al., 1977, Respir Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/609852/",
+          "doi": "10.1016/0034-5687(77)90081-0",
+          "pmid": "609852",
+          "pub_year": 1977,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Showed sustaining CO2 or injecting acetazolamide (50 mg/kg) suppressed transient post-hypercapnic alkalosis-induced blood lactate/pyruvate spikes in awake dogs via PFK pH modulation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Dimitriadis et al., 1991, Biochem J",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1680321/",
+          "doi": "10.1042/bj2780587",
+          "pmid": "1680321",
+          "pub_year": 1991,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Demonstrated T3-induced hyperthyroidism INCREASED lactate formation and suppressed glycogen synthesis in rat soleus muscle, whereas hypothyroidism decreased lactate formation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Stacpoole et al., 1992, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1435883/",
+          "doi": "10.1056/NEJM199211263272204",
+          "pmid": "1435883",
+          "pub_year": 1992,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Landmark 252-patient RCT showing IV dichloroacetate lowered arterial lactate modestly vs placebo (P = 0.001) but failed to improve hemodynamics or hospital survival (12% vs 17%).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bolon et al., 1997, Am J Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9374661/",
+          "doi": "10.1152/ajpcell.1997.273.5.C1732",
+          "pmid": "9374661",
+          "pub_year": 1997,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's own cited study proving palmitate reduced glycolysis/lactate by 38% in cultured renal cells via decreased net glucose uptake (the Randle effect), NOT by increasing glucose oxidation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Filippi et al., 2002, J Investig Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11928941/",
+          "doi": "10.2310/6650.2002.31297",
+          "pmid": "11928941",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Documented symptomatic metabolic acidosis induced by acetazolamide carbonic anhydrase inhibition in vulnerable patients.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Boeuf et al., 2003, Cochrane Database Syst Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14584016/",
+          "doi": "10.1002/14651858.CD004443",
+          "pmid": "14584016",
+          "pub_year": 2003,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_mechanism",
+          "notes": "Cochrane meta-analysis of 6 RCTs (126 shock patients) showing naloxone raised mean arterial pressure (+9.33 mmHg) via opioid antagonism without statistically significant mortality benefit or metabolic PDH mechanism.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Stacpoole et al., 2006, Pediatrics",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16651305/",
+          "doi": "10.1542/peds.2005-1226",
+          "pmid": "16651305",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Double-blind RCT of oral DCA in 43 children with congenital lactic acidosis showing blunted postprandial lactate rise but no improvement in neurologic or clinical outcomes.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kaufmann et al., 2006, Neurology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16476929/",
+          "doi": "10.1212/01.wnl.0000196641.05913.27",
+          "pmid": "16476929",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Randomized controlled crossover trial in MELAS showing chronic DCA (25 mg/kg/day) caused toxic peripheral neuropathy.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hue & Taegtmeyer, 2009, Am J Physiol Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19531645/",
+          "doi": "10.1152/ajpendo.00093.2009",
+          "pmid": "19531645",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Comprehensive review of the Randle glucose-fatty acid cycle confirming fatty acids inhibit PDH and suppress glucose oxidation in mammalian tissues.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Mitrou et al., 2010, Endocr Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20519325/",
+          "doi": "10.1210/er.2009-0046",
+          "pmid": "20519325",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Endocrine Reviews synthesis confirming hyperthyroidism elevates Cori cycle activity (lactate generation/recycling), adipose lipolysis, and hepatic gluconeogenesis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Nizon et al., 2014, Mitochondrion",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24462778/",
+          "doi": "10.1016/j.mito.2014.01.003",
+          "pmid": "24462778",
+          "pub_year": 2014,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Clinical genetics report confirming mitochondrial lipoic acid synthesis defects (NFU1 mutations) impair PDH lipoylation and cause lactic acidosis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Donnino et al., 2016, Crit Care Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26771781/",
+          "doi": "10.1097/CCM.0000000000001572",
+          "pmid": "26771781",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Double-blind RCT of IV thiamine (200 mg BID) in 88 septic shock patients with hyperlactatemia (>3 mmol/L): NO reduction in 24-h lactate overall (2.5 vs 2.6 mmol/L, P = 0.40), with lactate reduction confined to the 35% baseline thiamine-deficient subgroup (P = 0.03).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Andersen et al., 2016, Crit Care",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27044557/",
+          "doi": "10.1186/s13054-016-1245-1",
+          "pmid": "27044557",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Double-blind RCT of IV thiamine (200 mg pre/post-op) in 64 CABG patients showing no difference in postoperative lactate (2.0 vs 2.0 mmol/L, P = 0.75) and lower relative PDH activity despite >100-fold higher plasma thiamine.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed",
+          "query": "(Stacpoole[Author] AND 1992[dp] AND \"N Engl J Med\"[Journal]) OR (Stacpoole[Author] AND 2006[dp] AND Pediatrics[Journal]); Kaufmann 2006 Neurology DCA",
+          "result_count": 3,
+          "summary": "Retrieved Stacpoole 1992 NEJM and 2006 Pediatrics DCA RCTs plus Kaufmann 2006 MELAS neuropathy trial."
+        },
+        {
+          "tool_or_db": "pubmed",
+          "query": "Donnino MW[Author] AND thiamine AND \"septic shock\" AND 2016[dp]; Donnino MW[Author] AND thiamine[Title] AND 2016[dp]",
+          "result_count": 3,
+          "summary": "Retrieved Donnino 2016 Crit Care Med septic-shock RCT and Andersen 2016 Crit Care CABG RCT showing thiamine fails to lower lactate in non-deficient patients."
+        },
+        {
+          "tool_or_db": "pubmed",
+          "query": "Hue L[Author] AND Taegtmeyer[Author] AND 2009[dp]; Dimitriadis[Author] AND hyperthyroidism AND lactate; Boeuf naloxone shock Cochrane; acetazolamide metabolic acidosis",
+          "result_count": 8,
+          "summary": "Retrieved Hue & Taegtmeyer 2009 (Randle inhibition of glucose oxidation), Dimitriadis 1991 & Mitrou 2010 (hyperthyroidism raises lactate/Cori cycle), Filippi 2002 (acetazolamide acidosis), and Boeuf 2003 Cochrane (naloxone in shock)."
+        },
+        {
+          "tool_or_db": "web_search",
+          "query": "\"acetazolamide\" \"lactic acidosis\" OR \"metabolic acidosis\" FDA label bicarbonate glucose oxidation",
+          "result_count": 8,
+          "summary": "Verified FDA labeling warnings that acetazolamide induces hyperchloremic metabolic acidosis via renal bicarbonate wasting and elevates lactic/metabolic acidosis risk with metformin or high-dose aspirin."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0388",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_observational",
+      "confidence": "medium",
+      "phenomenon_rationale": "Epidemiological cohorts and toxicology substantially support a positive association between chronic agricultural/occupational organophosphate (OP) insecticide exposure and late-life cognitive decline, dementia, and Alzheimer's disease (AD), whereas the second half of Peat's claim—that engine bleed-air OP contamination in commercial airliner cabins drives dementia, edema, and tissue degeneration—remains contested and unsupported by cabin-air exposure monitoring. In the prospective 10-year Cache County Study of 3,084 elderly agricultural-community residents, occupational pesticide exposure significantly increased incident all-cause dementia (HR 1.38, 95% CI 1.09–1.76) and AD (HR 1.42, 95% CI 1.06–1.91), with organophosphate exposure specifically carrying an elevated AD hazard ratio (HR 1.53, 95% CI 1.05–2.23; [Hayden et al., 2010, Neurology](https://pubmed.ncbi.nlm.nih.gov/20458069/)). A meta-analysis of seven epidemiological studies confirmed a positive association between pesticide exposure and AD (overall OR 1.34, 95% CI 1.08–1.67; adjusted OR 1.37, 95% CI 1.09–1.71; [Yan et al., 2016, Sci Rep](https://pubmed.ncbi.nlm.nih.gov/27581992/)), reinforced by narrative reviews and rodent models showing protracted learning and memory deficits after repeated subthreshold chlorpyrifos or DFP exposures ([Terry et al., 2012, Neurotoxicol Teratol](https://pubmed.ncbi.nlm.nih.gov/22024239/); [Zaganas et al., 2013, Toxicology](https://pubmed.ncbi.nlm.nih.gov/23416173/)). By contrast, regarding commercial airliner bleed air, while jet-engine lubricants contain the organophosphate tricresyl phosphate (TCP) and case reports describe nonspecific neurological and fatigue symptoms ('aerotoxic syndrome') in flight crew following fume events ([Hageman et al., 2020, Clin Toxicol](https://pubmed.ncbi.nlm.nih.gov/31092058/); [Creeden et al., 2023, Int J Environ Res Public Health](https://pubmed.ncbi.nlm.nih.gov/38131708/)), systematic exposure analyses and regulatory monitoring (including the 2017 EASA 69-flight campaign) find measured flight-deck TCP concentrations (maximum ~50–100 ng/m^3 total TCP, with neurotoxic ortho-isomers largely undetected) remain below provisional toxicity thresholds, concluding TCP alone is unlikely to explain reported chronic crew illnesses and has no established link to Alzheimer's disease or generalized tissue degeneration ([de Boer et al., 2015, Chemosphere](https://pubmed.ncbi.nlm.nih.gov/24925093/)).",
+      "mechanism_rationale": "Peat's mechanism is only partially right. Organophosphates do indeed phosphorylate and inhibit acetylcholinesterase (AChE), causing acute cholinergic overexcitation; however, modern neurotoxicology—including Peat's own cited review—explicitly concludes that canonical cholinesterase inhibition CANNOT explain chronic low-dose neurodegeneration and Alzheimer's pathology (indeed, reversible AChE inhibitors are used clinically to treat AD symptoms; [Zaganas et al., 2013, Toxicology](https://pubmed.ncbi.nlm.nih.gov/23416173/)). Rather, repeated subthreshold OP neurotoxicity is mediated predominantly by non-cholinergic mechanisms including disruption of cytoskeletal and motor proteins involved in axonal transport, microtubule derangements, tau hyperphosphorylation, mitochondrial dysfunction, oxidative stress, and neuroinflammation—as well as neuropathy target esterase (NTE) inhibition in organophosphate-induced delayed neuropathy—rather than prolonged cholinergic excitation and nitric oxide elevation alone ([Terry, 2012, Pharmacol Ther](https://pubmed.ncbi.nlm.nih.gov/22465060/); [Zaganas et al., 2013, Toxicology](https://pubmed.ncbi.nlm.nih.gov/23416173/)).",
+      "field_first_primary_year": 2010,
+      "field_consensus_year": null,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Peat's passage directly cites Zaganas et al. (2013) in an essay Wayback-archived in February 2016, after prospective agricultural cohort evidence linking organophosphates to incident Alzheimer's disease ([Hayden et al., 2010, Neurology](https://pubmed.ncbi.nlm.nih.gov/20458069/)), non-cholinergic OP neurotoxicity reviews ([Terry, 2012, Pharmacol Ther](https://pubmed.ncbi.nlm.nih.gov/22465060/)), and regulatory cabin-air bleed-air inquiries (UK COT 2007; [de Boer et al., 2015, Chemosphere](https://pubmed.ncbi.nlm.nih.gov/24925093/)) were already established in the literature.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Hayden et al., 2010, Neurology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20458069/",
+          "doi": "10.1212/WNL.0b013e3181dd4423",
+          "pmid": "20458069",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Prospective 10-year Cache County cohort (n = 3,084) finding occupational pesticide exposure raised incident dementia (HR 1.38) and AD (HR 1.42), with organophosphate exposure HR 1.53 (95% CI 1.05–2.23).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Terry, 2012, Pharmacol Ther",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22465060/",
+          "doi": "10.1016/j.pharmthera.2012.03.001",
+          "pmid": "22465060",
+          "pub_year": 2012,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Comprehensive pharmacological review proving canonical AChE inhibition alone cannot account for chronic low-dose OP neurotoxicity, which involves non-cholinergic cytoskeletal/axonal transport, neurotrophin, and mitochondrial targets.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Terry et al., 2012, Neurotoxicol Teratol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22024239/",
+          "doi": "10.1016/j.ntt.2011.08.015",
+          "pmid": "22024239",
+          "pub_year": 2012,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Rat toxicology study confirming repeated subthreshold exposures to chlorpyrifos or DFP cause protracted spatial learning and memory impairments.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Zaganas et al., 2013, Toxicology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23416173/",
+          "doi": "10.1016/j.tox.2013.02.002",
+          "pmid": "23416173",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Review of epidemiological links between chronic pesticide exposure and dementia/AD, emphasizing OP-induced microtubule derangements and tau hyperphosphorylation beyond AChE inhibition.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "de Boer et al., 2015, Chemosphere",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24925093/",
+          "doi": "10.1016/j.chemosphere.2014.05.015",
+          "pmid": "24925093",
+          "pub_year": 2015,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Critical exposure review finding reported flight-deck air TCP concentrations (max ~50–100 ng/m^3) do not exceed provisional toxicity thresholds and concluding TCP alone is unlikely to explain pilot neurotoxic syndromes.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Yan et al., 2016, Sci Rep",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27581992/",
+          "doi": "10.1038/srep32222",
+          "pmid": "27581992",
+          "pub_year": 2016,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Systematic review and meta-analysis of 7 studies showing a positive association between pesticide exposure and Alzheimer's disease (OR 1.34, 95% CI 1.08–1.67; adjusted OR 1.37).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hageman et al., 2020, Clin Toxicol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31092058/",
+          "doi": "10.1080/15563650.2019.1616092",
+          "pmid": "31092058",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Case series of 3 crew members with probable aerotoxic syndrome (headache, fatigue, mild cognitive complaints, 1 with reduced BuChE), explicitly noting regulatory authorities consider long-term effects unlikely given low measured air concentrations.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Creeden et al., 2023, Int J Environ Res Public Health",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38131708/",
+          "doi": "10.3390/ijerph20247156",
+          "pmid": "38131708",
+          "pub_year": 2023,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Single-pilot case report of prolonged disability after recurrent airline cabin fume exposure, noting aerotoxic syndrome remains poorly defined with unclear pathophysiology.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed",
+          "query": "(Yan D[Author] AND 2016[dp] AND pesticides AND Alzheimer) OR (Hayden KM[Author] AND 2010[dp] AND pesticides AND dementia) OR (Terry AV[Author] AND 2012[dp] AND organophosphate)",
+          "result_count": 4,
+          "summary": "Retrieved Hayden 2010 Cache County prospective cohort (OP AD HR 1.53), Yan 2016 meta-analysis (OR 1.34), and Terry 2012 reviews/rat studies on non-cholinergic OP mechanisms."
+        },
+        {
+          "tool_or_db": "pubmed",
+          "query": "(\"tricresyl phosphate\"[Title/Abstract] OR \"bleed air\"[Title/Abstract] OR \"aerotoxic\"[Title/Abstract]) AND (\"cabin air\"[Title/Abstract] OR aircraft[Title/Abstract]) AND 2014:2024[dp]",
+          "result_count": 6,
+          "summary": "Retrieved de Boer 2015 Chemosphere (flight-deck TCP <=50-100 ng/m^3 below thresholds), Hageman 2020 Clin Toxicol, and Creeden 2023 case reports."
+        },
+        {
+          "tool_or_db": "web_search",
+          "query": "site:easa.europa.eu \"CAQ\" OR \"cabin air quality\" 2017 \"tricresyl phosphate\" OR \"organophosphate\"",
+          "result_count": 4,
+          "summary": "Verified EASA 2017 69-flight cabin air measurement campaign and TNO/RIVM pyrolysis study finding no ortho-TCP isomers and cabin air pollutant levels within occupational limits."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0374",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Multiple empirical phenomena cited by Peat are genuine and clinically replicated, yet his synthesis overstates parasympathetic/cholinergic dominance as a unified explanation for both learned helplessness and sudden cardiac death. On the confirmed side: (1) cholinesterase inhibition with physostigmine mimics inescapable-shock escape disruption in mice ([Anisman et al., 1981, Psychopharmacology](https://pubmed.ncbi.nlm.nih.gov/6791211/)), induces anxiety- and depression-like behaviors and reduced stress resilience in rodents ([Mineur et al., 2013, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/23401542/)), and provokes acute depressive/anergic mood symptoms in humans ([Janowsky et al., 1972, Lancet](https://pubmed.ncbi.nlm.nih.gov/4116781/)); (2) centrally acting scopolamine reverses inescapable-shock escape deficits at testing in mice ([Anisman et al., 1981, Psychopharmacology](https://pubmed.ncbi.nlm.nih.gov/6791211/)) and produces rapid, statistically robust antidepressant and anxiolytic responses in human double-blind, placebo-controlled clinical trials (IV scopolamine 4 ug/kg, P < 0.001; [Furey & Drevets, 2006, Arch Gen Psychiatry](https://pubmed.ncbi.nlm.nih.gov/17015814/)); and (3) experiencing behavioral control or escape genuinely prevents helplessness in mammals ([Maier & Seligman, 2016, Psychol Rev](https://pubmed.ncbi.nlm.nih.gov/27337390/)), just as rescued wild rats survived prolonged swimming in Curt Richter's classic experiments ([Richter, 1957, Psychosom Med](https://pubmed.ncbi.nlm.nih.gov/13432092/)). However, conflating learned helplessness with sudden bradycardic 'vagal death' does not generalize to human sudden psychogenic or stress-induced cardiac death: clinical cardiology and Holter-monitoring studies show acute catastrophic psychological stress predominantly provokes sympathetic hyperactivation, autonomic derangement, and malignant ventricular tachyarrhythmias rather than relaxed vagal arrest ([Lin et al., 2001, Pacing Clin Electrophysiol](https://pubmed.ncbi.nlm.nih.gov/11816627/); [Taggart et al., 2011, Heart](https://pubmed.ncbi.nlm.nih.gov/21367742/); [Taggart et al., 2016, Auton Neurosci](https://pubmed.ncbi.nlm.nih.gov/27595200/)).",
+      "mechanism_rationale": "Peat's proposed mechanism is partially right regarding central cholinergic modulation of depressive-like behavior, but misses the primary neural circuit of learned helplessness and mischaracterizes stress-induced sudden cardiac death. Central cholinergic signaling—specifically hippocampal acetylcholine elevation via AChE inhibition or viral AChE knockdown—genuinely promotes anxiety- and depression-like behavior and impairs social-stress resilience in mice, reversible by muscarinic/nicotinic antagonists or fluoxetine ([Mineur et al., 2013, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/23401542/)), aligning with scopolamine's rapid antidepressant efficacy in humans ([Furey & Drevets, 2006, Arch Gen Psychiatry](https://pubmed.ncbi.nlm.nih.gov/17015814/)). However, fifty years of learned-helplessness neuroscience proved that the primary circuit driving inescapable-stress passivity is NOT parasympathetic/cholinergic dominance, but unlearned hyperactivation of dorsal raphe nucleus SEROTONERGIC neurons—while an escape/control experience overrides helplessness via ventromedial prefrontal cortex (vmPFC) top-down inhibition of the dorsal raphe ([Maier & Seligman, 2016, Psychol Rev](https://pubmed.ncbi.nlm.nih.gov/27337390/)). Moreover, in Anisman et al. (1981) themselves, scopolamine given BEFORE inescapable shock failed to prevent escape interference from forming, leading the authors to attribute the cholinergic component to non-associative motor disruption rather than cognitive helplessness ([Anisman et al., 1981, Psychopharmacology](https://pubmed.ncbi.nlm.nih.gov/6791211/)). Finally, neurocardiology shows emotional sudden cardiac death is primarily driven by autonomic imbalance, reduced heart-rate variability, sympathetic surges, and ventricular arrhythmias rather than relaxed vagal arrest ([Taggart et al., 2011, Heart](https://pubmed.ncbi.nlm.nih.gov/21367742/); [Carnevali et al., 2019, J Clin Med](https://pubmed.ncbi.nlm.nih.gov/31083474/)).",
+      "field_first_primary_year": 1957,
+      "field_consensus_year": 2016,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Peat's essay (Wayback-verified February 2016 and citing Zaganas et al., 2013 elsewhere in the same article) directly cited classic 1957 and 1981 studies ([Richter, 1957, Psychosom Med](https://pubmed.ncbi.nlm.nih.gov/13432092/); [Anisman et al., 1981, Psychopharmacology](https://pubmed.ncbi.nlm.nih.gov/6791211/)), long after cholinergic mood hypotheses ([Janowsky et al., 1972, Lancet](https://pubmed.ncbi.nlm.nih.gov/4116781/)), human scopolamine antidepressant RCTs ([Furey & Drevets, 2006, Arch Gen Psychiatry](https://pubmed.ncbi.nlm.nih.gov/17015814/)), and hippocampal ACh stress studies ([Mineur et al., 2013, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/23401542/)) were already established—and concurrent with the neurobiological consensus establishing the vmPFC–dorsal raphe serotonergic circuit for controllability and learned helplessness ([Maier & Seligman, 2016, Psychol Rev](https://pubmed.ncbi.nlm.nih.gov/27337390/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Richter, 1957, Psychosom Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/13432092/",
+          "doi": "10.1097/00006842-195705000-00004",
+          "pmid": "13432092",
+          "pub_year": 1957,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Classic study describing rapid bradycardic sudden death in restrained/immersed wild rats attributed to hopelessness and parasympathetic overactivity, prevented by prior rescue/escape experience.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Janowsky et al., 1972, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/4116781/",
+          "doi": "10.1016/s0140-6736(72)93021-8",
+          "pmid": "4116781",
+          "pub_year": 1972,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Foundational cholinergic-adrenergic hypothesis of mood disorders reporting physostigmine-induced depressive/anergic states in humans.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Anisman et al., 1981, Psychopharmacology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6791211/",
+          "doi": "10.1007/BF00431762",
+          "pmid": "6791211",
+          "pub_year": 1981,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Showed physostigmine mimicked inescapable-shock escape disruption and central scopolamine reversed it at testing, but pre-shock scopolamine did not prevent induction and authors attributed the effect to non-associative motor disruption.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lin et al., 2001, Pacing Clin Electrophysiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11816627/",
+          "doi": "10.1046/j.1460-9592.2001.01596.x",
+          "pmid": "11816627",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Human 24-h Holter ECG study during a catastrophic 7.3-magnitude earthquake linking acute emotional stress cardiac death to sympathetic nervous system activation and HRV derangement.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Furey & Drevets, 2006, Arch Gen Psychiatry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17015814/",
+          "doi": "10.1001/archpsyc.63.10.1121",
+          "pmid": "17015814",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Double-blind, placebo-controlled crossover RCT in depressed patients demonstrating rapid, robust antidepressant and anxiolytic efficacy of IV scopolamine hydrobromide (4 ug/kg, P < 0.001).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Taggart et al., 2011, Heart",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21367742/",
+          "doi": "10.1136/hrt.2010.209304",
+          "pmid": "21367742",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Neurocardiology review showing mental stress and strong emotion trigger sudden cardiac death chiefly via higher brain-autonomic arrhythmogenesis and myocardial ion-channel vulnerability.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Mineur et al., 2013, Proc Natl Acad Sci U S A",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23401542/",
+          "doi": "10.1073/pnas.1219731110",
+          "pmid": "23401542",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Demonstrated systemic or hippocampal physostigmine and hippocampal AChE shRNA knockdown increase anxiety/depression-like behaviors and reduce social-defeat resilience in mice, reversed by anticholinergics or fluoxetine.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Maier & Seligman, 2016, Psychol Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27337390/",
+          "doi": "10.1037/rev0000033",
+          "pmid": "27337390",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "50-year neurobiological synthesis showing inescapable-stress passivity is an unlearned brainstem response driven by dorsal raphe serotonergic activation, whereas control/escape activates vmPFC inhibition of the dorsal raphe.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Taggart et al., 2016, Auton Neurosci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27595200/",
+          "doi": "10.1016/j.autneu.2016.08.013",
+          "pmid": "27595200",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Review of higher-brain neuro-cardiac control linking emotional stress and sudden cardiac death to complex cortical-autonomic arrhythmogenic mechanisms rather than simple vagal standstill.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Carnevali et al., 2019, J Clin Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31083474/",
+          "doi": "10.3390/jcm8050655",
+          "pmid": "31083474",
+          "pub_year": 2019,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Rat radiotelemetry study linking reduced heart-rate variability (lower vagal/higher sympathetic balance) to increased vulnerability to sudden ventricular tachyarrhythmias.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed",
+          "query": "(Maier SF[Author] AND Seligman[Author] AND 2016[dp]) OR (Furey ML[Author] AND Drevets[Author] AND scopolamine[Title] AND 2006[dp]) OR (Mineur YS[Author] AND Picciotto[Author] AND physostigmine AND 2013[dp])",
+          "result_count": 3,
+          "summary": "Retrieved Maier & Seligman (2016; vmPFC-DRN serotonin model), Furey & Drevets (2006; IV scopolamine human antidepressant RCT), and Mineur et al. (2013, PNAS; hippocampal ACh/physostigmine stress resilience)."
+        },
+        {
+          "tool_or_db": "pubmed",
+          "query": "(Janowsky DS[Author] AND 1972[dp] AND cholinergic AND depression); (Taggart P[Author] AND emotion AND arrhythmia); (Sgoifo A[Author] AND \"sudden death\" AND autonomic); Lin 2001 earthquake HRV",
+          "result_count": 6,
+          "summary": "Retrieved Janowsky 1972 Lancet, Lin 2001 earthquake Holter study, Taggart 2011 Heart & 2016 Auton Neurosci, and Carnevali/Sgoifo 2019 showing sympathetic/arrhythmogenic basis of emotional sudden cardiac death."
+        },
+        {
+          "tool_or_db": "web_search",
+          "query": "\"Maier\" \"Seligman\" \"Learned Helplessness at Fifty\" 2016 dorsal raphe serotonin mPFC controllability",
+          "result_count": 4,
+          "summary": "Verified 2016 neurobiological revision of learned helplessness (unlearned DRN-serotonin passivity vs vmPFC-mediated learned control)."
+        }
+      ]
+    }
+  ]
+}

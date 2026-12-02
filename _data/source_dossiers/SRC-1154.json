@@ -1,6 +1,6 @@
 {
   "source_id": "SRC-1154",
-  "dependent_claim_count": 1,
+  "dependent_claim_count": 3,
   "sole_source_claim_count": 0,
   "canonical_citation": "Song (2000). Polyunsaturated (n-3) fatty acids susceptible to peroxidation are increased in plasma and tissue lipids of rats fed docosahexaenoic acid-containing oils. The Journal of nutrition.",
   "pmid": "11110863",
@@ -43,6 +43,13 @@
   "has_abstract": true,
   "dependent_claims": [
     {
+      "claim_id": "CLM-0460",
+      "article_id": "aging-eyes",
+      "attribution_type": "bibliography_inferred",
+      "canonical_statement": "Accumulation of polyunsaturated fatty acids—especially highly unsaturated omega-3 fats—and their lipid peroxidation breakdown products (such as acrolein, HHE, neuroprostanes, and isoprostanes) impairs mitochondrial cytochrome c oxidase, oxidative glucose/oxygen utilization, and physical endurance (including via age-related PUFA remodeling of cardiolipin), whereas eliminating dietary PUFAs, supplying saturated fats, or supplementing thyroid hormone increases cardiolipin and restores mitochondrial respiration.",
+      "proposed_mechanism": "PUFAs remodel mitochondrial cardiolipin toward unstable highly unsaturated fatty acids and break down into reactive aldehydes (acrolein, HHE) and neuroprostanes/isoprostanes that inhibit cytochrome c oxidase, glucose/oxygen utilization, and damage proteins and DNA, whereas PUFA elimination, saturated fats, and thyroid hormone preserve cardiolipin and restore respiration."
+    },
+    {
       "claim_id": "CLM-0634",
       "article_id": "fishoil",
       "attribution_type": "explicitly_cited",
@@ -55,9 +62,21 @@
       "attribution_type": "bibliography_inferred",
       "canonical_statement": "Dietary omega-3 fish oils incorporate into plasma and tissue lipids and undergo spontaneous lipid peroxidation—only partially prevented by vitamin E (which fish oils rapidly deplete)—generating reactive aldehydes, DNA damage, and prostaglandin-like isoprostanes/neuroprostanes implicated across major degenerative diseases (Alzheimer's, liver disease, retinal degeneration, epilepsy, AIDS, diabetes, and circulatory disorders).",
       "proposed_mechanism": "Incorporation of unstable omega-3 PUFAs into plasma and tissue phospholipids depletes vitamin E and fuels free-radical lipid peroxidation into toxic reactive aldehydes (acrolein, malondialdehyde, 4-hydroxynonenal, crotonaldehyde), alkanes (ethane, pentane), and prostaglandin-like isoprostanes and DHA-derived neuroprostanes that damage DNA, proteins, and organs."
+    },
+    {
+      "claim_id": "CLM-0856",
+      "article_id": "aging-eyes",
+      "attribution_type": "bibliography_inferred",
+      "canonical_statement": "Ordinary visible light is not inherently harmful to an unsensitized retina (even continuously), whereas retinal light damage, macular degeneration, and retinopathy of prematurity occur when the eye is sensitized by nocturnal/stress hormones (melatonin, prolactin, glucocorticoids), prolonged darkness/dark adaptation, polyunsaturated fatty acids (especially DHA/omega-3 and fish oils), excess iron, serotonin-increasing agents (tryptophan, St. John's wort, SSRIs), and neonatal or aging vulnerability.",
+      "proposed_mechanism": "Darkness and stress induce melatonin, prolactin, and free fatty acid mobilization to produce dark adaptation; combined with retinal DHA/PUFA accumulation and excess iron, light triggers free-radical lipid peroxidation and photoreceptor cell death."
     }
   ],
   "raw_peat_refs": [
+    {
+      "article_id": "aging-eyes",
+      "ref_index": 60,
+      "raw_text": "J Nutr 2000 Dec;130(12):3028-33. Polyunsaturated (n-3) fatty acids susceptible to peroxidation are increased in plasma and tissue lipids of rats fed docosahexaenoic acid-containing oils. Song JH, Fujimoto K, Miyazawa T. Thus, high incorporation of (n-3) fatty acids (mainly DHA) into plasma and tissue lipids due to DHA-containing oil ingestion may undesirably affect tissues by enhancing susceptibility of membranes to lipid peroxidation and by disrupting the antioxidant system."
+    },
     {
       "article_id": "fishoil",
       "ref_index": 53,
