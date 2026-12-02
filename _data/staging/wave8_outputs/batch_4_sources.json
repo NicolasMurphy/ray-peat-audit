@@ -1,0 +1,1352 @@
+{
+  "sources": [
+    {
+      "source_id": "SRC-0359",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Unspecified inline reference to Otto Warburg's late-1960s and early-1970s publications (absent from bottom bibliography). PubMed confirms Warburg published biochemistry papers in 1966–1970 (e.g., PMID 5586914, 1967, riboflavin/ALA in cancer cells; plus his landmark 1956 Science articles PMID 13298683 and 13351639 on respiratory impairment in cancer), all pre-abstract MEDLINE records without digitized open full text for the unspecified late-1960s/early-1970s works Peat mentions.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Warburg O[au] AND 1966:1972[dp]",
+          "result_count": 4,
+          "summary": "Confirmed 1967–1970 MEDLINE records without abstracts; no single specific article cited by Peat."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Warburg O[au] AND 1956[dp] AND Science[ta]",
+          "result_count": 2,
+          "summary": "Confirmed Warburg 1956 Science origin-of-cancer-cells citations (PMIDs 13298683, 13351639) without PubMed abstracts."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0406",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Unspecified inline mention of Warburg's late-1960s/early-1970s publications with no specific bibliography entry or retrievable text (metadata_only)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0360",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Unspecified inline mention of Harry Rubin's cell-culture studies of cancerization (absent from bottom bibliography). PubMed confirms Rubin published extensively on spontaneous transformation, microenvironmental selection, and epigenetic heterogeneity in NIH 3T3 cells (e.g., PMIDs 2208565 [1990], 8700843 [1996], 11665718 [2001], 14710946 [2003], 16615084 [2006]), emphasizing microenvironmental selection among heterogeneous/mutated cells rather than claiming mutations never precede cancer; however, because Peat cites no specific article, exact source fidelity cannot be verified.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Rubin H[au] AND (\"spontaneous transformation\" OR epigenetic) AND 1985:2002[dp]",
+          "result_count": 4,
+          "summary": "Confirmed Rubin's corpus on spontaneous transformation and microenvironmental selection; no single paper cited by Peat."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Rubin[au] AND (transformation OR epigenetic OR spontaneous) AND cancer AND (\"PNAS\"[ta] OR \"Adv Cancer Res\"[ta] OR \"Bioessays\"[ta])",
+          "result_count": 4,
+          "summary": "Retrieved Rubin 2001–2008 reviews; unspecified reference cannot be audited to a single study."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0406",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Unspecified inline mention of Harry Rubin's cell-culture work with no specific paper in bibliography (metadata_only)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0361",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Unspecified inline mention of Soviet oncologist/biochemist V. S. Shapot (absent from bottom bibliography in mitochondria-mortality). PubMed confirms Shapot published extensively on tumor biochemistry, host-tumor gluconeogenesis, and neoplastic transformation (e.g., PMIDs 14274747 [1964], 1115858 [1975], 356361 [1978], 7013737 [1981]), but no specific paper or monograph on lactate-triggered cancer cachexia is identified by Peat.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Shapot VS[au] AND (cachexia OR \"Adv Cancer Res\"[ta] OR tumor)",
+          "result_count": 4,
+          "summary": "Confirmed V. S. Shapot's cancer biochemistry corpus (1964–1984); no specific lactate-cachexia publication identified."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0406",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Unspecified author-only mention of V. S. Shapot with no specific cited paper or book (metadata_only)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0556",
+      "doi": "10.1073/pnas.71.10.3976",
+      "pmid": "4530277",
+      "pmcid": "PMC434309",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/4530277/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Holley RW, Baldwin JH, Kiernan JA (1974, Proc Natl Acad Sci U S A 71(10):3976-8; PMID 4530277, PMCID PMC434309). Demonstrated that mouse myeloma XS 63.5 cells cultured in low-serum-lipid medium arrest in G1/G0 quiescence, and adding linoleic acid (or other unsaturated fatty acids) reinitiates DNA synthesis and proliferation.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 4530277",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI, PMCID, and abstract confirming linoleic acid reinitiates growth of lipid-starved XS 63.5 mouse myeloma cells in vitro."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0472",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly shows linoleic acid stimulates proliferation of lipid-deprived mouse myeloma cells in vitro (and lipid deprivation induces quiescence), but Peat extrapolates a single cultured myeloma line to dietary essential-fatty-acid deprivation retarding human tumors in vivo."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0564",
+      "doi": "10.2302/kjm.11.223",
+      "pmid": "13979090",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/13979090/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Sueyoshi Y, Nagao Y (1962, Keio J Med 11(4):223-5; PMID 13979090, DOI 10.2302/kjm.11.223; Peat typos 'linoleum acid' for 'linoleic acid'). Confirmed MEDLINE and J-STAGE bibliographic indexing for 'The influence of linoleic acid upon the growth of transplanted sarcoma', but no PubMed abstract or readable full-text copy was retrieved.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Sueyoshi[au] AND Nagao[au] AND 1962[dp]",
+          "result_count": 1,
+          "summary": "Resolved PMID 13979090 and DOI 10.2302/kjm.11.223; no PubMed abstract."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Sueyoshi\" \"Nagao\" 1962 \"Keio J Med\" \"linoleic acid\" sarcoma",
+          "result_count": 2,
+          "summary": "Confirmed J-STAGE bibliographic metadata only; full text content not retrieved."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0472",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "1962 Keio J Med paper lacks a PubMed abstract and full text was not retrieved (metadata_only); actual direction and magnitude of linoleic acid's effect on transplanted sarcoma could not be verified."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0565",
+      "doi": "10.1186/1476-4598-8-54",
+      "pmid": "19646236",
+      "pmcid": "PMC2734543",
+      "canonical_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2734543/",
+      "retrieval_status": "full_text",
+      "source_findings_summary": "de Groof AJ et al. (2009, Mol Cancer 8:54; PMID 19646236, full text PMC2734543). Studied H-RasV12/E1A-transformed mouse fibroblasts across oncogenic progression. Acute transformation initially caused a steep rise in oxygen consumption and superoxide production with massive cell death; however, during subsequent progression toward tumorigenicity and the Warburg phenotype, glucose-to-lactate flux increased while cellular oxygen consumption DECREASED, accompanied by mitochondrial NAD+/NADH shifts indicating decreased TCA cycle and OXPHOS activity. Authors conclude high oxidative metabolism in newly transformed cells stands in marked contrast to the high glycolytic rate of later tumor-stage cells.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 19646236",
+          "result_count": 1,
+          "summary": "Retrieved PubMed metadata, abstract, DOI, and PMCID PMC2734543."
+        },
+        {
+          "tool_or_db": "NCBI PMC efetch",
+          "query": "db=pmc&id=PMC2734543",
+          "result_count": 1,
+          "summary": "Retrieved full text XML (58,147 chars); confirmed oxygen consumption decreased as glycolytic Warburg phenotype developed."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0472",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "mechanism",
+          "fidelity_note": "Non-adversarial explicit inline citation in cancer-disorder-energy. Peat invokes de Groof et al. (2009) to argue that established cancer cells have a high rate of oxygen consumption from intense overstimulation exceeding mitochondrial capacity and thereby driving aerobic glycolysis. de Groof's own data prove the opposite mechanistic sequence: high oxygen consumption/OXPHOS occurred only transiently in newly transformed cells (triggering superoxide cell death), whereas established tumorigenic Warburg-phenotype cells exhibited decreased cellular oxygen consumption and downregulated TCA/OXPHOS activity."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0566",
+      "doi": "10.1093/jn/131.9.2539S",
+      "pmid": "11533309",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/11533309/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Medina MA (2001, J Nutr 131(9 Suppl):2539S-2542S; PMID 11533309, DOI 10.1093/jn/131.9.2539S). Reviews glutamine as the most abundant free amino acid, essential for neoplastic growth, noting cancer acts as a 'nitrogen trap' reshaping host nitrogen metabolism and transporting glutamine into tumor mitochondria, and discussing glutamine supplementation in tumor-bearing hosts.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Medina[au] AND glutamine AND cancer AND \"J Nutr\"[ta] AND 2001[dp]",
+          "result_count": 1,
+          "summary": "Resolved PMID 11533309, DOI 10.1093/jn/131.9.2539S, and abstract confirming tumor nitrogen-trap and mitochondrial glutamine transport."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0472",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's description of tumors as 'nitrogen traps' utilizing mitochondrial glutamine and altering host nitrogen metabolism, but does not support Peat's extrapolated mechanism that glutamine TCA entry impairs glucose oxidation to drive wasteful heat-generating fat cycling."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0567",
+      "doi": "10.1007/BF00799315",
+      "pmid": "1115858",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/1115858/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Blinov VA, Shapot VS (1975, Bull Exp Biol Med 79(5):522-4; PMID 1115858, DOI 10.1007/BF00799315). Showed that in tumor-bearing mice, hepatic gluconeogenesis from non-carbohydrate precursors is sharply stimulated once liver glycogen is exhausted to preserve blood glucose; glucose injections replenish liver glycogen and suppress gluconeogenesis, which rebounds steadily in tumor-bearing mice after glucose stops.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 1115858",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract confirming elevated hepatic gluconeogenesis in tumor-bearing mice suppressed by glucose and rebounding upon withdrawal."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0472",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports Peat's host-liver sub-claim that tumors stimulate hepatic gluconeogenesis from non-carbohydrate precursors and that exogenous glucose suppresses this gluconeogenic demand while withdrawal lets it rebound."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0568",
+      "doi": "10.1016/j.cmet.2011.12.009",
+      "pmid": "22225880",
+      "pmcid": "PMC3345194",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/22225880/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Le A et al. (2012, Cell Metab 15(1):110-21; PMID 22225880, PMCID PMC3345194). Stable-isotope metabolomics in MYC-inducible human Burkitt lymphoma P493 B cells showed MYC and hypoxia increased glucose consumption and lactate production, while glutamine import and TCA cycling persisted under hypoxia and contributed to citrate carbons; under glucose deprivation, glutamine-derived fumarate, malate, and citrate increased significantly via a glucose-independent TCA cycle, sensitizing cells to the glutaminase inhibitor BPTES.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 22225880",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract and PMCID confirming Peat's verbatim quote on persistent/increased glutamine TCA cycling under hypoxia and glucose deprivation."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0472",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Peat accurately quotes Le et al.'s in vitro isotope-tracing finding that glutamine TCA metabolism persists under hypoxia and rises during glucose deprivation, then extrapolates from cultured MYC-driven B cells to whole-organism host protein wasting and clinical dietary-sugar advice (whereas Le et al. proposed therapeutic glutaminase inhibition with BPTES)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0618",
+      "doi": null,
+      "pmid": "12672211",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/12672211/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Moyer RA, John DS (2003, J Rheumatol 30(4):849-50; PMID 12672211). Case report describing polyarticular acute gout precipitated by rapid hypouricemia after initiating purine-free total parenteral nutrition (attributed to uricosuric amino acid/glycine infusion). Contains zero data on serum phosphate, Klotho, cardiovascular disease, prostate cancer, or bone mineralization; linked to CLM-0504 because Peat concatenated six unrelated references inside sugar-issues ref #14.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 12672211",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract confirming TPN-precipitated gout case report unrelated to serum phosphate."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0504",
+          "citation_fidelity": "tangential",
+          "contradiction_axis": "none",
+          "fidelity_note": "Case report on TPN-induced gout/hypouricemia; unrelated to serum phosphate, Klotho, CVD, cancer, or bone (linked via a concatenated multi-paper reference block in sugar-issues ref #14 that also contained a 1965 stilboestrol Ca/P citation)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0629",
+      "doi": "10.1210/jc.2004-1513",
+      "pmid": "15562012",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/15562012/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Jauniaux E et al. (2005, J Clin Endocrinol Metab 90(2):1171-5; PMID 15562012, DOI 10.1210/jc.2004-1513). Measured fructose and polyol (sorbitol, inositol, erythritol, ribitol) concentrations in first-trimester human conceptus fluids, demonstrating active embryonic polyol-pathway redox maintenance under low oxygen. Unrelated to serum phosphate, Klotho, CVD, or prostate cancer (linked via concatenated sugar-issues ref #10 that also contained Kapur 2000 on phosphorus balance and prostate cancer).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 15562012",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract confirming embryonic polyol study unrelated to serum phosphate."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0504",
+          "citation_fidelity": "tangential",
+          "contradiction_axis": "none",
+          "fidelity_note": "Studies fetal/embryonic polyol concentrations in early pregnancy; says nothing about serum phosphate, Klotho, CVD, cancer, or osteoporosis (linked via concatenated sugar-issues ref #10 alongside Kapur 2000)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0630",
+      "doi": null,
+      "pmid": "6018063",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/6018063/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Kelly PJ, Jowsey J, Riggs BL, Elveback LR (1967, J Lab Clin Med 69(1):110-5; PMID 6018063). Pre-abstract 1967 MEDLINE record investigating the relationship between serum phosphate concentration and bone resorption in osteoporosis; neither abstract nor open full text could be retrieved.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 6018063",
+          "result_count": 1,
+          "summary": "Confirmed 1967 MEDLINE bibliographic record without abstract or DOI."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Kelly\" \"Jowsey\" \"Riggs\" 1967 \"Relationship between serum phosphate concentration and bone resorption in osteoporosis\"",
+          "result_count": 1,
+          "summary": "Confirmed bibliographic indexing only; full text paywalled and not retrieved."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0504",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "1967 J Lab Clin Med study lacks a PubMed abstract and full text was not retrieved (metadata_only); direction of the serum phosphate–bone resorption association could not be directly verified."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0634",
+      "doi": "10.1152/ajpregu.1989.257.4.R717",
+      "pmid": "2679150",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/2679150/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Dulloo AG, Girardier L (1989, Am J Physiol 257(4 Pt 2):R717-25; PMID 2679150, DOI 10.1152/ajpregu.1989.257.4.R717). Investigated chronic high-dose insulin, hyperphagia, and diet-induced thermogenesis in rats, showing diet-induced thermogenesis persists during hyperinsulinemia. Unrelated to serum phosphate, Klotho, CVD, cancer, or bone (linked via concatenated sugar-issues ref #9).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 2679150",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract confirming rat insulin/thermogenesis paper unrelated to phosphate."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0504",
+          "citation_fidelity": "tangential",
+          "contradiction_axis": "none",
+          "fidelity_note": "Rat study of hyperinsulinemia and diet-induced thermogenesis; completely unrelated to serum phosphate, Klotho, CVD, prostate cancer, or bone mineralization (linked via concatenated sugar-issues ref #9)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0639",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Unspecified author-only inline mention of Otto Warburg in lactate (p54) without a specific bibliographic citation. Consistent with prior audit waves, bibliographic existence of Warburg's cancer-metabolism oeuvre is confirmed (e.g., PMIDs 13298683, 13351639), but no single cited text can be audited.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Warburg O[au] AND 1956[dp] AND Science[ta]",
+          "result_count": 2,
+          "summary": "Confirmed Warburg's historical publications; no specific work cited in lactate p54."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0406",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Author-only inline mention of Otto Warburg without a specific cited work (metadata_only)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0645",
+      "doi": "10.1007/s00223-010-9367-y",
+      "pmid": "20428857",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/20428857/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Batista DG et al. (2010, Calcif Tissue Int 87(1):60-7; PMID 20428857, DOI 10.1007/s00223-010-9367-y). Examined isolated effects of dietary phosphate and PTH infusion in parathyroidectomized 5/6-nephrectomized rats with moderate renal failure. High dietary phosphate caused hyperphosphatemia, hypocalcemia, microarchitectural deterioration, and decreased bone volume (most pronounced at physiological PTH), whereas supraphysiological PTH minimized phosphate-induced osteopenia.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 20428857",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract confirming phosphate overload induces osteopenia in experimental renal failure rats."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0504",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports that severe dietary phosphate overload causes hyperphosphatemia and osteopenia in experimental chronic kidney disease rats, though Peat extrapolates uremic hyperphosphatemia to modest normal-range serum phosphate reduction in healthy humans (and Batista notably found supraphysiological PTH mitigated phosphate-induced bone loss)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0646",
+      "doi": "10.1016/j.ijrobp.2010.05.067",
+      "pmid": "20970036",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/20970036/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Cai BN, Feng LC, Ma L (2010, Int J Radiat Oncol Biol Phys 78(4):1284; PMID 20970036, DOI 10.1016/j.ijrobp.2010.05.067). Correspondence letter responding to a paper on craniospinal helical tomotherapy radiotherapy; lacks a PubMed abstract and has no raw Peat bibliography text attached, indicating an automated resolution mismatch unrelated to serum phosphate.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 20970036",
+          "result_count": 1,
+          "summary": "Confirmed MEDLINE record for radiotherapy correspondence letter with no abstract; unrelated to phosphate."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0504",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "No abstract or full text retrieved (metadata_only); bibliographic title shows a radiotherapy correspondence letter unrelated to serum phosphate (likely automated citation-resolution mismatch)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0794",
+      "doi": null,
+      "pmid": "8029686",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8029686/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Schmid C (1994, Schweiz Med Wochenschr 124(24):1041-7; PMID 8029686). German-language clinical review (English PubMed abstract) stating severe hypercalcemia is mainly caused by bone-resorbing agents—particularly PTH, PTHrP, or 1,25(OH)2D3—with primary hyperparathyroidism and tumors as the most common causes.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 8029686",
+          "result_count": 1,
+          "summary": "Retrieved English PubMed abstract confirming PTH and PTHrP drive bone resorption and severe malignancy-associated hypercalcemia."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0553",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports Peat's assertion that PTHrP promotes bone resorption similarly to PTH and is a primary cause of tumor-associated hypercalcemia."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0821",
+      "doi": null,
+      "pmid": "8726463",
+      "pmcid": "PMC2230122",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8726463/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Funk JL et al. (1996, Mol Med 2(2):204-13; PMID 8726463, PMCID PMC2230122). Demonstrated PTHrP is a ubiquitous conserved peptide whose mRNA rises acutely in every vital organ examined (spleen, lung, heart, kidney, liver) along with plasma PTHrP after near-lethal LPS endotoxemia in rats, and anti-PTHrP(1-34) antibodies protected mice from LPS-induced death (p < 0.00005).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 8726463",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract and PMCID confirming ubiquitous multi-organ PTHrP induction during lethal rodent endotoxemia."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0553",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports Peat's claim that PTHrP can be produced across ubiquitous non-parathyroid tissues including all vital organs during lethal endotoxemia."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0970",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Unspecified inline mention of 'Otto Warburg (1920)' in lactate (p12) with no bibliography entry. Historically, Warburg's foundational aerobic glycolysis tumor studies appeared in Biochemische Zeitschrift starting in 1923–1924 (summarized later in Science 1956, PMID 13298683), not a single 1920 paper; no 1920 primary article was cited or retrieved.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Warburg O[au] AND 1956[dp] AND Science[ta]",
+          "result_count": 2,
+          "summary": "Confirmed Warburg's cancer glycolysis oeuvre; no specific 1920 paper cited or indexed."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0406",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Unspecified inline mention 'Otto Warburg (1920)' with no bibliography entry or retrievable 1920 primary text (metadata_only)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0971",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Unspecified inline mention of Detroit physician William Frederick Koch (W.F. Koch, 1885–1967), who promoted the unapproved compound 'glyoxylide' (claimed to catalyze cellular oxidation) as a cancer cure in the 1920s–1940s. Historical/regulatory records confirm AMA and FDA investigations (1943, 1946) concluding glyoxylide lacked reproducible evidence and contained essentially distilled water; Peat cites no specific peer-reviewed Koch study.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"William F. Koch\" OR \"W. F. Koch\" cancer respiration glyoxylide FDA",
+          "result_count": 7,
+          "summary": "Confirmed historical record of W. F. Koch's glyoxylide cancer claims and 1940s FDA/AMA enforcement; no specific peer-reviewed paper cited by Peat."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0406",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Author-only inline invocation of W. F. Koch without any specific peer-reviewed study or retrievable experimental publication (metadata_only)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1023",
+      "doi": "10.1093/jn/115.3.369",
+      "pmid": "3973748",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/3973748/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Bergeron RJ, Streiff RR, Elliott GT (1985, J Nutr 115(3):369-74; PMID 3973748, DOI 10.1093/jn/115.3.369). Evaluated supplemental iron on L1210 murine leukemia cells in vitro (no stimulation) and in DBA-2 mice in vivo: intraperitoneal iron at 24 mg/kg and 250 mg/kg increased peritoneal tumor burden and shortened median survival (9.7 vs 12.2 days at 250 mg/kg).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Bergeron[au] AND L1210 AND iron AND 1985[dp]",
+          "result_count": 1,
+          "summary": "Resolved PMID 3973748, DOI 10.1093/jn/115.3.369, and abstract confirming i.p. iron accelerated L1210 leukemia lethality in DBA-2 mice."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0590",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports that high-dose parenteral iron accelerates growth and lethality of transplanted murine L1210 leukemia cells in vivo (consistent with iron as a tumor growth requirement), but Peat extrapolates heavily to normal dietary iron causing human childhood leukemia and overall lifetime cancer mortality."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1024",
+      "doi": "10.1002/jat.2550140610",
+      "pmid": "7884150",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7884150/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Carthew P, Smith AG (1994, J Appl Toxicol 14(6):447-52; PMID 7884150, DOI 10.1002/jat.2550140610). Studied chronic dietary hexachlorobenzene (HCB) hepatocarcinogenesis in rats, finding vascular damage/fibrin deposition, peliosis, hepatocellular necrosis, and hemosiderosis; authors state hepatic iron accumulation strongly potentiates liver tumor formation in HCB- and PCB-exposed iron-overloaded rodents.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Carthew[au] AND Smith[au] AND hexachlorobenzene AND 1994[dp]",
+          "result_count": 1,
+          "summary": "Resolved PMID 7884150, DOI 10.1002/jat.2550140610, and abstract confirming hepatic iron overload potentiates HCB/PCB chemical hepatocarcinogenesis in rodents."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0590",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports that hepatic iron accumulation potentiates chemical-carcinogen-induced (HCB/PCB) liver tumors in rodents, which Peat extrapolates to dietary/stored iron broadly promoting human cancer, heart disease, and all-cause mortality."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1025",
+      "doi": "10.1079/pns19940068",
+      "pmid": "7886058",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7886058/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Elwood PC (1994, Proc Nutr Soc 53(3):599-603; PMID 7886058, DOI 10.1079/pns19940068). Review article titled 'Iron, magnesium and ischaemic heart disease' confirmed on PubMed and Cambridge Core, but lacks a PubMed abstract and full text is paywalled/unretrieved.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Elwood[au] AND \"Proc Nutr Soc\"[ta] AND 1994[dp]",
+          "result_count": 1,
+          "summary": "Resolved PMID 7886058 and DOI 10.1079/pns19940068; no PubMed abstract."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Elwood\" 1994 \"Iron, magnesium and ischaemic heart disease\" \"Proceedings of the Nutrition Society\"",
+          "result_count": 3,
+          "summary": "Confirmed bibliographic indexing on Cambridge Core; full text not retrieved."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0590",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "1994 Proc Nutr Soc review lacks a PubMed abstract and full text was not retrieved (metadata_only); Elwood's exact conclusions on iron and ischemic heart disease could not be directly verified."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1032",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Goodfield J (1981; Penguin paperback 1984), An Imagined World: A Story of Scientific Discovery. Popular-science biography chronicling immunologist Maria de Sousa's 1975–1980 research at Sloan-Kettering on lymphocyte trafficking, immunity, and iron metabolism. Not a peer-reviewed primary study, and full book text was not retrieved to verify specific statements about iron-fortified cereals causing childhood leukemia.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"June Goodfield\" \"An Imagined World\" \"Maria de Sousa\" iron leukemia OR lymphatic",
+          "result_count": 8,
+          "summary": "Confirmed book publication details and subject (Maria de Sousa's iron/immunology research); full text not retrieved."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0590",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Non-peer-reviewed 1981/1984 popular-science book whose full text was not retrieved (metadata_only); specific assertion linking iron-fortified cereals to childhood leukemia/lymphoma could not be verified directly from the book."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1722",
+      "doi": "10.1007/s10517-010-1019-8",
+      "pmid": "21165413",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/21165413/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Zimin JI, Chichevatov DA, Ponomareva EE (2010, Bull Exp Biol Med 149(5):663-5; PMID 21165413, DOI 10.1007/s10517-010-1019-8). Morphological analysis of surgical abdominal-wall connective tissue showed total collagen content and collagen I/III ratio were highest in cancer patients with postoperative ventral hernias compared to non-tumor hernia patients and controls without hernias or tumors.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 21165413",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract confirming elevated abdominal connective-tissue collagen and I/III ratio in surgical cancer-hernia patients."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0728",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's specific reference that connective-tissue collagen content was higher in surgical cancer patients than non-tumor controls, though Peat extrapolates a localized surgical hernia biopsy to 'total body collagen content' accumulating with aging and predisposing the whole body to carcinogenesis."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1723",
+      "doi": "10.1016/j.ccr.2005.08.009",
+      "pmid": "16169461",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/16169461/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Huang S, Ingber DE (2005, Cancer Cell 8(3):175-6; PMID 16169461, DOI 10.1016/j.ccr.2005.08.009). Commentary highlighting that tumors are palpably stiffer due to a rigid extracellular matrix, which activates integrins to drive ERK mitogenic signaling and Rho-mediated cell contractility, further increasing matrix stiffness in a mechanical positive feedback loop promoting malignant transformation.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 16169461",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract confirming matrix stiffness–integrin–Rho/ERK positive feedback loop in malignant transformation."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0728",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports Peat's explicit citations on palpable tumor stiffness and stiff ECM stimulating cellular contractility and mechanical positive feedback (though Huang & Ingber attribute the feedback loop to integrin–ERK–Rho mechanotransduction rather than Peat's downstream lactic-acid/hypoxia cascade)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1724",
+      "doi": "10.1016/s0167-8140(00)00253-x",
+      "pmid": "11230894",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/11230894/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Sassi M et al. (2001, Radiother Oncol 58(3):317-23; PMID 11230894, DOI 10.1016/s0167-8140(00)00253-x). Studied irradiated vs contralateral skin of 18 breast cancer patients without clinical fibrosis. Found BOTH synthesis AND degradation of type I collagen were increased (r=0.906, P<0.001) on the irradiated side, MMP-2/TIMP-2 complex decreased, and insoluble HHL-cross-linked type I collagen telopeptides accumulated in irradiated skin.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 11230894",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract confirming increased type I collagen synthesis, degradation, and HHL cross-linked collagen accumulation in irradiated human skin."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0728",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's citation that radiotherapy increases type I collagen synthesis, cross-linking (HHL), and accumulation of cross-linked collagen in human skin, while slightly overstating 'slows its removal' since Sassi et al. actually found overall type I collagen degradation/turnover increased alongside synthesis (though MMP-2/TIMP-2 declined)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1725",
+      "doi": "10.1158/0008-5472.CAN-12-3022",
+      "pmid": "23539447",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/23539447/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Zhang J et al. (2013, Cancer Res 73(9):2770-81; PMID 23539447, DOI 10.1158/0008-5472.CAN-12-3022). Demonstrated that FSP1+/S100A4+ fibroblasts accumulate around subcutaneous methylcholanthrene (MCA), secrete collagen to encapsulate the carcinogen, and protect epithelial cells from DNA damage and malignancy; destroying the collagen capsule with collagenase triggered rapid tumor development in otherwise tumor-free mice.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 23539447",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract confirming collagen encapsulation of MCA by FSP1+ fibroblasts protects against carcinogenesis."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0728",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Accurately cited by Peat specifically for the protective-encapsulation caveat ('this collagen reaction can be protective, by isolating the irritant toxin (Zhang, et al., 2013)'), even though Zhang's core finding—that collagenase destruction of the fibrous capsule induces rapid tumor development—qualifies Peat's broader collagen-drives-carcinogenesis thesis."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1726",
+      "doi": null,
+      "pmid": "14444792",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/14444792/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Inline mention of Hans Selye's mid-century subcutaneous glass-tube connective-tissue experiment in rats. Matches Selye H (1959, Nature 184:701-3; PMID 14444792, 'Diaphragms for analysing the development of connective tissue'), a pre-abstract MEDLINE record whose full text could not be retrieved.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Selye[au] AND \"Diaphragms for analysing\" AND 1959[dp]",
+          "result_count": 1,
+          "summary": "Confirmed PMID 14444792 (Nature 1959) without abstract."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Hans Selye\" \"glass tube\" subcutaneous connective tissue filament aging OR lymph",
+          "result_count": 8,
+          "summary": "Confirmed historical reference to Selye's 1959 Nature subcutaneous tube model; primary full text not retrieved."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0728",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Matches Selye's 1959 Nature note (PMID 14444792) which has no PubMed abstract or retrieved full text (metadata_only); Peat's detailed claims regarding periodic lymph-fluid renewal preserving filament youthfulness could not be verified from the original paper."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1727",
+      "doi": "10.1371/journal.pone.0032572",
+      "pmid": "22389710",
+      "pmcid": "PMC3289668",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/22389710/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Kraning-Rush CM, Califano JP, Reinhart-King CA (2012, PLoS One 7(2):e32572; PMID 22389710, PMCID PMC3289668). Using traction force microscopy across human breast, prostate, and lung cancer cell lines (including the isogenic MCF10AT series), showed metastatic cells generate significantly higher traction stresses than non-metastatic cells and that increased matrix stiffness and collagen density promote higher cellular contractile traction forces.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 22389710",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract and PMCID confirming higher cellular traction stresses with matrix stiffness, collagen density, and metastatic potential."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0728",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports Peat's sub-claim that stiffer, denser collagen matrices increase cellular contractile traction stresses, especially in metastatic cells (though it does not test lactic acid generation or rigid capillary plugging)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1887",
+      "doi": "10.3181/00379727-208-43824",
+      "pmid": "7892296",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7892296/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Obermeyer WR et al. (1995, Proc Soc Exp Biol Med 208(1):6-12; PMID 7892296, DOI 10.3181/00379727-208-43824). Developed HPLC/MS methods to measure diphenolic lignans (specifically secoisolariciresinol) in flaxseed and phenolic lignans/flavonoids in chaparral (associated with toxic hepatitis). Studies low-molecular-weight phytoestrogenic LIGNANS, NOT insoluble plant cell-wall fiber LIGNIN.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 7892296",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract confirming Obermeyer et al. analyzed flaxseed/chaparral lignans (secoisolariciresinol), not dietary fiber lignin."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0748",
+          "citation_fidelity": "misrepresents",
+          "contradiction_axis": "none",
+          "fidelity_note": "Peat conflates diphenolic phytoestrogenic LIGNANS (secoisolariciresinol in flaxseed/chaparral analyzed by Obermeyer et al. 1995) with LIGNIN, the insoluble phenylpropanoid structural polymer in dietary fiber, invoking this paper in natural-estrogens to argue that fiber lignin itself is estrogenic."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1894",
+      "doi": "10.1042/bst0051489",
+      "pmid": "336434",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/336434/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Brown JP, Dietrich PS, Brown RJ (1977, Biochem Soc Trans 5(5):1489-92; PMID 336434, DOI 10.1042/bst0051489). Proceedings paper indexed without a PubMed abstract ('Frameshift mutagenicity of certain naturally occurring phenolic compounds in the Salmonella/microsome test: activation of anthraquinone and flavonol glycosides by gut bacterial enzymes'); full text paywalled/unretrieved.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 336434",
+          "result_count": 1,
+          "summary": "Confirmed 1977 MEDLINE record and DOI without abstract."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Brown\" \"Dietrich\" 1977 \"Frameshift mutagenicity\" \"anthraquinone and flavonol glycosides\" \"Biochemical Society Transactions\"",
+          "result_count": 3,
+          "summary": "Confirmed Portland Press citation metadata; full text not retrieved."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0748",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "1977 Biochemical Society Transactions proceedings abstract/full text not retrieved (metadata_only); title indicates Salmonella mutagenicity of glycosides cleaved by gut bacterial enzymes, but experimental details and relevance to fermentable dietary fiber could not be verified."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1912",
+      "doi": "10.1002/jso.2930520204",
+      "pmid": "8385723",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8385723/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Sloan DA et al. (1993, J Surg Oncol 52(2):77-82; PMID 8385723, DOI 10.1002/jso.2930520204). Sixty Sprague-Dawley rats pair-fed low-fiber (3.8%), high-cellulose (28.7%), or high-lignin (28.7%) diets with DMH carcinogen. Both high-fiber diets bulked stool similarly, but only cellulose reduced DMH-induced colon neoplasms (and altered gut bacteria and lowered cholesterol), whereas lignin failed to reduce neoplasms (neutral vs low-fiber, not tumor-increasing).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 8385723",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract confirming cellulose reduced DMH colon neoplasms while lignin did not."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0748",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Shows dietary lignin failed to replicate cellulose's protective reduction of DMH colon neoplasms in rats, but did not show lignin increased colon cancer relative to low-fiber controls or acted via an estrogenic mechanism."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1913",
+      "doi": "10.1080/01635588509513810",
+      "pmid": "6100660",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/6100660/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Clapp NK et al. (1984, Nutr Cancer 6(2):77-85; PMID 6100660, DOI 10.1080/01635588509513810). Male Balb/c mice fed 20% soy, soft/hard wheat, or corn bran showed markedly higher DMH-induced distal colon tumor incidence than fiber-free controls (controls 11%, soy 44%, soft wheat 48%, hard wheat 58%, corn 72%). Crucially, tumor incidence correlated positively with neutral detergent fiber percentage but showed NO correlation with cellulose, hemicellulose, or LIGNIN.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 6100660",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract confirming brans enhanced DMH mouse colon tumors with NO correlation to lignin and stronger promotion by insoluble wheat/corn brans than soy."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0748",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "mechanism",
+          "fidelity_note": "Non-adversarial bibliography citation in natural-estrogens. While confirming dietary brans enhanced DMH-induced colon tumors in Balb/c mice, Clapp et al.'s own component analysis explicitly found NO correlation between tumor incidence and lignin (or cellulose/hemicellulose), and found bulk-forming wheat (48–58%) and corn (72%) brans promoted tumors more strongly than phytoestrogen-containing soy bran (44%)—directly contradicting Peat's mechanism blaming lignin/phytoestrogens and fermentable fiber over inert bulk-forming brans."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1914",
+      "doi": "10.1016/0091-7435(87)90069-7",
+      "pmid": "2819848",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/2819848/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "McPherson-Kay R (1987, Prev Med 16(4):540-4; PMID 2819848, DOI 10.1016/0091-7435(87)90069-7). Review concluding most fibers increase stool bulk and dilute bile acids, with wheat bran reducing fecal bile acid concentration, whereas pectin, lignin, and oat bran do not reduce concentration and significantly increase total fecal bile acid output (noting bile acids promote colon tumors in mutagenesis assays and animal models).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 2819848",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract confirming pectin, lignin, and oat bran increase total fecal bile acid output whereas wheat bran lowers concentration."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0748",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports Peat's mechanism sub-claim that lignin, pectin, and oat bran increase total fecal bile acid output (unlike wheat bran) and that bile acids promote colon tumors in animal/assay models."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1915",
+      "doi": "10.1080/01635589809514674",
+      "pmid": "9682245",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9682245/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Birt DF et al. (1998, Nutr Cancer 31(1):24-30; PMID 9682245, DOI 10.1080/01635589809514674). Tested 2.5–5% purified wood lignin in MNU-treated Sprague-Dawley rats. Mammary carcinogenesis was unaltered, while uterine endometrial adenocarcinoma occurred only in the MNU-lignin group (4/40 rats, p<0.05). Crucially, serum estradiol was NOT altered, uterine weights were LOWER in MNU-lignin rats than MNU-controls at 4 and 12 weeks, and uterine expression of the estrogen-responsive gene creatine kinase B was LOWER in the MNU-lignin group at 20 weeks.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 9682245",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract confirming MNU-lignin rats developed uterine adenocarcinomas WITHOUT estrogenic effects (unchanged estradiol, lower uterine weight, lower estrogen-responsive creatine kinase B)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0748",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "mechanism",
+          "fidelity_note": "Non-adversarial bibliography citation in natural-estrogens. Although Birt et al. (1998) supports the rat finding that 5% wood lignin enhanced MNU-induced uterine adenocarcinoma (4/40 rats), their own endocrine measurements directly contradict Peat's mechanism that dietary lignin acts as an estrogen: serum estradiol was unchanged, uterine weights were lower than in MNU-controls, and uterine expression of the estrogen-responsive marker creatine kinase B was reduced rather than elevated."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2005",
+      "doi": null,
+      "pmid": "10907350",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/10907350/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Jaworski M, Lorenc RS (2000, Przegl Lek 57(2):93-9; PMID 10907350). Pediatric calcaneal QUS reference study (899 healthy Warsaw schoolchildren aged 7–18). Explicitly states 'Dual Energy X-ray Absorptiometry (DEXA) method is a reference method to diagnose osteoporosis' while noting DEXA cannot estimate bone quality whereas QUS provides bone-structure information; also showed calcaneal SOS, BUA, and Stiffness correlated significantly with body mass, BMI, and heel width (even after normalizing for heel width).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Jaworski[au] AND Lorenc[au] AND \"Przegl Lek\"[ta] AND 2000[dp]",
+          "result_count": 1,
+          "summary": "Resolved PMID 10907350 and full English abstract confirming DEXA is the reference standard while QUS provides structural information in children."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0769",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's quoted point that QUS yields information about bone structure beyond density alone, but Peat omits that Jaworski & Lorenc explicitly affirm DEXA as the reference method for diagnosing osteoporosis and extrapolates a pediatric growth study to claim QUS avoids soft-tissue artifacts and outperforms X-ray densitometry."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2006",
+      "doi": "10.1007/s001980070125",
+      "pmid": "10928226",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/10928226/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "He YQ, Fan B, Hans D, Li J, Wu CY et al. (2000, Osteoporos Int 11(4):354-60; PMID 10928226, DOI 10.1007/s001980070125). Compared Hologic Sahara calcaneal QUS with hip DXA in 33 postmenopausal women with recent hip fracture vs 35 age-matched controls. Calcaneal QUS discriminated hip fractures equally well as hip DXA (ROC AUC 0.75–0.78, p>0.05 vs femoral neck BMD; OR 2.7–3.2 independent of BMD), while correlation between QUS parameters and DXA BMD was modest (r=0.28–0.44).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "He[au] AND \"Osteoporos Int\"[ta] AND 2000[dp] AND 354[pg]",
+          "result_count": 1,
+          "summary": "Resolved exact PMID 10928226, DOI 10.1007/s001980070125, and abstract confirming equivalent hip-fracture ROC discrimination to hip DXA but weak correlation (r=0.28-0.44) with DXA BMD."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0769",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports that calcaneal QUS reflects bone architecture and discriminated hip fractures comparably to hip DXA in 68 elderly women, but showed only weak correlation with DXA BMD (r=0.28–0.44) and equivalent—not superior—ROC performance (p>0.05), falling short of Peat's broader claim that QUS accurately measures bone density and is superior to X-ray densitometry."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2007",
+      "doi": null,
+      "pmid": "10916211",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/10916211/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Michalská D et al. (2000, Cas Lek Cesk 139(8):231-6; PMID 10916211). Compared heel DXA (PIXI) and heel QUS (Achilles Plus) against axial spine/hip DXA in 1,284 adults. Heel QUS BUA had larger precision error than heel DXA (short-term 1.87% vs 0.67%; long-term 2.95% vs 1.14%) and heel QUS stiffness correlated with heel BMD at r=0.77 (explaining 60% of variance); authors concluded peripheral heel DXA underestimates osteoporosis and heel QUS stiffness correlates better with axial femoral DXA BMD than peripheral heel DXA does.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Michalska[au] AND Zikan[au] AND Stepan[au] AND 2000[dp]",
+          "result_count": 1,
+          "summary": "Resolved PMID 10916211 and English abstract confirming comparison of heel QUS vs peripheral heel DXA benchmarked against axial hip/spine DXA."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0769",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports that heel QUS stiffness correlated better with femoral BMD than peripheral heel DXA did, but the study used axial spine/hip DXA as its diagnostic reference standard and showed worse precision error for QUS BUA than heel DXA—contradicting Peat's extrapolation that QUS outperforms axial X-ray densitometry."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2213",
+      "doi": "10.1161/01.cir.96.10.3300",
+      "pmid": "9396420",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9396420/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Kiechl S et al. (1997, Circulation 96(10):3300-7; PMID 9396420, DOI 10.1161/01.cir.96.10.3300). Prospective Bruneck Study (n=826 adults aged 40–79, 5-year ultrasound follow-up). Reported serum ferritin was a strong predictor of 5-year carotid atherosclerosis progression acting synergistically with LDL cholesterol (P=0.0012 for effect modification; OR 1.55–2.05 per 1-SD ferritin across LDL strata), with authors proposing Fe2+-catalyzed lipid peroxidation as the main mechanism.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 9396420",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract confirming Bruneck Study observational ferritin–carotid atherosclerosis association and lipid-peroxidation hypothesis."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0590",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports Peat's explicit citation in cholesterol-longevity p20 that elevated serum ferritin tracked 5-year carotid atherosclerosis progression synergistically with LDL via proposed lipid peroxidation (even though subsequent larger meta-analyses and the FeAST RCT failed to confirm a causal CVD effect)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2214",
+      "doi": "10.1007/BF01622227",
+      "pmid": "8079509",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8079509/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Kirchgessner M et al. (1994, Z Ernahrungswiss 33(4):286-96; PMID 8079509, DOI 10.1007/BF01622227). Rat feeding trial replacing coconut oil with olive, safflower, evening primrose, linseed, or salmon oil for 20 days. Erythrocytes from rats fed PUFA-rich oils (significantly evening primrose, linseed, and 5% salmon oil) showed reduced osmotic resistance (increased in vitro hypotonic hemolysis) compared with coconut-oil controls.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 8079509",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract confirming PUFA-rich diets increased in vitro hypotonic osmotic fragility of rat erythrocytes relative to coconut oil."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0590",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports increased in vitro osmotic fragility of rat erythrocytes fed PUFA-rich oils vs coconut oil, but did not measure in vivo hemolysis, circulating free iron/heme release, atherosclerosis, or cancer."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2220",
+      "doi": "10.1016/s0168-8278(03)00074-6",
+      "pmid": "12713873",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/12713873/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Albi E, Cataldi S, Rossi G, Magni MV (2003, J Hepatol 38(5):623-8; PMID 12713873, DOI 10.1016/s0168-8278(03)00074-6). Isolated rat hepatocyte subnuclear fractions and found nuclear matrix contains 5-fold more cholesterol and 3-fold more sphingomyelin than chromatin (with lower phosphatidylcholine), peaking at the start of S-phase during liver regeneration to reduce nuclear matrix fluidity in relation to DNA duplication.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 12713873",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract confirming nuclear matrix enrichment of cholesterol and sphingomyelin peaking at S-phase in regenerating rat liver."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0796",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports Peat's sub-claim that cholesterol is present in the nuclear matrix and increases during DNA synthesis/S-phase regeneration."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2221",
+      "doi": "10.1016/j.yexcr.2004.06.029",
+      "pmid": "15383319",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/15383319/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Fernández C et al. (2004, Exp Cell Res 300(1):109-20; PMID 15383319, DOI 10.1016/j.yexcr.2004.06.029). Incubated human HL-60 leukemia cells in cholesterol-free medium plus sterol 14alpha-demethylase inhibitor SKF 104976. Framing cholesterol as 'an essential component of mammalian cell membranes', showed prolonged cholesterol starvation inhibited CYTOKINESIS, producing multinucleated tetraploid/polyploid cells with mitotic aberrations (completely rescued by cholesterol supplementation).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 15383319",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract confirming severe cholesterol deprivation inhibits cytokinesis and induces polyploid/multinucleated HL-60 cells."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0796",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports that severe cholesterol depletion causes mitotic aberrations and polyploid cells in vitro, but Fernández et al. framed cholesterol as a membrane component whose lack blocks cytokinesis (producing tetraploid/polyploid cells via endoreduplication)—not cholesterol binding the mitotic spindle to regulate chromosome segregation into aneuploid cancer cells."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2222",
+      "doi": "10.1016/j.clinbiochem.2003.10.002",
+      "pmid": "14675558",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/14675558/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Nikolić M et al. (2004, Clin Biochem 37(1):22-6; PMID 14675558, DOI 10.1016/j.clinbiochem.2003.10.002). Examined membrane-free human erythrocyte hemolysates from healthy young men and reported cholesterol associated with phospholipid bound to hemoglobin (Hb-Ch adduct, representing 19% of total Hb in summer and 30% in winter, correlating positively with plasma HDL cholesterol).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 14675558",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract confirming reported hemoglobin-cholesterol/phospholipid adduct in human RBC hemolysates."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0796",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports Peat's exact sentence in cholesterol-longevity p25 that a significant fraction of cholesterol was reported bound to hemoglobin in human erythrocytes."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2223",
+      "doi": null,
+      "pmid": "3203108",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/3203108/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Struchkov VA, Strazhevskaia NB (1988, Biokhimiia 53(9):1449-54; PMID 3203108). Thin-layer chromatography of regenerating rat liver DNA reported minor DNA-bound neutral lipids (15.02 ug/mg DNA) and phospholipids (5.82 ug/mg DNA) varying across S and G2 phases; notably, DNA-bound lipids were 'strongly deficient in free cholesterol (FC)' while enriched in cholesterol esters and cardiolipin.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 3203108",
+          "result_count": 1,
+          "summary": "Retrieved English PubMed abstract confirming trace DNA-bound lipids enriched in cholesterol esters/cardiolipin but strongly deficient in free cholesterol."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0796",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Reports minor cell-cycle-dependent DNA-bound lipid fractions in rat liver, though DNA-bound lipids were actually strongly deficient in free cholesterol (enriched in cholesterol esters and cardiolipin) and do not show free cholesterol structurally governing chromosomes or mitosis."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2224",
+      "doi": "10.1016/0167-4838(96)00102-1",
+      "pmid": "8841383",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8841383/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Albert AD et al. (1996, Biochim Biophys Acta 1285(1):47-55; PMID 8841383, DOI 10.1016/0167-4838(96)00102-1). Showed higher membrane cholesterol in intact photoreceptor disk membranes thermally stabilizes rhodopsin (increasing Tm and resistance to thermal bleaching) while inhibiting cGMP cascade activation, concluding cholesterol stabilizes rhodopsin by modifying disk lipid-bilayer membrane properties.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 8841383",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract confirming disk-membrane cholesterol stabilizes the integral membrane protein rhodopsin via membrane bilayer properties."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0796",
+          "citation_fidelity": "tangential",
+          "contradiction_axis": "none",
+          "fidelity_note": "Bibliography-inferred link in cholesterol-longevity (never cited inline in p25 or p42); actually demonstrates classic membrane cholesterol modifying disk-membrane lipid bilayer properties to stabilize an integral transmembrane protein (rhodopsin), rather than non-membrane cytoskeletal/spindle structural proteins."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2225",
+      "doi": "10.1046/j.0022-3042.2001.00686.x",
+      "pmid": "11796756",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/11796756/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Fan QW et al. (2002, J Neurochem 80(1):178-90; PMID 11796756, DOI 10.1046/j.0022-3042.2001.00686.x). Showed cholesterol deficiency (via compactin or squalene epoxidase inhibitor TU-2078) in cultured neurons inhibits dendrite outgrowth and induces microtubule depolymerization via elevated ceramide, altered PP2A localization, and MAP2 dephosphorylation—prevented by beta-VLDL or cholesterol.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 11796756",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract confirming cholesterol depletion destabilizes neuronal microtubules via ceramide/PP2A/MAP2 phosphorylation signaling."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0796",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports that cellular cholesterol depletion causes microtubule depolymerization in cultured neurons, but attributes this to indirect ceramide–PP2A–MAP2 phosphorylation signaling rather than direct cholesterol binding to cytoskeletal/spindle proteins."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2686",
+      "doi": "10.1126/science.6895262",
+      "pmid": "6895262",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/6895262/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Hakanson DO, Bergstrom WH (1981, Science 214(4522):807-9; PMID 6895262, DOI 10.1126/science.6895262). Demonstrated that exposing newborn rats to white fluorescent light lowers serum calcium via transcranial pineal melatonin suppression and corticosterone, prevented by occipital shielding, corticosterone blockade, or exogenous melatonin. Contains zero data on maternal iron supplementation, fetal iron poisoning, neonatal jaundice etiology, or childhood cancer.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 6895262",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract confirming rat phototherapy-induced hypocalcemia study unrelated to maternal iron or jaundice causation."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0598",
+          "citation_fidelity": "tangential",
+          "contradiction_axis": "none",
+          "fidelity_note": "Only relevant to phototherapy's hypocalcemic side effect in newborn rats; provides zero evidence regarding Peat's claim that maternal iron supplementation poisons fetuses to cause neonatal jaundice or childhood cancer."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3739",
+      "doi": "10.1158/0008-5472.CAN-08-4687",
+      "pmid": "19706771",
+      "pmcid": "PMC2803023",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/19706771/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "DaSilva J, Gioeli D, Weber MJ, Parsons SJ (2009, Cancer Res 69(18):7402-11; PMID 19706771, PMCID PMC2803023). Demonstrated that neuroendocrine-derived PTHrP promotes hormone-refractory prostate cancer cell proliferation at low androgen levels by signaling through EGFR and Src to phosphorylate the androgen receptor (AR) at Tyr534, decreasing AR ubiquitination/degradation and stabilizing AR protein.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 19706771",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract confirming PTHrP stimulates prostate cancer cell growth via EGFR/Src-mediated androgen receptor stabilization."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0553",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports that PTHrP stimulates prostate cancer cell growth, though Peat loosely writes 'the PTH stimulates the growth and invasiveness of prostate cancer (DaSilva, et al., 2009)'—conflating PTH with PTHrP and attributing its tumor-promoting effect to PTH-like calcium signaling rather than DaSilva's EGFR/Src androgen-receptor stabilization mechanism (and DaSilva did not study breast cancer)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3740",
+      "doi": null,
+      "pmid": "8321185",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8321185/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Kanbara Y et al. (1993, Nihon Geka Gakkai Zasshi 94(5):478-84; PMID 8321185; year misprinted as 1994 in Peat's text). Confirms PTHrP is the main factor of humoral hypercalcemia of malignancy with PTH-like actions on renal/osteoblast membranes and Ca/Pi fluxes, and reports 100% PTHrP immunostaining positivity in breast cancers exhibiting mammographic calcification vs mostly negative staining without calcification.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 8321185",
+          "result_count": 1,
+          "summary": "Retrieved English PubMed abstract confirming PTHrP's role in HHM and strong association with mammographic breast cancer calcifications."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0553",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports Peat's assertions that PTHrP mediates humoral hypercalcemia of malignancy with PTH-like renal/osteoblast actions and is strongly associated with calcification in breast cancer."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3741",
+      "doi": "10.1038/bjc.1996.338",
+      "pmid": "8688322",
+      "pmcid": "PMC2074563",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8688322/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Kurebayashi J, Kurosumi M, Sonoo H (1996, Br J Cancer 74(2):200-7; PMID 8688322, PMCID PMC2074563). Established human ER+/PR+ breast cancer cell line KPL-3C from a patient with humoral hypercalcemia of malignancy (HHM); confirmed PTHrP is the primary mediator of HHM and showed KPL-3C xenografts stably secrete PTHrP and form breast-cancer-like microcalcifications in nude mice.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Kurebayashi[au] AND \"KPL-3C\" AND 1996[dp]",
+          "result_count": 1,
+          "summary": "Resolved PMID 8688322, DOI 10.1038/bjc.1996.338, PMCID PMC2074563, and abstract confirming PTHrP-secreting breast cancer xenografts form microcalcifications."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0553",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports PTHrP's established role as the main cause of humoral hypercalcemia of malignancy and its link to microcalcifications in breast cancer."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3742",
+      "doi": null,
+      "pmid": "1271389",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/1271389/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Denko CW, Whitehouse MW (1976, J Rheumatol 3(1):54-62; PMID 1271389). Demonstrated that localized paw injections of microcrystalline calcium salts (pyrophosphate, triphosphate, oxalate, tartrate) in rats induce both local swelling and systemic inflammatory biochemical changes (reduced serum albumin and thiols, prolonged barbiturate sleep time).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 1271389",
+          "result_count": 1,
+          "summary": "Retrieved PubMed abstract confirming microcrystalline calcium salts induce local and systemic inflammation in rats."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0553",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports Peat's inline sub-claim in milk p42 that microscopic calcium crystals provoke inflammation (contextual to PTHrP-associated breast microcalcifications, though it does not study PTHrP or cancer itself)."
+        }
+      ]
+    }
+  ]
+}

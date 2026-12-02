@@ -1,0 +1,1046 @@
+{
+  "sources": [
+    {
+      "source_id": "SRC-0659",
+      "doi": "10.1016/j.jsbmb.2005.02.014",
+      "pmid": "15908197",
+      "pmcid": "PMC1974841",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/15908197/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Campagnoli C, Clavel-Chapelon F, Kaaks R, Peris C, Berrino F (2005, J Steroid Biochem Mol Biol 96(2):95-108; PMID 15908197). Review concluding that adding synthetic progestins (MPA, 19-nortestosterone derivatives) to estrogen in HRT—especially continuous-combined regimens—increases breast cancer risk vs estrogen alone, whereas cyclic natural progesterone did not affect BC risk in a recent cohort (E3N). Attributes the synthetic-progestin risk increase to regimen (blocking cyclic epithelial sloughing) and non-progesterone-like hepatocellular/metabolic actions (decreased insulin sensitivity, higher IGF-I activity, lower SHBG) potentiating estrogen-driven proliferation.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 15908197",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract, DOI 10.1016/j.jsbmb.2005.02.014, and PMCID PMC1974841."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0516",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Non-adversarial bibliography citation in estrogen-progesterone-cancer (ref 21, abstract partially quoted verbatim). Accurately supports the distinction in combined-HRT breast cancer risk between synthetic progestins and cyclic natural progesterone, but Peat extrapolates far beyond Campagnoli et al.'s review—which attributes synthetic progestin risk to continuous regimen effects and hepatocellular metabolic potentiation (insulin resistance, IGF-I, lower SHBG)—to claim synthetic progestins are anti-progesterone, chromosome-damaging, or teratogenic."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0676",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "IARC Monographs Supplement 7 (1987, Overall Evaluations of Carcinogenicity: An Updating of IARC Monographs Volumes 1 to 42). Evaluated progestins including medroxyprogesterone acetate (MPA) and natural progesterone. For MPA: inadequate evidence in humans, sufficient evidence in experimental animals (mammary tumors in dogs/mice), induced sister chromatid exchanges in mouse cells in vitro, Group 2B (possibly carcinogenic to humans). For natural progesterone: no adequate human data, sufficient evidence in experimental animals (ovarian, uterine, mammary tumors in mice; mammary nodules in dogs), did not damage chromosomes, Group 2B.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"IARC\" \"Supplement 7\" 1987 \"medroxyprogesterone acetate\" OR \"progesterone\" carcinogenicity chromosomes",
+          "result_count": 5,
+          "summary": "Verified IARC Supplement 7 (1987) WHO/INCHEM evaluation summaries for both medroxyprogesterone acetate (Group 2B; mouse in vitro SCE) and progesterone (Group 2B)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0516",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Partially adversarial citation. In estrogen-progesterone-cancer p.25 Peat non-adversarially and accurately summarizes IARC Supplement 7's entry for medroxyprogesterone acetate (inadequate human evidence, sufficient animal evidence, Group 2B, slightly generalizing in vitro mouse sister chromatid exchange as 'can damage chromosomes'); in p.26 Peat explicitly cites IARC's parallel Group 2B listing of natural progesterone as an adversarial citation to argue IARC wrongly conflated progesterone with synthetic progestins."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0686",
+      "doi": "10.1007/BF00666353",
+      "pmid": "8123867",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8123867/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Kordon EC, Molinolo AA, Pasqualini CD, Charreau EH, Pazos P (1993, Breast Cancer Res Treat 28(1):29-39; PMID 8123867). Implanted 136 virgin female BALB/c mice with natural progesterone pellets (60 mg total, Group 1), low-dose MPA pellets (60 mg total, Group 2), or high-dose MPA (160 mg total, Group 3). At 20 months, actuarial mammary carcinoma incidence was 28% (9/44) with natural progesterone (67% infiltrating lobular, progestin-independent), 58% (18/45) with low-dose MPA (86% ductal, progestin-dependent), and 98% (34/47) with high-dose MPA. Concluded that BOTH natural progesterone and MPA induce mammary carcinomas in BALB/c mice via different carcinogenic pathways.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Kordon[au] AND 1993[dp] AND medroxyprogesterone",
+          "result_count": 1,
+          "summary": "Retrieved exact PubMed record and full abstract for Kordon et al. 1993 (PMID 8123867, DOI 10.1007/BF00666353)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0516",
+          "citation_fidelity": "misrepresents",
+          "contradiction_axis": "none",
+          "fidelity_note": "Adversarial citation in estrogen-progesterone-cancer (Peat explicitly attacks OEHHA's reliance on Kordon et al. 1993 as lacking an untreated control group and contrasts it with Aldaz 1996). However, Peat selectively reports only the MPA tumor rates (58% and 98%) in p.123 and glosses Group 1 as merely 'the fewest tumors' in the body text while omitting that natural progesterone alone induced infiltrating mammary carcinomas in 28% (9/44) of virgin BALB/c mice and that the authors explicitly concluded natural progesterone itself is carcinogenic in this model via a pathway distinct from MPA."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0699",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "IARC Monographs on the Evaluation of the Carcinogenic Risk of Chemicals to Humans, Volume 21 (1979, Sex Hormones II), pages 491-515: 'Progesterone' monograph. Evaluated natural progesterone alone, concluding that animal studies showed increased ovarian, uterine, and mammary tumors in mice (limited evidence in animals) and no adequate human epidemiological data were available. (Medroxyprogesterone acetate is evaluated separately in Vol. 21 on pp. 417-429, not pp. 491-515.)",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"IARC Monographs\" \"Volume 21\" \"491\" \"Progesterone\" \"sufficient evidence\" OR \"Volume 6\" \"135\" \"Progesterone\" site:iarc.who.int OR site:inchem.org OR site:ncbi.nlm.nih.gov",
+          "result_count": 4,
+          "summary": "Confirmed Vol. 21 pp. 491-515 is the IARC monograph on natural Progesterone (not MPA) via WHO/INCHEM summaries."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0516",
+          "citation_fidelity": "misrepresents",
+          "contradiction_axis": "none",
+          "fidelity_note": "Adversarial citation listed under 'REFERENCES from IARC and OEHHA' in estrogen-progesterone-cancer (ref 3) as part of Peat's critique of IARC/OEHHA classifying natural progesterone as a carcinogen. Note also a citation mismatch: p.25 cites two IARC monographs (1974 and 1979) as supporting evidence for MPA, whereas the exact page range listed in ref 3 (Vol. 21, pp. 491-515) is the monograph on natural progesterone (which reported mouse mammary/ovarian/uterine tumors), not MPA."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0700",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "IARC Monographs on the Evaluation of the Carcinogenic Risk of Chemicals to Man, Volume 6 (1974, Sex Hormones), pages 135-146: 'Progesterone' monograph. Initial IARC evaluation reporting that progesterone administered alone increased ovarian, uterine, or mammary tumor incidence in mice and modified chemical carcinogenesis, with no adequate human data. (Medroxyprogesterone acetate appears separately in Vol. 6 on pp. 157-163.)",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"IARC Monographs\" \"Volume 21\" 1979 \"491-515\" OR \"Volume 6\" 1974 \"135-146\" progesterone medroxyprogesterone",
+          "result_count": 4,
+          "summary": "Confirmed Vol. 6 pp. 135-146 is the IARC 1974 monograph on natural Progesterone via WHO/INCHEM summaries."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0516",
+          "citation_fidelity": "misrepresents",
+          "contradiction_axis": "none",
+          "fidelity_note": "Adversarial citation listed under 'REFERENCES from IARC and OEHHA' in estrogen-progesterone-cancer (ref 4) critiquing IARC's progesterone classification. As with SRC-0699, p.25 cites the 1974 monograph under MPA's supporting evidence, whereas pp. 135-146 is actually the Volume 6 monograph evaluating natural progesterone."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0703",
+      "doi": "10.1093/carcin/17.9.2069",
+      "pmid": "8824536",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8824536/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Aldaz CM, Liao QY, LaBate M, Johnston DA (1996, Carcinogenesis 17(9):2069-2072; PMID 8824536). Tested combined MPA + DMBA mammary carcinogenesis in CD2F1 mice. Reported that MPA alone did not produce mammary tumors in CD2F1 mice, but MPA strongly accelerated development and increased incidence/multiplicity of DMBA-induced mammary tumors (P<0.0001; latency 99 +/- 51 days), consistent with MPA expanding proliferating target cells at risk for carcinogen mutation rather than acting as a direct mutagen.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"Medroxyprogesterone acetate accelerates the development and increases the incidence of mouse mammary tumors\"",
+          "result_count": 2,
+          "summary": "Retrieved exact PubMed record and full abstract for Aldaz et al. 1996 (PMID 8824536)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0516",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Non-adversarial explicit citation in estrogen-progesterone-cancer p.124. Peat accurately quotes verbatim that controversy exists over MPA and that 'MPA by itself did not produce any mammary tumors' in CD2F1 mice, but omits the paper's main conclusion that MPA powerfully promoted DMBA-induced mammary carcinogenesis (P<0.0001) by expanding target epithelial cells rather than via direct chromosomal mutagenesis."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0740",
+      "doi": "10.1126/science.96.2494.358",
+      "pmid": "17843907",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/17843907/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Author-year inline citation ('Hans Selye, 1942') with no specific article title or journal in bibliography. PubMed indexes Selye & Masson (1942, Science 96(2494):358, PMID 17843907, 'Additional steroids with luteoid activity', no abstract) and Selye (1942, Can Med Assoc J, PMID 20322632, no abstract), while secondary historical records confirm Selye (1942, Endocrinology 30(3):437-453, 'Correlations between the chemical structure and the pharmacological actions of the steroids'). Neither abstract nor digitized full text confirming oral progesterone retention of 'full biological activity' was retrievable.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Selye[au] AND 1942[dp]",
+          "result_count": 2,
+          "summary": "Retrieved metadata-only MEDLINE entries PMID 17843907 (Science 1942) and PMID 20322632 (CMAJ 1942); neither has an abstract."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Selye\" 1942 \"oral\" \"Endocrinology\" OR \"J. Pharmacol\" OR \"Proc. Soc. Exp. Biol\" progesterone OR steroid \"per os\" OR \"orally\"",
+          "result_count": 7,
+          "summary": "Confirmed Selye (1942) Endocrinology 30(3):437-453 structure-activity monograph; full text paywalled and oral steroid retention data not directly retrieved."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0529",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Vague author-year inline citation ('Hans Selye, 1942') with no bibliography entry; 1942 Selye papers lack PubMed abstracts and open full text (metadata_only), so Peat's claim about what Selye demonstrated for oral steroids cannot be directly verified from the cited text."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0741",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Djerassi C (1984), 'The making of the pill', Science 84 (magazine), Vol. 5, No. 9, pp. 127-129. Popular-science historical retrospective by the chemist who synthesized norethindrone at Syntex; confirmed bibliographically via university citations, but neither abstract nor digitized full text is publicly retrievable to verify Peat's quoted passage.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Djerassi\" \"The making of the pill\" \"Science 84\" 1984 \"127\" OR \"until the middle 1940s\" progesterone",
+          "result_count": 4,
+          "summary": "Confirmed bibliographic details (Science 84, Vol 5 Issue 9, pp. 127-129, 1984); digitized full text not publicly retrievable."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0529",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "1984 magazine article (Science 84) confirmed bibliographically only (metadata_only); digitized full text unavailable to verify verbatim quotation or broader context."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0742",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Kehl R (1952), Les Glandes Endocrines, Presses Universitaires de France ('Que sais-je?' No. 523), Paris. French introductory endocrinology monograph confirmed via bibliographic listings; no digitized full text or abstract is publicly retrievable.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Kehl\" \"Les Glandes Endocrines\" 1952 \"Presses Universitaires\" OR \"Stokes\" \"Energy depletion, calcium and the cytoskeleton\" \"Horrocks\" 1990",
+          "result_count": 4,
+          "summary": "Confirmed book bibliographic metadata (Raymond Kehl, PUF, 1952, Que sais-je? No. 523); full text not retrievable."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0529",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "1952 French print monograph confirmed bibliographically only without digitized full text (metadata_only)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0743",
+      "doi": "10.1056/NEJM198201143060215",
+      "pmid": "7053477",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7053477/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Grant JA, Bilodeau PA, Guernsey BG, Gardner FH (1982, N Engl J Med 306(2):108; PMID 7053477, DOI 10.1056/NEJM198201143060215), 'Unsuspected benzyl alcohol hypersensitivity.' Correspondence indexed on PubMed without an abstract and behind the NEJM paywall.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"Unsuspected benzyl alcohol hypersensitivity\"",
+          "result_count": 1,
+          "summary": "Confirmed PubMed metadata and DOI (PMID 7053477); no abstract indexed."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Feasby\" \"Neurotoxicity of bacteriostatic water\" 1983 \"New England Journal of Medicine\" OR \"Grant\" \"Unsuspected benzyl alcohol hypersensitivity\" 1982 \"New England Journal of Medicine\"",
+          "result_count": 3,
+          "summary": "Confirmed NEJM correspondence details; full letter text paywalled."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0523",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "1982 NEJM correspondence indexed on PubMed without an abstract and paywalled (metadata_only); cannot directly verify case details or whether progesterone/penicillin misattribution was reported."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0744",
+      "doi": "10.1056/NEJM198304213081614",
+      "pmid": "6687625",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/6687625/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Feasby TE, Hahn AF, Gilbert JJ (1983, N Engl J Med 308(16):966-967 [Peat typoed issue '(6)']; PMID 6687625, DOI 10.1056/NEJM198304213081614), 'Neurotoxicity of bacteriostatic water.' Indexed on PubMed without an abstract and paywalled. (Note: the same authors' full 1983 Neurology article, PMID 6688295, confirms paraparesis after intrathecal chemotherapy diluted in 1.5% benzyl alcohol bacteriostatic water.)",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Feasby[au] AND 1983[dp] AND \"bacteriostatic water\"",
+          "result_count": 2,
+          "summary": "Confirmed NEJM letter PMID 6687625 (no abstract) alongside authors' related Neurology paper PMID 6688295."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0523",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Cited 1983 NEJM letter (PMID 6687625) lacks a PubMed abstract and full text is paywalled (metadata_only); scored unretrievable per source-first rules (though the authors' companion 1983 Neurology report PMID 6688295 documents intrathecal 1.5% benzyl alcohol neurotoxicity)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0745",
+      "doi": "10.1016/0041-008x(71)90315-2",
+      "pmid": "5542834",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/5542834/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Kimura ET, Darby TD, Krause RA, Brondyk HD (1971, Toxicol Appl Pharmacol 18(1):60-68; PMID 5542834, DOI 10.1016/0041-008x(71)90315-2), 'Parenteral toxicity studies with benzyl alcohol.' PubMed record carries no abstract and Elsevier full text is paywalled (secondary toxicological summaries cite rapid IV rat LD50 ~314 mg/kg, dog MLD 0.83-1.06 g/kg, and a 38-fold safety factor for a 30 mL 0.9% BA vial [270 mg] in a 50 kg adult).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "1971[dp] AND \"Toxicol Appl Pharmacol\"[ta] AND 18[vi] AND 60[pg]",
+          "result_count": 1,
+          "summary": "Confirmed MEDLINE record and DOI for Kimura et al. 1971 (PMID 5542834); no PubMed abstract."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Kimura\" \"Darby\" \"Krause\" \"Brondyk\" 1971 \"Parenteral toxicity studies with benzyl alcohol\" LD50 OR safe dose OR \"Toxicol Appl Pharmacol\"",
+          "result_count": 4,
+          "summary": "Confirmed citation details and secondary toxicological summaries; original 1971 paper paywalled."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0523",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "1971 Toxicology and Applied Pharmacology paper lacks a PubMed abstract and primary full text is paywalled (metadata_only), preventing direct primary verification of Peat's 'safe systemic dose' comparison."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0746",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Unspecified edition/page citation to the Physician's Desk Reference (PDR) in progesterone-deceptions p.6 ('The Physician's Desk Reference warned of possible allergic reactions to progesterone'). Current FDA Progesterone Injection USP labeling (which PDR reproduces) lists 10% benzyl alcohol preservative and contraindications/warnings for hypersensitivity to progesterone, benzyl alcohol, and sesame oil, but the exact historical PDR edition Peat read cannot be retrieved.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Physician's Desk Reference\" \"progesterone in oil\" \"benzyl alcohol\" OR \"allergic\" OR FDA progesterone injection label \"10% benzyl alcohol\"",
+          "result_count": 4,
+          "summary": "Confirmed modern FDA Progesterone Injection USP labeling includes 10% benzyl alcohol and allergic/anaphylactoid warnings; no specific historical PDR edition/page cited by Peat."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0523",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "No edition, year, product entry, or page number provided for the Physician's Desk Reference (metadata_only), so the exact historical text Peat referenced could not be retrieved."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0748",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "White A, editor (1951), Symposium on Steroids in Experimental and Clinical Practice, The Blakiston Co., New York, p. 401 (proceedings of the First Annual Steroid Conference, Cuernavaca, Jan 1951; includes Hertz et al. pp. 366-374 on massive progesterone doses in cervical cancer). Book metadata verified via medical library records, but page 401 full text is not digitized/retrievable online.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Symposium on Steroids in Experimental and Clinical Practice\" White 1951 \"Hertz\" progesterone OR \"Carl Djerassi\" \"The making of the pill\" \"Science 84\"",
+          "result_count": 9,
+          "summary": "Confirmed book bibliographic record and Roy Hertz's chapter on massive progesterone dosing in the 1951 symposium; p. 401 discussion text not retrievable."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0532",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "1951 print symposium proceedings confirmed bibliographically only; p. 401 full text is not retrievable online (metadata_only), and note that even if Hertz discussed high progesterone doses, Peat's comparative potency claims for tocopherol-dissolved progesterone are entirely his own uncited assertions."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0841",
+      "doi": "10.1007/s11897-004-0025-4",
+      "pmid": "16036025",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/16036025/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Weber KT (2004, Curr Heart Fail Rep 1(2):51-56; PMID 16036025). Review summarizing RALES (spironolactone) and EPHESUS (eplerenone), concluding aldosterone receptor antagonism with ACE inhibitors and loop diuretics is a 'most effective strategy' for reducing all-cause and cardiovascular mortality and morbidity in symptomatic heart failure, detailing aldosterone-driven Na+ retention, K+/Mg2+ loss, intracellular Ca2+ loading, endothelial dysfunction, and local cardiovascular tissue repair/fibrosis. Does not mention progesterone.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 16036025",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract and DOI 10.1007/s11897-004-0025-4."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0566",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Non-adversarial bibliography-inferred reference in water (ref 73) and salt (ref 100). Accurately supports aldosterone's cardiorenal pathophysiology and the clinical efficacy of mineralocorticoid receptor antagonism in heart failure, but never mentions natural progesterone and instead highlights the robust mortality benefit of synthetic MRAs (spironolactone and eplerenone), offering zero support for Peat's claim that synthetic anti-aldosterone drugs are 'poor/inferior imitations' of progesterone."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1314",
+      "doi": "10.1074/jbc.M411869200",
+      "pmid": "15774474",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/15774474/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Martens GA, Cai Y, Hinke S, Stangé G, Van de Casteele M, Pipeleers D (2005, J Biol Chem 280(21):20389-20396; PMID 15774474). In purified rat pancreatic beta-cells cultured in vitro, glucose up to 20 mM did not stimulate H2O2 or superoxide production and instead concentration-dependently suppressed superoxide/H2O2 formation (major effect between 0 and 5 mM) parallel to rising NAD(P)H, reducing low-glucose complex-I-derived ROS and apoptosis. Concluded beta-cells require basal nutrients maintaining mitochondrial NADH to prevent low-glucose ROS apoptosis.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 15774474",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract and DOI 10.1074/jbc.M411869200."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0684",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Non-adversarial explicit citation in glucose-sucrose-diabetes. Accurately cites the core in vitro finding that glucose (especially 0-5 mM up to 20 mM) suppressed complex I superoxide formation in isolated rat beta-cells, but Peat extrapolates an acute in vitro glucose-deprivation experiment into a broad claim that dietary sugar protects against human diabetes and reverses diabetic beta-cell destruction."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1315",
+      "doi": "10.1134/s0006297908020053",
+      "pmid": "18298370",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/18298370/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Isaev NK, Stelmashook EV, Dirnagl U, Plotnikov EY, Kuvshinova EA, Zorov DB (2008, Biochemistry (Mosc) 73(2):149-155; PMID 18298370). Demonstrated that glucose deprivation induces mitochondrial superoxide/ROS production in cultured rat cerebellar granule neurons via potential-dependent mitochondrial Ca2+ overload and loss of membrane potential, attenuated by pyruvate, BAPTA, ruthenium red, or ETC inhibitors.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 18298370",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract and DOI 10.1134/s0006297908020053."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0684",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Non-adversarial explicit citation in glucose-sucrose-diabetes specifically for the sub-claim that glucose deprivation increases mitochondrial superoxide production in brain cells (cerebellar granule neurons); accurately reflects the abstract's in vitro finding."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1316",
+      "doi": "10.1055/s-0029-1210861",
+      "pmid": "2528469",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/2528469/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Hartmann K, Besch W, Zühlke H (1989, Exp Clin Endocrinol 93(2-3):225-230; PMID 2528469). Neonatal mice given lower-dose streptozotocin developed adult male diabetes with 70% spontaneous recovery by 15 weeks (pancreatic insulin rising from <10% to 30% of control). After higher-dose STZ, both sexes became hyperglycemic with lower spontaneous recovery, which was increased by pregnancy in female mice. Did not investigate progesterone or glucose-vs-fat oxidation mechanisms.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 2528469",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract and DOI 10.1055/s-0029-1210861."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0684",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Non-adversarial explicit citation in glucose-sucrose-diabetes. Accurately reports Hartmann et al.'s empirical rodent findings (spontaneous recovery after low-dose neonatal STZ and enhanced recovery during pregnancy), but Peat extrapolates an unsupported mechanism—attributing pregnancy recovery to progesterone favoring glucose oxidation over fat oxidation—which Hartmann et al. never tested or proposed."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1317",
+      "doi": "10.1152/ajpendo.00569.2007",
+      "pmid": "18230696",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/18230696/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Jetton TL, Everill B, Lausier J, Roskens V, Habibovic A et al. (2008, Am J Physiol Endocrinol Metab 294(4):E679-E687; PMID 18230696). Mild IV glucose infusion maintaining normoglycemia for 96 h in healthy Sprague-Dawley rats elevated beta-cell mass >2.5-fold by 48 h without increased beta-cell proliferation, accompanied by increased numbers of small insulin+ clusters/islets and activated Akt/PKB and Pdx1 expression in common duct epithelium and endocrine clusters, suggesting Akt-regulated survival and neogenesis from epithelial precursors.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 18230696",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract and DOI 10.1152/ajpendo.00569.2007."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0684",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Non-adversarial explicit citation in glucose-sucrose-diabetes. Accurately summarizes the 4-day normoglycemic mild glucose infusion result (>2.5-fold beta-cell mass increase without proliferation) in normal rats, but extrapolates this acute non-diabetic rodent experiment to argue that dietary sugar can rapidly cure clinical diabetes and validate Zajicek's 'streaming' pancreas hypothesis."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2049",
+      "doi": "10.1016/0895-4356(95)00547-1",
+      "pmid": "8676189",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8676189/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Concatenated osteoporosis ref 28. Header paper is Danielsen R, Sigvaldason H, Thorgeirsson G, Sigfússon N (1996, J Clin Epidemiol 49(3):383-387; PMID 8676189), showing aortic calcification on chest X-ray is more prevalent in women (8% vs 1.7%) and associated with age, hypertension, blood sugar, cholesterol, smoking, and CAD mortality (unrelated to epilepsy). The third concatenated paper—explicitly cited inline by Peat in osteoporosis p.28 for CLM-0547—is Jacono JJ & Robertson JM (1987, Epilepsia 28(5):571-577; PMID 3653063, DOI 10.1111/j.1528-1157.1987.tb03690.x), which confirmed a negative correlation between serum estrogen and ionized Ca2+ in 15 institutionalized women with primary generalized epilepsy, BUT found that FEWER seizures occurred at midcycle when estrogen was elevated and serum ionized Ca2+ was decreased, concluding this reflected a previously unreported protective (anticonvulsant) hypothalamo-hypophyseal negative feedback effect.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Danielsen[au] AND 1996[dp] AND \"aortic calcification\"",
+          "result_count": 1,
+          "summary": "Retrieved Danielsen et al. 1996 (PMID 8676189) full abstract."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"The effects of estrogen, progesterone, and ionized calcium on seizures\"",
+          "result_count": 1,
+          "summary": "Retrieved Jacono & Robertson 1987 (PMID 3653063) full abstract showing FEWER seizures when estrogen was high and ionized Ca2+ was low."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0547",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "phenomenon",
+          "fidelity_note": "Non-adversarial explicit inline citation in osteoporosis p.28 ('Several studies (e.g., Jacono and Robertson, 1987) suggest that abnormal calcium regulation is involved in epilepsy') linked within CLM-0547's thesis that abnormal/excitotoxic calcium regulation drives epilepsy while estrogen lowers serum calcium and progesterone protects. In direct contradiction, Jacono & Robertson (1987, PMID 3653063, embedded in ref 28) found the opposite clinical direction: in 15 women with primary generalized epilepsy, FEWER seizures occurred at midcycle when serum estrogen was elevated and serum ionized Ca2+ was decreased, interpreting this as an anticonvulsant protective effect rather than hypocalcemic/estrogenic seizure provocation. (The header reference Danielsen 1996, PMID 8676189, studies aortic calcification and does not address epilepsy or neurodegeneration.)"
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2397",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Stokes BT, Li Q, Altschuld RA, Batten BE, Anderson DK (1990), 'Energy depletion, calcium and the cytoskeleton: A model for trophic intervention', pp. 279-292 in Trophic Factors and the Nervous System, edited by Horrocks LA et al., Raven Press, New York. Book chapter confirmed bibliographically; full chapter text not publicly retrievable online.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Kehl\" \"Les Glandes Endocrines\" 1952 \"Presses Universitaires\" OR \"Stokes\" \"Energy depletion, calcium and the cytoskeleton\" \"Horrocks\" 1990",
+          "result_count": 4,
+          "summary": "Confirmed book chapter bibliographic record (Raven Press, 1990, pp. 279-292); full text not retrievable."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0547",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "1990 edited book chapter confirmed bibliographically only without publicly retrievable abstract or full text (metadata_only)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2398",
+      "doi": "10.1007/BF00944393",
+      "pmid": "7623785",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7623785/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Günther T, Vormann J, Höllriegl V (1995, Mol Cell Biochem 144(2):141-145; PMID 7623785). In primary cultured rat hepatocytes, decreasing extracellular Mg2+ enhanced iron-dependent lipid peroxidation (MDA accumulation and oxygen free radical formation), which was completely prevented by the iron chelator desferrioxamine. Did not study neurons, excitotoxicity, calcium overload, or neurodegenerative diseases.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Gunther[au] AND 1995[dp] AND \"lipid peroxidation\" AND hepatocytes",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract for Günther et al. 1995 (PMID 7623785)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0547",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Non-adversarial reference in alzheimers2 (ref 48). Confirms magnesium deficiency promotes iron-dependent lipid peroxidation in cultured rat hepatocytes, which Peat extrapolates to neuronal excitotoxic calcium overload and Alzheimer's therapy."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2399",
+      "doi": "10.1007/BF02960910",
+      "pmid": "8534318",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8534318/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Farooqui AA, Wells K, Horrocks LA (1995, Mol Chem Neuropathol 25(2-3):155-173; PMID 8534318). Review proposing that overstimulation of excitatory amino acid (EAA) receptors coupled to phospholipases/lipases drives abnormal calcium homeostasis, membrane glycerophospholipid degradation (arachidonate release), and accumulation of free fatty acids, prostaglandins, and lipid peroxides contributing to Alzheimer's neurodegeneration.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Farooqui[au] AND 1995[dp] AND \"Mol Chem Neuropathol\"[ta]",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract for Farooqui et al. 1995 (PMID 8534318)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0547",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Non-adversarial reference in alzheimers2 (refs 63/72, abstract quoted verbatim). Directly supports Peat's sub-claim linking excitatory amino acid receptor overstimulation, abnormal calcium homeostasis, phospholipid breakdown, and lipid peroxidation in Alzheimer's neurodegeneration."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2400",
+      "doi": "10.1159/000420144",
+      "pmid": "1959348",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/1959348/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Fujita T (1991, Contrib Nephrol 90:206-211; PMID 1959348), 'Calcium, parathyroids and aging.' Review proposing that calcium deficiency stimulates PTH secretion, paradoxically raising soft-tissue and intracellular calcium ('calcium paradox') with aging, and that blunting of extra-/intracellular calcium gradients accompanies cell dysfunction/death and age-related diseases (hypertension, diabetes, dementia), improvable by absorbable calcium supplementation.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Fujita[au] AND 1991[dp] AND \"Contrib Nephrol\"[ta]",
+          "result_count": 2,
+          "summary": "Retrieved exact PubMed record and full abstract for Fujita 1991 (PMID 1959348)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0547",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Non-adversarial explicit citation in alzheimers2 p.2-3. Accurately represents Fujita's thesis that rising intracellular calcium accompanies cell death and age-associated diseases including dementia."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2401",
+      "doi": "10.1159/000420144",
+      "pmid": "1959348",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/1959348/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Duplicate parsed record of Fujita T (1991, Contrib Nephrol 90:206-211; PMID 1959348, same paper as SRC-2400). Proposes that PTH-mediated blunting of the extracellular-to-intracellular calcium gradient drives intracellular calcium overload in aging, cell death, hypertension, diabetes, and dementia.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Fujita[au] AND 1991[dp] AND \"Contrib Nephrol\"[ta]",
+          "result_count": 2,
+          "summary": "Matched duplicate record to Fujita 1991 (PMID 1959348)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0547",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Duplicate citation record of Fujita (1991, PMID 1959348); accurately supports the quoted intracellular-calcium-and-aging thesis from alzheimers2 p.2-3."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2609",
+      "doi": "10.1016/0960-0760(93)90024-q",
+      "pmid": "8439520",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8439520/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Iwahashi K, Kawai Y, Suwaki H, Hosokawa K, Ichikawa Y (1993, J Steroid Biochem Mol Biol 44(2):163-169 [Peat misspelled 'Iwaharhi' and '163-4']; PMID 8439520). Immunohistochemical localization of cytochrome P-450(21) (21-hydroxylase, P-450XXIA1) in adult rat brain, primarily in the tractus reticulothalamicus and ascending fibers, concluding that deoxycorticosterone (DOC) or its derivatives could be implicated in regulating consciousness and inducing anesthesia. Does not examine pregnenolone or brain detoxification.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"A localization study of the cytochrome\" AND Iwahashi[au]",
+          "result_count": 2,
+          "summary": "Retrieved exact PubMed record and full abstract for Iwahashi et al. 1993 (PMID 8439520)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0676",
+          "citation_fidelity": "misrepresents",
+          "contradiction_axis": "none",
+          "fidelity_note": "Non-adversarial explicit citation in multiple-sclerosis p.0 claiming 'a central role for pregnenolone and progesterone in the regulation of consciousness (18), and possibly in the brain's detoxifying system.' Iwahashi et al. (1993) actually localized steroid 21-hydroxylase (CYP21) in rat reticulothalamic fibers and implicated deoxycorticosterone (DOC) or its derivatives—not pregnenolone—in consciousness/anesthesia, and did not address brain detoxification."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2615",
+      "doi": "10.1111/j.1600-0404.1976.tb04363.x",
+      "pmid": "973554",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/973554/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Bäckström T (1976, Acta Neurol Scand 54(4):321-347; PMID 973554). Studied 9 menstrual cycles in 7 women with partial epilepsy; in 6 ovulatory cycles, secondary generalized seizures correlated positively with plasma estrogen/progesterone ratio and negatively with plasma progesterone, while 3 anovulatory cycles had increased seizures on high-estrogen days. (Ref 12 in epilepsy-progesterone also concatenates Bäckström et al. 1984, Acta Neurol Scand 69(4):240-248, PMID 6430018, where 2-h IV progesterone infusion decreased interictal EEG spike frequency in 4/7 women with partial epilepsy, potentially confounded by somnolence in 2 patients.)",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Backstrom[au] AND 1976[dp] AND \"Acta Neurol Scand\"[ta]",
+          "result_count": 1,
+          "summary": "Retrieved Bäckström 1976 (PMID 973554) full abstract."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Backstrom[au] AND 1984[dp] AND progesterone",
+          "result_count": 3,
+          "summary": "Retrieved Bäckström et al. 1984 (PMID 6430018) full abstract on acute IV progesterone EEG spike infusion."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0530",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Non-adversarial bibliography-inferred citation in epilepsy-progesterone (ref 12). Accurately reflects hormonal seizure correlations (1976) and acute 2-hour IV progesterone reduction of interictal EEG spikes in 4/7 women (1984), but Peat extrapolates small observational/acute EEG data into broad clinical seizure control, monotherapy replacement of conventional AEDs, and pregnancy safety."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2616",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Herkes GK (1995), 'Drug treatment of catamenial epilepsy', CNS Drugs 3(4):260-266. Not indexed in PubMed/MEDLINE; bibliographic metadata confirmed via Ovid/Semantic Scholar summaries indicating a clinical review of catamenial epilepsy pharmacology (standard AEDs, intermittent benzodiazepines/acetazolamide, and adjunctive progesterone), but official abstract/full text is paywalled and not directly retrieved.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Herkes[au] AND catamenial",
+          "result_count": 0,
+          "summary": "Not indexed in PubMed."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Herkes\" \"Drug treatment of catamenial epilepsy\" \"10.2165\" OR \"CNS Drugs\" 1995 \"260\" site:link.springer.com OR site:pubmed.ncbi.nlm.nih.gov",
+          "result_count": 5,
+          "summary": "Confirmed bibliographic details (CNS Drugs 1995;3(4):260-266); official abstract/full text paywalled."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0530",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "1995 CNS Drugs review not indexed in PubMed and full text/official abstract paywalled (metadata_only)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2617",
+      "doi": "10.1016/s0022-3476(73)80529-3",
+      "pmid": "4757534",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/4757534/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Concatenated epilepsy-progesterone ref 17 headed by Zimmerman AW, Holden KR, Reiter EO, Dekaban AS (1973, J Pediatr 83(6):959-963; PMID 4757534, DOI 10.1016/s0022-3476(73)80529-3), 'Medroxyprogesterone acetate in the treatment of seizures associated with menstruation' (also appends Mattson 1981, Rosenfield 1983, Valenzuela 1995, Standley 1995, Simonato 1994, and Timiras & Hill 1980). Primary header record Zimmerman 1973 lacks a PubMed abstract and full text is paywalled (note also by title it studied synthetic MPA, not natural progesterone).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 4757534",
+          "result_count": 1,
+          "summary": "Confirmed PubMed metadata and DOI for Zimmerman et al. 1973 (PMID 4757534); no abstract present."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0530",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Primary cited paper (Zimmerman et al. 1973, PMID 4757534) lacks a PubMed abstract and is paywalled (metadata_only); moreover, by title it evaluated synthetic medroxyprogesterone acetate rather than natural progesterone."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2624",
+      "doi": "10.1212/wnl.45.9.1660",
+      "pmid": "7675223",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7675223/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Concatenated epilepsy-progesterone ref 38 combining Herzog AG (1995, Epilepsia 36(4):323-326, PMID 7607109, no abstract), Herzog AG (1995, Neurology 45(9):1660-1662, PMID 7675223, open-label trial of ADJUNCTIVE natural progesterone in 25 women with catamenial partial/secondary generalized epilepsy: 72% had seizure decline, 54-58% lower frequency, with asthenia/emotional depression in 2/25), and Herzog AG (1991, Epilepsia 32(Suppl 6):S27-S33, PMID 1959509, review concluding natural progesterone and parenteral MPA constitute rational ADJUNCTS to antiseizure therapy in catamenial epilepsy).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Herzog[au] AND (1995[dp] OR 1991[dp]) AND epilepsy AND (progesterone OR hormonal)",
+          "result_count": 4,
+          "summary": "Retrieved Herzog 1995 Neurology (PMID 7675223), Herzog 1991 Epilepsia (PMID 1959509), and Herzog 1995 Epilepsia (PMID 7607109)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0530",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Non-adversarial bibliography-inferred citation in epilepsy-progesterone (ref 38). Herzog (1995, open-label n=25; 1991 review) showed promising seizure reduction only for ADJUNCTIVE progesterone added on top of conventional antiepileptic drugs in catamenial epilepsy (and also endorsed parenteral medroxyprogesterone as an adjunct); Peat extrapolates this open-label adjunctive data to recommend natural progesterone generally and in place of conventional AEDs during pregnancy."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2625",
+      "doi": "10.1111/j.1528-1157.1985.tb05723.x",
+      "pmid": "3158512",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/3158512/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Mattson RH, Cramer JA (1985, Epilepsia 26(Suppl 1):S40-S51; PMID 3158512). Review of epilepsy, sex hormones, and AED interactions. Notes fewer catamenial seizures during the luteal phase and increases when progesterone declines, cites pilot seizure improvement with synthetic medroxyprogesterone acetate, and states that increased seizures during pregnancy are often linked to low antiepileptic drug levels (inadequate dose, altered pharmacokinetics, or noncompliance).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Mattson[au] AND Cramer[au] AND 1985[dp]",
+          "result_count": 2,
+          "summary": "Retrieved full PubMed abstract for Mattson & Cramer 1985 (PMID 3158512)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0530",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Non-adversarial bibliography-inferred citation in epilepsy-progesterone (ref 39). Accurately notes luteal-phase seizure decrease/withdrawal increase, but omits that Mattson & Cramer attributed pregnancy seizure increases primarily to low AED levels and highlighted synthetic medroxyprogesterone acetate rather than advocating natural progesterone monotherapy to replace AEDs in pregnancy."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2635",
+      "doi": "10.1016/0006-8993(93)91448-2",
+      "pmid": "8106124",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8106124/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Taubøll E, Ottersen OP, Gjerstad L (1993, Brain Res 623(2):329-333; PMID 8106124). In vitro rat hippocampal slice immunocytochemical study showing the progesterone metabolite 5alpha-pregnan-3alpha-ol-20-one (allopregnanolone) reduced depolarization-induced release of GABA and, to a lesser extent, glutamate from nerve terminals similarly to phenobarbital.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Tauboll[au] AND 1993[dp] AND \"Brain Res\"[ta]",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract for Taubøll et al. 1993 (PMID 8106124)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0530",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Non-adversarial bibliography-inferred reference in epilepsy-progesterone (ref 1). Demonstrates an in vitro barbiturate-like (phenobarbital-like) presynaptic effect of allopregnanolone in rat hippocampal slices, which Peat extrapolates to clinical antiepileptic monotherapy efficacy of natural progesterone in pregnant women."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3373",
+      "doi": "10.1016/j.amjhyper.2004.06.029",
+      "pmid": "15691616",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/15691616/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Sato A, Hayashi K, Saruta T (2005, Am J Hypertens 18(1):44-49; PMID 15691616). Clinical study showing adding spironolactone (25 mg/d for 12 weeks) to ACE-inhibitor therapy in CKD patients with persistent proteinuria (>0.5 g/d) significantly reduced urinary protein excretion (especially in diabetics) and urinary type IV collagen without BP change, serious hyperkalemia, or adverse events. Never mentions or tests natural progesterone.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 15691616",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract and DOI 10.1016/j.amjhyper.2004.06.029."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0566",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Non-adversarial bibliography-inferred reference in water (ref 57). Supports the renal/antiproteinuric efficacy and safety of synthetic MR blockade (spironolactone) in CKD, but never tests natural progesterone and provides no support for Peat's claim that synthetic MRAs are inferior imitations of progesterone."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3374",
+      "doi": null,
+      "pmid": "144921",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/144921/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Schreiber V, Pribyl T (1977, Physiol Bohemoslov 26(5):385-395; PMID 144921). In rats, the synthetic aldosterone antagonist canrenoate K inhibited estradiol-benzoate-induced adenohypophyseal hypertrophy and serum ceruloplasmin elevation similarly to clomiphene, while potentiating estradiol's effects on uterine weight and testicular weight reduction, concluding the mechanism was non-catatoxic. Does not study progesterone.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 144921",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract for Schreiber & Pribyl 1977 (PMID 144921)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0566",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Non-adversarial bibliography-inferred reference in water (ref 60). Shows selective antiestrogenic pituitary/ceruloplasmin effects of synthetic canrenoate K (while actually potentiating estradiol on rat uterus, unlike progesterone), without testing progesterone or supporting Peat's claim that synthetic MRAs are inferior imitations."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3415",
+      "doi": null,
+      "pmid": "2091879",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/2091879/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Zajicek G, Arber N, Schwartz-Arad D, Ariel I (1990, Diabetes Res 13(3):121-125; PMID 2091879). Pulse-chase [3H]-thymidine autoradiography in 30 young male rats over 120 days; based on shifting labeling indices, authors proposed a 'streaming pancreas' model wherein intercalated duct progenitors become acinar cells that stream at 0.52 um/day into islets to become islet cells.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"Streaming pancreas\" OR (Zajicek[au] AND 1990[dp] AND islet)",
+          "result_count": 5,
+          "summary": "Retrieved exact PubMed record and full abstract for Zajicek et al. 1990 (PMID 2091879)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0684",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Non-adversarial explicit citation in edema-heart-failure-hypertension-sarcopenia p.0. Peat accurately represents Zajicek et al.'s 1990 streaming-pancreas interpretation (duct/acinar cells converting into islet cells), even though subsequent genetic lineage-tracing studies (e.g., Dor et al. 2004) refuted Zajicek's model."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3421",
+      "doi": "10.1002/stem.482",
+      "pmid": "20653050",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/20653050/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Chung CH, Hao E, Piran R, Keinan E, Levine F (2010, Stem Cells 28(9):1630-1638; PMID 20653050). Mouse model combining surgical pancreatic duct ligation (PDL) with chemical beta-cell ablation (alloxan) generated large numbers of neogenic beta-cells within 2 weeks primarily via direct conversion from mature glucagon-secreting alpha-cells. Authors explicitly note mechanistic understanding is still required before eventual clinical translation for diabetes.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 20653050",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract and DOI 10.1002/stem.482."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0684",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Non-adversarial citation in edema-heart-failure-hypertension-sarcopenia (ref 7). Accurately confirms murine alpha-to-beta direct conversion after severe combined PDL + alloxan pancreatic injury, but extrapolates this extreme experimental mouse model toward dietary sugar/hormone curability of human diabetes."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3431",
+      "doi": "10.1177/1470320310397405",
+      "pmid": "21421657",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/21421657/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Gromotowicz A, Szemraj J, Stankiewicz A, Zakrzeska A, Mantur M et al. (2011, J Renin Angiotensin Aldosterone Syst 12(4):430-439; PMID 21421657). Short-term (1-h) aldosterone infusion in Wistar rats enhanced venous thrombosis, shortened bleeding time, increased platelet adhesion, PAI-1, NADPH oxidase, MDA, and H2O2, and reduced NOS/NO; selective synthetic MR antagonist eplerenone partially reduced these prothrombotic and oxidative effects. Does not test progesterone.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 21421657",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract and DOI 10.1177/1470320310397405."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0566",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Non-adversarial bibliography-inferred reference in edema-heart-failure-hypertension-sarcopenia (ref 17). Confirms acute aldosterone prothrombotic/oxidative toxicity in rats and partial protection by eplerenone, without testing natural progesterone or showing synthetic MRAs are inferior to progesterone."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3432",
+      "doi": null,
+      "pmid": "20966505",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/20966505/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Gromotowicz A, Osmólska U, Mantur M, Szoka P, Zakrzeska A et al. (2010, Postepy Hig Med Dosw (Online) 64:471-481; PMID 20966505; Polish review with English PubMed abstract). Reviews aldosterone's prothrombotic, antifibrinolytic, NO-impairing, and oxidative actions in experimental models, noting MR blockade partially diminishes these effects. Does not study or mention progesterone.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 20966505",
+          "result_count": 1,
+          "summary": "Retrieved English PubMed abstract for Gromotowicz et al. 2010 (PMID 20966505)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0566",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Non-adversarial bibliography-inferred reference in edema-heart-failure-hypertension-sarcopenia (ref 18). Supports aldosterone cardiovascular/prothrombotic toxicity, without mentioning progesterone or evaluating synthetic MRA inferiority."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3433",
+      "doi": null,
+      "pmid": "14400966",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/14400966/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Hempel-Jørgensen P, Eilersen P (1960, Ugeskr Laeger 122:244-251; PMID 14400966), '[The aldosterone-antagonistic effect of progesterone. A preliminary note on the effects of progesterone on 2 patients with liver cirrhosis]' (Danish). Pre-abstract 1960 MEDLINE record without PubMed abstract or publicly retrievable digitized full text.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 14400966",
+          "result_count": 1,
+          "summary": "Confirmed 1960 Danish MEDLINE metadata (PMID 14400966); no PubMed abstract."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Hempel-Jorgensen\" \"Eilersen\" 1960 progesterone cirrhosis OR \"Aldosterone-antagonistic effect of progesterone\"",
+          "result_count": 2,
+          "summary": "Confirmed Danish preliminary report and follow-up Acta Med Scand 1960 citation; neither abstract nor full text publicly retrievable."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0566",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "1960 Danish clinical note indexed on MEDLINE by title only with no PubMed abstract or digitized full text (metadata_only); cannot verify quantitative natriuretic outcomes or clinical comparison."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-4158",
+      "doi": "10.1046/j.1471-4159.2000.0750732.x",
+      "pmid": "10899949",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/10899949/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Serra M, Pisu MG, Littera M, Papi G, Sanna E et al. (2000, J Neurochem 75(2):732-740; PMID 10899949). Thirty days of post-weaning social isolation in rats produced anxiety-like behavior, marked decreases in cerebrocortical, hippocampal, and plasma pregnenolone, progesterone, allopregnanolone, and THDOC, increased plasma corticosterone, and impaired GABA(A) receptor responsiveness to diazepam. Did not test exogenous pregnenolone or thyroid therapy for memory/cognition.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Serra[au] AND 2000[dp] AND \"Social isolation-induced decreases\"",
+          "result_count": 1,
+          "summary": "Retrieved full PubMed abstract for Serra et al. 2000 (PMID 10899949)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0676",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Non-adversarial bibliography-inferred reference in intelligence (ref 6). Directly supports social isolation decreasing rat brain pregnenolone/progesterone/allopregnanolone while elevating corticosterone, but does not test exogenous pregnenolone or thyroid supplementation improving memory or suppressing human cortisol overproduction."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1964 @@
+{
+  "verdicts": [
+    {
+      "claim_id": "CLM-0800",
+      "proposed_mechanism": "Highly soluble, mobile short- and medium-chain saturated fatty acids enter mitochondria without carnitine transport, saturating the oxidative apparatus with priority so unstable peroxidizable unsaturated fatty acids are excluded from stress oxidation.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Only two narrow biochemical premises in this claim are confirmed, while its tissue generalization, coconut-oil equivalence, and indictment of L-carnitine are contradicted by modern physiology and human clinical trials. First, short- and medium-chain fatty acids (SCFAs/MCFAs) genuinely undergo carnitine-independent mitochondrial uptake and intramitochondrial activation in the liver (C6–C14) and kidney (C6–C10) ([Schönfeld & Wojtczak, 2016, J Lipid Res](https://pubmed.ncbi.nlm.nih.gov/27080715/); [Pereyra et al., 2023, Am J Physiol Gastrointest Liver Physiol](https://pubmed.ncbi.nlm.nih.gov/37461880/)). Second, meldonium (Mildronate) is a bona fide anti-ischemic inhibitor of carnitine biosynthesis (γ-butyrobetaine hydroxylase) and OCTN2 transport that limits long-chain fatty acid β-oxidation and cytotoxic acylcarnitine buildup during cardiac ischemia ([Sjakste et al., 2005, CNS Drug Rev](https://pubmed.ncbi.nlm.nih.gov/16007237/); [Dambrova et al., 2016, Pharmacol Res](https://pubmed.ncbi.nlm.nih.gov/26850121/)). However, three core assertions fail: (1) direct physiological testing proved that heart and skeletal muscle CANNOT oxidize free MCFAs independently of carnitine because they lack mitochondrial medium-chain acyl-CoA synthetases and instead require carnitine/acylcarnitine shuttling ([Pereyra et al., 2023, Am J Physiol Gastrointest Liver Physiol](https://pubmed.ncbi.nlm.nih.gov/37461880/); [Solo et al., 2025, JCI Insight](https://pubmed.ncbi.nlm.nih.gov/41100184/)); (2) coconut oil is predominantly lauric acid (C12:0), which behaves metabolically as both a medium- and long-chain fatty acid, so purified MCFA findings do not extrapolate directly to coconut oil ([Wallace, 2019, J Am Coll Nutr](https://pubmed.ncbi.nlm.nih.gov/30395784/)); and (3) human randomized trial meta-analyses contradict Peat's claim that supplemental carnitine worsens stress-induced oxidative cell damage—showing instead that L-carnitine reduced all-cause mortality by 27%, ventricular arrhythmias by 65%, and angina by 40% after acute myocardial infarction ([DiNicolantonio et al., 2013, Mayo Clin Proc](https://pubmed.ncbi.nlm.nih.gov/23597877/)), improved insulin resistance ([Xu et al., 2017, Adv Clin Exp Med](https://pubmed.ncbi.nlm.nih.gov/28791854/)), improved oxidative-stress-related sperm motility ([Khaw et al., 2020, Reprod Fertil](https://pubmed.ncbi.nlm.nih.gov/35128424/)), and did not elevate oxidized LDL or CRP in hemodialysis patients ([Yang et al., 2014, J Nephrol](https://pubmed.ncbi.nlm.nih.gov/24535997/)).",
+      "mechanism_rationale": "Peat's mechanism is partially right on hepatic carnitine-independent MCFA entry ([Schönfeld & Wojtczak, 2016, J Lipid Res](https://pubmed.ncbi.nlm.nih.gov/27080715/)) and on meldonium's L-carnitine-lowering inhibition of ischemic fatty-acid β-oxidation ([Dambrova et al., 2016, Pharmacol Res](https://pubmed.ncbi.nlm.nih.gov/26850121/)), but wrong on peripheral tissue transport, meldonium's protective pathway, and selective PUFA exclusion. Carnitine-independent MCFA oxidation is restricted to liver and kidney and does NOT occur in heart or skeletal muscle ([Pereyra et al., 2023, Am J Physiol Gastrointest Liver Physiol](https://pubmed.ncbi.nlm.nih.gov/37461880/); [Solo et al., 2025, JCI Insight](https://pubmed.ncbi.nlm.nih.gov/41100184/)). Moreover, meldonium protects ischemic myocardium by lowering long-chain acylcarnitines and shifting substrate utilization from overall long-chain fatty acids toward more oxygen-efficient glucose oxidation (plus γ-butyrobetaine-linked eNOS signaling; [Sjakste et al., 2005, CNS Drug Rev](https://pubmed.ncbi.nlm.nih.gov/16007237/); [Dambrova et al., 2016, Pharmacol Res](https://pubmed.ncbi.nlm.nih.gov/26850121/))—not by saturating β-oxidation with coconut-oil MCFAs (which actually inhibit glycolysis rather than stimulating it; [Schönfeld & Wojtczak, 2016, J Lipid Res](https://pubmed.ncbi.nlm.nih.gov/27080715/)) to selectively block PUFA peroxidation.",
+      "field_first_primary_year": 2005,
+      "field_consensus_year": 2016,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Peat asserted this bare hypothesis in coconut-oil (copyright 2006, Wayback 2007-02-20) after hepatic carnitine-independent MCFA oxidation and meldonium's anti-carnitine cardioprotective pharmacology were already described ([Sjakste et al., 2005, CNS Drug Rev](https://pubmed.ncbi.nlm.nih.gov/16007237/)). However, his speculative synthesis—that coconut-oil MCFAs act as a meldonium analog saturating mitochondrial oxidation to exclude PUFAs while supplemental L-carnitine drives stress-induced oxidative damage—was never adopted in lipid metabolism or cardiology, and subsequent physiology ([Pereyra et al., 2023, Am J Physiol Gastrointest Liver Physiol](https://pubmed.ncbi.nlm.nih.gov/37461880/)) and clinical meta-analyses ([DiNicolantonio et al., 2013, Mayo Clin Proc](https://pubmed.ncbi.nlm.nih.gov/23597877/)) refuted its peripheral and clinical predictions.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Schönfeld & Wojtczak, 2016, J Lipid Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27080715/",
+          "doi": "10.1194/jlr.R067629",
+          "pmid": "27080715",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Reviews carnitine-independent mitochondrial uptake and intramitochondrial activation of SCFAs/MCFAs while noting they mostly inhibit glycolysis rather than acting as glucose-shifting anti-ischemic mimics.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Pereyra et al., 2023, Am J Physiol Gastrointest Liver Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37461880/",
+          "doi": "10.1152/ajpgi.00105.2023",
+          "pmid": "37461880",
+          "pub_year": 2023,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Demonstrated directly that carnitine-independent MCFA oxidation occurs in liver (C6–C14) and kidney (C6–C10), whereas heart and skeletal muscle CANNOT oxidize free MCFAs of any chain length without carnitine.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Solo et al., 2025, JCI Insight",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41100184/",
+          "doi": "10.1172/jci.insight.199443",
+          "pmid": "41100184",
+          "pub_year": 2025,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Confirmed heart and skeletal muscle lack medium-chain acyl-CoA synthetases and rely on medium-chain acylcarnitines (via carnitine acetyltransferase) to oxidize MCFAs.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Wallace, 2019, J Am Coll Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30395784/",
+          "doi": "10.1080/07315724.2018.1497562",
+          "pmid": "30395784",
+          "pub_year": 2019,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Reviews coconut oil metabolism, emphasizing that its main fatty acid lauric acid (C12:0) behaves metabolically as both a medium- and long-chain fatty acid and pure MCFA studies cannot be extrapolated directly to coconut oil.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Sjakste et al., 2005, CNS Drug Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16007237/",
+          "doi": "10.1111/j.1527-3458.2005.tb00267.x",
+          "pmid": "16007237",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Pre-2006 review establishing Mildronate's inhibition of carnitine biosynthesis to block oxygen-demanding fatty-acid beta-oxidation in ischemic heart plus non-carnitine eNOS mechanisms in CNS.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Dambrova et al., 2016, Pharmacol Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26850121/",
+          "doi": "10.1016/j.phrs.2016.01.019",
+          "pmid": "26850121",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Details meldonium's inhibition of gamma-butyrobetaine hydroxylase and OCTN2, showing cardioprotection arises from lowering long-chain acylcarnitines and stimulating glucose oxidation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "DiNicolantonio et al., 2013, Mayo Clin Proc",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23597877/",
+          "doi": "10.1016/j.mayocp.2013.02.007",
+          "pmid": "23597877",
+          "pub_year": 2013,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Meta-analysis of 13 controlled trials (N=3,629) in acute myocardial infarction showing L-carnitine reduced all-cause mortality by 27%, ventricular arrhythmias by 65%, and angina by 40%.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Xu et al., 2017, Adv Clin Exp Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28791854/",
+          "doi": "10.17219/acem/61609",
+          "pmid": "28791854",
+          "pub_year": 2017,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Meta-analysis of RCTs showing L-carnitine significantly improved HOMA-IR insulin resistance.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Khaw et al., 2020, Reprod Fertil",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35128424/",
+          "doi": "10.1530/RAF-20-0037",
+          "pmid": "35128424",
+          "pub_year": 2020,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Meta-analysis of 8 RCTs showing L-carnitine/acetyl-L-carnitine act as antioxidants improving sperm motility and morphology in idiopathic male infertility.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Yang et al., 2014, J Nephrol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24535997/",
+          "doi": "10.1007/s40620-013-0002-7",
+          "pmid": "24535997",
+          "pub_year": 2014,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Meta-analysis of hemodialysis RCTs finding L-carnitine did not increase oxidized LDL (SMD 0.04, P=0.87) or CRP.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"medium-chain fatty acids\"[tiab] OR \"lauric acid\"[tiab]) AND carnitine[tiab] AND (mitochondria[tiab] OR CPT1[tiab] OR \"carnitine palmitoyltransferase\"[tiab])",
+          "result_count": 4,
+          "summary": "Retrieved Schönfeld 2016, Pereyra 2023 (showing carnitine-independent MCFA oxidation occurs in liver/kidney but NOT heart/skeletal muscle), and Solo 2025."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(meldonium[ti] OR mildronate[ti]) AND (carnitine[tiab] OR ischemia[tiab] OR myocardium[tiab]) AND review[pt]",
+          "result_count": 4,
+          "summary": "Retrieved Sjakste 2005 and Dambrova 2016 establishing meldonium's BBOX/OCTN2 carnitine-lowering and glucose-shifting anti-ischemic mechanism."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"L-carnitine\"[ti] AND (\"myocardial infarction\"[tiab] OR \"oxidative stress\"[tiab]) AND \"meta-analysis\"[pt]",
+          "result_count": 4,
+          "summary": "Retrieved DiNicolantonio 2013, Xu 2017, Khaw 2020, and Yang 2014 refuting pro-oxidative clinical harm from supplemental L-carnitine."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"lauric acid\"[tiab] AND (\"carnitine\"[tiab] OR \"medium-chain\"[tiab]) AND (\"coconut oil\"[tiab] OR \"mitochondrial\"[tiab]) AND (2015:2024[dp])",
+          "result_count": 3,
+          "summary": "Retrieved Wallace 2019 highlighting lauric acid's hybrid medium/long-chain metabolism in coconut oil."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0803",
+      "proposed_mechanism": "Unsaturated oils lower serum cholesterol via a toxic effect in which the liver defensively retains cholesterol rather than releasing it into blood; interfering with cholesterol formation/availability deprives steroid-forming tissues of substrate for protective pregnenolone and progesterone.",
+      "phenomenon_status": "refuted",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Large-scale randomized controlled trials and individual-participant meta-analyses decisively refute Peat's claim that lowering serum cholesterol with pharmaceutical drugs or polyunsaturated oils increases all-cause or cancer mortality. For cholesterol-lowering drugs, the landmark 4S trial had already demonstrated in 1994 that simvastatin reduced all-cause mortality by 30% (RR 0.70, 95% CI 0.58–0.85, p = 0.0003) and coronary death by 42% with no increase in non-cardiovascular deaths ([Scandinavian Simvastatin Survival Study Group, 1994, Lancet](https://pubmed.ncbi.nlm.nih.gov/7968073/)). Subsequent Cholesterol Treatment Trialists' (CTT) individual-participant meta-analyses covering 26–27 randomized trials and ~170,000–174,000 participants confirmed that each 1.0 mmol/L LDL-C reduction lowers all-cause mortality by 9–10% (RR 0.90–0.91) with ZERO increase in cancer incidence (RR 1.00, 95% CI 0.96–1.04), cancer mortality (RR 0.97–0.99), or other non-vascular/accidental deaths, even at low baseline LDL-C ([CTT Collaboration, 2010, Lancet](https://pubmed.ncbi.nlm.nih.gov/21067804/); [CTT Collaboration, 2012, Lancet](https://pubmed.ncbi.nlm.nih.gov/22607822/)). For dietary fats, a Cochrane systematic review of 15 RCTs (56,675 participants) found reducing saturated fat (including replacement with PUFAs) lowered combined cardiovascular events by 17% (RR 0.83) with neutral all-cause mortality (RR 0.96, 95% CI 0.90–1.03) and no excess cancer incidence or cancer mortality ([Hooper et al., 2020, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/32827219/)), corroborated by a meta-analysis of 47 PUFA RCTs (108,194 participants) showing no cancer mortality surge ([Hanson et al., 2020, Br J Cancer](https://pubmed.ncbi.nlm.nih.gov/32114592/)). Even recovered unpublished data from the 1968–73 Minnesota Coronary Experiment—which found no mortality reduction from linoleic-acid corn oil and an observational association between cholesterol decline and death in institutionalized patients—yielded a null pooled all-cause mortality estimate across 5 linoleic-acid RCTs (RR 1.07, 95% CI 0.90–1.27; [Ramsden et al., 2016, BMJ](https://pubmed.ncbi.nlm.nih.gov/27071971/)), falling far short of Peat's claim of 'overwhelming evidence' that cholesterol lowering increases mortality mainly from cancer.",
+      "mechanism_rationale": "Both legs of Peat's proposed mechanism are biochemically wrong. First, dietary polyunsaturated fats do NOT lower blood cholesterol via a 'toxic action' in which the liver 'defensively retains cholesterol': classic metabolic physiology published in 1988–1992 demonstrated that saturated triglycerides suppress hepatic LDL-receptor-dependent transport and elevate LDL production, whereas dietary PUFAs specifically upregulate hepatic LDL-receptor activity (e.g., increasing receptor activity from 25% to 80% of control) and lower LDL production rate to accelerate physiological plasma LDL clearance without nonspecific membrane toxicity ([Spady & Dietschy, 1988, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/2448340/); [Spady & Woollett, 1990, J Lipid Res](https://pubmed.ncbi.nlm.nih.gov/2079604/); [Woollett et al., 1992, J Lipid Res](https://pubmed.ncbi.nlm.nih.gov/1552235/)). Second, clinical meta-analyses refute the claim that pharmacological LDL lowering starves steroidogenesis into hormonal deficiency: statins produce only a very small mean drop in total testosterone (~9–13 ng/dL in prospective/RCT pools) that remains well within normal physiological range with no significant change in free testosterone, LH, estradiol, or SHBG and no clinically relevant hypogonadism ([Glina et al., 2024, Int Braz J Urol](https://pubmed.ncbi.nlm.nih.gov/38386784/); [Stamerra et al., 2021, Eur J Pharmacol](https://pubmed.ncbi.nlm.nih.gov/33227286/)).",
+      "field_first_primary_year": 1988,
+      "field_consensus_year": 1994,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Peat wrote this bare claim in coconut-oil (copyright 2006, Wayback 2007-02-20), recycling pre-statin-era 1970s–1980s anxieties over non-cardiac deaths in early fibrate/resin trials. More than a decade earlier, [Spady & Dietschy, 1988, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/2448340/) and [Woollett et al., 1992, J Lipid Res](https://pubmed.ncbi.nlm.nih.gov/1552235/) had already elucidated the hepatic LDL-receptor mechanism of PUFA cholesterol lowering, and the 4S trial ([Scandinavian Simvastatin Survival Study Group, 1994, Lancet](https://pubmed.ncbi.nlm.nih.gov/7968073/)) had already proven substantial all-cause survival benefits from LDL lowering without cancer excess, later sealed by the 170,000-patient CTT meta-analyses ([CTT Collaboration, 2010, Lancet](https://pubmed.ncbi.nlm.nih.gov/21067804/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Scandinavian Simvastatin Survival Study Group, 1994, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7968073/",
+          "doi": null,
+          "pmid": "7968073",
+          "pub_year": 1994,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Landmark 4S RCT (N=4,444) proving simvastatin reduced all-cause mortality by 30% (RR 0.70, p=0.0003) with no increase in non-cardiovascular deaths—12 years before Peat's essay.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "CTT Collaboration, 2010, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21067804/",
+          "doi": "10.1016/S0140-6736(10)61350-5",
+          "pmid": "21067804",
+          "pub_year": 2010,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Individual-participant meta-analysis of 26 statin RCTs (N=170,000): 10% all-cause mortality reduction per 1.0 mmol/L LDL-C drop (RR 0.90), zero excess cancer incidence (RR 1.00) or cancer/non-vascular mortality (RR 0.97).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "CTT Collaboration, 2012, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22607822/",
+          "doi": "10.1016/S0140-6736(12)60367-5",
+          "pmid": "22607822",
+          "pub_year": 2012,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "27-trial meta-analysis confirming all-cause mortality reduction even in primary prevention (RR 0.91) with null cancer incidence (RR 1.00) and cancer mortality (RR 0.99).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hooper et al., 2020, Cochrane Database Syst Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32827219/",
+          "doi": "10.1002/14651858.CD011737.pub3",
+          "pmid": "32827219",
+          "pub_year": 2020,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Cochrane meta-analysis of 15 RCTs (N=56,675) showing saturated-fat reduction lowers CVD events by 17% (RR 0.83) with neutral all-cause mortality (RR 0.96) and no cancer harm.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hanson et al., 2020, Br J Cancer",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32114592/",
+          "doi": "10.1038/s41416-020-0761-6",
+          "pmid": "32114592",
+          "pub_year": 2020,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Systematic review of 47 RCTs (N=108,194) showing increasing omega-3 or total PUFAs produces no clinically established surge in cancer mortality.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ramsden et al., 2016, BMJ",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27071971/",
+          "doi": "10.1136/bmj.i1246",
+          "pmid": "27071971",
+          "pub_year": 2016,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Recovered Minnesota Coronary Experiment analysis showing corn-oil replacement lowered cholesterol without reducing mortality; pooled 5-RCT all-cause mortality RR was null (1.07, 95% CI 0.90–1.27).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Spady & Dietschy, 1988, J Clin Invest",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2448340/",
+          "doi": "10.1172/JCI113321",
+          "pmid": "2448340",
+          "pub_year": 1988,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Demonstrated specific regulation of hepatic LDL receptor transport by dietary polyunsaturated vs saturated triglycerides rather than nonspecific membrane toxicity.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Spady & Woollett, 1990, J Lipid Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2079604/",
+          "doi": null,
+          "pmid": "2079604",
+          "pub_year": 1990,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Showed replacing saturated coconut oil with safflower or fish oil lowers plasma LDL via increased hepatic LDL receptor clearance.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Woollett et al., 1992, J Lipid Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1552235/",
+          "doi": null,
+          "pmid": "1552235",
+          "pub_year": 1992,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Proved PUFAs directly increase hepatic LDL receptor activity and reduce LDL production rate relative to saturated triglycerides.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Glina et al., 2024, Int Braz J Urol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38386784/",
+          "doi": "10.1590/S1677-5538.IBJU.2023.0578",
+          "pmid": "38386784",
+          "pub_year": 2024,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_mechanism",
+          "notes": "Meta-analysis showing statin LDL lowering causes only minor subclinical total-testosterone decreases within normal range, with no changes in free testosterone, estradiol, or LH.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Stamerra et al., 2021, Eur J Pharmacol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33227286/",
+          "doi": "10.1016/j.ejphar.2020.173745",
+          "pmid": "33227286",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Review confirming statins do not produce clinically relevant gonadal/adrenal steroid deficiency in humans.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 21067804,22607822",
+          "result_count": 2,
+          "summary": "Verified CTT Collaboration 2010 and 2012 Lancet statin meta-analyses refuting all-cause mortality and cancer increases."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"Scandinavian Simvastatin Survival Study\"[ti] AND \"Lancet\"[ta] AND 1994[dp]",
+          "result_count": 1,
+          "summary": "Retrieved landmark 1994 4S trial proving 30% all-cause mortality reduction prior to Peat's essay."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"polyunsaturated\"[tiab] AND \"LDL receptor\"[tiab]) AND (Dietschy[au] OR Woollett[au] OR Fernandez[au])",
+          "result_count": 3,
+          "summary": "Retrieved Spady/Woollett/Dietschy 1988–1992 studies establishing hepatic LDL-receptor upregulation as the mechanism of PUFA LDL lowering."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Hooper L[au] AND \"saturated fat\"[ti] AND \"Cochrane Database Syst Rev\"[ta] AND 2020[dp]; Ramsden CE[au] AND \"Minnesota Coronary\"[ti]",
+          "result_count": 3,
+          "summary": "Retrieved Hooper 2020 Cochrane review and Ramsden 2016 BMJ Minnesota Coronary re-analysis."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(statin[ti] OR statins[ti] OR evolocumab[ti]) AND (steroidogenesis[tiab] OR cortisol[tiab] OR testosterone[tiab]) AND (2013:2024[dp])",
+          "result_count": 4,
+          "summary": "Retrieved Glina 2024 meta-analysis and Stamerra 2021 review on statins and steroid hormones."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0701",
+      "proposed_mechanism": "Free linoleic and linolenic acids and estrogen directly stimulate intracellular PKC (like carcinogenic phorbol esters) while blocking mitochondrial energy production needed to respond, causing cellular calcium entry, vascular hyper-contractility, and generalized PKC overactivation in diabetes.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "animal_in_vivo",
+      "confidence": "high",
+      "phenomenon_rationale": "Individual biochemical pieces of Peat's synthesis are well-established, whereas his claim that estrogen and free PUFAs jointly drive generalized diabetic PKC overactivation like carcinogenic phorbol esters while blocking mitochondrial energy is overgeneralized and unsupported. Confirmed components include: (1) free cis-unsaturated fatty acids (including linoleic and arachidonic acids) can activate or synergize with diacylglycerol (DAG) and Ca2+ to stimulate specific PKC isoforms (such as PKC-α and PKC-δ) in vitro and in cultured cells ([Ando et al., 1990, Pigment Cell Res](https://pubmed.ncbi.nlm.nih.gov/2077533/); [Huang & Huang, 1993, Neurochem Int](https://pubmed.ncbi.nlm.nih.gov/8485448/); [Wang & Oram, 2007, J Lipid Res](https://pubmed.ncbi.nlm.nih.gov/17325386/)); (2) 17β-estradiol modulates PKC signaling in several cell types, including pituitary gonadotropes, vascular smooth muscle, and vascular endothelium ([Keyes et al., 1996, J Cell Physiol](https://pubmed.ncbi.nlm.nih.gov/8557771/); [Colin & Jameson, 1998, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/9724032/); [Fukata et al., 2014, Endocrine](https://pubmed.ncbi.nlm.nih.gov/24347243/)); (3) PKC activation facilitates ischemic cortical glutamate release ([Phillis & O'Regan, 1996, Brain Res](https://pubmed.ncbi.nlm.nih.gov/8883899/)); and (4) diabetic vasculature exhibits widespread PKC-α, β1/2, and δ overactivation driving Ca2+-dependent hyper-contractility, elevated vascular tone, endothelial dysfunction, and microvascular complications ([Hattori et al., 1995, Eur J Pharmacol](https://pubmed.ncbi.nlm.nih.gov/7556382/); [Das Evcimen & King, 2007, Pharmacol Res](https://pubmed.ncbi.nlm.nih.gov/17574431/); [Kizub et al., 2014, Int J Cardiol](https://pubmed.ncbi.nlm.nih.gov/24794552/)). However, estrogen's vascular endothelial PKC signaling actually promotes anti-atherosclerotic SR-BI/eNOS nitric oxide activation rather than diabetic vasoconstriction ([Fukata et al., 2014, Endocrine](https://pubmed.ncbi.nlm.nih.gov/24347243/)), and neither estrogen nor free linoleic/linolenic acids are the primary cause of generalized PKC activation across diabetic tissues.",
+      "mechanism_rationale": "Peat's mechanism is only partially right: cis-unsaturated fatty acids can co-activate certain PKC isoforms in vitro ([Huang & Huang, 1993, Neurochem Int](https://pubmed.ncbi.nlm.nih.gov/8485448/); [Wang & Oram, 2007, J Lipid Res](https://pubmed.ncbi.nlm.nih.gov/17325386/)), and PKC overactivation enhances Ca2+ channel entry and smooth-muscle contractility in diabetic vessels ([Hattori et al., 1995, Eur J Pharmacol](https://pubmed.ncbi.nlm.nih.gov/7556382/); [Kizub et al., 2014, Int J Cardiol](https://pubmed.ncbi.nlm.nih.gov/24794552/)). However, vascular diabetes biology established that the dominant upstream driver of chronic diabetic PKC-β1/2 and PKC-δ overactivation is sustained HYPERGLYCEMIA stimulating de novo diacylglycerol (DAG) synthesis, amplified by mitochondrial electron-transport ROS, advanced glycation end products, and polyol-pathway flux ([Das Evcimen & King, 2007, Pharmacol Res](https://pubmed.ncbi.nlm.nih.gov/17574431/); [Kizub et al., 2014, Int J Cardiol](https://pubmed.ncbi.nlm.nih.gov/24794552/); [Xiao et al., 2023, J Diabetes Complications](https://pubmed.ncbi.nlm.nih.gov/37540984/))—NOT free linoleic/linolenic acids and estrogen directly mimicking tumor-promoting phorbol esters while simultaneously blocking mitochondrial ATP production.",
+      "field_first_primary_year": 1990,
+      "field_consensus_year": 2007,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Cis-unsaturated fatty acid co-activation of PKC ([Ando et al., 1990, Pigment Cell Res](https://pubmed.ncbi.nlm.nih.gov/2077533/); [Huang & Huang, 1993, Neurochem Int](https://pubmed.ncbi.nlm.nih.gov/8485448/)), PKC-enhanced diabetic aortic contractility ([Hattori et al., 1995, Eur J Pharmacol](https://pubmed.ncbi.nlm.nih.gov/7556382/)), and ischemic PKC-mediated glutamate efflux ([Phillis & O'Regan, 1996, Brain Res](https://pubmed.ncbi.nlm.nih.gov/8883899/)) were all established in primary literature prior to Peat's 1995–2007 essays. Meanwhile, diabetes research converged on hyperglycemia-driven de novo DAG–PKC signaling ([Das Evcimen & King, 2007, Pharmacol Res](https://pubmed.ncbi.nlm.nih.gov/17574431/)) rather than Peat's estrogen-plus-PUFA phorbol-mimetic model.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Ando et al., 1990, Pigment Cell Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2077533/",
+          "doi": "10.1111/j.1600-0749.1990.tb00290.x",
+          "pmid": "2077533",
+          "pub_year": 1990,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Demonstrated linoleic acid (25 microM) activates alpha-PKC in vitro in B16 melanoma cells.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Huang & Huang, 1993, Neurochem Int",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8485448/",
+          "doi": "10.1016/0197-0186(93)90037-6",
+          "pmid": "8485448",
+          "pub_year": 1993,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Review establishing that cis-unsaturated fatty acids synergize with Ca2+/phosphatidylserine/DAG to activate PKC isoforms.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Wang & Oram, 2007, J Lipid Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17325386/",
+          "doi": "10.1194/jlr.M600437-JLR200",
+          "pmid": "17325386",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Showed unsaturated fatty acids activate a phospholipase D–PKC-delta pathway that phosphorylates and destabilizes ABCA1 in cultured macrophages/cells.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hattori et al., 1995, Eur J Pharmacol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7556382/",
+          "doi": "10.1016/0014-2999(95)00143-9",
+          "pmid": "7556382",
+          "pub_year": 1995,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat's own cited source confirming enhanced phorbol-ester/PKC Ca2+-dependent delayed contractions in STZ-diabetic rat aorta.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Phillis & O'Regan, 1996, Brain Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8883899/",
+          "doi": "10.1016/0006-8993(96)00434-9",
+          "pmid": "8883899",
+          "pub_year": 1996,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat's cited source showing PKC activation enhances ischemia-evoked glutamate/aspartate release in rat cortex.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Das Evcimen & King, 2007, Pharmacol Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17574431/",
+          "doi": "10.1016/j.phrs.2007.04.016",
+          "pmid": "17574431",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Landmark review establishing that chronic hyperglycemia drives de novo DAG synthesis and PKC-alpha/beta/delta activation causing diabetic vascular complications.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kizub et al., 2014, Int J Cardiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24794552/",
+          "doi": "10.1016/j.ijcard.2014.04.117",
+          "pmid": "24794552",
+          "pub_year": 2014,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Details how hyperglycemia-induced DAG, mitochondrial ETC ROS, AGEs, and polyol flux activate vascular PKC to enhance Ca2+ sensitization and vascular tone in diabetes.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Xiao et al., 2023, J Diabetes Complications",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37540984/",
+          "doi": "10.1016/j.jdiacomp.2023.108565",
+          "pmid": "37540984",
+          "pub_year": 2023,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Confirms high-glucose-induced DAG elevation mediates diabetic endothelial PKC overactivation, oxidative stress, and vascular dysfunction.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Keyes et al., 1996, J Cell Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8557771/",
+          "doi": "10.1002/(SICI)1097-4652(199601)166:1<22::AID-JCP3>3.0.CO;2-I",
+          "pmid": "8557771",
+          "pub_year": 1996,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Showed estradiol synergizes with PDGF in vascular smooth-muscle growth via PKC-dependent signaling during pregnancy remodeling.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Colin & Jameson, 1998, Endocrinology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9724032/",
+          "doi": "10.1210/endo.139.9.6198",
+          "pmid": "9724032",
+          "pub_year": 1998,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Showed estradiol sensitizes rat pituitary gonadotropes to GnRH via PKC- and Ca2+-dependent pathways.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Fukata et al., 2014, Endocrine",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24347243/",
+          "doi": "10.1007/s12020-013-0134-5",
+          "pmid": "24347243",
+          "pub_year": 2014,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Showed 17beta-estradiol activates vascular endothelial PKC to upregulate SR-BI and promote HDL-stimulated eNOS nitric oxide synthesis—an anti-atherosclerotic, vasodilatory effect.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"linoleic acid\"[tiab] OR \"unsaturated fatty acids\"[tiab]) AND \"protein kinase C\"[ti] AND (activat*[tiab] OR Nishizuka[au] OR Murakami[au])",
+          "result_count": 4,
+          "summary": "Retrieved Ando 1990, Huang & Huang 1993, and Wang & Oram 2007 confirming cis-unsaturated FA activation of PKC isoforms."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"protein kinase C\"[ti] AND diabetes[ti] AND (diacylglycerol[tiab] OR hyperglycemia[tiab] OR vascular[tiab]) AND review[pt]",
+          "result_count": 4,
+          "summary": "Retrieved Das Evcimen & King 2007, Kizub 2014, and Xiao 2023 establishing hyperglycemia-driven DAG as the primary diabetic PKC driver."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(estrogen[ti] OR estradiol[ti]) AND \"protein kinase C\"[ti] AND (mitochondria[tiab] OR vascular[tiab] OR calcium[tiab])",
+          "result_count": 4,
+          "summary": "Retrieved Keyes 1996, Colin & Jameson 1998, and Fukata 2014 showing context-specific estradiol–PKC signaling including anti-atherosclerotic eNOS upregulation."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0767",
+      "proposed_mechanism": null,
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Only the mid-to-late-20th-century historical rise in Western age-adjusted osteoporotic fractures is confirmed, whereas Peat's claims of continued relentless increase into the 2000s, onset in progressively younger people, failure of estrogen therapy, and causation by seed oils or soy are refuted by national registries, randomized trials, and meta-analyses. Age-adjusted osteoporotic fracture rates did increase substantially across Western nations during the second half of the 20th century—including Finnish distal-humerus (not forearm) fractures in women aged >=60 from 12 to 28/100,000 in 1970–1995 ([Palvanen et al., 1998, Eur J Epidemiol](https://pubmed.ncbi.nlm.nih.gov/9556175/)) and US Medicare hip fractures from 1986 to 1995 ([Brauer et al., 2009, JAMA](https://pubmed.ncbi.nlm.nih.gov/19826027/); reviewed globally by [Cooper et al., 2011, Osteoporos Int](https://pubmed.ncbi.nlm.nih.gov/21461721/)), alongside an older Arizona cohort noting steeper stature loss than 1951 predictions ([Galloway et al., 1990, Am J Phys Anthropol](https://pubmed.ncbi.nlm.nih.gov/2275484/)). However, by the mid-to-late 1990s—BEFORE Peat's 2006 Wayback—age-adjusted hip fracture rates peaked and STEADILY DECLINED across the US (-24.5% in women and -19.2% in men from 1995 to 2005; [Brauer et al., 2009, JAMA](https://pubmed.ncbi.nlm.nih.gov/19826027/)), Finland (women's age-adjusted hip fracture incidence fell from 537.9/100,000 in 1997 to 344.1/100,000 in 2016; [Kannus et al., 2018, Arch Gerontol Geriatr](https://pubmed.ncbi.nlm.nih.gov/29684740/)), and much of Europe and Oceania ([Cooper et al., 2011, Osteoporos Int](https://pubmed.ncbi.nlm.nih.gov/21461721/)), coinciding with DXA screening and anti-resorptive therapy rather than worsening into progressively younger cohorts. Furthermore, the Women's Health Initiative RCTs proved that both estrogen-plus-progestin (hip fracture HR 0.66; total fractures HR 0.76; [Rossouw et al., 2002, JAMA](https://pubmed.ncbi.nlm.nih.gov/12117397/); [Cauley et al., 2003, JAMA](https://pubmed.ncbi.nlm.nih.gov/14519707/)) and estrogen alone (hip fracture HR 0.61; total fractures HR 0.70; [Anderson et al., 2004, JAMA](https://pubmed.ncbi.nlm.nih.gov/15082697/)) substantially reduce osteoporotic fractures. Finally, meta-analyses of RCTs and prospective cohorts show soy isoflavones are neutral to modestly bone-sparing ([Ricci et al., 2010, J Womens Health](https://pubmed.ncbi.nlm.nih.gov/20673147/); [Akhlaghi et al., 2020, Crit Rev Food Sci Nutr](https://pubmed.ncbi.nlm.nih.gov/31290343/)) and n-3 PUFAs are inversely associated with hip fracture risk (pooled RR 0.89; [Sadeghi et al., 2019, Crit Rev Food Sci Nutr](https://pubmed.ncbi.nlm.nih.gov/29244536/)).",
+      "mechanism_rationale": "Peat did not propose a formal biological mechanism within this epidemiological claim (relying on ecological coincidence with seed oils, soy, DXA X-rays, and estrogen use). Modern bone epidemiology attributes the 1950s–1995 rise in Western fracture incidence to urbanization, reduced lifetime physical activity, longer survival of frail elderly cohorts, smoking, and vitamin D/nutritional shifts, while the post-1995 decline reflects improved nutrition, healthier aging cohorts, fall prevention, and widespread adoption of DXA screening and bisphosphonates ([Brauer et al., 2009, JAMA](https://pubmed.ncbi.nlm.nih.gov/19826027/); [Cooper et al., 2011, Osteoporos Int](https://pubmed.ncbi.nlm.nih.gov/21461721/); [Kannus et al., 2018, Arch Gerontol Geriatr](https://pubmed.ncbi.nlm.nih.gov/29684740/)). Note also that Peat's osteoporosis essay concatenated Nanji et al. 1997 (rat liver fibrosis) with Palvanen et al. 1998 in reference 11.",
+      "field_first_primary_year": 1990,
+      "field_consensus_year": 2009,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Peat asserted this epidemiological critique in bonedensity and estrogen-osteoporosis (latest ref 2000, copyright 2006, earliest Wayback 2006-08-13). By 2002–2004, the WHI RCTs had already decisively proven estrogen's 30–39% reduction in hip fractures ([Rossouw et al., 2002, JAMA](https://pubmed.ncbi.nlm.nih.gov/12117397/); [Anderson et al., 2004, JAMA](https://pubmed.ncbi.nlm.nih.gov/15082697/)), and the secular rise in US and Finnish age-adjusted hip fractures had already reversed into a sustained decline starting in 1995–1997 ([Brauer et al., 2009, JAMA](https://pubmed.ncbi.nlm.nih.gov/19826027/); [Kannus et al., 2018, Arch Gerontol Geriatr](https://pubmed.ncbi.nlm.nih.gov/29684740/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Galloway et al., 1990, Am J Phys Anthropol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2275484/",
+          "doi": "10.1002/ajpa.1330830408",
+          "pmid": "2275484",
+          "pub_year": 1990,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat's cited source observing steeper age-related stature decline in older Arizona Caucasians than predicted by 1951 equations and suggesting a possible secular trend.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Palvanen et al., 1998, Eur J Epidemiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9556175/",
+          "doi": "10.1023/a:1007496318884",
+          "pmid": "9556175",
+          "pub_year": 1998,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Confirms age-adjusted osteoporotic distal-humerus (mislabeled 'forearm' by Peat) fractures in Finnish women >=60 rose from 12 to 28/100,000 between 1970 and 1995.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Brauer et al., 2009, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19826027/",
+          "doi": "10.1001/jama.2009.1462",
+          "pmid": "19826027",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "US Medicare analysis (786,717 hip fractures) showing age-adjusted hip fracture rates peaked in 1995 and declined 24.5% in women and 19.2% in men by 2005 alongside bisphosphonate adoption.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kannus et al., 2018, Arch Gerontol Geriatr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29684740/",
+          "doi": "10.1016/j.archger.2018.04.008",
+          "pmid": "29684740",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Follow-up from the same Finnish research group showing nationwide age-adjusted hip fracture incidence rose until 1997 then continuously declined through 2016 (537.9 to 344.1/100,000 in women).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Cooper et al., 2011, Osteoporos Int",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21461721/",
+          "doi": "10.1007/s00198-011-1601-6",
+          "pmid": "21461721",
+          "pub_year": 2011,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Global secular-trend review showing hip fracture rates rose across Western nations in the late 20th century but plateaued or declined in North America, Europe, and Oceania over the last two decades.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Rossouw et al., 2002, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12117397/",
+          "doi": "10.1001/jama.288.3.321",
+          "pmid": "12117397",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "WHI estrogen+progestin RCT (N=16,608) proving 34% hip fracture reduction (HR 0.66) and 24% combined fracture reduction (HR 0.76).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Cauley et al., 2003, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14519707/",
+          "doi": "10.1001/jama.290.13.1729",
+          "pmid": "14519707",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Detailed WHI bone outcomes confirming estrogen+progestin increased hip BMD +3.7% and reduced fractures across all baseline risk strata (HR 0.76).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Anderson et al., 2004, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15082697/",
+          "doi": "10.1001/jama.291.14.1701",
+          "pmid": "15082697",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "WHI estrogen-alone RCT (N=10,739) proving conjugated equine estrogen reduced hip fractures by 39% (HR 0.61) and total fractures by 30% (HR 0.70).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Akhlaghi et al., 2020, Crit Rev Food Sci Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31290343/",
+          "doi": "10.1080/10408398.2019.1635078",
+          "pmid": "31290343",
+          "pub_year": 2020,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Meta-analysis of 52 RCTs showing soy isoflavones modestly improve lumbar, hip, and femoral-neck BMD and reduce bone resorption markers.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ricci et al., 2010, J Womens Health",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20673147/",
+          "doi": "10.1089/jwh.2010.2021",
+          "pmid": "20673147",
+          "pub_year": 2010,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Meta-analysis of RCTs in Western women showing neutral (non-harmful) effects of soy isoflavone mixtures on lumbar BMD.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Sadeghi et al., 2019, Crit Rev Food Sci Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29244536/",
+          "doi": "10.1080/10408398.2017.1405908",
+          "pmid": "29244536",
+          "pub_year": 2019,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Meta-analysis of 9 observational studies (N=292,657) showing fish and dietary n-3 PUFA intake inversely associated with hip fracture risk (pooled ES 0.88–0.89).",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Cooper C[au] AND \"Secular trends\"[ti] AND \"hip\"[ti] AND 2011[dp]) OR (Brauer CA[au] AND \"hip fractures\"[ti] AND \"JAMA\"[ta] AND 2009[dp])",
+          "result_count": 2,
+          "summary": "Retrieved Cooper 2011 and Brauer 2009 demonstrating post-1995 stabilization/decline of age-adjusted hip fracture rates in US and Western populations."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"secular trends\"[ti] OR \"incidence\"[ti]) AND (\"hip fracture\"[ti] OR \"osteoporotic fracture\"[ti]) AND (Cooper[au] OR Brauer[au] OR Kannus[au])",
+          "result_count": 4,
+          "summary": "Retrieved Kannus 2018 showing continuous post-1997 decline in Finnish hip fracture incidence."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"Women's Health Initiative\"[tiab] AND (estrogen[tiab] OR \"hormone therapy\"[tiab]) AND (\"hip fracture\"[tiab] OR \"fracture\"[ti]) AND \"JAMA\"[ta]",
+          "result_count": 4,
+          "summary": "Retrieved WHI 2002, 2003, and 2004 JAMA trials proving strong fracture protection from estrogen therapy."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"polyunsaturated fatty acids\"[ti] OR \"soy isoflavones\"[ti] OR \"linoleic acid\"[ti]) AND (\"bone mineral density\"[tiab] OR \"osteoporosis\"[ti] OR \"fracture\"[ti]) AND (\"meta-analysis\"[pt] OR \"systematic review\"[pt])",
+          "result_count": 4,
+          "summary": "Retrieved Akhlaghi 2020, Ricci 2010, and Sadeghi 2019 showing neutral-to-protective effects of soy isoflavones and n-3 PUFAs on bone."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0964",
+      "proposed_mechanism": "Adequate cellular ATP and respiratory energy preserve selective compartmental barriers; energy depletion makes endothelial and parenchymal cells leaky, letting intracellular and mitochondrial enzymes escape while allowing circulating proteins, fats, bacteria, and foreign catalytic factors to enter and give conflicting instructions—converting Polezhaev/Filatov regenerative damage signals into scarring, atrophic fibrosis, or tumors when repair resources are insufficient.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "animal_in_vivo",
+      "confidence": "high",
+      "phenomenon_rationale": "Modern cell and barrier biology confirms the core energetic premise that mitochondrial ATP production is essential to maintain epithelial and endothelial barrier integrity, while refuting Peat's sweeping extension that passive cellular leakiness admits foreign catalytic proteins into parenchymal cells to directly generate tumors and nearly all major degenerative diseases. Experimental studies consistently prove that cellular ATP depletion (via chemical anoxia, mitochondrial OXPHOS inhibition, or uncoupling) disrupts the apical F-actin cytoskeleton, disassembles polarity complexes (aPKC–Par3–ZO-1), and internalizes tight-junction claudins, causing marked paracellular barrier leakiness in renal tubular and intestinal monolayers ([Kroshian et al., 1994, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/8304481/); [Gopalakrishnan et al., 2007, Am J Physiol Cell Physiol](https://pubmed.ncbi.nlm.nih.gov/16928777/); [JanssenDuijghuijsen et al., 2017, Front Physiol](https://pubmed.ncbi.nlm.nih.gov/29075202/); [Borisova et al., 2020, Sci Rep](https://pubmed.ncbi.nlm.nih.gov/33273633/)). Similarly, severe cell injury/necrosis releases intracellular enzymes and damage-associated molecular patterns (DAMPs), and DAMP-driven sterile inflammation genuinely serves a dual role—supporting acute tissue repair/regeneration yet promoting chronic fibrosis, organ injury, and tumor-supportive microenvironments when dysregulated ([Gong et al., 2020, Nat Rev Immunol](https://pubmed.ncbi.nlm.nih.gov/31558839/); [LeFort et al., 2024, Cell Mol Life Sci](https://pubmed.ncbi.nlm.nih.gov/38214802/)). However, there is no evidence that generalized energy-depletion leakiness passively lets intact circulating proteins, fats, whole bacteria, and 'foreign catalytic factors' diffuse into live somatic cells to give 'conflicting instructions' that cause cancer, diabetes, or heart disease.",
+      "mechanism_rationale": "Peat's mechanism gets the bioenergetic dependency of barrier integrity and the dual repair-versus-fibrosis nature of injury signals partly right ([Kroshian et al., 1994, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/8304481/); [JanssenDuijghuijsen et al., 2017, Front Physiol](https://pubmed.ncbi.nlm.nih.gov/29075202/); [Gong et al., 2020, Nat Rev Immunol](https://pubmed.ncbi.nlm.nih.gov/31558839/)), but explicitly rejects the proven structural mechanism of barrier physiology. In cascara-energy-cancer-fda-laxative-abuse, Peat dismisses both lipid-bilayer plasma membranes and paracellular tight junctions in favor of D. N. Nasonov's bulk-phase colloidal leakage model. In reality, selective epithelial and endothelial barriers are structurally governed by intact plasma membranes and regulated apical tight-junction complexes (claudins, occludin, ZO-1, AMPK-regulated afadin/ZO-1 assembly; [Rowart et al., 2018, Int J Mol Sci](https://pubmed.ncbi.nlm.nih.gov/30011834/); [Zuo et al., 2020, Cell Mol Gastroenterol Hepatol](https://pubmed.ncbi.nlm.nih.gov/32304780/); [Zhao et al., 2021, Int J Biol Sci](https://pubmed.ncbi.nlm.nih.gov/33767583/)). Intracellular enzyme escape into blood occurs upon plasma-membrane permeabilization/necrosis, bacterial translocation crosses disrupted mucosal barriers rather than diffusing freely into intact parenchymal cells, and carcinogenesis arises from somatic genetic/epigenetic alterations and clonal evolution rather than leaked 'foreign catalytic tissue factors.' (Peat's author-only mentions of Nasonov, Polezhaev, and Filatov lack retrievable primary citations.)",
+      "field_first_primary_year": 1994,
+      "field_consensus_year": 2007,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Peat asserted this synthesis in leakiness (copyright 2006, Wayback 2007-12-29) and cascara-energy-cancer-fda-laxative-abuse. That ATP depletion disrupts epithelial actin cytoskeleton and tight-junction barrier function had already been demonstrated a decade earlier ([Kroshian et al., 1994, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/8304481/); [Gopalakrishnan et al., 2007, Am J Physiol Cell Physiol](https://pubmed.ncbi.nlm.nih.gov/16928777/)), whereas Peat's anti-membrane Nasonov bulk-phase mechanism and foreign-catalytic-factor carcinogenesis model were obsolete or unaccepted by modern cell biology.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Kroshian et al., 1994, Am J Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8304481/",
+          "doi": "10.1152/ajprenal.1994.266.1.F21",
+          "pmid": "8304481",
+          "pub_year": 1994,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Classic demonstration that sublethal ATP depletion disrupts actin cytoskeleton and increases paracellular tight-junction permeability (~3-fold) in renal epithelial monolayers.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gopalakrishnan et al., 2007, Am J Physiol Cell Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16928777/",
+          "doi": "10.1152/ajpcell.00099.2006",
+          "pmid": "16928777",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Showed ATP depletion impairs Rac/aPKC-Par3 signaling and disassembles epithelial tight junctions (ZO-1) with restoration upon ATP recovery.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "JanssenDuijghuijsen et al., 2017, Front Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29075202/",
+          "doi": "10.3389/fphys.2017.00794",
+          "pmid": "29075202",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Demonstrated mitochondrial ATP depletion (CCCP, rotenone, piericidin A) increases intestinal Caco-2 monolayer permeability and internalizes tight-junction protein claudin-7.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Borisova et al., 2020, Sci Rep",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33273633/",
+          "doi": "10.1038/s41598-020-78141-4",
+          "pmid": "33273633",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "In vivo mouse study linking intestinal mitochondrial damage, ATP depletion, and chemical uncoupling to F-actin/Claudin-3 disruption and leaky gut.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Rowart et al., 2018, Int J Mol Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30011834/",
+          "doi": "10.3390/ijms19072040",
+          "pmid": "30011834",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Reviews energy-sensing AMPK regulation of plasma-membrane epithelial tight-junction assembly (afadin/ZO-1), establishing the membrane/paracellular mechanism Peat rejects.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Zuo et al., 2020, Cell Mol Gastroenterol Hepatol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32304780/",
+          "doi": "10.1016/j.jcmgh.2020.04.001",
+          "pmid": "32304780",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Authoritative mucosal-barrier review establishing that paracellular tight junctions selectively seal intercellular pathways across skin, gut, kidney, and bladder.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Zhao et al., 2021, Int J Biol Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33767583/",
+          "doi": "10.7150/ijbs.45885",
+          "pmid": "33767583",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Reviews epithelial and endothelial tight junctions preventing microbial invasion and regulating paracellular barrier permeability across organ systems.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gong et al., 2020, Nat Rev Immunol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31558839/",
+          "doi": "10.1038/s41577-019-0215-7",
+          "pmid": "31558839",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Reviews DAMP release from damaged/dying cells driving both tissue repair/regeneration and chronic sterile inflammatory diseases, fibrosis, and cancer-promoting inflammation via pattern-recognition receptors (not leaked foreign catalytic instructions).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "LeFort et al., 2024, Cell Mol Life Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38214802/",
+          "doi": "10.1007/s00018-023-05061-7",
+          "pmid": "38214802",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Reviews how ethanol/oxidative stress and n-6-rich diets promote mitochondrial dysfunction, energy depletion, hepatocyte apoptosis, gut barrier dysfunction, and liver fibrosis.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"ATP depletion\"[ti] AND (\"tight junction\"[tiab] OR \"permeability\"[tiab] OR \"epithelial\"[tiab])",
+          "result_count": 4,
+          "summary": "Retrieved Gopalakrishnan 2007, JanssenDuijghuijsen 2017, and Borisova 2020 showing mitochondrial ATP depletion disrupts epithelial tight junctions."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"ATP depletion\"[tiab] OR \"energy depletion\"[tiab]) AND (\"tight junction\"[tiab] OR \"endothelial permeability\"[tiab] OR \"intestinal barrier\"[tiab]) AND (review[pt] OR \"paracellular\"[tiab])",
+          "result_count": 4,
+          "summary": "Retrieved Kroshian 1994 and LeFort 2024 on sublethal ATP depletion and mitochondrial/barrier dysfunction."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"paracellular\"[tiab] AND \"tight junctions\"[ti]) AND (\"epithelial barrier\"[tiab] OR \"endothelial barrier\"[tiab]) AND review[pt] AND 2015:2025[dp]",
+          "result_count": 4,
+          "summary": "Retrieved Rowart 2018, Zuo 2020, and Zhao 2021 establishing plasma-membrane tight junctions as the basis of paracellular barrier integrity."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"damage-associated molecular patterns\"[tiab] OR DAMPs[tiab]) AND (regeneration[tiab] OR fibrosis[tiab]) AND review[pt] AND 2015:2025[dp]",
+          "result_count": 4,
+          "summary": "Retrieved Gong 2020 Nat Rev Immunol on DAMP-mediated repair vs chronic sterile inflammation, fibrosis, and cancer."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0633",
+      "proposed_mechanism": "Because long-chain PUFAs spontaneously autoxidize upon cellular excitation, stress, injury, toxins, radiation, or light exposure, they are consumed during oxidative stress—sensitizing tissues to injury while leaving lower residual tissue levels.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat's thesis captures a genuine biochemical phenomenon in inflamed lesions—iron-catalyzed peroxidation consuming membrane PUFAs—while making three sweeping claims that clinical nutrition and vascular pathology refute. On the confirmed side, iron deposition in multiple sclerosis lesions ([Adams, 1988, J Neurol Neurosurg Psychiatry](https://pubmed.ncbi.nlm.nih.gov/3346691/); [LeVine, 1997, Brain Res](https://pubmed.ncbi.nlm.nih.gov/9237552/)) and iron-dependent phospholipid peroxidation (now characterized as ferroptosis) genuinely occur in active and chronic MS lesions and CSF, generating peroxidized phospholipids and lipid-degradation products while contributing to neurodegeneration ([Van San et al., 2023, Cell Death Differ](https://pubmed.ncbi.nlm.nih.gov/37542104/); [Woo et al., 2024, Cell](https://pubmed.ncbi.nlm.nih.gov/38878778/); [Woo et al., 2025, Cell](https://pubmed.ncbi.nlm.nih.gov/40532699/)); likewise, oxidized arachidonate/linoleate metabolites accumulate in atherosclerotic vessels alongside local arachidonate depletion in experimental models ([Wang & Powell, 1991, Biochim Biophys Acta](https://pubmed.ncbi.nlm.nih.gov/1854797/)). However, three central claims are refuted: (1) true clinical essential fatty acid deficiency (EFAD) is definitively real in humans—who lack delta-12 and delta-15 desaturases—and causes elevated Mead acid/triene:tetraene ratios and impaired growth during parenteral lipid minimization or pancreatectomy malabsorption, prevented only by supplying essential PUFAs ([Ernst, 2017, J Perinatol](https://pubmed.ncbi.nlm.nih.gov/28333161/); [Downs et al., 2024, Pancreas](https://pubmed.ncbi.nlm.nih.gov/38696476/); [Wolff et al., 2025, Nutr Clin Pract](https://pubmed.ncbi.nlm.nih.gov/39961748/)); (2) human aortic atherosclerotic plaques do NOT contain 'very little unsaturated fat'—post-mortem analyses show abundant plaque omega-6 and omega-3 PUFAs tightly correlated with serum and adipose levels (r = 0.75–0.93; [Felton et al., 1994, Lancet](https://pubmed.ncbi.nlm.nih.gov/7934543/)); and (3) normal physiological tissue levels of DHA/EPA/arachidonic acid are structurally indispensable for myelin and neuronal membranes rather than simply constituting the root 'disposition for disease.'",
+      "mechanism_rationale": "Peat's mechanism is partially right in recognizing that polyunsaturated phospholipids are selectively vulnerable to iron- and ROS-catalyzed lipid peroxidation during neuroinflammation and excitotoxicity—an insight now formalized as ferroptosis in MS ([Van San et al., 2023, Cell Death Differ](https://pubmed.ncbi.nlm.nih.gov/37542104/); [Woo et al., 2024, Cell](https://pubmed.ncbi.nlm.nih.gov/38878778/)). However, modern molecular studies show that MS ferroptosis is NOT driven simply by passive spontaneous autoxidation due to normal physiological PUFA presence; rather, immune inflammation, glutamate excitotoxicity, STING-triggered autophagic degradation of glutathione peroxidase 4 (GPX4), and immunoproteasome/PFKFB3 metabolic disruption disable cellular antioxidant defenses to execute regulated lipid peroxidation ([Woo et al., 2024, Cell](https://pubmed.ncbi.nlm.nih.gov/38878778/); [Woo et al., 2025, Cell](https://pubmed.ncbi.nlm.nih.gov/40532699/)). Furthermore, clinical low-PUFA states frequently arise from genuine dietary inadequacy, malabsorption, or lipid-minimized parenteral nutrition rather than oxidative disappearance ([Downs et al., 2024, Pancreas](https://pubmed.ncbi.nlm.nih.gov/38696476/); [Wolff et al., 2025, Nutr Clin Pract](https://pubmed.ncbi.nlm.nih.gov/39961748/)).",
+      "field_first_primary_year": 1991,
+      "field_consensus_year": 2023,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Peat advanced this claim in ms and fishoil (2000–2008; earliest verified Wayback 2008-01-19). Iron-catalyzed oxidative stress in MS ([Adams, 1988, J Neurol Neurosurg Psychiatry](https://pubmed.ncbi.nlm.nih.gov/3346691/); [LeVine, 1997, Brain Res](https://pubmed.ncbi.nlm.nih.gov/9237552/)) and selective PUFA peroxidation in plaques ([Wang & Powell, 1991, Biochim Biophys Acta](https://pubmed.ncbi.nlm.nih.gov/1854797/)) predated Peat's essays and later evolved into modern MS ferroptosis biology ([Van San et al., 2023, Cell Death Differ](https://pubmed.ncbi.nlm.nih.gov/37542104/)). However, Peat's overarching contrarian thesis—denying clinical essential fatty acid deficiency and blaming physiological PUFA presence for sensitizing tissues to disease—remains rejected by clinical nutrition and neurology ([Wolff et al., 2025, Nutr Clin Pract](https://pubmed.ncbi.nlm.nih.gov/39961748/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Van San et al., 2023, Cell Death Differ",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37542104/",
+          "doi": "10.1038/s41418-023-01195-0",
+          "pmid": "37542104",
+          "pub_year": 2023,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Demonstrated labile iron, peroxidized phospholipids, and lipid degradation products (ferroptosis) in human MS lesions and CSF, with ferroptosis inhibition suppressing experimental MS progression.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Woo et al., 2024, Cell",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38878778/",
+          "doi": "10.1016/j.cell.2024.05.031",
+          "pmid": "38878778",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Showed glutamate excitotoxicity and neuronal STING signaling trigger autophagic GPX4 degradation and ferroptosis in MS—proving regulated redox failure rather than mere PUFA presence drives lipid peroxidation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Woo et al., 2025, Cell",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40532699/",
+          "doi": "10.1016/j.cell.2025.05.029",
+          "pmid": "40532699",
+          "pub_year": 2025,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Demonstrated IFN-gamma-induced immunoproteasome dysfunction impairs pentose-phosphate redox defense and triggers neuronal ferroptosis in MS.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Adams, 1988, J Neurol Neurosurg Psychiatry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3346691/",
+          "doi": "10.1136/jnnp.51.2.260",
+          "pmid": "3346691",
+          "pub_year": 1988,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Peat's cited source documenting perivascular hemosiderin/iron deposition in MS cerebral veins.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "LeVine, 1997, Brain Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9237552/",
+          "doi": "10.1016/s0006-8993(97)00470-8",
+          "pmid": "9237552",
+          "pub_year": 1997,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Peat's cited source localizing iron deposits in reactive microglia/macrophages in MS brains.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Wang & Powell, 1991, Biochim Biophys Acta",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1854797/",
+          "doi": "10.1016/0005-2760(91)90211-y",
+          "pmid": "1854797",
+          "pub_year": 1991,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Found increased esterified linoleic acid (2-4x) alongside lower aortic arachidonic acid and 5x higher oxidized arachidonate fractions in atherosclerotic rabbits.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Felton et al., 1994, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7934543/",
+          "doi": "10.1016/s0140-6736(94)90511-8",
+          "pmid": "7934543",
+          "pub_year": 1994,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Refutes Peat's sub-claim that atherosclerotic plaques contain 'very little unsaturated fat': human aortic plaques contain substantial omega-6 and omega-3 PUFAs strongly correlated with serum/adipose intake (r=0.75–0.93).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ernst, 2017, J Perinatol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28333161/",
+          "doi": "10.1038/jp.2017.21",
+          "pmid": "28333161",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Prospective infant study confirming clinical biochemical EFAD occurred in 60% of infants under parenteral soybean-oil lipid minimization, causing 49% lower daily weight gain.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Downs et al., 2024, Pancreas",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38696476/",
+          "doi": "10.1097/MPA.0000000000002365",
+          "pmid": "38696476",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Clinical cohort (N=197) demonstrating biochemical EFAD develops in 33%–53.5% of patients after total pancreatectomy due to fat malabsorption.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Wolff et al., 2025, Nutr Clin Pract",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39961748/",
+          "doi": "10.1002/ncp.11278",
+          "pmid": "39961748",
+          "pub_year": 2025,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Clinical nutrition review reaffirming human biochemical requirement for dietary linoleic and alpha-linolenic acids and clinical reality of EFAD.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"essential fatty acid deficiency\"[ti] AND (human[tiab] OR parenteral[tiab] OR triene[tiab])",
+          "result_count": 4,
+          "summary": "Retrieved Ernst 2017, Downs 2024, Blanco 2025, and Wolff 2025 confirming clinical EFAD in humans."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"multiple sclerosis\"[ti] AND ferroptosis[tiab]) OR (\"multiple sclerosis\"[ti] AND \"lipid peroxidation\"[ti])",
+          "result_count": 4,
+          "summary": "Retrieved Van San 2023 and Woo 2024/2025 Cell studies establishing iron-dependent phospholipid peroxidation (ferroptosis) in MS."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Felton[au] AND \"Dietary polyunsaturated fatty acids\" AND 1994[dp]; \"atherosclerotic\"[ti] AND \"linoleic acid\"[tiab] AND (\"cholesterol esters\"[tiab] OR \"fatty acid composition\"[tiab] OR \"lipid peroxidation\"[tiab])",
+          "result_count": 5,
+          "summary": "Retrieved Felton 1994 Lancet and Wang & Powell 1991 showing human/rabbit plaques contain abundant PUFAs alongside selective oxidative metabolites."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0488",
+      "proposed_mechanism": null,
+      "phenomenon_status": "refuted",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Converging genetic, epidemiologic, and randomized controlled trial evidence decisively refutes Peat's claim that elevated blood lipids (cholesterol and triglycerides) and dietary saturated fat have never been causally shown to cause atherosclerosis or heart disease. First, the European Atherosclerosis Society Consensus Statement synthesizing >200 prospective cohort studies, Mendelian randomization studies (LDLR, APOB, PCSK9, HMGCR, NPC1L1), and >30 randomized LDL-lowering trials encompassing >2 million participants and >150,000 cardiovascular events unequivocally established that LDL/apolipoprotein B lipoproteins CAUSALLY drive atherosclerotic cardiovascular disease (ASCVD) in a log-linear dose- and duration-dependent manner ([Ference et al., 2017, Eur Heart J](https://pubmed.ncbi.nlm.nih.gov/28444290/)). Even decades prior to Peat's 2005–2007 essays, causal CHD risk reduction from lowering LDL-C had already been proven in the LRC-CPPT randomized trial ([Lipid Research Clinics Program, 1984, JAMA](https://pubmed.ncbi.nlm.nih.gov/6361299/); [1984, JAMA](https://pubmed.ncbi.nlm.nih.gov/6361300/)), codified by the 1985 NIH Consensus Conference ([Consensus Conference, 1985, JAMA](https://pubmed.ncbi.nlm.nih.gov/3974099/)), and confirmed for all-cause survival in the 4S simvastatin trial ([Scandinavian Simvastatin Survival Study Group, 1994, Lancet](https://pubmed.ncbi.nlm.nih.gov/7968073/)). Second, large-scale Mendelian randomization studies prove that elevated triglyceride-rich lipoproteins (remnant cholesterol) are ALSO independent causal drivers of ischemic heart disease (causal OR 2.8 per 1 mmol/L; [Varbo et al., 2013, J Am Coll Cardiol](https://pubmed.ncbi.nlm.nih.gov/23265341/)), peripheral artery disease (multivariable causal OR 2.16; [Wadström et al., 2025, J Am Coll Cardiol](https://pubmed.ncbi.nlm.nih.gov/40139892/)), low-grade arterial inflammation, and all-cause mortality ([Nordestgaard, 2016, Circ Res](https://pubmed.ncbi.nlm.nih.gov/26892957/)). Third, reducing dietary saturated fat lowers LDL-C and cuts combined cardiovascular events by 17% across 15 long-term RCTs (56,675 participants; [Hooper et al., 2020, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/32827219/); [Sacks et al., 2017, Circulation](https://pubmed.ncbi.nlm.nih.gov/28620111/)). The only minor modern nuance in Peat's direction concerns DIETARY cholesterol specifically, which has a smaller impact on serum LDL-C and CVD risk than saturated fat and no longer carries a strict numeric target in AHA advisories ([Carson et al., 2020, Circulation](https://pubmed.ncbi.nlm.nih.gov/31838890/)); however, this leaves the causal role of circulating LDL-C, triglyceride-rich remnant lipoproteins, and dietary saturated fat intact.",
+      "mechanism_rationale": "Peat did not propose an explicit causal mechanism within this negative clinical-outcome claim (instead appealing to Ravnskov, Barnes, and rabbit-thyroid studies to dismiss lipid causality). Established vascular pathophysiology shows that apolipoprotein B-containing lipoproteins (LDL and cholesterol-rich remnants of triglyceride-rich lipoproteins) cross the arterial endothelium, become retained in the subendothelial intima via proteoglycan binding, undergo modification/uptake by macrophages into foam cells, and initiate chronic atherosclerotic plaque inflammation ([Nordestgaard, 2016, Circ Res](https://pubmed.ncbi.nlm.nih.gov/26892957/); [Ference et al., 2017, Eur Heart J](https://pubmed.ncbi.nlm.nih.gov/28444290/)). Ironically, Peat's own cited rabbit study ([Turner et al., 1938, J Exp Med](https://pubmed.ncbi.nlm.nih.gov/19870701/)) demonstrated that thyroid hormone protects against dietary hypercholesterolemia specifically by lowering blood cholesterol.",
+      "field_first_primary_year": 1984,
+      "field_consensus_year": 1985,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Peat asserted this lipid-skeptical thesis in cholesterol-longevity and sugar-issues (latest ref 2005, copyright 2006, earliest Wayback 2007-05-01). By 1984–1994—more than a decade before Peat's essays—causal LDL-lowering efficacy had already been established by the LRC-CPPT trial ([Lipid Research Clinics Program, 1984, JAMA](https://pubmed.ncbi.nlm.nih.gov/6361299/)), the NIH Consensus Conference ([Consensus Conference, 1985, JAMA](https://pubmed.ncbi.nlm.nih.gov/3974099/)), and the 4S trial ([Scandinavian Simvastatin Survival Study Group, 1994, Lancet](https://pubmed.ncbi.nlm.nih.gov/7968073/)), and was later reinforced by Mendelian randomization for both LDL and triglyceride-rich lipoproteins ([Ference et al., 2017, Eur Heart J](https://pubmed.ncbi.nlm.nih.gov/28444290/); [Nordestgaard, 2016, Circ Res](https://pubmed.ncbi.nlm.nih.gov/26892957/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Ference et al., 2017, Eur Heart J",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28444290/",
+          "doi": "10.1093/eurheartj/ehx144",
+          "pmid": "28444290",
+          "pub_year": 2017,
+          "source_tier": "regulator_document",
+          "stance": "refutes_phenomenon",
+          "notes": "European Atherosclerosis Society Consensus Statement synthesizing >200 cohorts, Mendelian randomization, and >30 RCTs (>2M participants) unequivocally proving LDL causes ASCVD.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Nordestgaard, 2016, Circ Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26892957/",
+          "doi": "10.1161/CIRCRESAHA.115.306249",
+          "pmid": "26892957",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Reviews epidemiological, genetic, and biological evidence establishing triglyceride-rich lipoproteins and remnant cholesterol as causal risk factors for arterial inflammation, ASCVD, and all-cause mortality.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Varbo et al., 2013, J Am Coll Cardiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23265341/",
+          "doi": "10.1016/j.jacc.2012.08.1026",
+          "pmid": "23265341",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Mendelian randomization in 73,513 Copenhagen subjects showing causal ischemic heart disease OR 2.8 per 1 mmol/L remnant cholesterol and OR 1.5 per 1 mmol/L LDL-C.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Wadström et al., 2025, J Am Coll Cardiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40139892/",
+          "doi": "10.1016/j.jacc.2024.12.033",
+          "pmid": "40139892",
+          "pub_year": 2025,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "UK Biobank multivariable Mendelian randomization confirming independent causal effects of both remnant cholesterol and LDL-C on coronary and peripheral artery disease.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Sacks et al., 2017, Circulation",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28620111/",
+          "doi": "10.1161/CIR.0000000000000510",
+          "pmid": "28620111",
+          "pub_year": 2017,
+          "source_tier": "regulator_document",
+          "stance": "refutes_phenomenon",
+          "notes": "American Heart Association Presidential Advisory concluding replacing saturated fat with unsaturated fat lowers LDL-C and cardiovascular disease risk.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hooper et al., 2020, Cochrane Database Syst Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32827219/",
+          "doi": "10.1002/14651858.CD011737.pub3",
+          "pmid": "32827219",
+          "pub_year": 2020,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Cochrane meta-analysis of 15 RCTs (N=56,675) showing saturated-fat reduction lowers combined CVD events by 17% (RR 0.83) proportional to cholesterol lowering.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Carson et al., 2020, Circulation",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31838890/",
+          "doi": "10.1161/CIR.0000000000000743",
+          "pmid": "31838890",
+          "pub_year": 2020,
+          "source_tier": "regulator_document",
+          "stance": "qualifies_phenomenon",
+          "notes": "AHA Science Advisory noting dietary cholesterol has a weaker observational link to CVD than saturated fat, though high intakes still raise LDL-C in intervention meta-analyses.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lipid Research Clinics Program, 1984, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6361299/",
+          "doi": "10.1001/jama.1984.03340270029025",
+          "pmid": "6361299",
+          "pub_year": 1984,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "LRC-CPPT Part I RCT (N=3,806) showing cholestyramine LDL lowering reduced definite CHD death/MI by 19%, establishing trial-level causality in 1984.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lipid Research Clinics Program, 1984, JAMA (Part II)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6361300/",
+          "doi": null,
+          "pmid": "6361300",
+          "pub_year": 1984,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "LRC-CPPT Part II demonstrating dose-dependent CHD risk reduction directly proportional to LDL-C lowering (19% per 11% LDL-C fall, p<0.001).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Consensus Conference, 1985, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3974099/",
+          "doi": null,
+          "pmid": "3974099",
+          "pub_year": 1985,
+          "source_tier": "regulator_document",
+          "stance": "establishes_timeline",
+          "notes": "1985 NIH Consensus Development Conference formalizing medical consensus that lowering elevated blood cholesterol prevents coronary heart disease.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Scandinavian Simvastatin Survival Study Group, 1994, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7968073/",
+          "doi": null,
+          "pmid": "7968073",
+          "pub_year": 1994,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Landmark 4S RCT proving LDL lowering with simvastatin cuts all-cause mortality by 30%.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Turner et al., 1938, J Exp Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19870701/",
+          "doi": "10.1084/jem.67.1.111",
+          "pmid": "19870701",
+          "pub_year": 1938,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Peat's own cited rabbit study showing thyroxine lowers blood cholesterol and thyroidectomy worsens dietary hypercholesterolemia.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Ference[au] AND \"Low-density lipoproteins cause atherosclerotic cardiovascular disease\" AND 2017[dp]",
+          "result_count": 1,
+          "summary": "Retrieved EAS 2017 Consensus Statement establishing unequivocal LDL causality for ASCVD."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Nordestgaard[au] AND (\"triglyceride-rich\"[tiab] OR \"remnant cholesterol\"[tiab]) AND \"Mendelian randomization\"[tiab]",
+          "result_count": 4,
+          "summary": "Retrieved Nordestgaard 2016, Varbo 2013, and Wadström 2025 proving causal role of triglyceride-rich lipoproteins/remnant cholesterol."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Sacks[au] AND \"Dietary Fats and Cardiovascular Disease\" AND 2017[dp]; Carson JAS[au] AND \"Dietary Cholesterol\"[ti] AND \"Circulation\"[ta]",
+          "result_count": 3,
+          "summary": "Retrieved AHA 2017 Presidential Advisory on saturated fat and AHA 2020 Science Advisory on dietary cholesterol."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"Lipid Research Clinics Coronary Primary Prevention Trial\"[ti] AND 1984[dp]; --pmids 3974099",
+          "result_count": 4,
+          "summary": "Retrieved 1984 LRC-CPPT JAMA trials and 1985 NIH Cholesterol Consensus Conference establishing clinical consensus timeline."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0696",
+      "proposed_mechanism": "Aspirin's broad anti-inflammatory actions reverse inflammation-driven hyperglycemia and insulin resistance (e.g., via IKKbeta inhibition) while protecting proteins from oxidative damage.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Human randomized clinical trials and rodent pharmacology genuinely confirm that salicylates modestly lower blood glucose and can reduce incident type 2 diabetes, but refute Peat's broad framing of aspirin as a safe, vascular-leak-preventing, vitamin-E-like diabetes therapy. On the confirmed side: (1) in the NIH-funded TINSAL-T2D randomized trials, high-dose non-acetylated salicylate (salsalate 3.0–4.0 g/day) significantly lowered HbA1c by 0.34–0.49% over 14 weeks ([Goldfine et al., 2010, Ann Intern Med](https://pubmed.ncbi.nlm.nih.gov/20231565/)) and by 0.37% over 48 weeks (p < 0.001) while lowering fasting glucose, triglycerides, and leukocyte counts ([Goldfine et al., 2013, Ann Intern Med](https://pubmed.ncbi.nlm.nih.gov/23817699/)); (2) in a post-hoc analysis of the ASPREE RCT (16,209 older adults randomized to 100 mg/day aspirin for 4.7 years), low-dose aspirin reduced incident type 2 diabetes by 15% (HR 0.85, 95% CI 0.75–0.97, p = 0.013; [Zoungas et al., 2024, Lancet Diabetes Endocrinol](https://pubmed.ncbi.nlm.nih.gov/38142708/)); and (3) high-dose salicylates reverse obesity-induced insulin resistance and reduce glycated protein/AGE damage in diabetic rodents ([Yuan et al., 2001, Science](https://pubmed.ncbi.nlm.nih.gov/11533494/); [Jafarnejad et al., 2008, J Pharmacol Exp Ther](https://pubmed.ncbi.nlm.nih.gov/18000161/)). However, clinical safety and microvascular endpoints sharply contradict Peat's clinical optimism: in TINSAL-T2D, salsalate INCREASED urinary albumin excretion (a marker of glomerular/vascular leakiness, contradicting Peat's 'reducing vascular leakiness' claim) as well as LDL-C and body weight ([Goldfine et al., 2013, Ann Intern Med](https://pubmed.ncbi.nlm.nih.gov/23817699/)); in ASPREE, low-dose aspirin raised major bleeding by 44% (HR 1.44, p < 0.0001; [Zoungas et al., 2024, Lancet Diabetes Endocrinol](https://pubmed.ncbi.nlm.nih.gov/38142708/)); and in ASCEND (15,480 adults with diabetes over 7.4 years), aspirin's 12% vascular-event reduction was largely counterbalanced by a 29% increase in major bleeding (RR 1.29, p = 0.003; [ASCEND Study Collaborative Group, 2018, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/30146931/)).",
+      "mechanism_rationale": "Peat's mechanism is partially right on anti-inflammatory IKKβ/NF-κB suppression and beta-cell/protein protection, yet omits salicylate's direct AMPK pathway and errs in analogizing aspirin to vitamin E against PUFA toxicity. High-dose salicylates do sensitize insulin signaling via IKKβ/NF-κB inhibition rather than COX blockade ([Yuan et al., 2001, Science](https://pubmed.ncbi.nlm.nih.gov/11533494/)), suppress IL-1β-induced islet NF-κB/COX-2/EP3 expression ([Tran et al., 2002, Diabetes](https://pubmed.ncbi.nlm.nih.gov/12031964/)), conserve glycated protein conformation in STZ rats ([Jafarnejad et al., 2008, J Pharmacol Exp Ther](https://pubmed.ncbi.nlm.nih.gov/18000161/)), and at 0.3 mM preserve ATP in hypoxic rat neurons ([De Cristóbal et al., 2002, Stroke](https://pubmed.ncbi.nlm.nih.gov/11779920/)). Crucially, however, landmark biochemical work proved that plasma salicylate concentrations achieved by salsalate or high-dose aspirin DIRECTLY ALLOSTERICALLY ACTIVATE AMPK, thereby increasing fat oxidation and lowering plasma free fatty acids ([Hawley et al., 2012, Science](https://pubmed.ncbi.nlm.nih.gov/22517326/))—opposite to Peat's 'vitamin-E-like protection against PUFA toxicity' and inconsistent with improving diabetic vascular leakiness given salsalate-induced albuminuria ([Goldfine et al., 2013, Ann Intern Med](https://pubmed.ncbi.nlm.nih.gov/23817699/)).",
+      "field_first_primary_year": 2001,
+      "field_consensus_year": 2013,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Peat asserted this pharmacological claim in glycemia and glucose-sucrose-diabetes (latest ref 2008, earliest Wayback 2009-09-02), directly citing established 2001–2008 primary literature ([Yuan et al., 2001, Science](https://pubmed.ncbi.nlm.nih.gov/11533494/); [De Cristóbal et al., 2002, Stroke](https://pubmed.ncbi.nlm.nih.gov/11779920/); [Tran et al., 2002, Diabetes](https://pubmed.ncbi.nlm.nih.gov/12031964/); [Jafarnejad et al., 2008, J Pharmacol Exp Ther](https://pubmed.ncbi.nlm.nih.gov/18000161/)). Subsequent large human RCTs ([Goldfine et al., 2013, Ann Intern Med](https://pubmed.ncbi.nlm.nih.gov/23817699/); [ASCEND Study Collaborative Group, 2018, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/30146931/); [Zoungas et al., 2024, Lancet Diabetes Endocrinol](https://pubmed.ncbi.nlm.nih.gov/38142708/)) confirmed modest glycemic benefit alongside bleeding and renal/lipid trade-offs that preclude routine clinical use for diabetes prevention or correction.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Goldfine et al., 2010, Ann Intern Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20231565/",
+          "doi": "10.7326/0003-4819-152-6-201003160-00004",
+          "pmid": "20231565",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "TINSAL-T2D 14-week RCT showing salsalate (3.0–4.0 g/d) reduced HbA1c by 0.34–0.49% and triglycerides while raising urinary albumin.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Goldfine et al., 2013, Ann Intern Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23817699/",
+          "doi": "10.7326/0003-4819-159-1-201307020-00003",
+          "pmid": "23817699",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "48-week TINSAL-T2D RCT (N=286): salsalate lowered HbA1c (-0.37%, p<0.001) and leukocytes but increased urinary albumin, LDL cholesterol, and body weight.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Zoungas et al., 2024, Lancet Diabetes Endocrinol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38142708/",
+          "doi": "10.1016/S2213-8587(23)00327-3",
+          "pmid": "38142708",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "ASPREE RCT post-hoc analysis (N=16,209): 100 mg daily aspirin reduced incident type 2 diabetes by 15% (HR 0.85, p=0.013) while increasing major bleeding by 44% (HR 1.44, p<0.0001).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "ASCEND Study Collaborative Group, 2018, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30146931/",
+          "doi": "10.1056/NEJMoa1804988",
+          "pmid": "30146931",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "RCT of 15,480 adults with diabetes over 7.4 years: 100 mg aspirin lowered serious vascular events by 12% (RR 0.88) but increased major bleeding by 29% (RR 1.29), largely offsetting net benefit.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hawley et al., 2012, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22517326/",
+          "doi": "10.1126/science.1215327",
+          "pmid": "22517326",
+          "pub_year": 2012,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Demonstrated salicylate directly allosterically activates AMPK at therapeutic salsalate/high-dose aspirin concentrations, promoting fatty acid utilization and lowering plasma FFAs.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Yuan et al., 2001, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11533494/",
+          "doi": "10.1126/science.1061620",
+          "pmid": "11533494",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Peat's cited source demonstrating high-dose salicylates reverse rodent insulin resistance via IKKbeta inhibition rather than COX.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Tran et al., 2002, Diabetes",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12031964/",
+          "doi": "10.2337/diabetes.51.6.1772",
+          "pmid": "12031964",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Peat's cited source showing sodium salicylate blocks IL-1beta-induced NF-kappaB, COX-2, and EP3 expression to preserve islet insulin secretion.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "De Cristóbal et al., 2002, Stroke",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11779920/",
+          "doi": "10.1161/hs0102.101299",
+          "pmid": "11779920",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Peat's cited source showing 0.3 mM aspirin preserves ATP and increases NADH-dependent respiration in hypoxic rat cortical neurons/brain submitochondrial particles.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Jafarnejad et al., 2008, J Pharmacol Exp Ther",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18000161/",
+          "doi": "10.1124/jpet.107.130914",
+          "pmid": "18000161",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat's cited source showing 100 mg/kg/day ASA reduced glucose, AGEs, and HbA1c and preserved glycated albumin conformation in STZ-diabetic rats.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Goldfine[au] AND salsalate[ti] AND (\"type 2 diabetes\"[ti] OR glycemia[tiab]) AND \"Ann Intern Med\"[ta]",
+          "result_count": 2,
+          "summary": "Retrieved TINSAL-T2D 2010 and 2013 human RCTs showing HbA1c lowering alongside increased urinary albumin and LDL."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Zoungas[au] AND aspirin[ti] AND diabetes[ti] AND 2023[dp]; ASCEND[tiab] AND aspirin[ti] AND diabetes[ti] AND \"N Engl J Med\"[ta] AND 2018[dp]",
+          "result_count": 4,
+          "summary": "Retrieved ASPREE 2024 (15% incident T2D reduction, +44% major bleeding) and ASCEND 2018 (12% vascular reduction, +29% major bleeding)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Hawley SA[au] AND salicylate[ti] AND \"Science\"[ta] AND 2012[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Hawley 2012 Science proving direct allosteric AMPK activation by salicylate."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0614",
+      "proposed_mechanism": "Normal collagen cross-linking regulates osteoblast differentiation and is required for mineralization under bone's low internal oxygen tension, whereas abundant vascular oxygen normally suppresses cross-linking and calcification; systemic elevation of cross-linking factors in aging slows bone renewal while triggering bone-like calcification inside oxygen-rich blood vessels.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "animal_in_vivo",
+      "confidence": "high",
+      "phenomenon_rationale": "Several building blocks of Peat's claim are biochemically real, while his unifying claims regarding estrogen, glucocorticoids, systemic hyper-cross-linking, and vascular calcification are inverted or refuted. Confirmed elements include: (1) direct two-photon measurements verify that bone marrow operates under low physiological oxygen tension (<32 mmHg, down to ~9.9 mmHg / 1.3% O2 in deep peri-sinusoidal regions—roughly 1/5 to 1/15 of surface air; [Spencer et al., 2014, Nature](https://pubmed.ncbi.nlm.nih.gov/24590072/)); (2) enzymatic collagen cross-linking via lysyl oxidase (LOX) and transglutaminase genuinely regulates osteoblastic gene expression and bone mineralization ([Turecek et al., 2008, Calcif Tissue Int](https://pubmed.ncbi.nlm.nih.gov/18488133/); [Deasey et al., 2012, Amino Acids](https://pubmed.ncbi.nlm.nih.gov/21809079/)); and (3) non-enzymatic glycation/oxidation collagen cross-links (advanced glycation end products such as pentosidine) accumulate with aging and oxidative stress to make bone brittle, while lipid-peroxidation aldehydes can cross-link gelatin/dermal collagen in vitro and in vitamin E-deficient rat skin ([Saito & Marumo, 2010, Osteoporos Int](https://pubmed.ncbi.nlm.nih.gov/19760059/); [Sundholm & Visapää, 1978, Lipids](https://pubmed.ncbi.nlm.nih.gov/568706/); [Igarashi et al., 1989, Br J Dermatol](https://pubmed.ncbi.nlm.nih.gov/2757955/)). Crucially, however, bone collagen research contradicts Peat's blanket grouping of aging, estrogen, and cortisol as uniform 'excess cross-linking' promoters: in aging, osteoporosis, hyperhomocysteinemia, and glucocorticoid exposure, BENEFICIAL enzymatic LOX cross-links DECREASE while DETRIMENTAL non-enzymatic AGE cross-links INCREASE ([Saito & Marumo, 2010, Osteoporos Int](https://pubmed.ncbi.nlm.nih.gov/19760059/); [Saito et al., 2011, Calcif Tissue Int](https://pubmed.ncbi.nlm.nih.gov/21327766/)); estrogen/SERM signaling (raloxifene) actually AMELIORATES bone quality by restoring enzymatic cross-links and LOWERING pentosidine/AGE cross-links ([Saito et al., 2010, Osteoporos Int](https://pubmed.ncbi.nlm.nih.gov/19484165/); [Kimura et al., 2017, Osteoporos Int](https://pubmed.ncbi.nlm.nih.gov/27796444/)); and Peat's cited osteoporotic bone study actually found a DECREASED collagenase-resistant matrix fraction ([Mbuyi-Muamba et al., 1987, Clin Biochem](https://pubmed.ncbi.nlm.nih.gov/2820617/)).",
+      "mechanism_rationale": "Peat's mechanism is only partially right on bone's hypoxic niche and enzymatic collagen cross-links regulating osteoblast maturation/mineralization ([Turecek et al., 2008, Calcif Tissue Int](https://pubmed.ncbi.nlm.nih.gov/18488133/); [Deasey et al., 2012, Amino Acids](https://pubmed.ncbi.nlm.nih.gov/21809079/); [Spencer et al., 2014, Nature](https://pubmed.ncbi.nlm.nih.gov/24590072/)), but fundamentally wrong on both osteoporotic cross-link polarity and arterial calcification. First, enzymatic LOX/TG cross-links and non-enzymatic oxidative/glycation AGE cross-links have opposite biomechanical effects and move in opposite directions under glucocorticoid excess and estrogen deficiency ([Saito & Marumo, 2010, Osteoporos Int](https://pubmed.ncbi.nlm.nih.gov/19760059/); [Saito et al., 2010, Osteoporos Int](https://pubmed.ncbi.nlm.nih.gov/19484165/); [Saito et al., 2011, Calcif Tissue Int](https://pubmed.ncbi.nlm.nih.gov/21327766/)). Second, vascular calcification is NOT normally prevented by 'abundant vascular oxygen suppressing collagen cross-linking' nor initiated simply by systemic hyper-cross-linking; rather, it is an active, tightly regulated osteogenic transdifferentiation of vascular smooth muscle cells (VSMCs) into osteoblast-like cells induced by elevated phosphate, BMP-2/Runx2(Cbfa1), RANKL/OPG dysregulation, inflammation, oxidative stress, and loss of endogenous mineralization inhibitors such as matrix Gla protein (MGP), fetuin-A, and osteopontin ([Collin-Osdoby, 2004, Circ Res](https://pubmed.ncbi.nlm.nih.gov/15564564/); [Giachelli et al., 2005, Circ Res](https://pubmed.ncbi.nlm.nih.gov/15831823/); [Hruska et al., 2005, Circ Res](https://pubmed.ncbi.nlm.nih.gov/16037577/); [Johnson et al., 2006, Circ Res](https://pubmed.ncbi.nlm.nih.gov/17095733/)).",
+      "field_first_primary_year": 2004,
+      "field_consensus_year": 2010,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Peat wrote this synthesis in osteoporosis-aging and the-cancer-matrix (latest ref Aug 2011, Wayback 2012-06-08). Both the active VSMC osteogenic-transdifferentiation model of vascular calcification ([Collin-Osdoby, 2004, Circ Res](https://pubmed.ncbi.nlm.nih.gov/15564564/); [Johnson et al., 2006, Circ Res](https://pubmed.ncbi.nlm.nih.gov/17095733/)) and the enzymatic-versus-AGE bone collagen cross-link framework ([Saito & Marumo, 2010, Osteoporos Int](https://pubmed.ncbi.nlm.nih.gov/19760059/)) were already established prior to Peat's essay, and neither skeletal nor vascular biology adopted Peat's oxygen-tension/estrogen-hyper-cross-linking unifying mechanism.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Spencer et al., 2014, Nature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24590072/",
+          "doi": "10.1038/nature13034",
+          "pmid": "24590072",
+          "pub_year": 2014,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Direct two-photon live measurements confirming bone marrow oxygen tension is very low (<32 mmHg, down to ~9.9 mmHg / 1.3% O2 in deeper peri-sinusoidal zones).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Saito & Marumo, 2010, Osteoporos Int",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19760059/",
+          "doi": "10.1007/s00198-009-1066-z",
+          "pmid": "19760059",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Establishes the fundamental distinction between beneficial enzymatic LOX cross-links (which decline in aging/osteoporosis) and detrimental non-enzymatic glycation/oxidation AGE cross-links (pentosidine, which increase and cause brittleness).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Saito et al., 2010, Osteoporos Int",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19484165/",
+          "doi": "10.1007/s00198-009-0980-4",
+          "pmid": "19484165",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Showed estrogen-receptor modulator raloxifene restored depleted enzymatic cross-links, reduced detrimental non-enzymatic pentosidine cross-links, and improved bone strength in ovariectomized rabbits.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kimura et al., 2017, Osteoporos Int",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27796444/",
+          "doi": "10.1007/s00198-016-3812-3",
+          "pmid": "27796444",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Confirmed raloxifene lowered bone AGE/pentosidine cross-links and improved bone toughness and breaking energy in ovariectomized rabbits.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Saito et al., 2011, Calcif Tissue Int",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21327766/",
+          "doi": "10.1007/s00223-011-9472-6",
+          "pmid": "21327766",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Demonstrated glucocorticoids reduce bone strength by DECREASING enzymatic collagen cross-links rather than driving uniform excess cross-linking.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Johnson et al., 2006, Circ Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17095733/",
+          "doi": "10.1161/01.RES.0000249379.55535.21",
+          "pmid": "17095733",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Reviews vascular calcification as regulated osteoblast-like transdifferentiation of vascular smooth muscle cells (Cbfa1/Runx2, BMPs, phosphate, loss of MGP/fetuin-A/osteopontin).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Giachelli et al., 2005, Circ Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15831823/",
+          "doi": "10.1161/01.RES.0000161997.24797.c0",
+          "pmid": "15831823",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Establishes elevated phosphate and loss of osteopontin inhibition driving VSMC osteogenic phenotypic transition.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hruska et al., 2005, Circ Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16037577/",
+          "doi": "10.1161/01.RES.00000175571.53833.6c",
+          "pmid": "16037577",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Details BMP-2/MSX-2 induction of VSMC osteoblastic differentiation and BMP-7 antagonism in vascular calcification.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Collin-Osdoby, 2004, Circ Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15564564/",
+          "doi": "10.1161/01.RES.0000149165.99974.12",
+          "pmid": "15564564",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Reviews RANKL/RANK/OPG axis linking vascular calcification with simultaneous skeletal bone loss in aging and osteoporosis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Turecek et al., 2008, Calcif Tissue Int",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18488133/",
+          "doi": "10.1007/s00223-008-9136-3",
+          "pmid": "18488133",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Peat's cited source confirming enzymatic LOX collagen cross-linking regulates osteoblast gene expression in vitro.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Deasey et al., 2012, Amino Acids",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21809079/",
+          "doi": "10.1007/s00726-011-1021-0",
+          "pmid": "21809079",
+          "pub_year": 2012,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Peat's cited source (epub Aug 2011) showing enzymatic transglutaminase cross-linking is required for zebrafish larval vertebral mineralization.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Igarashi et al., 1989, Br J Dermatol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2757955/",
+          "doi": "10.1111/j.1365-2133.1989.tb01398.x",
+          "pmid": "2757955",
+          "pub_year": 1989,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat's cited source confirming vitamin E deficiency increases skin lipid peroxides and insoluble collagen cross-linking in rats.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Sundholm & Visapää, 1978, Lipids",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/568706/",
+          "doi": "10.1007/BF02533472",
+          "pmid": "568706",
+          "pub_year": 1978,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Peat's cited source confirming aldehydes from UV-oxidizing unsaturated lipids cross-link gelatin in vitro.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Mbuyi-Muamba et al., 1987, Clin Biochem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2820617/",
+          "doi": "10.1016/s0009-9120(87)80124-8",
+          "pmid": "2820617",
+          "pub_year": 1987,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's cited source showing decreased EDTA-extracted matrix proteins and decreased (not increased) collagenase-resistant fraction in osteoporotic femoral heads.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Saito[au] AND Marumo[au] AND \"collagen cross-links\"[ti]",
+          "result_count": 4,
+          "summary": "Retrieved Saito & Marumo 2010–2017 studies distinguishing enzymatic vs non-enzymatic AGE bone cross-links under estrogen/raloxifene and glucocorticoids."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"vascular calcification\"[ti] AND (osteogenic[tiab] OR \"smooth muscle\"[tiab]) AND review[pt] AND (\"Circ Res\"[ta] OR \"Nat Rev Cardiol\"[ta])",
+          "result_count": 4,
+          "summary": "Retrieved Collin-Osdoby 2004, Giachelli 2005, Hruska 2005, and Johnson 2006 establishing VSMC osteogenic transdifferentiation in vascular calcification."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Spencer JA[au] AND \"oxygen\"[ti] AND \"bone marrow\"[ti] AND \"Nature\"[ta]",
+          "result_count": 1,
+          "summary": "Retrieved Spencer et al. 2014 Nature confirming direct in vivo bone marrow hypoxia (<32 mmHg)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0628",
+      "proposed_mechanism": "Long-chain highly unsaturated fish oils interfere with enzymatic conversion of linoleic acid into arachidonic acid and prostaglandins while spontaneously oxidizing prior to absorption into reactive oxidized lipids that exert immunosuppressive, anti-inflammatory effects analogous to ionizing radiation.",
+      "phenomenon_status": "refuted",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Clinical trials, systematic reviews, and stability studies refute the core empirical claims of this thesis: properly formulated fish oils do NOT massively degrade within 48 hours or before reaching the bloodstream, unoxidized fish oil outperforms oxidized oil in humans, and two decades of large-scale RCTs show NO x-ray-like epidemic of cancer or fibrosis. While unprotected menhaden oil mixed into air-exposed rodent chow without antioxidants oxidizes rapidly within 48 hours (12-fold peroxide rise, prevented for >=72 hours by 0.02% TBHQ; [Fritsche & Johnston, 1988, J Nutr](https://pubmed.ncbi.nlm.nih.gov/3357057/)), and air-exposed mouse fish-oil diets still show some peroxidation even with excess BHT ([Gonzalez et al., 1992, J Nutr](https://pubmed.ncbi.nlm.nih.gov/1432259/)), even Peat's own cited bulk-stability study measured 10-week (not 48-hour) oxidation at 25°C and found DHA phospholipids retained 90% stability with no peroxide increase ([Song et al., 1997, Biosci Biotechnol Biochem](https://pubmed.ncbi.nlm.nih.gov/9438988/)). In humans, double-blind RCTs prove oral fish oil raises plasma EPA+DHA robustly without elevating systemic lipid peroxidation or inflammatory markers (8-iso-PGF2α, 4-HNE, 4-HHE, hsCRP) even when intentionally pre-oxidized for 7 weeks ([Ottestad et al., 2012, Br J Nutr](https://pubmed.ncbi.nlm.nih.gov/22136711/)), and high-quality UNOXIDIZED fish oil improves IDL/LDL lipoprotein subclasses significantly MORE favorably than oxidized fish oil ([Rundblad et al., 2017, Br J Nutr](https://pubmed.ncbi.nlm.nih.gov/28558855/)). Furthermore, FDA-approved purified EPA ethyl ester (icosapent ethyl, 4 g/day) cut major ischemic cardiovascular events by 25% and cardiovascular death by 20% over 4.9 years in REDUCE-IT (N=8,179; [Bhatt et al., 2019, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/30415628/)). Crucially, nearly 20 years after Peat predicted a '15 to 20 year epidemic of fibrotic conditions and cancer,' the VITAL RCT (N=25,871, 5.3 years; [Manson et al., 2019, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/30415637/)) found zero excess invasive cancer (HR 1.03, p=0.56) or cancer death (HR 0.97), and a meta-analysis of 47 RCTs (N=108,194; [Hanson et al., 2020, Br J Cancer](https://pubmed.ncbi.nlm.nih.gov/32114592/)) confirmed long-chain omega-3s do not increase cancer diagnosis (RR 1.02) or cancer mortality (RR 0.97). (Note: two of Peat's inline citations—'Gonzalez, 1988' and 'Klein, et al., 1990'—proved unretrievable as cited.)",
+      "mechanism_rationale": "Two narrow biochemical sub-steps in Peat's mechanism are genuine, while his central radiation-toxicity analogy is scientifically unfounded. First, marine omega-3 fatty acids do competitively reduce arachidonic-acid-derived pro-inflammatory eicosanoids, and Peat's cited experiments genuinely showed that oxidized (rather than native) EPA potently activates PPAR-α to inhibit NF-κB and leukocyte-endothelial adhesion in vitro and in LPS-treated mice ([Sethi et al., 2002, Blood](https://pubmed.ncbi.nlm.nih.gov/12149216/); [Chaudhary et al., 2004, Nephron Exp Nephrol](https://pubmed.ncbi.nlm.nih.gov/15331934/); [Mishra et al., 2004, Arterioscler Thromb Vasc Biol](https://pubmed.ncbi.nlm.nih.gov/15231516/)). However, modern resolution biology proved that intact EPA and DHA exert major physiological anti-inflammatory and host-defense actions via ENZYMATICALLY synthesized specialized pro-resolving mediators (SPMs: resolvins, protectins, and maresins; [Bannenberg & Serhan, 2010, Biochim Biophys Acta](https://pubmed.ncbi.nlm.nih.gov/20708099/); [Serhan, 2014, Nature](https://pubmed.ncbi.nlm.nih.gov/24899309/)), NOT solely through non-enzymatic rancid pre-absorption breakdown products. Moreover, equating PPAR-α/NF-κB/SPM signaling with ionizing X-ray therapy (which induces DNA double-strand breaks and modulates iNOS/HO-1 in irradiated joints; [Hildebrandt et al., 2003, Int J Radiat Biol](https://pubmed.ncbi.nlm.nih.gov/14713577/)) has no mechanistic or clinical basis—unoxidized fish oil is superior to oxidized oil in humans ([Rundblad et al., 2017, Br J Nutr](https://pubmed.ncbi.nlm.nih.gov/28558855/)) and does not induce radiation-like fibrosis or carcinogenesis ([Hanson et al., 2020, Br J Cancer](https://pubmed.ncbi.nlm.nih.gov/32114592/)).",
+      "field_first_primary_year": 1988,
+      "field_consensus_year": 2019,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Peat advanced this thesis in fishoil and fats-degeneration3 (2005–2008; earliest verified Wayback 2008-01-19), extrapolating from 1988–2004 oxidative-stability and PPAR-α studies ([Fritsche & Johnston, 1988, J Nutr](https://pubmed.ncbi.nlm.nih.gov/3357057/); [Sethi et al., 2002, Blood](https://pubmed.ncbi.nlm.nih.gov/12149216/)) into a contrarian prediction of a 15–20-year fibrosis and cancer epidemic analogous to X-ray therapy. Mainstream pharmacology and clinical trials never adopted this radiation-analog hypothesis, instead establishing SPM resolution pathways ([Serhan, 2014, Nature](https://pubmed.ncbi.nlm.nih.gov/24899309/)) and ruling out excess cancer across >108,000 randomized trial participants ([Manson et al., 2019, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/30415637/); [Hanson et al., 2020, Br J Cancer](https://pubmed.ncbi.nlm.nih.gov/32114592/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Manson et al., 2019, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30415637/",
+          "doi": "10.1056/NEJMoa1811403",
+          "pmid": "30415637",
+          "pub_year": 2019,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "VITAL RCT (N=25,871, 5.3 years): marine omega-3 (1 g/d) caused zero increase in invasive cancer (HR 1.03, p=0.56), cancer death (HR 0.97), or all-cause mortality (HR 1.02).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hanson et al., 2020, Br J Cancer",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32114592/",
+          "doi": "10.1038/s41416-020-0761-6",
+          "pmid": "32114592",
+          "pub_year": 2020,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Systematic review and meta-analysis of 47 RCTs (N=108,194): long-chain omega-3 has little or no effect on cancer diagnosis (RR 1.02) or cancer death (RR 0.97).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bhatt et al., 2019, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30415628/",
+          "doi": "10.1056/NEJMoa1812792",
+          "pmid": "30415628",
+          "pub_year": 2019,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "REDUCE-IT RCT (N=8,179, 4.9 years): purified icosapent ethyl (4 g/d EPA) cut primary ischemic CV events by 25% (HR 0.75, p<0.001) and CV death by 20% (HR 0.80).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ottestad et al., 2012, Br J Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22136711/",
+          "doi": "10.1017/S0007114511005484",
+          "pmid": "22136711",
+          "pub_year": 2012,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Human RCT (N=54, 7 weeks): oral fish oil significantly raised plasma EPA+DHA, and even oxidized fish oil did not alter 8-iso-PGF2alpha, 4-HNE, 4-HHE, alpha-tocopherol, or hsCRP.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Rundblad et al., 2017, Br J Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28558855/",
+          "doi": "10.1017/S0007114517001167",
+          "pmid": "28558855",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Human RCT proving high-quality UNOXIDIZED fish oil produced significantly more favorable IDL/LDL lipoprotein reductions than oxidized fish oil.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Serhan, 2014, Nature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24899309/",
+          "doi": "10.1038/nature13479",
+          "pmid": "24899309",
+          "pub_year": 2014,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Landmark review establishing that omega-3 fatty acids generate enzymatically regulated specialized pro-resolving mediators (resolvins, protectins, maresins) that actively resolve inflammation and enhance host defense.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bannenberg & Serhan, 2010, Biochim Biophys Acta",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20708099/",
+          "doi": "10.1016/j.bbalip.2010.08.002",
+          "pmid": "20708099",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Details lipoxygenase/COX-2 enzymatic biosynthesis of omega-3 pro-resolving mediators distinct from random non-enzymatic rancid autoxidation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Sethi et al., 2002, Blood",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12149216/",
+          "doi": "10.1182/blood-2002-01-0316",
+          "pmid": "12149216",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Peat's cited study demonstrating oxidized (not native) EPA activates PPAR-alpha to inhibit leukocyte-endothelial adhesion in vitro and in LPS-treated mice.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Chaudhary et al., 2004, Nephron Exp Nephrol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15331934/",
+          "doi": "10.1159/000079178",
+          "pmid": "15331934",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Peat's cited study showing oxidized EPA inhibits glomerular endothelial NF-kappaB activation and MCP-1 expression.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Mishra et al., 2004, Arterioscler Thromb Vasc Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15231516/",
+          "doi": "10.1161/01.ATV.0000137191.02577.86",
+          "pmid": "15231516",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Companion study confirming oxidized EPA/DHA inhibit endothelial NF-kappaB via PPAR-alpha.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Song et al., 1997, Biosci Biotechnol Biochem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9438988/",
+          "doi": "10.1271/bbb.61.2085",
+          "pmid": "9438988",
+          "pub_year": 1997,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's cited study showing 10-week bulk decay of DHA TG/EE at 25°C, whereas DHA phospholipids retained 90% DHA with zero peroxide rise.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Fritsche & Johnston, 1988, J Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3357057/",
+          "doi": "10.1093/jn/118.4.425",
+          "pmid": "3357057",
+          "pub_year": 1988,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Showed antioxidant-free menhaden-oil rodent diets rise 12-fold in peroxide value within 48h at room air, but 0.02% TBHQ prevented deterioration for >=72h.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gonzalez et al., 1992, J Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1432259/",
+          "doi": "10.1093/jn/122.11.2190",
+          "pmid": "1432259",
+          "pub_year": 1992,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Likely misdated by Peat as 'Gonzalez, 1988': showed air-exposed purified mouse fish-oil diets still generated some peroxidation products at 24–72h despite 100x BHT.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hildebrandt et al., 2003, Int J Radiat Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14713577/",
+          "doi": "10.1080/09553000310001636639",
+          "pmid": "14713577",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Peat's cited low-dose X-ray arthritis study modulating iNOS/HO-1; unrelated to fish-oil pharmacology.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Manson JE[au] AND \"Marine n-3\"[ti] AND \"N Engl J Med\"[ta]; Hanson S[au] AND \"Omega-3\"[ti] AND cancer[ti] AND 2020[dp]",
+          "result_count": 3,
+          "summary": "Retrieved VITAL 2019 NEJM and Hanson 2020 Br J Cancer (47 RCTs, N=108,194) refuting cancer increases from marine omega-3s."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Ottestad[au] AND \"Oxidised fish oil\"[ti]) OR (Bhatt[au] AND \"Cardiovascular Risk Reduction with Icosapent Ethyl\"[ti])",
+          "result_count": 5,
+          "summary": "Retrieved Ottestad 2012, Rundblad 2017, and REDUCE-IT 2019 showing intact EPA/DHA bioavailability, superiority of unoxidized oil, and CV event reduction."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Serhan[au] AND \"Pro-resolving lipid mediators\"[ti]) OR (Calder[au] AND \"Omega-3 fatty acids and inflammatory processes\"[ti] AND 2015:2022[dp])",
+          "result_count": 4,
+          "summary": "Retrieved Serhan 2014 Nature and Bannenberg & Serhan 2010 establishing enzymatic SPM anti-inflammatory resolution."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Fritsche KL[au] AND Johnston[au] AND 1988[dp]; Gonzalez MJ[au] AND \"J Nutr\"[ta] AND 1992[dp]",
+          "result_count": 2,
+          "summary": "Retrieved Fritsche 1988 and Gonzalez 1992 establishing exact scope of rodent-diet fish-oil autoxidation."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0835",
+      "proposed_mechanism": "Estrogen raises growth hormone and selectively mobilizes and oxidizes PUFAs; oxidized-fat adducts chemically alter tissue proteins so that the immune system treats them as foreign or injured tissue, driving transplant rejection and autoimmunity.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "Three real empirical observations sit beneath this claim, but Peat's generalization that female donor livers fail nearly twice as often regardless of recipient sex and his unifying oxidized-PUFA-immunogenicity thesis are refuted by large modern transplant registries and molecular immunology. Confirmed observations include: (1) rat kidneys from essential fatty acid-deficient (EFAD) donors genuinely survive across MHC barriers without recipient immunosuppression, and EFAD mice resist low-dose streptozotocin autoimmune insulitis ([Schreiner et al., 1988, Science](https://pubmed.ncbi.nlm.nih.gov/3285468/); [Wright et al., 1988, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/3045812/)); (2) autoimmune diseases ARE several-fold more common in women, with estrogen modulating autoantibody and immune-cell responses ([Ahmed et al., 1989, J Autoimmun](https://pubmed.ncbi.nlm.nih.gov/2789656/); [Klein & Flanagan, 2016, Nat Rev Immunol](https://pubmed.ncbi.nlm.nih.gov/27546235/)); and (3) female-to-male (F→M) liver-transplant mismatch carries moderately elevated graft-loss risk ([Marino et al., 1995, Hepatology](https://pubmed.ncbi.nlm.nih.gov/7489985/); [Lai et al., 2018, World J Gastroenterol](https://pubmed.ncbi.nlm.nih.gov/29853738/)). However, Peat's assertion in milk that female donor livers fail at high rates 'when transplanted into either men or women' (40–45% vs 22–25%) is directly REFUTED by modern registry evidence: in a propensity-matched UNOS cohort of 107,183 primary adult liver transplants (2002–2022), FEMALE-TO-FEMALE (F→F) transplants achieved the BEST 1-, 5-, and 10-year graft survival of all four sex combinations (89.1%, 76.3%, and 63.1%), while F→M showed only a modest 2–5 percentage-point gap (87.4%, 73.6%, and 58.4%; [Gao et al., 2025, Hepatobiliary Surg Nutr](https://pubmed.ncbi.nlm.nih.gov/41383691/)). Also contrary to Peat's milk sub-claim that mainstream medicine ignored estrogen in autoimmunity, sex-hormone effects were already studied in mainstream autoimmunity journals decades earlier (including Peat's own cited 1989 study; [Ahmed et al., 1989, J Autoimmun](https://pubmed.ncbi.nlm.nih.gov/2789656/)).",
+      "mechanism_rationale": "Every causal mechanism Peat proposes is wrong. First, EFAD renal allograft survival did NOT occur because PUFA-deficient parenchyma lacked oxidized-fat protein neoantigens: [Schreiner et al., 1988, Science](https://pubmed.ncbi.nlm.nih.gov/3285468/) proved EFAD protected grafts by DEPLETING donor resident Ia-positive (MHC class II) macrophages/dendritic passenger leukocytes (restoring Ia+ cells immediately triggered rejection, while graft lipid composition normalized within 5 days of transplantation!). Second, the fact that F→F liver transplants outperform all other pairings in 107,183 UNOS recipients ([Gao et al., 2025, Hepatobiliary Surg Nutr](https://pubmed.ncbi.nlm.nih.gov/41383691/)) refutes the idea that female livers are intrinsically 'peroxidized and immunogenic' due to estrogen—the F→M risk is specific to sex-mismatch pairings (involving donor-recipient size/volume mismatch, clinical risk profiles, and sex-linked histocompatibility; [Lai et al., 2018, World J Gastroenterol](https://pubmed.ncbi.nlm.nih.gov/29853738/)). Third, female autoimmune predominance is driven by XX chromosome gene dosage (escape from X-inactivation of immune genes like TLR7), autoantigenic female-specific Xist ribonucleoprotein complexes ([Dou et al., 2024, Cell](https://pubmed.ncbi.nlm.nih.gov/38306984/)), and direct sex-hormone receptor signaling on innate and adaptive lymphocytes ([Klein & Flanagan, 2016, Nat Rev Immunol](https://pubmed.ncbi.nlm.nih.gov/27546235/))—not oxidized-PUFA adducts on tissue proteins (note that in Peat's cited nephritis study, [Exner et al., 1996, Am J Pathol](https://pubmed.ncbi.nlm.nih.gov/8863678/), lipoprotein peroxidation occurred downstream of pre-existing antibody immune deposits). Finally, Peat's own bibliography source [Lombardi et al., 2010, Bone](https://pubmed.ncbi.nlm.nih.gov/19815104/) directly contradicted his secondary calcium-dysregulation mechanism in autoimmunity, finding NO difference in calcium metabolism across autoimmune clusters.",
+      "field_first_primary_year": 1988,
+      "field_consensus_year": 2024,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Peat advanced this synthesis in madcow and milk (2004–2009; earliest Wayback 2007-03-12). Sixteen years earlier, [Schreiner et al., 1988, Science](https://pubmed.ncbi.nlm.nih.gov/3285468/) had already demonstrated the true passenger-leukocyte mechanism of EFAD allograft acceptance, and immunology never adopted Peat's oxidized-PUFA-adduct explanation for female donor liver outcomes or female-biased autoimmunity, instead identifying Xist RNP autoantigens and sex-mismatch transplant dynamics ([Dou et al., 2024, Cell](https://pubmed.ncbi.nlm.nih.gov/38306984/); [Gao et al., 2025, Hepatobiliary Surg Nutr](https://pubmed.ncbi.nlm.nih.gov/41383691/)).",
+      "own_source_contradiction_note": "[SRC-3712] Lombardi et al. (2010, Bone 46(1):219-223, PMID 19815104), linked in milk's bibliography to Peat's secondary mechanism that estrogen's pervasive regulation of calcium reshapes innate-immune tissue structures in autoimmunity, explicitly found NO difference among pediatric autoimmune-cluster groups in calcium metabolism, gluco-metabolic control, or thyroid function, attributing clustered osteopenia instead to immunoregulatory osteoclast imbalance and gluten-free diet noncompliance.",
+      "evidence": [
+        {
+          "citation_label": "Schreiner et al., 1988, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3285468/",
+          "doi": "10.1126/science.3285468",
+          "pmid": "3285468",
+          "pub_year": 1988,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Proved EFAD rat kidneys survive MHC-mismatched transplantation because EFAD depletes resident donor Ia+ (MHC-II) passenger macrophages—not because tissues lack oxidized-PUFA adducts (restoring Ia+ cells restored rejection).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Wright et al., 1988, Proc Natl Acad Sci U S A",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3045812/",
+          "doi": "10.1073/pnas.85.16.6137",
+          "pmid": "3045812",
+          "pub_year": 1988,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Showed EFAD prevents low-dose streptozotocin insulitis/diabetes in mice via reduced resident/recruited macrophages and eicosanoid chemotaxis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gao et al., 2025, Hepatobiliary Surg Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41383691/",
+          "doi": "10.21037/hbsn-24-185",
+          "pmid": "41383691",
+          "pub_year": 2025,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "UNOS cohort (N=107,183 liver transplants, 2002–2022) proving female-to-female (F->F) had the BEST 1-, 5-, and 10-year graft survival (89.1%/76.3%/63.1%) while F->M was modestly lower (87.4%/73.6%/58.4%)—refuting intrinsic female liver failure.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lai et al., 2018, World J Gastroenterol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29853738/",
+          "doi": "10.3748/wjg.v24.i20.2203",
+          "pmid": "29853738",
+          "pub_year": 2018,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Meta-analysis confirming sex-mismatch (specifically F->M, OR 1.83) rather than female donors per se drives elevated liver graft loss.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Marino et al., 1995, Hepatology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7489985/",
+          "doi": null,
+          "pmid": "7489985",
+          "pub_year": 1995,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's cited 462-transplant study reporting 2-year composite graft failure (death/retransplantation) of 45% F->M and 36% F->F vs 28% M->M and 22% M->F, without any lipid peroxidation data.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Dou et al., 2024, Cell",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38306984/",
+          "doi": "10.1016/j.cell.2023.12.037",
+          "pmid": "38306984",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Demonstrated female-specific Xist lncRNA ribonucleoprotein complexes act as major autoantigenic scaffolds driving female-biased autoimmunity in mice and human patients.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Klein & Flanagan, 2016, Nat Rev Immunol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27546235/",
+          "doi": "10.1038/nri.2016.90",
+          "pmid": "27546235",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Landmark review detailing sex-chromosome immune gene dosage and direct sex-steroid receptor signaling on innate and adaptive immunity as the drivers of female autoimmune bias.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ahmed et al., 1989, J Autoimmun",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2789656/",
+          "doi": "10.1016/0896-8411(89)90187-x",
+          "pmid": "2789656",
+          "pub_year": 1989,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat's own cited source showing prenatal estrogen enhances CD5+ B-cell autoantibodies and Sjögren-like lesions in mice—without any PUFA/peroxidation mechanism.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Exner et al., 1996, Am J Pathol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8863678/",
+          "doi": null,
+          "pmid": "8863678",
+          "pub_year": 1996,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's cited study showing lipoprotein peroxidation adducts form secondary to antibody-induced immune deposits and glomerular ROS in passive Heymann nephritis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lombardi et al., 2010, Bone",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19815104/",
+          "doi": "10.1016/j.bone.2009.09.034",
+          "pmid": "19815104",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's own cited source contradicting calcium-metabolism alteration in pediatric autoimmune clusters.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Schreiner[au] AND \"essential fatty acid deficiency\"[tiab] AND (allograft[tiab] OR transplant[tiab] OR \"Ia-positive\"[tiab])",
+          "result_count": 2,
+          "summary": "Retrieved Schreiner 1988 Science and Wright 1988 PNAS proving EFAD allograft tolerance operates via donor Ia+ macrophage depletion."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"donor sex\"[tiab] OR \"female donor\"[tiab]) AND \"liver transplantation\"[ti] AND (\"UNOS\"[tiab] OR \"SRTR\"[tiab] OR \"size mismatch\"[tiab] OR \"H-Y\"[tiab]); (\"female-to-male\"[tiab] OR \"donor gender\"[tiab]) AND \"liver transplantation\"[ti] AND (\"graft survival\"[tiab] OR \"graft failure\"[tiab])",
+          "result_count": 4,
+          "summary": "Retrieved Gao 2025 UNOS (N=107,183 showing F->F has BEST graft survival) and Lai 2018 meta-analysis."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Dou DR[au] AND Xist[ti] AND \"Cell\"[ta] AND 2024[dp]; Klein[au] AND \"Sex differences in immune responses\" AND 2016[dp]",
+          "result_count": 3,
+          "summary": "Retrieved Dou 2024 Cell (Xist RNP autoantigens) and Klein & Flanagan 2016 Nat Rev Immunol on female autoimmune mechanisms."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0878",
+      "proposed_mechanism": "Estrogen and PUFAs (suppressing hepatic ACMSD / altering kynurenine-pathway enzymes) block tryptophan-to-niacin/NAD conversion and divert intermediates into quinolinic acid and carcinogens, depleting NAD needed for energy, differentiation, and phagocytosis, whereas progesterone inhibits the diverting enzyme and increases niacin synthesis.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "animal_in_vivo",
+      "confidence": "high",
+      "phenomenon_rationale": "Several individual rodent and cellular observations cited by Peat are genuine, but Peat inverts the core biochemical relationship between PUFA-induced ACMSD suppression and niacin/NAD synthesis—and two of his own cited sources directly contradict his thesis. Confirmed observations include: (1) high-dose estrone/estrone sulfate inhibits kynurenine-pathway enzymes (kynurenine hydroxylase, kynureninase, 3-hydroxyanthranilate oxidase) in rats, reducing hepatic NAD and urinary niacin metabolites and proposed as a contributing factor in historical female pellagra excess ([Bender & Totoe, 1984, Br J Nutr](https://pubmed.ncbi.nlm.nih.gov/6231048/); [Shibata & Toda, 1997, Biosci Biotechnol Biochem](https://pubmed.ncbi.nlm.nih.gov/9255986/)); (2) dietary PUFAs (EPA, DHA > linoleic acid) suppress rat hepatic ACMSD expression and elevate serum quinolinic acid over 8-day feeding trials ([Egashira et al., 2003, Adv Exp Med Biol](https://pubmed.ncbi.nlm.nih.gov/15206789/); [Egashira et al., 2004, Biochim Biophys Acta](https://pubmed.ncbi.nlm.nih.gov/15522828/); [Egashira et al., 2007, Int J Vitam Nutr Res](https://pubmed.ncbi.nlm.nih.gov/17896587/); [Sasaki et al., 2008, Eur J Nutr](https://pubmed.ncbi.nlm.nih.gov/18320257/)); (3) pregnancy boosts tryptophan-to-niacin conversion 2–3-fold in both humans and rats ([Fukuwatari et al., 2004, J Nutr Sci Vitaminol](https://pubmed.ncbi.nlm.nih.gov/15895513/)); and (4) progesterone reduces IFN-γ-stimulated quinolinic acid production in human macrophages in vitro ([de Bie et al., 2016, Int J Tryptophan Res](https://pubmed.ncbi.nlm.nih.gov/27980422/)). However, Peat's claims that dietary PUFAs inhibit niacin/NAD formation, deplete NAD, or cause pellagra and carcinogenesis are FALSE: suppressing hepatic ACMSD actually INCREASES de novo NAD+/niacin synthesis ([Katsyuba et al., 2018, Nature](https://pubmed.ncbi.nlm.nih.gov/30356218/); [Liu et al., 2025, J Hepatol](https://pubmed.ncbi.nlm.nih.gov/39181211/)), and during pregnancy (which Peat attributes to progesterone opposing quinolinic acid), BOTH quinolinic acid AND niacin metabolites increase simultaneously ([Shibata et al., 2003, Adv Exp Med Biol](https://pubmed.ncbi.nlm.nih.gov/15206761/)).",
+      "mechanism_rationale": "Peat's proposed enzymatic mechanism gets the ACMSD branch point of the kynurenine–NAD pathway 180 degrees backwards. In hepatic tryptophan catabolism, the unstable intermediate ACMS sits at a fork: ACMSD decarboxylates ACMS AWAY from both quinolinic acid and NAD+ toward complete oxidation (picolinate/CO2), whereas when ACMSD is suppressed or inhibited, ACMS spontaneously cyclizes into QUINOLINIC ACID—which is the DIRECT OBLIGATORY PRECURSOR of nicotinic acid mononucleotide (NaMN) and de novo NAD+/niacin biosynthesis ([Katsyuba et al., 2018, Nature](https://pubmed.ncbi.nlm.nih.gov/30356218/); [Yang et al., 2021, J Med Chem](https://pubmed.ncbi.nlm.nih.gov/33369426/); [Liu et al., 2025, J Hepatol](https://pubmed.ncbi.nlm.nih.gov/39181211/)). Consequently, ACMSD suppression (whether by dietary PUFAs or selective inhibitors) BOOSTS hepatic de novo NAD+ synthesis and mitochondrial respiration rather than diverting tryptophan away from niacin/NAD! Furthermore, two of Peat's own cited papers contradict his mutually exclusive switch model: (1) [Egashira et al., 1995, Comp Biochem Physiol A Physiol](https://pubmed.ncbi.nlm.nih.gov/7671148/)—cited verbatim by Peat for PUFAs inhibiting niacin formation—actually showed linoleic acid SUPPRESSED diabetic hepatic ACMSD activity (which favors niacin/NAD conversion) and explicitly attributed higher absolute urinary niacin metabolites in fat-free diabetic rats to their higher tryptophan intake and lower body weight; and (2) [Shibata et al., 2003, Adv Exp Med Biol](https://pubmed.ncbi.nlm.nih.gov/15206761/)—cited for progesterone increasing niacin instead of quinolinic acid/carcinogens—studied pregnant rats (without isolating progesterone) and reported that quinolinic acid, xanthurenic acid, 3-hydroxyanthranilic acid, and niacin end-products ALL rose together during pregnancy.",
+      "field_first_primary_year": 1984,
+      "field_consensus_year": 2018,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Peat formulated this thesis in regeneration-degeneration and rosacea-inflammation-aging (2007–2012; earliest Wayback 2012-06-08), citing rodent studies from 1984–2007 ([Bender & Totoe, 1984, Br J Nutr](https://pubmed.ncbi.nlm.nih.gov/6231048/); [Egashira et al., 2004, Biochim Biophys Acta](https://pubmed.ncbi.nlm.nih.gov/15522828/)). However, biochemistry never adopted Peat's inverted claim that PUFA-driven ACMSD suppression blocks niacin/NAD synthesis; landmark studies subsequently proved the opposite—that inhibiting ACMSD is an evolutionarily conserved mechanism to BOOST hepatic de novo NAD+ synthesis and mitochondrial function ([Katsyuba et al., 2018, Nature](https://pubmed.ncbi.nlm.nih.gov/30356218/); [Liu et al., 2025, J Hepatol](https://pubmed.ncbi.nlm.nih.gov/39181211/)).",
+      "own_source_contradiction_note": "[SRC-2839] Peat explicitly cites Egashira et al. (1995, Comp Biochem Physiol A Physiol, PMID 7671148) to claim dietary PUFAs 'inhibit the formation of niacin' via ACMSD suppression, whereas Egashira 1995 found linoleic acid suppressed diabetic hepatic ACMSD (which promotes—not inhibits—niacin/NAD formation) and attributed higher absolute urinary niacin metabolites in fat-free diabetic rats to increased tryptophan intake and reduced body weight. [SRC-2836] Peat cites Shibata et al. (2003, Adv Exp Med Biol, PMID 15206761) to claim progesterone prevents tryptophan diversion into quinolinic acid/carcinogens while increasing niacin, whereas Shibata 2003 studied pregnant rats (without isolating progesterone) and explicitly found quinolinic acid, xanthurenic acid, 3-hydroxyanthranilic acid, and niacin metabolites ALL increased simultaneously during pregnancy.",
+      "evidence": [
+        {
+          "citation_label": "Katsyuba et al., 2018, Nature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30356218/",
+          "doi": "10.1038/s41586-018-0645-6",
+          "pmid": "30356218",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Landmark Nature study proving ACMSD limits ACMS cyclization to quinolinic acid/NAD+ and that genetic or pharmacological inhibition of ACMSD BOOSTS de novo NAD+ synthesis, sirtuin 1 activity, and mitochondrial homeostasis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Liu et al., 2025, J Hepatol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39181211/",
+          "doi": "10.1016/j.jhep.2024.08.009",
+          "pmid": "39181211",
+          "pub_year": 2025,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Confirmed therapeutic ACMSD inhibition increases hepatic NAD+ levels, enhances mitochondrial respiration, and corrects fibrosis, inflammation, and DNA damage in MASLD/MASH models.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Yang et al., 2021, J Med Chem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33369426/",
+          "doi": "10.1021/acs.jmedchem.0c01762",
+          "pmid": "33369426",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Explicitly details the ACMS branch point: quinolinic acid is the precursor for de novo NAD+ biosynthesis, whereas ACMSD diverts ACMS away from NAD+, so ACMSD inhibition increases NAD+.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bender & Totoe, 1984, Br J Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6231048/",
+          "doi": "10.1079/bjn19840026",
+          "pmid": "6231048",
+          "pub_year": 1984,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Showed dietary estrone sulfate inhibits kynurenine hydroxylase, kynureninase, and 3-hydroxyanthranilate oxidase in ovariectomized rats, lowering hepatic NAD and urinary MNA on low-niacin diets.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Shibata & Toda, 1997, Biosci Biotechnol Biochem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9255986/",
+          "doi": "10.1271/bbb.61.1200",
+          "pmid": "9255986",
+          "pub_year": 1997,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Confirmed dietary estrone (unlike testosterone) reduces tryptophan-to-niacin conversion ratio in male rats.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Fukuwatari et al., 2004, J Nutr Sci Vitaminol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15895513/",
+          "doi": "10.3177/jnsv.50.392",
+          "pmid": "15895513",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Demonstrated in 434 pregnant women and rats that urinary niacin-metabolite synthesis from tryptophan increases 2–3-fold during late pregnancy.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Shibata et al., 2003, Adv Exp Med Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15206761/",
+          "doi": "10.1007/978-1-4615-0135-0_51",
+          "pmid": "15206761",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's own cited study showing quinolinic acid, xanthurenic acid, 3-hydroxyanthranilic acid, and niacin metabolites ALL rise simultaneously during rat pregnancy.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Egashira et al., 1995, Comp Biochem Physiol A Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7671148/",
+          "doi": "10.1016/0300-9629(95)00067-h",
+          "pmid": "7671148",
+          "pub_year": 1995,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's own cited study contradicting his claim that linoleic acid inhibits niacin synthesis via ACMSD: linoleic acid lowered diabetic hepatic ACMSD, while higher urinary niacin excretion in fat-free diabetic rats tracked higher tryptophan intake and weight loss.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Egashira et al., 2003, Adv Exp Med Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15206789/",
+          "doi": "10.1007/978-1-4615-0135-0_79",
+          "pmid": "15206789",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat's cited study showing dietary linoleic acid suppresses rat hepatic ACMSD expression and raises serum quinolinic acid.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Egashira et al., 2004, Biochim Biophys Acta",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15522828/",
+          "doi": "10.1016/j.bbalip.2004.04.010",
+          "pmid": "15522828",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat's cited study showing EPA and DHA suppress rat hepatic ACMSD mRNA more potently than linoleic acid, while saturated/oleic acids do not.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Egashira et al., 2007, Int J Vitam Nutr Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17896587/",
+          "doi": "10.1024/0300-9831.77.2.142",
+          "pmid": "17896587",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat's cited study showing high-casein plus 10% linoleic acid raises rat serum quinolinic acid inversely with liver+kidney ACMSD activity.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Sasaki et al., 2008, Eur J Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18320257/",
+          "doi": "10.1007/s00394-008-0699-6",
+          "pmid": "18320257",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Confirmed hepatocyte ACMSD downregulation by PUFAs is PPAR-alpha-independent.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "de Bie et al., 2016, Int J Tryptophan Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27980422/",
+          "doi": "10.4137/IJTR.S40332",
+          "pmid": "27980422",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Demonstrated progesterone attenuates IFN-gamma-induced kynurenine pathway activity and lowers quinolinic acid in primary human macrophages in vitro.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "ACMSD[tiab] AND (NAD[tiab] OR niacin[tiab]) AND (inhibition[tiab] OR suppresses[tiab] OR \"quinolinic acid\"[tiab])",
+          "result_count": 5,
+          "summary": "Retrieved Katsyuba 2018 Nature, Yang 2021 J Med Chem, and Liu 2025 J Hepatol proving ACMSD suppression BOOSTS de novo NAD+ synthesis from quinolinic acid."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Shibata K[au] AND (pregnancy OR progesterone OR estrogen) AND (tryptophan OR niacin OR quinolinic)",
+          "result_count": 5,
+          "summary": "Retrieved Shibata & Toda 1997, Shibata 2003, and Fukuwatari 2004 clarifying estrone suppression vs 2–3x pregnancy elevation of tryptophan-to-niacin and quinolinic acid."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(progesterone[tiab] OR estrogen[tiab]) AND (\"quinolinic acid\"[tiab] OR \"kynurenine pathway\"[tiab]) AND (review[pt] OR human[tiab]) AND 2015:2025[dp]",
+          "result_count": 4,
+          "summary": "Retrieved de Bie et al. 2016 showing progesterone lowers IFN-gamma-induced quinolinic acid in human macrophages."
+        }
+      ]
+    }
+  ]
+}

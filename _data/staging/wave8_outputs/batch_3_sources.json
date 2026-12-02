@@ -1,0 +1,1170 @@
+{
+  "sources": [
+    {
+      "source_id": "SRC-0624",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Unspecified inline attribution to Swedish physician and cholesterol-hypothesis critic Uffe Ravnskov (absent from bottom bibliography). PubMed confirms Ravnskov published multiple skeptical reviews and letters disputing the lipid/diet-heart hypothesis prior to Peat's essay (e.g., Ravnskov U, 2002, J Clin Epidemiol 55(11):1057-1063, PMID 12507667, 'A hypothesis out-of-date. the diet-heart idea'; Ravnskov U, 2003, Lancet 361(9373):1988, PMID 12801767), broadly matching Peat's characterization of Ravnskov's contrarian position, though no specific publication was cited.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Ravnskov U[au] AND (cholesterol OR atherosclerosis OR \"saturated fat\") AND 1992:2005[dp]",
+          "result_count": 4,
+          "summary": "Confirmed Ravnskov's 1992–2003 anti-lipid-hypothesis publications (including PMID 12507667); Peat provided no specific bibliography entry."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0488",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Author-only inline reference to Uffe Ravnskov without citing a specific article or book (metadata_only), though his indexed 2002 review (PMID 12507667) reflects the contrarian view Peat summarizes."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0625",
+      "doi": "10.1016/s0140-6736(59)90561-6",
+      "pmid": "13796871",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/13796871/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Unreferenced inline attribution to Broda O. Barnes (1906–1988). Related PubMed records confirm Barnes published on thyroid prophylaxis and atherosclerosis (e.g., Barnes BO, 1959, Lancet 2(7095):149-152, PMID 13796871, 'Prophylaxis of ischaemic heart-disease by thyroid therapy'), all pre-abstract MEDLINE records behind publisher paywalls with no specific article cited by Peat.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 13796871",
+          "result_count": 1,
+          "summary": "Verified Barnes BO 1959 Lancet bibliographic record (PMID 13796871); no PubMed abstract or open full text available."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0488",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Unspecified author-only mention of Broda Barnes; indexed 1959 Lancet paper lacks abstract/accessible full text (metadata_only)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1092",
+      "doi": "10.1016/s0009-9120(87)80124-8",
+      "pmid": "2820617",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/2820617/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Mbuyi-Muamba JM, Gevers G, Dequeker J (1987, Clin Biochem 20(3):221-224; PMID 2820617). Analyzed EDTA extracts and collagenase digests of femoral-head cancellous bone from 10 normal and 9 osteoporotic subjects. Found significantly decreased EDTA-extracted matrix proteins, decreased sialic acid, and a significantly decreased collagenase-resistant fraction (p < 0.05) in osteoporotic bone, concluding bone matrix quality changes contribute to osteoporotic fragility alongside bone mass.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 2820617",
+          "result_count": 1,
+          "summary": "Retrieved PubMed metadata, DOI, and full abstract for Mbuyi-Muamba et al. 1987."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0614",
+          "citation_fidelity": "misrepresents",
+          "contradiction_axis": "none",
+          "fidelity_note": "Peat cites Mbuyi-Muamba 1987 for progressive age-related hypermineralization and collagen decline driving excess cross-linking brittleness, whereas the study compared osteoporotic vs normal femoral heads without measuring progressive age hypermineralization and actually found a decreased (not increased) collagenase-resistant matrix fraction."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1093",
+      "doi": "10.1042/bj0500537",
+      "pmid": "14925132",
+      "pmcid": "PMC1197698",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/14925132/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Rogers HJ, Weidmann SM, Parkinson A (1952, Biochem J 50(4):537-542; PMID 14925132, PMCID PMC1197698). Pre-abstract 1952 MEDLINE record on collagen content of rabbit, ox, and human bones; PMC hosts only a scanned PDF behind a browser verification gate without machine-readable full-text XML or abstract.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Rogers HJ[au] AND \"skeletal tissues\" AND collagen AND 1952[dp]",
+          "result_count": 1,
+          "summary": "Verified PMID 14925132, DOI 10.1042/bj0500537, PMCID PMC1197698; no PubMed abstract."
+        },
+        {
+          "tool_or_db": "PMC efetch XML / search_web",
+          "query": "efetch db=pmc id=PMC1197698; web search Rogers Weidmann Parkinson 1952 collagen content bones",
+          "result_count": 1,
+          "summary": "Confirmed scanned-only PMC record with no extracted XML text or abstract; direct PDF fetch returned bot gate."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0614",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "1952 Biochemical Journal record lacks PubMed abstract and accessible machine-readable full text (metadata_only)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1094",
+      "doi": "10.1007/s00726-011-1021-0",
+      "pmid": "21809079",
+      "pmcid": "PMC3266987",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/21809079/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Deasey S, Grichenko O, Du S, Nurminskaya M (2012 [epub Aug 2, 2011], Amino Acids 42(2-3):1065-1076; PMID 21809079, PMCID PMC3266987). Identified zebrafish transglutaminase genes (zTG2b, zFXIIIa) in skeletal elements and demonstrated in vivo that pharmacological TG inhibition (KCC-009) reduced larval vertebral mineralization by ~30% without affecting overall growth, establishing a requirement for enzymatic TG-catalyzed cross-linking in bone mineralization.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Deasey S[au] AND transglutaminase AND zebrafish AND 2011:2012[dp]",
+          "result_count": 1,
+          "summary": "Retrieved verified PMID 21809079, DOI, PMCID, and abstract for Deasey et al. (epub Aug 2011 / print 2012)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0614",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Accurately reports Deasey et al.'s finding that enzymatic TG cross-linking is required for vertebral mineralization in zebrafish larvae, but extrapolates developmental enzymatic cross-linking to systemic oxidative/PUFA/estrogenic hyper-cross-linking causing human bone brittleness and arterial calcification."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1095",
+      "doi": "10.1007/s00223-008-9136-3",
+      "pmid": "18488133",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/18488133/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Turecek C, Fratzl-Zelman N, Rumpler M, Buchinger B, Spitzer S et al. (2008, Calcif Tissue Int 82(5):392-400; PMID 18488133). Showed in MC3T3-E1 osteoblast cultures that inhibiting lysyl oxidase (LOX)-mediated collagen cross-linking with beta-aminopropionitrile reduced enzymatic cross-links (deH-DHLNL, pyridinoline), increased COL1A1 mRNA, and downregulated osteocalcin mRNA (to 60-75%), showing normal enzymatic collagen cross-linking regulates osteoblastic gene expression.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Turecek C[au] AND \"Collagen cross-linking influences osteoblastic differentiation\"",
+          "result_count": 1,
+          "summary": "Retrieved verified PMID 18488133, DOI, and full abstract for Turecek et al. 2008."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0614",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Accurately reflects that enzymatic LOX collagen cross-links regulate osteoblast marker gene expression in vitro, but extrapolates normal LOX cross-linking to Peat's broader claim of systemic oxidative/PUFA/estrogenic excess cross-linking causing osteoporosis and vascular calcification."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1134",
+      "doi": "10.1271/bbb.61.2085",
+      "pmid": "9438988",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9438988/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Song JH, Inoue Y, Miyazawa T (1997, Biosci Biotechnol Biochem 61(12):2085-2088; PMID 9438988). Tested bulk-phase oxidation at 25°C in the dark over 10 weeks for DHA-containing oils (10.7 mol% DHA) in phospholipid (PL), triacylglycerol (TG), and ethyl ester (EE) forms. TG and EE rapidly oxidized (losing 97% and 64% of DHA with large peroxide/carbonyl rises and total tocopherol depletion), whereas PL retained 90% of DHA and 37% of tocopherol with no peroxide/carbonyl increase, matching palm/soybean control oil.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 9438988",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI, and abstract for Song et al. 1997."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0628",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Confirms rapid 10-week bulk-phase oxidation of DHA triacylglycerols and ethyl esters at 25°C, but does not demonstrate 48-hour massive degradation or pre-absorption oxidation in vivo, and actually found DHA phospholipids stayed 90% stable with no peroxide increase over 10 weeks."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1135",
+      "doi": "10.1182/blood-2002-01-0316",
+      "pmid": "12149216",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/12149216/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Sethi S, Ziouzenkova O, Ni H, Wagner DD, Plutzky J (2002, Blood 100(4):1340-1346; PMID 12149216; see also companion review Sethi S, 2002, Redox Rep 7(6):369-378, PMID 12625944). Demonstrated that oxidized EPA—but not native unoxidized EPA—potently activates PPAR-alpha, inhibits NF-kappaB and endothelial adhesion-receptor expression, and reduces leukocyte rolling/adhesion in vitro and in LPS-treated mice via a PPAR-alpha-dependent pathway, framing this as a beneficial anti-inflammatory mechanism of fish oil.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Sethi[au] AND (oxidized OR \"omega-3\" OR \"fish oil\" OR eicosapentaenoic) AND 2002[dp]",
+          "result_count": 4,
+          "summary": "Resolved exact 2002 Blood primary study (PMID 12149216) and 2002 Redox Rep review (PMID 12625944) by Sethi."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0628",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports Peat's narrow statement that oxidized rather than native EPA mediated anti-inflammatory leukocyte-adhesion inhibition in Sethi's experiments, but Peat extrapolates this PPAR-alpha/NF-kappaB pathway into claiming fish oil causes x-ray-like toxic immunosuppression, fibrosis, and cancer."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1136",
+      "doi": "10.1159/000079178",
+      "pmid": "15331934",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/15331934/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Chaudhary A, Mishra A, Sethi S (2004, Nephron Exp Nephrol 97(4):e123-e129; PMID 15331934; sibling study Mishra A, Chaudhary A, Sethi S, 2004, Arterioscler Thromb Vasc Biol 24(9):1621-1627, PMID 15231516). Showed that oxidized EPA (unlike native unoxidized EPA) dose-dependently inhibited cytokine-induced leukocyte adhesion receptors, MCP-1/IL-8 expression, leukocyte transmigration, and NF-kappaB activation in glomerular endothelial and mesangial cells, proposing this explains beneficial fish-oil effects in chronic inflammatory diseases such as IgA nephropathy.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Chaudhary A[au] AND (oxidized OR omega-3 OR \"fish oil\" OR peroxisome OR inflammation) AND 2004[dp]",
+          "result_count": 5,
+          "summary": "Resolved Chaudhary et al. 2004 Nephron Exp Nephrol (PMID 15331934) and Mishra, Chaudhary, Sethi 2004 ATVB (PMID 15231516)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0628",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's specific statement that oxidized EPA inhibited endothelial inflammatory signaling (NF-kappaB, MCP-1, adhesion molecules) in vitro where unoxidized EPA did not, but Peat extrapolates this beneficial PPAR-alpha/NF-kappaB mechanism into radiation-like carcinogenic and fibrotic toxicity."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1137",
+      "doi": "10.1080/09553000310001636639",
+      "pmid": "14713577",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/14713577/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Hildebrandt G, Radlingmayr A, Rosenthal S, Rothe R, Jahns J et al. (2003, Int J Radiat Biol 79(12):993-1001; PMID 14713577). Demonstrated that low-dose X-irradiation (5 x 0.5 or 1.0 Gy) reduced clinical progression and cartilage/bone destruction in rat adjuvant-induced arthritis alongside a 45-50% reduction in iNOS expression and a 50% increase in HO-1 expression.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Hildebrandt[au] AND (radiation OR irradiation OR radiotherapy) AND (inflammation OR anti-inflammatory OR macrophage OR arthritis OR iNOS) AND 2000:2004[dp]",
+          "result_count": 5,
+          "summary": "Resolved exact Hildebrandt et al. 2003 Int J Radiat Biol paper on low-dose X-ray anti-inflammatory therapy in arthritis (PMID 14713577)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0628",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Adversarial/contextual example: accurately confirms Hildebrandt et al. 2003 studied low-dose X-ray anti-inflammatory therapy (in rat arthritis via iNOS/HO-1 modulation), but provides zero evidence equating fish-oil pharmacology with ionizing radiation fibrosis or carcinogenesis."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1138",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "unretrievable",
+      "source_findings_summary": "No 1988 publication by 'Gonzalez' on fish-oil oxidation or 48-hour degradation with antioxidants could be found in PubMed or web indices (inline-only citation absent from fishoil bibliography). Likely a date/author conflation of two real J Nutr papers: Fritsche KL & Johnston PV (1988, J Nutr 118(4):425-426, PMID 3357057, showing 12-fold peroxide rise within 48h in antioxidant-free menhaden-oil rodent diets) and Gonzalez MJ et al. (1992, J Nutr 122(11):2190-2195, PMID 1432259, showing purified mouse fish-oil diets oxidized at 24-72h even with 100x BHT).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Gonzalez MJ[au] AND (fat OR lipid OR \"fish oil\" OR \"corn oil\" OR antioxidant OR peroxidation) AND 1988:1995[dp]",
+          "result_count": 5,
+          "summary": "No 1988 Gonzalez fish-oil oxidation paper exists; identified Gonzalez MJ et al. 1992 J Nutr (PMID 1432259) on fish-oil diet peroxidation with added antioxidants."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Fritsche KL[au] AND Johnston[au] AND 1988[dp]",
+          "result_count": 1,
+          "summary": "Identified Fritsche & Johnston 1988 J Nutr (PMID 3357057) demonstrating 12-fold peroxide rise within 48h without antioxidants (prevented by 0.02% TBHQ)."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Gonzalez\" 1988 OR 1991 \"fish oil\" antioxidant 48 hours lipid peroxidation \"Klein\" 1990",
+          "result_count": 3,
+          "summary": "Confirmed no 1988 Gonzalez fish-oil paper; literature matches Fritsche & Johnston 1988 and Gonzalez et al. 1992."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0628",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "No 1988 Gonzalez fish-oil oxidation paper exists in PubMed/web (unretrievable as cited); likely misdates Gonzalez et al. 1992 (PMID 1432259) and conflates it with Fritsche & Johnston 1988 (PMID 3357057)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1139",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "unretrievable",
+      "source_findings_summary": "No 1990 publication by 'Klein et al.' demonstrating 48-hour massive degradation of fish oil with or without antioxidants could be retrieved in PubMed or web searches (inline-only citation; ref 33 in fishoil is an unrelated 1990 Klein A et al. study on CLL lymphocyte cortisol catabolism). The closest matching fish-oil peroxidation paper with a coauthor named Klein is Luley C, Klein B et al. (1988, Arzneimittelforschung 38(12):1783-1786, PMID 2854466), which analyzed fatty acid content and peroxidation in commercial German capsules rather than 48-hour degradation.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Klein[au] AND (\"fish oil\" OR \"polyunsaturated\" OR oxidation OR antioxidant) AND 1990[dp]",
+          "result_count": 4,
+          "summary": "Returned only unrelated 1990 Klein articles (bilirubinometer, PAH degradation, measles vitamin A, selenium)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Klein[au] AND (\"fish oil\" OR \"menhaden\" OR \"eicosapentaenoic\" OR \"docosahexaenoic\") AND 1987:1992[dp]",
+          "result_count": 3,
+          "summary": "No 1990 Klein fish-oil oxidation paper; found Luley C, Klein B et al. 1988 (PMID 2854466) on commercial fish oil capsule peroxidation and Klein A 1989 (PMID 2537454) on lymphocyte cortisol."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Klein\" 1990 \"fish oil\" OR \"linoleic\" OR \"omega-3\" \"antioxidant\" \"48 hours\" OR \"degradation\"",
+          "result_count": 6,
+          "summary": "Confirmed no verifiable 1990 Klein et al. 48-hour fish-oil oxidation paper."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0628",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "No matching 1990 Klein et al. fish-oil oxidation study could be located in PubMed or web archives after documented searches (unretrievable)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1351",
+      "doi": "10.1126/science.1061620",
+      "pmid": "11533494",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/11533494/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Yuan M, Konstantopoulos N, Lee J, Hansen L, Li ZW et al. (2001, Science 293(5535):1673-1677; PMID 11533494). Showed that high-dose salicylates reverse hyperglycemia, hyperinsulinemia, and dyslipidemia in obese rodents by sensitizing insulin signaling via inhibition of IKKbeta rather than cyclooxygenases, and that Ikkbeta+/- heterozygous deletion protects against high-fat-diet and ob/ob insulin resistance.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 11533494",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI, and abstract for Yuan et al. 2001 Science."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0696",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports high-dose salicylates reversing obesity/diet-induced insulin resistance and hyperglycemia in rodents via IKKbeta inhibition, but Peat extrapolates this to clinical human diabetes correction, vascular leakiness, and vitamin-E-like protection against PUFA toxicity (none tested by Yuan et al., who also explicitly ruled out COX inhibition)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1352",
+      "doi": "10.1124/jpet.107.130914",
+      "pmid": "18000161",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/18000161/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Jafarnejad A, Bathaie SZ, Nakhjavani M, Hassan MZ (2008, J Pharmacol Exp Ther 324(2):850-857; PMID 18000161). Treated streptozotocin-induced type 1 diabetic rats with high-dose acetylsalicylic acid (100 mg/kg/day) for 5 months; ASA lowered serum glucose, AGEs, and HbA1c, improved lipid profile, HDL functionality, and antioxidant capacity, induced HSP70, conserved glycated BSA conformation in vitro, and reduced diabetic rat mortality.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 18000161",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI, and abstract for Jafarnejad et al. 2008."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0696",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports high-dose ASA lowering glucose/AGEs and preserving protein conformation and antioxidant capacity in STZ-diabetic rats (Peat misprints the inline year as '2001'), but Peat extrapolates suprapharmacologic 100 mg/kg/day rodent ASA dosing to clinical human diabetes prevention and anti-PUFA protection."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1409",
+      "doi": "10.1161/hs0102.101299",
+      "pmid": "11779920",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/11779920/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "De Cristóbal J, Cárdenas A, Lizasoain I, Leza JC, Fernández-Tomé P et al. (2002, Stroke 33(1):261-267; PMID 11779920). In cultured rat cortical neurons exposed to oxygen-glucose deprivation (OGD) and isolated brain mitochondria, 0.3 mmol/L aspirin (and sodium salicylate, but not indomethacin—excluding COX) attenuated ATP depletion, increased NADH-dependent respiration in submitochondrial particles, and inhibited ATP-depletion-driven glutamate release.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 11779920",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI, and abstract for De Cristóbal et al. 2002 Stroke."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0696",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports 0.3 mM aspirin preserving ATP and increasing NADH-dependent respiration in ischemic rat cortical neurons/brain submitochondrial particles in vitro, but Peat extrapolates this acute stroke-OGD model to diabetes therapy and anti-PUFA protection (and ignores salicylate mitochondrial uncoupling at higher doses)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1410",
+      "doi": "10.1126/science.1061620",
+      "pmid": "11533494",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/11533494/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Inline-only citation in glycemia ('Yuan, et al., 2001') matching Yuan M, Konstantopoulos N, Lee J, Hansen L, Li ZW et al. (2001, Science 293(5535):1673-1677; PMID 11533494; duplicate of SRC-1351). Demonstrated high-dose salicylates reverse obesity- and diet-induced hyperglycemia, hyperinsulinemia, and dyslipidemia in rodents via IKKbeta inhibition independent of cyclooxygenases.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 11533494",
+          "result_count": 1,
+          "summary": "Resolved glycemia inline reference 'Yuan, et al., 2001' to Yuan et al. 2001 Science (PMID 11533494)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0696",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports high-dose salicylates improving glycemia and dyslipidemia in obese rodents via IKKbeta inhibition, while Peat extrapolates this into vitamin-E-like antagonism of PUFA toxicity and broad clinical diabetes prevention."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1411",
+      "doi": "10.2337/diabetes.51.6.1772",
+      "pmid": "12031964",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/12031964/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Tran PO, Gleason CE, Robertson RP (2002, Diabetes 51(6):1772-1778; PMID 12031964). Showed in isolated pancreatic islets that sodium salicylate inhibits IL-1beta-induced NF-kappaB activation as well as COX-2 and EP3 receptor gene expression, preventing PGE2/IL-1beta-mediated inhibition of glucose-induced insulin secretion.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 12031964",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI, and abstract for Tran et al. 2002 Diabetes."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0696",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports sodium salicylate blocking IL-1beta-induced NF-kappaB, COX-2, and EP3 signaling to preserve glucose-stimulated insulin secretion in isolated islets in vitro, but does not establish clinical human diabetes correction, vascular-leakiness reduction, or vitamin-E-like PUFA antagonism."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1418",
+      "doi": "10.1016/0014-2999(95)00143-9",
+      "pmid": "7556382",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7556382/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Hattori Y, Kawasaki H, Fukao M, Kanno M (1995, Eur J Pharmacol 279(1):51-58; PMID 7556382). Demonstrated that phorbol esters (PDB, TPA) elicited an enhanced Ca2+-dependent delayed contractile phase in aortic rings from streptozotocin-diabetic rats compared with controls, abolished by staurosporine, Ca2+-free medium, or nifedipine, suggesting altered PKC-linked Ca2+ channel opening in diabetic vascular smooth muscle.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Hattori Y[au] AND \"Phorbol esters\" AND diabetic AND aorta AND 1995[dp]",
+          "result_count": 1,
+          "summary": "Retrieved verified PMID 7556382, DOI, and full abstract for Hattori et al. 1995."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0701",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports enhanced phorbol-ester/PKC-mediated Ca2+-dependent aortic contraction in STZ-diabetic rats, but provides zero evidence regarding estrogen, free linoleic/linolenic acids activating PKC, or mitochondrial energy blockade."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1737",
+      "doi": "10.1111/j.1365-2133.1989.tb01398.x",
+      "pmid": "2757955",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/2757955/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Igarashi A, Uzuka M, Nakajima K (1989, Br J Dermatol 121(1):43-49; PMID 2757955). Fed Wistar rats a vitamin E-deficient diet for 3 and 6 months; skin and subcutaneous lipid peroxides rose markedly (and increased significantly after UV irradiation in deficient but not control rats), while insoluble skin collagen increased and soluble collagen dropped at 6 months, concluding vitamin E deficiency promotes lipid peroxidation and accelerates skin collagen cross-linking.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 2757955",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI, and abstract for Igarashi et al. 1989."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0614",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports vitamin E deficiency (enhanced by UV) elevating skin lipid peroxides and insoluble collagen cross-linking in rats, but Peat extrapolates dermal rat collagen insolubility to bone brittleness, arterial calcification, and carcinogenic synergy (note Peat also inverted the inline attributions between Igarashi 1989 and Sundholm 1978 in the-cancer-matrix)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1738",
+      "doi": "10.1007/BF02533472",
+      "pmid": "568706",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/568706/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Sundholm F, Visapää A (1978, Lipids 13(11):755-757; PMID 568706). Exposed gelatin films containing unsaturated lipid to UV and visible irradiation; cross-linking occurred without detectable paramagnetism and was slowed by nitroxyl-forming radical scavengers and ascorbic acid, concluding collagen cross-linking proceeds via condensation of amino groups with extrinsic aldehydes formed during unsaturated-lipid autoxidation.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 568706",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI, and abstract for Sundholm & Visapää 1978."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0614",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports aldehyde-mediated gelatin/collagen cross-linking by irradiated oxidizing unsaturated lipid in vitro, but did not test vitamin E deficiency, non-irradiated spontaneous decomposition, bone mineralization, vascular calcification, or carcinogenesis."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1993",
+      "doi": "10.1002/ajpa.1330830408",
+      "pmid": "2275484",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/2275484/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Galloway A, Stini WA, Fox SC, Stein P (1990, Am J Phys Anthropol 83(4):467-476; PMID 2275484). Analyzed stature data from 1,024 older Caucasian adults in southern Arizona during annual bone mineral assessments; observed gradual height loss starting in the mid-40s and steeper subsequent decline than predicted from earlier Trotter & Gleser (1951) data, associated with reduced BMD and maximum height, suggesting there may be a secular trend toward greater age-related statural loss.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 2275484",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI, and full abstract for Galloway et al. 1990."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0767",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Accurately quotes Galloway et al.'s suggestion of a possible secular increase in age-related stature loss relative to 1951 predictions, but Galloway et al. did not show rising osteoporosis in progressively younger cohorts or implicate X-ray screening, estrogen therapy, seed oils, or soy."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2021",
+      "doi": "10.1002/hep.510260622",
+      "pmid": "9397995",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9397995/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Nanji AA, Zakim D, Rahemtulla A, Daly T, Miao L et al. (1997, Hepatology 26(6):1538-1545; PMID 9397995). Demonstrated that switching rats from ethanol+fish oil to palm oil or MCT diets reversed alcoholic liver fibrosis alongside reduced plasma endotoxin, lipid peroxidation, COX-2, and TNF-alpha. Note: in estrogen-osteoporosis ref 11, Peat accidentally concatenated Palvanen M et al. (1998, Eur J Epidemiol 14(2):159-164; PMID 9556175) onto the end of Nanji's citation; Palvanen 1998 confirmed age-adjusted osteoporotic distal-humerus (not forearm) fractures in Finnish women aged >=60 rose from 12 to 28/100,000 in 1970–1995 without attributing the trend to estrogen, soy, or PUFAs.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 9397995",
+          "result_count": 1,
+          "summary": "Retrieved verified abstract for Nanji et al. 1997 Hepatology (rat alcoholic liver fibrosis; zero osteoporosis data)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 9556175",
+          "result_count": 1,
+          "summary": "Verified concatenated Palvanen et al. 1998 Eur J Epidemiol abstract: age-adjusted distal humerus fractures in Finnish women >=60 increased from 12 to 28/100,000 (1970–1995)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0767",
+          "citation_fidelity": "tangential",
+          "contradiction_axis": "none",
+          "fidelity_note": "Bibliography-concatenation artifact: SRC-2021 (Nanji et al. 1997, rat alcoholic liver fibrosis) has zero osteoporosis data and was linked only because Peat fused Palvanen et al. 1998 (PMID 9556175) onto the same ref-11 line. Even evaluating the intended Palvanen 1998 study, it confirms rising age-adjusted distal humerus (mislabeled 'forearm' by Peat) fractures in older Finnish women (1970–1995) but provides zero evidence blaming estrogen therapy, soy, or seed oils."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2178",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Anitschkow NN (1913, Beitr Pathol Anat [Ziegler's Beiträge] 56:379-404; 1914, 57:201-222). Foundational early-20th-century German pathology papers demonstrating that feeding pure cholesterol to rabbits induces aortic atherosclerotic plaques. Pre-PubMed German monographs without indexed PubMed abstracts or open digitized full text; modern historical scholarship confirms Anitschkow explicitly championed the causal role of blood cholesterol in human atherosclerosis rather than dismissing it as a rabbit-only artifact.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Anitschkow\" 1913 \"Ziegler\" cholesterol atherosclerosis rabbits primary review",
+          "result_count": 9,
+          "summary": "Confirmed bibliographic citation in Ziegler's Beiträge (1913–1914) and historical reviews of Anitschkow's cholesterol-fed rabbit discoveries; primary German full text not open-accessible in PubMed/PMC."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0488",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Pre-PubMed 1913–1914 German pathology articles without accessible abstract or full text (metadata_only)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2179",
+      "doi": "10.1084/jem.67.1.111",
+      "pmid": "19870701",
+      "pmcid": "PMC2133549",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/19870701/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Turner KB, Present CH, Bidwell EH (1938, J Exp Med 67(1):111-127; PMID 19870701, PMCID PMC2133549). Demonstrated in rabbits that thyroidectomy increased blood cholesterol modestly (+19%) on normal chow and markedly (+137%) during chronic cholesterol feeding (abolishing resistance to dietary hypercholesterolemia), whereas a single thyroxine injection significantly lowered blood cholesterol in hypercholesterolemic rabbits.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 19870701",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI, PMCID, and abstract for Turner et al. 1938."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0488",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Confirms thyroid hormone lowers blood cholesterol and thyroidectomy worsens dietary hypercholesterolemia in cholesterol-fed rabbits, but Peat extrapolates this thyroid-cholesterol link to deny that elevated blood cholesterol causes atherosclerosis (whereas Turner et al. treated cholesterol-induced hypercholesterolemia as the state mitigated by thyroxine)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2180",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Friedland IB (1933, Z Gesamte Exp Med 87:683-702, 'Untersuchungen über den Einfluss der Schilddrüsenpräparate auf die experimentelle Hypercholesterinämie und Atherosklerose'). Pre-PubMed German paper investigating thyroid extract protection against experimental hypercholesterolemia and atherosclerosis in cholesterol-fed rabbits; not indexed in PubMed and no abstract or open full text retrieved.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Friedland[au] AND (thyroid OR cholesterol OR atherosclerosis) AND 1933[dp]",
+          "result_count": 0,
+          "summary": "Not indexed in PubMed."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Friedland\" 1933 thyroid cholesterol atherosclerosis rabbits",
+          "result_count": 7,
+          "summary": "Confirmed 1933 German publication in Zeitschrift für die gesamte experimentelle Medizin; full text and abstract not openly retrievable."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0488",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "1933 German journal article not indexed in PubMed with no retrievable abstract or full text (metadata_only)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2518",
+      "doi": "10.1016/0896-8411(89)90187-x",
+      "pmid": "2789656",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/2789656/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Ahmed SA, Aufdemorte TB, Chen JR, Montoya AI, Olive D et al. (1989, J Autoimmun 2(4):543-552; PMID 2789656). Reported in normal mice that estrogen enhanced CD5+ B-cell autoantibody plaque-forming cells and that prenatal estrogen exposure accelerated Sjögren-like salivary gland lymphoid infiltrates in preliminary experiments ('immunological imprinting'), noting further experiments were warranted.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 2789656",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI, and abstract for Ahmed et al. 1989."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0835",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports estrogen promoting autoantibodies and autoimmune salivary-gland lesions in mice via immune imprinting (ironically underscoring that mainstream autoimmunity research recognized estrogen's role decades before Peat's 'milk' claim that medicine ignored it), but contains zero data on PUFAs, lipid peroxidation adducts, or liver transplant rejection."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2519",
+      "doi": null,
+      "pmid": "8863678",
+      "pmcid": "PMC1865180",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8863678/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Exner M, Susani M, Witztum JL, Hovorka A, Curtiss LK et al. (1996, Am J Pathol 149(4):1313-1320; PMID 8863678, PMCID PMC1865180). In rat passive Heymann nephritis (an antibody-induced immune-complex glomerulonephritis model), ApoB and ApoE lipoproteins accumulated within subepithelial immune deposits and underwent degradation and lipid-peroxidation adduct formation downstream of glomerular-cell ROS generation.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 8863678",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, PMCID, and abstract for Exner et al. 1996."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0835",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Shows lipid peroxidation adducts form on lipoproteins trapped inside pre-existing immune deposits downstream of antibody-triggered glomerular ROS, whereas Peat extrapolates and inverts this into oxidized PUFAs initiating autoimmunity and female donor liver rejection."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2520",
+      "doi": "10.1523/JNEUROSCI.21-01-00136.2001",
+      "pmid": "11150329",
+      "pmcid": "PMC6762428",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/11150329/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Fisher J, Levkovitch-Verbin H, Schori H, Yoles E, Butovsky O et al. (2001, J Neurosci 21(1):136-142; PMID 11150329, PMCID PMC6762428). Showed that active immunization with nonencephalitogenic myelin peptides (pPLP 190-209, pMOG 1-22) enhanced retinal ganglion cell survival after mouse optic nerve crush without inducing EAE, demonstrating protective self-antigen T-cell responses after axonal trauma.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 11150329",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI, PMCID, and abstract for Fisher et al. 2001."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0835",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports only Peat's general framing that autoimmune T-cell responses can serve neuroprotective/reparative roles after tissue injury; provides zero evidence regarding PUFAs, oxidized-fat protein adducts, estrogen, or allograft rejection."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2521",
+      "doi": "10.1016/s1471-4914(01)02093-7",
+      "pmid": "11516977",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/11516977/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Gurwitz D (2001, Trends Mol Med 7(8):336; PMID 11516977). One-page News commentary on beneficial/protective autoimmunity in traumatic brain injury; PubMed contains no abstract and publisher full text is paywalled.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 11516977",
+          "result_count": 1,
+          "summary": "Verified PubMed News record and DOI; abstract is null."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Gurwitz\" 2001 \"Beneficial autoimmunity in traumatic brain injury\" \"Trends in molecular medicine\"",
+          "result_count": 2,
+          "summary": "Confirmed short commentary discussing protective CNS autoimmunity; full text paywalled."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0835",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "One-page Trends Mol Med News piece with no PubMed abstract or accessible full text (metadata_only)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2522",
+      "doi": null,
+      "pmid": "7489985",
+      "pmcid": "PMC2965620",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7489985/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Marino IR, Doyle HR, Aldrighetti L, Doria C, McMichael J et al. (1995, Hepatology 22(6):1754-1762; PMID 7489985, PMCID PMC2965620). Multivariate analysis of 462 adult liver transplants found graft failure (death or retransplantation) associated with donor age (>45 years) and female donor sex: 2-year graft survival was 55% for female-to-male (45% failure), 64% for female-to-female (36% failure), 72% for male-to-male (28% failure), and 78% for male-to-female (22% failure); donors >=60-year-old women had the highest risk, though individualized use was still advised.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 7489985",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, PMCID, and abstract for Marino et al. 1995."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0835",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports poorer 2-year liver graft survival from older female donors (45% F->M and 36% F->F failure vs 28% M->M and 22% M->F), but Peat simplifies composite graft failure (death/retransplantation) to immunologic 'rejection' and speculates without any evidence in Marino et al. that estrogen-driven PUFA peroxidation caused it."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2544",
+      "doi": "10.1136/jnnp.51.2.260",
+      "pmid": "3346691",
+      "pmcid": "PMC1031540",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/3346691/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Adams CW (1988, J Neurol Neurosurg Psychiatry 51(2):260-265; PMID 3346691, PMCID PMC1031540). Histopathological study of 70 multiple sclerosis and 70 control brains found cerebral vein wall damage in 41% of MS cases—including hemosiderin (iron) deposition from old hemorrhages (30%), recent hemorrhages (17%), and thickened veins (19%)—concluding MS cerebral veins undergo chronic inflammatory vasculitis-like damage.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 3346691",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI, PMCID, and abstract for Adams 1988."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0633",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports perivascular hemosiderin/iron deposition in MS cerebral veins, but contains zero data on EPA/DHA/AA depletion, PUFA autoxidation, or PUFAs sensitizing brain tissue to MS."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2557",
+      "doi": "10.1084/jem.160.5.1532",
+      "pmid": "6333485",
+      "pmcid": "PMC2187509",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/6333485/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Bowern N, Ramshaw IA, Clark IA, Doherty PC (1984, J Exp Med 160(5):1532-1543; PMID 6333485, PMCID PMC2187509). Showed that iron chelation with desferrioxamine B mesylate suppressed clinical and histological experimental allergic encephalomyelitis (EAE) in Lewis rats alongside reduced helper/DTH T-cell responsiveness, noting iron modulates immune-cell function and catalyzes free-radical formation.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 6333485",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI, PMCID, and abstract for Bowern et al. 1984."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0633",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports iron-chelation suppression of rat EAE via T-cell inhibition and reduced free-radical catalysis, but does not measure or implicate PUFAs or tissue EPA/DHA/AA depletion."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2560",
+      "doi": "10.1016/s0006-8993(97)00470-8",
+      "pmid": "9237552",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9237552/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "LeVine SM (1997, Brain Res 760(1-2):298-303; PMID 9237552). Used modified DAB-enhanced Perls' staining to localize iron deposits in reactive/ameboid microglia and macrophages in MS brains (and plaques/neurons in AD brains), concluding these represent potential sites where iron could promote oxidative damage.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 9237552",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI, and abstract for LeVine 1997."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0633",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports iron accumulation in MS microglia/macrophages as potential oxidative-damage catalysts, but provides zero evidence that prior PUFA abundance caused MS or explains disease-associated reductions in EPA/DHA/AA."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2577",
+      "doi": null,
+      "pmid": "10732726",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/10732726/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Mayer M (1999, Folia Biol (Praha) 45(4):133-141; PMID 10732726). Narrative review summarizing the roles of essential polyunsaturated fatty acids in membrane stability, immunoregulation, eicosanoids, and interactions with ROS, nitric oxide, and peroxynitrite in multiple sclerosis, concluding the topic merits further basic and clinical MS research.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 10732726",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata and abstract for Mayer 1999."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0633",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Confirms complex links between PUFAs, ROS, NO, and peroxynitrite in MS, but frames essential PUFAs as important for membrane stability and immunoregulation rather than endorsing Peat's thesis that tissue PUFA presence sensitizes to disease and invalidates EFA deficiency."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2645",
+      "doi": "10.1016/0006-8993(96)00434-9",
+      "pmid": "8883899",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8883899/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Phillis JW, O'Regan MH (1996, Brain Res 730(1-2):150-164; PMID 8883899). In four-vessel-occlusion global cerebral ischemia in rats, topical PLA2/PLC inhibitors and the PKC inhibitor chelerythrine attenuated ischemia-evoked cortical glutamate and aspartate release, whereas the PKC activator phorbol 12-myristate 13-acetate (PMA) enhanced excitatory amino acid release.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Phillis JW[au] AND \"Mechanisms of glutamate and aspartate release\" AND 1996[dp]",
+          "result_count": 1,
+          "summary": "Retrieved verified PMID 8883899, DOI, and abstract for Phillis & O'Regan 1996."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0701",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports PKC activation enhancing ischemic cortical glutamate/aspartate release in rats, but contains zero evidence regarding estrogen or free linoleic/linolenic acids activating PKC, mitochondrial energy blockade, or diabetes."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2835",
+      "doi": null,
+      "pmid": "5313362",
+      "pmcid": "PMC2427798",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/5313362/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Moursi GE, Abdel-Daim MH, Kelada NL, Abdel-Tawab GA, Girgis LH (1970, Bull World Health Organ 43(5):651-661; PMID 5313362, PMCID PMC2427798). Pre-abstract 1970 WHO Bulletin study on sex, age, synthetic estrogens, progestogens, and oral contraceptives affecting urinary tryptophan metabolites; PMC hosts only a scanned PDF behind a verification gate without extracted XML full text or abstract.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 5313362",
+          "result_count": 1,
+          "summary": "Verified PMID 5313362 and PMCID PMC2427798; abstract is null."
+        },
+        {
+          "tool_or_db": "PMC efetch XML / search_web",
+          "query": "efetch db=pmc id=PMC2427798; web search Moursi Abdel-Daim 1970 progestogens tryptophan",
+          "result_count": 2,
+          "summary": "Confirmed scanned-only PMC record with no extracted XML text or primary abstract; direct PDF fetch returned bot gate."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0878",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "1970 WHO Bulletin paper lacks PubMed abstract and accessible machine-readable full text (metadata_only)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2836",
+      "doi": "10.1007/978-1-4615-0135-0_51",
+      "pmid": "15206761",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/15206761/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Shibata K, Fukuwatari T, Murakami M, Sasaki R (2003, Adv Exp Med Biol 527:435-441; PMID 15206761). Measured daily urinary tryptophan-to-niacin metabolites in pregnant rats from gestation day -17 to postpartum day +6. Found that kynurenic acid, xanthurenic acid, anthranilic acid, 3-hydroxyanthranilic acid, quinolinic acid, and niacin end-products (MNA, 2-Py, 4-Py) ALL increased together during pregnancy and returned to baseline after delivery, concluding pregnancy accelerates whole-pathway tryptophan-to-niacin catabolism rather than causing pellagra.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 15206761",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI, and abstract for Shibata et al. 2003."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0878",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "mechanism",
+          "fidelity_note": "Own-source contradiction: Peat cites Shibata et al. 2003 to claim progesterone inhibits tryptophan diversion into quinolinic acid/carcinogens and shifts flux into niacin, whereas Shibata 2003 studied pregnant rats (without isolating progesterone) and explicitly found that quinolinic acid, xanthurenic acid, and 3-hydroxyanthranilic acid ALL INCREASED alongside niacin metabolites during pregnancy—directly negating Peat's mutually exclusive branch model."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2837",
+      "doi": "10.1007/978-1-4615-0135-0_79",
+      "pmid": "15206789",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/15206789/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Egashira Y, Sato M, Tanabe A, Saito K, Fujigaki S et al. (2003, Adv Exp Med Biol 527:671-674; PMID 15206789). Demonstrated in rats that dietary linoleic acid strongly suppressed hepatic ACMSD mRNA and protein levels compared with a fat-free diet and significantly increased serum quinolinic acid, noting hepatic ACMSD regulates NAD biosynthesis from tryptophan.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 15206789",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI, and abstract for Egashira et al. 2003."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0878",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly confirms dietary linoleic acid suppresses rat hepatic ACMSD expression and elevates serum quinolinic acid, but Peat misconstrues ACMSD suppression as blocking NAD/niacin synthesis (quinolinic acid is the precursor on the de novo NAD branch) and extrapolates 8-day rat data to human pellagra and carcinogenesis."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2838",
+      "doi": "10.1016/j.bbalip.2004.04.010",
+      "pmid": "15522828",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/15522828/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Egashira Y, Murotani G, Tanabe A, Saito K, Uehara K et al. (2004, Biochim Biophys Acta 1686(1-2):118-124; PMID 15522828). Fed male rats 2% fatty-acid diets for 8 days; saturated fatty acids and oleic acid did not alter hepatic ACMSD mRNA, whereas EPA and DHA strongly suppressed ACMSD mRNA (potency: n-3 > linoleic acid > saturated), and high linoleic acid raised serum quinolinic acid relative to a fat-free diet.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 15522828",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI, and abstract for Egashira et al. 2004."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0878",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports EPA, DHA, and linoleic acid suppressing rat hepatic ACMSD mRNA (n-3 > n-6 > saturated) and elevating serum quinolinic acid, but does not show inhibition of niacin/NAD synthesis or carcinogenesis, and Peat extrapolates short-term rat diets to human pellagra and neuro/cancer pathology."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2839",
+      "doi": "10.1016/0300-9629(95)00067-h",
+      "pmid": "7671148",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7671148/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Egashira Y, Nakazawa A, Ohta T, Shibata K, Sanada H (1995, Comp Biochem Physiol A Physiol 111(4):539-545; PMID 7671148). Studied dietary linoleic acid vs fat-free diet in streptozotocin-diabetic rats. Hepatic ACMSD activity was HIGHER in the fat-free diabetic group than in the linoleic acid group (confirming linoleic acid suppressed ACMSD even in diabetes). Although total urinary nicotinamide/MNA/2-Py/4-Py excretion was higher in fat-free diabetic rats, the authors explicitly noted this was accompanied by increased tryptophan intake and reduced body weight in the fat-free group.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 7671148",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI, and abstract for Egashira et al. 1995."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0878",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "both",
+          "fidelity_note": "Own-source contradiction: Peat cites Egashira 1995 specifically to claim PUFAs 'inhibit the formation of niacin' via ACMSD suppression, whereas Egashira 1995 actually found linoleic acid SUPPRESSED diabetic hepatic ACMSD activity (which shifts ACMS toward quinolinic acid and NAD/niacin, not away from it) and explicitly attributed higher absolute urinary niacin-metabolite excretion in fat-free diabetic rats to higher tryptophan intake and lower body weight."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2840",
+      "doi": "10.1024/0300-9831.77.2.142",
+      "pmid": "17896587",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/17896587/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Egashira Y, Sato M, Saito K, Sanada H (2007, Int J Vitam Nutr Res 77(2):142-148; PMID 17896587). Fed young male rats 20% or 40% casein plus 10% stearic or 10% linoleic acid for 8 days; serum quinolinic acid rose significantly in the 40% casein + 10% linoleic acid group and correlated negatively (r = -0.8209, p < 0.01) with combined hepatic and renal ACMSD activity.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 17896587",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI, and abstract for Egashira et al. 2007."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0878",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports high-protein plus 10% linoleic acid raising rat serum quinolinic acid in inverse correlation with liver+kidney ACMSD activity relative to stearic acid, but did not show inhibition of niacin/NAD formation or human clinical effects."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3573",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Unspecified inline mention of Soviet biologists L. V. Polezhaev (animal tissue/organ regeneration; e.g., PubMed PMIDs 768857 [1975], 6725942 [1984]) and V. P. Filatov (tissue therapy and 'biogenic stimulators'). No specific paper or monograph was cited in Peat's leakiness essay (which has no bibliography), and pre-abstract Russian works are not retrievable for exact fidelity verification.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Polezhaev LV[au]",
+          "result_count": 5,
+          "summary": "Confirmed Polezhaev's Soviet regeneration publications (1975–1984); no specific cited study."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Nasonov\" \"denaturation\" OR \"paranecrosis\" cell permeability \"Polezhaev\" \"Filatov\" regeneration",
+          "result_count": 1,
+          "summary": "Confirmed historical context of Filatov's biogenic stimulators and Polezhaev's regeneration research; no specific paper cited by Peat."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0964",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Unspecified author-only mention of Polezhaev and Filatov with no bibliography entry or retrievable primary text (metadata_only)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3712",
+      "doi": "10.1016/j.bone.2009.09.034",
+      "pmid": "19815104",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/19815104/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Lombardi F, Franzese A, Iafusco D, del Puente A, Esposito A et al. (2010 [epub Oct 6, 2009], Bone 46(1):219-223; PMID 19815104). Evaluated phalangeal quantitative ultrasound osteopenia in 102 children with T1D alone or clustered with autoimmune thyroid disease and/or celiac disease. Osteopenia jumped to 53.8% in children with three autoimmune diseases (80% with poor gluten-free diet compliance), with NO difference among groups in gluco-metabolic control, calcium metabolism, or thyroid function, pointing to immunoregulatory osteoclast imbalance.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Lombardi F[au] AND \"Bone involvement in clusters of autoimmune diseases\"",
+          "result_count": 1,
+          "summary": "Retrieved verified PMID 19815104, DOI, and full abstract for Lombardi et al. 2010 (epub Oct 2009)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0835",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "mechanism",
+          "fidelity_note": "Own-source contradiction: linked as supporting Peat's milk-article mechanism that estrogen alters calcium regulation to reshape innate-immune tissue structures and drive autoimmunity, whereas Lombardi et al. explicitly reported NO difference among autoimmune-cluster groups in calcium metabolism or thyroid function (attributing osteopenia to immunoregulatory osteoclast imbalance and gluten-free diet noncompliance) and presented zero evidence on estrogen, PUFAs, or oxidized lipid adducts."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3944",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Unspecified inline mention of Soviet cell physiologist D. N. Nasonov (co-author of the denaturation/paranecrosis theory of cellular injury and permeability). PubMed indexes only biographical notices (e.g., PMID 13619889, 1958) without abstracts or digitized primary Nasonov monographs, and Peat cited no specific work.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Nasonov DN[au] OR \"Nasonov\"[ti]",
+          "result_count": 5,
+          "summary": "Confirmed 1958 biographical record (PMID 13619889) without abstract; no primary Nasonov text retrieved."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Nasonov\" \"denaturation\" OR \"paranecrosis\" cell permeability \"Polezhaev\" \"Filatov\" regeneration",
+          "result_count": 1,
+          "summary": "Confirmed historical context of Nasonov's paranecrosis/protein denaturation theory; no specific paper cited by Peat."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0964",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Author-only inline mention of D. N. Nasonov without citing a specific paper or monograph (metadata_only)."
+        }
+      ]
+    }
+  ]
+}

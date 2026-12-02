@@ -1,0 +1,1663 @@
+{
+  "verdicts": [
+    {
+      "claim_id": "CLM-0885",
+      "proposed_mechanism": "Estrogen promotes blood clotting, vascular spasms, and respiratory/sleep disturbances, precipitating strokes and heart attacks.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "This claim combines a genuinely confirmed clinical-trial finding on high-dose oral diethylstilbestrol (DES) with a demonstrably false historical origin story and an overgeneralized view of estrogen toxicity. First, Peat's assertion that medical adoption of estrogen for prostate cancer rested on mailed 'physician-opinion questionnaires' rather than clinical efficacy studies is refuted by medical history: endocrine therapy originated from Charles Huggins and Clarence Hodges' landmark 1941 clinical and biochemical studies demonstrating that surgical castration or estrogen administration markedly suppressed elevated serum acid phosphatase and induced objective clinical regression in metastatic prostate carcinoma, earning the 1966 Nobel Prize ([Huggins & Hodges, 1941/1972, CA Cancer J Clin](https://pubmed.ncbi.nlm.nih.gov/4625049/)). Second, Peat is right that high-dose oral DES (5 mg/day) failed to improve overall survival in the landmark Veterans Administration Cooperative Urological Research Group (VACURG) randomized controlled trials (3,774 patients across 1960–1975): although 5 mg DES reduced prostate-cancer deaths, it caused a substantial excess of cardiovascular and thromboembolic mortality—including strokes and myocardial infarctions—that offset cancer survival gains ([Blackard, 1975, Cancer Chemother Rep](https://pubmed.ncbi.nlm.nih.gov/1093670/); [Byar & Corle, 1988, NCI Monogr](https://pubmed.ncbi.nlm.nih.gov/3050535/)). However, VACURG II showed that 1 mg/day DES achieved equivalent cancer control with markedly reduced cardiovascular hazard ([Byar & Corle, 1988, NCI Monogr](https://pubmed.ncbi.nlm.nih.gov/3050535/)). Third, modern Phase 2/3 randomized data from the UK PATCH trial (n=1,694 men with locally advanced or metastatic prostate cancer) prove that transdermal estradiol patches achieve 93% castration rates at 3 months with NO excess cardiovascular morbidity or mortality compared with LHRH agonists (HR 1.11, 95% CI 0.80–1.53, P=0.54; fatal CV events 1% vs 2%), while actually causing fewer hot flushes (35% vs 86%; [Langley et al., 2021, Lancet](https://pubmed.ncbi.nlm.nih.gov/33581820/)). Asthma and disturbed sleep are not established clinical adverse effects of estrogen therapy in prostate cancer trials.",
+      "mechanism_rationale": "Peat correctly identifies pro-thrombotic clotting as the proximate driver of strokes and myocardial infarctions with oral DES, which is mediated by first-pass hepatic estrogen metabolism altering plasma coagulation factors, anticoagulant proteins (protein S, antithrombin), and acquired activated protein C resistance ([Tchaikovski & Rosing, 2010, Thromb Res](https://pubmed.ncbi.nlm.nih.gov/20163835/)). Crucially, however, bypassing hepatic first-pass metabolism with transdermal estradiol eliminates excess cardiovascular and thromboembolic events in men with prostate cancer ([Langley et al., 2021, Lancet](https://pubmed.ncbi.nlm.nih.gov/33581820/)), demonstrating that hepatic oral-estrogen thrombogenicity—rather than estrogen inherently provoking systemic vascular spasms, asthma, and sleep disturbance—caused the historic VACURG cardiovascular mortality.",
+      "field_first_primary_year": 1941,
+      "field_consensus_year": 1975,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Huggins & Hodges established clinical biochemical efficacy of estrogen in metastatic prostate cancer in 1941 ([Huggins & Hodges, 1941/1972, CA Cancer J Clin](https://pubmed.ncbi.nlm.nih.gov/4625049/)), and the VACURG randomized trials had already established both the 5 mg/day DES cardiovascular mortality hazard and the reduced cardiovascular hazard of 1 mg/day DES by 1973–1988 ([Byar, 1973, Cancer](https://pubmed.ncbi.nlm.nih.gov/4585929/); [Blackard, 1975, Cancer Chemother Rep](https://pubmed.ncbi.nlm.nih.gov/1093670/); [Byar & Corle, 1988, NCI Monogr](https://pubmed.ncbi.nlm.nih.gov/3050535/))—decades before Peat's 1998–2007 essays claimed medical adoption rested on questionnaires and had 'only recently been reconsidered.' Later, the PATCH RCT ([Langley et al., 2021, Lancet](https://pubmed.ncbi.nlm.nih.gov/33581820/)) further superseded Peat's blanket toxicity model by showing transdermal estradiol avoids the excess cardiovascular risk.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Huggins & Hodges, 1941/1972, CA Cancer J Clin",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/4625049/",
+          "doi": "10.3322/canjclin.22.4.232",
+          "pmid": "4625049",
+          "pub_year": 1972,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Classic clinical study (originally Cancer Res 1941;1:293-7) proving castration and estrogen reduce serum acid phosphatase and regress metastatic prostate cancer, refuting the physician-questionnaire origin claim.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Byar, 1973, Cancer",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/4585929/",
+          "doi": "10.1002/1097-0142(197311)32:5<1126::aid-cncr2820320518>3.0.co;2-c",
+          "pmid": "4585929",
+          "pub_year": 1973,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Early landmark report of VACURG randomized prostate cancer trials documenting 5 mg DES cardiovascular hazard.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Blackard, 1975, Cancer Chemother Rep",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1093670/",
+          "doi": null,
+          "pmid": "1093670",
+          "pub_year": 1975,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Review of 3 VACURG RCTs (n=3,774): early endocrine therapy did not increase overall survival vs placebo; 5 mg DES raised CV deaths while 1 mg DES controlled cancer with lower CV deaths.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Byar & Corle, 1988, NCI Monogr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3050535/",
+          "doi": null,
+          "pmid": "3050535",
+          "pub_year": 1988,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Definitive VACURG synthesis confirming 5 mg DES increased CV death while 1 mg DES matched 5 mg cancer control with lower CV hazard.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Langley et al., 2021, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33581820/",
+          "doi": "10.1016/S0140-6736(21)00100-8",
+          "pmid": "33581820",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "PATCH Phase 2/3 RCT (n=1,694): transdermal estradiol achieved 93% castration with no excess CV morbidity or mortality vs LHRH agonists (HR 1.11, P=0.54; fatal CV 1% vs 2%), proving oral first-pass hepatic toxicity rather than estrogen per se drove DES CV mortality.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Tchaikovski & Rosing, 2010, Thromb Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20163835/",
+          "doi": "10.1016/j.thromres.2010.01.045",
+          "pmid": "20163835",
+          "pub_year": 2010,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Mechanistic review detailing oral estrogen first-pass hepatic modulation of coagulation factors, anticoagulant proteins, and APC resistance.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Huggins[au] AND Hodges[au] AND prostatic AND (1941[dp] OR 1972[dp] OR 2002[dp])",
+          "result_count": 3,
+          "summary": "Retrieved Huggins & Hodges classic 1941/1972 reprint proving clinical biochemical basis of prostate cancer estrogen therapy."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(VACURG OR \"Veterans Administration Cooperative Urological\") AND diethylstilbestrol AND prostate AND survival",
+          "result_count": 5,
+          "summary": "Retrieved Blackard 1975 and VACURG survival analyses."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Byar DP[au] AND \"The Veterans Administration Cooperative Urological Research Group's studies of cancer of the prostate\"",
+          "result_count": 3,
+          "summary": "Retrieved Byar 1973 Cancer and Byar & Corle 1988 NCI Monogr summarizing VACURG I-III."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Langley[au] AND PATCH[tiab] AND estradiol AND \"prostate cancer\" AND cardiovascular",
+          "result_count": 2,
+          "summary": "Retrieved Langley et al. 2021 Lancet PATCH RCT proving transdermal estradiol carries no excess CV risk vs LHRH agonists."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0057",
+      "proposed_mechanism": null,
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "animal_in_vivo",
+      "confidence": "high",
+      "phenomenon_rationale": "Historically, late-1950s and 1960s rodent studies by Spaziani and Szego demonstrated that local intraluminal administration of histamine could mimic a narrow, early microvascular subset of acute estrogen action in the ovariectomized rat uterus—specifically transient uterine hyperemia, vascular permeability, water imbibition, and short-term glycogen changes ([Spaziani & Szego, 1959, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/13652884/); [Cecil et al., 1964, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/14168557/)). However, pharmacological blockade studies subsequently showed that neither histamine-receptor antagonists ([Clark et al., 1977, Proc Soc Exp Biol Med](https://pubmed.ncbi.nlm.nih.gov/594071/)) nor serotonin-receptor antagonists ([Van Orden et al., 1981, Proc Soc Exp Biol Med](https://pubmed.ncbi.nlm.nih.gov/7279925/)) abolish estrogen-induced uterine hyperemia and edema, overturning the hypothesis that histamine or serotonin mediate estrogen's vascular action. More fundamentally, genetic disruption of estrogen receptor alpha (ERalpha) in knockout mice proved that the canonical physiological effects of estrogen—biphasic early and late uterine gene-expression programs, epithelial DNA synthesis and mitosis, vaginal cornification, ovulation, and mammary/reproductive trophic development—are strictly ERalpha-dependent and are NOT replicated by serotonin or histamine activation ([Lubahn et al., 1993, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/8248223/); [Hewitt & Korach, 2003, Reproduction](https://pubmed.ncbi.nlm.nih.gov/12578528/); [Hewitt et al., 2003, Mol Endocrinol](https://pubmed.ncbi.nlm.nih.gov/12893882/)). Thus, histamine/serotonin reproduce only superficial acute vasopermeability/edema features rather than the broader physiological spectrum of estrogen.",
+      "mechanism_rationale": "No causal mechanism was proposed on this bare claim (mechanism_status='none_proposed'). Modern molecular endocrinology establishes that estrogen acts primarily through nuclear transcription factors (ERalpha and ERbeta) plus membrane-associated ER/GPER1 signaling to drive biphasic early (hyperemia/water imbibition/early transcription) and late (DNA synthesis/mitosis) genomic programs ([Hewitt et al., 2003, Mol Endocrinol](https://pubmed.ncbi.nlm.nih.gov/12893882/)), whereas histamine and serotonin signal via distinct G-protein-coupled (H1–H4, 5-HT1–7) and ionotropic (5-HT3) receptors whose local vasodilatory/edematous overlap does not replicate ER-regulated transcription.",
+      "field_first_primary_year": 1959,
+      "field_consensus_year": 1993,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Peat's 2000–2012 bare assertion revived Spaziani and Szego's 1958–1965 histamine-mimicry hypothesis ([Spaziani & Szego, 1959, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/13652884/)) decades after receptor-blockade experiments refuted histamine and serotonin mediation of estrogenic uterine hyperemia ([Clark et al., 1977, Proc Soc Exp Biol Med](https://pubmed.ncbi.nlm.nih.gov/594071/); [Van Orden et al., 1981, Proc Soc Exp Biol Med](https://pubmed.ncbi.nlm.nih.gov/7279925/)) and after ERalpha knockout mice established nuclear ERalpha as essential for estrogen's physiological actions ([Lubahn et al., 1993, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/8248223/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Spaziani & Szego, 1959, Endocrinology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/13652884/",
+          "doi": "10.1210/endo-64-5-713",
+          "pmid": "13652884",
+          "pub_year": 1959,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Classic study showing local histamine reproduced acute estrogen-like uterine hyperemia and water imbibition in ovariectomized rats.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Cecil et al., 1964, Endocrinology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14168557/",
+          "doi": "10.1210/endo-74-5-701",
+          "pmid": "14168557",
+          "pub_year": 1964,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Early rat uterus comparison of acute histamine and estrogen effects on uterine glycogen and hydration.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Clark et al., 1977, Proc Soc Exp Biol Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/594071/",
+          "doi": "10.3181/00379727-156-39947",
+          "pmid": "594071",
+          "pub_year": 1977,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Demonstrated estrogen-induced uterine hyperemia and edema persist despite histamine receptor blockade.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Van Orden et al., 1981, Proc Soc Exp Biol Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7279925/",
+          "doi": "10.3181/00379727-167-41199",
+          "pmid": "7279925",
+          "pub_year": 1981,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Demonstrated estrogen-induced uterine hyperemia persists despite serotonin receptor blockade.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lubahn et al., 1993, Proc Natl Acad Sci U S A",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8248223/",
+          "doi": "10.1073/pnas.90.23.11162",
+          "pmid": "8248223",
+          "pub_year": 1993,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "First ERalpha knockout mouse proving canonical uterine trophic growth and vaginal cornification require functional ERalpha.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hewitt & Korach, 2003, Reproduction",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12578528/",
+          "doi": "10.1530/rep.0.1250143",
+          "pmid": "12578528",
+          "pub_year": 2003,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Review of ERalpha/ERbeta knockout phenotypes establishing ER-mediated transcription as indispensable for reproductive estrogen physiology.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hewitt et al., 2003, Mol Endocrinol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12893882/",
+          "doi": "10.1210/me.2003-0146",
+          "pmid": "12893882",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Microarray study in ERKO mice showing both early (2–6 h hyperemia/water) and late (16–24 h mitosis) uterine estrogen responses are driven by ERalpha-dependent gene clusters.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Szego[au] OR Spaziani[au]) AND histamine AND estrogen AND uterus",
+          "result_count": 5,
+          "summary": "Retrieved Spaziani & Szego 1958/1959 and Szego 1965 classic uterine histamine papers."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(histamine[ti] OR serotonin[ti]) AND estrogen[ti] AND (mimic* OR uterine OR vascular)",
+          "result_count": 5,
+          "summary": "Retrieved Clark et al. 1977 and Van Orden et al. 1981 showing histamine/serotonin blockade fails to block estrogenic uterine hyperemia."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Lubahn[au] OR Hewitt[au]) AND \"estrogen receptor\" AND knockout AND uterus AND (1993[dp] OR 2003[dp] OR 2005[dp] OR 2016[dp])",
+          "result_count": 5,
+          "summary": "Retrieved Hewitt & Korach 2003 and Hewitt et al. 2003 ERKO genomic studies; separately fetched Lubahn 1993 PNAS."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0726",
+      "proposed_mechanism": "COMT methylates and detoxifies catecholestrogens to prevent DNA damage; estrogen inhibits COMT (causing cocaine-like excitation and catecholestrogen DNA injury), whereas progesterone induces COMT activity.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "Multiple biochemical and preclinical components of this claim are genuinely confirmed, whereas its headline human breast-cancer epidemiology and 'cocaine-like' neuropharmacology claims are refuted or overstated. First, physiological concentrations of 17beta-estradiol genuinely downregulate human COMT mRNA, protein, and enzyme activity (by 28%–53% in MCF-7 breast cancer cells; [Xie et al., 1999, Mol Pharmacol](https://pubmed.ncbi.nlm.nih.gov/10385681/); [Jiang et al., 2003, Neuropharmacology](https://pubmed.ncbi.nlm.nih.gov/14573393/)) and reduce COMT expression in rodent prefrontal cortex, kidney, and hippocampus ([Schendzielorz et al., 2011, J Physiol Pharmacol](https://pubmed.ncbi.nlm.nih.gov/22100850/); [McDermott et al., 2015, Neurobiol Learn Mem](https://pubmed.ncbi.nlm.nih.gov/25555360/)). Second, COMT O-methylation genuinely detoxifies catecholestrogens: pharmacologic COMT inhibition increases 2-hydroxyestradiol and oxidative DNA damage (8-oxo-dG) in MCF-7 cells ([Lavigne et al., 2001, Cancer Res](https://pubmed.ncbi.nlm.nih.gov/11606384/); [Yager, 2000, J Natl Cancer Inst Monogr](https://pubmed.ncbi.nlm.nih.gov/10963620/)). Third, progesterone increases COMT-mediated O-methylation in rabbit uterine endometrium and myometrium ([Kennedy & de la Lande, 1986, Naunyn Schmiedebergs Arch Pharmacol](https://pubmed.ncbi.nlm.nih.gov/3774017/)). HOWEVER, large modern human meta-analyses decisively REFUTE the claim that low COMT activity increases breast cancer risk: pooling 56 studies (34,358 breast cancer cases and 45,429 controls; [Qin et al., 2012, Diagn Pathol](https://pubmed.ncbi.nlm.nih.gov/23039364/)) and 30,199 cases / 38,922 controls ([He et al., 2012, Mol Biol Rep](https://pubmed.ncbi.nlm.nih.gov/22297695/); [Ding et al., 2010, Breast Cancer Res Treat](https://pubmed.ncbi.nlm.nih.gov/20130981/)) found NO increased breast cancer risk for the low-activity COMT Val158Met allele in any overall or menopausal subgroup (dominant OR 0.99, 95% CI 0.94–1.04; recessive OR 0.97, and borderline decreased risk in Europeans OR 0.90–0.96). Likewise, while estradiol-mediated brain COMT reduction modulates catecholamine-dependent fear/working-memory circuits ([McDermott et al., 2015, Neurobiol Learn Mem](https://pubmed.ncbi.nlm.nih.gov/25555360/)), equating estrogen to 'cocaine or amphetamine' overstates its neuropharmacology, and progesterone-COMT induction has not been demonstrated to prevent human breast cancer.",
+      "mechanism_rationale": "COMT methylation of catecholestrogens to prevent oxidative DNA damage and estradiol downregulation of COMT are mechanistically real ([Lavigne et al., 2001, Cancer Res](https://pubmed.ncbi.nlm.nih.gov/11606384/); [Xie et al., 1999, Mol Pharmacol](https://pubmed.ncbi.nlm.nih.gov/10385681/)). Notably, however, estradiol suppresses COMT transcription via canonical nuclear estrogen-receptor (ER) binding to estrogen-response elements in the COMT promoter—blocked completely by the pure ER antagonist ICI 182,780 ([Jiang et al., 2003, Neuropharmacology](https://pubmed.ncbi.nlm.nih.gov/14573393/))—and in vivo rat COMT responses are tissue-specific (downregulated in prefrontal cortex/kidney but doubled in prostate; [Schendzielorz et al., 2011, J Physiol Pharmacol](https://pubmed.ncbi.nlm.nih.gov/22100850/)). Moreover, cocaine acts primarily by blocking monoamine reuptake transporters (DAT/NET/SERT) rather than inhibiting COMT—as even Peat's cited rabbit-uterus study reflected by showing cocaine blocked epithelial noradrenaline uptake ([Kennedy & de la Lande, 1986, Naunyn Schmiedebergs Arch Pharmacol](https://pubmed.ncbi.nlm.nih.gov/3774017/))—and low-activity COMT genotype fails to elevate human breast cancer risk ([Qin et al., 2012, Diagn Pathol](https://pubmed.ncbi.nlm.nih.gov/23039364/)).",
+      "field_first_primary_year": 1986,
+      "field_consensus_year": 2012,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Peat's 1993–2007 essays directly drew on established 1986–2003 biochemical and early candidate-gene literature on progesterone uterine O-methylation ([Kennedy & de la Lande, 1986, Naunyn Schmiedebergs Arch Pharmacol](https://pubmed.ncbi.nlm.nih.gov/3774017/)), estradiol ER-mediated COMT downregulation ([Xie et al., 1999, Mol Pharmacol](https://pubmed.ncbi.nlm.nih.gov/10385681/); [Jiang et al., 2003, Neuropharmacology](https://pubmed.ncbi.nlm.nih.gov/14573393/)), and catecholestrogen DNA damage ([Yager, 2000, J Natl Cancer Inst Monogr](https://pubmed.ncbi.nlm.nih.gov/10963620/); [Lavigne et al., 2001, Cancer Res](https://pubmed.ncbi.nlm.nih.gov/11606384/)). Although small 2000-era studies initially suggested low-activity COMT polymorphisms might raise breast-cancer risk (already flagged as inconsistent by Yager 2000), definitive 2010–2012 meta-analyses of >79,000 subjects ([Qin et al., 2012, Diagn Pathol](https://pubmed.ncbi.nlm.nih.gov/23039364/); [He et al., 2012, Mol Biol Rep](https://pubmed.ncbi.nlm.nih.gov/22297695/)) overturned that association.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Xie et al., 1999, Mol Pharmacol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10385681/",
+          "doi": "10.1124/mol.56.1.31",
+          "pmid": "10385681",
+          "pub_year": 1999,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "First demonstration that physiological 17beta-estradiol transcriptionally downregulates human COMT via ER-dependent promoter EREs.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Jiang et al., 2003, Neuropharmacology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14573393/",
+          "doi": "10.1016/s0028-3908(03)00286-7",
+          "pmid": "14573393",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Showed physiological E2 reduces COMT protein and activity by 28–53% in MCF-7 cells via nuclear ER promoter binding (blocked by ICI 182,780), with no effect in U138MG glial cells.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lavigne et al., 2001, Cancer Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11606384/",
+          "doi": null,
+          "pmid": "11606384",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Demonstrated pharmacologic COMT inhibition elevates 2-OH E2 and oxidative DNA damage (8-oxo-dG) in MCF-7 cells.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Yager, 2000, J Natl Cancer Inst Monogr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10963620/",
+          "doi": "10.1093/oxfordjournals.jncimonographs.a024245",
+          "pmid": "10963620",
+          "pub_year": 2000,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Reviews catecholestrogen genotoxicity and COMT detoxification while noting human COMT polymorphism breast-cancer studies were already inconsistent.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kennedy & de la Lande, 1986, Naunyn Schmiedebergs Arch Pharmacol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3774017/",
+          "doi": "10.1007/BF00500011",
+          "pmid": "3774017",
+          "pub_year": 1986,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Showed progesterone increased COMT O-methylation of noradrenaline 2.5–5-fold in rabbit uterus while cocaine blocked epithelial noradrenaline uptake.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Schendzielorz et al., 2011, J Physiol Pharmacol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22100850/",
+          "doi": null,
+          "pmid": "22100850",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "In vivo rat study showing sex- and tissue-specific estrogen COMT regulation (downregulated in prefrontal cortex/kidney, doubled in prostate, activity largely resistant).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "McDermott et al., 2015, Neurobiol Learn Mem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25555360/",
+          "doi": "10.1016/j.nlm.2014.12.009",
+          "pmid": "25555360",
+          "pub_year": 2015,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "High estradiol replacement reduced hippocampal COMT expression and increased anxiety/fear memory in OVX female mice.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Qin et al., 2012, Diagn Pathol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23039364/",
+          "doi": "10.1186/1746-1596-7-136",
+          "pmid": "23039364",
+          "pub_year": 2012,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Meta-analysis of 56 studies (34,358 breast cancer cases, 45,429 controls) finding zero association between COMT Val158Met polymorphism and breast cancer risk in overall or subgroup models.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "He et al., 2012, Mol Biol Rep",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22297695/",
+          "doi": "10.1007/s11033-012-1506-2",
+          "pmid": "22297695",
+          "pub_year": 2012,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Meta-analysis (30,199 cases, 38,922 controls) finding no increased breast cancer risk (dominant OR 0.99, recessive OR 0.97; slight reduction in Caucasians OR 0.96).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ding et al., 2010, Breast Cancer Res Treat",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20130981/",
+          "doi": "10.1007/s10549-010-0759-5",
+          "pmid": "20130981",
+          "pub_year": 2010,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Meta-analysis of 26 studies (16,693 cases, 18,261 controls) finding no increased breast cancer risk for COMT Val158Met (borderline decreased risk in Europeans OR 0.90).",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Xie[au] OR Jiang[au]) AND estradiol AND COMT AND (downregulat* OR inhibit*) AND (1999[dp] OR 2003[dp])",
+          "result_count": 2,
+          "summary": "Retrieved Xie 1999 Mol Pharmacol and Jiang 2003 Neuropharmacology establishing ER-dependent estradiol downregulation of COMT."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "COMT[ti] AND \"breast cancer\"[ti] AND meta-analysis[pt]",
+          "result_count": 4,
+          "summary": "Retrieved Qin 2012, He 2012, and Ding 2010 large meta-analyses showing no increased breast cancer risk from low-activity COMT Val158Met."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Schendzielorz[au] AND estradiol AND COMT",
+          "result_count": 1,
+          "summary": "Retrieved Schendzielorz 2011 showing tissue-specific in vivo rat COMT modulation by estradiol."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(COMT[ti] AND estradiol[ti] AND (brain OR dopamine OR prefrontal)) OR (COMT[ti] AND progesterone[ti])",
+          "result_count": 4,
+          "summary": "Retrieved McDermott 2015 showing high E2 reduces hippocampal COMT and enhances fear memory in mice."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0101",
+      "proposed_mechanism": "Platelet-derived serotonin induces vascular smooth-muscle spasm and pro-thrombotic clotting.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "The cardiovascular hematology core of this claim is well confirmed: serotonin (5-HT) stored in and released by activated platelets is a potent vasoconstrictor and pro-thrombotic amplifier. In human coronary angiography, intracoronary serotonin caused progressive vasoconstriction in all patients with stable coronary artery disease and triggered localized occlusive epicardial coronary vasospasm in all patients with variant angina ([McFadden et al., 1991, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/1994247/)), while animal models confirm 5-HT2-mediated skeletal-muscle artery constriction and ischemic myocardial injury ([Dora et al., 1994, J Appl Physiol](https://pubmed.ncbi.nlm.nih.gov/7961245/); [Grover et al., 1993, J Cardiovasc Pharmacol](https://pubmed.ncbi.nlm.nih.gov/7505371/)). Moreover, knockout-mouse experiments proved that peripheral platelet serotonin directly promotes hemostasis and arterial/venous thrombosis via transglutaminase-catalyzed 'serotonylation' of small GTPases triggering alpha-granule exocytosis ([Walther et al., 2003, Cell](https://pubmed.ncbi.nlm.nih.gov/14697203/)). HOWEVER, Peat's extension attributing clinical estrogen-associated cardiovascular events (such as hormone-therapy venous thromboembolism and stroke) primarily to 'serotonin dominance' is NOT supported by clinical thrombosis research. Although an early primate study showed oral-contraceptive-dose estrogen plus progesterone potentiated cerebrovascular constriction to intra-arterial 5-HT ([Eidelman et al., 1978, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/204200/)), human epidemiology proves that oral—but NOT transdermal—estrogen elevates VTE risk (oral OR 4.2 vs transdermal OR 0.9 in ESTHER, [Canonico et al., 2007, Circulation](https://pubmed.ncbi.nlm.nih.gov/17309934/); oral aOR 1.58 vs transdermal aOR 0.93 across 80,396 VTE cases, [Vinogradova et al., 2019, BMJ](https://pubmed.ncbi.nlm.nih.gov/30626577/)), demonstrating that first-pass hepatic coagulation remodeling rather than systemic platelet-serotonin dominance is the primary driver.",
+      "mechanism_rationale": "Platelet-derived serotonin genuinely induces vascular smooth-muscle contraction/vasospasm (especially where endothelial NO dilation is impaired; [McFadden et al., 1991, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/1994247/)) and amplifies platelet secretion and thrombus stability via 5-HT2A activation and intracellular GTPase serotonylation ([Walther et al., 2003, Cell](https://pubmed.ncbi.nlm.nih.gov/14697203/)). However, the primary established mechanism of estrogen-associated venous thromboembolism is first-pass hepatic alteration of plasma hemostatic proteins—specifically elevated procoagulant factors, lowered protein S and antithrombin, and acquired activated protein C resistance ([Tchaikovski & Rosing, 2010, Thromb Res](https://pubmed.ncbi.nlm.nih.gov/20163835/); [Canonico et al., 2007, Circulation](https://pubmed.ncbi.nlm.nih.gov/17309934/))—rather than estrogen-induced serotonin dominance.",
+      "field_first_primary_year": 1978,
+      "field_consensus_year": 2003,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Serotonin-induced human coronary vasospasm ([McFadden et al., 1991, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/1994247/)), steroid-potentiated cerebrovascular 5-HT constriction in baboons ([Eidelman et al., 1978, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/204200/)), and platelet serotonylation in thrombosis ([Walther et al., 2003, Cell](https://pubmed.ncbi.nlm.nih.gov/14697203/)) were already established primary physiology prior to Peat's 2010 Wayback-verified essays, whereas hepatic APC-resistance/route-of-administration mechanisms for estrogen VTE were simultaneously established in 1997–2010 ([Canonico et al., 2007, Circulation](https://pubmed.ncbi.nlm.nih.gov/17309934/); [Tchaikovski & Rosing, 2010, Thromb Res](https://pubmed.ncbi.nlm.nih.gov/20163835/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "McFadden et al., 1991, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1994247/",
+          "doi": "10.1056/NEJM199103073241002",
+          "pmid": "1994247",
+          "pub_year": 1991,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Human coronary angiography proving intracoronary serotonin causes vasoconstriction in CAD and occlusive epicardial vasospasm in variant angina.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Walther et al., 2003, Cell",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14697203/",
+          "doi": "10.1016/s0092-8674(03)01014-6",
+          "pmid": "14697203",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Proved peripheral platelet serotonin promotes thrombosis in vivo via GTPase serotonylation triggering alpha-granule release.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Dora et al., 1994, J Appl Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7961245/",
+          "doi": "10.1152/jappl.1994.77.1.277",
+          "pmid": "7961245",
+          "pub_year": 1994,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Demonstrated 5-HT vasoconstriction of rat feed arteries impairing aerobic muscle oxygen uptake.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Grover et al., 1993, J Cardiovasc Pharmacol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7505371/",
+          "doi": "10.1097/00005344-199310000-00022",
+          "pmid": "7505371",
+          "pub_year": 1993,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Showed 5-HT exacerbates myocardial ischemia via 5-HT2 receptors while 5-HT2 antagonists protect ischemic rat hearts.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Eidelman et al., 1978, Am J Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/204200/",
+          "doi": "10.1152/ajpheart.1978.234.3.H300",
+          "pmid": "204200",
+          "pub_year": 1978,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Showed contraceptive-dose estrogen plus progesterone potentiated cerebrovascular vasoconstriction to intra-arterial 5-HT in baboons.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Canonico et al., 2007, Circulation",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17309934/",
+          "doi": "10.1161/CIRCULATIONAHA.106.642280",
+          "pmid": "17309934",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "ESTHER multicenter case-control study proving oral (OR 4.2) but not transdermal (OR 0.9) estrogen increases VTE risk.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Vinogradova et al., 2019, BMJ",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30626577/",
+          "doi": "10.1136/bmj.k4810",
+          "pmid": "30626577",
+          "pub_year": 2019,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Nested case-control study (80,396 VTE cases) confirming oral (aOR 1.58) but not transdermal (aOR 0.93) estrogen drives HRT VTE.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Tchaikovski & Rosing, 2010, Thromb Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20163835/",
+          "doi": "10.1016/j.thromres.2010.01.045",
+          "pmid": "20163835",
+          "pub_year": 2010,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_mechanism",
+          "notes": "Establishes hepatic hemostatic remodeling and acquired APC resistance as the primary mechanism of oral estrogen-induced VTE.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "McFadden[au] AND serotonin AND coronary AND 1991[dp] OR (Walther[au] AND serotonylation AND platelets)",
+          "result_count": 2,
+          "summary": "Retrieved McFadden 1991 NEJM and Walther 2003 Cell proving serotonin-driven coronary vasospasm and platelet serotonylation thrombosis."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Canonico[au] OR Tchaikovski[au]) AND (estrogen OR \"oral contraceptives\") AND (venous thromboembolism OR \"activated protein C\")",
+          "result_count": 5,
+          "summary": "Retrieved Canonico 2007 Circulation and Tchaikovski & Rosing 2010 Thromb Res establishing hepatic route-dependent mechanisms of estrogen VTE."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "estrogen[tiab] AND platelet[tiab] AND serotonin[tiab] AND (thrombosis OR cardiovascular OR stroke)",
+          "result_count": 5,
+          "summary": "Confirmed absence of clinical consensus attributing estrogen VTE/MI primarily to platelet serotonin."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0427",
+      "proposed_mechanism": "Estrogen exerts catabolic effects on skeletal muscle while causing water retention rather than true protein anabolism.",
+      "phenomenon_status": "refuted",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "All three pillars of Peat's claim—livestock anabolism, human sarcopenia/muscle atrophy, and muscular dystrophy—are refuted by experimental, clinical, and regulatory evidence (and directly contradicted by his own cited clinical balance trial). First, in ruminants ('meat science'), estradiol ear implants do NOT merely cause water retention: randomized feedlot trials prove estradiol alone improves average daily weight gain by 7% ([Bartle et al., 1992, J Anim Sci](https://pubmed.ncbi.nlm.nih.gov/1526900/)), and estradiol-based steroid implants reduce plasma urea nitrogen by 29% (direct biochemical evidence of net nitrogen/protein retention), elevate serum somatotropin (+36%) and IGF-1 (+12%), decrease carcass fatness, and enlarge longissimus muscle area ([Preston et al., 1995, J Anim Sci](https://pubmed.ncbi.nlm.nih.gov/7628946/)). Second, in humans and rodents, estrogen is NOT catabolic for skeletal muscle and does NOT cause sarcopenia or atrophy. A meta-analysis of 23 human studies found estrogen-based hormone therapy (HT) produced a small significant increase in skeletal muscle strength (~5%, ES 0.23, P=0.003), and rodent estradiol replacement produced a large increase in normalized strength (ES 0.66, P=0.03; [Greising et al., 2009, J Gerontol A Biol Sci Med Sci](https://pubmed.ncbi.nlm.nih.gov/19561145/)). A systematic review and meta-analysis of 12 RCTs (n=4,474 postmenopausal women) found NO catabolic loss of lean body mass with HT (0.06 kg less loss vs placebo, P=0.26; [Javed et al., 2019, JAMA Netw Open](https://pubmed.ncbi.nlm.nih.gov/31461147/)). Mechanistically, estrogen DEFICIENCY—not excess—causes apoptosis and depletion of muscle satellite cells via loss of ERalpha signaling ([Collins et al., 2019, Cell Rep](https://pubmed.ncbi.nlm.nih.gov/31291574/)). (While acute estradiol does not directly raise basal or postexercise human myofibrillar protein synthesis—unlike testosterone and progesterone in postmenopausal women, [Smith et al., 2014, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/24203065/); [Apicella et al., 2026, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/40679399/)—it is neither catabolic nor atrophy-inducing.) Third, Duchenne muscular dystrophy (DMD) is caused by X-linked loss-of-function mutations in the dystrophin gene ([Hoffman et al., 1987, Cell](https://pubmed.ncbi.nlm.nih.gov/3319190/)), not excess estrogen; elevated estrone in neuromuscular disorders reflects secondary peripheral aromatization ([Usuki et al., 1989, J Neurol Sci](https://pubmed.ncbi.nlm.nih.gov/2926448/)); and Peat's OWN cited metabolic balance study in DMD boys proved that diethylstilbestrol (7/7 cases) and ethinyl estradiol (3/3 cases) induced marked ANABOLIC positive nitrogen, phosphorus, potassium, and sodium balances ([Rudman et al., 1972, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/5057128/)).",
+      "mechanism_rationale": "Peat's proposed mechanism—that estrogen acts catabolically on skeletal muscle by inhibiting protein synthesis while producing only water retention—is refuted across species and clinical contexts. In feedlot steers, estradiol lowers plasma urea nitrogen and raises GH/IGF-1 to increase genuine lean muscle protein accretion ([Preston et al., 1995, J Anim Sci](https://pubmed.ncbi.nlm.nih.gov/7628946/)); in female mammalian skeletal muscle, 17beta-estradiol acts through satellite-cell ERalpha to prevent stem-cell apoptosis and maintain muscle regeneration and contractile force ([Collins et al., 2019, Cell Rep](https://pubmed.ncbi.nlm.nih.gov/31291574/); [Greising et al., 2009, J Gerontol A Biol Sci Med Sci](https://pubmed.ncbi.nlm.nih.gov/19561145/)); in premenopausal women, Peat's cited leucine-tracer study actually showed estradiol correlated similarly with protein synthesis and breakdown (turnover, not selective synthesis inhibition; [Toth et al., 2000, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/10770170/)), and acute estradiol is neutral on human myofibrillar protein synthesis ([Smith et al., 2014, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/24203065/)); and in DMD boys, estrogens produced marked positive nitrogen, phosphorus, and potassium balance ([Rudman et al., 1972, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/5057128/)).",
+      "field_first_primary_year": 1972,
+      "field_consensus_year": 1995,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "By Peat's 2000–2006 assertion window, Duchenne muscular dystrophy's genetic dystrophin etiology had been established since 1987 ([Hoffman et al., 1987, Cell](https://pubmed.ncbi.nlm.nih.gov/3319190/)), Rudman's own 1972 metabolic balance study had demonstrated estrogen's positive nitrogen/potassium anabolism in DMD boys ([Rudman et al., 1972, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/5057128/)), and ruminant lean protein accretion via GH/IGF-1 had been firmly established by 1992–1995 ([Bartle et al., 1992, J Anim Sci](https://pubmed.ncbi.nlm.nih.gov/1526900/); [Preston et al., 1995, J Anim Sci](https://pubmed.ncbi.nlm.nih.gov/7628946/)), with human strength/LBM meta-analyses and satellite-cell ERalpha studies further confirming estrogen's non-catabolic, protective muscle role in 2009–2019 ([Greising et al., 2009, J Gerontol A Biol Sci Med Sci](https://pubmed.ncbi.nlm.nih.gov/19561145/); [Collins et al., 2019, Cell Rep](https://pubmed.ncbi.nlm.nih.gov/31291574/)).",
+      "own_source_contradiction_note": "[SRC-0390] Rudman et al. (1972, J Clin Invest, PMID 5057128) directly contradicts both Peat's phenomenon and mechanism: rather than demonstrating estrogen-induced catabolism or mere water retention in muscular dystrophy, Rudman's metabolic balance studies proved diethylstilbestrol (7/7 boys) and ethinyl estradiol (3/3 boys) induced a marked anabolic effect with positive balances of nitrogen, phosphorus, potassium, and sodium in boys with Duchenne muscular dystrophy (and were non-catabolic in normal boys).",
+      "evidence": [
+        {
+          "citation_label": "Rudman et al., 1972, J Clin Invest",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/5057128/",
+          "doi": "10.1172/JCI106904",
+          "pmid": "5057128",
+          "pub_year": 1972,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Peat's own cited source: proved DES (7/7) and ethinyl estradiol (3/3) produced marked anabolic positive N, P, Na, and K balances in DMD boys.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Greising et al., 2009, J Gerontol A Biol Sci Med Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19561145/",
+          "doi": "10.1093/gerona/glp082",
+          "pmid": "19561145",
+          "pub_year": 2009,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Meta-analysis of 23 human studies showing estrogen-based HT significantly increased muscle strength (~5%, ES 0.23, P=0.003) and rodent normalized strength (ES 0.66, P=0.03).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Javed et al., 2019, JAMA Netw Open",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31461147/",
+          "doi": "10.1001/jamanetworkopen.2019.10154",
+          "pmid": "31461147",
+          "pub_year": 2019,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Systematic review and meta-analysis of 12 RCTs (n=4,474 postmenopausal women) showing HT caused zero catabolic LBM loss (0.06 kg less loss, P=0.26).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Collins et al., 2019, Cell Rep",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31291574/",
+          "doi": "10.1016/j.celrep.2019.06.025",
+          "pmid": "31291574",
+          "pub_year": 2019,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Proved estrogen deficiency (not excess) depletes muscle satellite cells and impairs regeneration via loss of ERalpha signaling.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Smith et al., 2014, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24203065/",
+          "doi": "10.1210/jc.2013-2835",
+          "pmid": "24203065",
+          "pub_year": 2014,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Showed testosterone and progesterone—but not estradiol—acutely increased basal muscle protein synthesis in postmenopausal women, with estradiol being neutral rather than catabolic.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Apicella et al., 2026, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40679399/",
+          "doi": "10.1210/clinem/dgaf410",
+          "pmid": "40679399",
+          "pub_year": 2026,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Randomized crossover trial showing postexercise myofibrillar protein synthesis did not differ between low- and high-estradiol menstrual phases while breakdown genes decreased.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hoffman et al., 1987, Cell",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3319190/",
+          "doi": "10.1016/0092-8674(87)90579-4",
+          "pmid": "3319190",
+          "pub_year": 1987,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Identified dystrophin as the missing protein product of the X-linked DMD locus, establishing the genetic cause of Duchenne muscular dystrophy.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Preston et al., 1995, J Anim Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7628946/",
+          "doi": "10.2527/1995.7341038x",
+          "pmid": "7628946",
+          "pub_year": 1995,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Feedlot steer trial (n=252) proving estradiol-based steroid implants cut plasma urea nitrogen 29%, raised GH (+36%) and IGF-1 (+12%), reduced fatness, and enlarged longissimus muscle area.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bartle et al., 1992, J Anim Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1526900/",
+          "doi": "10.2527/1992.7051326x",
+          "pmid": "1526900",
+          "pub_year": 1992,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Feedlot trial (n=1,296 steers) showing 30 mg estradiol alone increased average daily gain by 7% (P<0.01) and synergized with trenbolone acetate (+18% ADG, +10% feed efficiency).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Usuki et al., 1989, J Neurol Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2926448/",
+          "doi": "10.1016/0022-510x(89)90021-x",
+          "pmid": "2926448",
+          "pub_year": 1989,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Peat-cited observational study reporting elevated serum estrone in males with inherited/neurodegenerative neuromuscular diseases, attributed by authors to secondary peripheral aromatization.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Toth et al., 2000, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10770170/",
+          "doi": "10.1210/jcem.85.4.6533",
+          "pmid": "10770170",
+          "pub_year": 2000,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat-cited cross-sectional leucine-kinetics study showing estradiol correlated similarly with both protein breakdown and protein synthesis (turnover), not selective inhibition of protein synthesis.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Javed[au] AND \"hormone therapy\" AND \"lean body mass\") OR (Greising[au] AND estrogen AND \"skeletal muscle\" AND strength)",
+          "result_count": 4,
+          "summary": "Retrieved Greising 2009 strength meta-analysis and Javed 2019 JAMA Netw Open LBM meta-analysis of 12 RCTs."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Collins[au] AND estrogen AND \"satellite cells\" AND muscle) OR (Preston[au] AND estrogen AND cattle AND anabolic)",
+          "result_count": 5,
+          "summary": "Retrieved Collins 2019 Cell Rep satellite-cell ERalpha study and Preston 1995 / Bartle 1992 feedlot steer protein-accretion trials."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Hoffman[au] AND dystrophin AND 1987[dp]) OR (estradiol[ti] AND \"muscle protein synthesis\"[tiab] AND women)",
+          "result_count": 4,
+          "summary": "Retrieved Hoffman 1987 Cell dystrophin discovery, Smith 2014 JCEM, and Apicella 2026 JCEM myofibrillar protein synthesis trials."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "site:fda.gov \"steroid hormone implants\" beef cattle estradiol \"lean\" OR \"growth\"",
+          "result_count": 3,
+          "summary": "Confirmed FDA approval of estradiol/progesterone/testosterone implants since the 1950s to improve growth rate and feed efficiency in beef cattle."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0780",
+      "proposed_mechanism": "Estrogen relaxes large veins (reducing venous tone and allowing blood pooling in the legs) and alters hepatic clot-regulating protein synthesis, slowing venous blood flow enough to promote clot formation, orthostatic hypotension, and varicose veins; progesterone increases muscle tone in vein walls and prevents estrogen's clotting effect.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "The estrogen-and-veins portion of this claim has partial observational and preclinical backing, whereas its progesterone and POTS claims are refuted by vascular physiology, autonomic medicine, and large clinical epidemiology. Supporting the estrogen half: in rat inferior vena cava, 17beta-estradiol relaxes venous smooth muscle and blunts vasoconstriction via ERalpha, ERbeta, and GPR30 ([Raffetto et al., 2010, J Vasc Surg](https://pubmed.ncbi.nlm.nih.gov/20347696/)); cross-sectional studies link higher endogenous estradiol to lower-limb venous distensibility (OR 4.4) and varicose veins (OR 3.6) in menopausal women ([Ciardullo et al., 2000, J Vasc Surg](https://pubmed.ncbi.nlm.nih.gov/10957662/)) and an elevated E2:free-testosterone ratio in a 34-man pilot study ([Kendler et al., 2009, Angiology](https://pubmed.ncbi.nlm.nih.gov/18854341/)); and oral estrogen elevates venous thromboembolism (VTE) risk ([Vinogradova et al., 2019, BMJ](https://pubmed.ncbi.nlm.nih.gov/30626577/)). HOWEVER, three major elements are directly refuted: (1) Progesterone does NOT increase venous wall tone or oppose venous distensibility—vascular pharmacology shows progesterone and progestogens relax/dilate venous and arterial smooth muscle via Ca2+-entry inhibition ([Kuhl, 1999, Zentralbl Gynakol](https://pubmed.ncbi.nlm.nih.gov/10096172/); [Perusquía et al., 2007, Life Sci](https://pubmed.ncbi.nlm.nih.gov/17804019/)), pregnancy venous distensibility increases progressively as progesterone surges ([McCausland et al., 1961, Am J Obstet Gynecol](https://pubmed.ncbi.nlm.nih.gov/13773782/)), and human plethysmography found NO drop in calf venous compliance during the high-progesterone mid-luteal phase vs early follicular phase—indeed men had higher calf venous compliance than women ([Meendering et al., 2005, Am J Physiol Heart Circ Physiol](https://pubmed.ncbi.nlm.nih.gov/15345485/)). (2) Progesterone does NOT prevent oral estrogen's clotting risk: although micronized progesterone is thrombotically neutral ([Canonico et al., 2007, Circulation](https://pubmed.ncbi.nlm.nih.gov/17309934/)), combined oral estrogen-progestin carries higher VTE risk than oral estrogen alone (aOR 1.73 vs 1.40), whereas transdermal estradiol carries NO excess VTE risk (aOR 0.93; [Vinogradova et al., 2019, BMJ](https://pubmed.ncbi.nlm.nih.gov/30626577/)). (3) Postural tachycardia syndrome (POTS) is defined 'in the absence of orthostatic hypotension,' driven by hypovolemia, sympathetic denervation hypersensitivity of leg veins, and autonomic dysregulation —directly contradicting Peat in his OWN cited POTS review ([Raj, 2006, Indian Pacing Electrophysiol J](https://pubmed.ncbi.nlm.nih.gov/16943900/); [Raj, 2013, Circulation](https://pubmed.ncbi.nlm.nih.gov/23753844/))—and menstrual-cycle studies in POTS women found no phase difference in heart rate, stroke volume, sympathetic nerve activity, or presyncope ([Stickford et al., 2015, J Physiol](https://pubmed.ncbi.nlm.nih.gov/25656420/)).",
+      "mechanism_rationale": "Peat accurately notes that estradiol can relax venous smooth muscle ([Raffetto et al., 2010, J Vasc Surg](https://pubmed.ncbi.nlm.nih.gov/20347696/)) and that oral estrogen alters hepatic synthesis of clot-regulating proteins ([Tchaikovski & Rosing, 2010, Thromb Res](https://pubmed.ncbi.nlm.nih.gov/20163835/)). However, the rest of his causal mechanism is inverted: progesterone is a vasodilator/venodilator rather than a venous-tone constrictor ([Kuhl, 1999, Zentralbl Gynakol](https://pubmed.ncbi.nlm.nih.gov/10096172/); [Perusquía et al., 2007, Life Sci](https://pubmed.ncbi.nlm.nih.gov/17804019/)); transdermal estradiol's lack of VTE risk (aOR 0.93; [Vinogradova et al., 2019, BMJ](https://pubmed.ncbi.nlm.nih.gov/30626577/)) proves oral VTE is driven by first-pass hepatic coagulopathy rather than venous pooling; and POTS involves hypovolemia and sympathetic denervation hypersensitivity of leg veins (hyper-responsiveness to norepinephrine, with leg acrocyanosis reflecting reduced skin blood flow rather than increased venous capacitance pooling; [Raj, 2006, Indian Pacing Electrophysiol J](https://pubmed.ncbi.nlm.nih.gov/16943900/)).",
+      "field_first_primary_year": 1961,
+      "field_consensus_year": 2006,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Before Peat's June 2006 Wayback-verified essay, clinical vascular research had already established that venous distensibility rises during high-progesterone pregnancy ([McCausland et al., 1961, Am J Obstet Gynecol](https://pubmed.ncbi.nlm.nih.gov/13773782/)), that progestogens dilate veins in vitro ([Kuhl, 1999, Zentralbl Gynakol](https://pubmed.ncbi.nlm.nih.gov/10096172/)), that calf venous compliance does not fall in the high-progesterone luteal phase ([Meendering et al., 2005, Am J Physiol Heart Circ Physiol](https://pubmed.ncbi.nlm.nih.gov/15345485/)), and that POTS excludes orthostatic hypotension and arises from dysautonomia/hypovolemia rather than estrogenic venous pooling ([Raj, 2006, Indian Pacing Electrophysiol J](https://pubmed.ncbi.nlm.nih.gov/16943900/)), with subsequent 2007–2019 studies confirming route-dependent hepatic VTE and neutral menstrual-phase POTS sympathetic tone ([Canonico et al., 2007, Circulation](https://pubmed.ncbi.nlm.nih.gov/17309934/); [Vinogradova et al., 2019, BMJ](https://pubmed.ncbi.nlm.nih.gov/30626577/)).",
+      "own_source_contradiction_note": "[SRC-2173] Raj (2006, Indian Pacing Electrophysiol J, PMID 16943900 / PMC1501099) directly contradicts Peat's mechanism: Peat cites Raj (2006) to attribute orthostatic hypotension and POTS to unopposed estrogen weakening venous smooth muscle and causing abnormal leg-vein pooling, whereas Raj's full text defines POTS 'in the absence of orthostatic hypotension,' never mentions estrogen or progesterone, states leg acrocyanosis is not due to increased pooling in venous capacitance vessels, and describes leg-vein denervation hypersensitivity to vasoconstrictors, hypovolemia, and dysautonomia.",
+      "evidence": [
+        {
+          "citation_label": "Raffetto et al., 2010, J Vasc Surg",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20347696/",
+          "doi": "10.1016/j.jvs.2009.11.074",
+          "pmid": "20347696",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Demonstrated ERalpha/ERbeta/GPR30-mediated venous relaxation in female rat IVC while citing progesterone's rapid inhibitory effect on vascular smooth muscle.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ciardullo et al., 2000, J Vasc Surg",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10957662/",
+          "doi": "10.1067/mva.2000.107768",
+          "pmid": "10957662",
+          "pub_year": 2000,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Cross-sectional study (n=90 menopausal women) associating high endogenous E2 with varicose veins (OR 3.6) and venous distensibility (OR 4.4).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kendler et al., 2009, Angiology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18854341/",
+          "doi": "10.1177/0003319708323493",
+          "pmid": "18854341",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Pilot study (n=34 men) showing higher serum E2:fT ratio in men with primary varicose veins (P<0.05).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Raj, 2006, Indian Pacing Electrophysiol J",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16943900/",
+          "doi": null,
+          "pmid": "16943900",
+          "pub_year": 2006,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's own cited source: defines POTS in the absence of orthostatic hypotension, never mentions estrogen/progesterone, rejects venous capacitance pooling for acrocyanosis, and describes leg-vein denervation hypersensitivity.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Raj, 2013, Circulation",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23753844/",
+          "doi": "10.1161/CIRCULATIONAHA.112.144501",
+          "pmid": "23753844",
+          "pub_year": 2013,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_mechanism",
+          "notes": "Authoritative review of POTS pathophysiology (hypovolemia, neuropathic dysautonomia, hyperadrenergic state).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Stickford et al., 2015, J Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25656420/",
+          "doi": "10.1113/JP270088",
+          "pmid": "25656420",
+          "pub_year": 2015,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Physiological tilt/MSNA study in POTS women showing no difference in sympathetic nerve activity, heart rate, stroke volume, or presyncope between early follicular and mid-luteal phases.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Meendering et al., 2005, Am J Physiol Heart Circ Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15345485/",
+          "doi": "10.1152/ajpheart.00691.2004",
+          "pmid": "15345485",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Human calf venous compliance did not vary across menstrual phases or OC hormone phases, and men had greater venous compliance than women (P<0.001).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kuhl, 1999, Zentralbl Gynakol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10096172/",
+          "doi": null,
+          "pmid": "10096172",
+          "pub_year": 1999,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_mechanism",
+          "notes": "Vascular review noting progesterone and progestogens exert vasodilatory/venodilatory effects in vitro and OC venous distensibility correlates with progestogen potency.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Perusquía et al., 2007, Life Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17804019/",
+          "doi": "10.1016/j.lfs.2007.07.024",
+          "pmid": "17804019",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Showed progesterone and metabolites induce nongenomic vasorelaxation in human vessels via blockade of Ca2+ influx.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "McCausland et al., 1961, Am J Obstet Gynecol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/13773782/",
+          "doi": "10.1016/s0002-9378(15)33663-2",
+          "pmid": "13773782",
+          "pub_year": 1961,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Classic plethysmography study documenting progressively increasing venous distensibility throughout high-progesterone pregnancy.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Canonico et al., 2007, Circulation",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17309934/",
+          "doi": "10.1161/CIRCULATIONAHA.106.642280",
+          "pmid": "17309934",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "ESTHER study showing oral (OR 4.2) but not transdermal (OR 0.9) estrogen raises VTE risk, with micronized progesterone neutral (OR 0.7).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Vinogradova et al., 2019, BMJ",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30626577/",
+          "doi": "10.1136/bmj.k4810",
+          "pmid": "30626577",
+          "pub_year": 2019,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "80,396 VTE cases: combined oral E+progestin had higher VTE risk (aOR 1.73) than oral E alone (aOR 1.40), while transdermal E had no excess risk (aOR 0.93).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Tchaikovski & Rosing, 2010, Thromb Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20163835/",
+          "doi": "10.1016/j.thromres.2010.01.045",
+          "pmid": "20163835",
+          "pub_year": 2010,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_mechanism",
+          "notes": "Establishes oral estrogen hepatic modulation of clotting proteins and APC resistance as the core mechanism of estrogen-induced VTE.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(progesterone[tiab] AND (\"venous distensibility\" OR \"venous tone\" OR \"venous compliance\" OR \"venous relaxation\"))",
+          "result_count": 5,
+          "summary": "Retrieved Meendering 2005 calf venous compliance and Kuhl 1999 vascular progestogen review."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Barbagallo[au] OR Perusquia[au] OR Jiang CW[au]) AND progesterone AND (vascular OR relaxation OR venous)",
+          "result_count": 3,
+          "summary": "Retrieved Perusquia 2007 Life Sci confirming progesterone vasorelaxation via Ca2+ influx inhibition."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Fu Q[au] AND \"menstrual cycle\" AND \"postural orthostatic tachycardia\"",
+          "result_count": 3,
+          "summary": "Retrieved Stickford et al. 2015 J Physiol showing no menstrual-phase change in MSNA, HR, or presyncope in POTS women."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Vinogradova[au] AND \"hormone replacement therapy\" AND \"venous thromboembolism\" AND BMJ",
+          "result_count": 1,
+          "summary": "Retrieved Vinogradova 2019 BMJ (80,396 VTE cases) confirming oral E+P > oral E > neutral transdermal E VTE risk."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0391",
+      "proposed_mechanism": "Estrogen dominance lowers placental MAO-A catabolism of serotonin while endotoxin promotes serotonin release, causing uteroplacental vasoconstriction, maternal hypertension, and fetal hypoxia.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "One specific biochemical feature cited by Peat—reduced placental monoamine oxidase A (MAO-A) activity and elevated plasma-free serotonin in severe preeclampsia—is genuinely confirmed in human placental tissue ([Carrasco et al., 2000, Gynecol Obstet Invest](https://pubmed.ncbi.nlm.nih.gov/10729753/)), and impaired uteroplacental perfusion, maternal hypertension, and microvascular thrombosis are hallmark manifestations of preeclampsia/eclampsia ([Rana et al., 2019, Circ Res](https://pubmed.ncbi.nlm.nih.gov/30920918/)). HOWEVER, Peat's overarching claim that preeclampsia is driven by 'estrogen dominance' and bacterial endotoxin is directly refuted—and for estrogen, the actual clinical direction is INVERTED. Modern mass-spectrometry (LC-MS/GC-MS) and placental-biopsy studies establish that preeclampsia is characterized by placental aromatase (CYP19A1) DEFICIENCY and markedly REDUCED—not elevated or dominant—circulating 17beta-estradiol levels ([Perez-Sepulveda et al., 2015, PLoS One](https://pubmed.ncbi.nlm.nih.gov/26444006/); [Berkane et al., 2017, Endocr Rev](https://pubmed.ncbi.nlm.nih.gov/28323944/); [Zhu et al., 2021, Mol Hum Reprod](https://pubmed.ncbi.nlm.nih.gov/33624796/)). Furthermore, established obstetric pathophysiology identifies defective spiral-artery remodeling, placental ischemia, and excess placental secretion of antiangiogenic soluble fms-like tyrosine kinase-1 (sFlt-1, antagonizing VEGF and PlGF) as the primary causal driver of maternal endothelial dysfunction, hypertension, and proteinuria ([Maynard et al., 2003, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/12618519/); [Rana et al., 2019, Circ Res](https://pubmed.ncbi.nlm.nih.gov/30920918/)), not bacterial endotoxin or estrogen dominance.",
+      "mechanism_rationale": "Although reduced placental MAO-A catabolism contributes to elevated circulating serotonin in severe preeclampsia ([Carrasco et al., 2000, Gynecol Obstet Invest](https://pubmed.ncbi.nlm.nih.gov/10729753/)), Peat's causal chain—'estrogen dominance lowers placental MAO-A while endotoxin promotes serotonin release'—is contradicted by primary mechanistic evidence. Placental hypoxia/ischemia directly downregulates placental aromatase (CYP19A1), causing estrogen DEFICIENCY (lower estradiol/testosterone ratios) rather than estrogen dominance, and inhibiting aromatase induces preeclampsia-like features in pregnant mice ([Perez-Sepulveda et al., 2015, PLoS One](https://pubmed.ncbi.nlm.nih.gov/26444006/); [Zhu et al., 2021, Mol Hum Reprod](https://pubmed.ncbi.nlm.nih.gov/33624796/)). Meanwhile, excess placental sFlt-1 antagonizes VEGF/PlGF signaling to directly reproduce hypertension, proteinuria, and glomerular endotheliosis ([Maynard et al., 2003, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/12618519/); [Rana et al., 2019, Circ Res](https://pubmed.ncbi.nlm.nih.gov/30920918/)).",
+      "field_first_primary_year": 2000,
+      "field_consensus_year": 2003,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "While Peat cited the 2000 human placental MAO-A study ([Carrasco et al., 2000, Gynecol Obstet Invest](https://pubmed.ncbi.nlm.nih.gov/10729753/)), his overarching thesis attributing preeclampsia to 'estrogen dominance' and bacterial endotoxin was an idiosyncratic contrarian model never adopted by obstetric research. By 2003—eight years before Peat's earliest Wayback-verified salt essay (2011)—placental sFlt-1 antiangiogenic pathogenesis had transformed preeclampsia science ([Maynard et al., 2003, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/12618519/); [Rana et al., 2019, Circ Res](https://pubmed.ncbi.nlm.nih.gov/30920918/)), and subsequent mass-spectrometry studies (2015–2021) proved estradiol/aromatase deficiency rather than estrogen excess ([Berkane et al., 2017, Endocr Rev](https://pubmed.ncbi.nlm.nih.gov/28323944/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Carrasco et al., 2000, Gynecol Obstet Invest",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10729753/",
+          "doi": "10.1159/000010237",
+          "pmid": "10729753",
+          "pub_year": 2000,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat-cited study demonstrating significantly reduced placental MAO-A serotonin metabolism in severe human preeclampsia.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Maynard et al., 2003, J Clin Invest",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12618519/",
+          "doi": "10.1172/JCI17189",
+          "pmid": "12618519",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Landmark study proving excess placental sFlt-1 antagonizes VEGF/PlGF and reproduces hypertension, proteinuria, and glomerular endotheliosis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Rana et al., 2019, Circ Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30920918/",
+          "doi": "10.1161/CIRCRESAHA.118.313276",
+          "pmid": "30920918",
+          "pub_year": 2019,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_mechanism",
+          "notes": "Authoritative review establishing defective placentation and antiangiogenic sFlt-1 imbalance as core preeclampsia pathophysiology.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Berkane et al., 2017, Endocr Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28323944/",
+          "doi": "10.1210/er.2016-1065",
+          "pmid": "28323944",
+          "pub_year": 2017,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Endocrine Reviews synthesis showing LC-MS/GC-MS studies consistently find markedly DECREASED estradiol levels in preeclampsia, contradicting estrogen dominance.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Perez-Sepulveda et al., 2015, PLoS One",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26444006/",
+          "doi": "10.1371/journal.pone.0139682",
+          "pmid": "26444006",
+          "pub_year": 2015,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Proved placental aromatase mRNA/protein and circulating E2/testosterone ratios are deficient in human preeclampsia and suppressed by hypoxia/placental ischemia.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Zhu et al., 2021, Mol Hum Reprod",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33624796/",
+          "doi": "10.1093/molehr/gaab013",
+          "pmid": "33624796",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Confirmed low placental CYP19A1 aromatase in human PE and showed CYP19A1 downregulation/inhibition induces PE-like features in pregnant mice.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Maynard[au] AND sFlt-1 AND preeclampsia AND 2003[dp]) OR (Rana[au] AND preeclampsia AND \"Circ Res\" AND 2019[dp])",
+          "result_count": 1,
+          "summary": "Retrieved Rana et al. 2019 Circ Res; separately fetched Maynard et al. 2003 JCI."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Maynard[au] AND \"excess placental soluble fms-like\" AND 2003[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Maynard et al. 2003 JCI landmark sFlt-1 paper."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Berkane[au] AND estradiol AND preeclampsia AND 2017[dp]) OR (aromatase[ti] AND preeclampsia[ti])",
+          "result_count": 4,
+          "summary": "Retrieved Berkane 2017 Endocr Rev, Perez-Sepulveda 2015 PLoS One, and Zhu 2021 Mol Hum Reprod proving aromatase/estradiol deficiency in PE."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0768",
+      "proposed_mechanism": "Changes in soft-tissue water (e.g., estrogen-induced inflammatory edema), fat distribution (up to 10% DEXA error per 2 cm fat), bone marrow composition, and vascular/soft-tissue calcification alter X-ray attenuation independently of true bone mineral density.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "This claim merges valid, well-documented radiological limitations of bone densitometry with a decisively refuted conclusion that estrogen's skeletal benefits are mere water-retention and calcification artifacts. Supporting the technical-limitation half: uncalibrated CT scanners of the same make can vary by more than annual physiological bone loss ([Andresen et al., 1994, Rofo](https://pubmed.ncbi.nlm.nih.gov/8136480/)); anteroposterior lumbar DXA is genuinely inflated by aortic calcification and osteoarthritis ([Slosman et al., 1990, Osteoporos Int](https://pubmed.ncbi.nlm.nih.gov/2133636/)); in vivo repositioning CVs of 1%–2.8% (and drift at extreme >30 cm tissue thickness; [Johnson & Dawson-Hughes, 1991, Calcif Tissue Int](https://pubmed.ncbi.nlm.nih.gov/1933582/)) can exceed ~1% annual bone loss; and soft-tissue/marrow fat composition introduces recognized accuracy errors in areal DXA BMD ([Bolotin, 2007, Bone](https://pubmed.ncbi.nlm.nih.gov/17481978/)). HOWEVER, Peat's conclusion that bone scans 'don't have a scientific basis' and that estrogen merely creates an X-ray illusion via inflammatory water retention and soft-tissue calcification is completely refuted by three independent lines of gold-standard human evidence: (1) Two large double-blind Women's Health Initiative RCTs proved both conjugated equine estrogen plus progestin (n=16,608; total fracture HR 0.76, 95% CI 0.69–0.83; [Cauley et al., 2003, JAMA](https://pubmed.ncbi.nlm.nih.gov/14519707/)) and unopposed CEE (n=10,739; hip fracture HR 0.65, 95% CI 0.45–0.94; clinical vertebral fracture HR 0.64, 95% CI 0.44–0.93; total fracture HR 0.71; [Jackson et al., 2006, J Bone Miner Res](https://pubmed.ncbi.nlm.nih.gov/16753012/)) prevent actual adjudicated clinical fractures. (2) Direct paired iliac-crest bone biopsies (histomorphometry, wholly independent of X-ray attenuation) prove estrogen suppresses bone turnover/resorption cavities and preserves cortical bone thickness (2.29 vs 1.36 mm in untreated women, P=0.014; [Vedi & Compston, 1996, Bone](https://pubmed.ncbi.nlm.nih.gov/8922654/); [Vedi et al., 2003, Bone](https://pubmed.ncbi.nlm.nih.gov/13678773/)). (3) The WHI-CACS randomized substudy (n=1,064) proved estrogen REDUCED—rather than increased—coronary artery calcification (mean Agatston score 83.1 vs 123.1, P=0.02; OR 0.58 for CAC >300; [Manson et al., 2007, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/17582069/)).",
+      "mechanism_rationale": "X-ray attenuation in DXA and QCT is indeed physically affected by extra-osseous/marrow fat inhomogeneity, excessive tissue depth, and overlying vascular/degenerative calcification ([Slosman et al., 1990, Osteoporos Int](https://pubmed.ncbi.nlm.nih.gov/2133636/); [Bolotin, 2007, Bone](https://pubmed.ncbi.nlm.nih.gov/17481978/)). However, Peat's inference that estrogen raises measured BMD through inflammatory soft-tissue edema and soft-tissue calcification is refuted: estrogen directly inhibits osteoclastic bone resorption and preserves mineralized cortical/trabecular bone on biopsy ([Vedi & Compston, 1996, Bone](https://pubmed.ncbi.nlm.nih.gov/8922654/); [Vedi et al., 2003, Bone](https://pubmed.ncbi.nlm.nih.gov/13678773/)), cuts clinical hip and vertebral fractures by ~35% ([Jackson et al., 2006, J Bone Miner Res](https://pubmed.ncbi.nlm.nih.gov/16753012/)), and lowers rather than raises arterial calcification ([Manson et al., 2007, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/17582069/)).",
+      "field_first_primary_year": 1984,
+      "field_consensus_year": 2003,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "The densitometry precision and calcification artifacts Peat cited were already documented in mainstream radiology by 1984–1995 ([Slosman et al., 1990, Osteoporos Int](https://pubmed.ncbi.nlm.nih.gov/2133636/); [Andresen et al., 1994, Rofo](https://pubmed.ncbi.nlm.nih.gov/8136480/)), while direct biopsy proof of estrogen's anti-resorptive bone preservation ([Vedi & Compston, 1996, Bone](https://pubmed.ncbi.nlm.nih.gov/8922654/); [Vedi et al., 2003, Bone](https://pubmed.ncbi.nlm.nih.gov/13678773/)) and the WHI randomized fracture trials ([Cauley et al., 2003, JAMA](https://pubmed.ncbi.nlm.nih.gov/14519707/); [Jackson et al., 2006, J Bone Miner Res](https://pubmed.ncbi.nlm.nih.gov/16753012/)) had already refuted his 'X-ray artifact only' claim by the time of his August 2006 Wayback-verified essays, followed in 2007 by WHI-CACS proving lower arterial calcification on estrogen ([Manson et al., 2007, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/17582069/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Andresen et al., 1994, Rofo",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8136480/",
+          "doi": "10.1055/s-2008-1032417",
+          "pmid": "8136480",
+          "pub_year": 1994,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat-cited study proving uncalibrated QCT scanner-to-scanner variation exceeds annual physiological bone loss.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Slosman et al., 1990, Osteoporos Int",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2133636/",
+          "doi": "10.1007/BF01880412",
+          "pmid": "2133636",
+          "pub_year": 1990,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat-cited study confirming AP lumbar DXA overestimation by aortic calcification/osteoarthritis and 2.8% lateral repositioning CV.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Johnson & Dawson-Hughes, 1991, Calcif Tissue Int",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1933582/",
+          "doi": "10.1007/BF02556113",
+          "pmid": "1933582",
+          "pub_year": 1991,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat-cited study showing 1.04% spine DXA precision and stability in normal water depths, with +2.3% 9-month drift only at >30 cm thickness.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bolotin, 2007, Bone",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17481978/",
+          "doi": "10.1016/j.bone.2007.02.022",
+          "pmid": "17481978",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Detailed physical critique documenting inherent soft-tissue and marrow-fat attenuation inaccuracies in in vivo DXA BMD.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Cauley et al., 2003, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14519707/",
+          "doi": "10.1001/jama.290.13.1729",
+          "pmid": "14519707",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "WHI E+P RCT (n=16,608) proving 24% reduction in confirmed clinical fractures (HR 0.76, 95% CI 0.69–0.83) alongside +3.7% hip BMD.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Jackson et al., 2006, J Bone Miner Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16753012/",
+          "doi": "10.1359/jbmr.060312",
+          "pmid": "16753012",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "WHI CEE-alone RCT (n=10,739) proving 35% fewer hip fractures (HR 0.65), 36% fewer vertebral fractures (HR 0.64), and 29% fewer total fractures (HR 0.71).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Vedi & Compston, 1996, Bone",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8922654/",
+          "doi": "10.1016/s8756-3282(96)00227-x",
+          "pmid": "8922654",
+          "pub_year": 1996,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Paired iliac-crest bone biopsies before/after 2 years of HRT proving reduced bone turnover, activation frequency, and resorption cavity length independent of X-ray scans.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Vedi et al., 2003, Bone",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/13678773/",
+          "doi": "10.1016/s8756-3282(03)00114-5",
+          "pmid": "13678773",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Transiliac cortical bone histomorphometry showing dose-dependent suppression of cortical erosion and thicker cortical bone (2.29 vs 1.36 mm) on estrogen.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Manson et al., 2007, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17582069/",
+          "doi": "10.1056/NEJMoa071513",
+          "pmid": "17582069",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "WHI-CACS RCT substudy (n=1,064) proving estrogen reduced coronary-artery calcification (mean Agatston 83.1 vs 123.1, P=0.02; OR 0.58 for CAC >300).",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Cauley[au] AND \"Women's Health Initiative\" AND fracture AND 2003[dp]) OR (Jackson[au] AND \"Women's Health Initiative\" AND fracture AND 2006[dp])",
+          "result_count": 5,
+          "summary": "Retrieved Cauley 2003 JAMA WHI E+P fracture RCT; separately retrieved Jackson 2006 JBMR CEE-alone fracture RCT."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Manson[au] AND \"coronary-artery calcium\" AND estrogen AND 2007[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Manson 2007 NEJM WHI-CACS proving estrogen reduced coronary artery calcification."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Bolotin[au] AND DXA AND (2007[dp] OR 2001[dp])",
+          "result_count": 3,
+          "summary": "Retrieved Bolotin 2001 and 2007 Bone physical analyses of DXA soft-tissue attenuation errors."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Vedi[au] AND \"estrogen\" AND \"bone\" AND (\"histomorphometry\" OR \"biopsy\")",
+          "result_count": 3,
+          "summary": "Retrieved Vedi & Compston 1996 Bone and Vedi et al. 2003 Bone biopsy histomorphometry proving real skeletal preservation."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0899",
+      "proposed_mechanism": "Vitamin E prevents abnormal clotting activation and stabilizes the thrombohemorrhagic balance during pregnancy and vascular disease.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Large randomized controlled trials, Cochrane reviews, and USPSTF guidelines decisively REFUTE the broad Shute/Peat claims that vitamin E prevents miscarriage, preeclampsia, heart attacks, diabetic cardiovascular events, or hemorrhage—yet surprisingly CONFIRM two narrow antithrombotic sub-claims (reduced placental abruption and reduced venous thromboembolism). Refuted broad claims: (1) A Cochrane review of 40 trials (276,820 women) proved vitamin supplementation (including vitamin E+C: RR 0.90, 95% CI 0.65–1.26) does NOT prevent miscarriage ([Balogun et al., 2016, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/27150280/)). (2) A Cochrane review of 21 pregnancy trials (22,129 women) found NO reduction in preeclampsia (RR 0.91, 95% CI 0.79–1.06), stillbirth (RR 1.17), preterm birth (RR 0.98), or IUGR (RR 0.98), and found INCREASED term prelabour rupture of membranes (RR 1.77, 95% CI 1.37–2.28; [Rumbold et al., 2015, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/26343254/)). (3) In HOPE-TOO (n=9,541 patients with vascular disease or diabetes followed 7 years), 400 IU/day natural vitamin E failed to prevent myocardial infarction, stroke, or major cardiovascular events (RR 1.04, 95% CI 0.96–1.14) and INCREASED heart failure (RR 1.13, P=0.03; [Lonn et al., 2005, JAMA](https://pubmed.ncbi.nlm.nih.gov/15769967/)). The USPSTF issued a Grade D recommendation AGAINST vitamin E for preventing CVD or cancer (CVD OR 0.96, 95% CI 0.90–1.04; [USPSTF, 2022, JAMA](https://pubmed.ncbi.nlm.nih.gov/35727271/); [O'Connor et al., 2022, JAMA](https://pubmed.ncbi.nlm.nih.gov/35727272/)), high doses (>=400 IU/d) were linked to modest excess all-cause mortality ([Miller et al., 2005, Ann Intern Med](https://pubmed.ncbi.nlm.nih.gov/15537682/)), and a 118,765-participant meta-analysis proved vitamin E INCREASED hemorrhagic stroke by 22% (RR 1.22, 95% CI 1.00–1.48, P=0.045; [Schürks et al., 2010, BMJ](https://pubmed.ncbi.nlm.nih.gov/21051774/))—contradicting Peat's claim that vitamin E prevents hemorrhage. Confirmed narrow sub-claims: (a) In the same Cochrane pregnancy review (7 trials, 14,922 women, high-quality GRADE evidence), vitamin E+C significantly REDUCED placental abruption (RR 0.64, 95% CI 0.44–0.93, I2=0%; [Rumbold et al., 2015, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/26343254/)). (b) In the Women's Health Study RCT (n=39,876 women), 600 IU alternate-day natural vitamin E reduced venous thromboembolism (DVT/PE, i.e., phlebitis/clots) by 21% (HR 0.79, 95% CI 0.66–0.94, P=0.010; [Glynn et al., 2007, Circulation](https://pubmed.ncbi.nlm.nih.gov/17846285/)), alongside a 10% ischemic-stroke reduction (RR 0.90; [Schürks et al., 2010, BMJ](https://pubmed.ncbi.nlm.nih.gov/21051774/)).",
+      "mechanism_rationale": "Vitamin E genuinely exerts mild anticoagulant/antithrombotic activity—primarily via vitamin K antagonism ([Glynn et al., 2007, Circulation](https://pubmed.ncbi.nlm.nih.gov/17846285/)) alongside anti-oxidant/platelet modulation—consistent with the observed reductions in VTE, ischemic stroke, and possibly placental abruption ([Rumbold et al., 2015, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/26343254/)). However, rather than symmetrically 'stabilizing the thrombohemorrhagic balance' to prevent both clotting and bleeding, this anticoagulant action carries a classic bleeding trade-off, raising hemorrhagic stroke risk by 22% ([Schürks et al., 2010, BMJ](https://pubmed.ncbi.nlm.nih.gov/21051774/)) and failing to prevent atherosclerotic myocardial infarction or miscarriage.",
+      "field_first_primary_year": 1991,
+      "field_consensus_year": 2005,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "By Peat's August 2006 Wayback-verified essay praising the Shutes' broad cardiovascular/obstetric claims as 'confirmed by recent findings,' the landmark HOPE-TOO randomized trial had already refuted vitamin E for heart-attack and diabetic vascular prevention while revealing excess heart failure ([Lonn et al., 2005, JAMA](https://pubmed.ncbi.nlm.nih.gov/15769967/)), and high-dose mortality meta-analyses had warned against >=400 IU/day supplementation ([Miller et al., 2005, Ann Intern Med](https://pubmed.ncbi.nlm.nih.gov/15537682/)), later codified by USPSTF Grade D guidance ([USPSTF, 2022, JAMA](https://pubmed.ncbi.nlm.nih.gov/35727271/)) and Cochrane miscarriage/preeclampsia reviews ([Balogun et al., 2016, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/27150280/)). Notably, however, two narrow sub-claims—VTE reduction ([Glynn et al., 2007, Circulation](https://pubmed.ncbi.nlm.nih.gov/17846285/)) and reduced placental abruption with vitamins E+C ([Rumbold et al., 2015, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/26343254/))—did later receive unexpected RCT support after 2006.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Rumbold et al., 2015, Cochrane Database Syst Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26343254/",
+          "doi": "10.1002/14651858.CD004069.pub3",
+          "pmid": "26343254",
+          "pub_year": 2015,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Cochrane review (21 RCTs, 22,129 women): vitamin E+C did not prevent preeclampsia, stillbirth, preterm birth, or IUGR and increased term PROM (RR 1.77), but significantly reduced placental abruption (RR 0.64, 95% CI 0.44–0.93).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Balogun et al., 2016, Cochrane Database Syst Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27150280/",
+          "doi": "10.1002/14651858.CD004073.pub4",
+          "pmid": "27150280",
+          "pub_year": 2016,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Cochrane review (40 RCTs, 276,820 women): vitamin supplementation (including Vit E+C RR 0.90) does not prevent miscarriage.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lonn et al., 2005, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15769967/",
+          "doi": "10.1001/jama.293.11.1338",
+          "pmid": "15769967",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "HOPE-TOO RCT (n=9,541 vascular/diabetic patients, 7 yr): 400 IU/d natural vitamin E did not prevent major CV events (RR 1.04) or cancer and increased heart failure (RR 1.13, P=0.03).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Glynn et al., 2007, Circulation",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17846285/",
+          "doi": "10.1161/CIRCULATIONAHA.107.716407",
+          "pmid": "17846285",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Women's Health Study RCT (n=39,876): 600 IU alternate-day natural vitamin E reduced VTE by 21% (HR 0.79, P=0.010), attributed to vitamin K antagonism.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Schürks et al., 2010, BMJ",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21051774/",
+          "doi": "10.1136/bmj.c5702",
+          "pmid": "21051774",
+          "pub_year": 2010,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_mechanism",
+          "notes": "Meta-analysis (9 RCTs, n=118,765): vitamin E increased hemorrhagic stroke by 22% (RR 1.22, P=0.045) while cutting ischemic stroke 10% (RR 0.90), neutral on total stroke (RR 0.98).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Miller et al., 2005, Ann Intern Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15537682/",
+          "doi": "10.7326/0003-4819-142-1-200501040-00110",
+          "pmid": "15537682",
+          "pub_year": 2005,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Meta-analysis (19 RCTs, n=135,967): high-dose vitamin E (>=400 IU/d) was associated with increased all-cause mortality (+39/10,000, P=0.035).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "USPSTF, 2022, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35727271/",
+          "doi": "10.1001/jama.2022.8970",
+          "pmid": "35727271",
+          "pub_year": 2022,
+          "source_tier": "regulator_document",
+          "stance": "refutes_phenomenon",
+          "notes": "US Preventive Services Task Force Grade D recommendation against vitamin E supplementation for preventing cardiovascular disease or cancer.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "O'Connor et al., 2022, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35727272/",
+          "doi": "10.1001/jama.2021.15650",
+          "pmid": "35727272",
+          "pub_year": 2022,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "USPSTF systematic evidence review (84 studies): vitamin E showed no benefit on CVD events (OR 0.96), cancer (OR 1.02), or mortality (OR 1.02), with hemorrhagic stroke harm signal.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Rumbold[au] AND \"vitamin E\" AND pregnancy AND Cochrane) OR (Poston[au] AND \"vitamin E\" AND pre-eclampsia AND Lancet)",
+          "result_count": 5,
+          "summary": "Retrieved Rumbold 2015 Cochrane vitamin E pregnancy review and Balogun 2016 Cochrane miscarriage review."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Lonn[au] AND \"vitamin E\" AND \"cancer and cardiovascular events\" AND JAMA AND 2005[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Lonn et al. 2005 JAMA HOPE-TOO trial."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Glynn[au] AND \"vitamin E\" AND \"venous thromboembolism\" AND Circulation",
+          "result_count": 1,
+          "summary": "Retrieved Glynn et al. 2007 Circulation WHS VTE RCT."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Lonn[au] AND HOPE-TOO AND \"vitamin E\") OR (Schurks[au] AND \"vitamin E\" AND stroke AND BMJ) OR (Miller ER[au] AND \"vitamin E\" AND mortality AND 2005[dp])",
+          "result_count": 5,
+          "summary": "Retrieved Schurks 2010 BMJ stroke-subtype meta-analysis and Miller 2005 Ann Intern Med mortality meta-analysis."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(USPSTF OR \"Preventive Services Task Force\") AND \"vitamin E\" AND cardiovascular AND 2022[dp]",
+          "result_count": 4,
+          "summary": "Retrieved USPSTF 2022 JAMA Grade D recommendation and O'Connor 2022 evidence report."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0725",
+      "proposed_mechanism": "Practically all animal, plant, and bacterial tissues metabolically interconvert estradiol and estrone; stress, heat, hypoxia, and estrogen induce estrogen-receptor protein that retains estrogen and directly binds/inactivates p53, whereas progesterone eliminates the estrogen receptor (e.g., via nuclear acid phosphatase / regulatory factors); conversely, an unliganded progesterone receptor signals progesterone deficiency.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "animal_in_vivo",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat's flagship attack on Elwood Jensen's nuclear estrogen-receptor (ER) paradigm is decisively refuted, yet several specific molecular sub-claims bundled inside his thesis are genuinely confirmed—including direct ERalpha–p53 binding and progesterone downregulation of ER. Refuted flagship claims: (1) Jensen's isotope experiment was NOT 'false' and nuclear ER transcriptional signaling is NOT refuted: human ERalpha was cloned and sequenced ([Green et al., 1986, Nature](https://pubmed.ncbi.nlm.nih.gov/3754034/)), crystallized in direct complex with chemically unchanged 17beta-estradiol inside its ligand-binding pocket ([Brzozowski et al., 1997, Nature](https://pubmed.ncbi.nlm.nih.gov/9338790/)), and proven genetically indispensable for canonical estrogen-responsive gene expression and uterotrophic growth in ERalpha knockout mice ([Lubahn et al., 1993, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/8248223/); [Hewitt et al., 2003, Mol Endocrinol](https://pubmed.ncbi.nlm.nih.gov/12893882/)). Enzymatic estradiol–estrone interconversion (via 17beta-HSD isoforms) regulates local ligand availability alongside—rather than disproving—nuclear ER transcription. (2) Contrary to Peat's claim that hypoxia/stress induces ER, both acute and intermittent hypoxia cause proteasome-dependent DEGRADATION and loss of ERalpha protein in breast cancer cells and hypoxic tumor regions ([Stoner et al., 2002, Mol Endocrinol](https://pubmed.ncbi.nlm.nih.gov/12351689/); [Cooper et al., 2004, Clin Cancer Res](https://pubmed.ncbi.nlm.nih.gov/15623657/)). Confirmed specific sub-claims: (a) Progesterone genuinely downregulates/depletes nuclear estrogen receptors ([Hsueh et al., 1975, Nature](https://pubmed.ncbi.nlm.nih.gov/163981/); [Malet et al., 2000, J Steroid Biochem Mol Biol](https://pubmed.ncbi.nlm.nih.gov/10925217/)). (b) ERalpha genuinely binds directly to tumor suppressor p53 and represses p53-mediated transcription and apoptosis ([Liu et al., 2006, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/16469747/); [Sayeed et al., 2007, Cancer Res](https://pubmed.ncbi.nlm.nih.gov/17699779/)). (c) Unliganded progesterone receptors (especially PR-A) genuinely regulate distinct gene sets and aggressive/migratory phenotypes in progesterone-deficient ER+ breast cancer cells—though both unliganded PR-A and PR-B actually inhibit cell growth rather than simply reversing all actions of progesterone ([Jacobsen et al., 2005, Mol Endocrinol](https://pubmed.ncbi.nlm.nih.gov/15563544/)).",
+      "mechanism_rationale": "Peat accurately captures four real biochemical features: widespread tissue estradiol–estrone interconversion, progesterone-mediated ER downregulation ([Hsueh et al., 1975, Nature](https://pubmed.ncbi.nlm.nih.gov/163981/)), direct ERalpha–p53 physical binding and functional repression ([Liu et al., 2006, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/16469747/)), and transcriptional activity of unliganded progesterone receptors ([Jacobsen et al., 2005, Mol Endocrinol](https://pubmed.ncbi.nlm.nih.gov/15563544/)). However, his central mechanistic rejection of Jensen's nuclear receptor model is wrong—unaltered estradiol binds nuclear ERalpha/ERbeta to recruit transcriptional co-regulators ([Brzozowski et al., 1997, Nature](https://pubmed.ncbi.nlm.nih.gov/9338790/); [Hewitt et al., 2003, Mol Endocrinol](https://pubmed.ncbi.nlm.nih.gov/12893882/))—and hypoxia triggers proteasomal degradation rather than induction of ERalpha ([Stoner et al., 2002, Mol Endocrinol](https://pubmed.ncbi.nlm.nih.gov/12351689/); [Cooper et al., 2004, Clin Cancer Res](https://pubmed.ncbi.nlm.nih.gov/15623657/)).",
+      "field_first_primary_year": 1975,
+      "field_consensus_year": 1997,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "By Peat's 2000–2007 assertion window, ERalpha cDNA cloning ([Green et al., 1986, Nature](https://pubmed.ncbi.nlm.nih.gov/3754034/)), ERKO mice ([Lubahn et al., 1993, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/8248223/)), and the estradiol–ERalpha crystal structure ([Brzozowski et al., 1997, Nature](https://pubmed.ncbi.nlm.nih.gov/9338790/)) had definitively validated Jensen's nuclear receptor mechanism a decade earlier, and hypoxia-induced ERalpha proteasomal degradation was established in 2002–2004 ([Stoner et al., 2002, Mol Endocrinol](https://pubmed.ncbi.nlm.nih.gov/12351689/); [Cooper et al., 2004, Clin Cancer Res](https://pubmed.ncbi.nlm.nih.gov/15623657/)). At the same time, Peat's narrower remarks on progesterone ER downregulation cited established 1975–2000 work ([Hsueh et al., 1975, Nature](https://pubmed.ncbi.nlm.nih.gov/163981/)), while his ERalpha–p53 repression and unliganded-PR points tracked concurrent 2005–2007 oncology discoveries ([Jacobsen et al., 2005, Mol Endocrinol](https://pubmed.ncbi.nlm.nih.gov/15563544/); [Liu et al., 2006, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/16469747/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Green et al., 1986, Nature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3754034/",
+          "doi": "10.1038/320134a0",
+          "pmid": "3754034",
+          "pub_year": 1986,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Cloned and sequenced human ERalpha cDNA, establishing molecular identity of the nuclear estrogen receptor.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lubahn et al., 1993, Proc Natl Acad Sci U S A",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8248223/",
+          "doi": "10.1073/pnas.90.23.11162",
+          "pmid": "8248223",
+          "pub_year": 1993,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "ERalpha knockout mouse proving canonical uterine and reproductive estradiol actions require functional ERalpha.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Brzozowski et al., 1997, Nature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9338790/",
+          "doi": "10.1038/39645",
+          "pmid": "9338790",
+          "pub_year": 1997,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "X-ray crystal structure of ERalpha ligand-binding domain bound directly to chemically unaltered 17beta-estradiol and raloxifene.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hewitt et al., 2003, Mol Endocrinol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12893882/",
+          "doi": "10.1210/me.2003-0146",
+          "pmid": "12893882",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Microarray ERKO analysis confirming early and late physiological uterine responses to estradiol are driven by ERalpha-dependent gene regulation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Stoner et al., 2002, Mol Endocrinol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12351689/",
+          "doi": "10.1210/me.2001-0347",
+          "pmid": "12351689",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Demonstrated hypoxia causes proteasome-dependent degradation and loss of ERalpha protein (opposite to Peat's claim that hypoxia induces ER).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Cooper et al., 2004, Clin Cancer Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15623657/",
+          "doi": "10.1158/1078-0432.CCR-04-1235",
+          "pmid": "15623657",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Confirmed regional loss of ERalpha in hypoxic human breast tumor zones and persistent proteasomal ERalpha downregulation after intermittent hypoxia.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hsueh et al., 1975, Nature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/163981/",
+          "doi": "10.1038/254337a0",
+          "pmid": "163981",
+          "pub_year": 1975,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Classic study establishing progesterone antagonism/downregulation of nuclear estrogen receptors and uterine growth.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Malet et al., 2000, J Steroid Biochem Mol Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10925217/",
+          "doi": "10.1016/s0960-0760(00)00061-3",
+          "pmid": "10925217",
+          "pub_year": 2000,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat-cited study confirming estradiol increases ER levels whereas progesterone decreases ER levels in normal human breast epithelial cells.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Liu et al., 2006, J Biol Chem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16469747/",
+          "doi": "10.1074/jbc.C600001200",
+          "pmid": "16469747",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Directly demonstrated ERalpha binds p53 via its AF-2 domain and represses p53-mediated transcription of p21.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Sayeed et al., 2007, Cancer Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17699779/",
+          "doi": "10.1158/0008-5472.CAN-06-3724",
+          "pmid": "17699779",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Confirmed ERalpha binds p53 at target promoters (e.g., Survivin) to inhibit p53-mediated apoptosis in breast cancer cells.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Jacobsen et al., 2005, Mol Endocrinol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15563544/",
+          "doi": "10.1210/me.2004-0287",
+          "pmid": "15563544",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Showed unliganded PR-A/PR-B regulate 51 ligand-independent genes and aggressive migratory behavior in PR-A-rich cells, though both unliganded isoforms inhibited cell growth.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Green S[au] AND \"human oestrogen receptor\" AND Nature AND 1986[dp]) OR (Brzozowski[au] AND \"oestrogen receptor\" AND Nature AND 1997[dp])",
+          "result_count": 2,
+          "summary": "Retrieved Green 1986 Nature cloning and Brzozowski 1997 Nature ERalpha–estradiol crystal structure."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Liu W[au] AND \"estrogen receptor\" AND p53 AND 2006[dp]) OR (Sayeed[au] AND \"estrogen receptor\" AND p53 AND 2007[dp])",
+          "result_count": 2,
+          "summary": "Retrieved Liu 2006 JBC and Sayeed 2007 Cancer Res confirming direct ERalpha–p53 binding and repression."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Hsueh[au] AND progesterone AND \"estrogen receptor\" AND 1975[dp]) OR (Jacobsen[au] AND unliganded AND \"progesterone receptor\")",
+          "result_count": 2,
+          "summary": "Retrieved Jacobsen 2005 Mol Endocrinol; separately fetched Hsueh 1975 Nature."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Stoner M[au] OR Cooper C[au]) AND hypoxia AND \"estrogen receptor\" AND (degrad* OR down-regulat* OR downregulat*)",
+          "result_count": 2,
+          "summary": "Retrieved Stoner 2002 Mol Endocrinol and Cooper 2004 Clin Cancer Res proving hypoxia degrades ERalpha via proteasome."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0739",
+      "proposed_mechanism": "Estrogen hyperactivates the HPA axis via the hypothalamus/pituitary (blunting glucocorticoid negative feedback), directly stimulates adrenal cortex cortisol and androgen/17,20-lyase output, and raises HPA-activating free fatty acids.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "The rodent neuroendocrine premise of this claim is well confirmed, human HPA data are sharply sex- and context-dependent, and Peat's attribution of Cushing's disease, congenital adrenal hyperplasia (CAH), PCOS, and hirsutism to estrogen-driven HPA activation is decisively refuted. Confirmed rodent & narrow human HPA findings: in female rats and mice, estradiol consistently potentiates basal and stress-induced ACTH and corticosterone secretion, impairs glucocorticoid-receptor slow negative feedback, lowers hippocampal MR expression, and directly enhances basal rat adrenocortical steroidogenesis ([Burgess & Handa, 1992, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/1324155/); [Carey et al., 1995, J Endocrinol](https://pubmed.ncbi.nlm.nih.gov/7706984/); [Nowak et al., 1995, Life Sci](https://pubmed.ncbi.nlm.nih.gov/7630311/); [Oyola & Handa, 2017, Stress](https://pubmed.ncbi.nlm.nih.gov/28859530/)). In healthy young men, 24–48 h transdermal estradiol exaggerated peak ACTH, cortisol, and norepinephrine responses to psychosocial stress ([Kirschbaum et al., 1996, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/8855815/)). Moreover, in women aged >=65 in the Women's Health Initiative Memory Study (WHIMS), oral CEE+MPA and pooled CEE/CEE+MPA increased probable dementia incidence (pooled HR 1.76, 95% CI 1.19–2.60; [Shumaker et al., 2003, JAMA](https://pubmed.ncbi.nlm.nih.gov/12771112/); [Shumaker et al., 2004, JAMA](https://pubmed.ncbi.nlm.nih.gov/15213206/))—though via vascular/neuroendocrine factors rather than established glucocorticoid neurotoxicity. Refuted human endocrine claims: (1) In perimenopausal women, a randomized placebo-controlled trial found 8 weeks of oral estradiol ATTENUATED—rather than amplified—ACTH, cortisol, epinephrine, norepinephrine, and blood-pressure responses to mental stress (P<0.05; [Komesaroff et al., 1999, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/10022424/)). (2) Estrogen-induced HPA activation does NOT explain Cushing's disease (caused by ACTH-secreting pituitary corticotroph adenomas; [Lacroix et al., 2015, Lancet](https://pubmed.ncbi.nlm.nih.gov/26004339/)), congenital adrenal hyperplasia (caused by autosomal recessive enzyme deficiencies, >95% CYP21A2 21-hydroxylase mutations; [Speiser et al., 2018, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/30272171/)), or PCOS/hirsutism (driven primarily by ovarian/adrenal hyperandrogenism, altered LH/GnRH pulsatility, and insulin resistance; [Azziz et al., 2016, Nat Rev Dis Primers](https://pubmed.ncbi.nlm.nih.gov/27510637/)).",
+      "mechanism_rationale": "Rodent experiments genuinely support estradiol amplifying pituitary-adrenal reactivity, blunting hippocampal GR/MR negative feedback, and directly stimulating basal rat adrenocortical pregnenolone/corticosterone output ([Burgess & Handa, 1992, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/1324155/); [Nowak et al., 1995, Life Sci](https://pubmed.ncbi.nlm.nih.gov/7630311/); [Oyola & Handa, 2017, Stress](https://pubmed.ncbi.nlm.nih.gov/28859530/)). However, extrapolating this rodent mechanism into a universal human pathology breaks down: estradiol blunted stress ACTH/cortisol in perimenopausal women ([Komesaroff et al., 1999, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/10022424/)), rat adrenocortical studies showed stimulation only of basal (not ACTH-stimulated) corticosterone without demonstrating human adrenal 17,20-lyase hyperandrogenism, and neoplastic/genetic/hyperandrogenic mechanisms—not estrogenic HPA activation—cause Cushing's disease, CAH, and PCOS ([Lacroix et al., 2015, Lancet](https://pubmed.ncbi.nlm.nih.gov/26004339/); [Speiser et al., 2018, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/30272171/); [Azziz et al., 2016, Nat Rev Dis Primers](https://pubmed.ncbi.nlm.nih.gov/27510637/)).",
+      "field_first_primary_year": 1992,
+      "field_consensus_year": 1999,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Peat's 1999–2007 essays drew directly on 1992–1996 rodent and male-human HPA papers ([Burgess & Handa, 1992, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/1324155/); [Kirschbaum et al., 1996, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/8855815/)), but by 1999 Komesaroff et al. had already demonstrated opposite cortisol/ACTH attenuation by estradiol in perimenopausal women ([Komesaroff et al., 1999, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/10022424/)), and the pituitary-adenoma, genetic 21-hydroxylase, and ovarian-hyperandrogenism etiologies of Cushing's disease, CAH, and PCOS were already established clinical endocrinology well before Peat's December 2007 Wayback date ([Lacroix et al., 2015, Lancet](https://pubmed.ncbi.nlm.nih.gov/26004339/); [Azziz et al., 2016, Nat Rev Dis Primers](https://pubmed.ncbi.nlm.nih.gov/27510637/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Burgess & Handa, 1992, Endocrinology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1324155/",
+          "doi": "10.1210/endo.131.3.1324155",
+          "pmid": "1324155",
+          "pub_year": 1992,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Peat-cited study demonstrating chronic E2 amplifies post-stress corticosterone and impairs GR-mediated slow negative feedback in female rats.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Nowak et al., 1995, Life Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7630311/",
+          "doi": "10.1016/0024-3205(95)02015-b",
+          "pmid": "7630311",
+          "pub_year": 1995,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Peat-cited study showing E2 directly increases basal (not ACTH-stimulated) pregnenolone and corticosterone in dispersed rat adrenocortical cells.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Carey et al., 1995, J Endocrinol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7706984/",
+          "doi": "10.1677/joe.0.1440311",
+          "pmid": "7706984",
+          "pub_year": 1995,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat-cited study showing E2 (and E2+P) increases basal/stress ACTH and corticosterone and reduces hippocampal MR mRNA in female rats.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kirschbaum et al., 1996, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8855815/",
+          "doi": "10.1210/jcem.81.10.8855815",
+          "pmid": "8855815",
+          "pub_year": 1996,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat-cited double-blind RCT (n=16 young men) showing 24–48 h transdermal E2 exaggerated stress ACTH, cortisol, and norepinephrine.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Oyola & Handa, 2017, Stress",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28859530/",
+          "doi": "10.1080/10253890.2017.1369523",
+          "pmid": "28859530",
+          "pub_year": 2017,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Authoritative review confirming estradiol robustly elevates rodent HPA reactivity while noting complex sex/species HPG–HPA crosstalk.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Komesaroff et al., 1999, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10022424/",
+          "doi": "10.1210/jcem.84.2.5447",
+          "pmid": "10022424",
+          "pub_year": 1999,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "RCT in perimenopausal women showing 8 weeks of oral estradiol significantly ATTENUATED ACTH, cortisol, catecholamine, and BP stress responses.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Shumaker et al., 2003, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12771112/",
+          "doi": "10.1001/jama.289.20.2651",
+          "pmid": "12771112",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "WHIMS RCT (n=4,532 women >=65): CEE+MPA doubled probable dementia risk (HR 2.05, P=0.01).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Shumaker et al., 2004, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15213206/",
+          "doi": "10.1001/jama.291.24.2947",
+          "pmid": "15213206",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "WHIMS pooled RCTs (n=7,479 women >=65): CEE alone increased dementia/MCI composite (HR 1.38) and pooled HT raised dementia (HR 1.76, P=0.005).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Azziz et al., 2016, Nat Rev Dis Primers",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27510637/",
+          "doi": "10.1038/nrdp.2016.57",
+          "pmid": "27510637",
+          "pub_year": 2016,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Definitive Primer establishing ovarian hyperandrogenism, ovulatory dysfunction, and insulin resistance—not estrogenic HPA activation—as core PCOS/hirsutism drivers.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lacroix et al., 2015, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26004339/",
+          "doi": "10.1016/S0140-6736(14)61375-1",
+          "pmid": "26004339",
+          "pub_year": 2015,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Lancet Seminar establishing pituitary corticotroph adenomas, ectopic ACTH tumors, and primary adrenal lesions as causes of Cushing's syndrome/disease.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Speiser et al., 2018, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30272171/",
+          "doi": "10.1210/jc.2018-01865",
+          "pmid": "30272171",
+          "pub_year": 2018,
+          "source_tier": "regulator_document",
+          "stance": "refutes_phenomenon",
+          "notes": "Endocrine Society Clinical Practice Guideline on congenital adrenal hyperplasia caused by inherited CYP21A2 21-hydroxylase deficiency.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Komesaroff[au] AND estrogen AND cortisol AND stress AND 1999[dp]) OR (Oyola[au] AND Handa[au] AND HPA AND 2017[dp])",
+          "result_count": 3,
+          "summary": "Retrieved Komesaroff 1999 JCEM showing E2 attenuates stress cortisol in perimenopausal women and Oyola & Handa 2017 Stress review."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Shumaker[au] AND \"Women's Health Initiative Memory Study\" AND dementia AND (2003[dp] OR 2004[dp])",
+          "result_count": 4,
+          "summary": "Retrieved WHIMS 2003 and 2004 JAMA dementia RCTs."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Azziz[au] AND \"Polycystic ovary syndrome\" AND 2016[dp]) OR (Lacroix[au] AND \"Cushing's syndrome\" AND Lancet AND 2015[dp])",
+          "result_count": 5,
+          "summary": "Retrieved Azziz 2016 Nat Rev Dis Primers on PCOS and Lacroix 2015 Lancet on Cushing's disease."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Speiser[au] AND \"Congenital Adrenal Hyperplasia\" AND 2018[dp]",
+          "result_count": 5,
+          "summary": "Retrieved Speiser 2018 Endocrine Society Guideline on 21-hydroxylase CAH."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0851",
+      "proposed_mechanism": "Hypothyroidism promotes sodium loss while unopposed estrogen increases water retention without matching sodium retention (creating brain edema and hyponatremia), and nocturnal hypoglycemia/adrenaline, hypoxia, hyperventilation, B6/magnesium deficiency, or intestinal irritation undermine cerebral oxidative energy reserves needed to keep nerves stable.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat's sweeping negation—that epilepsy 'is not a hereditary genetic defect or idiopathic brain scar' and encompasses fainting spells, night terrors, and migraine as a single reversible metabolic syndrome—is decisively refuted by modern epileptology and genomics, whereas his list of metabolic, respiratory, and hormonal seizure triggers accurately reflects established clinical neurology of acute symptomatic seizures and catamenial epilepsy. Refuted core negation: The International League Against Epilepsy (ILAE) 2017 classification establishes six core etiologic domains prominently led by STRUCTURAL lesions (e.g., hippocampal sclerosis, focal cortical dysplasia, post-traumatic or post-stroke gliosis/scars) and GENETIC causes ([Scheffer et al., 2017, Epilepsia](https://pubmed.ncbi.nlm.nih.gov/28276062/)). Whole-exome sequencing of 20,979 epilepsy patients and 33,444 controls definitively identified exome-wide significant ultra-rare variants across ion-channel and synaptic-transmission genes driving developmental epileptic encephalopathies as well as generalized and focal epilepsies ([Epi25 Collaborative, 2024, Nat Neurosci](https://pubmed.ncbi.nlm.nih.gov/39363051/)). Likewise, syncope (fainting), NREM parasomnias (night terrors), and typical migraine are distinct clinical entities rather than manifestations of epilepsy. Confirmed metabolic and hormonal triggers: Severe hypoglycemia, cerebral hypoxia/anoxia, acute hyponatremia/water intoxication, hypomagnesemia, and pyridoxine (vitamin B6) deficiency are well-established causes of acute symptomatic (provoked) seizures ([Beghi et al., 2010, Epilepsia](https://pubmed.ncbi.nlm.nih.gov/19732133/)); voluntary hyperventilation/hypocapnia reliably provokes absence seizures ([Salvati & Beenhakker, 2019, Brain Res](https://pubmed.ncbi.nlm.nih.gov/29288644/)); and sex-steroid fluctuations genuinely modulate seizure frequency in catamenial epilepsy—where a Phase III multicenter RCT (n=294 women) found cyclic natural progesterone was null overall for intractable partial epilepsy but produced clinically significant benefit in the 21.4% subgroup with marked perimenstrual exacerbation (C1 >=3: 37.8% vs 11.1% >=50% responders, P=0.037; [Herzog et al., 2012, Neurology](https://pubmed.ncbi.nlm.nih.gov/22649214/)).",
+      "mechanism_rationale": "Severe metabolic insults (hypoglycemia, hypoxia, hyponatremia/osmotic cell swelling, B6/Mg deficiency), hyperventilation-induced hypocapnia, and perimenstrual progesterone withdrawal / estrogen-progesterone shifts genuinely lower neuronal seizure thresholds ([Beghi et al., 2010, Epilepsia](https://pubmed.ncbi.nlm.nih.gov/19732133/); [Salvati & Beenhakker, 2019, Brain Res](https://pubmed.ncbi.nlm.nih.gov/29288644/); [Herzog et al., 2012, Neurology](https://pubmed.ncbi.nlm.nih.gov/22649214/)). However, collapsing chronic epilepsy into a universal mechanism of hypothyroid sodium loss plus unopposed-estrogen cerebral edema and impaired oxidative energy—while dismissing structural epileptogenic scars and inherited/de novo ion-channel and synaptic gene mutations—is contradicted by neuropathology and large-scale human exome sequencing ([Scheffer et al., 2017, Epilepsia](https://pubmed.ncbi.nlm.nih.gov/28276062/); [Epi25 Collaborative, 2024, Nat Neurosci](https://pubmed.ncbi.nlm.nih.gov/39363051/)).",
+      "field_first_primary_year": 1989,
+      "field_consensus_year": 1989,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Both structural/lesional and genetic etiologies of chronic epilepsy—alongside the distinction between unprovoked epilepsy and metabolic/acute symptomatic seizures (hypoglycemia, hypoxia, hyponatremia, hyperventilation)—were already codified in the 1989 ILAE international classification prior to Peat's 1996–2007 essays and were decisively reinforced by the 2017 ILAE framework ([Scheffer et al., 2017, Epilepsia](https://pubmed.ncbi.nlm.nih.gov/28276062/)), acute symptomatic seizure criteria ([Beghi et al., 2010, Epilepsia](https://pubmed.ncbi.nlm.nih.gov/19732133/)), the Phase III progesterone trial ([Herzog et al., 2012, Neurology](https://pubmed.ncbi.nlm.nih.gov/22649214/)), and 54,000-exome epilepsy genomics ([Epi25 Collaborative, 2024, Nat Neurosci](https://pubmed.ncbi.nlm.nih.gov/39363051/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Scheffer et al., 2017, Epilepsia",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28276062/",
+          "doi": "10.1111/epi.13709",
+          "pmid": "28276062",
+          "pub_year": 2017,
+          "source_tier": "regulator_document",
+          "stance": "refutes_phenomenon",
+          "notes": "ILAE 2017 Position Paper establishing structural, genetic, infectious, metabolic, immune, and unknown etiologies of epilepsy (updating the 1989 ILAE classification).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Epi25 Collaborative, 2024, Nat Neurosci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39363051/",
+          "doi": "10.1038/s41593-024-01747-8",
+          "pmid": "39363051",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Whole-exome sequencing of 20,979 epilepsy patients and 33,444 controls identifying exome-wide significant ion-channel and synaptic genetic risk across epilepsy subtypes.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Beghi et al., 2010, Epilepsia",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19732133/",
+          "doi": "10.1111/j.1528-1167.2009.02285.x",
+          "pmid": "19732133",
+          "pub_year": 2010,
+          "source_tier": "regulator_document",
+          "stance": "supports_phenomenon",
+          "notes": "ILAE Epidemiologic Commission recommendation defining acute symptomatic seizures provoked by severe metabolic derangements (hypoglycemia, hyponatremia, hypoxia, etc.) as distinct from chronic epilepsy.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Herzog et al., 2012, Neurology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22649214/",
+          "doi": "10.1212/WNL.0b013e318259e1f9",
+          "pmid": "22649214",
+          "pub_year": 2012,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Phase III double-blind RCT (n=294): cyclic natural progesterone was ineffective overall in intractable partial epilepsy, but showed benefit in the perimenstrual C1 >=3 catamenial subgroup (37.8% vs 11.1%, P=0.037).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Salvati & Beenhakker, 2019, Brain Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29288644/",
+          "doi": "10.1016/j.brainres.2017.12.037",
+          "pmid": "29288644",
+          "pub_year": 2019,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Review documenting that voluntary hyperventilation/hypocapnia reliably triggers seizures in the vast majority of patients with absence epilepsy.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Scheffer[au] AND ILAE AND classification AND epilepsies AND 2017[dp]) OR (Epi25[au] AND epilepsy AND 2019[dp])",
+          "result_count": 4,
+          "summary": "Retrieved Scheffer et al. 2017 ILAE epilepsy classification position paper."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Epi25[cn] OR (\"Ultra-Rare Genetic Variation in the Epilepsies\"[ti])",
+          "result_count": 4,
+          "summary": "Retrieved Epi25 Collaborative 2024 Nat Neurosci 54,000-exome genetic study of epilepsy."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Beghi[au] AND \"acute symptomatic seizures\" AND 2010[dp]) OR (Herzog[au] AND progesterone AND catamenial AND epilepsy AND 2012[dp])",
+          "result_count": 3,
+          "summary": "Retrieved Beghi 2010 Epilepsia acute symptomatic seizure definition and Herzog 2012 Neurology Phase III progesterone RCT."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(hypothyroidism[ti] AND (seizure[ti] OR epilepsy[ti])) OR (hyperventilation[ti] AND \"absence seizures\"[tiab])",
+          "result_count": 5,
+          "summary": "Retrieved Salvati & Beenhakker 2019 Brain Res on hyperventilation-triggered absence seizures."
+        }
+      ]
+    }
+  ]
+}
