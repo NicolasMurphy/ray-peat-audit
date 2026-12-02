@@ -1,0 +1,47 @@
+---
+type: claim
+claim_id: CLM-0130
+claim_type: clinical_outcome
+biological_context: human_clinical
+verification_status: unverified
+phenomenon_status: null
+mechanism_status: null
+evidence_scope: null
+confidence: null
+timing_vs_field: null
+first_asserted_date: 2000–2012
+date_precision: date_range
+field_first_primary_year: null
+field_consensus_year: null
+citation_rollup: always_bare
+article_count: 1
+cited_source_count: 0
+articles:
+  - "[[serotonin-depression-aggression]]"
+tags:
+  - ray-peat-audit
+  - claim
+  - clinical_outcome
+---
+
+# CLM-0130: Thyroid hormone supplementation is physiologically justified for treating autism and other serotonin-excess syndromes.
+
+## Summary
+- **Proposed Mechanism:** Excess serotonin causes general hypometabolism, hypoglycemia, impaired T4-to-T3 conversion, and elevated noradrenaline, which thyroid supplementation corrects.
+- **First Asserted:** `2000–2012` (date_range) — Cites Boston Globe May 2000 & FDA Sarafem approval Jul 2000 (hard floor, likely ~2000 newsletter); posted ©2012, Wayback first capture 2012-06-13 (hard web ceiling).
+- **Citation Status:** `always_bare` (0 Peat-cited source(s) across 1 article(s))
+- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
+
+## Peat's Cited Sources
+- _None (asserted bare or vague attribution only)_
+
+## Wording Variants & Article Occurrences
+### [[serotonin-depression-aggression]] (¶33, `asserted_bare`)
+> These changes, along with the general hypometabolism caused by excess serotonin, seem to justify the use of a thyroid supplement in autism and other serotonin-excess syndromes.
+- *Local mechanism phrasing:* Excess serotonin causes general hypometabolism, hypoglycemia, impaired T4-to-T3 conversion, and elevated noradrenaline, which thyroid supplementation corrects.
+- *Attribution note:* Asserted bare in prose (ref 28 shows T3 reverses learned helplessness in rats, providing indirect background rather than directly testing autism or T4-to-T3/hypoglycemia).
+
+## Related Claims
+- ← `upstream_of` [[CLM-0008 - thyroid hormone reduces excess serotonin]] (Thyroid hormone's ability to reduce serotonin formation/release or accelerate elimination supports its therapeutic rationale in autism and serotonin-excess syndromes.)
+- ← `related_to` [[CLM-0124 - thyroid hormone supplementation autism symptom improvement children]] (Clinical reports of thyroid helping autistic children align with the metabolic justification for thyroid therapy.)
+- ← `upstream_of` [[CLM-0127 - hypoglycemia inhibition t4 t3 conversion]] (Serotonin-driven impaired T4-to-T3 conversion and hypometabolism justify thyroid supplementation in autism and serotonin-excess syndromes.)

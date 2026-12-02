@@ -1,0 +1,20 @@
+filters:
+  and:
+    - file.inFolder("Ray Peat Audit")
+    - or:
+        - 'phenomenon_status == "unverifiable"'
+        - 'mechanism_status == "unverifiable"'
+        - 'retrieval_status == "unretrievable"'
+        - 'retrieval_status == "metadata_only"'
+
+views:
+  - type: table
+    name: "Unverifiable Claims & Unretrievable / Metadata-Only Sources"
+    order:
+      - file.name
+      - type
+      - phenomenon_status
+      - mechanism_status
+      - retrieval_status
+      - region_note
+      - dependent_claim_count

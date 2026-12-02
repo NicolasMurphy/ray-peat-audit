@@ -1,0 +1,44 @@
+---
+type: claim
+claim_id: CLM-0060
+claim_type: clinical_outcome
+biological_context: human_clinical
+verification_status: unverified
+phenomenon_status: null
+mechanism_status: null
+evidence_scope: null
+confidence: null
+timing_vs_field: null
+first_asserted_date: 2000–2012
+date_precision: date_range
+field_first_primary_year: null
+field_consensus_year: null
+citation_rollup: always_bare
+article_count: 1
+cited_source_count: 0
+articles:
+  - "[[serotonin-depression-aggression]]"
+tags:
+  - ray-peat-audit
+  - claim
+  - clinical_outcome
+---
+
+# CLM-0060: Brain diseases such as Alzheimer's disease are much more common in women than in men.
+
+## Summary
+- **Proposed Mechanism:** _None proposed_
+- **First Asserted:** `2000–2012` (date_range) — Cites Boston Globe May 2000 & FDA Sarafem approval Jul 2000 (hard floor, likely ~2000 newsletter); posted ©2012, Wayback first capture 2012-06-13 (hard web ceiling).
+- **Citation Status:** `always_bare` (0 Peat-cited source(s) across 1 article(s))
+- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
+
+## Peat's Cited Sources
+- _None (asserted bare or vague attribution only)_
+
+## Wording Variants & Article Occurrences
+### [[serotonin-depression-aggression]] (¶15, `asserted_bare`)
+> Liver disease and brain disease, e.g., Alzheimer's disease, are both much more common in women than in men
+- *Attribution note:* Epidemiological claim asserted bare (split from liver disease for atomic verification).
+
+## Related Claims
+- ← `upstream_of` [[CLM-0061 - serotonin estrogen liver brain energy metabolism]] (Serotonin and estrogen impairing brain energetics is linked to female predominance of Alzheimer's disease.)

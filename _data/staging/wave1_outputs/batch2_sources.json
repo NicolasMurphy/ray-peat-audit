@@ -1,0 +1,429 @@
+{
+  "sources": [
+    {
+      "source_id": "SRC-0004",
+      "doi": "10.1016/0306-3623(94)90147-3",
+      "pmid": "7875554",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7875554/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Verified peer-reviewed PubMed abstract (PMID 7875554; paywalled on ScienceDirect, OpenAlex is_oa=false). Koren-Schwartzer et al. (1994) injected serotonin (5-HT) systemically into rats and observed a marked fall in brain ATP with increased inorganic phosphate (Pi), significant enhancement of brain cytosolic phosphofructokinase (PFK) activity, marked elevation of brain lactate (anaerobic glycolysis), decreased brain glucose 1,6-bisphosphate (with fructose 2,6-bisphosphate unchanged), and elevated plasma hemoglobin reflecting erythrocyte lysis. Crucially, the authors explicitly described these brain metabolic alterations as 'characteristic for cerebral ischemia' and showed all changes were prevented by phenothiazine calmodulin antagonists (trifluoperazine or thioridazine). The study did not measure isolated mitochondrial respiratory enzymes, liver bioenergetics, estrogen effects, or excitotoxic neuronal death.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Koren-Schwartzer[Author] AND serotonin AND ATP",
+          "result_count": 1,
+          "summary": "Resolved missing PMID 7875554 and retrieved full official PubMed abstract matching DOI 10.1016/0306-3623(94)90147-3."
+        },
+        {
+          "tool_or_db": "OpenAlex API",
+          "query": "https://api.openalex.org/works/https://doi.org/10.1016/0306-3623(94)90147-3",
+          "result_count": 1,
+          "summary": "Confirmed Elsevier/ScienceDirect DOI; is_oa=false, no open-access full-text PDF available."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0001",
+          "citation_fidelity": "extrapolates",
+          "fidelity_note": "Demonstrates a pronounced fall in rat brain ATP after systemic serotonin injection, but did not measure mitochondrial respiratory chain enzymes or demonstrate direct inhibition of mitochondrial respiration; the authors explicitly characterized the brain ATP drop and lactate surge as characteristic of cerebral ischemia (accompanied by hemolysis), whereas Peat extrapolates this whole-animal ischemic response to direct mitochondrial respiratory inhibition."
+        },
+        {
+          "claim_id": "CLM-0061",
+          "citation_fidelity": "extrapolates",
+          "fidelity_note": "Shows exogenous systemic serotonin alters rat brain ATP, PFK, and lactate (plus erythrocyte lysis), but contains no data on liver bioenergetics or estrogen."
+        },
+        {
+          "claim_id": "CLM-0088",
+          "citation_fidelity": "extrapolates",
+          "fidelity_note": "Shows brain ATP depletion characteristic of cerebral ischemia after systemic serotonin injection in rats, but did not investigate excitotoxic neuronal death, NMDA/glutamate signaling, or excitatory neuronal activation."
+        },
+        {
+          "claim_id": "CLM-0118",
+          "citation_fidelity": "supports",
+          "fidelity_note": "Directly demonstrates that serotonin injection in rats significantly enhanced brain cytosolic phosphofructokinase (PFK) activity and markedly increased brain lactate content (stimulating anaerobic glycolysis), although in the context of systemic vasoconstriction/cerebral ischemia-like brain ATP depletion."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0009",
+      "doi": "10.3181/00379727-127-32874",
+      "pmid": "4297693",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/4297693/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "PubMed record (PMID 4297693) contains bibliographic metadata and MeSH terms without an abstract, while OpenAlex (DOI 10.3181/00379727-127-32874) indexes the complete published abstract (paywalled full text, is_oa=false). Mahler & Humoller (1968) studied isolated rat brain mitochondria in vitro and found that addition of serotonin inhibited both phosphorus and oxygen uptake, with phosphorus uptake more sensitive, causing uncoupling of oxidative phosphorylation (reduced P/O ratio). Crucially, this inhibitory/uncoupling effect was abolished by monoamine oxidase (MAO) blockade and reproduced by 3-indole-acetaldehyde, indicating mediation by the MAO-generated carbonyl/aldehyde derivative rather than direct enzyme inhibition by intact serotonin.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 4297693",
+          "result_count": 1,
+          "summary": "Confirmed PMID 4297693 and DOI 10.3181/00379727-127-32874; PubMed abstract field is empty."
+        },
+        {
+          "tool_or_db": "OpenAlex API",
+          "query": "https://api.openalex.org/works/https://doi.org/10.3181/00379727-127-32874",
+          "result_count": 1,
+          "summary": "Retrieved complete published abstract via abstract_inverted_index; confirmed is_oa=false (no open PDF)."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"The influence of serotonin on oxidative metabolism of brain mitochondria\" Mahler Humoller 1968 1074",
+          "result_count": 1,
+          "summary": "Confirmed bibliographic indexing on PubMed/Internet Archive queries; no open-access full text found."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0001",
+          "citation_fidelity": "extrapolates",
+          "fidelity_note": "Supports the in vitro observation that adding serotonin to isolated rat brain mitochondria inhibits oxygen and phosphorus uptake and uncouples oxidative phosphorylation (lower P/O), but refutes direct intact-serotonin enzyme inhibition: MAO blockade completely removed the effect and 3-indole-acetaldehyde mimicked it, showing mediation by MAO-derived aldehyde metabolites in isolated mitochondria."
+        },
+        {
+          "claim_id": "CLM-0061",
+          "citation_fidelity": "extrapolates",
+          "fidelity_note": "Examines MAO-dependent effects of serotonin on isolated rat brain mitochondria in vitro only; provides no evidence on liver bioenergetics, intact in vivo brain metabolism, or estrogen."
+        },
+        {
+          "claim_id": "CLM-0088",
+          "citation_fidelity": "extrapolates",
+          "fidelity_note": "Hypothesizes from isolated brain mitochondrial uncoupling that serotonin could impede brain function by inhibiting energy-producing reactions, but did not test intact neurons, excitatory activation, glutamate/NMDA receptors, or excitotoxic cell death."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0006",
+      "doi": null,
+      "pmid": "4767154",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/4767154/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Bibliographic indexing confirmed in MEDLINE/PubMed (PMID 4767154) and OpenAlex as a 1973 Ukrainian-language article in Ukrains'kyi Biokhimichnyi Zhurnal (45(4):408-412) by Tugai VA, Kurs'kii MD, and Fedoriv OM, titled '[Effect of serotonin on Ca2+ transport in mitochondria conjugated with the respiratory chain]', with MeSH terms including Rabbits, Brain, Mitochondria, Calcium, Oxygen Consumption, ATP, and Serotonin. No abstract is present in PubMed or OpenAlex, and searches of Palladin Institute of Biochemistry (biochemistry.org.ua), CyberLeninka, and web archives returned only bibliographic citations and Tugai's 1973 candidate dissertation catalog entry without any digitized abstract or full text. Experimental findings and direction of effect cannot be verified.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 4767154",
+          "result_count": 1,
+          "summary": "Confirmed PMID 4767154 metadata and MeSH terms; abstract is null, DOI is null."
+        },
+        {
+          "tool_or_db": "OpenAlex API",
+          "query": "https://api.openalex.org/works/pmid:4767154",
+          "result_count": 1,
+          "summary": "Metadata only; is_oa=false, has_abs=false, no DOI or PDF link."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Tugai\" \"Kurs'kii\" OR \"Kurskii\" \"1973\" \"408\" serotonin mitochondria \"Ukrainskii Biokhimicheskii Zhurnal\" OR \"Український біохімічний журнал\"",
+          "result_count": 1,
+          "summary": "Only bibliographic citation matches (no digitized full text or abstract)."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "site:biochemistry.org.ua \"Тугай\" OR \"Курський\" 1973 OR 1970 серотонін мітохондрій",
+          "result_count": 1,
+          "summary": "Located Palladin Institute catalog reference to Tugai's 1973 dissertation supervised by Kurskii, but no digitized text or abstract of the 1973 journal article."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "site:cyberleninka.ru \"Зубовская\" OR \"Медведев\" OR \"Тугай\" OR \"Курский\" серотонин митохондрий",
+          "result_count": 0,
+          "summary": "No digitized full text or abstract of Tugai et al. (1973) on CyberLeninka."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0001",
+          "citation_fidelity": "unretrievable",
+          "fidelity_note": "Only MEDLINE bibliographic metadata and MeSH terms (PMID 4767154) exist; neither an abstract nor digitized full text of this 1973 Ukrainian paper could be retrieved after searching PubMed, OpenAlex, Palladin Institute (biochemistry.org.ua), CyberLeninka, and web archives."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0007",
+      "doi": null,
+      "pmid": "4324481",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/4324481/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Bibliographic indexing confirmed in MEDLINE/PubMed (PMID 4324481) and OpenAlex as a 1970 Ukrainian-language article in Ukrains'kyi Biokhimichnyi Zhurnal (42(5):584-588) by Kurskii MD, Tugai VA, and Fedoriv AN, titled '[Effect of serotonin and calcium on separate components of respiratory chain of mitochondria in some rabbit tissues]', with MeSH terms including Rabbits, Brain, Liver/Muscle Mitochondria, Uterus, Electron Transport Complex IV, Succinate Dehydrogenase, NAD, and Serotonin. No abstract is available in PubMed or OpenAlex, and searches across Palladin Institute archives, CyberLeninka, and web databases yielded only bibliographic references without retrievable abstract or full text. Direction and magnitude of reported effects cannot be verified.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 4324481",
+          "result_count": 1,
+          "summary": "Confirmed PMID 4324481 metadata and MeSH terms; abstract is null, DOI is null."
+        },
+        {
+          "tool_or_db": "OpenAlex API",
+          "query": "https://api.openalex.org/works/pmid:4324481",
+          "result_count": 1,
+          "summary": "Metadata only; is_oa=false, has_abs=false, no DOI or PDF link."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Kurskii\" \"Tugai\" \"1970\" \"584\" serotonin calcium mitochondria \"Ukrainskii Biokhimicheskii Zhurnal\" OR \"Український біохімічний журнал\"",
+          "result_count": 1,
+          "summary": "Only bibliographic citation matches; no digitized abstract or full text available online."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "site:biochemistry.org.ua \"Тугай\" OR \"Курський\" 1973 OR 1970 серотонін мітохондрій",
+          "result_count": 1,
+          "summary": "Confirmed Palladin Institute authors and research group, but no digitized 1970 journal issue or abstract retrievable."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0001",
+          "citation_fidelity": "unretrievable",
+          "fidelity_note": "Only MEDLINE bibliographic metadata and MeSH terms (PMID 4324481) exist; neither an abstract nor digitized full text of this 1970 Ukrainian paper could be retrieved across PubMed, OpenAlex, biochemistry.org.ua, CyberLeninka, or web archives."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0008",
+      "doi": "10.1507/endocrj1954.16.133",
+      "pmid": "4309704",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/4309704/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "PubMed (PMID 4309704) contains metadata/MeSH without an abstract; OpenAlex (DOI 10.1507/endocrj1954.16.133) indexes the published abstract and identifies an open-access J-STAGE PDF (https://www.jstage.jst.go.jp/article/endocrj1954/16/1/16_1_133/_pdf), though direct PDF retrieval was blocked by network policy so verification is strictly abstract_only. Watanabe, Shibata & Kobayashi (1969) demonstrated that serotonin creatinine sulfate (down to 5 uM) and Sephadex-purified serotonin HCl induced swelling of isolated rat liver mitochondria in vitro, with sulfate/creatinine sulfate enhancing swelling. Swelling simulated NAD-linked substrate swelling, acted synergistically with NAD-linked substrates and additively with Ca2+, was counteracted by succinate, and was reversed by ATP without exogenous Mg2+. Crucially, swelling was prevented by respiratory inhibitors (rotenone, amytal, antimycin A, cyanide) and dinitrophenol, was NOT prevented by an MAO inhibitor (beta-isopropylphenylhydrazine), and serotonin actually prevented ascorbate-induced mitochondrial lysis; the authors concluded swelling depended on active electron flow through the NAD-linked respiratory chain rather than respiratory inhibition.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 4309704",
+          "result_count": 1,
+          "summary": "Confirmed PMID 4309704 and DOI 10.1507/endocrj1954.16.133; PubMed abstract is null."
+        },
+        {
+          "tool_or_db": "OpenAlex API",
+          "query": "https://api.openalex.org/works/https://doi.org/10.1507/endocrj1954.16.133",
+          "result_count": 1,
+          "summary": "Retrieved published abstract via abstract_inverted_index and identified J-STAGE OA PDF URL (16_1_133/_pdf)."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "site:jstage.jst.go.jp \"Serotonin-induced swelling of rat liver mitochondria\" Watanabe 1969",
+          "result_count": 2,
+          "summary": "Confirmed J-STAGE / Endocrinologia Japonica bibliographic record; direct curl fetch of J-STAGE PDF blocked by sandbox egress policy."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0001",
+          "citation_fidelity": "tangential",
+          "fidelity_note": "Demonstrated reversible, ATP-contractible swelling of isolated rat liver mitochondria down to 5 uM serotonin that required active NAD-linked electron transport (prevented by rotenone, amytal, antimycin A, cyanide, and DNP) and prevented ascorbate-induced lysis; it did NOT demonstrate inhibition of mitochondrial respiration or cellular ATP depletion."
+        },
+        {
+          "claim_id": "CLM-0061",
+          "citation_fidelity": "extrapolates",
+          "fidelity_note": "Shows serotonin affects isolated rat liver mitochondrial volume/permeability in vitro in a respiration-dependent manner, but provides no evidence on intact liver bioenergetics in vivo, brain bioenergetics, or estrogen."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0011",
+      "doi": null,
+      "pmid": "4300755",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/4300755/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Bibliographic indexing confirmed in MEDLINE/PubMed (PMID 4300755) and OpenAlex as a 1968 Russian-language article in Voprosy Meditsinskoi Khimii (14(2):152-157) by Zubovskaia AM, titled '[Effect of serotonin on some pathways of oxidative metabolism in the mitochondria of rabbit heart muscle]', with MeSH terms including Rabbits, Myocardium, Muscle Mitochondria, Cytochromes, NAD, Oxidative Phosphorylation, Depression, Chemical, and Serotonin. No abstract is present in PubMed or OpenAlex, and searches of Biomeditsinskaya Khimiya / Voprosy Meditsinskoi Khimii archive (pbmc.ibmc.msk.ru), CyberLeninka, eLIBRARY, and Russian dissertation bibliographies confirmed early 1968 print issues are not digitized open-access online. Findings cannot be verified beyond title and MeSH indexing.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 4300755",
+          "result_count": 1,
+          "summary": "Confirmed PMID 4300755 metadata and MeSH terms; abstract is null, DOI is null."
+        },
+        {
+          "tool_or_db": "OpenAlex API",
+          "query": "https://api.openalex.org/works/pmid:4300755",
+          "result_count": 1,
+          "summary": "Metadata only; is_oa=false, has_abs=false."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Zubovskaia\" OR \"Зубовская\" \"1968\" serotonin \"Voprosy Meditsinskoi Khimii\" OR \"Вопросы медицинской химии\" \"152\"",
+          "result_count": 2,
+          "summary": "Confirmed Russian bibliographic indexing in library catalogs and dissertation bibliographies; no digitized PDF or abstract online."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "site:pbmc.ibmc.msk.ru \"Медведев\" OR \"Зубовская\" серотонин митохондрий",
+          "result_count": 0,
+          "summary": "1968 Voprosy Meditsinskoi Khimii issue not digitized online on journal portal or CyberLeninka."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0001",
+          "citation_fidelity": "unretrievable",
+          "fidelity_note": "Only MEDLINE metadata and MeSH indexing (PMID 4300755) are available; neither an abstract nor digitized full text of this 1968 Russian paper could be retrieved after checking PubMed, OpenAlex, pbmc.ibmc.msk.ru, CyberLeninka, and web catalogs."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0012",
+      "doi": "10.1515/bchm2.1967.348.1.139",
+      "pmid": "4226745",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/4226745/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Bibliographic indexing confirmed in MEDLINE/PubMed (PMID 4226745) and OpenAlex, which resolves DOI 10.1515/bchm2.1967.348.1.139 for Warashina Y (1967), 'Serotoninwirkung auf die oxydative Phosphorylierung: Uber die Wirkung von Serotonin auf die Phosphorylierung bei Rattenlebermitochondrien', Hoppe-Seyler's Zeitschrift fur physiologische Chemie 348(2):139-148 (MeSH: Adenosine Triphosphatases, Glutarates, Liver, Mitochondria, Oxidative Phosphorylation, Oxygen Consumption, Rats, Serotonin). Neither PubMed nor OpenAlex contains an abstract (is_oa=false, has_abs=false), and the De Gruyter publisher archive is paywalled without an accessible abstract. Although a secondary ResearchGate web-search snippet suggested 0.1-1 mM serotonin inhibited alpha-oxoglutarate phosphorylation/oxidation (~25% P/O reduction) in isolated rat liver mitochondria, neither the complete verified publisher abstract nor full text could be directly retrieved; therefore retrieval_status is strictly metadata_only.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 4226745",
+          "result_count": 1,
+          "summary": "Confirmed PMID 4226745 metadata and MeSH terms; abstract is null."
+        },
+        {
+          "tool_or_db": "OpenAlex API",
+          "query": "https://api.openalex.org/works/pmid:4226745",
+          "result_count": 1,
+          "summary": "Resolved DOI 10.1515/bchm2.1967.348.1.139 and German title; is_oa=false, has_abs=false."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "site:degruyter.com \"Warashina\" \"1967\" \"Serotonin\" \"Rattenlebermitochondrien\" 139",
+          "result_count": 2,
+          "summary": "De Gruyter publisher page paywalled with no open abstract; ResearchGate secondary snippet mentioned 10^-4 to 10^-3 M serotonin inhibition with alpha-oxoglutarate, but complete verified abstract/full text unavailable."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "site:degruyterbrill.com \"10.1515/bchm2.1967.348.1.139\" OR (\"Warashina\" \"Serotonin\" 1967)",
+          "result_count": 1,
+          "summary": "No open abstract or PDF accessible on publisher archive."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0001",
+          "citation_fidelity": "unretrievable",
+          "fidelity_note": "Verified metadata, MeSH terms (PMID 4226745), and DOI (10.1515/bchm2.1967.348.1.139) exist, but neither the complete publisher abstract nor full text of this paywalled 1967 German paper could be directly retrieved from PubMed, OpenAlex, or De Gruyter."
+        },
+        {
+          "claim_id": "CLM-0061",
+          "citation_fidelity": "unretrievable",
+          "fidelity_note": "Full text and complete verified abstract of Warashina (1967) could not be directly retrieved; title/MeSH indicate only isolated rat liver mitochondria with serotonin (no brain or estrogen data)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0079",
+      "doi": null,
+      "pmid": "1759390",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/1759390/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Verified English PubMed abstract (PMID 1759390) of a 1991 Russian-language article in Voprosy Meditsinskoi Khimii (37(5):2-6) by Medvedev AE and Gorkin VZ; full Russian print text is not open-access digitized (OpenAlex is_oa=false). Incubation of aldehyde dehydrogenase (ALDH)-free rat liver mitochondrial preparations with biogenic amines (serotonin, tyramine, 2-phenylethylamine, 5-methoxytryptamine) inhibited outer-membrane rotenone-insensitive NADH-cytochrome c reductase and inner-membrane succinate dehydrogenase and succinate-cytochrome c reductase. Critically, pretreatment with MAO inhibitors (clorgyline + deprenyl) completely inhibited MAO and prevented the inhibitory effects of ALL amines tested, and 5-methoxyindolyl-3-acetaldehyde reproduced the MAO-dependent effect independently of clorgyline/deprenyl. The authors concluded that MAO-A/MAO-B oxidative deamination products (probably reactive aldehydes), NOT intact serotonin itself, mediated mitochondrial enzyme inhibition in ALDH-free preparations.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 1759390",
+          "result_count": 1,
+          "summary": "Verified PMID 1759390 and retrieved complete official English PubMed abstract."
+        },
+        {
+          "tool_or_db": "OpenAlex API",
+          "query": "https://api.openalex.org/works/pmid:1759390",
+          "result_count": 1,
+          "summary": "Confirmed abstract indexed; is_oa=false, no open-access full-text PDF."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "site:elibrary.ru \"Медведев\" \"Горкин\" \"моноаминоксидазы\" митохондрий 1991 OR 1990",
+          "result_count": 1,
+          "summary": "Confirmed Russian bibliographic citation (Vopr Med Khim 1991 37(5):2-6); full Russian PDF not publicly open access."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0001",
+          "citation_fidelity": "extrapolates",
+          "fidelity_note": "Peat explicitly cites Medvedev (1990, 1991) inline for serotonin directly inhibiting mitochondrial respiratory enzymes to reduce energy production. While Medvedev & Gorkin (1991) did show serotonin inhibited SDH and cytochrome c reductases in ALDH-free isolated rat liver mitochondria, the effect was completely prevented by MAO inhibitors (clorgyline + deprenyl), shared with other monoamines, and attributed to MAO-generated reactive aldehyde metabolites rather than direct inhibition by serotonin itself; cellular respiration and ATP generation were not measured."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0080",
+      "doi": null,
+      "pmid": "2174585",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/2174585/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Verified English PubMed abstract (PMID 2174585) of a 1990 Russian-language article in Voprosy Meditsinskoi Khimii (36(5):18-21) by Medvedev AE; full Russian text is not open-access digitized (OpenAlex is_oa=false). In isolated rat liver mitochondrial membranes incubated in the presence of MAO inhibitors (clorgyline + deprenyl), multiple biogenic amines (phenylethylamine, tyramine, dopamine, tryptamine, serotonin, and spermine) decreased activities of rotenone-insensitive NADH-cytochrome c reductase, succinate-cytochrome c reductase, and succinate dehydrogenase. Spermine acted at lower concentrations than monoamines, aromatic hydroxyl groups increased potency, and Triton X-100 membrane lysis completely prevented inhibition of succinate dehydrogenase by all compounds. Medvedev concluded that biogenic amine alterations under pathological conditions—and especially during pharmacological MAO inhibition—might influence mitochondrial energy functions nonspecifically via changes in membrane surface charge; intact respiration and ATP synthesis were not measured.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 2174585",
+          "result_count": 1,
+          "summary": "Verified PMID 2174585 and retrieved complete official English PubMed abstract."
+        },
+        {
+          "tool_or_db": "OpenAlex API",
+          "query": "https://api.openalex.org/works/pmid:2174585",
+          "result_count": 1,
+          "summary": "Confirmed abstract indexed; is_oa=false, no open-access full-text PDF."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "site:pbmc.ibmc.msk.ru \"Медведев\" OR \"Зубовская\" серотонин митохондрий",
+          "result_count": 1,
+          "summary": "Confirmed bibliographic citation in Russian dissertation catalogs; 1990 print issue full text not publicly open access."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0001",
+          "citation_fidelity": "extrapolates",
+          "fidelity_note": "Closest of Peat's verified sources to direct serotonin-membrane inhibition (occurring in MAO-blocked isolated rat liver mitochondrial membranes), but Peat extrapolates significantly: the effect was nonspecific across biogenic amines/polyamines (with spermine more potent than serotonin), abolished by Triton X-100 (pointing to nonspecific membrane surface-charge perturbation rather than direct catalytic enzyme inhibition), framed by the author as relevant to pathological accumulation or MAOI drug blockade, and did not test intact cellular respiration or ATP production."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0144",
+      "doi": null,
+      "pmid": "1156892",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/1156892/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Bibliographic indexing confirmed in MEDLINE/PubMed (PMID 1156892) and OpenAlex as a 1975 Czech-language article in Bratislavske Lekarske Listy (64(1):58-63) by Rath R and Kujalova V, titled '[The effect of serotonin on the release of free fatty acids from human and rat adipose tissue (author's transl)]', with MeSH terms Adipose Tissue, Epinephrine, Fatty Acids, Nonesterified, Humans, In Vitro Techniques, Lipid Mobilization, Rats, and Serotonin. Although tagged 'English Abstract' in MEDLINE publication types, PubMed has no abstract text, OpenAlex has has_abs=false/is_oa=false, and searches of Medvik (Czech National Medical Library), ResearchGate, HathiTrust, and web archives returned only bibliographic metadata without any retrievable abstract or full text. Neither the direction of serotonin's effect on FFA release nor whether PUFAs were measured can be verified.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 1156892",
+          "result_count": 1,
+          "summary": "Confirmed PMID 1156892 metadata and MeSH terms; abstract is null despite 'English Abstract' publication type tag."
+        },
+        {
+          "tool_or_db": "OpenAlex API",
+          "query": "https://api.openalex.org/works/pmid:1156892",
+          "result_count": 1,
+          "summary": "Metadata only; is_oa=false, has_abs=false, no DOI or PDF link."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "site:medvik.cz \"Rath\" \"Kujalová\" serotonin 1975",
+          "result_count": 1,
+          "summary": "Confirmed bibliographic record only; no digitized abstract or full text available online."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "(\"Vliv serotoninu na uvolňování volných mastných kyselin\" OR \"Rath\" \"Kujalová\" \"Bratisl Lek Listy\" \"1975\") abstract OR summary OR souhrn",
+          "result_count": 1,
+          "summary": "Confirmed 1975 Bratislavske Lekarske Listy print issue lacks online abstract or full-text digitization."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0345",
+          "citation_fidelity": "unretrievable",
+          "fidelity_note": "Only MEDLINE metadata and MeSH terms (PMID 1156892) exist online; neither the printed English abstract nor the Czech full text of Rath & Kujalova (1975) could be retrieved after searching PubMed, OpenAlex, Medvik, and web archives, so neither lipolytic direction nor PUFA selectivity can be verified from this source."
+        }
+      ]
+    }
+  ]
+}

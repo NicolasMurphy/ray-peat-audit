@@ -1,0 +1,14 @@
+# OS & Python artifacts
+.DS_Store
+__pycache__/
+*.pyc
+
+# SQLite transient WAL/SHM files (always checkpoint audit.sqlite before committing)
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal
+
+# Full-text scraped article dumps from raypeat.com (reproducible via _scripts/fetch_articles.py & parse_articles.py)
+_data/raw_html/
+_data/clean_text/
+_data/parsed/

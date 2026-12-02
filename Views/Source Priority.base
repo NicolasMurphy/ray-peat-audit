@@ -1,0 +1,50 @@
+filters:
+  and:
+    - file.inFolder("Ray Peat Audit/Sources")
+
+properties:
+  source_id:
+    displayName: "ID"
+  first_author:
+    displayName: "First Author"
+  year:
+    displayName: "Year"
+  journal_or_venue:
+    displayName: "Venue"
+  dependent_claim_count:
+    displayName: "Dependent Claims"
+  sole_source_claim_count:
+    displayName: "Sole-Source Claims"
+  listed_in_article_count:
+    displayName: "Articles"
+  retrieval_status:
+    displayName: "Retrieval"
+  region_note:
+    displayName: "Region Note"
+
+views:
+  - type: table
+    name: "Priority Queue (By Dependent Claims)"
+    groupBy:
+      property: note.retrieval_status
+      direction: ASC
+    order:
+      - file.name
+      - dependent_claim_count
+      - sole_source_claim_count
+      - listed_in_article_count
+      - year
+      - journal_or_venue
+      - retrieval_status
+  - type: table
+    name: "Hub Sources (2+ Claims)"
+    filters:
+      and:
+        - 'dependent_claim_count >= 2'
+    order:
+      - file.name
+      - dependent_claim_count
+      - sole_source_claim_count
+      - retrieval_status
+      - year
+      - journal_or_venue

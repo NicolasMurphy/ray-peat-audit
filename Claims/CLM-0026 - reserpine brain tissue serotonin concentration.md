@@ -1,0 +1,44 @@
+---
+type: claim
+claim_id: CLM-0026
+claim_type: pharmacological
+biological_context: mammalian_general
+verification_status: unverified
+phenomenon_status: null
+mechanism_status: null
+evidence_scope: null
+confidence: null
+timing_vs_field: null
+first_asserted_date: 2000–2012
+date_precision: date_range
+field_first_primary_year: null
+field_consensus_year: null
+citation_rollup: always_bare
+article_count: 1
+cited_source_count: 0
+articles:
+  - "[[serotonin-depression-aggression]]"
+tags:
+  - ray-peat-audit
+  - claim
+  - pharmacological
+---
+
+# CLM-0026: Reserpine lowers the concentration of serotonin in the brain and other tissues.
+
+## Summary
+- **Proposed Mechanism:** _None proposed_
+- **First Asserted:** `2000–2012` (date_range) — Cites Boston Globe May 2000 & FDA Sarafem approval Jul 2000 (hard floor, likely ~2000 newsletter); posted ©2012, Wayback first capture 2012-06-13 (hard web ceiling).
+- **Citation Status:** `always_bare` (0 Peat-cited source(s) across 1 article(s))
+- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
+
+## Peat's Cited Sources
+- _None (asserted bare or vague attribution only)_
+
+## Wording Variants & Article Occurrences
+### [[serotonin-depression-aggression]] (¶6, `asserted_bare`)
+> It lowers the concentration of serotonin in the brain and other tissues.
+- *Attribution note:* Asserted bare without inline citation or matching reference.
+
+## Related Claims
+- `related_to` → [[CLM-0025 - reserpine antidepressant action]] (Reserpine both lowers tissue/brain serotonin and acts as an antidepressant, used by Peat against the serotonin-deficiency hypothesis.)

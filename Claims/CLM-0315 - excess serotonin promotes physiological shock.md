@@ -1,0 +1,45 @@
+---
+type: claim
+claim_id: CLM-0315
+claim_type: physiological
+biological_context: mammalian_general
+verification_status: unverified
+phenomenon_status: null
+mechanism_status: null
+evidence_scope: null
+confidence: null
+timing_vs_field: null
+first_asserted_date: 2001–2006
+date_precision: date_range
+field_first_primary_year: null
+field_consensus_year: null
+citation_rollup: always_bare
+article_count: 1
+cited_source_count: 0
+articles:
+  - "[[tryptophan-serotonin-aging]]"
+tags:
+  - ray-peat-audit
+  - claim
+  - physiological
+---
+
+# CLM-0315: Excess serotonin induces or promotes physiological shock.
+
+## Summary
+- **Proposed Mechanism:** _None proposed_
+- **First Asserted:** `2001–2006` (date_range) — Latest cited ref Oct 2001 (hard floor); Wayback first capture 2006-07-16 & ©2006 (hard ceiling).
+- **Citation Status:** `always_bare` (0 Peat-cited source(s) across 1 article(s))
+- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
+
+## Peat's Cited Sources
+- _None (asserted bare or vague attribution only)_
+
+## Wording Variants & Article Occurrences
+### [[tryptophan-serotonin-aging]] (¶29, `asserted_bare`)
+> Serotonin excess produces a broad range of harmful effects: Cancer, inflammation, fibrosis, neurological damage, shock, bronchoconstriction, and hypertension, for example.
+- *Attribution note:* Asserted without inline citation or matching shock study in the bibliography.
+
+## Related Claims
+- `related_to` → [[CLM-0103 - serotonin histamine asthma hives alcohol gi nerve edema shock]] (Links excess serotonin's shock-inducing effect to the combined serotonin-histamine inflammatory mediator pathology including shock.)
+- ← `related_to` [[CLM-0321 - glycine protects against physiological shock]] (Glycine protects against shock, opposing serotonin's shock-promoting action.)

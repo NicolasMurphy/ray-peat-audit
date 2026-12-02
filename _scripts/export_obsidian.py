@@ -1,0 +1,595 @@
+from __future__ import annotations
+
+import json
+import pathlib
+import re
+from typing import Any
+
+from init_db import ROOT, get_conn
+
+
+def yaml_scalar(v: Any) -> str:
+    if v is None:
+        return "null"
+    if isinstance(v, bool):
+        return "true" if v else "false"
+    if isinstance(v, (int, float)):
+        return str(v)
+    s = str(v)
+    if s == "" or any(ch in s for ch in [":", "#", "[", "]", "{", "}", ",", "&", "*", "?", "|", ">", "'", '"', "%", "@", "`", "\n"]) or s.lower() in {"true", "false", "null", "yes", "no"}:
+        escaped = s.replace("\\", "\\\\").replace('"', '\\"').replace("\n", " ")
+        return f'"{escaped}"'
+    return s
+
+
+def render_frontmatter(props: dict[str, Any]) -> str:
+    lines = ["---"]
+    for k, v in props.items():
+        if isinstance(v, list):
+            if not v:
+                lines.append(f"{k}: []")
+            else:
+                lines.append(f"{k}:")
+                for item in v:
+                    lines.append(f"  - {yaml_scalar(item)}")
+        else:
+            lines.append(f"{k}: {yaml_scalar(v)}")
+    lines.append("---")
+    return "\n".join(lines)
+
+
+def safe_filename(s: str, max_len: int = 72) -> str:
+    s = re.sub(r'[\\/:*?"<>|]+', "", s)
+    s = re.sub(r"\s+", " ", s).strip(" .")
+    return s[:max_len].strip(" .")
+
+
+def claim_note_name(claim_id: str, slug: str) -> str:
+    return safe_filename(f"{claim_id} - {slug.replace('-', ' ')}", max_len=85)
+
+
+def source_note_name(source_id: str, first_author: str | None, year: int | None) -> str:
+    au = first_author or "Unknown"
+    yr = str(year) if year else "nd"
+    return safe_filename(f"{source_id} - {au} ({yr})", max_len=72)
+
+
+def export_all() -> None:
+    conn = get_conn()
+    try:
+        # Clean generated folders (preserve non-md if any)
+        for folder in ("Claims", "Sources", "Articles", "Views"):
+            d = ROOT / folder
+            d.mkdir(parents=True, exist_ok=True)
+            for f in d.glob("*.md"):
+                f.unlink()
+            for f in d.glob("*.base"):
+                f.unlink()
+
+        # Precompute note names for wiki-links
+        articles = {r["article_id"]: dict(r) for r in conn.execute("SELECT * FROM articles ORDER BY article_id").fetchall()}
+        sources = {r["source_id"]: dict(r) for r in conn.execute("SELECT * FROM sources ORDER BY source_id").fetchall()}
+        claims = {r["claim_id"]: dict(r) for r in conn.execute("SELECT * FROM claims ORDER BY claim_id").fetchall()}
+
+        source_names = {
+            sid: source_note_name(sid, s["first_author"], s["year"])
+            for sid, s in sources.items()
+        }
+        claim_names = {
+            cid: claim_note_name(cid, c["slug"])
+            for cid, c in claims.items()
+        }
+
+        # Priority queue stats per source
+        src_stats = {
+            r["source_id"]: dict(r)
+            for r in conn.execute("SELECT * FROM v_source_priority_queue").fetchall()
+        }
+
+        # 1. Export Claims
+        for cid, c in claims.items():
+            occs = conn.execute(
+                "SELECT * FROM claim_occurrences WHERE claim_id = ? ORDER BY article_id, paragraph_index",
+                (cid,),
+            ).fetchall()
+            links = conn.execute(
+                """
+                SELECT csl.*, s.canonical_citation, s.first_author, s.year, s.retrieval_status, s.canonical_url
+                FROM claim_source_links csl
+                JOIN sources s ON s.source_id = csl.source_id
+                WHERE csl.claim_id = ?
+                ORDER BY csl.attribution_type, s.year, csl.source_id
+                """,
+                (cid,),
+            ).fetchall()
+            rels_out = conn.execute(
+                "SELECT * FROM claim_relations WHERE from_claim_id = ?", (cid,)
+            ).fetchall()
+            rels_in = conn.execute(
+                "SELECT * FROM claim_relations WHERE to_claim_id = ?", (cid,)
+            ).fetchall()
+            ev_rows = conn.execute(
+                "SELECT * FROM verification_evidence WHERE claim_id = ? ORDER BY pub_year ASC, evidence_id ASC",
+                (cid,),
+            ).fetchall()
+            logs = conn.execute(
+                "SELECT * FROM search_logs WHERE target_type = 'claim' AND target_id = ? ORDER BY log_id",
+                (cid,),
+            ).fetchall()
+
+            art_ids = sorted({o["article_id"] for o in occs})
+            src_ids = sorted({l["source_id"] for l in links})
+
+            fm = render_frontmatter(
+                {
+                    "type": "claim",
+                    "claim_id": cid,
+                    "claim_type": c["claim_type"],
+                    "biological_context": c["biological_context"],
+                    "verification_status": c["verification_status"],
+                    "phenomenon_status": c["phenomenon_status"],
+                    "mechanism_status": c["mechanism_status"],
+                    "evidence_scope": c["evidence_scope"],
+                    "confidence": c["confidence"],
+                    "timing_vs_field": c["timing_vs_field"],
+                    "first_asserted_date": c["first_asserted_date"],
+                    "date_precision": c["date_precision"],
+                    "field_first_primary_year": c["field_first_primary_year"],
+                    "field_consensus_year": c["field_consensus_year"],
+                    "citation_rollup": c["citation_rollup"],
+                    "article_count": len(art_ids),
+                    "cited_source_count": len(src_ids),
+                    "articles": [f"[[{a}]]" for a in art_ids],
+                    "tags": ["ray-peat-audit", "claim", c["claim_type"]],
+                }
+            )
+
+            parts = [
+                fm,
+                "",
+                f"# {cid}: {c['canonical_statement']}",
+                "",
+                "## Summary",
+                f"- **Proposed Mechanism:** {c['proposed_mechanism'] or '_None proposed_'}",
+                f"- **First Asserted:** `{c['first_asserted_date'] or 'TBD'}` ({c['date_precision'] or 'pending'}) — {c['date_provenance'] or ''}",
+                f"- **Citation Status:** `{c['citation_rollup']}` ({len(src_ids)} Peat-cited source(s) across {len(art_ids)} article(s))",
+                f"- **Phenomenon Verdict:** `{c['phenomenon_status'] or 'unverified'}` | **Mechanism Verdict:** `{c['mechanism_status'] or 'unverified'}` | **Timing vs. Field:** `{c['timing_vs_field'] or 'unverified'}`",
+                "",
+            ]
+
+            if c["verification_status"] == "verified":
+                parts.extend(
+                    [
+                        "## Verdict Analysis",
+                        "### Phenomenon",
+                        c["phenomenon_rationale"] or "_Pending_",
+                        "",
+                        "### Proposed Mechanism",
+                        c["mechanism_rationale"] or "_Pending_",
+                        "",
+                        "### Timing Relative to Field",
+                        f"- **Earliest Primary Literature Milestone:** `{c['field_first_primary_year'] or 'N/A'}` | **Mainstream / Regulatory Consensus:** `{c['field_consensus_year'] or 'N/A'}`",
+                        "",
+                        c["timing_rationale"] or "_Pending_",
+                        "",
+                    ]
+                )
+                if ev_rows:
+                    parts.append("### Verification Evidence (Primary Literature & Regulators)")
+                    for ev in ev_rows:
+                        id_bits = []
+                        if ev["pmid"]:
+                            id_bits.append(f"PMID:{ev['pmid']}")
+                        if ev["doi"]:
+                            id_bits.append(f"DOI:{ev['doi']}")
+                        id_str = f" ({', '.join(id_bits)})" if id_bits else ""
+                        parts.append(
+                            f"- [{ev['citation_label']}]({ev['url']}){id_str} — `{ev['source_tier']}` / `{ev['stance']}`"
+                            + (f": {ev['notes']}" if ev["notes"] else "")
+                        )
+                    parts.append("")
+
+            parts.append("## Peat's Cited Sources")
+            if links:
+                for lk in links:
+                    sname = source_names[lk["source_id"]]
+                    fid = lk["citation_fidelity"] or "pending"
+                    parts.append(
+                        f"- [[{sname}]] (`{lk['attribution_type']}`, retrieval: `{lk['retrieval_status']}`, fidelity: `{fid}`, in [[{lk['article_id']}]])"
+                        + (f" — {lk['fidelity_note']}" if lk["fidelity_note"] else "")
+                    )
+            else:
+                parts.append("- _None (asserted bare or vague attribution only)_")
+            parts.append("")
+
+            parts.append("## Wording Variants & Article Occurrences")
+            for o in occs:
+                parts.append(f"### [[{o['article_id']}]] (¶{o['paragraph_index']}, `{o['attribution_status']}`)")
+                parts.append(f"> {o['verbatim_quote']}")
+                if o["local_proposed_mechanism"]:
+                    parts.append(f"- *Local mechanism phrasing:* {o['local_proposed_mechanism']}")
+                if o["attribution_note"]:
+                    parts.append(f"- *Attribution note:* {o['attribution_note']}")
+                if o["merge_rationale"]:
+                    parts.append(f"- *Canonicalization note:* {o['merge_rationale']}")
+                parts.append("")
+
+            if rels_out or rels_in:
+                parts.append("## Related Claims")
+                for r in rels_out:
+                    parts.append(f"- `{r['relation_type']}` → [[{claim_names[r['to_claim_id']]}]]" + (f" ({r['note']})" if r["note"] else ""))
+                for r in rels_in:
+                    parts.append(f"- ← `{r['relation_type']}` [[{claim_names[r['from_claim_id']]}]]" + (f" ({r['note']})" if r["note"] else ""))
+                parts.append("")
+
+            if logs:
+                parts.append("## Verification Search Log")
+                for lg in logs:
+                    lg_res = lg["summary"] or f"{lg['result_count']} results"
+                    parts.append(f"- `{lg['tool_or_db']}`: `{lg['query']}` → {lg_res}")
+                parts.append("")
+
+            out_file = ROOT / "Claims" / f"{claim_names[cid]}.md"
+            out_file.write_text("\n".join(parts), encoding="utf-8")
+
+        # 2. Export Sources
+        for sid, s in sources.items():
+            st = src_stats.get(sid, {})
+            dep_links = conn.execute(
+                """
+                SELECT csl.*, c.canonical_statement, c.phenomenon_status, c.mechanism_status
+                FROM claim_source_links csl
+                JOIN claims c ON c.claim_id = csl.claim_id
+                WHERE csl.source_id = ?
+                ORDER BY csl.claim_id
+                """,
+                (sid,),
+            ).fetchall()
+            art_refs = conn.execute(
+                "SELECT article_id, ref_index, raw_text FROM article_references WHERE canonical_source_id = ? ORDER BY article_id, ref_index",
+                (sid,),
+            ).fetchall()
+            s_logs = conn.execute(
+                "SELECT * FROM search_logs WHERE target_type = 'source' AND target_id = ? ORDER BY log_id",
+                (sid,),
+            ).fetchall()
+
+            fm = render_frontmatter(
+                {
+                    "type": "source",
+                    "source_id": sid,
+                    "first_author": s["first_author"],
+                    "year": s["year"],
+                    "journal_or_venue": s["journal_or_venue"],
+                    "source_type": s["source_type"],
+                    "doi": s["doi"],
+                    "pmid": s["pmid"],
+                    "pmcid": s["pmcid"],
+                    "canonical_url": s["canonical_url"],
+                    "language": s["language"],
+                    "region_note": s["region_note"],
+                    "resolution_method": s["resolution_method"],
+                    "retrieval_status": s["retrieval_status"],
+                    "dependent_claim_count": st.get("dependent_claim_count", 0),
+                    "sole_source_claim_count": st.get("sole_source_claim_count", 0),
+                    "listed_in_article_count": st.get("listed_in_article_count", 0),
+                    "tags": ["ray-peat-audit", "source", s["source_type"]],
+                }
+            )
+
+            parts = [
+                fm,
+                "",
+                f"# {sid}: {s['canonical_citation']}",
+                "",
+                "## Bibliographic Metadata",
+                f"- **Authors:** {s['authors'] or 'Unknown'}",
+                f"- **Year:** `{s['year'] or 'n.d.'}` | **Venue:** {s['journal_or_venue'] or 'Unknown'}",
+                f"- **Identifiers:** PMID `{s['pmid'] or 'none'}` | DOI `{s['doi'] or 'none'}` | PMCID `{s['pmcid'] or 'none'}`",
+                f"- **URL:** {s['canonical_url'] or '_Unresolved_'}",
+                f"- **Retrieval Status:** `{s['retrieval_status']}` (resolved via `{s['resolution_method']}`)",
+            ]
+            if s["region_note"] or s["language"]:
+                parts.append(f"- **Language / Region:** {s['language'] or 'Unknown'} / {s['region_note'] or 'Standard'}")
+            parts.extend(
+                [
+                    f"- **Citation Graph Centrality:** `{st.get('dependent_claim_count', 0)}` dependent claims (`{st.get('sole_source_claim_count', 0)}` sole-source), listed in `{st.get('listed_in_article_count', 0)}` article(s)",
+                    "",
+                ]
+            )
+            if s["source_findings_summary"]:
+                parts.extend(["## Verified Source Findings", s["source_findings_summary"], ""])
+
+            parts.append("## Dependent Claims")
+            if dep_links:
+                for dl in dep_links:
+                    cname = claim_names[dl["claim_id"]]
+                    parts.append(
+                        f"- [[{cname}]] (`{dl['attribution_type']}`, fidelity: `{dl['citation_fidelity'] or 'pending'}`, in [[{dl['article_id']}]])"
+                        + (f" — {dl['fidelity_note']}" if dl["fidelity_note"] else "")
+                    )
+            else:
+                parts.append("- _Background bibliography entry (not directly mapped to an extracted body claim)_")
+            parts.append("")
+
+            parts.append("## Raw Citations in Peat's Articles")
+            for ar in art_refs:
+                parts.append(f"- [[{ar['article_id']}]] (ref #{ar['ref_index']}): {ar['raw_text']}")
+            parts.append("")
+
+            if s_logs or s["retrieval_search_log"]:
+                parts.append("## Retrieval Search Log")
+                for lg in s_logs:
+                    lg_res = lg["summary"] or f"{lg['result_count']} results"
+                    parts.append(f"- `{lg['tool_or_db']}`: `{lg['query']}` → {lg_res}")
+                if s["retrieval_search_log"] and not s_logs:
+                    parts.append(f"- {s['retrieval_search_log']}")
+                parts.append("")
+
+            out_file = ROOT / "Sources" / f"{source_names[sid]}.md"
+            out_file.write_text("\n".join(parts), encoding="utf-8")
+
+        # 3. Export Articles
+        for aid, a in articles.items():
+            a_claims = conn.execute(
+                """
+                SELECT DISTINCT c.claim_id, c.canonical_statement, c.phenomenon_status, c.mechanism_status, c.citation_rollup
+                FROM claim_occurrences co
+                JOIN claims c ON c.claim_id = co.claim_id
+                WHERE co.article_id = ?
+                ORDER BY c.claim_id
+                """,
+                (aid,),
+            ).fetchall()
+            a_refs = conn.execute(
+                """
+                SELECT ar.ref_index, ar.canonical_source_id, s.canonical_citation
+                FROM article_references ar
+                LEFT JOIN sources s ON s.source_id = ar.canonical_source_id
+                WHERE ar.article_id = ?
+                ORDER BY ar.ref_index
+                """,
+                (aid,),
+            ).fetchall()
+            fm = render_frontmatter(
+                {
+                    "type": "article",
+                    "article_id": aid,
+                    "title": a["title"],
+                    "url": a["url"],
+                    "raw_copyright": a["raw_copyright"],
+                    "wayback_first_seen": a["wayback_first_seen"],
+                    "latest_cited_year": a["latest_cited_year"],
+                    "word_count": a["word_count"],
+                    "claim_count": len(a_claims),
+                    "reference_count": len(a_refs),
+                    "extraction_status": a["extraction_status"],
+                    "tags": ["ray-peat-audit", "article"],
+                }
+            )
+            parts = [
+                fm,
+                "",
+                f"# {a['title']}",
+                "",
+                f"- **URL:** {a['url']}",
+                f"- **Copyright Notice:** {a['raw_copyright']}",
+                f"- **Latest Cited Reference Year (Lower Bound):** `{a['latest_cited_year']}`",
+                f"- **Wayback Earliest Capture (Upper Bound):** `{a['wayback_first_seen']}` ([snapshot]({a['wayback_first_url']}))",
+                f"- **Extracted Canonical Claims:** `{len(a_claims)}` | **Bibliography Entries:** `{len(a_refs)}`",
+                "",
+                "## Claims Asserted in This Article",
+            ]
+            for ac in a_claims:
+                parts.append(
+                    f"- [[{claim_names[ac['claim_id']]}]] (`phenomenon: {ac['phenomenon_status'] or 'unverified'}`, `mechanism: {ac['mechanism_status'] or 'unverified'}`)"
+                )
+            parts.extend(["", "## Bibliography"])
+            for ar in a_refs:
+                if ar["canonical_source_id"]:
+                    parts.append(f"{ar['ref_index']}. [[{source_names[ar['canonical_source_id']]}]] — {ar['canonical_citation']}")
+            parts.append("")
+            (ROOT / "Articles" / f"{aid}.md").write_text("\n".join(parts), encoding="utf-8")
+
+        # 4. Export Obsidian Bases (.base views)
+        claims_base = """filters:
+  and:
+    - file.inFolder("Ray Peat Audit/Claims")
+
+properties:
+  claim_id:
+    displayName: "ID"
+  claim_type:
+    displayName: "Type"
+  phenomenon_status:
+    displayName: "Phenomenon"
+  mechanism_status:
+    displayName: "Mechanism"
+  timing_vs_field:
+    displayName: "Timing vs Field"
+  first_asserted_date:
+    displayName: "First Asserted"
+  field_consensus_year:
+    displayName: "Field Consensus"
+  citation_rollup:
+    displayName: "Citation Status"
+  article_count:
+    displayName: "Articles"
+  cited_source_count:
+    displayName: "Peat Sources"
+
+views:
+  - type: table
+    name: "All Canonical Claims"
+    order:
+      - file.name
+      - phenomenon_status
+      - mechanism_status
+      - timing_vs_field
+      - first_asserted_date
+      - field_consensus_year
+      - citation_rollup
+      - article_count
+      - cited_source_count
+  - type: table
+    name: "Phenomenon Real, Mechanism Diverges"
+    filters:
+      and:
+        - or:
+            - 'phenomenon_status == "confirmed"'
+            - 'phenomenon_status == "partially_confirmed"'
+        - or:
+            - 'mechanism_status == "wrong_mechanism"'
+            - 'mechanism_status == "partially_right"'
+            - 'mechanism_status == "plausible_untested"'
+    order:
+      - file.name
+      - phenomenon_status
+      - mechanism_status
+      - timing_vs_field
+      - first_asserted_date
+  - type: table
+    name: "Ahead of Field"
+    filters:
+      and:
+        - 'timing_vs_field == "ahead_of_field"'
+    order:
+      - file.name
+      - phenomenon_status
+      - mechanism_status
+      - first_asserted_date
+      - field_consensus_year
+  - type: table
+    name: "Asserted Bare"
+    filters:
+      and:
+        - or:
+            - 'citation_rollup == "always_bare"'
+            - 'citation_rollup == "vague_only"'
+    order:
+      - file.name
+      - citation_rollup
+      - article_count
+      - phenomenon_status
+      - mechanism_status
+"""
+        (ROOT / "Views" / "Claims Dashboard.base").write_text(claims_base, encoding="utf-8")
+
+        sources_base = """filters:
+  and:
+    - file.inFolder("Ray Peat Audit/Sources")
+
+properties:
+  source_id:
+    displayName: "ID"
+  first_author:
+    displayName: "First Author"
+  year:
+    displayName: "Year"
+  journal_or_venue:
+    displayName: "Venue"
+  dependent_claim_count:
+    displayName: "Dependent Claims"
+  sole_source_claim_count:
+    displayName: "Sole-Source Claims"
+  listed_in_article_count:
+    displayName: "Articles"
+  retrieval_status:
+    displayName: "Retrieval"
+  region_note:
+    displayName: "Region Note"
+
+views:
+  - type: table
+    name: "Priority Queue (By Dependent Claims)"
+    groupBy:
+      property: note.retrieval_status
+      direction: ASC
+    order:
+      - file.name
+      - dependent_claim_count
+      - sole_source_claim_count
+      - listed_in_article_count
+      - year
+      - journal_or_venue
+      - retrieval_status
+  - type: table
+    name: "Hub Sources (2+ Claims)"
+    filters:
+      and:
+        - 'dependent_claim_count >= 2'
+    order:
+      - file.name
+      - dependent_claim_count
+      - sole_source_claim_count
+      - retrieval_status
+      - year
+      - journal_or_venue
+"""
+        (ROOT / "Views" / "Source Priority.base").write_text(sources_base, encoding="utf-8")
+
+        unverifiable_base = """filters:
+  and:
+    - file.inFolder("Ray Peat Audit")
+    - or:
+        - 'phenomenon_status == "unverifiable"'
+        - 'mechanism_status == "unverifiable"'
+        - 'retrieval_status == "unretrievable"'
+        - 'retrieval_status == "metadata_only"'
+
+views:
+  - type: table
+    name: "Unverifiable Claims & Unretrievable / Metadata-Only Sources"
+    order:
+      - file.name
+      - type
+      - phenomenon_status
+      - mechanism_status
+      - retrieval_status
+      - region_note
+      - dependent_claim_count
+"""
+        (ROOT / "Views" / "Unverifiable Queue.base").write_text(unverifiable_base, encoding="utf-8")
+
+        # 5. Export Index README.md
+        total_claims = len(claims)
+        verified_claims = sum(1 for c in claims.values() if c["verification_status"] == "verified")
+        total_sources = len(sources)
+        audited_sources = sum(1 for s in sources.values() if s["retrieval_status"] != "pending")
+        total_occs = conn.execute("SELECT COUNT(*) FROM claim_occurrences").fetchone()[0]
+        total_links = conn.execute("SELECT COUNT(*) FROM claim_source_links").fetchone()[0]
+
+        readme = f"""---
+type: index
+tags:
+  - ray-peat-audit
+---
+
+# Ray Peat Audit — Index
+
+## Status Snapshot
+- **Articles Ingested:** `{len(articles)}`
+- **Canonical Claims:** `{total_claims}` (collapsed from `{total_occs}` article occurrences; `{verified_claims}` verified)
+- **Canonical Peat-Cited Sources:** `{total_sources}` (`{audited_sources}` audited; `{total_links}` claim→source citation edges)
+
+## Dashboards (Obsidian Bases)
+- [[Views/Claims Dashboard.base|Claims Dashboard]] — Dual verdicts (Phenomenon vs. Mechanism), Timing vs. Field, Bare vs. Cited
+- [[Views/Source Priority.base|Source Priority Queue]] — Citation graph ordered by dependent claims
+- [[Views/Unverifiable Queue.base|Unverifiable Claims & Unretrievable Sources]]
+
+## Articles Audited
+"""
+        for aid, a in articles.items():
+            readme += f"- [[Articles/{aid}|{a['title']}]] (latest cited: `{a['latest_cited_year']}`, Wayback first seen: `{a['wayback_first_seen']}`)\n"
+
+        (ROOT / "README.md").write_text(readme, encoding="utf-8")
+        print(
+            f"Exported Obsidian Vault: {len(articles)} articles, {total_claims} claims, "
+            f"{total_sources} sources, 3 .base dashboards."
+        )
+    finally:
+        conn.close()
+
+
+if __name__ == "__main__":
+    export_all()

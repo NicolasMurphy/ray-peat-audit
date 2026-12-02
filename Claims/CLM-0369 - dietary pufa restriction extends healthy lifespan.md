@@ -1,0 +1,44 @@
+---
+type: claim
+claim_id: CLM-0369
+claim_type: dietary
+biological_context: mammalian_general
+verification_status: unverified
+phenomenon_status: null
+mechanism_status: null
+evidence_scope: null
+confidence: null
+timing_vs_field: null
+first_asserted_date: 2001–2006
+date_precision: date_range
+field_first_primary_year: null
+field_consensus_year: null
+citation_rollup: vague_only
+article_count: 1
+cited_source_count: 0
+articles:
+  - "[[tryptophan-serotonin-aging]]"
+tags:
+  - ray-peat-audit
+  - claim
+  - dietary
+---
+
+# CLM-0369: Reducing dietary polyunsaturated fatty acids (PUFAs) extends healthy lifespan in experimental animals.
+
+## Summary
+- **Proposed Mechanism:** _None proposed_
+- **First Asserted:** `2001–2006` (date_range) — Latest cited ref Oct 2001 (hard floor); Wayback first capture 2006-07-16 & ©2006 (hard ceiling).
+- **Citation Status:** `vague_only` (0 Peat-cited source(s) across 1 article(s))
+- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
+
+## Peat's Cited Sources
+- _None (asserted bare or vague attribution only)_
+
+## Wording Variants & Article Occurrences
+### [[tryptophan-serotonin-aging]] (¶40, `vague_attribution`)
+> Experiments have separately shown that reducing dietary tryptophan or unsaturated fats can extend the healthy lifespan
+- *Attribution note:* Prose says 'Experiments have separately shown', but no entry in the bibliography tests dietary unsaturated fat restriction on lifespan.
+
+## Related Claims
+- `related_to` → [[CLM-0368 - excess tryptophan estrogen pufas drive aging degeneration]] (Lifespan extension from PUFA restriction supports Peat's synthesis that excess PUFAs drive aging.)

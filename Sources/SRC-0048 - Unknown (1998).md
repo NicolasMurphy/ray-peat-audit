@@ -1,0 +1,39 @@
+---
+type: source
+source_id: SRC-0048
+first_author: Unknown
+year: 1998
+journal_or_venue: null
+source_type: journal_article
+doi: null
+pmid: null
+pmcid: null
+canonical_url: null
+language: null
+region_note: null
+resolution_method: unresolved
+retrieval_status: pending
+dependent_claim_count: 1
+sole_source_claim_count: 0
+listed_in_article_count: 1
+tags:
+  - ray-peat-audit
+  - source
+  - journal_article
+---
+
+# SRC-0048: Unknown (1998). Mechanisms of LSD: a glimpse into the serotonergic system, Anne Frederickson, 1998,serendip.brynmawr .edu/bb/neuro/neuro98/202s98-paper3/Frederickson3.html.
+
+## Bibliographic Metadata
+- **Authors:** Unknown
+- **Year:** `1998` | **Venue:** Unknown
+- **Identifiers:** PMID `none` | DOI `none` | PMCID `none`
+- **URL:** _Unresolved_
+- **Retrieval Status:** `pending` (resolved via `unresolved`)
+- **Citation Graph Centrality:** `1` dependent claims (`0` sole-source), listed in `1` article(s)
+
+## Dependent Claims
+- [[CLM-0178 - central serotonergic system inhibitory sensory filtering]] (`explicitly_cited`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
+
+## Raw Citations in Peat's Articles
+- [[serotonin-disease-aging-inflammation]] (ref #20): Mechanisms of LSD: a glimpse into the serotonergic system, Anne Frederickson, 1998,serendip.brynmawr .edu/bb/neuro/neuro98/202s98-paper3/Frederickson3.html.

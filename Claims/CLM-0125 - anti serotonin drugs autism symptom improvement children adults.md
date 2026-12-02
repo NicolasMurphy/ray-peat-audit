@@ -1,0 +1,41 @@
+---
+type: claim
+claim_id: CLM-0125
+claim_type: pharmacological
+biological_context: human_clinical
+verification_status: unverified
+phenomenon_status: null
+mechanism_status: null
+evidence_scope: null
+confidence: null
+timing_vs_field: null
+first_asserted_date: 2000–2012
+date_precision: date_range
+field_first_primary_year: null
+field_consensus_year: null
+citation_rollup: vague_only
+article_count: 1
+cited_source_count: 0
+articles:
+  - "[[serotonin-depression-aggression]]"
+tags:
+  - ray-peat-audit
+  - claim
+  - pharmacological
+---
+
+# CLM-0125: Anti-serotonin drugs cause clinical improvement in both autistic children and autistic adults.
+
+## Summary
+- **Proposed Mechanism:** _None proposed_
+- **First Asserted:** `2000–2012` (date_range) — Cites Boston Globe May 2000 & FDA Sarafem approval Jul 2000 (hard floor, likely ~2000 newsletter); posted ©2012, Wayback first capture 2012-06-13 (hard web ceiling).
+- **Citation Status:** `vague_only` (0 Peat-cited source(s) across 1 article(s))
+- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
+
+## Peat's Cited Sources
+- _None (asserted bare or vague attribution only)_
+
+## Wording Variants & Article Occurrences
+### [[serotonin-depression-aggression]] (¶32, `vague_attribution`)
+> and anti-serotonin drugs have caused improvement in both children and adults.
+- *Attribution note:* Part of the 'Some studies have reported' sentence with no matching autism reference in the bibliography.

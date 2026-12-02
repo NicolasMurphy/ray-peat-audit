@@ -1,0 +1,80 @@
+filters:
+  and:
+    - file.inFolder("Ray Peat Audit/Claims")
+
+properties:
+  claim_id:
+    displayName: "ID"
+  claim_type:
+    displayName: "Type"
+  phenomenon_status:
+    displayName: "Phenomenon"
+  mechanism_status:
+    displayName: "Mechanism"
+  timing_vs_field:
+    displayName: "Timing vs Field"
+  first_asserted_date:
+    displayName: "First Asserted"
+  field_consensus_year:
+    displayName: "Field Consensus"
+  citation_rollup:
+    displayName: "Citation Status"
+  article_count:
+    displayName: "Articles"
+  cited_source_count:
+    displayName: "Peat Sources"
+
+views:
+  - type: table
+    name: "All Canonical Claims"
+    order:
+      - file.name
+      - phenomenon_status
+      - mechanism_status
+      - timing_vs_field
+      - first_asserted_date
+      - field_consensus_year
+      - citation_rollup
+      - article_count
+      - cited_source_count
+  - type: table
+    name: "Phenomenon Real, Mechanism Diverges"
+    filters:
+      and:
+        - or:
+            - 'phenomenon_status == "confirmed"'
+            - 'phenomenon_status == "partially_confirmed"'
+        - or:
+            - 'mechanism_status == "wrong_mechanism"'
+            - 'mechanism_status == "partially_right"'
+            - 'mechanism_status == "plausible_untested"'
+    order:
+      - file.name
+      - phenomenon_status
+      - mechanism_status
+      - timing_vs_field
+      - first_asserted_date
+  - type: table
+    name: "Ahead of Field"
+    filters:
+      and:
+        - 'timing_vs_field == "ahead_of_field"'
+    order:
+      - file.name
+      - phenomenon_status
+      - mechanism_status
+      - first_asserted_date
+      - field_consensus_year
+  - type: table
+    name: "Asserted Bare"
+    filters:
+      and:
+        - or:
+            - 'citation_rollup == "always_bare"'
+            - 'citation_rollup == "vague_only"'
+    order:
+      - file.name
+      - citation_rollup
+      - article_count
+      - phenomenon_status
+      - mechanism_status

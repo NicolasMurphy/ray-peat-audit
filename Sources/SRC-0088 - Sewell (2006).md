@@ -1,0 +1,40 @@
+---
+type: source
+source_id: SRC-0088
+first_author: Sewell
+year: 2006
+journal_or_venue: Neurology
+source_type: journal_article
+doi: 10.1212/01.wnl.0000219761.05466.43
+pmid: 16801660
+pmcid: null
+canonical_url: "https://pubmed.ncbi.nlm.nih.gov/16801660/"
+language: eng
+region_note: null
+resolution_method: pubmed
+retrieval_status: pending
+dependent_claim_count: 1
+sole_source_claim_count: 1
+listed_in_article_count: 1
+tags:
+  - ray-peat-audit
+  - source
+  - journal_article
+---
+
+# SRC-0088: Sewell (2006). Response of cluster headache to psilocybin and LSD. Neurology.
+
+## Bibliographic Metadata
+- **Authors:** Sewell RA, Halpern JH, Pope HG Jr
+- **Year:** `2006` | **Venue:** Neurology
+- **Identifiers:** PMID `16801660` | DOI `10.1212/01.wnl.0000219761.05466.43` | PMCID `none`
+- **URL:** https://pubmed.ncbi.nlm.nih.gov/16801660/
+- **Retrieval Status:** `pending` (resolved via `pubmed`)
+- **Language / Region:** eng / Standard
+- **Citation Graph Centrality:** `1` dependent claims (`1` sole-source), listed in `1` article(s)
+
+## Dependent Claims
+- [[CLM-0194 - cluster headaches respond favorably lsd ergot drugs]] (`explicitly_cited`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
+
+## Raw Citations in Peat's Articles
+- [[serotonin-disease-aging-inflammation]] (ref #62): Neurology. 2006 Jun 27;66(12):1920-2. Cluster headache research, Sewell RA, Halpern JH, Pope HG.

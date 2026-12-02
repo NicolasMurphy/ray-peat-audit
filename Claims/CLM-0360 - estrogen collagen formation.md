@@ -1,0 +1,44 @@
+---
+type: claim
+claim_id: CLM-0360
+claim_type: mechanistic
+biological_context: mammalian_general
+verification_status: unverified
+phenomenon_status: null
+mechanism_status: null
+evidence_scope: null
+confidence: null
+timing_vs_field: null
+first_asserted_date: 2001–2006
+date_precision: date_range
+field_first_primary_year: null
+field_consensus_year: null
+citation_rollup: always_bare
+article_count: 1
+cited_source_count: 0
+articles:
+  - "[[tryptophan-serotonin-aging]]"
+tags:
+  - ray-peat-audit
+  - claim
+  - mechanistic
+---
+
+# CLM-0360: Estrogen stimulates the formation of collagen.
+
+## Summary
+- **Proposed Mechanism:** _None proposed_
+- **First Asserted:** `2001–2006` (date_range) — Latest cited ref Oct 2001 (hard floor); Wayback first capture 2006-07-16 & ©2006 (hard ceiling).
+- **Citation Status:** `always_bare` (0 Peat-cited source(s) across 1 article(s))
+- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
+
+## Peat's Cited Sources
+- _None (asserted bare or vague attribution only)_
+
+## Wording Variants & Article Occurrences
+### [[tryptophan-serotonin-aging]] (¶38, `asserted_bare`)
+> (or tendons that have been exposed to excessive estrogen, which stimulates the formation of collagen)
+- *Attribution note:* Asserted without inline citation or matching estrogen-collagen study in the bibliography.
+
+## Related Claims
+- `upstream_of` → [[CLM-0361 - aged or estrogen exposed tendons rigid denaturation like]] (Estrogen stimulation of collagen formation drives rigidity in estrogen-exposed tendons.)

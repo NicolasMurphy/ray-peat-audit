@@ -1,0 +1,41 @@
+---
+type: claim
+claim_id: CLM-0186
+claim_type: physiological
+biological_context: mammalian_general
+verification_status: unverified
+phenomenon_status: null
+mechanism_status: null
+evidence_scope: null
+confidence: null
+timing_vs_field: null
+first_asserted_date: 2011–2015
+date_precision: date_range
+field_first_primary_year: null
+field_consensus_year: null
+citation_rollup: always_bare
+article_count: 1
+cited_source_count: 0
+articles:
+  - "[[serotonin-disease-aging-inflammation]]"
+tags:
+  - ray-peat-audit
+  - claim
+  - physiological
+---
+
+# CLM-0186: The inhibitory serotonergic ('harm avoidance') system and opposing excitatory activating ('novelty seeking') systems are continuously modulated by nutrition, hormones, environmental conditions, social interactions, seasons, and circadian light-dark cycles.
+
+## Summary
+- **Proposed Mechanism:** _None proposed_
+- **First Asserted:** `2011–2015` (date_range) — Latest cited ref Mar 2011 (hard floor); posted ©2015, Wayback first capture 2015-10-17 (hard ceiling).
+- **Citation Status:** `always_bare` (0 Peat-cited source(s) across 1 article(s))
+- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
+
+## Peat's Cited Sources
+- _None (asserted bare or vague attribution only)_
+
+## Wording Variants & Article Occurrences
+### [[serotonin-disease-aging-inflammation]] (¶16, `asserted_bare`)
+> The inhibitory serotonergic "harm avoidance" system, and the opposing excitatory activating "novelty seeking" systems are constantly being influenced by many factors, including nutrition, hormones, environmental challenges and opportunities, social interactions, seasons, and the rhythm of night and day alternation.
+- *Attribution note:* Broad integrative assertion with no inline or bibliography citation.
