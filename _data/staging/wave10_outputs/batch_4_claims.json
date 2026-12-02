@@ -1,0 +1,1541 @@
+{
+  "verdicts": [
+    {
+      "claim_id": "CLM-0861",
+      "proposed_mechanism": "Diffusing laser light even at low doses injures retinal and macular tissue while inducing intense ocular inflammation.",
+      "phenomenon_status": "refuted",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat's bare generalization that ophthalmic laser surgery routinely induces intense ocular inflammation and that even low-dose diffusing laser light causes retinal and macular injury is refuted by ocular laser physics, clinical epidemiology, and FDA clinical trials. Corneal refractive laser surgery (LASIK and PRK) utilizes a 193-nm ArF excimer laser that removes tissue via non-thermal ablative photodecomposition within 1 um per J/cm2 with a collateral damage zone of only 0.1-0.3 um ([Trokel et al., 1983, Am J Ophthalmol](https://pubmed.ncbi.nlm.nih.gov/6660257/); [Puliafito et al., 1985, Ophthalmology](https://pubmed.ncbi.nlm.nih.gov/4034169/)). Because the cornea completely absorbs ultraviolet wavelengths below 300 nm, 193-nm excimer radiation and secondary UV emissions cannot reach intraocular pigmented structures or the retina ([Lubatschowski & Kermani, 1992, Ophthalmologe](https://pubmed.ncbi.nlm.nih.gov/1600320/)). Large clinical series show posterior-segment complications after LASIK are rare (rhegmatogenous retinal detachment 0.08-0.36%, reflecting underlying axial myopia rather than laser phototoxicity; [Arevalo, 2004, Curr Opin Ophthalmol](https://pubmed.ncbi.nlm.nih.gov/15118504/)), and the FDA's prospective PROWL-1 and PROWL-2 clinical studies (N=574) identified optical aberrations (halos/glare) and dry eye—not intense intraocular inflammation or macular injury—as the primary postoperative adverse symptoms ([Eydelman et al., 2017, JAMA Ophthalmol](https://pubmed.ncbi.nlm.nih.gov/27893066/)). Likewise, literature review of Nd:YAG laser capsulotomy found no convincing overall increase in retinal detachment ([Grzybowski & Kanclerz, 2018, Asia Pac J Ophthalmol](https://pubmed.ncbi.nlm.nih.gov/30043556/)). Directly refuting the 'even at low dose' claim, subthreshold micropulse retinal lasers (577-810 nm) deliver low-duty-cycle laser energy directly to the macula for diabetic macular edema and central serous chorioretinopathy without ophthalmoscopically visible thermal injury or serious retinal adverse effects ([Scholz et al., 2017, Adv Ther](https://pubmed.ncbi.nlm.nih.gov/28540655/); [Li et al., 2022, Photodiagnosis Photodyn Ther](https://pubmed.ncbi.nlm.nih.gov/35636735/)).",
+      "mechanism_rationale": "Peat's proposed mechanism—diffusing low-dose laser light directly injuring the retina and macula while triggering intense pan-ocular inflammation—violates established laser-tissue optics across major ophthalmic procedures. Far-UV 193-nm excimer pulses undergo complete corneal absorption below 300 nm via photochemical bond breaking, leaving zero primary or secondary UV transmission to the retina ([Trokel et al., 1983, Am J Ophthalmol](https://pubmed.ncbi.nlm.nih.gov/6660257/); [Lubatschowski & Kermani, 1992, Ophthalmologe](https://pubmed.ncbi.nlm.nih.gov/1600320/)). When rare retinal breaks or detachments do occur after LASIK or Nd:YAG capsulotomy, the mechanism is mechanical vitreous traction from transient suction-ring IOP elevation or high-energy anterior hyaloid photodisruption, not diffusing low-dose light ([Arevalo, 2004, Curr Opin Ophthalmol](https://pubmed.ncbi.nlm.nih.gov/15118504/); [Grzybowski & Kanclerz, 2018, Asia Pac J Ophthalmol](https://pubmed.ncbi.nlm.nih.gov/30043556/)). Conversely, intentional low-dose subthreshold micropulse macular laser stimulates protective retinal pigment epithelial responses below the thermal coagulation threshold rather than causing retinal damage ([Scholz et al., 2017, Adv Ther](https://pubmed.ncbi.nlm.nih.gov/28540655/)).",
+      "field_first_primary_year": 1983,
+      "field_consensus_year": 1992,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Peat asserted this bare warning in aging-eyes (2001-2007, Wayback 2007-12-29). More than a decade earlier, experimental and optical studies had already established precise sub-micron corneal ablation ([Trokel et al., 1983, Am J Ophthalmol](https://pubmed.ncbi.nlm.nih.gov/6660257/); [Puliafito et al., 1985, Ophthalmology](https://pubmed.ncbi.nlm.nih.gov/4034169/)) and complete corneal attenuation of <300-nm radiation preventing intraocular phototoxicity ([Lubatschowski & Kermani, 1992, Ophthalmologe](https://pubmed.ncbi.nlm.nih.gov/1600320/)), and subsequent clinical trials ([Eydelman et al., 2017, JAMA Ophthalmol](https://pubmed.ncbi.nlm.nih.gov/27893066/)) and subthreshold macular laser meta-analyses ([Li et al., 2022, Photodiagnosis Photodyn Ther](https://pubmed.ncbi.nlm.nih.gov/35636735/)) further refuted his blanket claims.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Trokel et al., 1983, Am J Ophthalmol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6660257/",
+          "doi": "10.1016/s0002-9394(14)71911-7",
+          "pmid": "6660257",
+          "pub_year": 1983,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Foundational study demonstrating non-thermal photochemical ablative photodecomposition of cornea at 193 nm (~1 um per J/cm2) without adjacent thermal damage.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Puliafito et al., 1985, Ophthalmology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/4034169/",
+          "doi": "10.1016/s0161-6420(85)33962-3",
+          "pmid": "4034169",
+          "pub_year": 1985,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Showed 193-nm excimer corneal stromal absorption is 10x higher than 248 nm with only a 0.1-0.3 um adjacent damage zone.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lubatschowski & Kermani, 1992, Ophthalmologe",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1600320/",
+          "doi": null,
+          "pmid": "1600320",
+          "pub_year": 1992,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Optical transmission study showing zero corneal transmission below 300 nm during 193-nm excimer ablation and no phototoxic risk to pigmented intraocular structures.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Arevalo, 2004, Curr Opin Ophthalmol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15118504/",
+          "doi": "10.1097/01.icu.0000120674.27548.9c",
+          "pmid": "15118504",
+          "pub_year": 2004,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Clinical review showing serious retinal complications after LASIK are rare (0.08-0.36% RRD in large myopic cohorts).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Eydelman et al., 2017, JAMA Ophthalmol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27893066/",
+          "doi": "10.1001/jamaophthalmol.2016.4587",
+          "pmid": "27893066",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "FDA PROWL-1 and PROWL-2 prospective LASIK trials (N=574) identifying dry eye and optical halos—not intense intraocular inflammation or macular injury—as main postoperative symptoms.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Grzybowski & Kanclerz, 2018, Asia Pac J Ophthalmol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30043556/",
+          "doi": "10.22608/APO.2018275",
+          "pmid": "30043556",
+          "pub_year": 2018,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Review finding no convincing evidence linking Nd:YAG capsulotomy overall to increased retinal detachment, attributing high-energy risk to anterior hyaloid mechanical damage.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Scholz et al., 2017, Adv Ther",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28540655/",
+          "doi": "10.1007/s12325-017-0559-y",
+          "pmid": "28540655",
+          "pub_year": 2017,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Review showing subthreshold micropulse laser safely treats foveal/macular disorders without thermal retinal damage.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Li et al., 2022, Photodiagnosis Photodyn Ther",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35636735/",
+          "doi": "10.1016/j.pdpdt.2022.102931",
+          "pmid": "35636735",
+          "pub_year": 2022,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Meta-analysis of 11 studies (834 eyes) confirming zero serious retinal side effects from subthreshold micropulse macular laser therapy.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(LASIK[tiab] AND (\"retinal\"[ti] OR \"macular\"[ti] OR \"macula\"[ti]) AND (\"excimer\"[tiab] OR \"safety\"[tiab] OR \"complications\"[tiab])) OR (\"excimer laser\"[tiab] AND 193[tiab] AND (cornea[tiab] AND retina[tiab]))",
+          "result_count": 8,
+          "summary": "Retrieved Arevalo 2004 retinal LASIK review (PMID 15118504) and post-LASIK retinal complication cohorts."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "((\"Nd:YAG\"[ti] OR \"YAG laser\"[ti]) AND capsulotomy[ti] AND (\"macular edema\"[tiab] OR \"retinal\"[tiab]) AND (review[pt] OR meta-analysis[pt])) OR (\"diffuse lamellar keratitis\"[ti] AND LASIK[tiab] AND review[pt]) OR (\"subthreshold\"[ti] AND \"micropulse\"[ti] AND laser[ti] AND retina*[tiab] AND review[pt])",
+          "result_count": 8,
+          "summary": "Retrieved Grzybowski & Kanclerz 2018 YAG review (PMID 30043556), Scholz 2017 (PMID 28540655), and Li 2022 meta-analysis (PMID 35636735)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Eydelman[au] AND LASIK[ti] AND 2017[dp]) OR (Trokel[au] AND excimer[ti] AND cornea[ti] AND 1983[dp]) OR (\"193 nm\"[tiab] AND \"excimer laser\"[tiab] AND (penetration[tiab] OR absorption[tiab] OR retinal[tiab]) AND cornea[tiab])",
+          "result_count": 6,
+          "summary": "Retrieved Trokel 1983 (PMID 6660257), Puliafito 1985 (PMID 4034169), and Lubatschowski & Kermani 1992 (PMID 1600320)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Eydelman[au] AND \"Laser In Situ Keratomileusis\"[ti]",
+          "result_count": 2,
+          "summary": "Retrieved FDA PROWL-1/PROWL-2 clinical outcomes publication Eydelman et al. 2017 (PMID 27893066)."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "site:fda.gov LASIK \"risks\" OR \"retinal\" OR \"inflammation\" medical devices",
+          "result_count": 12,
+          "summary": "Confirmed FDA LASIK risk guidance highlights dry eye, visual aberrations, flap complications, and rare corneal haze/iritis rather than universal retinal phototoxicity."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-1044",
+      "proposed_mechanism": "Polyunsaturated oils act pharmacologically as immunosuppressants that can transiently quiet immunological skin symptoms (eczema, psoriasis) while promoting inflammation and UV photosensitization.",
+      "phenomenon_status": "refuted",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat's bare thesis classifying all polyunsaturated fatty acids (PUFAs) as non-nutritive, broadly toxic, UV-photosensitizing immunosuppressants comparable to carcinogenic coal tar is refuted across cutaneous biochemistry, clinical dermatology trials, and photobiology, although two narrow empirical elements resemble his critique. First, linoleic acid (18:2n-6) is not merely a drug-like irritant: it is an essential structural nutrient esterified into stratum corneum acylceramides that is strictly required to maintain the epidermal water-permeability barrier, and essential fatty acid deficiency directly induces barrier disruption and dermatitis ([Wertz et al., 1983, Biochim Biophys Acta](https://pubmed.ncbi.nlm.nih.gov/6615869/)). Second, while Peat's skepticism toward oral n-6 gamma-linolenic acid oils for eczema aligns with a Cochrane meta-analysis of 27 RCTs (N=1,596) showing oral evening primrose oil and borage oil offer no clinical benefit over placebo for atopic eczema ([Bamford et al., 2013, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/23633319/)), a meta-analysis of 10 RCTs (N=560) found oral omega-3 PUFAs significantly reduced psoriasis PASI scores (-1.58, p<0.001), erythema, and scaling without broad systemic toxicity ([Clark et al., 2019, Clin Rheumatol](https://pubmed.ncbi.nlm.nih.gov/30778861/)). Third, PUFAs do not uniformly sensitize skin to ultraviolet light: although high dietary omega-6 corn oil (12%) enhanced post-initiation UV photocarcinogenesis in hairless mice, omega-3 menhaden oil inhibited UV tumorigenesis ([Black et al., 1992, Photochem Photobiol](https://pubmed.ncbi.nlm.nih.gov/1502263/)), and controlled human trials demonstrate that oral omega-3 EPA provides active photoprotection by abrogating UV-induced photoimmunosuppression ([Pilkington et al., 2014, Photodermatol Photoimmunol Photomed](https://pubmed.ncbi.nlm.nih.gov/24283330/)). Finally, Peat's analogy to carcinogenic therapeutic coal tar is contradicted by a cohort study of 13,200 psoriasis and eczema patients showing topical coal tar carried no increased risk of skin cancer (HR 1.09, 95% CI 0.69-1.72) or non-skin cancer (HR 0.92, 95% CI 0.78-1.09) ([Roelofzen et al., 2010, J Invest Dermatol](https://pubmed.ncbi.nlm.nih.gov/20016499/)).",
+      "mechanism_rationale": "Peat's proposed mechanism—that polyunsaturated vegetable oils operate uniformly as non-nutritive immunosuppressive drugs that promote inflammation and UV photosensitization—conflates opposing omega-6 and omega-3 lipid pathways and overlooks structural lipid biochemistry. Linoleic acid is incorporated directly into epidermal omega-hydroxyacylceramides essential for lamellar barrier integrity rather than acting solely via immunosuppression ([Wertz et al., 1983, Biochim Biophys Acta](https://pubmed.ncbi.nlm.nih.gov/6615869/)). In human UV-challenge RCTs, dietary omega-3 EPA raises the dermal EPA:arachidonic acid ratio, lowers pro-inflammatory PGE2:PGE3 and 12-HETE:12-HEPE ratios after UV exposure, and protects rather than suppresses cutaneous cell-mediated immunity against UV photoimmunosuppression ([Pilkington et al., 2014, Mol Nutr Food Res](https://pubmed.ncbi.nlm.nih.gov/24311515/); [Pilkington et al., 2014, Photodermatol Photoimmunol Photomed](https://pubmed.ncbi.nlm.nih.gov/24283330/)). Only excess omega-6 corn oil in rodent models exhibited post-initiation UV tumor promotion ([Black et al., 1992, Photochem Photobiol](https://pubmed.ncbi.nlm.nih.gov/1502263/)).",
+      "field_first_primary_year": 1983,
+      "field_consensus_year": 2013,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Peat advanced this bare critique in membranes (1993-2010, Wayback 2010-01-20). Linoleic acid's essential structural role in epidermal acylceramides was already established in 1983 ([Wertz et al., 1983, Biochim Biophys Acta](https://pubmed.ncbi.nlm.nih.gov/6615869/)), and opposite effects of omega-6 versus omega-3 PUFAs on murine photocarcinogenesis were reported in 1992 ([Black et al., 1992, Photochem Photobiol](https://pubmed.ncbi.nlm.nih.gov/1502263/)). Subsequent clinical syntheses confirmed lack of eczema efficacy for oral EPO/borage oil ([Bamford et al., 2013, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/23633319/)) while refuting universal PUFA UV-toxicity and dermatologic coal-tar carcinogenicity ([Roelofzen et al., 2010, J Invest Dermatol](https://pubmed.ncbi.nlm.nih.gov/20016499/); [Pilkington et al., 2014, Mol Nutr Food Res](https://pubmed.ncbi.nlm.nih.gov/24311515/)). Dermatology never adopted Peat's blanket classification of PUFAs as toxic non-nutritive immunosuppressants.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Wertz et al., 1983, Biochim Biophys Acta",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6615869/",
+          "doi": "10.1016/0005-2760(83)90058-9",
+          "pmid": "6615869",
+          "pub_year": 1983,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Established that esterified linoleic acid in epidermal acylceramides is structurally essential for the skin water barrier and replaced by oleate in EFA deficiency.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bamford et al., 2013, Cochrane Database Syst Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23633319/",
+          "doi": "10.1002/14651858.CD004416.pub2",
+          "pmid": "23633319",
+          "pub_year": 2013,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Cochrane meta-analysis (27 RCTs, N=1,596) showing oral evening primrose and borage oil (GLA) are no more effective than placebo for atopic eczema, with only mild GI side effects.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Clark et al., 2019, Clin Rheumatol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30778861/",
+          "doi": "10.1007/s10067-019-04456-x",
+          "pmid": "30778861",
+          "pub_year": 2019,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Meta-analysis of 10 RCTs (N=560) finding omega-3 PUFA supplementation significantly improves psoriasis PASI score (-1.58), erythema, and scaling.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Black et al., 1992, Photochem Photobiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1502263/",
+          "doi": "10.1111/j.1751-1097.1992.tb02147.x",
+          "pmid": "1502263",
+          "pub_year": 1992,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Hairless mouse UV study showing high omega-6 corn oil promoted UV skin tumors post-initiation, whereas high omega-3 menhaden oil inhibited UV carcinogenesis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Pilkington et al., 2014, Mol Nutr Food Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24311515/",
+          "doi": "10.1002/mnfr.201300405",
+          "pmid": "24311515",
+          "pub_year": 2014,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Double-blind human RCT (N=79) showing oral EPA shifted dermal eicosanoids away from pro-inflammatory PGE2 and 12-HETE during UVR challenge.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Pilkington et al., 2014, Photodermatol Photoimmunol Photomed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24283330/",
+          "doi": "10.1111/phpp.12091",
+          "pmid": "24283330",
+          "pub_year": 2014,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Review of human in vivo photoprotection RCTs showing omega-3 PUFAs abrogate UV-induced cutaneous photoimmunosuppression rather than causing UV photosensitization.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Roelofzen et al., 2010, J Invest Dermatol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20016499/",
+          "doi": "10.1038/jid.2009.389",
+          "pmid": "20016499",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Large cohort (N=13,200 psoriasis/eczema patients) showing dermatologic coal tar treatment did not increase skin cancer (HR 1.09) or non-skin malignancies (HR 0.92).",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Bamford[au] AND \"evening primrose\"[tiab] AND eczema[tiab]) OR (\"essential fatty acid\"[ti] AND (skin[ti] OR epidermal[ti] OR barrier[ti]) AND linoleic[tiab]) OR (Rhodes[au] AND \"eicosapentaenoic\"[tiab] AND ultraviolet[tiab]) OR (Black[au] AND \"polyunsaturated\"[tiab] AND photocarcinogenesis[tiab])",
+          "result_count": 8,
+          "summary": "Retrieved Bamford 2013 Cochrane eczema review (PMID 23633319) and Wertz 1983 epidermal acylceramide linoleate study (PMID 6615869)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "((\"omega-3\"[ti] OR \"polyunsaturated\"[ti]) AND psoriasis[ti] AND (meta-analysis[pt] OR systematic[sb])) OR (\"coal tar\"[ti] AND (carcinogen*[tiab] OR cancer[tiab]) AND (psoriasis[tiab] OR eczema[tiab]) AND (review[pt] OR cohort[tiab])) OR (Pilkington[au] AND \"omega-3\"[tiab] AND ultraviolet[tiab])",
+          "result_count": 8,
+          "summary": "Retrieved Clark 2019 omega-3 psoriasis meta-analysis (PMID 30778861), Roelofzen 2010 coal tar cohort (PMID 20016499), and Pilkington 2014 photoimmunosuppression review (PMID 24283330)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Pilkington[au] AND \"eicosapentaenoic\"[tiab] AND 2013[dp]) OR (Black[au] AND \"omega-6\"[tiab] AND photocarcinogenesis[tiab])",
+          "result_count": 4,
+          "summary": "Retrieved Black 1992 hairless mouse omega-6 vs omega-3 photocarcinogenesis study (PMID 1502263) and Pilkington 2014 human EPA UVR RCT (PMID 24311515)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0870",
+      "proposed_mechanism": "Lens epithelial cells convert free fatty acids into inflammatory eicosanoids and lipid peroxidation products, while UV light and intestinal endotoxin elevate respiratory-blocking nitric oxide.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "Primary ophthalmology confirms several of Peat's cataractogenic oxidative factors while qualifying or refuting others in humans. Oxidative stress—particularly hydrogen peroxide (H2O2), glutathione (GSH) depletion, lens protein sulfhydryl oxidation, and membrane lipid peroxidation—is firmly established as a central driver of cataractogenesis ([Spector, 1995, FASEB J](https://pubmed.ncbi.nlm.nih.gov/7672510/); [Truscott, 2005, Exp Eye Res](https://pubmed.ncbi.nlm.nih.gov/15862178/); [Beachy et al., 1987, Photochem Photobiol](https://pubmed.ncbi.nlm.nih.gov/3602115/)). Ocular UVB radiation is causally associated with cortical cataract across 22 epidemiological studies ([McCarty & Taylor, 2002, Dev Ophthalmol](https://pubmed.ncbi.nlm.nih.gov/12061276/)), and animal models confirm that UVB elevates corneal/aqueous nitric oxide and peroxynitrite ([Cejková et al., 2005, Histol Histopathol](https://pubmed.ncbi.nlm.nih.gov/15736051/)) and that excessive NO impairs lens cytochrome c oxidase and ATP in hereditary UPL rat cataracts ([Nagai & Ito, 2007, Toxicology](https://pubmed.ncbi.nlm.nih.gov/17936468/)). However, human clinical evidence diverges from Peat's broader claims on dietary PUFAs, zinc, and intestinal endotoxin: while one Nurses' Health Study subgroup (N=440) linked higher 18-carbon linoleic and linolenic acid intake to nuclear opacity (OR 2.2; [Lu et al., 2005, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/15817851/)), the prospective Blue Mountains Eye Study (N=1,988) found higher dietary omega-3 PUFA intake significantly reduced 5-year incident nuclear cataract (OR 0.58, p-trend=0.027; [Townend et al., 2007, Am J Ophthalmol](https://pubmed.ncbi.nlm.nih.gov/17459316/)). Similarly, the multicenter AREDS randomized trial (N=4,629, 6.3-year follow-up) administered 80 mg/day zinc without increasing lens opacities or cataract surgery ([AREDS Research Group, 2001, Arch Ophthalmol](https://pubmed.ncbi.nlm.nih.gov/11594943/)), leaving Peat's anecdotal 500-600 mg megadose reports unproven, and neither intestinal endotoxin nor acetylcholine-induced NO is an established cause of human cataract.",
+      "mechanism_rationale": "Peat's mechanism is partially corroborated in experimental lens models: lens epithelial cells can convert arachidonic acid into inflammatory eicosanoids (specifically lipoxygenase-derived LTB4; [Lonchampt et al., 1983, Prostaglandins Leukot Med](https://pubmed.ncbi.nlm.nih.gov/6304781/)), light triggers lens lipid photoperoxidation ([Beachy et al., 1987, Photochem Photobiol](https://pubmed.ncbi.nlm.nih.gov/3602115/)), repeated corneal UVB raises rabbit aqueous NO and peroxynitrite ([Cejková et al., 2005, Histol Histopathol](https://pubmed.ncbi.nlm.nih.gov/15736051/)), and excess NO inhibits cytochrome c oxidase and ATP in UPL rat lenses ([Nagai & Ito, 2007, Toxicology](https://pubmed.ncbi.nlm.nih.gov/17936468/)). However, Peat's own explicitly cited UV-NO source ([Chaudhry et al., 1993, Photochem Photobiol](https://pubmed.ncbi.nlm.nih.gov/8284321/)) directly contradicts his mechanism by showing NOS inhibitors (L-NMMA, N-amino-L-arginine) did not block UV photovasorelaxation in rabbit aorta. Furthermore, mainstream human nuclear cataract pathophysiology centers on a middle-age internal diffusion barrier depleting nuclear GSH coupled with elevated intraocular oxygen exposure (such as after vitrectomy; [Truscott, 2005, Exp Eye Res](https://pubmed.ncbi.nlm.nih.gov/15862178/); [Holekamp et al., 2005, Am J Ophthalmol](https://pubmed.ncbi.nlm.nih.gov/15733992/)), rather than intestinal endotoxin or systemic PUFA-prostaglandin inhibition of lens respiration.",
+      "field_first_primary_year": 1983,
+      "field_consensus_year": 2005,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Peat assembled this thesis in transparency-cataracts (1997-2007, Wayback 2007-12-29) and cataracts-water-energy-light-aging. Its confirmed core—H2O2/oxidative stress, lipid peroxidation, lens eicosanoid synthesis, and UVB cataractogenesis—was already established ophthalmology from 1983-2002 ([Lonchampt et al., 1983, Prostaglandins Leukot Med](https://pubmed.ncbi.nlm.nih.gov/6304781/); [Spector, 1995, FASEB J](https://pubmed.ncbi.nlm.nih.gov/7672510/); [McCarty & Taylor, 2002, Dev Ophthalmol](https://pubmed.ncbi.nlm.nih.gov/12061276/)), whereas his idiosyncratic additions regarding intestinal endotoxin, universal PUFA toxicity, and zinc-induced cataracts never gained clinical consensus.",
+      "own_source_contradiction_note": "[SRC-2760] Chaudhry et al. (1993, Photochem Photobiol, PMID 8284321) directly contradicts Peat's explicit mechanistic claim that 'Ultraviolet light powerfully stimulates the formation of nitric oxide (Chaudhry, et al., 1993)': Chaudhry et al. tested rabbit aorta rings (not ocular tissue) and found that two nitric oxide synthase inhibitors (L-NMMA and N-amino-L-arginine) did NOT alter UV-induced photovasorelaxation.",
+      "evidence": [
+        {
+          "citation_label": "Spector, 1995, FASEB J",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7672510/",
+          "doi": null,
+          "pmid": "7672510",
+          "pub_year": 1995,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Foundational review establishing H2O2 and oxidative damage to lens epithelial cells, membrane pumps, ATP, lipids, and proteins as major cataract drivers.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Truscott, 2005, Exp Eye Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15862178/",
+          "doi": "10.1016/j.exer.2004.12.007",
+          "pmid": "15862178",
+          "pub_year": 2005,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Landmark review showing human age-related nuclear cataract is driven by oxidation following onset of an internal GSH diffusion barrier rather than external systemic toxins.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "McCarty & Taylor, 2002, Dev Ophthalmol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12061276/",
+          "doi": "10.1159/000060807",
+          "pmid": "12061276",
+          "pub_year": 2002,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Epidemiologic synthesis of 22 studies meeting causality criteria linking ocular UV-B exposure to cortical cataract.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Holekamp et al., 2005, Am J Ophthalmol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15733992/",
+          "doi": "10.1016/j.ajo.2004.09.046",
+          "pmid": "15733992",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Human intraoperative oxygen-sensor study showing vitrectomy elevates perilenticular oxygen tension ~8-fold, driving oxidative nuclear cataract.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lu et al., 2005, Am J Clin Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15817851/",
+          "doi": "10.1093/ajcn/81.4.773",
+          "pmid": "15817851",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Nurses' Health Study subgroup (N=440) associating higher 18-carbon linoleic/linolenic acid intake with nuclear opacity (OR 2.2), with no link to cortical or PSC cataract.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Townend et al., 2007, Am J Ophthalmol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17459316/",
+          "doi": "10.1016/j.ajo.2007.03.006",
+          "pmid": "17459316",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Blue Mountains Eye Study (N=1,988) finding higher dietary omega-3 PUFA intake reduced 5-year incident nuclear cataract (OR 0.58, p-trend=0.027).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "AREDS Research Group, 2001, Arch Ophthalmol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11594943/",
+          "doi": "10.1001/archopht.119.10.1439",
+          "pmid": "11594943",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Multicenter RCT (N=4,629, 6.3 years) demonstrating high-dose antioxidants and 80 mg/day zinc did not increase cataract incidence or progression.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Nagai & Ito, 2007, Toxicology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17936468/",
+          "doi": "10.1016/j.tox.2007.09.002",
+          "pmid": "17936468",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "UPL rat cataract model showing excess NO inhibits lens cytochrome c oxidase, lowering ATP and elevating Ca2+.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Cejková et al., 2005, Histol Histopathol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15736051/",
+          "doi": "10.14670/HH-20.467",
+          "pmid": "15736051",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Rabbit corneal UVB irradiation upregulated NOS1-3, nitrotyrosine, and MDA while elevating aqueous humor NO metabolites.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Chaudhry et al., 1993, Photochem Photobiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8284321/",
+          "doi": "10.1111/j.1751-1097.1993.tb04949.x",
+          "pmid": "8284321",
+          "pub_year": 1993,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's own cited paper: showed NOS inhibitors L-NMMA and N-amino-L-arginine did NOT alter UV-induced photovasorelaxation in rabbit aorta.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lonchampt et al., 1983, Prostaglandins Leukot Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6304781/",
+          "doi": "10.1016/0262-1746(83)90050-1",
+          "pmid": "6304781",
+          "pub_year": 1983,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Demonstrated lipoxygenase-mediated LTB4 synthesis from arachidonate in cultured bovine lens epithelial cells.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Beachy et al., 1987, Photochem Photobiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3602115/",
+          "doi": "10.1111/j.1751-1097.1987.tb07399.x",
+          "pmid": "3602115",
+          "pub_year": 1987,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Showed light-induced lipid peroxidation (MDA) in organ-cultured rat lenses, preventable by aspirin.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Truscott[au] AND \"Age-related nuclear cataract\"[ti] AND 2005[dp]) OR (AREDS[tiab] AND zinc[tiab] AND cataract[tiab] AND 2001[dp])",
+          "result_count": 3,
+          "summary": "Retrieved Truscott 2005 review (PMID 15862178) and AREDS Report No. 9 RCT (PMID 11594943)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Beebe[au] AND oxygen[ti] AND cataract[ti]) OR (Spector[au] AND \"Oxidative stress-induced cataract\"[ti]) OR (McCarty[au] AND Taylor[au] AND ultraviolet[ti] AND cataracts[ti]) OR (Lu[au] AND \"lens opacities\"[ti] AND fat[ti]) OR (Townend[au] AND cataract[ti] AND \"fatty\"[tiab])",
+          "result_count": 8,
+          "summary": "Retrieved Spector 1995 (PMID 7672510), McCarty & Taylor 2002 (PMID 12061276), Holekamp et al. 2005 (PMID 15733992), Lu et al. 2005 (PMID 15817851), and Townend et al. 2007 (PMID 17459316)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0866",
+      "proposed_mechanism": "Surface oxidative energy metabolism and the actin-myosin cytoskeletal framework establish electrical gradients that drive rapid electroosmotic nutrient circulation, continual protein turnover, active reversible hydration during accommodation, and paracrine emissions.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "Modern lens physiology confirms Peat's overarching point that the ocular lens is a living, dynamic organ with an active internal pole-to-equator fluid microcirculation ([Mathias & Rae, 2004, Exp Eye Res](https://pubmed.ncbi.nlm.nih.gov/15106948/); [Mathias et al., 2007, J Membr Biol](https://pubmed.ncbi.nlm.nih.gov/17568975/)), and 14C bomb-pulse mass spectrometry confirmed measurable carbon turnover specifically in the water-soluble fraction of adult human nuclear proteins ([Stewart et al., 2013, Mol Vis](https://pubmed.ncbi.nlm.nih.gov/23441119/)). However, four major sub-claims are contradicted by primary human and vertebrate evidence: (1) Peat's claim that mainstream researchers in 2013 still treat the lens as lifeless 'like a toenail' is a strawman—his own cited review already declared that 'today we know the lens is a living, dynamic organ' ([Mathias & Rae, 2004, Exp Eye Res](https://pubmed.ncbi.nlm.nih.gov/15106948/)); (2) mature lens core fiber cells undergo programmed elimination of nuclei and mitochondria to create an organelle-free zone necessary for optical clarity ([Bassnett, 2009, Exp Eye Res](https://pubmed.ncbi.nlm.nih.gov/18840431/); [Shestopalov & Bassnett, 2000, J Cell Sci](https://pubmed.ncbi.nlm.nih.gov/10806102/)), and bulk water-insoluble nuclear crystallins exhibit zero lifetime carbon turnover ([Lynnerup et al., 2008, PLoS One](https://pubmed.ncbi.nlm.nih.gov/18231610/); [Stewart et al., 2013, Mol Vis](https://pubmed.ncbi.nlm.nih.gov/23441119/)); (3) in vivo 3D MRI and Scheimpflug imaging of healthy human subjects show human lens volume remains constant during accommodation, contradicting rapid accommodative fluid expulsion ([Hermans et al., 2009, Invest Ophthalmol Vis Sci](https://pubmed.ncbi.nlm.nih.gov/18676625/)); and (4) optic nerve regeneration following lens injury is driven by infiltrating macrophages secreting oncomodulin rather than tonic paracrine signaling by healthy lens cells ([Yin et al., 2006, Nat Neurosci](https://pubmed.ncbi.nlm.nih.gov/16699509/)).",
+      "mechanism_rationale": "Although metabolically active equatorial epithelial cells do power internal lens homeostasis, four of Peat's five proposed mechanisms are contradicted by modern ocular biophysics. First, internal pole-to-equator lens microcirculation is driven by spatially segregated membrane Na+/K+-ATPase pumps, fiber-cell Na+ leak channels, gap junctions (Cx46/Cx50), and aquaporin water channels generating osmotic and hydrostatic pressure gradients—not actin-myosin cytoskeletal electroosmosis ([Mathias et al., 2007, J Membr Biol](https://pubmed.ncbi.nlm.nih.gov/17568975/)). Second, adult human accommodation operates via Helmholtz elastic deformation of an incompressible lens at constant volume rather than active reversible hydration/dehydration ([Hermans et al., 2009, Invest Ophthalmol Vis Sci](https://pubmed.ncbi.nlm.nih.gov/18676625/)). Third, mature central lens fibers are anucleated and lack mitochondria ([Bassnett, 2009, Exp Eye Res](https://pubmed.ncbi.nlm.nih.gov/18840431/)), and Stewart et al. ([2013, Mol Vis](https://pubmed.ncbi.nlm.nih.gov/23441119/)) explicitly concluded that adult human lens nuclei do not behave as a syncytium. Fourth, lens-injury-induced retinal ganglion cell regeneration is mediated by inflammatory macrophage-derived oncomodulin rather than normal lens paracrine emissions ([Yin et al., 2006, Nat Neurosci](https://pubmed.ncbi.nlm.nih.gov/16699509/)).",
+      "field_first_primary_year": 1997,
+      "field_consensus_year": 2007,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Peat asserted this lens-vitality thesis in transparency-cataracts (1997-2007, Wayback 2007-12-29) and expanded it in cataracts-water-energy-light-aging (citing papers through 2013). The confirmed phenomenon—active pole-to-equator internal lens microcirculation in a living organ—was already established physiology developed by Mathias, Rae, and colleagues prior to Peat's articles ([Mathias & Rae, 2004, Exp Eye Res](https://pubmed.ncbi.nlm.nih.gov/15106948/); [Mathias et al., 2007, J Membr Biol](https://pubmed.ncbi.nlm.nih.gov/17568975/)), while his idiosyncratic additions (actin-myosin electroosmosis, retained core nuclei, and accommodative fluid volume shifts) were contradicted by human imaging and 14C dating.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Mathias & Rae, 2004, Exp Eye Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15106948/",
+          "doi": "10.1016/j.exer.2003.07.001",
+          "pmid": "15106948",
+          "pub_year": 2004,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Confirms mainstream ophthalmology already viewed the lens as a living, dynamic homeostatic organ with active local ion/fluid transport.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Mathias et al., 2007, J Membr Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17568975/",
+          "doi": "10.1007/s00232-007-9019-y",
+          "pmid": "17568975",
+          "pub_year": 2007,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_mechanism",
+          "notes": "Landmark review detailing how membrane ion pumps, leak channels, gap junctions, and water channels—not actin-myosin electroosmosis—drive the internal lens microcirculation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bassnett, 2009, Exp Eye Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18840431/",
+          "doi": "10.1016/j.exer.2008.08.017",
+          "pmid": "18840431",
+          "pub_year": 2009,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_mechanism",
+          "notes": "Establishes programmed elimination of nuclei and organelles in central lens fiber cells to form an organelle-free zone required for optical transparency.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Shestopalov & Bassnett, 2000, J Cell Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10806102/",
+          "doi": "10.1242/jcs.113.11.1913",
+          "pmid": "10806102",
+          "pub_year": 2000,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Demonstrated protein-permeable core cell fusions in developing lenses while explicitly noting central core fibers are anucleated and metabolically quiescent.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lynnerup et al., 2008, PLoS One",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18231610/",
+          "doi": "10.1371/journal.pone.0001529",
+          "pmid": "18231610",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "14C bomb-pulse dating of human lens crystallins demonstrating absence of bulk carbon turnover throughout life.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Stewart et al., 2013, Mol Vis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23441119/",
+          "doi": null,
+          "pmid": "23441119",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Confirmed younger carbon specifically in water-soluble adult human nuclear proteins, while water-insoluble crystallins showed zero turnover and human nuclei did not behave as a syncytium.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hermans et al., 2009, Invest Ophthalmol Vis Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18676625/",
+          "doi": "10.1167/iovs.08-2124",
+          "pmid": "18676625",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Human in vivo 3D MRI and Scheimpflug study confirming human lens volume remains constant during accommodation (incompressible Helmholtz elastic deformation).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Yin et al., 2006, Nat Neurosci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16699509/",
+          "doi": "10.1038/nn1701",
+          "pmid": "16699509",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Identified macrophage-derived oncomodulin—not normal lens paracrine secretions—as the signal driving retinal ganglion cell axon regeneration after intraocular/lens injury.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Mathias[au] AND Kistler[au] AND Donaldson[au] AND \"lens circulation\"[ti]) OR (Lynnerup[au] AND \"radiocarbon\"[tiab] AND lens[tiab]) OR (Bassnett[au] AND \"organelle\"[ti] AND lens[ti]) OR (Hermans[au] AND \"lens volume\"[tiab] AND accommodation[tiab]) OR (Yin[au] AND oncomodulin[tiab] AND \"lens injury\"[tiab])",
+          "result_count": 6,
+          "summary": "Retrieved Mathias et al. 2007 (PMID 17568975), Bassnett 2009 (PMID 18840431), Lynnerup et al. 2008 (PMID 18231610), and Hermans et al. 2009 (PMID 18676625)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Yin[au] AND oncomodulin[ti] AND 2006[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Yin et al. 2006 Nature Neuroscience paper identifying macrophage-derived oncomodulin (PMID 16699509)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0867",
+      "proposed_mechanism": "Decreasing cellular ATP and energy charge randomizes ordered intracellular water (detectable by MRI before opacity), disrupts longitudinal electroosmotic nutrient streaming, swaps Mg for Ca, activates crystallin proteolysis, and drives protein/collagen cross-linking.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "Mainstream cataract research confirms several descriptive observations in Peat's thesis while refuting his overarching claims of metabolic reversibility and unified swollen-yet-stiff pathology. Consistent with Peat, age-related cataract is biologically distinct from normal lens aging ([Truscott, 2005, Exp Eye Res](https://pubmed.ncbi.nlm.nih.gov/15862178/); [Michael & Bron, 2011, Philos Trans R Soc Lond B Biol Sci](https://pubmed.ncbi.nlm.nih.gov/21402586/)); experimental osmotic/cortical cataracts do exhibit early MRI T1/T2 prolongation prior to visible opacity ([Mori, 1993, Nippon Ganka Gakkai Zasshi](https://pubmed.ncbi.nlm.nih.gov/8256667/)), epithelial ATP/Na+,K+-ATPase impairment, Ca2+ and Na+ influx, K+ loss, and proteolysis ([Spector, 1995, FASEB J](https://pubmed.ncbi.nlm.nih.gov/7672510/); [Nagai & Ito, 2007, Toxicology](https://pubmed.ncbi.nlm.nih.gov/17936468/)); and advanced nuclear cataracts exhibit dramatic protein cross-linking and mechanical stiffening ([Heys & Truscott, 2008, Exp Eye Res](https://pubmed.ncbi.nlm.nih.gov/18289531/)). However, two central assertions are refuted: first, established human age-related cataracts are NOT reversible by restoring metabolic energy—surgical lens extraction remains the only proven curative treatment worldwide ([Liu et al., 2017, Lancet](https://pubmed.ncbi.nlm.nih.gov/28242111/); [Spector, 1995, FASEB J](https://pubmed.ncbi.nlm.nih.gov/7672510/)), while experimental anti-aggregation compounds like lanosterol remain strictly preclinical ([Lyu et al., 2021, NPJ Regen Med](https://pubmed.ncbi.nlm.nih.gov/34599192/)). Second, Peat conflates fundamentally distinct cataract subtypes: cortical cataracts involve membrane permeability failure and localized osmotic swelling without marked nuclear stiffening, whereas nuclear cataracts involve homogeneous oxidative protein cross-linking and hardening without osmotic swelling ([Heys & Truscott, 2008, Exp Eye Res](https://pubmed.ncbi.nlm.nih.gov/18289531/); [Michael & Bron, 2011, Philos Trans R Soc Lond B Biol Sci](https://pubmed.ncbi.nlm.nih.gov/21402586/)).",
+      "mechanism_rationale": "While ATP depletion, pump failure, and Ca2+-activated proteolysis occur in experimental and cortical cataracts, Peat's unifying biophysical mechanism fails on four established physiological facts. First, the avascular lens core lacks mitochondria and normally depends on anaerobic glycolysis in a physiologically hypoxic milieu; excessive intraocular oxygen exposure (e.g., after vitrectomy), NOT impaired oxidative respiration, drives oxidative nuclear cataractogenesis ([Holekamp et al., 2005, Am J Ophthalmol](https://pubmed.ncbi.nlm.nih.gov/15733992/); [Shui et al., 2006, Invest Ophthalmol Vis Sci](https://pubmed.ncbi.nlm.nih.gov/16565394/)). Second, elevated lactic acid acidifies rather than alkalinizes intracellular pH. Third, MRI T1/T2 prolongation in early sugar/cortical cataract reflects osmotic water accumulation and macromolecular hydration pools ([Mori, 1993, Nippon Ganka Gakkai Zasshi](https://pubmed.ncbi.nlm.nih.gov/8256667/)), not Ling/Drost-Hansen randomization of bulk ordered intracellular water. Fourth, longitudinal lens fluid circulation is driven by membrane ion pumps, gap junctions, and aquaporins rather than electroosmotic streaming ([Mathias et al., 2007, J Membr Biol](https://pubmed.ncbi.nlm.nih.gov/17568975/)).",
+      "field_first_primary_year": 1993,
+      "field_consensus_year": 2011,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Peat formulated this unified energy-deficiency, ordered-water, reversible-cataract thesis across transparency-cataracts (1997-2007, Wayback 2007-12-29) and cataracts-water-energy-light-aging. Mainstream lens biology never adopted this structured-water or metabolic-reversal model, instead establishing hyperoxic/GSH-barrier nuclear oxidation versus osmotic cortical pathology ([Truscott, 2005, Exp Eye Res](https://pubmed.ncbi.nlm.nih.gov/15862178/); [Michael & Bron, 2011, Philos Trans R Soc Lond B Biol Sci](https://pubmed.ncbi.nlm.nih.gov/21402586/)) and surgical extraction as the sole proven therapy for established human cataracts ([Liu et al., 2017, Lancet](https://pubmed.ncbi.nlm.nih.gov/28242111/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Liu et al., 2017, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28242111/",
+          "doi": "10.1016/S0140-6736(17)30544-5",
+          "pmid": "28242111",
+          "pub_year": 2017,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Lancet clinical seminar confirming surgery remains the only established curative treatment for human age-related cataract.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Michael & Bron, 2011, Philos Trans R Soc Lond B Biol Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21402586/",
+          "doi": "10.1098/rstb.2010.0300",
+          "pmid": "21402586",
+          "pub_year": 2011,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Distinguishes homogeneous oxidative/cross-linking nuclear cataracts (driven by GSH barrier) from stepwise membrane-permeability cortical cataracts.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Truscott, 2005, Exp Eye Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15862178/",
+          "doi": "10.1016/j.exer.2004.12.007",
+          "pmid": "15862178",
+          "pub_year": 2005,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Establishes nuclear cataract as distinct from normal aging and driven by loss of nuclear GSH protection against oxidation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Holekamp et al., 2005, Am J Ophthalmol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15733992/",
+          "doi": "10.1016/j.ajo.2004.09.046",
+          "pmid": "15733992",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Demonstrated in humans that vitrectomy sharply elevates perilenticular oxygen tension, linking excessive oxygen rather than impaired oxidative respiration to nuclear cataract.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Shui et al., 2006, Invest Ophthalmol Vis Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16565394/",
+          "doi": "10.1167/iovs.05-1475",
+          "pmid": "16565394",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Mapped intraocular oxygen showing low physiological oxygen around the lens and proportional ROS-linked O2 consumption increases under hyperoxia.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Spector, 1995, FASEB J",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7672510/",
+          "doi": null,
+          "pmid": "7672510",
+          "pub_year": 1995,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Confirms oxidative ATP/pump/hydration collapse in cortical cataract while explicitly stating oxidative lens damage does not appear reversible.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Heys & Truscott, 2008, Exp Eye Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18289531/",
+          "doi": "10.1016/j.exer.2007.12.009",
+          "pmid": "18289531",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Showed marked mechanical stiffening in human nuclear cataracts but not consistently in cortical cataracts.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Mori, 1993, Nippon Ganka Gakkai Zasshi",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8256667/",
+          "doi": null,
+          "pmid": "8256667",
+          "pub_year": 1993,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Confirmed MRI T1/T2 prolongation precedes histological changes in rat galactosemic sugar cataract.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Nagai & Ito, 2007, Toxicology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17936468/",
+          "doi": "10.1016/j.tox.2007.09.002",
+          "pmid": "17936468",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Showed ATP loss and Ca2+-ATPase dysfunction elevating Ca2+ in hereditary UPL rat cataracts.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Mathias et al., 2007, J Membr Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17568975/",
+          "doi": "10.1007/s00232-007-9019-y",
+          "pmid": "17568975",
+          "pub_year": 2007,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_mechanism",
+          "notes": "Establishes ion-pump/gap-junction/aquaporin osmotic microcirculation rather than electroosmosis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lyu et al., 2021, NPJ Regen Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34599192/",
+          "doi": "10.1038/s41536-021-00171-x",
+          "pmid": "34599192",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Confirms surgery remains the only established clinical cataract treatment, with lanosterol strictly at the preclinical/in vitro stage.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Michael[au] AND Bron[au] AND lens[ti] AND 2011[dp]) OR (Beebe[au] AND oxygen[ti] AND \"nuclear cataract\"[tiab]) OR (\"lanosterol\"[tiab] AND cataract[ti] AND (review[pt] OR human[tiab]))",
+          "result_count": 8,
+          "summary": "Retrieved Michael & Bron 2011 (PMID 21402586) and Lyu et al. 2021 lanosterol/surgery review (PMID 34599192)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Liu[au] AND \"Cataracts\"[ti] AND Lancet[ta] AND 2017[dp]) OR (Beebe[au] AND oxygen[ti] AND lens[ti])",
+          "result_count": 3,
+          "summary": "Retrieved Liu et al. 2017 Lancet seminar (PMID 28242111) and Shui et al. 2006 rabbit lens oxygen study (PMID 16565394)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0859",
+      "proposed_mechanism": "Stress and sympathetic catecholamines stimulate pineal melatonin, which directly inhibits ovarian progesterone and thyroid hormone while stimulating estradiol, nitric oxide, cortisol, and nocturnal free-fatty-acid mobilization.",
+      "phenomenon_status": "refuted",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Although darkness (and physical stress in rats; [Lynch et al., 1977, J Neural Transm](https://pubmed.ncbi.nlm.nih.gov/192851/)) stimulates pineal melatonin synthesis, and melatonin mildly lowers core temperature, exerts receptor-subtype-specific vascular actions (MT1 constriction vs. MT2 relaxation; [Doolen et al., 1998, Eur J Pharmacol](https://pubmed.ncbi.nlm.nih.gov/9593596/)), and inhibits thyroid/reproductive activity in certain seasonal animal models ([Karbownik & Lewinski, 2003, Neuro Endocrinol Lett](https://pubmed.ncbi.nlm.nih.gov/14647000/)), Peat's overarching clinical characterization of melatonin as a pro-oxidant, estrogen-stimulating, infertilizing, depressogenic, cancer-mortality-promoting toxin is refuted across modern human trials and endocrinology. First, melatonin and its metabolites act predominantly as potent mitochondria-targeted free-radical scavengers and antioxidants that reduce oxidative and nitrosative stress rather than acting as physiological pro-oxidants ([Reiter et al., 2016, J Pineal Res](https://pubmed.ncbi.nlm.nih.gov/27500468/); [Pérez-González et al., 2017, Biochim Biophys Acta Gen Subj](https://pubmed.ncbi.nlm.nih.gov/28652076/)). Second, rather than causing human infertility, clinical IVF trials show oral melatonin lowers intrafollicular oxidative stress (8-OHdG) and improves oocyte quality and fertilization rates ([Tamura et al., 2008, J Pineal Res](https://pubmed.ncbi.nlm.nih.gov/18339123/)). Third, meta-analyses of randomized trials in solid-tumor cancer patients (10-21 RCTs) report lower 1-year mortality (RR 0.63-0.66) and reduced chemotherapy toxicity with adjuvant melatonin—the opposite of promoting cancer mortality ([Mills et al., 2005, J Pineal Res](https://pubmed.ncbi.nlm.nih.gov/16207291/); [Seely et al., 2012, Integr Cancer Ther](https://pubmed.ncbi.nlm.nih.gov/22019490/)). Fourth, while the antagonist luzindole showed rodent forced-swim activity, the clinically approved melatonergic antidepressant in human psychiatry is agomelatine—an MT1/MT2 melatonin AGONIST (plus 5-HT2C antagonist) effective across 20 RCTs (N=7,460; [Taylor et al., 2014, BMJ](https://pubmed.ncbi.nlm.nih.gov/24647162/)).",
+      "mechanism_rationale": "Peat's proposed causal cascade—melatonin stimulating estradiol and pro-oxidant nitric oxide while suppressing progesterone to drive cancer, depression, and tissue toxicity—runs counter to established molecular endocrinology. In human breast cancer and endocrine models, physiological nocturnal melatonin acts as an anti-estrogenic modulator via MT1 receptors, suppressing ERalpha expression and transcriptional activity, inhibiting estrogen-metabolizing enzymes, and repressing tumor aerobic glycolysis (the Warburg effect); circadian melatonin suppression by light at night promotes rather than prevents hormone-dependent cancer growth ([Hill et al., 2015, Endocr Relat Cancer](https://pubmed.ncbi.nlm.nih.gov/25876649/)). Likewise, melatonin detoxifies reactive nitrogen and oxygen species while downregulating pro-oxidant enzymes ([Reiter et al., 2016, J Pineal Res](https://pubmed.ncbi.nlm.nih.gov/27500468/)), and Peat's own bibliography source ([Hernández-Díaz et al., 2001, Neuroendocrinology](https://pubmed.ncbi.nlm.nih.gov/11244298/)) showed estradiol directly inhibits noradrenergic melatonin synthesis in pinealocytes rather than synergizing with it. Vascularly, melatonin mediates both MT1 vasoconstriction and MT2 vasodilation rather than uniform pathologic vasoconstriction ([Doolen et al., 1998, Eur J Pharmacol](https://pubmed.ncbi.nlm.nih.gov/9593596/)).",
+      "field_first_primary_year": 1998,
+      "field_consensus_year": 2014,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Peat assembled this anti-melatonin thesis across aging-eyes (2001-2007, Wayback 2007-12-29) and water. By 2005-2016, mainstream chronobiology, reproductive endocrinology, oncology, and psychiatry had converged on melatonin's antioxidant, anti-estrogenic/oncostatic, fertility-protective, and MT1/MT2-agonist antidepressant roles ([Mills et al., 2005, J Pineal Res](https://pubmed.ncbi.nlm.nih.gov/16207291/); [Tamura et al., 2008, J Pineal Res](https://pubmed.ncbi.nlm.nih.gov/18339123/); [Taylor et al., 2014, BMJ](https://pubmed.ncbi.nlm.nih.gov/24647162/); [Hill et al., 2015, Endocr Relat Cancer](https://pubmed.ncbi.nlm.nih.gov/25876649/)), leaving Peat's pro-oxidant/estrogenic toxin narrative thoroughly outside scientific consensus.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Reiter et al., 2016, J Pineal Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27500468/",
+          "doi": "10.1111/jpi.12360",
+          "pmid": "27500468",
+          "pub_year": 2016,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_mechanism",
+          "notes": "Comprehensive review establishing melatonin as a potent direct ROS/RNS scavenger and mitochondria-targeted antioxidant that suppresses pro-oxidant enzymes.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Pérez-González et al., 2017, Biochim Biophys Acta Gen Subj",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28652076/",
+          "doi": "10.1016/j.bbagen.2017.06.016",
+          "pmid": "28652076",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Demonstrated radical-trapping and metal-chelating antioxidant cascade of melatonin and its hydroxylated metabolites (4OHM).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hill et al., 2015, Endocr Relat Cancer",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25876649/",
+          "doi": "10.1530/ERC-15-0030",
+          "pmid": "25876649",
+          "pub_year": 2015,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_mechanism",
+          "notes": "Establishes MT1-mediated suppression of ERalpha expression/signaling and Warburg glycolysis by physiological circadian melatonin in human breast cancer.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Tamura et al., 2008, J Pineal Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18339123/",
+          "doi": "10.1111/j.1600-079X.2007.00524.x",
+          "pmid": "18339123",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Controlled human IVF study (N=115) showing oral melatonin (3 mg/day) lowered intrafollicular oxidative stress (8-OHdG) and improved fertilization rates.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Mills et al., 2005, J Pineal Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16207291/",
+          "doi": "10.1111/j.1600-079X.2005.00258.x",
+          "pmid": "16207291",
+          "pub_year": 2005,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Systematic review and meta-analysis of 10 RCTs (N=643) showing adjuvant melatonin reduced 1-year solid-tumor cancer mortality (RR 0.66) without severe adverse events.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Seely et al., 2012, Integr Cancer Ther",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22019490/",
+          "doi": "10.1177/1534735411425484",
+          "pmid": "22019490",
+          "pub_year": 2012,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Meta-analysis of 21 clinical trials finding adjuvant melatonin lowered 1-year cancer mortality (RR 0.63) and reduced chemotherapy toxicity.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Taylor et al., 2014, BMJ",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24647162/",
+          "doi": "10.1136/bmj.g1888",
+          "pmid": "24647162",
+          "pub_year": 2014,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "BMJ meta-analysis of 20 RCTs (N=7,460) demonstrating antidepressant efficacy of agomelatine, an MT1/MT2 melatonin receptor agonist (not antagonist).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Doolen et al., 1998, Eur J Pharmacol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9593596/",
+          "doi": "10.1016/s0014-2999(98)00064-8",
+          "pmid": "9593596",
+          "pub_year": 1998,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Demonstrated dual vascular smooth muscle actions of melatonin: MT1-mediated potentiation of vasoconstriction alongside MT2-mediated relaxation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lynch et al., 1977, J Neural Transm",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/192851/",
+          "doi": "10.1007/BF01250561",
+          "pmid": "192851",
+          "pub_year": 1977,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Confirmed immobilization stress (via adrenal medulla) and darkness (via sympathetic nerves) increase rat pineal melatonin synthesis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Karbownik & Lewinski, 2003, Neuro Endocrinol Lett",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14647000/",
+          "doi": null,
+          "pmid": "14647000",
+          "pub_year": 2003,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Review noting experimental inhibitory pineal-thyroid interactions alongside melatonin's protective antioxidant role in thyroid tissue.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hernández-Díaz et al., 2001, Neuroendocrinology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11244298/",
+          "doi": "10.1159/000054627",
+          "pmid": "11244298",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's own bibliography reference showing physiological 17beta-estradiol inhibits noradrenergic stimulation of pineal melatonin synthesis.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Reiter[au] AND melatonin[ti] AND \"antioxidant\"[ti] AND (2016[dp] OR 2017[dp])) OR (Taylor[au] AND agomelatine[ti] AND \"meta-analysis\"[ti]) OR (Seely[au] AND melatonin[ti] AND cancer[ti] AND \"meta-analysis\"[ti])",
+          "result_count": 6,
+          "summary": "Retrieved Reiter 2016 (PMID 27500468), Pérez-González 2017 (PMID 28652076), Taylor 2014 BMJ agomelatine meta-analysis (PMID 24647162), and Mills 2005 (PMID 16207291)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Hill[au] AND Belancio[au] AND melatonin[ti]",
+          "result_count": 2,
+          "summary": "Retrieved Hill et al. 2015 anti-estrogenic/breast cancer review (PMID 25876649)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Doolen[au] AND melatonin[ti] AND 1998[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Doolen et al. 1998 MT1/MT2 vascular smooth muscle study (PMID 9593596)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Tamura[au] AND melatonin[ti] AND oocyte[ti]",
+          "result_count": 2,
+          "summary": "Retrieved Tamura et al. 2008 controlled human IVF melatonin trial (PMID 18339123)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Seely[au] AND Wu[au] AND melatonin[ti] AND cancer[ti]",
+          "result_count": 2,
+          "summary": "Retrieved Seely et al. 2012 21-trial adjuvant melatonin cancer meta-analysis (PMID 22019490)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0386",
+      "proposed_mechanism": null,
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Both the narrow animal stress finding Peat cites and the broader clinical benefit of daily UV-filtered bright light have empirical support, though central muscarinic cholinergic reversal has not been established as the human mechanism. In rats, Peat's cited study directly demonstrated that 5 days of bright light reversed inescapable swim-stress-induced supersensitivity (+405%) to the hypothermic effect of the muscarinic agonist oxotremorine ([Flemmer et al., 1990, Pharmacol Biochem Behav](https://pubmed.ncbi.nlm.nih.gov/2217505/)), corroborated in genetically cholinergically supersensitive Flinders Sensitive Line rats ([Overstreet et al., 1990, Psychiatry Res](https://pubmed.ncbi.nlm.nih.gov/2243891/)). However, follow-up work by the same investigators showed bright light did not alter hypothalamic or striatal muscarinic receptor binding density ([Giroux et al., 1991, Pharmacol Biochem Behav](https://pubmed.ncbi.nlm.nih.gov/2068210/)), and reversal of central cholinergic supersensitivity has not been demonstrated clinically in humans. Clinically, daily UV-filtered bright light therapy is robustly confirmed by randomized-trial meta-analyses as an effective treatment for both seasonal affective disorder (effect size 0.84; [Golden et al., 2005, Am J Psychiatry](https://pubmed.ncbi.nlm.nih.gov/15800134/)) and nonseasonal depressive disorders (11 RCTs, N=858; remission OR 2.42, 95% CI 1.50-3.91; response OR 2.34, p<0.001; [Menegaz de Almeida et al., 2025, JAMA Psychiatry](https://pubmed.ncbi.nlm.nih.gov/39356500/)).",
+      "mechanism_rationale": "Peat did not propose a specific biological mechanism for this claim (mechanism_status='none_proposed'). Modern neuroscience establishes that bright light regulates mood and stress-related affective states primarily via intrinsically photosensitive retinal ganglion cells (ipRGCs, expressing melanopsin) projecting through an SCN-independent pathway to the thalamic perihabenular nucleus (PHb), alongside circadian pacemaker entrainment via the suprachiasmatic nucleus ([Fernandez et al., 2018, Cell](https://pubmed.ncbi.nlm.nih.gov/30173913/)), whereas rodent studies showed bright light blunts oxotremorine hypothermia without decreasing muscarinic receptor density ([Giroux et al., 1991, Pharmacol Biochem Behav](https://pubmed.ncbi.nlm.nih.gov/2068210/)).",
+      "field_first_primary_year": 1990,
+      "field_consensus_year": 2005,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Peat asserted this in dark-side-of-stress-learned-helplessness (copyright 2000, Wayback 2016-02-04), directly citing Flemmer et al. ([1990, Pharmacol Biochem Behav](https://pubmed.ncbi.nlm.nih.gov/2217505/)). Both the rodent muscarinic-light experiments (1990-1991) and meta-analytic consensus supporting UV-filtered bright light therapy for mood disorders ([Golden et al., 2005, Am J Psychiatry](https://pubmed.ncbi.nlm.nih.gov/15800134/)) preceded Peat's verified Wayback date.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Flemmer et al., 1990, Pharmacol Biochem Behav",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2217505/",
+          "doi": "10.1016/0091-3057(90)90076-t",
+          "pmid": "2217505",
+          "pub_year": 1990,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat's cited study demonstrating bright light reverses inescapable swim-stress-induced oxotremorine hypothermic supersensitivity in rats.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Overstreet et al., 1990, Psychiatry Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2243891/",
+          "doi": "10.1016/0165-1781(90)90068-g",
+          "pmid": "2243891",
+          "pub_year": 1990,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Corroborated that 6 days of bright light blunts oxotremorine-induced hypothermia more strongly in cholinergically supersensitive Flinders Sensitive Line rats.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Giroux et al., 1991, Pharmacol Biochem Behav",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2068210/",
+          "doi": "10.1016/0091-3057(91)90038-4",
+          "pmid": "2068210",
+          "pub_year": 1991,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Follow-up by Dilsaver's group finding bright light did NOT alter hypothalamic or striatal muscarinic receptor binding density.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Golden et al., 2005, Am J Psychiatry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15800134/",
+          "doi": "10.1176/appi.ajp.162.4.656",
+          "pmid": "15800134",
+          "pub_year": 2005,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "APA systematic review and meta-analysis confirming efficacy of bright light therapy for seasonal affective disorder (ES 0.84) and nonseasonal depression (ES 0.53).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Menegaz de Almeida et al., 2025, JAMA Psychiatry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39356500/",
+          "doi": "10.1001/jamapsychiatry.2024.2871",
+          "pmid": "39356500",
+          "pub_year": 2025,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Meta-analysis of 11 RCTs (N=858) confirming adjunctive bright light therapy significantly improves remission (OR 2.42) and response (OR 2.34) in nonseasonal depressive disorders.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Fernandez et al., 2018, Cell",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30173913/",
+          "doi": "10.1016/j.cell.2018.08.004",
+          "pmid": "30173913",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Identified the melanopsin ipRGC-to-perihabenular nucleus (PHb) retina-brain circuit mediating light's direct effects on mood.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Golden[au] AND \"light therapy\"[ti] AND 2005[dp]) OR (Fernandez[au] AND light[ti] AND mood[ti] AND 2018[dp]) OR (Dilsaver[au] AND \"bright light\"[ti] AND muscarinic[tiab])",
+          "result_count": 6,
+          "summary": "Retrieved Golden 2005 (PMID 15800134), Fernandez 2018 (PMID 30173913), Flemmer 1990 (PMID 2217505), Overstreet 1990 (PMID 2243891), and Giroux 1991 (PMID 2068210)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Menegaz de Almeida[au] AND \"Bright Light Therapy\"[ti]",
+          "result_count": 2,
+          "summary": "Retrieved Menegaz de Almeida et al. 2025 JAMA Psychiatry meta-analysis of bright light therapy in nonseasonal depression (PMID 39356500)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0862",
+      "proposed_mechanism": "Glucocorticoids inhibit progesterone and stimulate estrogen to trigger uterine contractions and preterm delivery while damaging developing tissues, whereas T3 normalizes hormones by raising progesterone and lowering estrogen.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat's thesis conflates two sharply distinct clinical settings—postnatal neonatal dexamethasone versus prenatal/antenatal corticosteroids—resulting in one genuinely confirmed harm bundled with two decisively refuted obstetric claims. First, Peat's warning about POSTNATAL systemic synthetic glucocorticoids in premature neonates IS confirmed by Cochrane meta-analyses: early (<7 days) postnatal dexamethasone increases cerebral palsy (RR 1.77, 95% CI 1.21-2.58; 7 RCTs), the combined outcome of mortality or cerebral palsy (RR 1.18), and gastrointestinal perforation (RR 1.73), even though it does reduce bronchopulmonary dysplasia (RR 0.72; [Doyle et al., 2021, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/34674229/)), while late (>7 days) postnatal steroids increase severe retinopathy of prematurity ([Doyle et al., 2017, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/29063594/)). Second, Peat's attack on PRENATAL (antenatal) corticosteroids as harmful and triggering preterm labor is decisively refuted: high-certainty Cochrane evidence across 27 RCTs (11,925 neonates) proves antenatal corticosteroids substantially reduce perinatal death (RR 0.85), neonatal death (RR 0.78), respiratory distress syndrome (RR 0.71), intraventricular hemorrhage (RR 0.58), and childhood developmental delay (RR 0.51) without triggering labor ([McGoldrick et al., 2020, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/33368142/)). Third, Peat's claim that thyroid hormone (T3) safely accelerates human fetal lung maturation as a superior alternative is refuted: because maternal T3 is inactivated across the placenta, clinical trials tested placenta-crossing prenatal TRH (>4,500 women, 11 RCTs) and found it FAILED to reduce respiratory distress or chronic lung disease while increasing infant need for ventilation (RR 1.16), low 5-minute Apgar scores (RR 1.80), and maternal side effects ([Crowther et al., 2000, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/10796087/)).",
+      "mechanism_rationale": "Peat's proposed obstetric mechanism—that glucocorticoids inhibit progesterone production and stimulate estrogen to trigger uterine contractions and premature labor—commits a classic species error by extrapolating ruminant (sheep) parturition endocrinology to humans. Whereas sheep placentas express cortisol-inducible CYP17 (17alpha-hydroxylase) to convert progesterone into estrogen and precipitate systemic progesterone withdrawal, the human placenta lacks CYP17, maternal circulating progesterone does not fall prior to human labor, and human parturition is instead triggered by local myometrial and decidual 'functional progesterone withdrawal' mediated by an increased PR-A/PR-B receptor ratio and inflammation-driven PR-A Ser345 phosphorylation ([Mesiano, 2004, J Soc Gynecol Investig](https://pubmed.ncbi.nlm.nih.gov/15120691/); [Smith, 2007, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/17229954/); [Amini et al., 2016, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/27653036/)). Likewise, prenatal thyroid-axis stimulation neither normalized progesterone/estrogen to sustain gestation nor safely matured preterm human lungs in randomized trials ([Crowther et al., 2000, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/10796087/)).",
+      "field_first_primary_year": 1995,
+      "field_consensus_year": 2001,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Peat asserted this in aging-eyes (2001-2007, Wayback 2007-12-29). While his critique of postnatal neonatal dexamethasone neurotoxicity echoed concurrent 2001 pediatric warnings he directly cited (van Bel 2001, PMID 11793826; later confirmed by [Doyle et al., 2021, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/34674229/)), his rejection of antenatal corticosteroids and endorsement of fetal thyroid/T3 lung maturation were already superseded before 2001 by landmark Cochrane reviews confirming antenatal steroids save lives (updated in [McGoldrick et al., 2020, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/33368142/)) and definitively rejecting prenatal TRH ([Crowther et al., 2000, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/10796087/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "McGoldrick et al., 2020, Cochrane Database Syst Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33368142/",
+          "doi": "10.1002/14651858.CD004454.pub4",
+          "pmid": "33368142",
+          "pub_year": 2020,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Cochrane review of 27 RCTs (11,925 neonates) proving antenatal corticosteroids significantly reduce perinatal death (RR 0.85), neonatal death (RR 0.78), RDS (RR 0.71), IVH (RR 0.58), and childhood developmental delay (RR 0.51).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Doyle et al., 2021, Cochrane Database Syst Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34674229/",
+          "doi": "10.1002/14651858.CD001146.pub6",
+          "pmid": "34674229",
+          "pub_year": 2021,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Cochrane review of 32 RCTs (4,395 infants) confirming early (<7 days) postnatal dexamethasone increases cerebral palsy (RR 1.77), mortality/CP (RR 1.18), and GI perforation (RR 1.73), despite reducing BPD (RR 0.72).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Doyle et al., 2017, Cochrane Database Syst Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29063594/",
+          "doi": "10.1002/14651858.CD001145.pub4",
+          "pmid": "29063594",
+          "pub_year": 2017,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Cochrane review of 21 RCTs (1,424 infants) finding late (>7 days) systemic postnatal corticosteroids increase severe retinopathy of prematurity (without increasing blindness).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Crowther et al., 2000, Cochrane Database Syst Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10796087/",
+          "doi": "10.1002/14651858.CD000019",
+          "pmid": "10796087",
+          "pub_year": 2000,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Cochrane meta-analysis of 11 RCTs (>4,500 women) showing prenatal TRH failed to reduce neonatal RDS or mortality while increasing infant ventilation (RR 1.16), low 5-min Apgar (RR 1.80), and maternal adverse effects.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Smith, 2007, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17229954/",
+          "doi": "10.1056/NEJMra061360",
+          "pmid": "17229954",
+          "pub_year": 2007,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_mechanism",
+          "notes": "NEJM review of human parturition physiology distinguishing primate CRH/functional progesterone withdrawal from sheep placental cortisol-driven progesterone decline.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Mesiano, 2004, J Soc Gynecol Investig",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15120691/",
+          "doi": "10.1016/j.jsgi.2003.12.004",
+          "pmid": "15120691",
+          "pub_year": 2004,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_mechanism",
+          "notes": "Reviews how human labor involves myometrial PR-A/PR-B functional progesterone withdrawal rather than glucocorticoid-induced systemic progesterone depletion.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Amini et al., 2016, Endocrinology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27653036/",
+          "doi": "10.1210/en.2016-1654",
+          "pmid": "27653036",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Demonstrates IL-1beta-induced Ser345 phosphorylation of PR-A mediates functional progesterone withdrawal in human term myometrium.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(McGoldrick[au] AND \"antenatal corticosteroids\"[ti] AND 2020[dp]) OR (Crowther[au] AND \"thyrotropin-releasing hormone\"[ti] AND \"preterm\"[ti])",
+          "result_count": 3,
+          "summary": "Retrieved McGoldrick et al. 2020 Cochrane antenatal steroid review (PMID 33368142) and Crowther et al. 2000 Cochrane prenatal TRH review (PMID 10796087)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Doyle[au] AND \"Early\"[ti] AND \"postnatal corticosteroids\"[ti] AND \"Cochrane Database Syst Rev\"[ta]",
+          "result_count": 2,
+          "summary": "Retrieved Doyle et al. 2021 early postnatal steroid Cochrane review (PMID 34674229) and Doyle et al. 2017 late steroid review (PMID 29063594)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Smith[au] AND \"Parturition\"[ti] AND 2007[dp]) OR (Mesiano[au] AND \"progesterone\"[ti] AND \"parturition\"[ti] AND human[tiab])",
+          "result_count": 5,
+          "summary": "Retrieved Smith 2007 NEJM parturition review (PMID 17229954), Mesiano 2004 (PMID 15120691), and Amini et al. 2016 (PMID 27653036)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0873",
+      "proposed_mechanism": "Scavenges hydroxyl/free radicals, potentially protects against intestinal endotoxin, and combines with unsaturated fatty acids that otherwise inhibit proteolytic enzymes, allowing proteolytic breakdown and removal of granulomas.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "Potassium iodide (KI/SSKI) genuinely possesses well-documented historical and modern therapeutic utility in a narrow subset of Peat's listed indications, and delayed cataract progression in one mouse strain, but is neither a broad-spectrum panacea nor a proven human cataract therapy. In clinical dermatology and endocrinology, KI remains an effective therapy for specific granulomatous and neutrophilic disorders—notably cutaneous sporotrichosis, erythema nodosum, nodular vasculitis, and Sweet syndrome ([Sterling & Heymann, 2000, J Am Acad Dermatol](https://pubmed.ncbi.nlm.nih.gov/11004629/); [Costa et al., 2013, An Bras Dermatol](https://pubmed.ncbi.nlm.nih.gov/23793210/))—and for acutely reducing thyroid hormone release and vascularity in Graves' disease ([Bürgi, 2010, Best Pract Res Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/20172475/)). In experimental Emory mice, oral iodide (256 ug/kg) significantly delayed cataract progression from grade 1 to grade 2 (12.8 vs. 9.9 weeks, p<0.025; [Buchberger et al., 1991, Ophthalmic Res](https://pubmed.ncbi.nlm.nih.gov/1803312/)). However, iodide is NOT an effective clinical treatment for cancer, arteriosclerosis, parasites, periodontal disease, or tuberculosis, carries well-documented risks of iodine-induced hypothyroidism (failure to escape Wolff-Chaikoff block) or iodine-induced hyperthyroidism ([Markou et al., 2001, Thyroid](https://pubmed.ncbi.nlm.nih.gov/11396709/); [Bürgi, 2010, Best Pract Res Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/20172475/)), and lacks clinical trial proof of preventing or reversing human age-related cataracts, where surgery remains the sole established treatment ([Liu et al., 2017, Lancet](https://pubmed.ncbi.nlm.nih.gov/28242111/)).",
+      "mechanism_rationale": "Peat's mechanistic triad is only partially aligned with modern pharmacology. First, iodide does exhibit chemical hydroxyl-radical scavenging and immunomodulatory suppression of neutrophil chemotaxis and oxygen-radical generation—hypotheses discussed in both experimental lens cataract models ([Buchberger et al., 1991, Ophthalmic Res](https://pubmed.ncbi.nlm.nih.gov/1803312/)) and dermatologic granulomatous/neutrophilic disease reviews ([Sterling & Heymann, 2000, J Am Acad Dermatol](https://pubmed.ncbi.nlm.nih.gov/11004629/); [Costa et al., 2013, An Bras Dermatol](https://pubmed.ncbi.nlm.nih.gov/23793210/)). Second, however, in Graves' disease iodide does NOT act via systemic free-radical scavenging; it acts via the Wolff-Chaikoff effect—acute intrathyroidal inhibition of thyroid peroxidase/iodine organification and hormone release followed by NIS downregulation ([Markou et al., 2001, Thyroid](https://pubmed.ncbi.nlm.nih.gov/11396709/); [Bürgi, 2010, Best Pract Res Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/20172475/)). Third, neither Peat's speculation that iodide neutralizes intestinal endotoxin nor the obsolete early-20th-century hypothesis that iodides saturate protease-inhibiting unsaturated fatty acids to dissolve tuberculosis granulomas has modern pharmacological validation.",
+      "field_first_primary_year": 1991,
+      "field_consensus_year": 2000,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Peat wrote this in transparency-cataracts (1997-2007, Wayback 2007-12-29), citing Buchberger et al. ([1991, Ophthalmic Res](https://pubmed.ncbi.nlm.nih.gov/1803312/)) alongside 19th- and early-20th-century clinical uses of potassium iodide. The narrow confirmed uses in granulomatous/neutrophilic dermatoses, Graves' disease, and Emory mouse cataracts were already established prior to his verified Wayback date ([Sterling & Heymann, 2000, J Am Acad Dermatol](https://pubmed.ncbi.nlm.nih.gov/11004629/); [Markou et al., 2001, Thyroid](https://pubmed.ncbi.nlm.nih.gov/11396709/)), while his broader panacea and endotoxin/fatty-acid mechanisms never entered consensus.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Sterling & Heymann, 2000, J Am Acad Dermatol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11004629/",
+          "doi": "10.1067/mjd.2000.107247",
+          "pmid": "11004629",
+          "pub_year": 2000,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Authoritative dermatology review confirming KI efficacy in sporotrichosis, erythema nodosum, nodular vasculitis, and Sweet syndrome, while noting thyroid/renal contraindications and unknown precise mechanism.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Costa et al., 2013, An Bras Dermatol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23793210/",
+          "doi": "10.1590/abd1806-4841.20132377",
+          "pmid": "23793210",
+          "pub_year": 2013,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Updated clinical review confirming SSKI's immunomodulatory role in specific infectious/inflammatory dermatoses while warning of dose-dependent toxicity.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Buchberger et al., 1991, Ophthalmic Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1803312/",
+          "doi": "10.1159/000267127",
+          "pmid": "1803312",
+          "pub_year": 1991,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat's cited animal study showing oral iodide delayed cataract progression in Emory mice (12.8 vs 9.9 wk, p<0.025) and discussing OH-radical scavenging.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Markou et al., 2001, Thyroid",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11396709/",
+          "doi": "10.1089/105072501300176462",
+          "pmid": "11396709",
+          "pub_year": 2001,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_mechanism",
+          "notes": "Details the Wolff-Chaikoff thyroid organification block and risk of iodine-induced hypothyroidism in susceptible patients.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bürgi, 2010, Best Pract Res Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20172475/",
+          "doi": "10.1016/j.beem.2009.08.010",
+          "pmid": "20172475",
+          "pub_year": 2010,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_mechanism",
+          "notes": "Explains acute Wolff-Chaikoff inhibition of thyroid hormone synthesis/release and risks of both iodine-induced hypothyroidism and hyperthyroidism.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Liu et al., 2017, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28242111/",
+          "doi": "10.1016/S0140-6736(17)30544-5",
+          "pmid": "28242111",
+          "pub_year": 2017,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Confirms surgery remains the sole proven treatment for human cataracts, with no established clinical role for systemic or topical iodide.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Sterling[au] AND Heymann[au] AND \"Potassium iodide\"[ti]) OR (Costa[au] AND \"Potassium iodide\"[ti] AND 2013[dp]) OR (\"Wolff-Chaikoff\"[tiab] AND iodide[tiab] AND Graves[tiab] AND review[pt])",
+          "result_count": 6,
+          "summary": "Retrieved Sterling & Heymann 2000 (PMID 11004629), Costa et al. 2013 (PMID 23793210), Markou et al. 2001 (PMID 11396709), and Bürgi 2010 (PMID 20172475)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "potassium iodide[tiab] AND cataract[ti] AND (clinical[tiab] OR randomized[tiab] OR trial[tiab] OR human[tiab])",
+          "result_count": 0,
+          "summary": "Zero modern randomized human clinical trials proving potassium iodide prevents or reverses age-related cataract (only 1985 German paper Mayer & Irion PMID 4093097 without abstract)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0935",
+      "proposed_mechanism": "Relative estrogen excess impairs alveolar oxygen diffusion, alters peripheral blood vessels, and causes intracellular oxygen wastage; the resulting hypoxia forces a large surge in glycolysis (depleting glucose as low ATP mimics insulin), raises blood lactic acid, and produces tissue edema.",
+      "phenomenon_status": "refuted",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Although Peat's parenthetical corneal illustration is textbook physiology—low-oxygen-transmissible contact lenses induce corneal hypoxia, stromal lactate accumulation, and measurable corneal edema ([Stickel & Bonanno, 2002, Optometry](https://pubmed.ncbi.nlm.nih.gov/12408545/); [Leung et al., 2011, Prog Retin Eye Res](https://pubmed.ncbi.nlm.nih.gov/21820076/))—the core endocrinological and metabolic thesis is refuted by human physiology. First, an elevated estrogen-to-progesterone ratio is NOT an established cause of systemic tissue hypoxia via impaired alveolar gas diffusion, peripheral vascular constriction, or intracellular oxygen wastage: physiological 17beta-estradiol is a vasoprotective vasodilator that rapidly enhances endothelial perfusion ([Mendelsohn & Karas, 1999, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/10362825/); [Chen et al., 1999, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/9927501/)) and supports mitochondrial oxidative phosphorylation and biogenesis ([Klinge, 2020, Redox Biol](https://pubmed.ncbi.nlm.nih.gov/32001259/)). Second, systemic hypoxia in humans does NOT cause hypoglycemia ('diminished ATP acts like insulin'): in a controlled double-blind crossover euglycemic clamp study in healthy men, acute hypoxia (SpO2 75%) significantly DECREASED dextrose infusion requirements (inducing acute glucose intolerance and insulin resistance via elevated epinephrine; [Oltmanns et al., 2004, Am J Respir Crit Care Med](https://pubmed.ncbi.nlm.nih.gov/15044204/)). Peat's sole cited reference—his own unpublished 1972 Ph.D. dissertation on hamster uterus (SRC-3284, unretrievable)—never established systemic estrogen-induced hypoxia or hypoxic hypoglycemia in humans.",
+      "mechanism_rationale": "Every step linking relative estrogen excess to hypoxic hypoglycemia runs opposite to established human physiology. Rather than impairing peripheral blood vessels or wasting intracellular oxygen, estradiol binds ERalpha to acutely activate endothelial nitric oxide synthase (eNOS) via MAPK signaling, dilating blood vessels ([Chen et al., 1999, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/9927501/); [Mendelsohn & Karas, 1999, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/10362825/)), and acts through nuclear and mitochondrial ERalpha/ERbeta to induce NRF-1, PGC-1alpha, and TFAM, promoting mitochondrial bioenergetics and respiratory capacity ([Klinge, 2020, Redox Biol](https://pubmed.ncbi.nlm.nih.gov/32001259/)). In the cornea, hypoxic edema arises specifically from osmotic stromal lactate accumulation lowering endothelial Na+/K+-ATPase bicarbonate pump-out ([Leung et al., 2011, Prog Retin Eye Res](https://pubmed.ncbi.nlm.nih.gov/21820076/)). Systemically, acute hypoxia triggers sympathetic epinephrine release that causes glucose intolerance and counter-regulatory insulin resistance—the opposite of insulin-mimetic hypoglycemia ([Oltmanns et al., 2004, Am J Respir Crit Care Med](https://pubmed.ncbi.nlm.nih.gov/15044204/)).",
+      "field_first_primary_year": 1999,
+      "field_consensus_year": 2004,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Peat published this summary in progesterone-summaries (2006-2007, Wayback 2007-12-29), citing his 1972 doctoral thesis. By 1999-2004, mainstream vascular endocrinology and clinical physiology had already established ERalpha-mediated endothelial vasodilation ([Mendelsohn & Karas, 1999, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/10362825/); [Chen et al., 1999, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/9927501/)) and hypoxia-induced glucose intolerance ([Oltmanns et al., 2004, Am J Respir Crit Care Med](https://pubmed.ncbi.nlm.nih.gov/15044204/)). Mainstream endocrinology never adopted Peat's 'estrogen-hypoxia-hypoglycemia' hypothesis.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Mendelsohn & Karas, 1999, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10362825/",
+          "doi": "10.1056/NEJM199906103402306",
+          "pmid": "10362825",
+          "pub_year": 1999,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_mechanism",
+          "notes": "NEJM review establishing protective vasodilatory and vascular effects of estrogen.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Chen et al., 1999, J Clin Invest",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9927501/",
+          "doi": "10.1172/JCI5347",
+          "pmid": "9927501",
+          "pub_year": 1999,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Demonstrated rapid nongenomic ERalpha activation of eNOS mediating estrogen-induced vasodilation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Klinge, 2020, Redox Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32001259/",
+          "doi": "10.1016/j.redox.2020.101435",
+          "pmid": "32001259",
+          "pub_year": 2020,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_mechanism",
+          "notes": "Comprehensive review demonstrating estradiol promotes mitochondrial biogenesis and bioenergetics via ERalpha/ERbeta, NRF-1, PGC-1alpha, and TFAM rather than causing oxygen wastage.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Oltmanns et al., 2004, Am J Respir Crit Care Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15044204/",
+          "doi": "10.1164/rccm.200308-1200OC",
+          "pmid": "15044204",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Double-blind crossover human euglycemic clamp study proving acute hypoxia (SpO2 75%) induces glucose intolerance and epinephrine elevation rather than hypoglycemia.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Stickel & Bonanno, 2002, Optometry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12408545/",
+          "doi": null,
+          "pmid": "12408545",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Confirmed human contact-lens hypoxia produces 3.9-13.4% corneal swelling (validating Peat's parenthetical corneal illustration).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Leung et al., 2011, Prog Retin Eye Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21820076/",
+          "doi": "10.1016/j.preteyeres.2011.07.001",
+          "pmid": "21820076",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Quantitative biophysical model confirming hypoxic corneal edema arises from osmotic lactate accumulation opposing the endothelial Na+/K+-ATPase bicarbonate pump.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Mendelsohn[au] AND Karas[au] AND estrogen[ti] AND 1999[dp]) OR (Bonanno[au] AND \"corneal\"[ti] AND edema[tiab] AND hypoxia[tiab]) OR (Oltmanns[au] AND hypoxia[ti] AND glucose[tiab] AND 2004[dp])",
+          "result_count": 8,
+          "summary": "Retrieved Mendelsohn & Karas 1999 (PMID 10362825), Chen et al. 1999 (PMID 9927501), Stickel & Bonanno 2002 (PMID 12408545), Leung et al. 2011 (PMID 21820076), and Oltmanns et al. 2004 (PMID 15044204)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Klinge[au] AND mitochondrial[ti] AND estrogen*[ti] AND 2020[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Klinge 2020 Redox Biology review of estrogenic mitochondrial control (PMID 32001259)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0963",
+      "proposed_mechanism": "Direct local delivery of antiexcitatory, respiratory-supporting, and anti-inflammatory agents counteracts topical/local lactate and UV-induced mitochondrial dysfunction in sun-damaged skin.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Clinical dermatology and photochemistry confirm three specific elements of Peat's list while offering zero clinical trial support for the remaining five topical rosacea agents. First, topical niacinamide (nicotinamide) IS genuinely supported for rosacea and photodamaged skin: a controlled clinical trial (N=50) showed a niacinamide facial moisturizer improved stratum corneum barrier function and rosacea symptoms ([Draelos et al., 2005, Cutis](https://pubmed.ncbi.nlm.nih.gov/16209160/); reviewed in [Gehring, 2004, J Cosmet Dermatol](https://pubmed.ncbi.nlm.nih.gov/17147561/)), and a Phase 3 RCT (N=386) showed oral nicotinamide reduced UV-driven nonmelanoma skin cancers by 23% and actinic keratoses by 13% ([Chen et al., 2015, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/26488693/)). Second, Peat's warning against light-exposed topical riboflavin is confirmed: riboflavin is an efficient UVA/visible photosensitizer generating singlet oxygen and radical-mediated protein and lipid damage in illuminated skin ([Cardoso et al., 2012, Food Funct](https://pubmed.ncbi.nlm.nih.gov/22406738/)). Third, post-UV topical caffeine reduced UVB-induced skin wrinkling in hairless mice, though it did not alter angiogenesis, elastosis, or epidermal hyperplasia ([Koo et al., 2007, Br J Dermatol](https://pubmed.ncbi.nlm.nih.gov/17388926/)). Conversely, systematic Cochrane and NEJM reviews of rosacea therapies establish topical metronidazole, azelaic acid, ivermectin, brimonidine, and low-dose doxycycline—with zero clinical trial evidence supporting topical progesterone, vitamin K, coenzyme Q10, aspirin, or saturated fats for rosacea ([van Zuuren et al., 2011, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/21412882/); [van Zuuren, 2017, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/29091565/)).",
+      "mechanism_rationale": "Peat's mechanistic premise is partially right for niacinamide/nicotinamide—which replenishes intracellular NAD(P), supports keratinocyte cellular energetics and ceramide barrier synthesis, and mitigates UV photodamage ([Gehring, 2004, J Cosmet Dermatol](https://pubmed.ncbi.nlm.nih.gov/17147561/); [Chen et al., 2015, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/26488693/))—but fails on his overall rosacea and caffeine mechanisms. Modern dermatology attributes rosacea primarily to dysregulated innate immunity (TLR2/KLK5/cathelicidin LL-37), Demodex colonization, and TRPV1/TRPA1 neurovascular hyperreactivity rather than topical lactate-induced mitochondrial failure ([van Zuuren, 2017, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/29091565/)). Moreover, Peat misrepresents his own lactate reference ([Rendl et al., 2001, Br J Dermatol](https://pubmed.ncbi.nlm.nih.gov/11453900/)), which tested avascular epidermal equivalents (no vasodilation or energy metabolism measured) and framed lactic-acid cytokine modulation as therapeutic for photoaging, while his cited caffeine study ([Koo et al., 2007, Br J Dermatol](https://pubmed.ncbi.nlm.nih.gov/17388926/)) showed photoprotection operated by more than doubling pro-apoptotic deletion of DNA-damaged keratinocytes rather than antiexcitatory mitochondrial preservation.",
+      "field_first_primary_year": 2004,
+      "field_consensus_year": 2015,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Peat published this in rosacea-inflammation-aging (2007-2013, Wayback 2013-07-02). All confirmed components—topical niacinamide for rosacea/barrier function ([Gehring, 2004, J Cosmet Dermatol](https://pubmed.ncbi.nlm.nih.gov/17147561/); [Draelos et al., 2005, Cutis](https://pubmed.ncbi.nlm.nih.gov/16209160/)), mouse post-UV topical caffeine ([Koo et al., 2007, Br J Dermatol](https://pubmed.ncbi.nlm.nih.gov/17388926/)), and riboflavin photosensitization ([Cardoso et al., 2012, Food Funct](https://pubmed.ncbi.nlm.nih.gov/22406738/))—were already published before his verified Wayback date, while his unsupported topical hormone/vitamin K/saturated-fat rosacea regimen never entered clinical guidelines.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "van Zuuren et al., 2011, Cochrane Database Syst Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21412882/",
+          "doi": "10.1002/14651858.CD003262.pub4",
+          "pmid": "21412882",
+          "pub_year": 2011,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Cochrane review of 58 rosacea RCTs (N=6,633) establishing metronidazole, azelaic acid, and doxycycline, with zero RCT evidence for topical progesterone, vitamin K, CoQ10, aspirin, or saturated fats.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "van Zuuren, 2017, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29091565/",
+          "doi": "10.1056/NEJMcp1506630",
+          "pmid": "29091565",
+          "pub_year": 2017,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_mechanism",
+          "notes": "NEJM clinical practice review summarizing modern rosacea pathophysiology and evidence-based treatments.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Draelos et al., 2005, Cutis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16209160/",
+          "doi": null,
+          "pmid": "16209160",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Controlled clinical study (N=50) showing a niacinamide-containing facial moisturizer improved stratum corneum barrier function and rosacea symptoms.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gehring, 2004, J Cosmet Dermatol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17147561/",
+          "doi": "10.1111/j.1473-2130.2004.00115.x",
+          "pmid": "17147561",
+          "pub_year": 2004,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_mechanism",
+          "notes": "Review confirming topical niacinamide raises intracellular NADP, stimulates ceramides/keratin, stabilizes skin barrier, and reduces rosacea inflammation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Chen et al., 2015, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26488693/",
+          "doi": "10.1056/NEJMoa1506197",
+          "pmid": "26488693",
+          "pub_year": 2015,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Phase 3 RCT (ONTRAC, N=386) proving oral nicotinamide (vitamin B3) reduces new UV-driven nonmelanoma skin cancers by 23% and actinic keratoses by 13%.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Cardoso et al., 2012, Food Funct",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22406738/",
+          "doi": "10.1039/c2fo10246c",
+          "pmid": "22406738",
+          "pub_year": 2012,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Photochemistry review confirming riboflavin is an efficient photosensitizer producing Type I/II oxidative damage in light-exposed skin and eye tissues.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Koo et al., 2007, Br J Dermatol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17388926/",
+          "doi": "10.1111/j.1365-2133.2007.07812.x",
+          "pmid": "17388926",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Mouse UVB study showing post-UV topical caffeine reduced wrinkling via >2x increased keratinocyte apoptosis, without altering angiogenesis, hyperplasia, or elastosis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Rendl et al., 2001, Br J Dermatol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11453900/",
+          "doi": "10.1046/j.1365-2133.2001.04274.x",
+          "pmid": "11453900",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's cited AHA study tested avascular reconstructed epidermis (no vasodilation/metabolism measured) and framed lactic-acid cytokine shifts as therapeutic for photoaging.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(van Zuuren[au] AND rosacea[ti] AND (\"N Engl J Med\"[ta] OR Cochrane[ta])) OR (Draelos[au] AND niacinamide[ti] AND rosacea[ti]) OR (Chen[au] AND nicotinamide[ti] AND \"N Engl J Med\"[ta] AND 2015[dp]) OR (Cardoso[au] AND riboflavin[ti] AND photosensitizer[tiab])",
+          "result_count": 5,
+          "summary": "Retrieved van Zuuren 2017 NEJM (PMID 29091565), Chen et al. 2015 NEJM (PMID 26488693), Draelos et al. 2005 (PMID 16209160), and Cardoso et al. 2012 (PMID 22406738)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Zuuren[au] AND rosacea[ti] AND \"Cochrane Database Syst Rev\"[ta]",
+          "result_count": 2,
+          "summary": "Retrieved van Zuuren et al. 2011 Cochrane review of rosacea interventions (PMID 21412882)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0974",
+      "proposed_mechanism": "Sustained cortisol exposure suppresses stem-cell division and hippocampal neurogenesis while heightening excitotoxic vulnerability; cell renewal depends on a rhythmic circadian fall in cortisol that weakens in aging and depression.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "Four of the five core neuroendocrine pillars in Peat's thesis are strongly confirmed by primary neuroscience and clinical endocrinology, while the opening premise ('prolonged darkness elevates cortisol') is contradicted or oversimplified. First, stress and elevated glucocorticoids robustly suppress neural progenitor proliferation and adult hippocampal neurogenesis ([Cameron & Gould, 1994, Neuroscience](https://pubmed.ncbi.nlm.nih.gov/7969902/); [Fitzsimons et al., 2016, Front Neuroendocrinol](https://pubmed.ncbi.nlm.nih.gov/27234350/)). Second, chronic glucocorticoid excess heightens hippocampal neuronal vulnerability to metabolic and excitotoxic insults and is linked to hippocampal atrophy in depression and Cushing syndrome ([Sapolsky, 2000, Arch Gen Psychiatry](https://pubmed.ncbi.nlm.nih.gov/11015810/)). Third, spontaneous physical activity (voluntary wheel running) markedly increases adult hippocampal neurogenesis ([van Praag et al., 1999, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/10557337/)). Fourth, circadian glucocorticoid rhythmicity is genuinely critical for neurogenesis and cognitive aging: diurnal corticosterone oscillations are required for antidepressant-stimulated neurogenesis ([Huang & Herbert, 2006, Biol Psychiatry](https://pubmed.ncbi.nlm.nih.gov/16325782/)) and preserve the aging hippocampal neural stem-cell reserve ([Schouten et al., 2020, Mol Psychiatry](https://pubmed.ncbi.nlm.nih.gov/31222184/)), while elevated late-evening cortisol predicts 3-year memory decline in older adults ([Li et al., 2006, Neurobiol Aging](https://pubmed.ncbi.nlm.nih.gov/16274857/)) and flatter diurnal cortisol slopes predict poorer mental and physical health across 80 studies ([Adam et al., 2017, Psychoneuroendocrinology](https://pubmed.ncbi.nlm.nih.gov/28578301/)). However, prolonged darkness does NOT simply elevate cortisol: in healthy humans, morning bright light immediately elevates cortisol by >50% relative to dim light ([Leproult et al., 2001, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/11231993/)), and 6 weeks of constant darkness in rats induced monoaminergic apoptosis and depression-like behavior without adrenal hypertrophy or classical stress elevation ([Gonzalez & Aston-Jones, 2008, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/18347342/)).",
+      "mechanism_rationale": "Peat's mechanistic picture is largely on target for glucocorticoid suppression of neurogenesis and the importance of circadian cortisol oscillations, with three important scientific refinements. Sustained glucocorticoid exposure suppresses dentate gyrus progenitor proliferation and exacerbates hippocampal metabolic vulnerability ([Cameron & Gould, 1994, Neuroscience](https://pubmed.ncbi.nlm.nih.gov/7969902/); [Sapolsky, 2000, Arch Gen Psychiatry](https://pubmed.ncbi.nlm.nih.gov/11015810/)), while circadian oscillations control neural stem-cell cell-cycle progression and Wnt/promoter DNA methylation ([Huang & Herbert, 2006, Biol Psychiatry](https://pubmed.ncbi.nlm.nih.gov/16325782/); [Fitzsimons et al., 2016, Front Neuroendocrinol](https://pubmed.ncbi.nlm.nih.gov/27234350/)). Refinements: (1) Schouten et al. ([2020, Mol Psychiatry](https://pubmed.ncbi.nlm.nih.gov/31222184/)) showed circadian glucocorticoid oscillations act via glucocorticoid receptors to preserve a dormant quiescent stem-cell pool against premature age-related exhaustion rather than simply unleashing unopposed division during troughs; (2) Peat's own cited seizure paper ([Liu et al., 2003, Exp Neurol](https://pubmed.ncbi.nlm.nih.gov/14637092/)) showed corticosterone-associated progenitor suppression occurred without TUNEL-positive excitotoxic cell death; and (3) prolonged darkness impairs mood via monoaminergic and circadian disruption rather than sustained hypercortisolemia ([Leproult et al., 2001, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/11231993/); [Gonzalez & Aston-Jones, 2008, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/18347342/)).",
+      "field_first_primary_year": 1994,
+      "field_consensus_year": 2016,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Peat asserted this synthesis in stemcells (2007-2008, Wayback 2008-03-16), explicitly citing Li et al. (2006) and Liu et al. (2003). All confirmed pillars—glucocorticoid suppression of adult neurogenesis ([Cameron & Gould, 1994, Neuroscience](https://pubmed.ncbi.nlm.nih.gov/7969902/)), running-induced neurogenesis ([van Praag et al., 1999, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/10557337/)), glucocorticoid excitotoxic endangerment ([Sapolsky, 2000, Arch Gen Psychiatry](https://pubmed.ncbi.nlm.nih.gov/11015810/)), diurnal corticosterone rhythmicity for neurogenesis ([Huang & Herbert, 2006, Biol Psychiatry](https://pubmed.ncbi.nlm.nih.gov/16325782/)), and elevated nocturnal cortisol predicting cognitive aging ([Li et al., 2006, Neurobiol Aging](https://pubmed.ncbi.nlm.nih.gov/16274857/))—were already published in mainstream neuroscience prior to Peat's 2007-2008 essay, later consolidated by circadian stem-cell and meta-analytic literature ([Fitzsimons et al., 2016, Front Neuroendocrinol](https://pubmed.ncbi.nlm.nih.gov/27234350/); [Adam et al., 2017, Psychoneuroendocrinology](https://pubmed.ncbi.nlm.nih.gov/28578301/); [Schouten et al., 2020, Mol Psychiatry](https://pubmed.ncbi.nlm.nih.gov/31222184/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Cameron & Gould, 1994, Neuroscience",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7969902/",
+          "doi": "10.1016/0306-4522(94)90224-0",
+          "pmid": "7969902",
+          "pub_year": 1994,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Landmark study demonstrating corticosterone suppresses and adrenalectomy stimulates adult hippocampal dentate gyrus neurogenesis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "van Praag et al., 1999, Proc Natl Acad Sci U S A",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10557337/",
+          "doi": "10.1073/pnas.96.23.13427",
+          "pmid": "10557337",
+          "pub_year": 1999,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Demonstrated voluntary running strongly enhances adult hippocampal neurogenesis, LTP, and spatial learning.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Sapolsky, 2000, Arch Gen Psychiatry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11015810/",
+          "doi": "10.1001/archpsyc.57.10.925",
+          "pmid": "11015810",
+          "pub_year": 2000,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_mechanism",
+          "notes": "Authoritative review of glucocorticoid metabolic endangerment, excitotoxic vulnerability, and hippocampal atrophy in depression and Cushing syndrome.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Huang & Herbert, 2006, Biol Psychiatry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16325782/",
+          "doi": "10.1016/j.biopsych.2005.09.016",
+          "pmid": "16325782",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Demonstrated that diurnal rhythmic oscillations in corticosterone are required for fluoxetine to stimulate adult hippocampal neurogenesis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Li et al., 2006, Neurobiol Aging",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16274857/",
+          "doi": "10.1016/j.neurobiolaging.2005.09.031",
+          "pmid": "16274857",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat's cited 3-year human aging cohort showing higher 23:00 h salivary cortisol predicts longitudinal memory decline.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Liu et al., 2003, Exp Neurol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14637092/",
+          "doi": "10.1016/s0014-4886(03)00207-3",
+          "pmid": "14637092",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's cited rat seizure study confirming postictal corticosterone surges suppress hippocampal progenitor proliferation, notably without TUNEL-positive excitotoxic cell death.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Fitzsimons et al., 2016, Front Neuroendocrinol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27234350/",
+          "doi": "10.1016/j.yfrne.2016.05.001",
+          "pmid": "27234350",
+          "pub_year": 2016,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_mechanism",
+          "notes": "Comprehensive review confirming circadian and ultradian glucocorticoid rhythmicity regulates neural stem/progenitor cell proliferation and adult hippocampal neurogenesis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Adam et al., 2017, Psychoneuroendocrinology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28578301/",
+          "doi": "10.1016/j.psyneuen.2017.05.018",
+          "pmid": "28578301",
+          "pub_year": 2017,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Systematic review and meta-analysis of 80 studies establishing that flatter diurnal cortisol slopes (impaired circadian decline) predict poorer mental and physical health.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Schouten et al., 2020, Mol Psychiatry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31222184/",
+          "doi": "10.1038/s41380-019-0440-2",
+          "pmid": "31222184",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Demonstrated circadian glucocorticoid oscillations epigenetically regulate cell-cycle/Wnt promoters to preserve a dormant GR+ neural stem-cell reserve in the aging hippocampus.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Leproult et al., 2001, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11231993/",
+          "doi": "10.1210/jcem.86.1.7102",
+          "pmid": "11231993",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Human endocrine study showing transition from dim to bright morning light causes an immediate >50% elevation of plasma cortisol (countering Peat's claim that darkness elevates cortisol).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gonzalez & Aston-Jones, 2008, Proc Natl Acad Sci U S A",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18347342/",
+          "doi": "10.1073/pnas.0703615105",
+          "pmid": "18347342",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Showed 6 weeks of constant darkness in rats induced monoaminergic apoptosis and depression-like behavior without adrenal hypertrophy or classical stress activation.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Sapolsky[au] AND glucocorticoids[ti] AND hippocampal[ti] AND 2000[dp]) OR (van Praag[au] AND running[ti] AND neurogenesis[ti] AND 1999[dp]) OR (Huang[au] AND Herbert[au] AND corticosterone[ti] AND neurogenesis[ti] AND 2006[dp]) OR (Adam[au] AND \"diurnal cortisol\"[ti] AND \"meta-analysis\"[ti] AND 2017[dp])",
+          "result_count": 7,
+          "summary": "Retrieved Sapolsky 2000 (PMID 11015810), van Praag 1999 (PMID 10557337), Huang & Herbert 2006 (PMID 16325782), Fitzsimons 2016 (PMID 27234350), and Adam 2017 (PMID 28578301)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Cameron[au] AND Gould[au] AND \"Adult neurogenesis\"[ti] AND 1994[dp]) OR (Leproult[au] AND \"bright light\"[ti] AND cortisol[tiab] AND 2001[dp]) OR (Gonzalez[au] AND \"Light deprivation\"[ti] AND 2008[dp])",
+          "result_count": 3,
+          "summary": "Retrieved Cameron & Gould 1994 (PMID 7969902), Leproult et al. 2001 (PMID 11231993), and Gonzalez & Aston-Jones 2008 (PMID 18347342)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Schouten[au] AND \"circadian\"[tiab] AND glucocorticoid*[tiab] AND neurogenesis[tiab]",
+          "result_count": 2,
+          "summary": "Retrieved Schouten et al. 2020 Molecular Psychiatry paper on circadian glucocorticoid preservation of aging hippocampal NSCs (PMID 31222184)."
+        }
+      ]
+    }
+  ]
+}

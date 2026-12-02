@@ -1,0 +1,334 @@
+{
+  "sources": [
+    {
+      "source_id": "SRC-1251",
+      "doi": null,
+      "pmid": "10615522",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/10615522/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Bakiri F (1999, Ann Endocrinol (Paris); PMID 10615522). Evaluated basal TSH (TSH0) and TRH-stimulated TSH responses in 52 patients with postpartum hypopituitarism (Sheehan's syndrome: 32 hypothyroid, 20 euthyroid) and 21 healthy female controls. Basal TSH did not differ across groups; 10 of 20 euthyroid patients had impaired TRH responses while 6 of 32 hypothyroid patients had normal TRH responses. Concluded that the TRH test offers no advantage over basal TSH in diagnosing central hypothyroidism, yields many misleading results, and has an elevated cost/benefit ratio compared with the characteristic combination of low serum thyroxine and non-elevated basal TSH.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Bakiri[au] AND (TSH OR TRH OR hypothyroid*)",
+          "result_count": 4,
+          "summary": "Resolved exact PubMed record PMID 10615522 (Bakiri F, Ann Endocrinol (Paris) 1999) and retrieved full English abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0659",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Peat quotes Bakiri's English abstract conclusion almost verbatim regarding TRH stimulation testing yielding misleading results and having a high cost/benefit ratio compared with low thyroxinemia plus non-elevated basal TSH. Scope note: Bakiri's study specifically evaluated central hypothyroidism (Sheehan's syndrome) and endorsed serum thyroxine plus basal TSH rather than evaluating radioactive iodine uptake scans or pituitary tumor growth."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1252",
+      "doi": "10.1007/BF03343632",
+      "pmid": "10595834",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/10595834/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Dökmetaş HS, Selçuklu A, Colak R, Unlühizarci K, Bayram F (1999, J Endocrinol Invest 22(9):698-700; PMID 10595834, DOI 10.1007/BF03343632). Case report of an acromegalic patient harboring a giant GH/PRL-positive pituitary adenoma who developed fatal intratumoral and intraventricular hemorrhage (pituitary apoplexy) 88 hours after a combined TRH/GnRH stimulation test, subsequently dying of postoperative pneumonia on day 9.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Dokmetas[au] AND 1999[dp] AND 698[pg]",
+          "result_count": 1,
+          "summary": "Resolved exact PubMed record PMID 10595834 and DOI 10.1007/BF03343632 and retrieved full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0659",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports the specific rare acute hazard of pituitary apoplexy (intratumoral hemorrhage) after combined TRH/GnRH stimulation in a patient with a preexisting giant GH/PRL pituitary macroadenoma. However, Peat extrapolates this rare macroadenoma apoplexy case report to suggest TRH testing poses a general hazard of 'overstimulating the pituitary' so that 'it could cause a tumor to grow,' which Dökmetaş et al. did not demonstrate."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1282",
+      "doi": null,
+      "pmid": "9741192",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9741192/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Mizia-Stec K, Zych F, Widala E (1998, Przegl Lek 55(5):250-258; PMID 9741192). Polish clinical study (with English abstract) evaluating 65 women with mastopathy and 30 healthy controls via thyroid palpation, ultrasonography, and serum prolactin, TSH, T3, and T4. Found non-toxic goiter in 80% of mastopathy patients (significantly higher thyroid volume vs controls) and significantly elevated serum prolactin across all mastopathy subgroups, with no differences in premenopausal TSH, T3, or T4 (only postmenopausal mastopathy patients had lower T3).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 9741192",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed English abstract for Mizia-Stec et al. (1998, Przegl Lek)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Rittenhouse[au] AND Redei[au] AND 1997[dp] AND 1434[pg]",
+          "result_count": 1,
+          "summary": "Also retrieved concatenated second paper from Peat's raw ref 19 (Rittenhouse & Redei 1997, Endocrinology 138(4):1434-9; PMID 9075699) for audit completeness."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0670",
+          "citation_fidelity": "tangential",
+          "contradiction_axis": "none",
+          "fidelity_note": "Mizia-Stec et al. (1998, PMID 9741192) studied non-toxic goiter prevalence and serum prolactin/thyroid hormones in women with mastopathy and did not investigate anti-inflammatory or immune-stabilizing effects of T3/T4. It was linked to CLM-0670 solely because Peat's bibliography ref 19 concatenated a second paper onto the same entry (Rittenhouse & Redei 1997, Endocrinology 138(4):1434-9, PMID 9075699). Notably, Rittenhouse & Redei (1997) showed L-T4-induced hyperthyroidism suppressed streptococcal cell wall-induced IL-1beta and MIP-1alpha in rats by stimulating the HPA axis and increasing endogenous glucocorticoids (ACTH and corticosterone), rather than via Peat's proposed non-stress 'energized cellular resting state.'"
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1306",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "unretrievable",
+      "source_findings_summary": "Unnamed inline attribution to Dr. Broda O. Barnes's Fort Collins morning basal body temperature diagnostic standard (hypothyroidism para 37 and 39), corresponding historically to Barnes BO, 'Basal temperature versus basal metabolism,' JAMA 1942;119(14):1072-1074 and his 1976 monograph 'Hypothyroidism: The Unsuspected Illness.' Neither a PubMed abstract nor open digitized full text of the 1942 JAMA article or book was retrieved.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Barnes[au] AND (basal[ti] OR thyroid[ti]) AND 1940:1985[dp]",
+          "result_count": 6,
+          "summary": "PubMed MEDLINE does not index Barnes BO's 1942 JAMA basal temperature paper (pre-1946 coverage gap)."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Basal temperature versus basal metabolism\" \"Barnes\" JAMA 1942 1072",
+          "result_count": 1,
+          "summary": "Confirmed historical bibliographic existence of Barnes BO (JAMA 1942;119(14):1072-1074) proposing waking basal temperature (97.8-98.2 F) to assess thyroid status, but no primary abstract or open full text was retrievable."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0669",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Peat cites Broda Barnes by name/location only without a specific publication, and no primary abstract or open full text of Barnes (1942, JAMA) or his 1976 monograph could be retrieved (unretrievable). Note also that Peat cites Barnes's standalone waking temperature criterion critically (adversarial citation), arguing it is confounded by hot humid weather and electric blankets and must be paired with resting pulse rate."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1349",
+      "doi": "10.1016/j.metabol.2006.12.004",
+      "pmid": "17445533",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/17445533/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Park S, Jang JS, Hong SM (2007, Metabolism 56(5):599-607; PMID 17445533, DOI 10.1016/j.metabol.2006.12.004). In 90% pancreatectomized mildly diabetic male rats, 12-week administration of 0.01% caffeine solution reduced body weight, fat mass, and insulin resistance without changing food intake (regardless of 11% sucrose co-administration), and enhanced first- and second-phase glucose-stimulated insulin secretion and beta-cell hyperplasia by potentiating islet insulin/IGF-1 signaling via IRS-2 induction. Conversely, 11% sucrose supplementation deteriorated insulin sensitivity, attenuated islet insulin/IGF-1 signaling, and reduced beta-cell number; caffeine nullified sucrose's adverse effects.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 17445533",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and DOI 10.1016/j.metabol.2006.12.004."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0695",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports the rodent-model observation that chronic caffeine improves glucose homeostasis and enhances islet insulin/IGF-1/IRS-2 signaling in 90% pancreatectomized diabetic rats. However, Peat extrapolates from this rat caffeine study to human diabetes protection from coffee, chocolate, and tea mediated by niacin, magnesium, anti-inflammatory/antioxidative effects, and maintenance of thyroid and progesterone production—none of which Park et al. measured. (Notably, Park et al. also found sucrose worsened insulin resistance and lowered beta-cell mass, running counter to the surrounding article's broader sucrose thesis though not contradicting CLM-0695's caffeine claim.)"
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1350",
+      "doi": "10.1210/en.2008-0161",
+      "pmid": "18599549",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/18599549/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Xia F, Xie L, Mihic A, Gao X, Chen Y, Gaisano HY, Tsushima RG (2008, Endocrinology 149(10):5136-5145; PMID 18599549, DOI 10.1210/en.2008-0161). Showed in MIN6 cells and isolated mouse and human pancreatic islets that 48-hour inhibition of endogenous cholesterol biosynthesis via the squalene epoxidase inhibitor NB598 (10 uM) reduced cellular cholesterol 36-52%, markedly inhibited voltage-gated Ca2+ (CaV) channels, impaired basal and glucose-stimulated insulin secretion and Ca2+-triggered granule exocytosis, and was reversed by cholesterol repletion.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 18599549",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and DOI 10.1210/en.2008-0161."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0695",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Accurately supports that inhibiting endogenous beta-cell cholesterol biosynthesis (via NB598) impairs insulin secretion (Peat briefly miswrites 'insulin synthesis' before writing 'insulin secretion') and CaV/exocytosis function, reversed by cholesterol repletion. However, Xia et al. tested only synthetic NB598 in vitro and did not evaluate green tea, coffee, chocolate, caffeine, thyroid, progesterone, or botanical/herbal toxicity—Peat extrapolates from Xia et al. to infer that caffeine must be the primary protective factor in green tea and coffee."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1614",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "unretrievable",
+      "source_findings_summary": "Unidentifiable popular-science magazine citations ('Sci. News, 1974; 1991') lacking authors, article titles, volume/issue numbers, and page numbers. Historical web searches indicate Science News covered Fred Kummerow's 1974 swine/margarine studies and early-1990s Mensink & Katan/Willett trans-fat reports, but the exact underlying 1974 and 1991 magazine pieces cited by Peat cannot be uniquely identified or retrieved.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Science News\" 1974 OR 1991 margarine \"trans\" OR \"fat\" \"heart disease\"",
+          "result_count": 0,
+          "summary": "No exact 1974 or 1991 Science News article title, issue, or digitized text matching Peat's bare year-only citation could be retrieved."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Science News\" (\"1974\" \"margarine\" OR \"trans fatty\" OR \"hydrogenated\") OR (\"1991\" \"margarine\" \"trans\")",
+          "result_count": 0,
+          "summary": "Confirmed general historical context of 1974/1991 trans-fat media coverage, but Peat's bare 'Sci. News, 1974; 1991' citation remains unretrievable and is non-primary journalism."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0716",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Bare year-only citations to a popular-science magazine ('Sci. News, 1974; 1991') without titles, authors, issue numbers, or pages cannot be uniquely retrieved or verified against Peat's claim."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2403",
+      "doi": "10.1093/ajcn/62.3.647",
+      "pmid": "7661130",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7661130/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Massé J (1995, Am J Clin Nutr 62(3):647-648; PMID 7661130, DOI 10.1093/ajcn/62.3.647). Indexed in PubMed as a Comment/Letter without an abstract and confirmed closed-access with no abstract or open repository full text in OpenAlex. Comments on Nogués et al. (1995, Am J Clin Nutr 61(3):597-602; PMID 7872226), which examined hypoalbuminemia, low T3/high rT3 (non-thyroidal illness), mild hypothermia (<36.5 C), and in-hospital mortality in 67 acutely ill elderly patients.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Masse[au] AND 1995[dp] AND \"Am J Clin Nutr\"[ta] AND 647[pg]",
+          "result_count": 1,
+          "summary": "Resolved exact PubMed record PMID 7661130 and DOI 10.1093/ajcn/62.3.647 (Comment/Letter, no abstract)."
+        },
+        {
+          "tool_or_db": "OpenAlex API",
+          "query": "https://api.openalex.org/works/https://doi.org/10.1093/ajcn/62.3.647",
+          "result_count": 1,
+          "summary": "Confirmed closed-access status (is_oa=false) with no abstract or repository full text."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Nogues[au] AND \"rectal temperature\" AND 1995[dp]",
+          "result_count": 1,
+          "summary": "Retrieved target paper commented upon by Massé (Nogués et al. 1995, PMID 7872226) showing acute-illness hypothermia and low T3/high rT3 predicted hospital mortality in elderly patients (unrelated to dementia reversal)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0819",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Massé (1995, PMID 7661130) is a paywalled Comment/Letter with no PubMed abstract or open full text (metadata_only), so its exact contents cannot be audited directly. Its bibliographic target (Nogués et al. 1995, PMID 7872226) examined nutrition, non-thyroidal illness (low T3/high rT3), hypothermia, and acute in-hospital mortality in elderly patients—not cognitive dementia or rapid reversal of epileptic/senile dementia with progesterone, pregnenolone, and thyroid hormone."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2475",
+      "doi": "10.1006/abbi.2002.2779",
+      "pmid": "11913969",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/11913969/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Raghu P, Reddy GB, Sivakumar B (2002, Arch Biochem Biophys 400(1):43-47; PMID 11913969, DOI 10.1006/abbi.2002.2779). In vitro biophysical study demonstrating that the synthetic small hydrophobic ligand 2,4-dinitrophenol (2,4-DNP) binds human transthyretin (TTR) at both physiological and acidic pH (fluorescence quenching) and inhibits acid-induced TTR amyloid fibril formation (light scattering and Congo red binding) by stabilizing the native TTR homotetramer.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 11913969",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and DOI 10.1006/abbi.2002.2779."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0826",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports the core principle that small-molecule ligand binding stabilizes the native TTR tetramer against amyloid fibril formation, demonstrated specifically with synthetic 2,4-dinitrophenol in vitro. However, Raghu et al. did not test vitamin A or thyroid hormone deprivation causing TTR amyloidosis, did not study Alzheimer's/Parkinson's/Huntington's/prion diseases, and did not test Peat's broader claims about 'colder' orderly intracellular water or spontaneous CO2 carbamino binding stabilizing proteins."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3288",
+      "doi": "10.1002/9780470720721.ch15",
+      "pmid": "6291882",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/6291882/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Friesen HG, Shiu RP, Elsholtz H, Simpson S, Hughes J (1982, Ciba Found Symp (90):263-278; PMID 6291882, DOI 10.1002/9780470720721.ch15). Reviewed structural homology and overlapping biological actions of prolactin and growth hormone (especially in primates), highlighted prolactin's stimulation of experimental lymphoma growth in vivo and in vitro (cultured lymphoma bioassay), and demonstrated cross-species antibody cross-reactivity confirming structural homology across prolactin and growth hormone receptors.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 6291882",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and DOI 10.1002/9780470720721.ch15."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0939",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Accurately supports the GH-prolactin evolutionary/structural homology, overlapping biological actions, and prolactin-stimulated experimental lymphoma growth component of CLM-0939 (Peat reproduces Friesen's opening sentences verbatim in his bibliography). Scope note: Friesen et al. did not cover the other components of CLM-0939 (pre-secretory methylation/glycation/CO2 modifications, 14 rat PRL-family peptides, or sexually dimorphic pulsatile vs continuous GH regulation of hepatic enzymes)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3806",
+      "doi": null,
+      "pmid": "2816215",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/2816215/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Linos A, Linos DA, Vgotza N, Souvatzoglou A, Koutras DA (1989, Acta Chir Scand 155(6-7):317-320; PMID 2816215). Small Greek hospital-based case-control study (70 thyroid cancer patients, 55 benign thyroid disease patients, 71 controls) finding a statistically significant negative association (p < 0.05) between coffee consumption and both benign and malignant thyroid disease after adjustment for confounders. Speculated that caffeine stimulation of intracellular cAMP might inhibit neoplastic thyroid cell growth.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 2816215",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract for Linos et al. (1989, Acta Chir Scand)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1003",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports the specific observational finding from a small (n=196) hospital-based case-control study that coffee intake was inversely associated with benign and malignant thyroid disease, and notes the authors' cAMP cell-growth-inhibition hypothesis. However, Peat extrapolates far beyond Linos et al. to claim caffeine parallels thyroid hormone and progesterone, locally activates thyroid hormone secretion by decreasing intrathyroidal serotonin, and lowers systemic stress mediators—none of which Linos et al. measured or proposed."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3837",
+      "doi": "10.1159/000241490",
+      "pmid": "7284506",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7284506/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Dunlop M, Court JM, Larkins RG (1981, Biol Neonate 40(3-4):196-198; PMID 7284506, DOI 10.1159/000241490). In pregnant and lactating rats fed dietary caffeine (10 mg/kg/day, characterized by the authors as low concentrations mimicking human usage), offspring growth was reduced; when supplementary sucrose (7 g/kg/day) was co-administered, the expected caffeine-associated offspring growth reduction did not occur.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 7284506",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and DOI 10.1159/000241490."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1015",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Accurately quotes the rat finding that co-administering sucrose (7 g/kg/day) prevented offspring growth reduction at maternal caffeine 10 mg/kg/day (though Peat refers to 'large doses' in animal experiments whereas Dunlop et al. explicitly characterized 10 mg/kg/day as low concentrations mimicking human usage). Peat then extrapolates dramatically beyond Dunlop et al. to propose broad human maternal-fetal benefits from coffee (lowering bilirubin and serotonin, increasing uterine perfusion and progesterone synthesis, and promoting fetal lung maturation), none of which Dunlop et al. studied."
+        }
+      ]
+    }
+  ]
+}

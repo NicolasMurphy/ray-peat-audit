@@ -143,3 +143,20 @@ This log records every autonomous methodological, granularity, scope, and verdic
 | `CLM-0432` | `partially_confirmed` → `partially_confirmed` (✓) | `confirmed` → `confirmed` (✓) | `citing_established` → `citing_established` (✓) |
 | `CLM-0003` | `mixed_or_contested` → `mixed_or_contested` (✓) | `partially_right` → `partially_right` (✓) | `behind_or_outdated` → `divergent_no_consensus` (**DIFF**) |
 | `CLM-0741` | `partially_confirmed` → `partially_confirmed` (✓) | `partially_right` → `partially_right` (✓) | `behind_or_outdated` → `behind_or_outdated` (✓) |
+
+## DRIFT AUDIT — `wave_400` (Articles Extracted: 94, Sample: n=10)
+- **Exact match rates:** Phenomenon `8/10` (slight_lenient (2 lenient, 0 stricter)) · Mechanism `9/10` (slight_lenient (1 lenient, 0 stricter)) · Timing `6/10` · Own-Source Contradicts `9/10`
+- **Re-scoring triggered?** `NO — within calibration threshold`
+
+| Claim | Old → New Phenomenon | Old → New Mechanism | Old → New Timing |
+|---|---|---|---|
+| `CLM-0473` | `partially_confirmed` → `partially_confirmed` (✓) | `partially_right` → `partially_right` (✓) | `divergent_no_consensus` → `divergent_no_consensus` (✓) |
+| `CLM-0683` | `partially_confirmed` → `partially_confirmed` (✓) | `none_proposed` → `none_proposed` (✓) | `behind_or_outdated` → `citing_established` (**DIFF**) |
+| `CLM-0436` | `partially_confirmed` → `confirmed` (**DIFF**) | `none_proposed` → `none_proposed` (✓) | `citing_established` → `citing_established` (✓) |
+| `CLM-1073` | `partially_confirmed` → `partially_confirmed` (✓) | `partially_right` → `partially_right` (✓) | `citing_established` → `divergent_no_consensus` (**DIFF**) |
+| `CLM-0133` | `confirmed` → `confirmed` (✓) | `confirmed` → `confirmed` (✓) | `citing_established` → `citing_established` (✓) |
+| `CLM-0685` | `refuted` → `partially_confirmed` (**DIFF**) | `wrong_mechanism` → `wrong_mechanism` (✓) | `behind_or_outdated` → `behind_or_outdated` (✓) |
+| `CLM-0617` | `partially_confirmed` → `partially_confirmed` (✓) | `wrong_mechanism` → `wrong_mechanism` (✓) | `divergent_no_consensus` → `behind_or_outdated` (**DIFF**) |
+| `CLM-1063` | `partially_confirmed` → `partially_confirmed` (✓) | `partially_right` → `partially_right` (✓) | `citing_established` → `citing_established` (✓) |
+| `CLM-1060` | `confirmed` → `confirmed` (✓) | `partially_right` → `confirmed` (**DIFF**) | `citing_established` → `citing_established` (✓) |
+| `CLM-0594` | `mixed_or_contested` → `mixed_or_contested` (✓) | `partially_right` → `partially_right` (✓) | `concurrent` → `divergent_no_consensus` (**DIFF**) |

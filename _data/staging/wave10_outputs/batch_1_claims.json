@@ -1,0 +1,1888 @@
+{
+  "verdicts": [
+    {
+      "claim_id": "CLM-0077",
+      "proposed_mechanism": "Elevated estrogen and gut serotonergic activity drive IBS bowel motility symptoms, which respond to serotonin antagonism.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat's bare clinical claim is confirmed for one major IBS subtype (diarrhea-predominant IBS, IBS-D) but overgeneralized and inverted for constipation-predominant IBS (IBS-C) and menstrual-cycle hormone timing. Randomized controlled trials and meta-analyses decisively confirm that selective 5-HT3 receptor antagonists (alosetron, cilansetron, ramosetron) significantly relieve global symptoms, abdominal pain, and stool urgency in IBS-D and mixed IBS (IBS-M): across 11 RCTs, 5-HT3 antagonists reduced persistent IBS symptoms versus placebo (RR 0.78, 95% CI 0.71–0.86; [Ford et al., 2009, Am J Gastroenterol](https://pubmed.ncbi.nlm.nih.gov/19471254/)), and a network meta-analysis of 18 RCTs (n=9,844) ranked alosetron 1 mg BID and ramosetron 2.5 µg QD first among licensed IBS-D/IBS-M drugs for overall response and abdominal pain ([Black et al., 2020, Gut](https://pubmed.ncbi.nlm.nih.gov/30996042/)). However, IBS is NOT uniformly treated with anti-serotonin drugs: alosetron markedly increases constipation (RR 4.35, 95% CI 3.01–6.26; [Rahimi et al., 2008, Clin Ther](https://pubmed.ncbi.nlm.nih.gov/18555935/)) and carries a confirmed risk of ischemic colitis (0.15% in trials vs 0% placebo, P=0.03; 1.1 per 1,000 patient-years post-marketing; [Chang et al., 2006, Am J Gastroenterol](https://pubmed.ncbi.nlm.nih.gov/16606352/)), leading to its voluntary market withdrawal in November 2000 and restricted FDA reintroduction in 2002 solely for women with severe refractory IBS-D. Conversely, IBS-C is effectively treated with 5-HT4 receptor AGONISTS such as tegaserod (RR of persistent symptoms 0.85, 95% CI 0.80–0.90 across 11 RCTs; [Ford et al., 2009, Am J Gastroenterol](https://pubmed.ncbi.nlm.nih.gov/19471254/)). Finally, while IBS is female-predominant and frequently flares perimenstrually ([Chang & Heitkemper, 2002, Gastroenterology](https://pubmed.ncbi.nlm.nih.gov/12404243/)), Peat's premise that premenstrual flares occur 'when estrogen is highest' is physiologically incorrect: estrogen peaks pre-ovulatorily and declines steeply in the late luteal/perimenstrual phase, when symptoms typically worsen alongside declining ovarian hormones and rising menstrual prostaglandins ([Bharadwaj et al., 2015, Gastroenterol Rep](https://pubmed.ncbi.nlm.nih.gov/25788484/)).",
+      "mechanism_rationale": "Peat's serotonergic mechanism is substantially right for IBS-D but wrong as a unified model for all IBS and mistaken regarding peak estrogen driving premenstrual flares. Direct human physiological measurements show subtype-opposite serotonin dynamics: IBS-D patients exhibit elevated fasting and fed platelet-depleted plasma 5-HT with reduced 5-HIAA:5-HT ratios (consistent with impaired SERT reuptake), whereas IBS-C patients fail to mount normal postprandial 5-HT release ([Atkinson et al., 2006, Gastroenterology](https://pubmed.ncbi.nlm.nih.gov/16401466/)). Blocking 5-HT3 receptors on intrinsic primary afferent neurons slows colonic transit, reduces secretion, and blunts visceral nociception in IBS-D ([Mayer & Bradesi, 2003, Expert Opin Pharmacother](https://pubmed.ncbi.nlm.nih.gov/14596662/)). While sex hormones do interact with brain-gut serotonergic and CRF pathways to modulate visceral sensitivity ([Mulak et al., 2014, World J Gastroenterol](https://pubmed.ncbi.nlm.nih.gov/24627581/)), modern IBS pathophysiology is multifactorial—encompassing altered gut-brain signaling, post-infectious low-grade mucosal inflammation, dysbiosis, and ion-channel genetics ([Holtmann et al., 2016, Lancet Gastroenterol Hepatol](https://pubmed.ncbi.nlm.nih.gov/28404070/))—and perimenstrual exacerbations track falling estrogen/progesterone and elevated prostaglandins rather than peak estrogen levels ([Bharadwaj et al., 2015, Gastroenterol Rep](https://pubmed.ncbi.nlm.nih.gov/25788484/)).",
+      "field_first_primary_year": 1999,
+      "field_consensus_year": 2000,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "The confirmed portion of Peat's 2000–2012 claim—that 5-HT3 antagonists treat IBS-D and that female sex and menstrual cycles modulate IBS—was already established clinical pharmacology before Peat's earliest hard floor (post-July 2000; Wayback 2012-06-13): the FDA initially approved alosetron for women with IBS-D in February 2000 following late-1990s RCTs ([Mayer & Bradesi, 2003, Expert Opin Pharmacother](https://pubmed.ncbi.nlm.nih.gov/14596662/)), and sex-difference reviews were already standard gastroenterology by 2002 ([Chang & Heitkemper, 2002, Gastroenterology](https://pubmed.ncbi.nlm.nih.gov/12404243/)). By the 2006–2012 period, subtype-divergent 5-HT physiology (high 5-HT in IBS-D vs impaired release in IBS-C; [Atkinson et al., 2006, Gastroenterology](https://pubmed.ncbi.nlm.nih.gov/16401466/)) and alosetron's ischemic colitis risks ([Chang et al., 2006, Am J Gastroenterol](https://pubmed.ncbi.nlm.nih.gov/16606352/)) had further qualified blanket anti-serotonin claims.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Ford et al., 2009, Am J Gastroenterol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19471254/",
+          "doi": "10.1038/ajg.2009.223",
+          "pmid": "19471254",
+          "pub_year": 2009,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Meta-analysis of 29 RCTs: both 5-HT3 antagonists (RR 0.78) and 5-HT4 agonist tegaserod (RR 0.85) improve subtype-matched IBS.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Black et al., 2020, Gut",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30996042/",
+          "doi": "10.1136/gutjnl-2018-318160",
+          "pmid": "30996042",
+          "pub_year": 2020,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Network meta-analysis of 18 RCTs (n=9,844): alosetron and ramosetron rank highest for IBS-D/IBS-M symptom relief, with increased constipation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Rahimi et al., 2008, Clin Ther",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18555935/",
+          "doi": "10.1016/j.clinthera.2008.05.002",
+          "pmid": "18555935",
+          "pub_year": 2008,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Meta-analysis of 8 alosetron RCTs (n=4,170): improves IBS-D global symptoms (RR 1.60) but increases constipation (RR 4.35) and ischemic colitis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Chang et al., 2006, Am J Gastroenterol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16606352/",
+          "doi": "10.1111/j.1572-0241.2006.00459.x",
+          "pmid": "16606352",
+          "pub_year": 2006,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Systematic review of alosetron trials & FDA MedWatch data confirming elevated ischemic colitis (0.15% vs 0%, P=0.03; 1.1/1,000 patient-years).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Atkinson et al., 2006, Gastroenterology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16401466/",
+          "doi": "10.1053/j.gastro.2005.09.031",
+          "pmid": "16401466",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Demonstrates raised plasma 5-HT in IBS-D (reduced reuptake) vs blunted meal-induced 5-HT release in IBS-C.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Mayer & Bradesi, 2003, Expert Opin Pharmacother",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14596662/",
+          "doi": "10.1517/14656566.4.11.2089",
+          "pmid": "14596662",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Documents FDA approval of alosetron for IBS-D and 5-HT3 receptor mechanism on enteric primary afferent neurons.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Chang & Heitkemper, 2002, Gastroenterology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12404243/",
+          "doi": "10.1053/gast.2002.36603",
+          "pmid": "12404243",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Review of female predominance, menstrual symptom modulation, and sex differences in serotonergic drug efficacy in IBS.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Mulak et al., 2014, World J Gastroenterol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24627581/",
+          "doi": "10.3748/wjg.v20.i10.2433",
+          "pmid": "24627581",
+          "pub_year": 2014,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Reviews estrogen and sex-hormone modulation of gut motility, visceral sensitivity, serotonin, and CRF signaling in IBS.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bharadwaj et al., 2015, Gastroenterol Rep",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25788484/",
+          "doi": "10.1093/gastro/gov010",
+          "pmid": "25788484",
+          "pub_year": 2015,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Shows IBS GI symptoms worsen during menses (when estrogen/progesterone drop and prostaglandins rise), refuting peak-estrogen timing.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Holtmann et al., 2016, Lancet Gastroenterol Hepatol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28404070/",
+          "doi": "10.1016/S2468-1253(16)30023-1",
+          "pmid": "28404070",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Comprehensive review establishing multifactorial IBS pathophysiology beyond serotonin/estrogen excess.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"5-HT3\" AND \"irritable bowel syndrome\" AND meta-analysis AND (alosetron OR ondansetron OR ramosetron)",
+          "result_count": 4,
+          "summary": "Retrieved Ford 2009 (PMID 19471254) and Rahimi 2008 (PMID 18555935) meta-analyses."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Black CJ[au] AND alosetron AND Gut[ta]",
+          "result_count": 1,
+          "summary": "Retrieved Black et al. 2020 Gut network meta-analysis of 18 IBS-D/M RCTs (PMID 30996042)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Atkinson[au] AND \"5-hydroxytryptamine\" AND \"irritable bowel\" AND Gastroenterology[ta]",
+          "result_count": 1,
+          "summary": "Retrieved Atkinson et al. 2006 Gastroenterology subtype-opposite 5-HT study (PMID 16401466)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Mulak[au] OR Heitkemper[au] OR Houghton[au]) AND \"irritable bowel syndrome\" AND (estrogen OR menstrual)",
+          "result_count": 4,
+          "summary": "Retrieved Chang & Heitkemper 2002 (PMID 12404243), Mulak 2014 (PMID 24627581), and Bharadwaj 2015 (PMID 25788484)."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "site:fda.gov \"Lotronex\" OR \"alosetron\" 2000 2002 \"irritable bowel syndrome\" REMS",
+          "result_count": 6,
+          "summary": "Confirmed FDA Feb 2000 approval, Nov 2000 withdrawal for ischemic colitis/constipation, and 2002 restricted reintroduction."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0299",
+      "proposed_mechanism": null,
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "animal_in_vivo",
+      "confidence": "high",
+      "phenomenon_rationale": "Primary endocrinology research confirms that local renin-angiotensin system (RAS) peptides can stimulate estradiol production in specific reproductive organs and species, but this effect is NOT a uniform, generalizable mammalian response across tissues or species. In human term placental explants, angiotensin II dose- and time-dependently increased estradiol production by 34% while depleting androgen precursors (androstenedione and testosterone) by 30–45%, an effect abolished by the AT1 antagonist losartan and by aromatase inhibition ([Kalenga et al., 1995, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/7714093/)). Similarly, in perfused rabbit ovaries, angiotensin II significantly stimulated estradiol and prostaglandin production via AT2 receptors ([Yoshimura et al., 1996, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/8625890/)), and in cattle in vivo, intrafollicular Ang II blockade with saralasin lowered follicular-fluid estradiol and granulosa aromatase mRNA ([Ferreira et al., 2011, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/22009728/)). However, species and tissue specificity are stark: in cultured rat ovarian granulosa cells, angiotensin II did NOT alter aromatase activity or steroid secretion ([Pucell et al., 1988, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/2841339/)), Ang II is linked to follicular atresia rather than dominance in rats ([Ferreira et al., 2011, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/22009728/)), and comparative follicular reviews found no consistent relationship between ovarian Ang II receptor binding and follicular-fluid estradiol across species ([Nielsen et al., 1995, Adv Exp Med Biol](https://pubmed.ncbi.nlm.nih.gov/7484443/)); in rats, the alternative RAS peptide angiotensin-(1-7) via the Mas receptor rather than Ang II stimulates ovarian estradiol and progesterone ([Pereira et al., 2020, J Mol Histol](https://pubmed.ncbi.nlm.nih.gov/32875393/)).",
+      "mechanism_rationale": "Peat did not propose a biochemical mechanism for this bare assertion. Where angiotensin II does stimulate estradiol production experimentally, established endocrinology shows tissue- and species-specific receptor pathways: AT1-receptor-mediated stimulation of local androgen aromatization in human term placenta ([Kalenga et al., 1995, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/7714093/)), AT2-receptor signaling in perfused rabbit ovaries ([Yoshimura et al., 1996, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/8625890/)), and upregulation of granulosa aromatase (CYP19A1) mRNA in bovine dominant follicles ([Ferreira et al., 2011, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/22009728/)).",
+      "field_first_primary_year": 1995,
+      "field_consensus_year": 1996,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Direct demonstrations that angiotensin II stimulates estradiol secretion in human placental explants ([Kalenga et al., 1995, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/7714093/)) and perfused rabbit ovaries ([Yoshimura et al., 1996, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/8625890/))—as well as the null rat granulosa finding ([Pucell et al., 1988, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/2841339/)) and comparative follicular RAS review ([Nielsen et al., 1995, Adv Exp Med Biol](https://pubmed.ncbi.nlm.nih.gov/7484443/))—were published 5 to 13 years before Peat's 2001–2006 assertion.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Kalenga et al., 1995, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7714093/",
+          "doi": "10.1210/jcem.80.4.7714093",
+          "pmid": "7714093",
+          "pub_year": 1995,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Ang II stimulated estradiol production (+34%) from human term placental explants via AT1 receptor activation and local aromatization.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Yoshimura et al., 1996, Endocrinology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8625890/",
+          "doi": "10.1210/endo.137.4.8625890",
+          "pmid": "8625890",
+          "pub_year": 1996,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Ang II significantly stimulated estradiol and prostaglandin production in perfused rabbit ovaries via AT2 receptors.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ferreira et al., 2011, Endocrinology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22009728/",
+          "doi": "10.1210/en.2011-1146",
+          "pmid": "22009728",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Intrafollicular Ang II blockade lowered estradiol and granulosa aromatase mRNA in cattle in vivo, contrasting with Ang II-associated atresia in rats.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Pucell et al., 1988, J Biol Chem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2841339/",
+          "doi": null,
+          "pmid": "2841339",
+          "pub_year": 1988,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "In cultured rat ovarian granulosa cells, Ang II did NOT alter aromatase activity or progesterone secretion.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Nielsen et al., 1995, Adv Exp Med Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7484443/",
+          "doi": "10.1007/978-1-4899-0952-7_30",
+          "pmid": "7484443",
+          "pub_year": 1995,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Comparative review showing marked species variation in follicular Ang II receptors and no consistent correlation with follicular estradiol.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Pereira et al., 2020, J Mol Histol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32875393/",
+          "doi": "10.1007/s10735-020-09910-8",
+          "pmid": "32875393",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Demonstrates Ang-(1-7)/Mas receptor localization and ovarian estradiol/progesterone stimulation in rat ovaries.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"angiotensin II\" AND aromatase AND (estradiol OR estrogen)",
+          "result_count": 4,
+          "summary": "Retrieved Kalenga 1995 (PMID 7714093) and Ferreira 2011 (PMID 22009728)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Yoshimura Y[au] AND \"angiotensin II\" AND estradiol) OR (Pucell[au] AND \"angiotensin II\" AND estradiol)",
+          "result_count": 3,
+          "summary": "Retrieved Yoshimura 1996 (PMID 8625890) and Pucell 1988 (PMID 2841339)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"angiotensin II\" AND estradiol AND (ovary OR follicle OR granulosa OR corpus luteum)) AND (stimulate OR stimulates OR stimulated OR secretion OR production)",
+          "result_count": 4,
+          "summary": "Retrieved Nielsen 1995 (PMID 7484443) and Pereira 2020 (PMID 32875393)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0515",
+      "proposed_mechanism": "Progesterone inhibits breast epithelial mitosis, promotes differentiation and apoptosis, and suppresses mitogenic, angiogenic, inflammatory, and anti-apoptotic factors (IGF-I, nitric oxide, VEGF, Bcl-2, polyamines, and prostaglandins), whereas estrogen, prolactin, and IGF-I increase cell division and mammographic density.",
+      "phenomenon_status": "refuted",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Randomized human trials, worldwide epidemiological meta-analyses, and intact human mammary-tissue biology refute Peat's central clinical thesis—framed explicitly against Malcolm Pike's hypothesis—that progesterone is purely antimitogenic in normal breast epithelium and reduces mammographic density and breast cancer risk. First, on mammographic density: in the randomized placebo-controlled PEPI trial, adding cyclic NATURAL micronized progesterone (200 mg/d) to conjugated equine estrogen (CEE) significantly INCREASED mammographic percent density by +3.08% over 12 months (95% CI 1.65–4.51% vs -0.07% placebo) and raised the odds of a BI-RADS density-grade increase 7.2-fold compared with CEE alone (16.4% vs 3.5%), closely mirroring cyclic and continuous synthetic MPA (+4.76% and +4.58%; [Greendale et al., 1999, Ann Intern Med](https://pubmed.ncbi.nlm.nih.gov/10068383/); [Greendale et al., 2003, J Natl Cancer Inst](https://pubmed.ncbi.nlm.nih.gov/12509398/)). Even Peat's own cited cross-sectional study found circulating progesterone UNRELATED to breast density ([Boyd et al., 2002, Br J Cancer](https://pubmed.ncbi.nlm.nih.gov/12373602/)). Second, on breast cancer risk: in the 20-year follow-up of the Women's Health Initiative RCTs (n=27,347), prior randomized CEE plus MPA significantly INCREASED breast cancer incidence (HR 1.28, 95% CI 1.13–1.45, P<0.001), whereas CEE alone significantly DECREASED breast cancer incidence (HR 0.78, P=0.005) and breast cancer mortality (HR 0.60, P=0.04; [Chlebowski et al., 2020, JAMA](https://pubmed.ncbi.nlm.nih.gov/32721007/)). In the worldwide individual-participant meta-analysis of 108,647 breast cancer cases, estrogen-progestagen therapy conferred substantially higher risk than estrogen-only therapy (years 5–14: RR 2.08 vs 1.33; [CGHFBC, 2019, Lancet](https://pubmed.ncbi.nlm.nih.gov/31474332/)). Crucially, while the French E3N cohort found short-term estrogen plus micronized progesterone carried markedly lower risk than synthetic progestins (RR 0.9 [95% CI 0.7–1.2] vs 1.4 [1.2–1.7]; [Fournier et al., 2005, Int J Cancer](https://pubmed.ncbi.nlm.nih.gov/15551359/)), it did NOT reduce breast cancer risk below non-users. Third, in intact normal human breast tissue in vivo, progesterone acts as a major physiological MITOGEN (not an antimitogen) driving luteal-phase epithelial proliferation via paracrine RANKL ([Tanos et al., 2013, Sci Transl Med](https://pubmed.ncbi.nlm.nih.gov/23616122/)). Only in established ER+/PR+ breast cancer cell lines/xenografts (distinct from normal breast epithelium) can progesterone agonists restrain estrogen-driven tumor growth ([Mohammed et al., 2015, Nature](https://pubmed.ncbi.nlm.nih.gov/26153859/)).",
+      "mechanism_rationale": "Peat's mechanistic account is partially right regarding isolated cell-autonomous pathways in PR+ cancer cell lines and uterus—and regarding IGF-I/prolactin correlations with breast density—but misses the decisive paracrine mechanism governing normal human breast epithelium in vivo. In dissociated PR+ breast cancer cell lines (T47D) and ER+ tumor xenografts, progesterone indeed induces p21/p27 via TReP-132 to inhibit pRB phosphorylation after an initial proliferative burst ([Gizard et al., 2006, Mol Cell Biol](https://pubmed.ncbi.nlm.nih.gov/17015480/)), downregulates Bcl-2 at micromolar concentrations ([Formby & Wiley, 1999, Mol Cell Biochem](https://pubmed.ncbi.nlm.nih.gov/10705995/)), and reprograms ERalpha chromatin binding to inhibit tumor growth ([Mohammed et al., 2015, Nature](https://pubmed.ncbi.nlm.nih.gov/26153859/)), while premenopausal IGF-I and postmenopausal prolactin correlate with breast density ([Boyd et al., 2002, Br J Cancer](https://pubmed.ncbi.nlm.nih.gov/12373602/)). However, Tanos et al. (2013) explicitly resolved why 2D cancer cell lines mislead: PR fails to induce RANKL in cultured PR+ breast cancer cell lines, whereas in intact healthy human breast tissue microstructures and in vivo human breast epithelium, progesterone directly upregulates RANKL in PR+ luminal cells, which acts paracrinely to drive proliferation of neighboring epithelial cells ([Tanos et al., 2013, Sci Transl Med](https://pubmed.ncbi.nlm.nih.gov/23616122/); [Brisken, 2013, Nat Rev Cancer](https://pubmed.ncbi.nlm.nih.gov/23702927/)), and mammary RANKL/RANK signaling controls progestin-driven carcinogenesis in vivo ([Schramek et al., 2010, Nature](https://pubmed.ncbi.nlm.nih.gov/20881962/)). Likewise, contrary to Peat's assertion that progesterone suppresses VEGF, progestins stimulate VEGF secretion in breast cancer models ([Carroll et al., 2013, Int J Oncol](https://pubmed.ncbi.nlm.nih.gov/23123638/)).",
+      "field_first_primary_year": 1999,
+      "field_consensus_year": 2003,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Years before Peat's 2006–2007 articles argued that progesterone reduces breast density and cancer risk contrary to Malcolm Pike's model, the randomized PEPI trial (co-authored by Pike) had already demonstrated that adding either MPA or natural micronized progesterone to estrogen substantially increased mammographic density compared with estrogen alone ([Greendale et al., 1999, Ann Intern Med](https://pubmed.ncbi.nlm.nih.gov/10068383/); [Greendale et al., 2003, J Natl Cancer Inst](https://pubmed.ncbi.nlm.nih.gov/12509398/)). Subsequent landmark discoveries of the progesterone/RANKL paracrine mitogenic axis in mouse and human breast ([Schramek et al., 2010, Nature](https://pubmed.ncbi.nlm.nih.gov/20881962/); [Tanos et al., 2013, Sci Transl Med](https://pubmed.ncbi.nlm.nih.gov/23616122/)) and 20-year WHI and Lancet syntheses ([CGHFBC, 2019, Lancet](https://pubmed.ncbi.nlm.nih.gov/31474332/); [Chlebowski et al., 2020, JAMA](https://pubmed.ncbi.nlm.nih.gov/32721007/)) further confirmed progesterone's proliferative role in normal breast epithelium while clarifying PR's distinct ERalpha-modulating effect in established ER+/PR+ tumors ([Mohammed et al., 2015, Nature](https://pubmed.ncbi.nlm.nih.gov/26153859/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Greendale et al., 1999, Ann Intern Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10068383/",
+          "doi": "10.7326/0003-4819-130-4_part_1-199902160-00003",
+          "pmid": "10068383",
+          "pub_year": 1999,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "PEPI RCT (n=307): cyclic micronized progesterone + CEE raised odds of mammographic density grade increase 7.2-fold vs CEE alone (16.4% vs 3.5%).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Greendale et al., 2003, J Natl Cancer Inst",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12509398/",
+          "doi": "10.1093/jnci/95.1.30",
+          "pmid": "12509398",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "PEPI digitized density RCT (n=571): CEE+micronized progesterone increased absolute density +3.08% (vs -0.07% placebo), refuting progesterone reducing density.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Chlebowski et al., 2020, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32721007/",
+          "doi": "10.1001/jama.2020.9482",
+          "pmid": "32721007",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "WHI 20-yr RCT follow-up (n=27,347): CEE+MPA increased breast cancer (HR 1.28, P<0.001) whereas CEE alone lowered incidence (HR 0.78) and mortality (HR 0.60).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "CGHFBC, 2019, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31474332/",
+          "doi": "10.1016/S0140-6736(19)31709-X",
+          "pmid": "31474332",
+          "pub_year": 2019,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "IPD meta-analysis (108,647 cases): estrogen-progestagen MHT carries substantially greater breast cancer risk than estrogen-only MHT (RR 2.08 vs 1.33 at 5–14 yr).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Fournier et al., 2005, Int J Cancer",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15551359/",
+          "doi": "10.1002/ijc.20710",
+          "pmid": "15551359",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "E3N cohort (n=54,548): short-term micronized progesterone + estrogen had lower risk than synthetic progestins (RR 0.9 vs 1.4), but was null rather than protective.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Tanos et al., 2013, Sci Transl Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23616122/",
+          "doi": "10.1126/scitranslmed.3005654",
+          "pmid": "23616122",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "In intact healthy human breast tissue and in vivo, progesterone induces paracrine RANKL driving proliferation—whereas PR fails to induce RANKL in 2D cancer cell lines.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Schramek et al., 2010, Nature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20881962/",
+          "doi": "10.1038/nature09387",
+          "pmid": "20881962",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Progestin (MPA) massively induces mammary RANKL; deleting RANK prevents progestin-driven epithelial proliferation and carcinogenesis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Brisken, 2013, Nat Rev Cancer",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23702927/",
+          "doi": "10.1038/nrc3518",
+          "pmid": "23702927",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Authoritative review of paracrine PR/RANKL/WNT4 signaling in normal mammary proliferation and breast cancer.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Mohammed et al., 2015, Nature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26153859/",
+          "doi": "10.1038/nature14583",
+          "pmid": "26153859",
+          "pub_year": 2015,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "In established ERalpha+/PR+ breast cancer xenografts/explants, agonist-bound PR reprograms ERalpha chromatin binding and inhibits estrogen-driven tumor growth.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Boyd et al., 2002, Br J Cancer",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12373602/",
+          "doi": "10.1038/sj.bjc.6600537",
+          "pmid": "12373602",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's own cited study: confirms IGF-I and prolactin correlate with density, but finds progesterone and total estradiol unrelated to density.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gizard et al., 2006, Mol Cell Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17015480/",
+          "doi": "10.1128/MCB.00326-06",
+          "pmid": "17015480",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Peat's cited T47D cell-line study confirming TReP-132/p21/p27/pRB growth arrest following an initial proliferative burst.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Formby & Wiley, 1999, Mol Cell Biochem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10705995/",
+          "doi": "10.1023/a:1007081021483",
+          "pmid": "10705995",
+          "pub_year": 1999,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Peat's cited T47D study showing 1–10 µM progesterone downregulates Bcl-2 and induces apoptosis in PR+ cancer cells in vitro.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Carroll et al., 2013, Int J Oncol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23123638/",
+          "doi": "10.3892/ijo.2012.1675",
+          "pmid": "23123638",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Shows progestin/PR signaling stimulates VEGF secretion and mammary tumor angiogenesis rather than suppressing VEGF.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Chlebowski[au] AND \"breast cancer\" AND \"conjugated equine estrogen\" AND JAMA[ta] AND 2020[dp]",
+          "result_count": 1,
+          "summary": "Retrieved WHI 20-year follow-up RCT (PMID 32721007)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"Collaborative Group on Hormonal Factors in Breast Cancer\" AND Lancet[ta] AND 2019[dp]",
+          "result_count": 1,
+          "summary": "Retrieved 2019 Lancet worldwide IPD meta-analysis (PMID 31474332)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Greendale[au] AND \"mammographic density\" AND \"micronized progesterone\"",
+          "result_count": 3,
+          "summary": "Retrieved PEPI mammographic density RCTs (PMIDs 10068383 and 12509398)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Tanos[au] AND progesterone AND RANKL AND \"Sci Transl Med\"[ta]) OR (Schramek[au] AND RANKL AND \"breast cancer\" AND Nature[ta])",
+          "result_count": 2,
+          "summary": "Retrieved Tanos 2013 (PMID 23616122) and Schramek 2010 (PMID 20881962) RANKL papers."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Mohammed[au] AND Carroll[au] AND progesterone AND Nature[ta] AND 2015[dp]",
+          "result_count": 2,
+          "summary": "Retrieved Mohammed et al. 2015 Nature PR-ERalpha reprogramming paper (PMID 26153859)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Fournier[au] AND \"micronized progesterone\" AND \"breast cancer\" AND E3N",
+          "result_count": 1,
+          "summary": "Retrieved E3N cohort study comparing micronized progesterone vs synthetic progestins (PMID 15551359)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0853",
+      "proposed_mechanism": "Blocking hepatic albumin synthesis diminishes vascular oncotic capacity and free-fatty-acid binding, amplifying estrogen-elevated unbound free fatty acids that impair respiration and cause brain edema.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "Two baseline components of Peat's claim are established physiology: (1) serum albumin maintains plasma colloid oncotic pressure opposing microvascular fluid filtration (together with the endothelial glycocalyx) and serves as the chief plasma carrier binding non-esterified free fatty acids ([Quinlan et al., 2005, Hepatology](https://pubmed.ncbi.nlm.nih.gov/15915465/); [Adamson et al., 2004, J Physiol](https://pubmed.ncbi.nlm.nih.gov/15073281/)); and (2) estradiol generally increases neuronal excitability and seizure susceptibility, contributing to catamenial epilepsy when estrogen predominates over progesterone ([Woolley & Schwartzkroin, 1998, Epilepsia](https://pubmed.ncbi.nlm.nih.gov/9915614/); [Penovich & Helmers, 2008, Int Rev Neurobiol](https://pubmed.ncbi.nlm.nih.gov/18929076/)). However, Peat's intervening hepatic claim—that 'high estrogen destroys the liver's ability to produce albumin'—is refuted in humans. Selective estrogen-induced destabilization of hepatic albumin mRNA via the polysomal endonuclease PMR1 occurs in oviparous amphibians (Xenopus laevis) switching hepatic synthesis to egg-yolk vitellogenin ([Pastori et al., 1991, Biochemistry](https://pubmed.ncbi.nlm.nih.gov/1931972/); [Moskaitis et al., 1991, Biochem Biophys Res Commun](https://pubmed.ncbi.nlm.nih.gov/1993075/)). In third-trimester human pregnancy—when physiological estrogen reaches its lifetime peak—Laurell & Rannevik demonstrated that after correcting for plasma volume expansion, total circulating albumin is NOT suppressed ([Laurell & Rannevik, 1979, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/489712/)). Although combined oral contraceptives modestly lower serum albumin concentration ([Zwart et al., 2022, J Appl Physiol](https://pubmed.ncbi.nlm.nih.gov/35389755/)), estrogen does not abolish human hepatic albumin production or provoke hypoalbuminemic brain-edema seizures.",
+      "mechanism_rationale": "Peat's causal chain—that estrogen lowers seizure threshold by destroying hepatic albumin synthesis and leaving unbound free fatty acids to impair respiration and cause brain edema—is mechanistically wrong. First, the albumin-mRNA degradation pathway cited via Belasco & Brawerman is an amphibian vitellogenesis mechanism ([Pastori et al., 1991, Biochemistry](https://pubmed.ncbi.nlm.nih.gov/1931972/)) that does not extinguish human hepatic albumin synthesis during high-estrogen states ([Laurell & Rannevik, 1979, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/489712/)). Second, estrogen's established pro-convulsant actions in catamenial epilepsy operate directly within CNS circuits: 17beta-estradiol enhances excitatory glutamatergic/NMDA transmission and hippocampal dendritic spine density while progesterone's neurosteroid metabolite allopregnanolone potentiates inhibitory GABA-A currents ([Woolley & Schwartzkroin, 1998, Epilepsia](https://pubmed.ncbi.nlm.nih.gov/9915614/); [Smith & Woolley, 2004, Cleve Clin J Med](https://pubmed.ncbi.nlm.nih.gov/15379294/); [Penovich & Helmers, 2008, Int Rev Neurobiol](https://pubmed.ncbi.nlm.nih.gov/18929076/)). Third, in neurological injury, epileptogenesis is actually triggered when blood-brain-barrier breakdown permits serum albumin to extravasate INTO brain parenchyma and activate proinflammatory astrocytic TGF-beta signaling ([Friedman et al., 2014, Expert Rev Neurother](https://pubmed.ncbi.nlm.nih.gov/25346269/); [Swissa et al., 2019, Epilepsy Behav](https://pubmed.ncbi.nlm.nih.gov/31711869/)), rather than by systemic albumin depletion.",
+      "field_first_primary_year": 1979,
+      "field_consensus_year": 1998,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Albumin's oncotic/FFA-binding roles and human pregnancy plasma-protein volume correction were already established by 1979 ([Laurell & Rannevik, 1979, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/489712/)), and direct hippocampal/synaptic mechanisms of estrogen-modulated seizure excitability were established by 1998 ([Woolley & Schwartzkroin, 1998, Epilepsia](https://pubmed.ncbi.nlm.nih.gov/9915614/)). Peat's 1996–2007 synthesis extrapolating Xenopus hepatic albumin mRNA decay ([Pastori et al., 1991, Biochemistry](https://pubmed.ncbi.nlm.nih.gov/1931972/)) into a human hypoalbuminemia/FFA brain-edema seizure pathway represents an idiosyncratic hypothesis never adopted by epileptology or hepatology.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Quinlan et al., 2005, Hepatology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15915465/",
+          "doi": "10.1002/hep.20720",
+          "pmid": "15915465",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Authoritative review confirming albumin's central roles in oncotic pressure maintenance and plasma FFA transport/binding.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Adamson et al., 2004, J Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15073281/",
+          "doi": "10.1113/jphysiol.2003.058255",
+          "pmid": "15073281",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Demonstrates albumin oncotic pressure opposing microvascular filtration across the endothelial glycocalyx.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Pastori et al., 1991, Biochemistry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1931972/",
+          "doi": "10.1021/bi00107a018",
+          "pmid": "1931972",
+          "pub_year": 1991,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Identifies estrogen-induced polysomal ribonuclease destabilizing albumin mRNA specifically in Xenopus laevis liver during vitellogenesis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Moskaitis et al., 1991, Biochem Biophys Res Commun",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1993075/",
+          "doi": "10.1016/0006-291x(91)91492-u",
+          "pmid": "1993075",
+          "pub_year": 1991,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Confirms translation-independent estrogen destabilization of albumin mRNA is a Xenopus laevis amphibian model.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Laurell & Rannevik, 1979, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/489712/",
+          "doi": "10.1210/jcem-49-5-719",
+          "pmid": "489712",
+          "pub_year": 1979,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "In third-trimester human pregnancy (peak estrogen), albumin mass is NOT suppressed once corrected for plasma volume expansion.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Zwart et al., 2022, J Appl Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35389755/",
+          "doi": "10.1152/japplphysiol.00024.2022",
+          "pmid": "35389755",
+          "pub_year": 2022,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Shows combined oral contraceptives modestly lower serum albumin concentration in female astronauts without destroying hepatic synthesis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Woolley & Schwartzkroin, 1998, Epilepsia",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9915614/",
+          "doi": "10.1111/j.1528-1157.1998.tb02601.x",
+          "pmid": "9915614",
+          "pub_year": 1998,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Establishes direct estrogen-induced structural/synaptic excitatory effects on hippocampal neurons in catamenial epilepsy.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Smith & Woolley, 2004, Cleve Clin J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15379294/",
+          "doi": "10.3949/ccjm.71.suppl_2.s4",
+          "pmid": "15379294",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Reviews direct CNS excitatory (estradiol/glutamate) vs inhibitory (progesterone/GABA) mechanisms of seizure modulation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Penovich & Helmers, 2008, Int Rev Neurobiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18929076/",
+          "doi": "10.1016/S0074-7742(08)00004-4",
+          "pmid": "18929076",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Confirms catamenial seizure exacerbation in ~40% of women with epilepsy linked to estrogen-to-progesterone ratio via CNS excitability.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Friedman et al., 2014, Expert Rev Neurother",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25346269/",
+          "doi": "10.1586/14737175.2014.972945",
+          "pmid": "25346269",
+          "pub_year": 2014,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Shows BBB breakdown allowing serum albumin entry into brain parenchyma activates astrocytic TGF-beta signaling and epileptogenesis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Swissa et al., 2019, Epilepsy Behav",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31711869/",
+          "doi": "10.1016/j.yebeh.2019.04.038",
+          "pmid": "31711869",
+          "pub_year": 2019,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Reviews BBB dysfunction and extravasated albumin-driven TGF-beta signaling in epileptogenesis.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Pastori[au] OR Schoenberg[au] OR Riegel[au]) AND estrogen AND albumin AND mRNA",
+          "result_count": 4,
+          "summary": "Retrieved Pastori 1991 (PMID 1931972) and Moskaitis 1991 (PMID 1993075) Xenopus liver studies."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Laurell CB[au] AND Rannevik G[au] AND estrogen AND albumin",
+          "result_count": 2,
+          "summary": "Retrieved Laurell & Rannevik 1979 JCEM study (PMID 489712) showing unchanged human albumin mass after volume correction in pregnancy."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"oral contraceptives\" OR \"estrogen\" OR \"ethinyl estradiol\") AND \"serum albumin\" AND (decrease OR decreased OR lower OR concentration) AND (women OR human) AND (\"1965\"[dp]:\"2025\"[dp])",
+          "result_count": 3,
+          "summary": "Retrieved Zwart et al. 2022 J Appl Physiol astronaut cOC-albumin study (PMID 35389755)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Quinlan GJ[au] AND albumin AND \"Hepatology\"[ta]) OR (Woolley CS[au] AND estrogen AND epilepsy)",
+          "result_count": 4,
+          "summary": "Retrieved Quinlan 2005 (PMID 15915465), Woolley & Schwartzkroin 1998 (PMID 9915614), and Smith & Woolley 2004 (PMID 15379294)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Friedman[au] AND albumin AND epileptogenesis AND \"blood-brain barrier\"",
+          "result_count": 4,
+          "summary": "Retrieved Friedman 2014 (PMID 25346269) and Swissa 2019 (PMID 31711869) on BBB albumin extravasation and epileptogenesis."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0895",
+      "proposed_mechanism": "Continuous fibrin deposition and fibrinolysis maintain capillary wall sealing; stress, exercise, estrogen, and serotonin accelerate both processes simultaneously—causing clots when fibrin formation exceeds dissolution and vascular leakiness/bleeding (consumption coagulopathy) when fibrin and clotting factors are depleted faster than replacement.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "This composite hemostasis claim combines verified physiological and clinical phenomena with an unconfirmed 1950s vascular-barrier theory and an explicit factual error regarding serotonin. On the confirmed side: (1) acute mental stress and strenuous exercise DO simultaneously activate blood coagulation (FVIII, vWF, thrombin generation) and fibrinolysis (endothelial tPA release) in humans ([von Känel, 2015, Thromb Res](https://pubmed.ncbi.nlm.nih.gov/25903538/); [El-Sayed et al., 2004, Sports Med](https://pubmed.ncbi.nlm.nih.gov/14987127/)); and (2) consumption coagulopathy (disseminated intravascular coagulation, DIC) genuinely combines microvascular fibrin thrombosis with secondary hemorrhage from depleted clotting factors and fibrinogen, accompanied by elevated fibrin degradation products (FDPs/D-dimers) ([Levi & Ten Cate, 1999, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/10451465/)). However, three major pillars of Peat's claim are unsupported or refuted: (3) modern vascular physiology did NOT adopt Copley's 'endoendothelial fibrin lining' (EEFL) as the healthy anti-leak capillary barrier—that barrier is the ~500-nm carbohydrate-rich endothelial glycocalyx stabilized by albumin-transported sphingosine-1-phosphate (S1P) ([Weinbaum et al., 2007, Annu Rev Biomed Eng](https://pubmed.ncbi.nlm.nih.gov/17373886/); [Adamson et al., 2004, J Physiol](https://pubmed.ncbi.nlm.nih.gov/15073281/); [Adamson et al., 2014, Am J Physiol Heart Circ Physiol](https://pubmed.ncbi.nlm.nih.gov/24531813/)), and patients with congenital afibrinogenemia (complete absence of fibrinogen/fibrin) suffer trauma-related hemorrhage rather than generalized spontaneous capillary-leak edema ([al-Mondhiry & Ehmann, 1994, Am J Hematol](https://pubmed.ncbi.nlm.nih.gov/8037188/)); (4) serotonin does NOT activate fibrinolysis—Peat's own cited Kawano et al. (2001) proved serotonin induces PAI-1 and REDUCES endothelial fibrinolytic activity ([Kawano et al., 2001, Blood](https://pubmed.ncbi.nlm.nih.gov/11238110/)); and (5) physiological stress, exercise, or estrogen does not produce consumption coagulopathy, nor are D-dimers validated as a presymptomatic screen for aging or degenerative disease.",
+      "mechanism_rationale": "Peat's mechanistic picture is partially right on classical consumption coagulopathy (where runaway thrombin activation plus secondary fibrinolysis exhausts fibrinogen and clotting factors, producing concurrent thrombosis and bleeding; [Levi & Ten Cate, 1999, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/10451465/)) and on sympathoadrenal co-activation of coagulation and tPA-mediated fibrinolysis during acute mental stress or intense exercise ([von Känel, 2015, Thromb Res](https://pubmed.ncbi.nlm.nih.gov/25903538/); [El-Sayed et al., 2004, Sports Med](https://pubmed.ncbi.nlm.nih.gov/14987127/)). However, his central capillary-sealing mechanism (continuous constitutive fibrin deposition forming Copley's EEFL) has been superseded by the endothelial glycocalyx–tight junction–S1P barrier model ([Weinbaum et al., 2007, Annu Rev Biomed Eng](https://pubmed.ncbi.nlm.nih.gov/17373886/); [Adamson et al., 2014, Am J Physiol Heart Circ Physiol](https://pubmed.ncbi.nlm.nih.gov/24531813/)), and his inclusion of serotonin as a dual activator of clotting and fibrinolysis is directly contradicted by his own cited study showing serotonin induces PAI-1 and suppresses fibrinolysis via 5-HT2A receptors ([Kawano et al., 2001, Blood](https://pubmed.ncbi.nlm.nih.gov/11238110/)).",
+      "field_first_primary_year": 1996,
+      "field_consensus_year": 2004,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "DIC pathophysiology ([Levi & Ten Cate, 1999, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/10451465/)) and exercise-induced hemostatic co-activation ([El-Sayed et al., 2004, Sports Med](https://pubmed.ncbi.nlm.nih.gov/14987127/)) were established clinical physiology before Peat's 2003–2007 essays, while modern vascular biology had already centered microvascular permeability on the endothelial glycocalyx ([Adamson et al., 2004, J Physiol](https://pubmed.ncbi.nlm.nih.gov/15073281/); [Weinbaum et al., 2007, Annu Rev Biomed Eng](https://pubmed.ncbi.nlm.nih.gov/17373886/)) rather than Copley's 1953/1983 endoendothelial fibrin lining. Peat's unified EEFL/DIC-driven aging and presymptomatic D-dimer screening framework was never adopted by mainstream hematology or vascular biology.",
+      "own_source_contradiction_note": "[SRC-2980] Kawano et al. (2001, Blood, PMID 11238110) directly contradicts Peat's claim that serotonin activates both clot formation and clot dissolution: serotonin induced tissue factor AND plasminogen activator inhibitor-1 (PAI-1) while leaving tPA unchanged, explicitly reducing fibrinolytic activity (procoagulant and hypofibrinolytic).",
+      "evidence": [
+        {
+          "citation_label": "Weinbaum et al., 2007, Annu Rev Biomed Eng",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17373886/",
+          "doi": "10.1146/annurev.bioeng.9.060906.151959",
+          "pmid": "17373886",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Authoritative review establishing the ~500 nm endothelial glycocalyx (not a fibrin lining) as the primary luminal microvascular barrier.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Adamson et al., 2004, J Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15073281/",
+          "doi": "10.1113/jphysiol.2003.058255",
+          "pmid": "15073281",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Demonstrates Starling oncotic filtration barrier operates across the endothelial glycocalyx and tight-junction clefts.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Adamson et al., 2014, Am J Physiol Heart Circ Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24531813/",
+          "doi": "10.1152/ajpheart.00829.2013",
+          "pmid": "24531813",
+          "pub_year": 2014,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Shows albumin stabilizes microvascular permeability by delivering RBC-derived sphingosine-1-phosphate (S1P) to endothelium.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "al-Mondhiry & Ehmann, 1994, Am J Hematol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8037188/",
+          "doi": "10.1002/ajh.2830460416",
+          "pmid": "8037188",
+          "pub_year": 1994,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Congenital afibrinogenemia (absent fibrinogen/fibrin) causes bleeding diathesis rather than generalized capillary-leak edema.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "von Känel, 2015, Thromb Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25903538/",
+          "doi": "10.1016/S0049-3848(15)50444-1",
+          "pmid": "25903538",
+          "pub_year": 2015,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Reviews sympathoadrenal co-activation of coagulation and fibrinolysis during acute mental stress, normally adaptive rather than causing DIC.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "El-Sayed et al., 2004, Sports Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14987127/",
+          "doi": "10.2165/00007256-200434030-00004",
+          "pmid": "14987127",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Reviews strenuous exercise simultaneously activating coagulation and fibrinolysis in healthy hemostatic balance.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Levi & Ten Cate, 1999, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10451465/",
+          "doi": "10.1056/NEJM199908193410807",
+          "pmid": "10451465",
+          "pub_year": 1999,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Landmark NEJM review defining DIC/consumption coagulopathy combining microvascular thrombosis, factor depletion hemorrhage, and elevated D-dimer/FDPs.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kawano et al., 2001, Blood",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11238110/",
+          "doi": "10.1182/blood.v97.6.1697",
+          "pmid": "11238110",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's own cited source: proves serotonin increases TF and PAI-1 (with unchanged tPA), rendering endothelium procoagulant and HYPOfibrinolytic.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"endothelial glycocalyx\" AND permeability AND albumin) AND (Curry[au] OR Weinbaum[au] OR Pries[au])",
+          "result_count": 4,
+          "summary": "Retrieved Adamson/Weinbaum 2004 (PMID 15073281) and 2014 (PMID 24531813)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Weinbaum S[au] AND glycocalyx AND \"Annu Rev Biomed Eng\"[ta]",
+          "result_count": 1,
+          "summary": "Retrieved Weinbaum et al. 2007 Annu Rev Biomed Eng glycocalyx review (PMID 17373886)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"congenital afibrinogenemia\" AND (bleeding OR thrombosis OR review[pt])",
+          "result_count": 4,
+          "summary": "Retrieved al-Mondhiry & Ehmann 1994 (PMID 8037188)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"acute mental stress\" AND (coagulation OR fibrinolysis OR \"D-dimer\")",
+          "result_count": 2,
+          "summary": "Retrieved von Känel 2015 Thromb Res (PMID 25903538) and Hoirisch-Clapauch 2018."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "El-Sayed MS[au] AND coagulation AND fibrinolysis AND \"Sports Med\"[ta]",
+          "result_count": 2,
+          "summary": "Retrieved El-Sayed et al. 2004 Sports Med review (PMID 14987127)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Levi M[au] AND \"disseminated intravascular coagulation\" AND (\"N Engl J Med\"[ta] OR \"Thromb Haemost\"[ta])",
+          "result_count": 4,
+          "summary": "Retrieved Levi & Ten Cate 1999 NEJM DIC review (PMID 10451465)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0736",
+      "proposed_mechanism": "Estrogen stimulates non-mitochondrial oxygen consumption and lactic acid formation, creating oxygen demand that triggers new blood-vessel growth; progesterone improves oxidative efficiency to eliminate the hypoxic angiogenic stimulus.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "animal_in_vivo",
+      "confidence": "high",
+      "phenomenon_rationale": "The first half of Peat's phenomenon claim is well-established: 17beta-estradiol robustly stimulates angiogenesis in reproductive and systemic vascular beds, rapidly upregulating VEGF, FGF2, angiopoietins, and eNOS/NO in sheep and primate endometrium ([Albrecht & Pepe, 2003, Front Biosci](https://pubmed.ncbi.nlm.nih.gov/12456304/); [Johnson et al., 2006, Endocrine](https://pubmed.ncbi.nlm.nih.gov/17526946/)) and driving essential VEGF-dependent fetal skeletal-muscle microvascularization in nonhuman primates ([Aberdeen et al., 2024, J Endocrinol](https://pubmed.ncbi.nlm.nih.gov/38738915/)). However, the second half—that progesterone generally opposes estrogen's angiogenic effect—is contradicted across major target tissues. In primate endometrium, progesterone's effects on VEGF are inconsistent and isoform/phase-dependent rather than uniformly anti-angiogenic ([Albrecht & Pepe, 2003, Front Biosci](https://pubmed.ncbi.nlm.nih.gov/12456304/)). More strikingly, in PR-positive breast cancer cells and DMBA-induced rat mammary tumors, progestins (including medroxyprogesterone acetate and PR agonists) actively STIMULATE VEGF secretion and accelerate tumor angiogenesis via PR/HIF-1alpha signaling—the exact opposite of Peat's claim ([Carroll et al., 2010, Menopause](https://pubmed.ncbi.nlm.nih.gov/19629015/); [Carroll et al., 2013, Int J Oncol](https://pubmed.ncbi.nlm.nih.gov/23123638/)).",
+      "mechanism_rationale": "Peat's proposed mechanism—that estrogen triggers neovascularization by inducing non-mitochondrial oxygen consumption and lactic acid production (creating cellular hypoxia), while progesterone eliminates that hypoxic stimulus by increasing oxidative efficiency—is contradicted by modern angiogenesis and mitochondrial biology. Estrogen stimulates angiogenesis directly through nuclear and membrane ERalpha/ERbeta signaling that transcriptionally activates VEGF, FGF2, angiopoietins, and eNOS/NO within 2–4 hours ([Albrecht & Pepe, 2003, Front Biosci](https://pubmed.ncbi.nlm.nih.gov/12456304/); [Johnson et al., 2006, Endocrine](https://pubmed.ncbi.nlm.nih.gov/17526946/); [Aberdeen et al., 2024, J Endocrinol](https://pubmed.ncbi.nlm.nih.gov/38738915/)). Far from poisoning mitochondrial respiration into lactic-acid hypoxia, estradiol is a well-characterized positive regulator of mitochondrial bioenergetics—stimulating NRF-1, PGC-1alpha, and TFAM transcription, mitochondrial biogenesis, oxidative phosphorylation, ATP generation, and antioxidant defense across neural, vascular, and metabolic cells ([Klinge, 2017, J Bioenerg Biomembr](https://pubmed.ncbi.nlm.nih.gov/28401437/); [Klinge, 2020, Redox Biol](https://pubmed.ncbi.nlm.nih.gov/32001259/); [Rettberg et al., 2014, Front Neuroendocrinol](https://pubmed.ncbi.nlm.nih.gov/23994581/)). Likewise, where progesterone modulates angiogenesis, it operates through PR transcriptional/paracrine control of VEGF and angiopoietins rather than by correcting estrogen-induced non-mitochondrial lactic-acid hypoxia.",
+      "field_first_primary_year": 2003,
+      "field_consensus_year": 2006,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Estrogen's rapid ER-dependent upregulation of VEGF and eNOS in angiogenesis was already established during Peat's 2000–2006 window ([Albrecht & Pepe, 2003, Front Biosci](https://pubmed.ncbi.nlm.nih.gov/12456304/); [Johnson et al., 2006, Endocrine](https://pubmed.ncbi.nlm.nih.gov/17526946/)), whereas Peat's core bioenergetic mechanism—attributing estrogenic angiogenesis to non-mitochondrial O2 consumption/lactic-acid hypoxia opposed by progesterone oxidative efficiency—is an idiosyncratic hypothesis never adopted by angiogenesis or mitochondrial physiology and contradicted by modern ER mitochondrial bioenergetics ([Klinge, 2020, Redox Biol](https://pubmed.ncbi.nlm.nih.gov/32001259/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Albrecht & Pepe, 2003, Front Biosci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12456304/",
+          "doi": "10.2741/1001",
+          "pmid": "12456304",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Reviews rapid estrogen upregulation of endometrial VEGF and angiogenesis while noting progesterone effects on VEGF are inconsistent.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Johnson et al., 2006, Endocrine",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17526946/",
+          "doi": "10.1007/s12020-006-0012-5",
+          "pmid": "17526946",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat's cited study: E2 rapidly upregulates endometrial FGF2, eNOS (NOS3), angiopoietins, VEGF, and HIF-1alpha within 2–4 h.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Aberdeen et al., 2024, J Endocrinol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38738915/",
+          "doi": "10.1530/JOE-23-0364",
+          "pmid": "38738915",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Primate in vivo study showing endogenous fetal estradiol is required for skeletal-muscle VEGF expression and microvascularization.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Carroll et al., 2010, Menopause",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19629015/",
+          "doi": "10.1097/gme.0b013e3181afcce5",
+          "pmid": "19629015",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Demonstrates progestin (MPA) accelerates rat mammary tumorigenesis by INCREASING VEGF secretion rather than opposing angiogenesis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Carroll et al., 2013, Int J Oncol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23123638/",
+          "doi": "10.3892/ijo.2012.1675",
+          "pmid": "23123638",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Shows PR signaling drives VEGF synthesis and breast tumor angiogenesis via HIF-1alpha.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Klinge, 2017, J Bioenerg Biomembr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28401437/",
+          "doi": "10.1007/s10863-017-9704-1",
+          "pmid": "28401437",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Reviews direct ERalpha/ERbeta stimulation of mitochondrial bioenergetics, NRF-1/TFAM biogenesis, and antioxidant defense.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Klinge, 2020, Redox Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32001259/",
+          "doi": "10.1016/j.redox.2020.101435",
+          "pmid": "32001259",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Updated review confirming estrogenic enhancement of nuclear/mitochondrial oxidative phosphorylation via NRF-1/PGC-1alpha/TFAM.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Rettberg et al., 2014, Front Neuroendocrinol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23994581/",
+          "doi": "10.1016/j.yfrne.2013.08.001",
+          "pmid": "23994581",
+          "pub_year": 2014,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Reviews estrogen as a master positive regulator of glucose transport, mitochondrial function, and ATP production.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "estrogen AND angiogenesis AND VEGF AND (Losordo[au] OR Mueller[au] OR Albrecht[au])",
+          "result_count": 4,
+          "summary": "Retrieved Albrecht & Pepe 2003 (PMID 12456304) and Aberdeen/Albrecht 2024 (PMID 38738915)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Klinge[au] AND estrogen AND mitochondrial AND (respiration OR bioenergetics OR oxidative)",
+          "result_count": 4,
+          "summary": "Retrieved Klinge 2017 (PMID 28401437) and Klinge 2020 (PMID 32001259) mitochondrial bioenergetics reviews."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Hyder[au] AND progestin AND VEGF AND \"breast cancer\"",
+          "result_count": 4,
+          "summary": "Retrieved Carroll/Hyder 2010 (PMID 19629015) and 2013 (PMID 23123638) showing progestins induce breast VEGF."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0877",
+      "proposed_mechanism": "High CO2-to-O2 ratios (maintained naturally in oral mucosa, bone/marrow, thymus, salamander burrows, high altitude, or enclosed moist wounds where surface cells consume O2 and generate CO2) suppress inflammatory cytokines, prostaglandins, and lactate while supporting restorative tissue remodeling without disorganized fibrous scarring.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "animal_in_vivo",
+      "confidence": "high",
+      "phenomenon_rationale": "Several individual observations assembled by Peat are real, but his overarching CO2:O2-ratio/altitude/estrogen generalization contains direct physiological reversals. Confirmed observations include: (1) oral mucosa heals rapidly with minimal scarring ([Griffin et al., 2022, Adv Wound Care](https://pubmed.ncbi.nlm.nih.gov/34470520/)); (2) human distal fingertip amputations (when nail-matrix progenitors remain intact) regenerate remarkably well under conservative moist/occlusive management, documented clinically since the 1970s ([Illingworth, 1974, J Pediatr Surg](https://pubmed.ncbi.nlm.nih.gov/4473530/)); and (3) preclinical transcutaneous CO2 therapy accelerates diabetic fracture repair and lowers articular proinflammatory cytokines (TNF-alpha, IL-1beta, IL-6) in rodent osteoarthritis models ([Oda et al., 2020, BMJ Open Diabetes Res Care](https://pubmed.ncbi.nlm.nih.gov/33323458/); [Li et al., 2025, Bone Joint Res](https://pubmed.ncbi.nlm.nih.gov/41123278/)). However, three major planks are factually wrong or unsubstantiated: (4) high-altitude acclimatization does NOT raise arterial CO2—hypoxic ventilatory drive produces chronic HYPOCAPNIA (lower PaCO2), not elevated CO2 ([Ainslie & Ogoh, 2010, Exp Physiol](https://pubmed.ncbi.nlm.nih.gov/19617269/); [Burgess & Ainslie, 2016, Adv Exp Med Biol](https://pubmed.ncbi.nlm.nih.gov/27343103/)), and high-altitude protection against keloids remains unverified (Peat's 1961 Ranganathan letter is unretrievable beyond PMC metadata); (5) Peat's cited salamander (Ambystoma mexicanum, axolotl) is a strictly aquatic neotenic species, not a burrowing terrestrial salamander; and (6) far from promoting fibrotic wound pathology, endogenous and topical 17beta-estradiol ENHANCES cutaneous wound closure and dampens excessive wound inflammation in humans and rodents, whereas androgens/DHT retard repair ([Gilliver & Ashcroft, 2007, Climacteric](https://pubmed.ncbi.nlm.nih.gov/17653954/); [Gilliver et al., 2009, J Pathol](https://pubmed.ncbi.nlm.nih.gov/18855875/)).",
+      "mechanism_rationale": "Peat's unifying mechanism—that a high local CO2:O2 ratio dehydrates cellular proteins, heightens sensitivity to morphogenetic fields, and explains scarless healing across oral mucosa, enclosed fingertips, salamanders, and high altitude—is contradicted by modern regenerative and respiratory biology. Paired human mucosal vs cutaneous biopsy profiling proved that rapid, minimal-scar oral mucosal healing is driven by constitutive basal priming of wound-repair transcriptional networks controlled by SOX2 and PITX1 in oral keratinocytes and distinct mucosal fibroblast/immune programming, not by elevated CO2:O2 ratios ([Iglesias-Bartolome et al., 2018, Sci Transl Med](https://pubmed.ncbi.nlm.nih.gov/30045979/); [Griffin et al., 2022, Adv Wound Care](https://pubmed.ncbi.nlm.nih.gov/34470520/)). Mammalian distal digit-tip regeneration requires Wnt/beta-catenin activation in proximal nail-matrix stem cells to recruit nerves and grow a mesenchymal blastema—explaining why regeneration fails proximal to the nail matrix regardless of enclosure or CO2 ([Takeo et al., 2013, Nature](https://pubmed.ncbi.nlm.nih.gov/23760480/)). Meanwhile, high-altitude acclimatization lowers systemic PaCO2 via hypoxic hyperventilation ([Ainslie & Ogoh, 2010, Exp Physiol](https://pubmed.ncbi.nlm.nih.gov/19617269/)), and transcutaneous CO2 therapy in animal fracture healing acts largely via local vasodilation, Bohr-effect oxygen unloading, and angiogenesis ([Oda et al., 2020, BMJ Open Diabetes Res Care](https://pubmed.ncbi.nlm.nih.gov/33323458/)).",
+      "field_first_primary_year": 1974,
+      "field_consensus_year": 2013,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Conservative fingertip regeneration was clinically documented in 1974 ([Illingworth, 1974, J Pediatr Surg](https://pubmed.ncbi.nlm.nih.gov/4473530/)) and high-altitude hypoxic hypocapnia was foundational respiratory physiology decades before Peat's 2005–2008 essays ([Ainslie & Ogoh, 2010, Exp Physiol](https://pubmed.ncbi.nlm.nih.gov/19617269/)). Subsequent molecular dissection of digit-tip Wnt/nail-stem-cell regeneration ([Takeo et al., 2013, Nature](https://pubmed.ncbi.nlm.nih.gov/23760480/)) and oral mucosal SOX2/PITX1 priming ([Iglesias-Bartolome et al., 2018, Sci Transl Med](https://pubmed.ncbi.nlm.nih.gov/30045979/)) confirmed that Peat's unifying CO2:O2-ratio/morphogenetic-field theory remained an idiosyncratic model never adopted by regenerative medicine.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Griffin et al., 2022, Adv Wound Care",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34470520/",
+          "doi": "10.1089/wound.2021.0038",
+          "pmid": "34470520",
+          "pub_year": 2022,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Reviews minimal-scar oral mucosal healing, attributing it to intrinsic keratinocyte, fibroblast, immune, and progenitor programming.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Iglesias-Bartolome et al., 2018, Sci Transl Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30045979/",
+          "doi": "10.1126/scitranslmed.aap8798",
+          "pmid": "30045979",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Paired human biopsies identify constitutive SOX2/PITX1 epithelial transcriptional priming as the driver of scarless oral mucosal repair.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Illingworth, 1974, J Pediatr Surg",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/4473530/",
+          "doi": "10.1016/s0022-3468(74)80220-4",
+          "pmid": "4473530",
+          "pub_year": 1974,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Classic clinical series documenting conservative regeneration of amputated pediatric fingertips.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Takeo et al., 2013, Nature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23760480/",
+          "doi": "10.1038/nature12214",
+          "pmid": "23760480",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Establishes Wnt/beta-catenin activation in proximal nail stem cells (recruiting nerves and blastema) as the mechanism of mammalian digit-tip regeneration.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ainslie & Ogoh, 2010, Exp Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19617269/",
+          "doi": "10.1113/expphysiol.2008.045575",
+          "pmid": "19617269",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Reviews ventilatory acclimatization to high altitude, establishing chronic HYPOCAPNIA (reduced PaCO2), opposite to Peat's elevated-CO2 claim.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Burgess & Ainslie, 2016, Adv Exp Med Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27343103/",
+          "doi": "10.1007/978-1-4899-7678-9_19",
+          "pmid": "27343103",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Confirms persistent hypoxic-ventilatory hypocapnia at high altitude (>2,000–5,000 m).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gilliver & Ashcroft, 2007, Climacteric",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17653954/",
+          "doi": "10.1080/13697130701456630",
+          "pmid": "17653954",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Clinical and preclinical review establishing 17beta-estradiol as an endogenous enhancer of cutaneous wound repair that lowers wound inflammation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gilliver et al., 2009, J Pathol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18855875/",
+          "doi": "10.1002/path.2444",
+          "pmid": "18855875",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Demonstrates DHT/androgens—not estrogens—retard cutaneous re-epithelialization and repair.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Oda et al., 2020, BMJ Open Diabetes Res Care",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33323458/",
+          "doi": "10.1136/bmjdrc-2019-001129",
+          "pmid": "33323458",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Preclinical rat study showing transcutaneous CO2 accelerates diabetic fracture healing via endochondral ossification, vasodilation, and angiogenesis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Li et al., 2025, Bone Joint Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41123278/",
+          "doi": "10.1302/2046-3758.1410.BJR-2024-0338.R3",
+          "pmid": "41123278",
+          "pub_year": 2025,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Rat OA model showing transcutaneous CO2 reduces TNF-alpha, IL-1beta, and IL-6 and slows cartilage degeneration.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Iglesias-Bartolome[au] AND \"oral mucosa\" AND \"Sci Transl Med\"[ta]",
+          "result_count": 1,
+          "summary": "Retrieved Iglesias-Bartolome 2018 Sci Transl Med oral mucosa SOX2/PITX1 study (PMID 30045979)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Takeo[au] AND Wnt AND \"digit\" AND Nature[ta] AND 2013[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Takeo et al. 2013 Nature nail stem cell Wnt digit-regeneration paper (PMID 23760480)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"high altitude\" AND (hypocapnia OR PaCO2) AND (\"lactate paradox\" OR acclimatization) AND review[pt]",
+          "result_count": 3,
+          "summary": "Retrieved Ainslie & Ogoh 2010 (PMID 19617269) and Burgess & Ainslie 2016 (PMID 27343103)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Ashcroft[au] AND estrogen AND \"wound healing\") OR (\"transcutaneous carbon dioxide\" AND \"wound healing\" AND Bohr)",
+          "result_count": 4,
+          "summary": "Retrieved Gilliver & Ashcroft 2007 (PMID 17653954) and 2009 (PMID 18855875)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Sakai[au] AND \"carbon dioxide\" AND (\"Bohr effect\" OR \"fracture\" OR \"wound\") AND transcutaneous",
+          "result_count": 4,
+          "summary": "Retrieved Oda 2020 (PMID 33323458) and Li 2025 (PMID 41123278) transcutaneous CO2 rat studies."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Illingworth CM[au] AND \"Trapped fingers\" OR (Illingworth CM[au] AND amputation AND 1974[dp])",
+          "result_count": 1,
+          "summary": "Retrieved Illingworth 1974 J Pediatr Surg pediatric fingertip regeneration series (PMID 4473530)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0930",
+      "proposed_mechanism": "Estrogen activates universal heat-shock/stress proteins that mediate stress-induced progesterone deficiency, while progesterone directly antagonizes both estrogen and the actions of stress proteins.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "animal_in_vivo",
+      "confidence": "high",
+      "phenomenon_rationale": "Only narrow, context-specific pieces of Peat's claim hold up: steroid hormone receptors ARE physically interdependent with heat-shock protein (HSP) chaperones ([Pratt & Toft, 1997, Endocr Rev](https://pubmed.ncbi.nlm.nih.gov/9183567/)), 17beta-estradiol induces specific HSPs such as HSP27 in breast/endometrial tissues and cytoprotective HSP70 in myocardium ([Devaja et al., 1997, Eur J Gynaecol Oncol](https://pubmed.ncbi.nlm.nih.gov/9061315/); [Stice & Knowlton, 2008, Mol Med](https://pubmed.ncbi.nlm.nih.gov/18431462/)), and in bacterial infection of human choriodecidua progesterone can attenuate pro-inflammatory extracellular eHsp-60/70 while restoring anti-inflammatory eHsp-27 ([Palacios-Luna et al., 2023, Placenta](https://pubmed.ncbi.nlm.nih.gov/37659254/)). However, Peat's broad biological dichotomy—framing HSPs as an estrogen-activated pathological stress system generally antagonized by progesterone and causing progesterone deficiency—is refuted by molecular endocrinology. First, progesterone receptors (PR) rely just as indispensably as estrogen receptors (ER) on the HSP90/HSP70 chaperone complex to maintain a functional hormone-binding conformation ([Pratt & Toft, 1997, Endocr Rev](https://pubmed.ncbi.nlm.nih.gov/9183567/); [Smith & Toft, 2008, Mol Endocrinol](https://pubmed.ncbi.nlm.nih.gov/18451092/)). Second, HSP27 expression in endometrium correlates with BOTH estrogen and progesterone receptors ([Devaja et al., 1997, Eur J Gynaecol Oncol](https://pubmed.ncbi.nlm.nih.gov/9061315/)), and estrogen-induced myocardial HSP70 is protective and anti-apoptotic rather than injurious ([Stice & Knowlton, 2008, Mol Med](https://pubmed.ncbi.nlm.nih.gov/18431462/)). Third, no established endocrine pathway shows heat-shock proteins driving systemic progesterone deficiency.",
+      "mechanism_rationale": "Peat's mechanistic model inverts canonical steroid-receptor chaperone biochemistry. All classical steroid receptors—including PR, ER, glucocorticoid, and androgen receptors—assemble in an ordered, stepwise manner with HSP70, HSP90, p23, and immunophilins ('the HSP90 chaperoning machine'), which is strictly REQUIRED to fold unliganded PR into a progesterone-binding-competent state; ligand binding then triggers HSP90 dissociation and DNA binding ([Pratt & Toft, 1997, Endocr Rev](https://pubmed.ncbi.nlm.nih.gov/9183567/); [Smith & Toft, 2008, Mol Endocrinol](https://pubmed.ncbi.nlm.nih.gov/18451092/)). Thus, progesterone does not generally antagonize HSPs—disrupting HSP90 destroys PR signaling. Moreover, Peat's cited breast-tumor study showed the ER-stress HSP70-family protein ORP150 is driven by oxygen deprivation/reoxygenation and elevated in tumors explicitly 'regardless of estrogen receptor status' ([Tsukamoto et al., 1998, Lab Invest](https://pubmed.ncbi.nlm.nih.gov/9645760/)).",
+      "field_first_primary_year": 1987,
+      "field_consensus_year": 1997,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "The requirement of HSP90/HSP70 chaperones for BOTH estrogen and progesterone receptors was already textbook molecular endocrinology by 1997 ([Pratt & Toft, 1997, Endocr Rev](https://pubmed.ncbi.nlm.nih.gov/9183567/)), preceding Peat's 1998–2009 articles, and was further refined a decade later ([Smith & Toft, 2008, Mol Endocrinol](https://pubmed.ncbi.nlm.nih.gov/18451092/)). Peat's reciprocal model casting HSPs as estrogen-driven antagonists of progesterone that mediate progesterone deficiency is an idiosyncratic interpretation never adopted by steroid-receptor biology.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Pratt & Toft, 1997, Endocr Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9183567/",
+          "doi": "10.1210/edrv.18.3.0303",
+          "pmid": "9183567",
+          "pub_year": 1997,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Landmark review establishing that HSP90/HSP70 chaperones are essential for folding and hormone-binding competence of ALL steroid receptors, including PR and ER.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Smith & Toft, 2008, Mol Endocrinol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18451092/",
+          "doi": "10.1210/me.2008-0089",
+          "pmid": "18451092",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Minireview detailing the ordered HSP70/HSP90 chaperone machine required for progesterone and steroid receptor hormone responsiveness.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Stice & Knowlton, 2008, Mol Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18431462/",
+          "doi": "10.2119/2008-00026.Stice",
+          "pmid": "18431462",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Shows 17beta-estradiol induces HSP70 via NF-kappaB/HSF1 as a cytoprotective, anti-apoptotic cardiac mechanism rather than cellular injury.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Devaja et al., 1997, Eur J Gynaecol Oncol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9061315/",
+          "doi": null,
+          "pmid": "9061315",
+          "pub_year": 1997,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Reviews HSP27 in female reproductive organs, linked to estrogen in breast and to BOTH estrogen and progesterone in endometrium.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Palacios-Luna et al., 2023, Placenta",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37659254/",
+          "doi": "10.1016/j.placenta.2023.08.074",
+          "pmid": "37659254",
+          "pub_year": 2023,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "In E. coli-infected human choriodecidua, progesterone modulates extracellular eHsp-60/70 downward while preserving anti-inflammatory eHsp-27.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Tsukamoto et al., 1998, Lab Invest",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9645760/",
+          "doi": null,
+          "pmid": "9645760",
+          "pub_year": 1998,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's cited ORP150 study: shows hypoxia-induced HSP70-family protein ORP150 is elevated in breast cancer regardless of ER status.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Pratt WB[au] AND Toft DO[au] AND \"Endocr Rev\"[ta]",
+          "result_count": 1,
+          "summary": "Retrieved Pratt & Toft 1997 Endocrine Reviews landmark steroid-receptor/HSP90 review (PMID 9183567)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Smith DF[au] AND Toft DO[au] AND \"Mol Endocrinol\"[ta] AND 2008[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Smith & Toft 2008 Molecular Endocrinology PR/HSP90 review (PMID 18451092)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Knowlton AA[au] AND estrogen AND (HSP70 OR \"heat shock\")",
+          "result_count": 2,
+          "summary": "Retrieved Stice & Knowlton 2008 Mol Med (PMID 18431462)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Knowlton[au] AND estrogen AND HSP70) OR (progesterone AND (HSP27 OR HSP70) AND endometrium)",
+          "result_count": 4,
+          "summary": "Retrieved Palacios-Luna 2023 (PMID 37659254) and Devaja 1997 (PMID 9061315)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0692",
+      "proposed_mechanism": "Gluten cross-reacts immunologically with an endogenous enzyme whose expression is driven by estrogen.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "The clinical comorbidities Peat cites for celiac disease are well-confirmed, whereas his estrogen-driven framing and generalization to cereal avoidance for everyone are unsupported. Meta-analyses confirm strong autoimmune clustering between celiac disease and type 1 diabetes (pooled biopsy-confirmed celiac prevalence 6.0%, 95% CI 5.0–6.9%, across 26,605 T1D patients; [Elfström et al., 2014, Aliment Pharmacol Ther](https://pubmed.ncbi.nlm.nih.gov/25270960/)) and autoimmune thyroid disease including hypothyroidism (pooled celiac prevalence 1.6% overall, 6.2% in children, and 1.4% in hypothyroidism across 6,024 ATD patients; [Roy et al., 2016, Thyroid](https://pubmed.ncbi.nlm.nih.gov/27256300/)). Celiac disease also exhibits female predominance (21st-century pooled incidence 17.4 vs 7.8 per 100,000 person-years in females vs males; [King et al., 2020, Am J Gastroenterol](https://pubmed.ncbi.nlm.nih.gov/32022718/)), as well as elevated risks of urinary stones ([Ciacci et al., 2008, J Urol](https://pubmed.ncbi.nlm.nih.gov/18639267/)) and osteopenia ([Lombardi et al., 2010, Bone](https://pubmed.ncbi.nlm.nih.gov/19815104/)). However, this autoimmune comorbidity involves HLA-DQ2/DQ8-linked type 1 diabetes and autoimmune thyroiditis rather than general type 2 diabetes or non-celiac individuals, and the ~2-fold female excess already emerges in prepubertal infants under age 2 ([Ivarsson et al., 2003, Eur J Epidemiol](https://pubmed.ncbi.nlm.nih.gov/12952142/)), undercutting adult estrogen excess as the causal driver.",
+      "mechanism_rationale": "Peat's mechanistic explanation—immunological cross-reaction between gluten and an estrogen-expressed transglutaminase enzyme, accompanied by a generalized calcium-regulation disorder causing osteoporosis and kidney stones—is wrong on every molecular detail. Tissue transglutaminase 2 (TG2) is constitutively expressed in apical human duodenal epithelial cells and doubled during active celiac inflammation ([Amundsen et al., 2023, PLoS One](https://pubmed.ncbi.nlm.nih.gov/37368893/)), rather than being an estrogen-driven cross-reactive target. As established in 1997–2002, TG2 acts as an enzymatic modifier that DEAMIDATES specific glutamine residues in dietary gluten peptides into negatively charged glutamate, enabling high-affinity presentation on HLA-DQ2/DQ8 to gluten-reactive CD4+ T cells; anti-TG2 autoantibodies arise via covalent TG2–gluten hapten-carrier complexes delivering intramolecular T-cell help to TG2-specific B cells—NOT via molecular-mimicry cross-reactivity ([Dieterich et al., 1997, Nat Med](https://pubmed.ncbi.nlm.nih.gov/9212111/); [Sollid, 2000, Annu Rev Immunol](https://pubmed.ncbi.nlm.nih.gov/10837052/); [Sollid, 2002, Nat Rev Immunol](https://pubmed.ncbi.nlm.nih.gov/12209133/); [Abadie et al., 2024, Gastroenterology](https://pubmed.ncbi.nlm.nih.gov/38670280/)). Furthermore, Peat's own cited renal and bone studies contradict a generalized calcium-regulation defect: Ciacci et al. (2008) found urinary stones stem from enteric hyperoxaluria (+120% oxalate) with 43% LOWER urinary calcium ([Ciacci et al., 2008, J Urol](https://pubmed.ncbi.nlm.nih.gov/18639267/)), and Lombardi et al. (2010) explicitly found NO difference in calcium metabolism across autoimmune clusters, attributing osteopenia to immunoregulatory osteoclast imbalance ([Lombardi et al., 2010, Bone](https://pubmed.ncbi.nlm.nih.gov/19815104/)).",
+      "field_first_primary_year": 1997,
+      "field_consensus_year": 2002,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Six to eleven years before Peat's 2008–2011 essays attributed celiac disease to gluten cross-reacting with an estrogen-regulated transglutaminase, immunology had already identified TG2 as the celiac autoantigen ([Dieterich et al., 1997, Nat Med](https://pubmed.ncbi.nlm.nih.gov/9212111/)) and established the exact enzymatic deamidation, HLA-DQ2/DQ8 binding, and TG2–gluten hapten-carrier B-cell help mechanism ([Sollid, 2000, Annu Rev Immunol](https://pubmed.ncbi.nlm.nih.gov/10837052/); [Sollid, 2002, Nat Rev Immunol](https://pubmed.ncbi.nlm.nih.gov/12209133/)). Similarly, Peat's own cited 2003, 2008, and 2009/2010 papers had already shown prepubertal infant female excess, enteric hyperoxaluria, and unchanged calcium metabolism.",
+      "own_source_contradiction_note": "[SRC-3712] Lombardi et al. (2010 [Epub 2009], Bone, PMID 19815104) directly contradicts Peat's adduced mechanism that celiac osteopenia demonstrates 'a general problem with calcium regulation': Lombardi et al. measured calcium metabolism across autoimmune clusters (T1D/ATD/CD), found NO difference in calcium metabolism or thyroid function, and attributed bone loss to immunoregulatory osteoclast imbalance.",
+      "evidence": [
+        {
+          "citation_label": "Elfström et al., 2014, Aliment Pharmacol Ther",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25270960/",
+          "doi": "10.1111/apt.12973",
+          "pmid": "25270960",
+          "pub_year": 2014,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Meta-analysis (26,605 T1D patients): biopsy-confirmed celiac prevalence is 6.0% in T1D.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Roy et al., 2016, Thyroid",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27256300/",
+          "doi": "10.1089/thy.2016.0108",
+          "pmid": "27256300",
+          "pub_year": 2016,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Meta-analysis (6,024 ATD patients): biopsy-confirmed celiac prevalence is 1.6% overall, 6.2% in children, 1.4% in hypothyroidism.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "King et al., 2020, Am J Gastroenterol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32022718/",
+          "doi": "10.14309/ajg.0000000000000523",
+          "pmid": "32022718",
+          "pub_year": 2020,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "Global meta-analysis confirming higher celiac incidence in females (17.4 vs 7.8 per 100,000 person-years).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ivarsson et al., 2003, Eur J Epidemiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12952142/",
+          "doi": "10.1023/a:1024873630588",
+          "pmid": "12952142",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's cited study: shows 2-fold female excess already occurs in infants <2 years old, undercutting adult estrogen excess.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Dieterich et al., 1997, Nat Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9212111/",
+          "doi": "10.1038/nm0797-797",
+          "pmid": "9212111",
+          "pub_year": 1997,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Landmark identification of tissue transglutaminase (TG2) as the autoantigen of celiac disease.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Sollid, 2000, Annu Rev Immunol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10837052/",
+          "doi": "10.1146/annurev.immunol.18.1.53",
+          "pmid": "10837052",
+          "pub_year": 2000,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Establishes TG2 enzymatic deamidation of gluten for HLA-DQ2/DQ8 presentation and TG2-gluten hapten-carrier B-cell help.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Sollid, 2002, Nat Rev Immunol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12209133/",
+          "doi": "10.1038/nri885",
+          "pmid": "12209133",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Consensus immunopathogenesis review establishing gluten deamidation and HLA-DQ2/DQ8 presentation rather than estrogen-driven cross-reaction.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Amundsen et al., 2023, PLoS One",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37368893/",
+          "doi": "10.1371/journal.pone.0287662",
+          "pmid": "37368893",
+          "pub_year": 2023,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Shows TG2 is constitutively expressed in apical human duodenal epithelial cells and doubled by active celiac inflammation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Abadie et al., 2024, Gastroenterology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38670280/",
+          "doi": "10.1053/j.gastro.2024.03.042",
+          "pmid": "38670280",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Modern synthesis confirming gluten-peptide modification, HLA binding, and CD4+/CD8+/B-cell crosstalk in celiac pathogenesis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ciacci et al., 2008, J Urol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18639267/",
+          "doi": "10.1016/j.juro.2008.05.007",
+          "pmid": "18639267",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's cited study: untreated celiac stones stem from enteric hyperoxaluria (+120% oxalate) with 43% LOWER urinary calcium.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lombardi et al., 2010, Bone",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19815104/",
+          "doi": "10.1016/j.bone.2009.09.034",
+          "pmid": "19815104",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's cited study: osteopenia jumps in 3-disease autoimmune clusters with NO difference in calcium metabolism, pointing to immune osteoclast imbalance.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Elfstrom P[au] AND \"type 1 diabetes\" AND \"celiac disease\"",
+          "result_count": 1,
+          "summary": "Retrieved Elfström et al. 2014 T1D-celiac meta-analysis (PMID 25270960)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Roy A[au] AND \"celiac disease\" AND \"autoimmune thyroid\" AND Thyroid[ta]",
+          "result_count": 1,
+          "summary": "Retrieved Roy et al. 2016 ATD-celiac meta-analysis (PMID 27256300)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Dieterich W[au] AND transglutaminase AND \"Nat Med\"[ta] AND 1997[dp])",
+          "result_count": 1,
+          "summary": "Retrieved Dieterich 1997 Nat Med (PMID 9212111)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Sollid LM[au] AND \"Nat Rev Immunol\"[ta] AND 2002[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Sollid 2002 Nat Rev Immunol (PMID 12209133); plus Sollid 2000 (PMID 10837052), Amundsen 2023 (PMID 37368893), and Abadie 2024 (PMID 38670280)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0832",
+      "proposed_mechanism": "Estrogen raises acute-phase amyloidogenic proteins (IL-6, CRP, SAP) and fibrinogen, lowers albumin (increasing microvascular leakiness and free PUFA/tryptophan concentrations), and mobilizes unstable PUFAs, accelerating intracellular and extracellular amyloid fibril assembly.",
+      "phenomenon_status": "refuted",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Every major clinical, epidemiological, and veterinary plank of Peat's estrogen–amyloidosis thesis is refuted by primary evidence. First, systemic amyloidosis is neither rising relentlessly nor preferentially killing women at ages 50–60: 66-year population-based Olmsted County surveillance (1950–2015) showed NO significant increase in AL amyloidosis incidence (1.2 per 100,000 person-years, P=0.15), a slight MALE predominance (54% men), and a median age at diagnosis of 76 years ([Kyle et al., 2019, Mayo Clin Proc](https://pubmed.ncbi.nlm.nih.gov/30713046/)). Even Peat's cited Japanese mortality paper attributed recorded increases to improved diagnostic ascertainment and autosomal-dominant familial amyloid polyneuropathy foci ([Imaizumi, 1989, Am J Med Genet](https://pubmed.ncbi.nlm.nih.gov/2624269/)). Second, Peat's claim that human serum amyloid P (SAP) acts like Syrian hamster 'female protein' is directly inverted: in 500 healthy human adults, serum SAP was significantly LOWER in women than in men (24 ± 8 vs 32 ± 7 mg/L, P<0.001; [Nelson et al., 1991, Clin Chim Acta](https://pubmed.ncbi.nlm.nih.gov/1777968/)), consistent with Coe & Ross (1985) calling sex-limited FP expression 'unique' to Syrian hamsters ([Coe & Ross, 1985, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/4019787/)). Third, for cerebral amyloid, physiological 17beta-estradiol REDUCES neuronal Alzheimer beta-amyloid (Abeta) generation ([Xu et al., 1998, Nat Med](https://pubmed.ncbi.nlm.nih.gov/9546791/)); although late-life oral CEE+MPA (age >=65) increased probable dementia in WHIMS (pooled HR 1.76; [Shumaker et al., 2003, JAMA](https://pubmed.ncbi.nlm.nih.gov/12771112/); [Shumaker et al., 2004, JAMA](https://pubmed.ncbi.nlm.nih.gov/15213206/)), that late-initiation vascular/cognitive hazard is not driven by estrogenic SAP/PUFA amyloidogenesis. Fourth, oral estrogen LOWERS rather than raises plasma fibrinogen ([PEPI Writing Group, 1995, JAMA](https://pubmed.ncbi.nlm.nih.gov/7807658/)), and its CRP/SAA/IL-6 rise is a dose-dependent hepatic first-pass effect absent at 0.3125 mg oral CEE ([Wakatsuki et al., 2004, Arterioscler Thromb Vasc Biol](https://pubmed.ncbi.nlm.nih.gov/14699021/)) and absent with transdermal estradiol ([Decensi et al., 2002, Circulation](https://pubmed.ncbi.nlm.nih.gov/12208797/)). Fifth, bovine spongiform encephalopathy (BSE) in livestock is caused by infectious misfolded prions (PrPSc) transmitted via inadequately rendered ruminant meat-and-bone meal, NOT estrogenic soybean feeds ([Wilesmith et al., 1991, Vet Rec](https://pubmed.ncbi.nlm.nih.gov/1823120/); [Prusiner, 1998, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/9811807/)).",
+      "mechanism_rationale": "Peat's proposed amyloidogenic cascade (estrogen raising SAP, fibrinogen, CRP, IL-6, and unbound PUFAs while suppressing albumin to drive fibril assembly) fails at every step in human physiology. While human SAP does bind and stabilize amyloid fibrils and genetically higher SAP modestly increases AD/Lewy-body dementia odds ([Pepys, 2001, Philos Trans R Soc Lond B Biol Sci](https://pubmed.ncbi.nlm.nih.gov/11260801/); [Schmidt et al., 2024, Open Biol](https://pubmed.ncbi.nlm.nih.gov/39013416/)), human SAP is constitutively LOWER in women than men rather than estrogen-elevated ([Nelson et al., 1991, Clin Chim Acta](https://pubmed.ncbi.nlm.nih.gov/1777968/)). Estrogen therapy lowers fibrinogen ([PEPI Writing Group, 1995, JAMA](https://pubmed.ncbi.nlm.nih.gov/7807658/)), physiological pregnancy estrogen does not suppress volume-corrected human albumin mass ([Laurell & Rannevik, 1979, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/489712/)), transdermal estradiol avoids hepatic CRP/SAA induction ([Decensi et al., 2002, Circulation](https://pubmed.ncbi.nlm.nih.gov/12208797/)), and real human amyloidoses arise from distinct misfolded precursor proteins (clonal Ig light chains, transthyretin, chronic inflammatory SAA, APP/Abeta, or infectious prions; [Pepys, 2001, Philos Trans R Soc Lond B Biol Sci](https://pubmed.ncbi.nlm.nih.gov/11260801/); [Prusiner, 1998, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/9811807/)).",
+      "field_first_primary_year": 1991,
+      "field_consensus_year": 1998,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Every refuting biochemical and etiological pillar had already been published 2 to 13 years BEFORE Peat's 2004–2007 madcow and leakiness articles: Nelson et al. (1991) had proven human SAP is lower in women than men ([Nelson et al., 1991, Clin Chim Acta](https://pubmed.ncbi.nlm.nih.gov/1777968/)), Wilesmith (1991) and Prusiner (1998) had established prion/MBM etiology of BSE ([Wilesmith et al., 1991, Vet Rec](https://pubmed.ncbi.nlm.nih.gov/1823120/); [Prusiner, 1998, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/9811807/)), PEPI (1995) had shown estrogen lowers fibrinogen ([PEPI Writing Group, 1995, JAMA](https://pubmed.ncbi.nlm.nih.gov/7807658/)), Xu et al. (1998) had shown estradiol reduces neuronal Abeta ([Xu et al., 1998, Nat Med](https://pubmed.ncbi.nlm.nih.gov/9546791/)), and Decensi et al. (2002) had shown transdermal estradiol does not elevate CRP ([Decensi et al., 2002, Circulation](https://pubmed.ncbi.nlm.nih.gov/12208797/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Kyle et al., 2019, Mayo Clin Proc",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30713046/",
+          "doi": "10.1016/j.mayocp.2018.08.041",
+          "pmid": "30713046",
+          "pub_year": 2019,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Olmsted County 66-yr surveillance (1950–2015): AL amyloidosis incidence flat (P=0.15), 54% male, median age 76 yr.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Imaizumi, 1989, Am J Med Genet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2624269/",
+          "doi": "10.1002/ajmg.1320340422",
+          "pmid": "2624269",
+          "pub_year": 1989,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's cited Japanese mortality paper: explicitly attributes rising recorded rates to improved ascertainment and hereditary FAP foci.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Nelson et al., 1991, Clin Chim Acta",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1777968/",
+          "doi": "10.1016/0009-8981(91)90090-y",
+          "pmid": "1777968",
+          "pub_year": 1991,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "In 500 healthy human adults, serum SAP was significantly LOWER in women (24 mg/L) than in men (32 mg/L, P<0.001).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Coe & Ross, 1985, J Clin Invest",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/4019787/",
+          "doi": "10.1172/JCI111978",
+          "pmid": "4019787",
+          "pub_year": 1985,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's cited hamster paper: explicitly notes sex-limited 'female protein' pentraxin regulation is 'unique' to Syrian hamsters.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Xu et al., 1998, Nat Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9546791/",
+          "doi": "10.1038/nm0498-447",
+          "pmid": "9546791",
+          "pub_year": 1998,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Demonstrates physiological 17beta-estradiol REDUCES neuronal generation of Alzheimer beta-amyloid peptides.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Shumaker et al., 2003, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12771112/",
+          "doi": "10.1001/jama.289.20.2651",
+          "pmid": "12771112",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "WHIMS RCT: late-life oral CEE+MPA (age >=65) increased probable dementia (HR 2.05) without implicating SAP/PUFA amyloidosis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Shumaker et al., 2004, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15213206/",
+          "doi": "10.1001/jama.291.24.2947",
+          "pmid": "15213206",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "WHIMS CEE-alone & pooled RCTs: late-life CEE+MPA and pooled HT increased dementia/MCI in women >=65 yr.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "PEPI Writing Group, 1995, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7807658/",
+          "doi": null,
+          "pmid": "7807658",
+          "pub_year": 1995,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Landmark RCT (n=875): oral CEE alone or with progestogens significantly LOWERED plasma fibrinogen vs placebo.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Wakatsuki et al., 2004, Arterioscler Thromb Vasc Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14699021/",
+          "doi": "10.1161/01.ATV.0000115383.49802.0c",
+          "pmid": "14699021",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's cited RCT: low-dose 0.3125 mg oral CEE did NOT raise CRP, SAA, or IL-6, and both CEE doses improved endothelial function.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Decensi et al., 2002, Circulation",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12208797/",
+          "doi": "10.1161/01.cir.0000028463.74880.ea",
+          "pmid": "12208797",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "RCT (n=189): transdermal estradiol did NOT elevate CRP (+3% vs +64% for oral CEE at 12 mo, P=0.012).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Wilesmith et al., 1991, Vet Rec",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1823120/",
+          "doi": "10.1136/vr.128.9.199",
+          "pmid": "1823120",
+          "pub_year": 1991,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Epidemiological proof linking BSE epidemic origin to scrapie-like agent in rendered ruminant meat-and-bone meal, not soy feeds.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Prusiner, 1998, Proc Natl Acad Sci U S A",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9811807/",
+          "doi": "10.1073/pnas.95.23.13363",
+          "pmid": "9811807",
+          "pub_year": 1998,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Nobel lecture establishing infectious misfolded prion protein (PrPSc) etiology of BSE, scrapie, and CJD.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Pepys, 2001, Philos Trans R Soc Lond B Biol Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11260801/",
+          "doi": "10.1098/rstb.2000.0766",
+          "pmid": "11260801",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Authoritative review of systemic amyloidosis precursor-protein folding and SAP fibril stabilization.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Schmidt et al., 2024, Open Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39013416/",
+          "doi": "10.1098/rsob.230419",
+          "pmid": "39013416",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Cis-Mendelian randomization supporting constitutive liver-derived SAP neuropathogenicity in AD/LBD (unrelated to female estrogen excess).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Laurell & Rannevik, 1979, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/489712/",
+          "doi": "10.1210/jcem-49-5-719",
+          "pmid": "489712",
+          "pub_year": 1979,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Confirms third-trimester human pregnancy estrogen does not suppress volume-corrected circulating albumin mass.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Kyle RA[au] AND \"AL amyloidosis\" AND \"Olmsted County\"",
+          "result_count": 3,
+          "summary": "Retrieved Kyle et al. 2019 Mayo Clin Proc 66-yr AL amyloidosis epidemiology (PMID 30713046)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Nelson SR[au] AND Pepys MB[au] AND \"serum amyloid P\" AND (men OR women)",
+          "result_count": 1,
+          "summary": "Retrieved Nelson et al. 1991 Clin Chim Acta proving lower human SAP in women than men (PMID 1777968)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Xu H[au] AND estrogen AND \"beta-amyloid\" AND \"Nat Med\"[ta]) OR (Shumaker[au] AND \"Women's Health Initiative Memory Study\" AND JAMA[ta])",
+          "result_count": 4,
+          "summary": "Retrieved Xu 1998 (PMID 9546791) and Shumaker 2003/2004 (PMIDs 12771112, 15213206)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"conjugated equine estrogen\" OR \"hormone replacement\") AND fibrinogen AND PEPI",
+          "result_count": 4,
+          "summary": "Retrieved PEPI 1995 JAMA RCT showing estrogen lowers fibrinogen (PMID 7807658)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Prusiner[au] AND prion AND PNAS[ta] AND 1998[dp]) OR (Wilesmith[au] AND \"bovine spongiform encephalopathy\" AND \"meat and bone meal\")",
+          "result_count": 4,
+          "summary": "Retrieved Prusiner 1998 (PMID 9811807) and Wilesmith 1991 (PMID 1823120)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0891",
+      "proposed_mechanism": "Estrogen directly drives expression of COX-2 and inflammatory cytokines (CRP, IL-6) and promotes linoleic-acid-derived prostaglandin formation, which induces excitatory bioelectrical surface-charge injury in tissues.",
+      "phenomenon_status": "refuted",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Primary immunology, randomized endocrine trials, medicinal chemistry, and TWO of Peat's own cited papers refute his claim that estrogen is intrinsically pro-inflammatory via COX-2/prostaglandins/CRP/IL-6 and that this accounts for structural and anti-inflammatory homology between DES/tamoxifen and selective COX-2 inhibitors like celecoxib. First, estrogens are NOT intrinsically pro-inflammatory: authoritative reviews document bidirectional, receptor-, dose-, and tissue-specific immunomodulation that is predominantly anti-inflammatory in numerous chronic inflammatory, bone-resorption, and vascular models ([Straub, 2007, Endocr Rev](https://pubmed.ncbi.nlm.nih.gov/17640948/); [Kovats, 2015, Cell Immunol](https://pubmed.ncbi.nlm.nih.gov/25682174/)). Second, randomized human trials proved that CRP elevation is a hepatic first-pass artifact of ORAL conjugated estrogens (CEE) that does NOT occur with transdermal 17beta-estradiol (+3% vs +64% at 12 months, P=0.012; [Decensi et al., 2002, Circulation](https://pubmed.ncbi.nlm.nih.gov/12208797/); [Vongpatanasin et al., 2003, J Am Coll Cardiol](https://pubmed.ncbi.nlm.nih.gov/12706932/); [Menon & Vongpatanasin, 2006, Treat Endocrinol](https://pubmed.ncbi.nlm.nih.gov/16396517/)). Even oral CEE lowered endothelial E-selectin in Peat's cited Herrington RCT ([Herrington et al., 2001, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/11549652/)). Third, estrogen's vascular ERalpha upregulation of COX-2 generates atheroprotective, anti-platelet prostacyclin (PGI2) rather than inflammatory injury ([Egan et al., 2004, Science](https://pubmed.ncbi.nlm.nih.gov/15550624/)). Fourth, BOTH of Peat's own cited COX/prostaglandin studies negate his claim: Lerner et al. (1975) showed synthetic estrogen DES itself inhibited prostaglandin synthetase and was MORE anti-inflammatory in vivo than the antiestrogen clomiphene ([Lerner et al., 1975, Proc Soc Exp Biol Med](https://pubmed.ncbi.nlm.nih.gov/1121479/)), and Luo et al. (2001) proved neither neonatal DES nor acute estrogen induced COX-2 expression in rat prostate or urinary tract ([Luo et al., 2001, Z Naturforsch C J Biosci](https://pubmed.ncbi.nlm.nih.gov/11421464/)). Fifth, celecoxib is a 1,5-diarylpyrazole sulfonamide developed via COX-2 active-site SAR optimization, unrelated in origin or pharmacology to DES or tamoxifen ([Penning et al., 1997, J Med Chem](https://pubmed.ncbi.nlm.nih.gov/9135032/)).",
+      "mechanism_rationale": "Every causal link in Peat's proposed mechanism is refuted. Oral CEE's rise in CRP/SAA stems from 4- to 5-fold supraphysiologic portal-venous hepatic exposure during first-pass metabolism—absent with transdermal estradiol ([Decensi et al., 2002, Circulation](https://pubmed.ncbi.nlm.nih.gov/12208797/); [Menon & Vongpatanasin, 2006, Treat Endocrinol](https://pubmed.ncbi.nlm.nih.gov/16396517/)). Tamoxifen lowers CRP and fibrinogen via selective hepatic ER modulation rather than COX-2 inhibition ([Cushman et al., 2001, Arterioscler Thromb Vasc Biol](https://pubmed.ncbi.nlm.nih.gov/11156862/)), whereas celecoxib achieves selective COX-2 inhibition by docking its benzenesulfonamide moiety into the COX-2 side-pocket (Val523), independent of estrogen receptors ([Penning et al., 1997, J Med Chem](https://pubmed.ncbi.nlm.nih.gov/9135032/)). Vascular ERalpha-induced COX-2 produces protective PGI2 ([Egan et al., 2004, Science](https://pubmed.ncbi.nlm.nih.gov/15550624/)), prostatic estrogen inflammation occurs without COX-2 induction ([Luo et al., 2001, Z Naturforsch C J Biosci](https://pubmed.ncbi.nlm.nih.gov/11421464/)), DES inhibits rather than stimulates prostaglandin synthetase ([Lerner et al., 1975, Proc Soc Exp Biol Med](https://pubmed.ncbi.nlm.nih.gov/1121479/)), and Peat's unpublished skin self-experiment attributing prostaglandin inflammation to 'negative surface charge' bears no relation to established G-protein-coupled prostanoid receptor pharmacology.",
+      "field_first_primary_year": 1997,
+      "field_consensus_year": 2003,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Before or during Peat's 2002–2007 publication window, celecoxib's 1,5-diarylpyrazole COX-2 SAR was already published ([Penning et al., 1997, J Med Chem](https://pubmed.ncbi.nlm.nih.gov/9135032/)), RCTs had proven CRP elevation is a route-dependent hepatic first-pass artifact absent with transdermal estradiol ([Decensi et al., 2002, Circulation](https://pubmed.ncbi.nlm.nih.gov/12208797/); [Vongpatanasin et al., 2003, J Am Coll Cardiol](https://pubmed.ncbi.nlm.nih.gov/12706932/)), Egan et al. (2004) had demonstrated atheroprotective ERalpha/COX-2/PGI2 signaling ([Egan et al., 2004, Science](https://pubmed.ncbi.nlm.nih.gov/15550624/)), and Peat's own cited 1975 and 2001 studies had already negated his DES-prostaglandin and estrogen-COX-2 claims ([Lerner et al., 1975, Proc Soc Exp Biol Med](https://pubmed.ncbi.nlm.nih.gov/1121479/); [Luo et al., 2001, Z Naturforsch C J Biosci](https://pubmed.ncbi.nlm.nih.gov/11421464/)).",
+      "own_source_contradiction_note": "Two explicitly cited sources directly contradict CLM-0891 on both phenomenon and mechanism: [SRC-2936] Lerner et al. (1975, PMID 1121479) found the synthetic estrogen DES itself inhibited prostaglandin synthetase in vitro and was MORE potent as an in vivo anti-inflammatory agent than antiestrogen clomiphene; [SRC-2937] Luo et al. (2001, PMID 11421464) proved neither neonatal DES nor acute estrogen induced COX-2 expression in rat prostate/lower urinary tract (constant basal levels) and concluded increased COX-2 is not essential for estrogen-driven stromal inflammation.",
+      "evidence": [
+        {
+          "citation_label": "Straub, 2007, Endocr Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17640948/",
+          "doi": "10.1210/er.2007-0001",
+          "pmid": "17640948",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Comprehensive review establishing context-, dose-, and receptor-dependent anti- and pro-inflammatory actions of estrogens.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kovats, 2015, Cell Immunol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25682174/",
+          "doi": "10.1016/j.cellimm.2015.01.018",
+          "pmid": "25682174",
+          "pub_year": 2015,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Reviews ERalpha/ERbeta regulation of innate immune signaling showing context-dependent dampening or enhancement of cytokines.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Decensi et al., 2002, Circulation",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12208797/",
+          "doi": "10.1161/01.cir.0000028463.74880.ea",
+          "pmid": "12208797",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "RCT (n=189): transdermal estradiol did NOT raise CRP (+3% vs +64% for oral CEE at 12 mo, P=0.012).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Vongpatanasin et al., 2003, J Am Coll Cardiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12706932/",
+          "doi": "10.1016/s0735-1097(03)00156-6",
+          "pmid": "12706932",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Crossover study confirming oral-only CRP rise is a first-pass hepatic effect absent with transdermal estradiol.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Menon & Vongpatanasin, 2006, Treat Endocrinol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16396517/",
+          "doi": "10.2165/00024677-200605010-00005",
+          "pmid": "16396517",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Explains 4–5x portal hepatic estradiol excess driving oral-only CRP/SAA elevation absent in transdermal therapy.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Herrington et al., 2001, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11549652/",
+          "doi": "10.1210/jcem.86.9.7799",
+          "pmid": "11549652",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's cited RCT: oral CEE raised CRP/IL-6 but lowered endothelial E-selectin (-10.9%), whereas SERM droloxifene raised VCAM-1.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Egan et al., 2004, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15550624/",
+          "doi": "10.1126/science.1103333",
+          "pmid": "15550624",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Estrogen acting via ERalpha upregulates vascular COX-2 to produce atheroprotective, anti-platelet prostacyclin (PGI2).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Penning et al., 1997, J Med Chem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9135032/",
+          "doi": "10.1021/jm960803q",
+          "pmid": "9135032",
+          "pub_year": 1997,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Original discovery of celecoxib (SC-58635) via 1,5-diarylpyrazole sulfonamide COX-2 SAR, unrelated to DES or tamoxifen.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Cushman et al., 2001, Arterioscler Thromb Vasc Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11156862/",
+          "doi": "10.1161/01.atv.21.2.255",
+          "pmid": "11156862",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Peat's cited RCT: tamoxifen lowers CRP and fibrinogen via selective hepatic ER action without COX-2 inhibition.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lerner et al., 1975, Proc Soc Exp Biol Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1121479/",
+          "doi": "10.3181/00379727-148-38532",
+          "pmid": "1121479",
+          "pub_year": 1975,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Peat's own cited source contradicting him: DES inhibited prostaglandin synthetase and was more anti-inflammatory in vivo than clomiphene.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Luo et al., 2001, Z Naturforsch C J Biosci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11421464/",
+          "doi": "10.1515/znc-2001-5-621",
+          "pmid": "11421464",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's own cited source contradicting him: neither neonatal DES nor acute estrogen induced prostatic COX-2 expression.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Straub RH[au] AND estrogen AND inflammation AND \"Endocr Rev\"[ta]) OR (Kovats[au] AND estrogen AND \"immune\" AND review[pt])",
+          "result_count": 4,
+          "summary": "Retrieved Straub 2007 (PMID 17640948) and Kovats 2015 (PMID 25682174)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Decensi[au] AND transdermal AND \"C-reactive protein\" AND Circulation[ta]) OR (Vongpatanasin[au] AND transdermal AND \"C-reactive protein\")",
+          "result_count": 4,
+          "summary": "Retrieved Decensi 2002 (PMID 12208797), Vongpatanasin 2003 (PMID 12706932), and Menon & Vongpatanasin 2006 (PMID 16396517)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Penning TD[au] AND celecoxib AND \"J Med Chem\"[ta]",
+          "result_count": 1,
+          "summary": "Retrieved Penning et al. 1997 celecoxib discovery & SAR paper (PMID 9135032)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Egan KM[au] AND estrogen AND COX-2 AND prostacyclin AND Science[ta]",
+          "result_count": 1,
+          "summary": "Retrieved Egan et al. 2004 Science COX-2/PGI2 atheroprotection paper (PMID 15550624)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0812",
+      "proposed_mechanism": "Because brain cells remain in an active developmental process throughout life rather than reaching a genetic ceiling in youth, deficits in energy substrates or protective steroids and excesses of PUFAs or estrogen cause developing or mature neurons to die instead of differentiating into greater complexity.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat's developmental-degenerative synthesis rests on real neurobiological themes—lifelong structural/synaptic neuroplasticity, reactive gliosis alongside neuronal loss in Alzheimer's disease, and shared brain vulnerability to hypoxia/ischemia and glucose deprivation ([Vannucci et al., 1995, Pediatrics](https://pubmed.ncbi.nlm.nih.gov/7761212/); [Martínez et al., 1995, Brain Res](https://pubmed.ncbi.nlm.nih.gov/7757468/))—but its central dietary-fat, endocrine, and quantitative brain-DNA claims are directly refuted. First, regarding unsaturated vs saturated fats: long-chain polyunsaturated fatty acids—especially docosahexaenoic acid (DHA)—are ESSENTIAL structural constituents required for fetal and infant brain growth, neurogenesis, and cognitive/visual development ([Innis, 2007, J Nutr](https://pubmed.ncbi.nlm.nih.gov/17374644/); [Lauritzen et al., 2016, Nutrients](https://pubmed.ncbi.nlm.nih.gov/26742060/)). Conversely, meta-analyses of prospective human cohorts show HIGHER dietary saturated fat intake is significantly associated with INCREASED risk of Alzheimer's disease (RR 1.39, 95% CI 1.00–1.94, and RR 1.87, 95% CI 1.09–3.20) and dementia (RR 2.05, 95% CI 1.06–3.98), whereas dietary polyunsaturated fat shows no association with elevated dementia risk ([Ruan et al., 2018, Curr Alzheimer Res](https://pubmed.ncbi.nlm.nih.gov/29701155/); [Cao et al., 2019, J Prev Alzheimers Dis](https://pubmed.ncbi.nlm.nih.gov/31062836/)). Second, regarding estrogen: endogenous estrogen supports brain glucose transport and mitochondrial ATP synthesis, with menopausal estrogen LOSS linked to bioenergetic decline ([Rettberg et al., 2014, Front Neuroendocrinol](https://pubmed.ncbi.nlm.nih.gov/23994581/)); a meta-analysis of 34 RCTs (n=27,593) found estrogen therapy improved global cognition after surgical menopause (SMD 1.575, P=0.043) and verbal memory when started near midlife menopause (SMD 0.394, P=0.046), while late-life oral CEE+MPA (age >=65 in WHIMS) harmed cognition ([Andy et al., 2024, Front Endocrinol](https://pubmed.ncbi.nlm.nih.gov/38501109/); [Shumaker et al., 2004, JAMA](https://pubmed.ncbi.nlm.nih.gov/15213206/)). Third, Peat's cited brain-DNA figures ('23.04 grams' at age 16–20 rising to '36.94 grams' at age 90) are physically impossible—the entire adult human brain contains ~86 billion neurons and ~85 billion non-neuronal cells (~171 billion cells total, or ~1.1 g of DNA, not 23–37 g; [Azevedo et al., 2009, J Comp Neurol](https://pubmed.ncbi.nlm.nih.gov/19226510/)).",
+      "mechanism_rationale": "Peat's mechanistic unification—that brain cells remain in an unbounded lifelong developmental growth program halted identically in fetuses and Alzheimer's patients by insufficient saturated fat, CO2, or progesterone and excess PUFAs or estrogen—is wrong. Even Peat's cited embryologist Stephen Zamenhof explicitly concluded that embryonic chick brain manipulation by nutrients operates 'within genetic limits' during the sensitive window of early neuronal proliferation ([Zamenhof & Ahmad, 1979, Growth](https://pubmed.ncbi.nlm.nih.gov/510956/)). Developing fetal brains require essential omega-3 PUFAs (DHA) for synaptogenesis and neural membrane assembly ([Innis, 2007, J Nutr](https://pubmed.ncbi.nlm.nih.gov/17374644/); [Lauritzen et al., 2016, Nutrients](https://pubmed.ncbi.nlm.nih.gov/26742060/)), whereas saturated fat intake—not deficiency—tracks higher Alzheimer's incidence ([Ruan et al., 2018, Curr Alzheimer Res](https://pubmed.ncbi.nlm.nih.gov/29701155/)). Physiological estrogen promotes rather than impairs cerebral glucose metabolism and mitochondrial respiration ([Rettberg et al., 2014, Front Neuroendocrinol](https://pubmed.ncbi.nlm.nih.gov/23994581/)), and while mild permissive hypercapnia protected immature rats against acute carotid-ligation hypoxia-ischemia via cerebral vasodilation ([Vannucci et al., 1995, Pediatrics](https://pubmed.ncbi.nlm.nih.gov/7761212/)), CO2 deficiency is not an established driver of Alzheimer's amyloid/tau neurodegeneration.",
+      "field_first_primary_year": 1995,
+      "field_consensus_year": 2007,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Environmental cortical plasticity, hypoxic-ischemic perinatal injury ([Vannucci et al., 1995, Pediatrics](https://pubmed.ncbi.nlm.nih.gov/7761212/)), and aged synaptosomal glucose-deprivation vulnerability ([Martínez et al., 1995, Brain Res](https://pubmed.ncbi.nlm.nih.gov/7757468/)) were established prior to Peat's 1995–2006 essays, whereas Peat's unifying theory blaming both small fetal brains and Alzheimer's disease on PUFA/estrogen excess and saturated-fat/CO2 deficiency contradicts developmental omega-3 lipid neurobiology ([Innis, 2007, J Nutr](https://pubmed.ncbi.nlm.nih.gov/17374644/)), prospective dementia cohort meta-analyses ([Ruan et al., 2018, Curr Alzheimer Res](https://pubmed.ncbi.nlm.nih.gov/29701155/)), and estrogen brain-bioenergetic physiology ([Rettberg et al., 2014, Front Neuroendocrinol](https://pubmed.ncbi.nlm.nih.gov/23994581/)), and was never adopted by neuroscience.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Innis, 2007, J Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17374644/",
+          "doi": "10.1093/jn/137.4.855",
+          "pmid": "17374644",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Establishes dietary omega-3 PUFA (DHA) as essential for neural membrane assembly, neurogenesis, and infant brain development.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lauritzen et al., 2016, Nutrients",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26742060/",
+          "doi": "10.3390/nu8010006",
+          "pmid": "26742060",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Reviews rapid fetal/infant brain DHA accretion and essential roles in neuronal differentiation and cognitive development.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ruan et al., 2018, Curr Alzheimer Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29701155/",
+          "doi": "10.2174/1567205015666180427142350",
+          "pmid": "29701155",
+          "pub_year": 2018,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Meta-analysis of prospective cohorts (n=8,630): higher saturated fat increases AD (RR 1.39) and dementia (RR 2.05) risk; PUFA shows no risk increase.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Cao et al., 2019, J Prev Alzheimers Dis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31062836/",
+          "doi": "10.14283/jpad.2019.9",
+          "pmid": "31062836",
+          "pub_year": 2019,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Meta-analysis (n=23,402): highest saturated fat intake increases cognitive impairment (RR 1.40) and AD (RR 1.87); unsaturated fat null.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Rettberg et al., 2014, Front Neuroendocrinol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23994581/",
+          "doi": "10.1016/j.yfrne.2013.08.001",
+          "pmid": "23994581",
+          "pub_year": 2014,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Reviews estrogen as a master positive regulator of brain glucose transport, aerobic glycolysis, and mitochondrial ATP generation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Andy et al., 2024, Front Endocrinol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38501109/",
+          "doi": "10.3389/fendo.2024.1350318",
+          "pmid": "38501109",
+          "pub_year": 2024,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Meta-analysis of 34 RCTs (n=27,593): estrogen improves global cognition after surgical menopause and verbal memory in midlife, whereas late-life CEE+progestogen declines MMSE.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Shumaker et al., 2004, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15213206/",
+          "doi": "10.1001/jama.291.24.2947",
+          "pmid": "15213206",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "WHIMS RCTs: late-life oral CEE/CEE+MPA initiated at age >=65 increased combined probable dementia/MCI.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Vannucci et al., 1995, Pediatrics",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7761212/",
+          "doi": null,
+          "pmid": "7761212",
+          "pub_year": 1995,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat's linked study: mild permissive hypercapnia protected immature rat brains against acute carotid-ligation hypoxia-ischemia.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Martínez et al., 1995, Brain Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7757468/",
+          "doi": "10.1016/0006-8993(94)01423-f",
+          "pmid": "7757468",
+          "pub_year": 1995,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat's linked study: aged mouse cerebral synaptosomes release higher aspartate under glucose deprivation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Azevedo et al., 2009, J Comp Neurol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19226510/",
+          "doi": "10.1002/cne.21974",
+          "pmid": "19226510",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Direct human brain cell quantification (~86B neurons + ~85B non-neuronal cells, ~1.1 g DNA total), refuting Peat's 23–37 g DNA figures.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Zamenhof & Ahmad, 1979, Growth",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/510956/",
+          "doi": null,
+          "pmid": "510956",
+          "pub_year": 1979,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's cited chick-embryo author explicitly concluded nutrient brain-growth effects operate 'within genetic limits' during early proliferation.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Innis SM[au] AND DHA AND \"brain development\") OR (Lauritzen[au] AND DHA AND \"brain development\" AND review[pt])",
+          "result_count": 4,
+          "summary": "Retrieved Innis 2007 (PMID 17374644) and Lauritzen 2016 (PMID 26742060)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"saturated fat\" AND (\"Alzheimer\" OR dementia) AND meta-analysis",
+          "result_count": 3,
+          "summary": "Retrieved Ruan 2018 (PMID 29701155) and Cao 2019 (PMID 31062836) cohort meta-analyses."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Rocca WA[au] AND oophorectomy AND dementia AND Neurology[ta]) OR (Brinton RD[au] AND estrogen AND Alzheimer AND review[pt])",
+          "result_count": 4,
+          "summary": "Retrieved Rettberg/Brinton 2014 (PMID 23994581) and Andy 2024 34-RCT meta-analysis (PMID 38501109)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Vannucci RC[au] AND \"carbon dioxide\" AND \"hypoxic-ischemic\" AND 1995[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Vannucci 1995 Pediatrics (PMID 7761212)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Azevedo FA[au] AND Herculano-Houzel[au] AND \"human brain\"",
+          "result_count": 1,
+          "summary": "Retrieved Azevedo et al. 2009 human brain cell quantification (PMID 19226510)."
+        }
+      ]
+    }
+  ]
+}
