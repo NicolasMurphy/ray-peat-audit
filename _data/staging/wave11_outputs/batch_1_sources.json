@@ -1,0 +1,671 @@
+{
+  "sources": [
+    {
+      "source_id": "SRC-1031",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "unretrievable",
+      "source_findings_summary": "Combined local print newspaper clipping from the Register-Guard (Eugene, OR; Dec. 7 [1994?] p. 6E and Jan. 16, 1995 p. 7A) cited in iron-dangers ref 26. Original print newspaper articles are not digitized or retrievable via PubMed or open scholarly archives; Peat's pasted excerpt summarizes Richard Stevens's 1994 Int J Cancer NHANES I iron-and-cancer cohort paper and a Jan. 1995 AP wire report noting rising U.S. heart-failure prevalence and that heart disease surpasses cancer in women aged 65–84.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Register Guard\" \"Richard Stevens\" iron cancer 1994 OR \"Jan. 16\" 1995 heart failure \"Eugene\"",
+          "result_count": 1,
+          "summary": "Only raypeat.com mirror returned; original Register-Guard Eugene, OR print clippings from Dec. 7 and Jan. 16, 1995 are not archived online."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Stevens RG[au] AND iron AND cancer AND 1994[dp]",
+          "result_count": 1,
+          "summary": "Confirmed underlying NHANES I Int J Cancer 1994 cohort paper exists, though SRC-1031 itself is an unretrievable local newspaper clipping."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0597",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Original Eugene Register-Guard print clippings are unretrievable in scholarly/digital archives; even based on Peat's pasted excerpt, the clipping discusses heart-disease vs. cancer mortality in women aged 65–84 and iron-cancer epidemiology rather than estrogen-mediated 3x/9x iron absorption or postmenopausal iron stores equaling men at age 65."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1224",
+      "doi": "10.1007/BF02912066",
+      "pmid": "6116334",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/6116334/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Dhom G, Hohbach C, Mäusle E, Scherr O, Uebergerg H (1981, Virchows Arch B Cell Pathol Incl Mol Pathol 36(2-3):195-206). Histopathologic and electron-microscopic study of adrenal cortical peliosis in aging rats (>600 days). Mid-zone sinusoidal ectasia and cystic change occurred regularly in aging female rats (only 1 of 50 males >600 days) with marked pericapillary edema, capillary collapse, erythrocyte/thrombocyte infiltration, and fibrin accumulation. Crucially, experimental stimulation or inhibition did not influence peliosis, no degenerative changes occurred in cortical epithelial or mesenchymal cells, and pathogenesis remained unknown (constant estrus was discussed only as a possible hypothesis).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 6116334",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI 10.1007/BF02912066, and full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0649",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's specific observation in gelatin P43 that aging female rats (>600 days) commonly exhibit adrenal peliosis with erythrocyte/thrombocyte infiltration into pericapillary edema and capillary collapse, and mentions constant estrus as a hypothetical factor. However, Dhom et al. found no cortical cell degeneration, no effect of experimental stimulation or inhibition, and unknown pathogenesis, whereas Peat extrapolates this into a universal stress/estrogen/energy-failure capillary-destruction and systemic hemorrhage thesis."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1225",
+      "doi": null,
+      "pmid": "220864",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/220864/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Rincón J, Greenblatt RB, Schwartz RP (1979, Am Fam Physician 19(5):77-86). Clinical review/case reports distinguishing true Cushing's syndrome from pseudo-Cushing's states; notes that Cushing's syndrome is characterized by protein wasting secondary to hypergluconeogenesis, producing thin skin, poor muscle tone, osteoporosis, and capillary fragility.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Rincon[au] AND \"Cushing\" AND 1979[dp]",
+          "result_count": 1,
+          "summary": "Resolved PMID 220864 and retrieved verified PubMed metadata and full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0649",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports the narrow clinical sub-claim that cortisol excess (Cushing's syndrome) drives protein wasting and capillary fragility, but provides no evidence regarding estrogen-induced capillary fragility, systemic multi-organ stress hemorrhage, clotting disorders, PMS bruising, or progesterone protection."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1226",
+      "doi": null,
+      "pmid": "5761048",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/5761048/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Stamm H (1968, Thromb Diath Haemorrh Suppl 30:165-169; PMID 5761048), '[Purpura of the premenstrum and climacteric]' (German). Bibliographic metadata is confirmed on PubMed, but no abstract is indexed and no digitized full text is retrievable online.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 5761048",
+          "result_count": 1,
+          "summary": "Confirmed PubMed metadata record with no abstract."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Purpura of the premenstrum and climacteric\" OR \"Purpura im Praemenstruum\" Stamm 1968",
+          "result_count": 3,
+          "summary": "Confirmed bibliographic listing only; no digitized full text or abstract of the 1968 German supplement article available."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0649",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Only bibliographic metadata and title are available (no abstract or digitized full text of the 1968 German supplement); cannot verify Stamm's clinical data, mechanism, or conclusions against Peat's claim."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1227",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Bare inline attribution to British physician Dr. Katharina Dalton in gelatin P43 (absent from bottom bibliography). PubMed confirms Dalton published clinical papers on premenstrual syndrome and progesterone therapy (e.g., Greene & Dalton 1953 BMJ PMID 13032605; Dalton 1954 BMJ PMID 13199382; Dalton 1990 Med Hypotheses PMID 2192240), but Peat cites no specific paper or book documenting progesterone preventing premenstrual spontaneous bruising.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Dalton K[au] AND (toxaemia OR toxemia OR bruising OR premenstrual) AND progesterone",
+          "result_count": 10,
+          "summary": "Confirmed Dalton's PMS/progesterone publications on PubMed; none specifically indexed for premenstrual spontaneous bruising."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Katharina Dalton\" bruising premenstrual progesterone OR \"spontaneous bruising\" Dalton",
+          "result_count": 8,
+          "summary": "No primary peer-reviewed Dalton study on premenstrual bruising identified; web mentions trace back largely to raypeat.com."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0649",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Bare author name without a specific cited article or monograph; no identifiable peer-reviewed Dalton trial on progesterone preventing premenstrual bruising can be retrieved to score fidelity."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1228",
+      "doi": "10.1210/endo-41-1-21",
+      "pmid": "20259230",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/20259230/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Bare inline mention of University of Oregon endocrinologist Arnold L. Soderwall in gelatin P43 (absent from bottom bibliography). PubMed indexes Kimeldorf DJ & Soderwall AL (1947, Endocrinology 41(1):21-36; PMID 20259230, DOI 10.1210/endo-41-1-21), 'Changes induced in the adrenal cortical zones by ovarian hormones,' with bibliographic metadata only and no available abstract or open full text.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Soderwall[au] AND adrenal",
+          "result_count": 1,
+          "summary": "Identified Kimeldorf & Soderwall 1947 Endocrinology (PMID 20259230); metadata only, no abstract."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Kimeldorf\" \"Soderwall\" 1947 \"Changes induced in the adrenal cortical zones by ovarian hormones\" Endocrinology",
+          "result_count": 1,
+          "summary": "Confirmed bibliographic citation in Endocrinology vol. 41(1), July 1947; no open full text or abstract retrievable."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0649",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Bare surname attribution ('Soderwall') without a specific cited work; the probable match (Kimeldorf & Soderwall 1947, PMID 20259230) has only bibliographic metadata on PubMed with no abstract or retrievable full text."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1229",
+      "doi": "10.1176/jnp.10.2.230a",
+      "pmid": "9722327",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9722327/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Bare decade-level inline attribution ('Hans Selye ... as early as the 1930s') in gelatin P41 & P43 (absent from gelatin's bottom bibliography). Corresponds historically to Selye's foundational 1936 Nature letter ('A syndrome produced by diverse nocuous agents', reprinted 1998 J Neuropsychiatry Clin Neurosci PMID 9722327, metadata only on PubMed) and 1930s–1940s General Adaptation Syndrome / steroid hormone work, but no specific paper or full text is cited or retrieved under SRC-1229.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Selye H[au] AND \"nocuous agents\"",
+          "result_count": 1,
+          "summary": "Confirmed bibliographic record of Selye 1936 reprint (PMID 9722327); no abstract indexed."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0649",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Broad author-and-decade attribution ('Hans Selye (1930s)') covering multiple unreferenced 1930s studies without specific bibliographic pointers or retrievable full text in PubMed."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1742",
+      "doi": "10.1093/carcin/20.10.1945",
+      "pmid": "10506109",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/10506109/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Liang YC, Huang YT, Tsai SH, Lin-Shiau SY, Chen CF, Lin JK (1999, Carcinogenesis 20(10):1945-1952). In vitro study in LPS-activated mouse RAW 264.7 macrophages evaluating flavonoids and EGCG on COX-2 and iNOS. Apigenin, genistein, and kaempferol strongly suppressed COX-2 transcriptional activation (IC50 < 15 µM), and apigenin and kaempferol suppressed iNOS (IC50 < 15 µM), with apigenin most potent via inhibition of IκB kinase (IKK) activity, prevention of IκB degradation, and blockade of NF-κB activation. Naringenin is not reported as active in the abstract, and collagen, serotonin, estrogen, whole fruits, or in vivo carcinogenesis were not tested.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 10506109",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI 10.1093/carcin/20.10.1945, and full abstract."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Liang\" \"1999\" \"Carcinogenesis\" \"apigenin\" \"naringenin\" \"COX-2\" OR \"iNOS\"",
+          "result_count": 1,
+          "summary": "Confirmed Liang 1999 focused on apigenin, genistein, kaempferol, and EGCG in RAW 264.7 macrophages."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0730",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports the in vitro finding that apigenin (IC50 < 15 µM) inhibits COX-2 and iNOS transcriptional induction in LPS-stimulated mouse macrophages via IKK/NF-κB blockade, but Peat extrapolates far beyond the paper to naringenin, dietary oranges/guavas in humans, inhibition of collagen synthesis, serotonin secretion, estrogen formation, and in vivo cancer prevention."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1991",
+      "doi": "10.1210/jcem.80.2.7852527",
+      "pmid": "7852527",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7852527/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Ditkoff EC, Fruzzetti F, Chang L, Stanczyk FZ, Lobo RA (1995, J Clin Endocrinol Metab 80(2):603-607). Interventional endocrine study of 8 PCOS patients and 7 matched healthy controls given IV ovine CRH (0.1 µg/kg) at baseline, after leuprolide-induced hypoestrogenism, and (in PCOS) after 1 week of transdermal estradiol (0.1 mg) add-back. In PCOS patients, leuprolide suppressed ACTH-stimulated adrenal androgen ratios (Δmax A4/ACTH and DHEA/ACTH, P < 0.01) and inferred 17,20-desmolase activity (A4/17-OHP), which returned to baseline with E2 add-back (r = 0.58, P < 0.02). Crucially, there were NO changes in matched healthy controls, and the paper specifically demonstrated estrogen modulation of adrenal sensitivity TO ACTH in PCOS rather than ACTH-independent adrenal stimulation.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Ditkoff[au] AND adrenal AND estrogen AND 1995[dp]",
+          "result_count": 1,
+          "summary": "Resolved PMID 7852527, DOI 10.1210/jcem.80.2.7852527, and full abstract."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Ditkoff\" \"1995\" \"The impact of estrogen on adrenal androgen sensitivity\" \"ACTH\" \"controls\"",
+          "result_count": 1,
+          "summary": "Confirmed Ditkoff 1995 measured oCRH/ACTH-stimulated adrenal androgen ratios in PCOS with no changes in controls."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0764",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "mechanism",
+          "fidelity_note": "Directly contradicts Peat's explicitly cited causal mechanism ('estrogen stimulates the adrenal glands, independently of the pituitary's ACTH'): Ditkoff et al. explicitly tested ACTH-stimulated adrenal responses after IV oCRH (Δmax A4/ACTH and DHEA/ACTH ratios) and concluded estrogen modulates adrenal androgen SENSITIVITY TO ACTH in PCOS—and moreover found zero effect in healthy matched controls ('There were no changes in controls'), refuting Peat's generalization to normal/menopausal women."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2259",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Bare historical author attribution to 19th-century German pathologist Rudolf Virchow in cholesterol-longevity P40 (no specific edition or bibliography entry). Medical history records confirm Virchow coined 'endoarteritis chronica deformans' (1856/1858) proposing an inflammatory intimal process in atherosclerosis, though Virchow obviously made no claims regarding intestinal bacterial endotoxin or HDL/VLDL/chylomicron endotoxin clearance.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Virchow\" \"arteritis deformans\" atherosclerosis OR endarteritis deformans",
+          "result_count": 2,
+          "summary": "Confirmed Virchow's 19th-century inflammatory nomenclature (endoarteritis chronica deformans) in historical vascular pathology."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0799",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Bare historical name mention without a specific cited work or text passage; while historically accurate that Virchow viewed atherosclerosis as an inflammatory intimal process ('endoarteritis deformans'), no specific work is cited or retrieved."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2518",
+      "doi": "10.1016/0896-8411(89)90187-x",
+      "pmid": "2789656",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/2789656/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Ahmed SA, Aufdemorte TB, Chen JR, Montoya AI, Olive D, Talal N (1989, J Autoimmun 2(4):543-552). Experimental mouse study showing estrogen administration to normal mice enhanced CD5+ B-cell autoantibody plaque-forming cells to bromelain-treated erythrocytes, and in preliminary experiments prenatal estrogen exposure ('immunological imprinting') accelerated Sjögren's-like autoimmune salivary gland lymphoid infiltrates; authors noted further experiments were warranted.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 2789656",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI 10.1016/0896-8411(89)90187-x, and full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0907",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's specific inline sub-clause that estrogen promotes Sjögren's-like autoimmune pathology and autoantibodies in mice, but does not address endogenous retroviruses, DNA endonucleases, HIV diagnostic cross-reactivity, antiparasitic drugs, or HIV/AIDS etiology."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2541",
+      "doi": "10.1111/j.1749-6632.1986.tb20880.x",
+      "pmid": "3491566",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/3491566/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Talal N, Ahmed SA, Dauphinee M (1986, Ann N Y Acad Sci 475:320-328; PMID 3491566, DOI 10.1111/j.1749-6632.1986.tb20880.x), 'Hormonal approaches to immunotherapy of autoimmune disease.' Bibliographic metadata confirmed on PubMed, but no abstract is indexed and the full text is paywalled without an accessible abstract.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 3491566",
+          "result_count": 1,
+          "summary": "Confirmed PubMed metadata and DOI with no abstract."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Hormonal approaches to immunotherapy of autoimmune disease\" \"Talal\" 1986 abstract OR summary",
+          "result_count": 4,
+          "summary": "Confirmed symposium paper topic (sex hormones in autoimmune murine models), but verbatim abstract/full text not publicly retrievable."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0907",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Only PubMed bibliographic metadata and title are retrievable (no abstract or open full text); cannot verify exact data or conclusions beyond its general topic of hormonal immunotherapy in autoimmune disease."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2600",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Bare inline attribution to UC Berkeley neuroanatomist Marian C. Diamond in multiple-sclerosis P0 (absent from bottom bibliography). PubMed confirms Diamond's actual papers on neonatal sex hormones and rat cortical thickness (e.g., Sandhu, Cook & Diamond 1986 Exp Neurol PMID 3956648; Diamond 1987 Brain Res PMID 3555710; Diamond 1991 Psychoneuroendocrinology PMID 1961835), which studied postnatal hemispheric cortical lateralization/asymmetry (right > left in males via asymmetric cortical estrogen receptors and local testosterone aromatization), NOT generalized neurotoxicity, ALS, or progesterone antagonism.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Diamond MC[au] AND (testosterone OR estrogen OR progesterone) AND cortex",
+          "result_count": 4,
+          "summary": "Retrieved Diamond's cortical laterality papers (PMIDs 3956648, 3555710, 1961835, 486027); none study ALS or global testosterone brain toxicity."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0850",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Bare author name ('Marian Diamond') without a specific cited article; notably, Diamond's actual published papers on neonatal rat cortex (PMIDs 3956648, 3555710, 1961835) examined physiological right-left cortical laterality sculpted by asymmetric estrogen receptors rather than 'brain toxicity' or ALS."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3005",
+      "doi": null,
+      "pmid": "12197203",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/12197203/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Botella Llusiá J (2002, An R Acad Nac Med (Madr) 119(1):163-173; PMID 12197203), '[HELLP syndrome and hemorrhagic gestosis].' Historical/priority paper recounting the 1817 death of Princess Charlotte from uteroplacental apoplexy (abruptio placentae), the author's 1961 proposal of 'gestosis hemorrágica' linking abruption with acute preeclampsia, and his argument that Weinstein's 1982 HELLP syndrome describes the same pathological entity.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"An R Acad Nac Med (Madr)\"[ta] AND 2002[dp] AND 119[vi] AND 163[pg]",
+          "result_count": 1,
+          "summary": "Resolved PMID 12197203 and retrieved verified PubMed English abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0898",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports linking abruptio placentae with severe preeclampsia/HELLP as overlapping hemorrhagic-toxemic obstetric syndromes, but provides no evidence for menstrual-bleeding continuity, progesterone deficiency, massive cerebral clots, multi-organ hematomas, or protein-deficiency thrombosis."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3006",
+      "doi": "10.1016/0002-9378(95)91495-1",
+      "pmid": "7726272",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7726272/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Cunningham FG, Fernandez CO, Hernandez C (1995, Am J Obstet Gynecol 172(4 Pt 1):1291-1298). Prospective Parkland Hospital case series of 15 women with severe preeclampsia/eclampsia complicated by cortical blindness lasting 4 hours to 8 days, all resolving completely under standard magnesium sulfate, hydralazine, fluid restriction, and delivery. CT/MRI showed occipital low-density/hyperintense lesions; authors concluded cortical blindness results from petechial hemorrhages and focal occipital edema driven by posterior cerebral vasospasm and regional hypoperfusion (now classified as PRES).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 7726272",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI 10.1016/0002-9378(95)91495-1, and full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0898",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Bibliography-inferred link: documents cerebrovascular pathology (occipital petechial hemorrhages and focal edema secondary to posterior vasospasm) in severe preeclampsia/eclampsia, but describes reversible cortical blindness in surviving women rather than fatal 'massively clotted cerebral vessels,' progesterone deficiency, or protein-deficiency coagulopathy."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3007",
+      "doi": "10.1007/s00404-001-0268-1",
+      "pmid": "12410365",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/12410365/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Nelson DB, Ness RB, Grisso JA, Cushman M (2002, Arch Gynecol Obstet 267(1):7-10). Prospective emergency-department cohort of pregnant women followed to 22 weeks comparing spontaneous abortion cases (n=29) vs. ongoing pregnancies (n=89). Spontaneous abortion cases had significantly LOWER levels of estradiol, progesterone, fibrinogen, and factor VII antigen. Adjusting for progesterone attenuated the association between low coagulation factors and spontaneous abortion, indicating low progesterone was the primary prospective marker of early pregnancy loss.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 12410365",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI 10.1007/s00404-001-0268-1, and full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0898",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Bibliography-inferred link: supports low progesterone as a prospective marker associated with early miscarriage and lower fibrinogen/Factor VII, but Nelson et al. also found significantly LOWER (not high) estradiol in miscarriage cases, did not prove causal progesterone deficiency, and did not study chronic menstrual bleeding, preeclampsia/eclampsia, abruptio placentae, or intravascular thrombosis."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3036",
+      "doi": null,
+      "pmid": "3112377",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/3112377/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Talal N, Dang H, Ahmed SA, Kraig E, Fischbach M (1987, J Rheumatol Suppl 14 Suppl 13:21-25). Reviews SLE B-cell hyperactivity, posttranscriptional IL-2 defects, T-cell receptor glycosylation anomalies in MRL/lpr mice, and estrogen's immunologic effects, noting that administering estrogen to pregnant mice late in gestation produces offspring with permanently altered immunity and lupus-like autoimmune features.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 3112377",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata and full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0907",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's narrow inline point that estrogen promotes lupus-like autoimmune features in mice, but provides no evidence regarding endogenous retrovirus activation, DNA endonucleases, HIV antibody false-positivity, or AIDS etiology."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3047",
+      "doi": "10.1006/cimm.1998.1372",
+      "pmid": "9790726",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9790726/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Verthelyi DI, Ahmed SA (1998, Cell Immunol 189(2):125-134). Demonstrated in nonautoimmune C57BL/6 mice that chronic estrogen exposure decreased splenic B220+ lymphocytes while causing a 10-fold increase in plasma cells and markedly elevating per-cell immunoglobulin and autoantibody output, overriding B-cell tolerance.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 9790726",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI 10.1006/cimm.1998.1372, and full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0907",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports estrogen-induced plasma cell expansion and autoantibody production in normal mice, but does not test HERVs, HIV assay reactivity, antiparasitic drugs, or human immunodeficiency."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3048",
+      "doi": "10.1210/endo.135.6.7988450",
+      "pmid": "7988450",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7988450/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Verthelyi D, Ahmed SA (1994, Endocrinology 135(6):2615-2622). Showed in nonautoimmune C57BL/6J mice that 17β-estradiol (but not 5α-dihydrotestosterone) significantly increased the incidence and titers of IgG (predominantly IgG2b) anti-dsDNA autoantibodies in both males and females, whereas ovariectomy lowered them.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 7988450",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI 10.1210/endo.135.6.7988450, and full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0907",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports estrogen augmenting lupus-associated anti-dsDNA autoantibodies in normal mice, but contains no evidence linking estrogen to endogenous retroviruses, HIV diagnostic tests, or African HIV epidemiology."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3049",
+      "doi": "10.1006/jaut.1993.1023",
+      "pmid": "8397711",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8397711/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Ahmed SA, Verthelyi D (1993, J Autoimmun 6(3):265-279). Demonstrated that estrogen (but not dihydrotestosterone) markedly elevated the incidence and titers of anticardiolipin and other antiphospholipid autoantibodies in normal C57BL/6J mice.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 8397711",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI 10.1006/jaut.1993.1023, and full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0907",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports estrogen induction of antiphospholipid autoantibodies in normal mice, without addressing endogenous retrovirus expression, HIV antibody testing, or exogenous HIV infection."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3111",
+      "doi": "10.1007/BF01936958",
+      "pmid": "658223",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/658223/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Chatterjee T, Maitra D, Chakravarty T, Datta AG (1978, Experientia 34(5):562-563). Measured maternal plasma fibrinogen in 30 preeclampsia cases, 60 eclampsia cases, and 35 normal 3rd-trimester pregnancies, finding plasma fibrinogen increased by ~70% in preeclampsia and ~145% in eclampsia relative to normal pregnancy, while essential hypertension remained similar to normal pregnancy.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Chatterjee[au] AND fibrinogen AND preeclampsia AND 1978[dp]",
+          "result_count": 1,
+          "summary": "Resolved PMID 658223, DOI 10.1007/BF01936958, and full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0898",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's inline 'Clotting' citation in eclampsia P10 showing markedly elevated plasma fibrinogen (+70% in preeclampsia, +145% in eclampsia), consistent with hypercoagulable changes, but does not examine progesterone deficiency, dietary protein deficiency, hepatic fibrinogen depletion, cerebral clotting, or chronic menstrual bleeding continuity."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3112",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Haynes DM, ed. (1969). Medical Complications During Pregnancy. New York: McGraw-Hill Book Company (Blakiston Division), 685 pp. Bibliographic monograph record confirmed via medical library/journal reviews, but Peat cites no chapter or page numbers and full text is not digitized online.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Medical Complications During Pregnancy\" \"Haynes\" 1969 McGraw-Hill",
+          "result_count": 5,
+          "summary": "Confirmed 1969 McGraw-Hill/Blakiston 685-page obstetrics textbook edited by Douglas M. Haynes, M.D.; full text not openly retrievable."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0898",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Whole-textbook citation without chapter or page pointers and without accessible digital full text; cannot verify specific claims about eclamptic clotting or pathogenesis."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3113",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Bare inline attribution to British physician Dr. Katharina Dalton in eclampsia P19 (absent from bottom bibliography). PubMed confirms Dalton published early observational/clinical papers proposing symptomatic overlap between PMS and toxemia of pregnancy and advocating progesterone (e.g., Dalton 1954 BMJ PMID 13199382, PMC2079850; Dalton 1957 BMJ PMID 13446488, PMC1962072), but Peat cites no specific paper or book edition.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Dalton K[au] AND (toxaemia OR toxemia OR bruising OR premenstrual) AND progesterone",
+          "result_count": 10,
+          "summary": "Confirmed Dalton's 1954 and 1957 BMJ papers on PMS/toxemia and progesterone (PMIDs 13199382, 13446488); Peat provided no specific citation."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0898",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Bare author name without a specific cited article or monograph; while Dalton historically linked PMS and toxemia and advocated progesterone (e.g., 1954/1957 BMJ), no specific source was cited to verify cyclic gestational bleeding or miscarriage risk assertions."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3179",
+      "doi": "10.1038/sj.bjc.6601686",
+      "pmid": "15054470",
+      "pmcid": "PMC2409676",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/15054470/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Edwards GO, Botchway SW, Hirst G, Wharton CW, Chipman JK, Meldrum RA (2004, Br J Cancer 90(7):1450-1456; PMCID PMC2409676). In vitro study using ultrasoft X-rays showing dose-dependent loss of gap-junction intercellular communication between irradiated cells associated with connexin43 hyperphosphorylation, and dose-independent contact-mediated inhibition in bystander cells; authors noted junction closure at higher radiation doses may actually protect bystander cells by restricting spread of toxic/inhibitory factors.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 15054470",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI 10.1038/sj.bjc.6601686, PMCID PMC2409676, and full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0920",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports the narrow sub-claim that ionizing radiation closes intercellular gap junctions in association with connexin43 hyperphosphorylation (though authors note this closure may protect bystander cells), but provides no evidence for estrogen/progesterone opposing global kinase/phosphatase waves, glycogen mobilization, BRCA1/pRB inactivation, or telomerase regulation."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3288",
+      "doi": "10.1002/9780470720721.ch15",
+      "pmid": "6291882",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/6291882/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Friesen HG, Shiu RP, Elsholtz H, Simpson S, Hughes J (1982, Ciba Found Symp (90):263-278). Reviews structural homology and overlapping actions of prolactin and growth hormone and cross-reactivity of polyclonal receptor antibodies across species; highlights prolactin's stimulation of experimental lymphoma growth both in vivo and in vitro (cultured lymphoma cell line bioassay).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 6291882",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI 10.1002/9780470720721.ch15, and full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0942",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Bibliography-inferred link: directly supports that prolactin stimulates growth of experimental lymphomas in vivo and in vitro, but does not address estrogen-prolactin synergy, generalized tissue degeneration, human carcinogenesis, or loss of protective restraints in old age."
+        }
+      ]
+    }
+  ]
+}

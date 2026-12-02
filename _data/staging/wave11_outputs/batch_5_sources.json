@@ -1,0 +1,840 @@
+{
+  "sources": [
+    {
+      "source_id": "SRC-0155",
+      "doi": "10.1159/000399340",
+      "pmid": "135926",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/135926/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Sicuteri F, Del Bene E, Fonda C (1976, Monogr Neural Sci 3:94-101; PMID 135926). Clinical/neurochemical report proposing that relative 5-HT excess antagonizes testosterone at brain mating-center receptors in men with psychological impotence (whose baseline plasma testosterone is normal). Decreasing brain 5-HT with p-chlorophenylalanine (PCPA) combined with exogenous testosterone administration (or substituting an MAOI for testosterone) produced vivid sexual stimulation in roughly half of intractable cases, though the authors explicitly warned that multiple side effects of PCPA-MAOI-testosterone required very cautious interpretation.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 135926",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI 10.1159/000399340, and full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0280",
+          "citation_fidelity": "misrepresents",
+          "contradiction_axis": "none",
+          "fidelity_note": "Sicuteri et al. (1976) did NOT show that lowering brain serotonin with PCPA increases endogenous testosterone; rather, baseline plasma testosterone was normal and exogenous testosterone was co-administered ('testosterone levels increased following its administration', with the next sentence discussing substituting an MAOI to avoid the prostate-cancer risk of testosterone administration). Furthermore, PCPA alone did not 'tremendously increase libido'—combination PCPA+testosterone or PCPA+MAOI produced sexual stimulation in ~50% of intractable impotence cases with significant side effects warranting cautious interpretation."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0208",
+      "doi": "10.1126/science.6140757",
+      "pmid": "6140757",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/6140757/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Delfs JR, Zhu CH, Dichter MA (1984, Science 223(4631):61-63; PMID 6140757). Sequential histochemical/immunocytochemical staining of cultured rat cerebral hemisphere neurons showed somatostatin-like immunoreactivity coexisted with acetylcholinesterase (AChE) activity in single neurons of several morphological subtypes (whereas cholecystokinin never coexisted with AChE). Authors concluded this anatomical overlap indicates that the combined DEFICIENCIES of BOTH somatostatin and cholinergic markers in Alzheimer's dementia are of pathophysiological importance.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 6140757",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI 10.1126/science.6140757, and full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0377",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "mechanism",
+          "fidelity_note": "While Delfs et al. (1984) supports the narrow histological detail that somatostatin and AChE coexist in individual cultured rat cerebral neurons, the paper explicitly concludes that Alzheimer's dementia is characterized by combined DEFICIENCIES of both somatostatin and cholinergic markers—directly contradicting Peat's causal mechanism that excess cholinergic nerve activity drives the somatostatin-to-growth-hormone shift toward dementia and that anticholinergic drugs reverse it."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0227",
+      "doi": null,
+      "pmid": "22146133",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/22146133/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Aly HF, Metwally FM, Ahmed HH (2011, Acta Biochim Pol 58(4):513-520; PMID 22146133). Experimental rat Alzheimer's model induced by AlCl3 (4.2 mg/kg/day IP for 12 wk) in ovariectomized young female rats, with oral DHEA (250 mg/kg 3x/wk for 18 wk). AlCl3-intoxicated ovariectomized rats showed increased oxidative stress, depleted antioxidants, Bcl-2, and BDNF, plus significantly ELEVATED brain acetylcholinesterase (AChE) activity and REDUCED acetylcholine (ACh) levels. DHEA significantly ameliorated all parameters—meaning DHEA DECREASED elevated AChE activity and RESTORED ACh levels—alongside histological neuroprotection.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Aly HF[au] AND dehydroepiandrosterone AND 2011[dp]",
+          "result_count": 1,
+          "summary": "Resolved PMID 22146133 and retrieved verified PubMed metadata and full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0382",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "both",
+          "fidelity_note": "Direct own-source polarity inversion: Peat cites Aly et al. (2011) for 'DHEA, like progesterone, increases the activity of cholinesterase, and is brain protective.' Although Aly et al. did observe DHEA neuroprotection in AlCl3-intoxicated ovariectomized rats, the disease model exhibited pathologically ELEVATED brain AChE and DEPLETED acetylcholine, and DHEA significantly ameliorated these changes—i.e., DHEA DECREASED AChE activity and RESTORED acetylcholine, the exact opposite of both Peat's empirical claim and proposed anti-cholinergic mechanism."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0630",
+      "doi": null,
+      "pmid": "6018063",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/6018063/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "[CONCATENATED REF NOTE: sugar-issues ref_index 11 merges DB head record Kelly PJ, Jowsey J, Riggs BL, Elveback LR (1967, J Lab Clin Med 69(1):110-115; PMID 6018063, metadata_only pre-abstract record on serum phosphate and bone resorption in osteoporosis) with Peat's actual inline-cited paper for CLM-0508: Klement J, Hubold C, Hallschmid M, Loeck C, Oltmanns KM, Lehnert H, Born J, Peters A (2009, Metabolism 58(12):1825-1831; PMID 19709691, DOI 10.1016/j.metabol.2009.06.015).] Klement et al. (2009, PMID 19709691) randomized 8 patients with Addison disease (short-term hydrocortisone withdrawal) and 8 matched healthy controls to IV glucose infusion (0.75 g/kg over 2.5 h) vs placebo to test whether glucose down-regulates elevated ACTH as rat sucrose studies suggested. Result: ACTH, cortisol, epinephrine, norepinephrine, growth hormone, glucagon, and cognitive/symptom scores were completely UNCHANGED by glucose infusion in both Addison patients and healthy controls.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 6018063",
+          "result_count": 1,
+          "summary": "Confirmed DB head record Kelly et al. (1967, PMID 6018063) is metadata_only (no abstract) and unrelated to CLM-0508."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Klement J[au] AND Addison AND glucose AND 2009[dp]",
+          "result_count": 2,
+          "summary": "Resolved actual inline-cited paper Klement et al. (2009, Metabolism, PMID 19709691, DOI 10.1016/j.metabol.2009.06.015) and retrieved full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0508",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "phenomenon",
+          "fidelity_note": "Direct own-source contradiction of Peat's actual inline-cited paper inside concatenated ref_index 11 (Klement et al., 2009, PMID 19709691): Peat cites Klement et al. (2009) to support 'Sucrose consumption lowers ACTH, the main pituitary stress hormone.' In reality, Klement et al. administered IV glucose (not sucrose) to Addison disease patients and healthy controls and explicitly found ZERO reduction in ACTH or cortisol in either group—failing to confirm in humans the rat sucrose-ACTH background observation Peat apparently mistook for Klement's experimental result."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0649",
+      "doi": "10.1002/ajp.20813",
+      "pmid": "20166191",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/20166191/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Behie AM, Pavelka MS, Chapman CA (2010, Am J Primatol 72(7):600-606; PMID 20166191). Longitudinal ecological study of 350 fecal cortisol samples from 33 wild black howler monkeys (Alouatta pigra) in Belize over >4 years. Mixed-model analysis showed fecal cortisol increased significantly during periods of low fruit availability (attributed to lower fruit/sugar intake and food stress activating cortisol's glucose-mobilizing role) and during tourist exposure.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 20166191",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI 10.1002/ajp.20813, and full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0508",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Accurately supports Peat's specific primate observation that wild black howler monkeys had lower fecal cortisol during high fruit availability and higher cortisol when fruit availability dropped. However, this observational ecological correlation reflects seasonal caloric/food scarcity in wild folivorous primates rather than supporting Peat's broader claims that human dietary sucrose prevents obesity better than starch/fat or that glucocorticoids cause obesogenic starch-fat substitution."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0650",
+      "doi": "10.1210/en.2004-0305",
+      "pmid": "15142987",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/15142987/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Pecoraro N, Reyes F, Gomez F, Bhargava A, Dallman MF (2004, Endocrinology 145(8):3754-3762; PMID 15142987). 2x2 rat experiment giving ad lib calorically dense lard + sucrose ('comfort food') + chow vs chow alone with 5 days of repeated restraint stress (3 h/day). Total caloric intake fell during restraint in both groups, but the proportion of comfort food ingested increased in restrained rats, rescuing caloric efficiency and significantly attenuating ACTH and corticosterone responses to repeated restraint (without lowering stressed hypothalamic CRF mRNA).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 15142987",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI 10.1210/en.2004-0305, and full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0508",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's specific observation that chronic stress increases the proportion of palatable sugar-and-fat ('comfort food') consumed and reduces rat ACTH and corticosterone responses to restraint. However, Pecoraro et al. tested combined lard + sucrose (not sucrose alone vs starch+fat) within Dallman's visceral-fat comfort-food model, and provides no evidence that substituting sucrose for starch/fat avoids obesity."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0651",
+      "doi": "10.1210/en.2006-1241",
+      "pmid": "17204558",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/17204558/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Ulrich-Lai YM, Ostrander MM, Thomas IM, Packard BA, Furay AR, Valaskakis G, Herman JP (2007, Endocrinology 148(4):1823-1839; PMID 17204558). Adult male rats received twice-daily limited access (4 ml) to 30% sucrose, 0.1% noncaloric saccharin, or water for 14 d plus 14 d chronic variable stress (CVS) or control handling. Sucrose attenuated plasma corticosterone responses to acute restraint (less pronounced with saccharin), both sucrose and saccharin reduced PVN CRH mRNA, and sucrose attenuated basolateral amygdala/infralimbic c-fos induction; authors concluded calories contribute but are NOT necessary, pointing to palatable reward dampening HPA stress.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Ulrich-Lai[au] AND sucrose AND 2007[dp]",
+          "result_count": 1,
+          "summary": "Resolved PMID 17204558 (DOI 10.1210/en.2006-1241) and retrieved full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0508",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports that limited sucrose drinking attenuates restraint-induced plasma corticosterone and hypothalamic PVN CRH mRNA in rats (note: the abstract reports corticosterone and CRH mRNA rather than ACTH). However, Ulrich-Lai et al. also found non-caloric saccharin reduced PVN CRH mRNA and partially reduced corticosterone—attributing HPA dampening substantially to hedonic palatability/reward rather than exclusively cellular sugar metabolism—and did not test human diet or starch/fat obesity."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0747",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "unretrievable",
+      "source_findings_summary": "Alcide Fraschini (1954), Il Metodo Biologico di Rinvigorimento: Basi scientifiche e applicazioni clinico-terapeutiche, Edizioni Minerva Medica, Milan. Rare 1954 Italian print medical monograph on Fraschini's 'hormonosieroterapia' (hormone-serum rejuvenation therapy). Bibliographic existence is confirmed via antiquarian book listings, but no digitized text, abstract, or verifiable excerpt regarding a 'vitamin E spares progesterone' fertility theory is retrievable via PubMed, Internet Archive, or open scholarly archives.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Fraschini\" \"Metodo Biologico di Rinvigorimento\" 1954 progesterone OR \"vitamin E\" OR testis",
+          "result_count": 3,
+          "summary": "Confirmed book title, author (Alcide Fraschini), publisher (Edizioni Minerva Medica, 1954), and general topic (hormone-serum rejuvenation); no digitized text or verifiable excerpt retrieved."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Fraschini\" \"Metodo Biologico di Rinvigorimento\" \"vitamina E\" OR \"progesterone\" OR \"archive.org\" OR \"WorldCat\"",
+          "result_count": 4,
+          "summary": "Only antiquarian listings and Ray Peat's own essays returned; no scanned full text or chapter excerpt available online."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0531",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Fraschini (1954) is an undigitized Italian print monograph unavailable in PubMed, Internet Archive, or open academic repositories; cannot verify whether it proposed a vitamin E progesterone-sparing mechanism for fertility."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1355",
+      "doi": "10.1016/0026-0495(95)90064-0",
+      "pmid": "7723679",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7723679/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Coiro V, Volpi R, Capretti L, Speroni G, Caffarra P, et al. (1995, Metabolism 44(4):538-542; PMID 7723679). Low-dose ovine CRH (0.03 ug/kg) stimulation test in 20 insulin-dependent (type 1) diabetic patients (10 without neuropathy, 10 with symptomatic neuropathy) vs 11 matched healthy controls. Basal and CRH-stimulated cortisol levels were significantly higher in diabetics (highest in those with neuropathy), accompanied by blunted ACTH responses to CRH (r = -0.545, p < 0.02), demonstrating adrenal hyperfunction even in uncomplicated diabetes.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Coiro V[au] AND corticotropin-releasing AND diabetes AND 1995[dp]",
+          "result_count": 1,
+          "summary": "Resolved PMID 7723679 (DOI 10.1016/0026-0495(95)90064-0) and retrieved full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0698",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's specific quoted finding that basal and CRH-stimulated cortisol levels are elevated in patients with insulin-dependent diabetes mellitus. However, Coiro et al. studied established insulin-dependent diabetics (where HPA hyperfunction worsens with diabetic neuropathy), NOT patients misdiagnosed with diabetes due to primary hypercortisolism, and provided no evidence that insulin therapy causes diabetic retinopathy or other complications."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1356",
+      "doi": "10.2337/diab.44.6.718",
+      "pmid": "7789638",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7789638/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Kusunoki M, Cooney GJ, Hara T, Storlien LH (1995, Diabetes 44(6):718-720; PMID 7789638). Rats fed a 59% high-fat diet vs 70% starch diet for 4 wk with or without the glucocorticoid receptor antagonist RU486 (mifepristone). High-fat feeding caused severe whole-body and skeletal-muscle insulin resistance on euglycemic clamp (GIR 68.3 vs 182.6 umol/kg/min, p<0.001); RU486 partially restored whole-body GIR (133.9, p<0.01) and ameliorated 62–68% of hindlimb skeletal muscle insulin resistance without affecting heart, white adipose tissue, or starch-fed controls.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 7789638",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI 10.2337/diab.44.6.718, and full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0698",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports a tissue-specific contributory role of glucocorticoids in high-fat-diet-induced skeletal muscle insulin resistance in rats, but does not examine human diagnostic misattribution of diabetes, beta-cell failure, or adverse diabetic complications caused by exogenous insulin therapy."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1358",
+      "doi": "10.1002/j.1550-8528.1994.tb00097.x",
+      "pmid": "16353601",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/16353601/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Generic eponymous reference to Harvey Cushing's classic pituitary-carbohydrate studies—chiefly Cushing H (1932, Bull Johns Hopkins Hosp 50:137-195; reprinted 1994 Obes Res 2(5):486-508, PMID 16353601, DOI 10.1002/j.1550-8528.1994.tb00097.x, 'The basophil adenomas of the pituitary body and their clinical manifestations (pituitary basophilism)'). PubMed indexes bibliographic metadata without an abstract and full text is paywalled; historically established that ACTH-producing pituitary basophil adenomas cause Cushing's disease with hyperglycemia.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Cushing H[au] AND 1994[dp] AND basophil",
+          "result_count": 1,
+          "summary": "Located PubMed metadata record for the 1994 Obesity Research reprint of Cushing's 1932 landmark paper (PMID 16353601, no abstract)."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Houssay\" \"Biasotti\" 1930 OR 1931 hypophysectomy pancreatectomy diabetes AND \"Cushing\" 1932 \"basophil adenomas\"",
+          "result_count": 8,
+          "summary": "Confirmed historical bibliographic details of Cushing (1932) pituitary basophilism and carbohydrate intolerance."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0698",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Generic eponymous attribution without a specific cited paper; PubMed record for the 1932/1994 reprint (PMID 16353601) is metadata_only without retrievable abstract or open full text, so direct textual fidelity cannot be scored (though Cushing historically established secondary diabetes in pituitary basophilism, not misdiagnosis of routine diabetes or insulin toxicity)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1359",
+      "doi": "10.1113/jphysiol.1932.sp002952",
+      "pmid": "16994375",
+      "pmcid": "PMC1394750",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/16994375/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Generic eponymous reference to Bernardo Houssay's classic pituitary-pancreas antagonism studies (Houssay & Biasotti 1930–1932, e.g., Biasotti A & Houssay BA, 1932, J Physiol 77(1):81-91, PMID 16994375 / PMC1394750, and Endocrinology 1931;15:511-523; 1947 Nobel Prize). PubMed indexes metadata without an abstract; historically established the 'Houssay phenomenon' wherein hypophysectomy markedly ameliorates hyperglycemia and glycosuria in pancreatectomized animals because anterior pituitary hormones (especially GH and ACTH) antagonize insulin.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Houssay BA[au] AND Biasotti A[au]",
+          "result_count": 1,
+          "summary": "Retrieved PubMed metadata record PMID 16994375 / PMC1394750 (1932 J Physiol, no abstract)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"Houssay\"[ti] AND (hypophysectomy OR pituitary) AND diabetes",
+          "result_count": 4,
+          "summary": "Confirmed historical documentation of the Houssay phenomenon (hypopituitarism ameliorating insulin-deficient diabetes)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0698",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Generic eponymous attribution without a specific hypophysectomy-pancreatectomy citation in Peat's bibliography (which instead listed Houssay's 1947 diet papers), and the indexed 1932 record has no PubMed abstract (metadata_only). Historically, Houssay did demonstrate pituitary antagonism of insulin in pancreatectomized animals, though he did not claim routine clinical diabetes is misdiagnosed or that insulin causes diabetic retinopathy."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1379",
+      "doi": "10.1046/j.1365-2826.2001.00706.x",
+      "pmid": "11578533",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/11578533/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Laugero KD (2001, J Neuroendocrinol 13(9):827-835; PMID 11578533). Review proposing an indirect metabolic-feedback model of HPA-axis regulation based largely on findings that sucrose ingestion normalizes feeding, energy balance, and hypothalamic CRF expression in adrenalectomized (ADX) rats, and discussing how carbohydrate modulation of basal and stress-induced HPA activity may help explain co-occurring stress-related metabolic (obesity) and psychological (depression) disorders.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 11578533",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI 10.1046/j.1365-2826.2001.00706.x, and full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0508",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Accurately supports Peat's specific reference that sucrose/carbohydrate feeding modulates basal and stress-induced HPA-axis activity and normalizes ADX rat CRF and energy balance. However, Peat extrapolates this rodent neuroendocrine review into broad claims that unsaturated fatty acids activate stress hormones while dietary sucrose prevents human obesity compared to starch and fat."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1380",
+      "doi": "10.1210/endo.142.7.8250",
+      "pmid": "11415998",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/11415998/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Laugero KD, Bell ME, Bhatnagar S, Soriano L, Dallman MF (2001, Endocrinology 142(7):2796-2804; PMID 11415998). Adrenalectomized (ADX) rats—but not sham controls—preferentially consumed significantly more 30% sucrose than non-nutritive saccharin, and voluntary sucrose drinking restored brain CRF and dopamine-beta-hydroxylase mRNA, ACTH, caloric intake, caloric efficiency, fat deposition, triglycerides, leptin, and insulin to normal levels.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 11415998",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI 10.1210/endo.142.7.8250, and full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0508",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports Peat's specific experimental statement that adrenalectomized rats voluntarily consume more sucrose and that sucrose normalizes brain CRF mRNA, ACTH, and metabolic parameters in ADX rats. However, extrapolating surgical adrenalectomy in rodents to intact humans—and claiming sucrose avoids obesity compared to starch/fat—goes beyond what Laugero et al. tested (in fact, sucrose increased fat deposition and triglycerides in ADX rats back to normal)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1439",
+      "doi": "10.1164/ajrccm/151.3_Pt_1.809",
+      "pmid": "7881676",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7881676/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Vianna EO, Garcia-Leme J (1995, Am J Respir Crit Care Med 151(3 Pt 1):809-814; PMID 7881676). Rat study of ovalbumin-induced allergic airway inflammation comparing normal vs alloxan-diabetic rats. Opening sentence notes 'Clinical asthma appears to be less severe when diabetes mellitus is superimposed.' Alloxan-diabetic rats showed markedly reduced bronchoalveolar lavage cell recruitment after allergen challenge (despite normal IgE titers and independent of glycemia or 2-deoxyglucose), and insulin administration restored the allergic inflammatory response, indicating permissive/proinflammatory modulation by insulin.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Vianna EO[au] AND insulin AND airway AND 1995[dp]",
+          "result_count": 1,
+          "summary": "Resolved PMID 7881676 (DOI 10.1164/ajrccm/151.3_Pt_1.809) and retrieved full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0698",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Accurately supports Peat's narrow cited observation that Vianna & Garcia-Leme noted older clinical impressions of milder asthma in diabetes and demonstrated in alloxan-diabetic rats that insulin restores suppressed allergen-induced airway inflammation. However, extrapolating this rat allergic-inflammation model into a clinical warning that exogenous insulin causes serious diabetic complications or should be withheld in diabetes vastly exceeds the study."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1440",
+      "doi": "10.1038/375640a0",
+      "pmid": "7791896",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7791896/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Robinson S, Johnston DG (1995, Nature 375(6533):640; PMID 7791896, DOI 10.1038/375640a0), 'Advantage of diabetes?'. One-page Nature correspondence letter indexed on PubMed without an abstract and behind a publisher paywall; web indexing confirms it discusses evolutionary ('thrifty genotype') perspectives on potential historical advantages of insulin resistance/diabetes, but verbatim text was not retrievable.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Robinson S[au] AND Johnston DG[au] AND Nature[ta] AND 1995[dp]",
+          "result_count": 1,
+          "summary": "Resolved PMID 7791896 / DOI 10.1038/375640a0 ('Advantage of diabetes?', Nature 1995), metadata only with no abstract."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Advantage of diabetes?\" \"Robinson\" \"Johnston\" Nature 1995 375 640",
+          "result_count": 2,
+          "summary": "Confirmed 1-page paywalled Nature correspondence discussing evolutionary hypotheses of diabetes/insulin resistance; full text unavailable."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0698",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "PubMed record (PMID 7791896) contains metadata only with no abstract and the 1-page Nature letter is paywalled; cannot verify its exact claims against Peat's assertion about 'positive sides' of diabetes (such as reduced asthma or precocious intelligence)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2973",
+      "doi": null,
+      "pmid": "10390914",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/10390914/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Kalinka J, Sieroszewski P, Hanke W, Laudański T, Suzin J (1999, Ginekol Pol 70(3):126-134; PMID 10390914). Small randomized trial of 31 pregnant women with diagnosed fetal IUGR comparing 10 days of low-dose aspirin (1.5 mg/kg, n=22) vs standard therapy (n=9). Aspirin increased estimated fetal weight gain (478 g vs 246 g, p<0.05) and lowered SGA frequency (27% vs 55%) without side effects; authors explicitly attributed the benefit to shifting the prostacyclin (PGI2)/thromboxane A2 (TXA2) balance toward PGI2 dominance via platelet COX inhibition, and noted larger trials were needed.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 10390914",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata and full English abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0894",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports low-dose aspirin improving fetal growth in a tiny (n=31) IUGR trial via improved utero-placental circulation, though Kalinka et al. specifically invoked preserving vasodilatory prostacyclin (PGI2) while inhibiting platelet TXA2 rather than blanket prostaglandin suppression, and did not study fertility, embryo implantation, progesterone, or vitamin E."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2974",
+      "doi": null,
+      "pmid": "9357241",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9357241/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Tewari S, Kaushish R, Sharma S, Gulati N (1997, J Indian Med Assoc 95(2):43-44, 47; PMID 9357241). Prospective randomized study of 50 high-risk pregnant women with prior hypertension/PIH and positive rollover test at 28–30 wk; 50 mg/day aspirin (n=25) vs control (n=25) through 37 wk reduced PIH (4% vs 28%), reduced preterm birth (4% vs 24%), and increased birth weight (3.04 vs 2.71 kg) with no maternal/neonatal complications.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 9357241",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata and full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0894",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports low-dose aspirin preventing pregnancy-induced hypertension and preterm birth in a small (n=50) third-trimester high-risk cohort, but does not address female fertility, embryo implantation, progesterone, vitamin E, or PUFA/estrogen antagonism."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2975",
+      "doi": null,
+      "pmid": "3031819",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/3031819/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Walsh SW, Parisi VM (1986, Semin Perinatol 10(4):334-355; PMID 3031819). Review establishing that preeclampsia is characterized by an imbalance of DECREASED vasodilatory/anti-aggregatory prostacyclin (PGI2) relative to vasoconstrictive/pro-aggregatory thromboxane (TXA2), along with reduced placental 5- and 12-lipoxygenase products. Crucially, the abstract explicitly states: 'Progesterone, for example, inhibits PGI2 production. Although circulating and urinary concentrations of progesterone do not differ between normal and preeclamptic pregnancies, there is one report that placental progesterone concentrations are higher in preeclampsia; this may partially explain the decreased placental production of PGI2.'",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 3031819",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata and full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0894",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "mechanism",
+          "fidelity_note": "Own-source mechanistic contradiction: Peat equates aspirin, progesterone, and vitamin E as improving fertility/pregnancy by suppressing prostaglandins and improving uterine circulation, and invokes preeclampsia's arachidonic-acid imbalance. Yet Walsh & Parisi (1986) show preeclampsia involves DEFICIENCY of the vasodilatory prostaglandin PGI2 relative to TXA2 (not uniform prostaglandin excess), AND explicitly note that progesterone INHIBITS PGI2 production and elevated placental progesterone may help cause preeclampsia's PGI2 deficit—the opposite of Peat's synergistic aspirin/progesterone uterine-blood-flow mechanism."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2976",
+      "doi": "10.1093/oxfordjournals.humrep.a138366",
+      "pmid": "7844233",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7844233/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Wada I, Hsu CC, Williams G, Macnamee MC, Brinsden PR (1994, Hum Reprod 9(10):1954-1957; PMID 7844233). Non-randomized study of 99 women undergoing frozen embryo transfer with HRT. In women with impaired Doppler uterine perfusion (group I, n=37) whose first cycle was cancelled, starting 150–300 mg/day aspirin on day 1 vs day 13 improved uterine perfusion (82% vs 20%, p<0.02) and pregnancy rate (47% vs 17%). However, in women with normal baseline uterine perfusion (group II), aspirin did not improve pregnancy rates (10% with aspirin vs 35% without, NS).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 7844233",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI 10.1093/oxfordjournals.humrep.a138366, and full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0894",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's quoted sub-result that aspirin improved Doppler uterine perfusion and pregnancy rates in a small non-randomized subgroup of IVF/HRT patients with impaired uterine perfusion (47% vs 17%). However, Peat omits that women with normal uterine perfusion showed no benefit (numerically lower pregnancy rate: 10% vs 35%), and the study does not establish general female fertility enhancement or equivalence with progesterone/vitamin E."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2977",
+      "doi": "10.1016/s0015-0282(97)00330-0",
+      "pmid": "9389827",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9389827/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Weckstein LN, Jacobson A, Galen D, Hampton K, Hammel J (1997, Fertil Steril 68(5):927-930; PMID 9389827). Small prospective randomized study (n=28) of oocyte-donation recipients with thin endometrium (<8 mm) comparing 81 mg/day aspirin (n=15) vs no aspirin (n=13) alongside standard HRT. Aspirin did not increase endometrial thickness, but significantly increased implantation rates (24% vs 9%) and clinical pregnancy rates among recipients whose final thickness remained <8 mm.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 9389827",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI 10.1016/s0015-0282(97)00330-0, and full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0894",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports improved implantation in a very small (n=28) specialized cohort of oocyte-donation recipients with thin endometrium (<8 mm), but extrapolating this niche IVF subgroup into a broad claim that aspirin generally improves female fertility via prostaglandin suppression like progesterone/vitamin E goes well beyond the study."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2978",
+      "doi": null,
+      "pmid": "7283650",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7283650/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Wollenhaupt K, Steger H (1981, Arch Exp Veterinarmed 35(3):465-470; PMID 7283650). Rat implantation study comparing PGF2alpha, progesterone/estrone, and acetylsalicylic acid (aspirin) vs controls. Crucial primary outcome (omitted by Peat): 'The highest pregnancy rate as well as most of all implantates and lowest foetal loss were recorded from the prostaglandin F2 alpha-(PGF2 alpha)-group (84, 84, and 16 per cent), while values following progesterone/oestrone and acetylsalicylic acid treatment were below those obtained from the controls.' Among surviving fetuses, aspirin had 97% normal vs 3% degenerated (controls 91% vs 9%), and 'Application of prostaglandin had no adverse effect on foetal development.'",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 7283650",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata and full English abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0894",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "both",
+          "fidelity_note": "Textbook own-source contradiction via selective quotation: Peat quotes only the second sentence (97% normally developed surviving fetuses with aspirin vs 91% controls) to argue that aspirin improves fertility and implantation by suppressing prostaglandins. He completely omits the first and third sentences, which report that PGF2alpha produced the HIGHEST pregnancy rate, MOST implantations, and LOWEST fetal loss (84%, 84%, 16%) with no adverse fetal effect, whereas BOTH aspirin AND progesterone/estrone produced LOWER pregnancy rates and implantations than untreated controls—directly contradicting both the fertility/implantation phenomenon and the anti-prostaglandin mechanism."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3299",
+      "doi": "10.1210/jcem-72-4-768",
+      "pmid": "1826008",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/1826008/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Møller J, Jørgensen JO, Møller N, Hansen KW, Pedersen EB, Christiansen JS (1991, J Clin Endocrinol Metab 72(4):768-772; PMID 1826008). Double-blind placebo-controlled crossover RCT in 8 healthy adult men given 14 days of high-dose GH (12 IU/day sc). GH significantly increased extracellular volume (20.45 vs 19.53 L, p<0.01) and suppressed plasma ANP (2.28 vs 3.16 pmol/L, p<0.01) without changing plasma volume, blood pressure, or AVP. Four of eight men developed moderate transient fluid-retention symptoms (periorbital edema n=3, acral paresthesia n=2, mild articular pain n=1), peaking at days 2–3 and subsiding by day 14.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 1826008",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI 10.1210/jcem-72-4-768, and full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0945",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports Peat's sub-claims that exogenous GH causes sodium/water retention, extracellular fluid expansion, edema, acral paresthesia, and articular pain in humans (at high 12 IU/day doses). Does not address heart failure efficacy, bone repair, mortality, gynecomastia, tumor growth, or migrating fish."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3300",
+      "doi": "10.1515/jpem.1994.7.2.93",
+      "pmid": "8061766",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8061766/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Krogsgaard Thomsen M, Friis C, Sehested Hansen B, Johansen P, Eschen C, Nowak J, Poulsen K (1994, J Pediatr Endocrinol 7(2):93-105; PMID 8061766). Renal GH receptor and kinetics study in pigs, rabbits, and rats. Notes that short-term GH administration to rats and humans elicits electrolyte and water retention that may cause edema in adults, whereas long-term GH in rats caused only minor serum phosphate elevation without altering renal electrolyte clearance, and early fluid retention was not driven by plasma renin activity.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 8061766",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI 10.1515/jpem.1994.7.2.93, and full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0945",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's quoted sub-claim that short-term GH elicits electrolyte/water retention and adult edema, while noting long-term GH in rats did not alter renal electrolyte clearance and providing no data on heart failure, bone repair, mortality, tumor growth, or migrating fish."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3301",
+      "doi": "10.1161/01.cir.83.6.1880",
+      "pmid": "2040040",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/2040040/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Anand IS, Ferrari R, Kalra GS, Wahi PL, Poole-Wilson PA, Harris PC (1991, Circulation 83(6):1880-1887; PMID 2040040). Hemodynamic, body-fluid, and neurohormonal profiling in 16 untreated constrictive pericarditis patients (8 restudied after pericardiectomy). Found severe fluid expansion (total body water +36%, ECV +81%, plasma volume +53%, exchangeable Na +63%) and marked elevation of plasma hormones including GH (21.8x normal), renin (7.2x), ANP (5x), norepinephrine (3.6x), aldosterone (3.4x), and cortisol (1.4x), all normalizing after pericardiectomy. Authors attributed the edema to restricted atrial distensibility limiting ANP release, not to GH.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 2040040",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI 10.1161/01.cir.83.6.1880, and full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0945",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Accurately supports Peat's quantitative observation that endogenous plasma GH is massively elevated (21.8-fold normal) during untreated edematous constrictive pericarditis, but Anand et al. attributed the fluid retention to mechanical atrial restriction blunting ANP rather than GH driving edema, and did not test exogenous GH therapy."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3302",
+      "doi": "10.1161/01.cir.80.2.299",
+      "pmid": "2752558",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/2752558/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Anand IS, Ferrari R, Kalra GS, Wahi PL, Poole-Wilson PA, Harris PC (1989, Circulation 80(2):299-305; PMID 2752558). Hemodynamic, body-fluid, and hormone profiling in 8 untreated patients with severe congestive cardiac failure and sodium/water accumulation (ECV +33%, plasma volume +34%, exchangeable Na +37%). Found consistent neurohormonal elevations including ANP (14.3x control), GH (11.5x control), renin (9.5x), aldosterone (6.4x), norepinephrine (6.3x), and cortisol (1.7x).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Anand IS[au] AND Ferrari R[au] AND \"congestive\"",
+          "result_count": 6,
+          "summary": "Resolved PMID 2752558 (Circulation 1989, DOI 10.1161/01.cir.80.2.299) and retrieved full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0945",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Accurately supports Peat's quantitative sub-claim that endogenous GH is strongly elevated (11.5-fold control) in untreated severe congestive heart failure with edema. However, this observational neurohormonal profile neither proves GH causes heart-failure edema nor evaluates exogenous GH therapy, bone repair, tumors, or mortality."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3303",
+      "doi": "10.1056/NEJM199909093411102",
+      "pmid": "10477776",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/10477776/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Takala J, Ruokonen E, Webster NR, Nielsen MS, Zandstra DF, et al. (1999, N Engl J Med 341(11):785-792; PMID 10477776). Two parallel multicenter, double-blind, placebo-controlled RCTs in 532 critically ill ICU adults (247 Finnish, 285 multinational) hospitalized >=5–7 d. High-dose recombinant GH (0.10 +/- 0.02 mg/kg/day) roughly doubled in-hospital mortality in both trials (39% vs 20%, RR 1.9, 95% CI 1.3–2.9; and 44% vs 18%, RR 2.4, 95% CI 1.6–3.5; both p<0.001) and prolonged ICU/hospital stay and mechanical ventilation among survivors.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 10477776",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI 10.1056/NEJM199909093411102, and full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0945",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly and robustly supports Peat's core clinical outcome claim that exogenous GH treatment significantly increased morbidity and mortality in critically ill adults (in two landmark NEJM RCTs testing high-dose GH in ICU patients; does not address outpatient heart failure, bone repair, tumors, or fish)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3840",
+      "doi": "10.1016/0047-6374(78)90031-3",
+      "pmid": "215851",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/215851/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Baumgartner WA, Hill VA, Wright ET (1978, Mech Ageing Dev 8(5):311-328; PMID 215851). Investigated three anomalous vitamin E effects protecting mitochondria against respiratory decline (attributed to electron-transport radical leakage) and found no correlation between respiratory decline and random lipid peroxidation. Two of the three atypical effects were explained as experimental artifacts in the thiobarbituric acid (TBA) peroxidation assay caused by sucrose + acetaldehyde derived from the ethanol solvent used to add vitamin E.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 215851",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI 10.1016/0047-6374(78)90031-3, and full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0531",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports the sub-claim that vitamin E protects against mitochondrial respiratory decline in vitro without correlating with random lipid peroxidation, but mainly demonstrates TBA assay artifacts and provides zero evidence regarding progesterone, progesterone-sparing, shared mitochondrial binding sites, or improved P/O coupling."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3858",
+      "doi": null,
+      "pmid": "2038291",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/2038291/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "[DB AUTO-MATCH CORRECTION: Input staging erroneously linked Peat's inline '(Kikuchi, et al., 1991)' to Sumiyoshi Y, Kikuchi M et al., 1991, Virchows Arch B 61(3):201-208, PMID 1685281, 'Alpha-interferon in Kikuchi's disease', an unrelated lymph-node pathology study. The actual 1991 paper matching Peat's text is Kikuchi J, Ouchi K, Matsuno S (1991, Nihon Geka Gakkai Zasshi 92(4):437-445; PMID 2038291), '[Effects of mitochondrial lipoperoxidation on liver regeneration after partial hepatectomy of the cirrhotic rat liver]'.] In normal and cirrhotic rats undergoing partial hepatectomy, massive cirrhotic resection caused high mitochondrial lipid peroxidation and progressive fall in ATP-synthetic activity; inhibiting lipoperoxidation with alpha-tocopherol significantly improved mitochondrial respiratory activity.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 1685281",
+          "result_count": 1,
+          "summary": "Confirmed DB-assigned PMID 1685281 (Sumiyoshi 1991, Kikuchi's disease) was an automated name-collision error unrelated to vitamin E or mitochondria."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Kikuchi[au] AND (\"vitamin E\" OR tocopherol) AND 1991[dp]",
+          "result_count": 4,
+          "summary": "Resolved actual cited paper Kikuchi J, Ouchi K, Matsuno S (1991, PMID 2038291) on alpha-tocopherol protecting hepatic mitochondrial respiration via lipoperoxidation inhibition; fetched full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0531",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Evaluated against the true Kikuchi et al. (1991, PMID 2038291) paper (correcting the DB auto-match to Kikuchi's disease): supports Peat's sub-claim that alpha-tocopherol improves impaired mitochondrial respiratory activity after cirrhotic rat partial hepatectomy, specifically via inhibiting mitochondrial lipid peroxidation. Contains no data on progesterone, progesterone-sparing, or a shared progesterone/vitamin E mitochondrial binding site."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3859",
+      "doi": null,
+      "pmid": "2396318",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/2396318/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Donchenko GV, Malen'kykh LB, Palyvoda OM, Zhalylo LI (1990, Ukr Biokhim Zh 62(3):79-83; PMID 2396318; companion 1990 paper Petrova et al. incl. Donchenko GV, PMID 2368183 on mitochondrial tocopherol-binding proteins). Demonstrated that alpha-tocopherol stimulates respiration in isolated liver mitochondria from vitamin E-deficient rats in vitro only in the presence of a specific hepatic cytosolic protein factor, without direct redox reaction between NAD and tocopherol.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Donchenko[au] AND 1990[dp]",
+          "result_count": 4,
+          "summary": "Resolved Donchenko et al. (1990, Ukr Biokhim Zh, PMID 2396318) on alpha-tocopherol stimulation of vitamin E-deficient rat liver mitochondrial respiration via a cytosolic protein factor; retrieved full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0531",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's specific sub-claim that vitamin E improves liver mitochondrial respiration in vitamin E-deficient rats (requiring a cytosolic binding protein factor), but contains no evidence regarding progesterone, progesterone-sparing, or a shared progesterone/vitamin E mitochondrial site."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3860",
+      "doi": null,
+      "pmid": "6882835",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/6882835/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Donchenko GV, Kuz'menko IV, Kovalenko VN, Kunitsa NI (1983, Biokhimiia 48(6):998-1005; PMID 6882835). In vitamin E-deficient rats, alpha-tocopherol injection (5 ug/g) increased hepatic mitochondrial vitamin E, ubiquinone, succinate- and NADH-ubiquinone reductase activities, ATP, and phosphate potential within 3 h, whereas a synthetic antioxidant did not raise ubiquinone or respiratory enzyme activities—suggesting vitamin E's role in oxidative phosphorylation involves regulating ubiquinone metabolism/function beyond general antioxidant action.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Donchenko[au] AND 1983[dp]",
+          "result_count": 4,
+          "summary": "Resolved Donchenko et al. (1983, Biokhimiia, PMID 6882835) on alpha-tocopherol, ubiquinone, and oxidative phosphorylation in rat liver mitochondria; retrieved full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0531",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's sub-claim that alpha-tocopherol improves hepatic mitochondrial oxidative phosphorylation, ubiquinone-dependent respiratory enzymes, and ATP in vitamin E-deficient rats (including non-antioxidant ubiquinone regulation). Provides no evidence regarding progesterone, progesterone-sparing, or a shared mitochondrial progesterone/vitamin E site."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3861",
+      "doi": null,
+      "pmid": "7325102",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7325102/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Guarnieri C, Flamigni F, Ferrari R, Caldera CM (1981, Acta Vitaminol Enzymol 3(1):21-25; PMID 7325102). In rabbits fed an alpha-tocopherol-deficient diet for 30 days, cardiac mitochondrial respiratory decline correlated closely with membrane lipid peroxidation; in vivo IP alpha-tocopherol (25 mg/kg on days 28–30) prevented both respiratory decline and lipid peroxidation, whereas direct in vitro addition of alpha-tocopherol failed to rescue deficient mitochondria.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Guarnieri[au] AND (tocopherol OR \"vitamin E\" OR mitochondria) AND 1981[dp]",
+          "result_count": 2,
+          "summary": "Resolved Guarnieri et al. (1981, Acta Vitaminol Enzymol, PMID 7325102) and retrieved full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0531",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's sub-claim that in vivo alpha-tocopherol prevents cardiac mitochondrial respiratory decline in vitamin E-deficient rabbits (specifically via preventing membrane lipid peroxidation, while in vitro addition failed). Provides no evidence regarding progesterone, progesterone-sparing, or a shared mitochondrial progesterone/tocopherol site."
+        }
+      ]
+    }
+  ]
+}

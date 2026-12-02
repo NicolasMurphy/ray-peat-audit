@@ -1,0 +1,694 @@
+{
+  "sources": [
+    {
+      "source_id": "SRC-0972",
+      "doi": "10.1152/ajplegacy.1951.168.1.159",
+      "pmid": "14903124",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/14903124/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Bare inline name mention of Albert Szent-Gyorgyi in ms paragraph 46 (absent from article bibliography), attributed to 'experiments with rabbit hearts' showing estrogen decreased and progesterone increased readiness to work by 'building structure.' PubMed indexes Hajdu & Szent-Gyorgyi (1952, Am J Physiol 168(1):159-170, PMID 14903124; 168(1):171-175, PMID 14903125) on isolated frog heart staircase responses to DOC, serum, and digitalis (without digitized abstracts); the rabbit uterine muscle estrogen/progesterone staircase experiments were conducted by Csapo & Corner (1952) and discussed in Szent-Gyorgyi's 1953 monograph, neither of which has retrievable primary full text here.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Hajdu[au] AND Szent-Gyorgyi[au] AND 1952[dp])",
+          "result_count": 2,
+          "summary": "Confirmed PubMed metadata for Hajdu & Szent-Gyorgyi 1952 frog heart papers (PMIDs 14903124, 14903125); both lack abstracts."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Szent-Gyorgyi\" \"progesterone\" \"estrogen\" \"rabbit\" \"heart\" \"staircase\" OR \"building structure\"",
+          "result_count": 7,
+          "summary": "Confirmed Hajdu & Szent-Gyorgyi studied frog heart staircase whereas Csapo & Corner studied rabbit uterine muscle with estrogen and progesterone; primary monograph text not retrieved."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0845",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Bare inline author attribution without bibliographic citation; PubMed records for Hajdu & Szent-Gyorgyi (1952, PMIDs 14903124 and 14903125) have metadata only (no abstracts) and concern frog heart rather than rabbit heart estrogen/progesterone experiments."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1039",
+      "doi": "10.1210/jcem-6-2-117",
+      "pmid": "21025115",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/21025115/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Bare inline mention of Hans Selye in menopause paragraph 9 (absent from bottom bibliography) asserting that 'since Selye's work, it has been known that estrogen creates the same conditions as occur in the shock phase of the stress reaction.' PubMed indexes Selye's foundational General Adaptation Syndrome reviews (e.g., J Clin Endocrinol Metab 1946, PMID 21025115; Science 1955, PMID 13255902; J Am Geriatr Soc 1970, PMID 5458749) without digitized abstracts, and no specific Selye paper on estrogen mimicking shock is cited or retrieved.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Selye[au] AND (arthritis OR \"diseases of adaptation\" OR estrogen)",
+          "result_count": 6,
+          "summary": "Confirmed bibliographic records for Selye's 1936-1970 stress reviews (PMIDs 21025115, 13255902, 5458749); none have PubMed abstracts."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Selye[au] AND (estradiol OR oestradiol OR estrogen OR folliculoid) AND (alarm OR shock OR stress OR arthritis)",
+          "result_count": 1,
+          "summary": "Returned only Selye & Szabo 1972 (PMID 5063564, no abstract); no primary Selye abstract linking estrogen to the shock phase retrieved."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0763",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Bare inline author mention of Hans Selye without a specific work cited; indexed Selye stress reviews in PubMed contain metadata only without abstracts."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1098",
+      "doi": "10.1172/JCI107592",
+      "pmid": "11344572",
+      "pmcid": "PMC301501",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/11344572/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "W. D. Denckla's peer-reviewed rat studies (Denckla 1974, J Clin Invest 53(2):572-581, PMID 11344572; Denckla 1977, Mech Ageing Dev, PMID 321890; Parker et al. 1978, Mech Ageing Dev, PMID 216857; Bolla & Denckla 1979, Biochem J 184:669-674, PMID 540057; Miller, Bolla & Denckla 1980, Biochem J 188:55-60, PMID 6157389) reported that hypophysectomy plus minimal hormone replacement restored peripheral thyroxine responsiveness (minimal O2 consumption), beta-adrenergic aortic relaxation, immune responses, and hepatic nuclear RNA synthesis in aging rats, and that bovine pituitary extracts reduced T4 responsiveness in immature rats. Crucially, Denckla never isolated his hypothesized thyroid-blocking factor ('DECO'), did not publish lifespan curves proving extension, and in Bolla & Denckla (1979, PMID 540057) explicitly reported that thyroid hormones and somatotropin (growth hormone) had an ADDITIVE positive effect on hepatic nuclear RNA synthesis in hypophysectomized rats.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 11344572,1089184",
+          "result_count": 2,
+          "summary": "Retrieved full PubMed abstract for Denckla 1974 (JCI, PMID 11344572, PMC301501) and metadata for Denckla 1975 (Life Sci, PMID 1089184)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Denckla WD[au]",
+          "result_count": 15,
+          "summary": "Retrieved full abstracts for Parker et al. 1978 (PMID 216857), Bolla & Denckla 1979 (PMID 540057), Scott et al. 1979 (PMID 386005), and Miller et al. 1980 (PMID 6157389); no paper reporting isolation in the 'prolactin fraction' is indexed in PubMed."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0941",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Denckla (1974, PMID 11344572) supports Peat's summary that Denckla proposed a pituitary factor reducing peripheral thyroid responsiveness and minimal O2 consumption with age and failed to isolate it. However, Peat extrapolates Denckla's unisolated factor onto growth hormone as an antithyroid 'death hormone' driving elevated FFAs and vascular leakiness—whereas Denckla never identified GH as the blocker, and Bolla & Denckla (1979, PMID 540057) actually found GH and thyroid hormone had an additive stimulatory effect on hepatic nuclear RNA synthesis in hypophysectomized rats."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1990",
+      "doi": null,
+      "pmid": "7895322",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7895322/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Fourrier F, Jallot A, Leclerc L, Jourdain M, Racadot A (1994, Circ Shock 43(4):171-178, PMID 7895322). Prospective daily hormone study over 10 days in 50 critically ill patients (38 men, 12 postmenopausal women) stratified into: A) no circulatory failure/no sepsis, B) sepsis without circulatory failure, C) circulatory failure without sepsis, and D) septic shock. Estrone (E1) and estradiol (E2) rose dramatically in women in groups B and D, and ONLY in men in group D (not non-septic circulatory shock group C), peaking on days 1-2 and normalizing from day 6. Crucially, FSH and LH DECREASED consistently with negative feedback from elevated estrogen, no difference in estrogen levels was found between survivors and non-survivors (no correlation with outcome), and dobutamine did not alter E1 or testosterone.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Fourrier[au] AND \"Sex steroid hormones\" AND 1994[dp]",
+          "result_count": 1,
+          "summary": "Resolved PMID 7895322 and retrieved full PubMed abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0763",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "both",
+          "fidelity_note": "While Fourrier et al. (1994, PMID 7895322) confirms sharp transient E1/E2 elevations in sepsis and septic shock (though not in non-septic circulatory failure in men), its own data directly contradict Peat's claim on both phenomenon and mechanism: (1) high estrogen during shock DECREASED pituitary LH and FSH via negative feedback—the exact opposite of Peat's claim that estrogen's shock/stress action increases LH secretion; and (2) sequential estrogen levels did not differ between survivors and non-survivors and showed no correlation with outcome, refuting Peat's proposed self-reinforcing estrogen-shock vicious circle."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2137",
+      "doi": null,
+      "pmid": "6459955",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/6459955/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Tsyganii AA, Medvinskaia NA, Rudenko AF (1982, Farmakol Toksikol 45(1):30-32, PMID 6459955). Rat study (n=200 nonlinear rats) examining clinical concentrations of digoxin, strophanthin, and isolanid on normal myocardial mitochondria. Cardiac glycosides had NO effect on oxidative phosphorylation utilizing alpha-ketoglutarate and caused NO change in myocardial mitochondrial cytochrome content; digoxin (and strophanthin to a lesser extent) intensified mitochondrial phosphorylating activity specifically under succinate oxidation and increased actomyosin ATPase activity, while isolanid had no effect on succinate oxidation or phosphorylation. Skeletal muscle, glucose vs fatty acid oxidation, and thyroid hormone were not studied.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 6459955",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata and full English abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0785",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports only a substrate-specific finding that digoxin intensified rat myocardial mitochondrial phosphorylating activity during succinate oxidation (with no effect on alpha-ketoglutarate oxidative phosphorylation or cytochrome levels). Peat extrapolates far beyond the paper by claiming digoxin stimulates mitochondrial energy production in skeletal muscle, shifts cardiac/skeletal metabolism toward glucose rather than fatty acid oxidation, and supports thyroid hormone—none of which Tsyganii et al. measured."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2138",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/15685783/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "William Withering (1785), An Account of the Foxglove and Some of Its Medical Uses, with Practical Remarks on Dropsy, and Other Diseases, reprinted in Willius [misspelled 'Willins' by Peat] FA & Keys TE, Classics of Cardiology, Vol. I (1941), pp. 231-252. Historical monograph confirmed via PubMed historical review (Norn & Kruse 2004, Dan Medicinhist Arbog, PMID 15685783), which notes Withering documented digitalis indications, diuretic effects in dropsy, pulse effects, and toxicity, whereas primary 1785/1941 full text was not directly retrieved.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Withering[ti] AND foxglove AND (diuresis OR inotropic OR rate OR Willius)",
+          "result_count": 3,
+          "summary": "Confirmed historical bibliographic record via Norn & Kruse 2004 (PMID 15685783) and Snellen 1985 (PMID 3887191); original 1785/1941 monograph text not digitized in PubMed."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0785",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Historical 1785 monograph reprinted in Willius & Keys (1941) is confirmed bibliographically via secondary medical history (PMID 15685783), but primary monograph text was not directly retrieved."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2139",
+      "doi": null,
+      "pmid": "15038319",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/15038319/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Somogyi J, Szalay J, Pandics T, Rosta K, Csermely P, Ver A (2004, Orv Hetil 145(6):259-266, PMID 15038319; Hungarian review with English abstract). Reviews isolation and adrenal zona fasciculata biosynthesis of endogenous cardiac glycosides (including ouabain, digoxin, and four others) from precursors such as progesterone, pregnenolone, and rhamnose (DHEA is not mentioned). Explicitly states that cardiac glycosides exert positive inotropy by inhibiting the active sodium pump (Na+/K+-ATPase) and indirectly increasing intracellular free Ca2+, and emphasizes that elevated concentrations play a crucial pathological role in essential hypertension and congestive heart failure.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 15038319",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata and full English abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0785",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's specific statement that endogenous cardiac glycosides (including digoxin-like compounds) occur in mammals and can be synthesized from progesterone (and pregnenolone, though Somogyi does not mention DHEA). However, Somogyi et al. explicitly attribute cardiac glycoside inotropy to Na+-pump inhibition and elevated intracellular Ca2+—not mitochondrial glucose oxidation or thyroid support—and highlight that elevated endogenous cardiac glycosides contribute pathologically to essential hypertension and congestive heart failure."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2267",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/2946952/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "[CONCATENATED REF NOTE: oils-in-context ref_index 1 concatenates ~75 references; for CLM-0806, Peat explicitly cites inline refs [1] Barrett-Connor, Khaw & Yen (1986, N Engl J Med 315(24):1519-1524, PMID 2946952) plus Bulbrook, [2] MacCallum WG (1937, A Text-Book of Pathology, pp. 85-86), and [76] Laitinen, Marniemi, Penttila & Hietanen (1982, Int J Biochem 14(3):239-241, PMID 7067902).] Barrett-Connor et al. (1986, PMID 2946952) prospectively followed 242 men aged 50-79 for 12 years and found low baseline DHEAS (<140 ug/dL) was associated with higher CVD mortality (RR 3.3, P<0.05) and IHD mortality (RR 3.2, P<0.05) and each +100 ug/dL DHEAS predicted lower all-cause (-36%) and CVD (-48%) mortality (did not study cancer or women). Laitinen et al. (1982, PMID 7067902) fed rats a 2% cholesterol vs cholesterol-free diet for 6 weeks: cholesterol omission raised serum AST and especially ALT (suggesting hepatocyte membrane labilization), whereas 2% cholesterol kept AST/ALT constant—HOWEVER, 2% cholesterol ALSO increased serum cholesterol and kept alkaline phosphatase HIGHER throughout the experiment, and did not compare cholesterol omission against linoleic acid plus ethanol. MacCallum (1937) textbook pages were not retrieved.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Barrett-Connor[au] AND 1986[dp] AND \"N Engl J Med\"[ta]) OR (Laitinen[au] AND \"dietary cholesterol\" AND 1982[dp])",
+          "result_count": 3,
+          "summary": "Retrieved full PubMed abstract for Barrett-Connor et al. 1986 NEJM (PMID 2946952) and companion Hietanen/Laitinen 1982 cholesterol-membrane papers (PMIDs 6821390, 6926835)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Laitinen[au] AND \"Int J Biochem\"[ta] AND 1982[dp]",
+          "result_count": 1,
+          "summary": "Resolved exact cited ref [76]: Laitinen et al. 1982 Int J Biochem (PMID 7067902, DOI 10.1016/0020-711x(82)90145-8) with full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0806",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Barrett-Connor et al. (1986, PMID 2946952) supports an inverse association between baseline DHEAS and 12-year CVD/all-cause mortality in older men (without testing cancer or women), and Laitinen et al. (1982, PMID 7067902) supports AST/ALT elevation in rats fed a cholesterol-free diet vs constant AST/ALT on 2% cholesterol. However, Laitinen et al. also found higher serum alkaline phosphatase throughout the 2% cholesterol diet (undermining Peat's 'cause no harm' phrasing) and never compared cholesterol omission to linoleic acid plus ethanol; MacCallum (1937) secondary textbook pages could not be directly retrieved."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2269",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "unretrievable",
+      "source_findings_summary": "Secondary inline attribution via MacCallum (1937) to 'Hanes' claiming relative immunity of puppies to chloroform poisoning is due to high tissue cholesterin esters and transferable to adult animals. PubMed searches of Frederic M. Hanes's 1911-1914 Johns Hopkins publications (PMIDs 19867415, 19867416, 19867430, 19867459, 19867488, 19867748) found studies on testis lipids and tissue culture but NO chloroform study; conversely, Johns Hopkins pathologist G. H. Whipple (1912, J Exp Med 15:259-269, PMID 19867521) published the landmark paper 'Insusceptibility of Pups to Chloroform Poisoning During the First Three Weeks of Life' attributing puppy resistance to hepatic hematopoietic blood islands (and later Miller & Whipple 1942, PMID 19871248, linked chloroform protection to hepatic sulfur/methionine and glycogen, not cholesterin esters). No primary Hanes chloroform paper could be retrieved.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Whipple[au] AND chloroform AND pups) OR (Hanes[au] AND chloroform)",
+          "result_count": 5,
+          "summary": "Found Whipple 1912 (PMID 19867521) and Miller & Whipple 1942 (PMID 19871248) on pup chloroform insusceptibility, but zero primary chloroform papers by F. M. Hanes."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Hanes FM[au] OR (Hanes[au] AND Rosenbloom[au]) OR (Whipple[au] AND \"Insusceptibility of Pups\")",
+          "result_count": 7,
+          "summary": "Retrieved F. M. Hanes's 1911-1914 J Exp Med papers (testis lipids, tissue culture, pneumococcus) and Whipple 1912; none report cholesterin-ester protection against chloroform."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Hanes\" \"chloroform\" \"cholesterin esters\" \"puppies\" \"MacCallum\"",
+          "result_count": 3,
+          "summary": "Only raypeat.com/secondary mirrors repeat the MacCallum quote; no primary bibliographic record for a Hanes chloroform-cholesterin ester paper was located."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0806",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "No primary publication by Hanes on puppy chloroform immunity via cholesterin esters could be retrieved in PubMed or web archives (the contemporaneous Johns Hopkins puppy-chloroform study was Whipple 1912, PMID 19867521, which proposed hepatic blood islands rather than cholesterin esters)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2565",
+      "doi": "10.1016/0014-5793(78)80079-9",
+      "pmid": "720600",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/720600/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Ludwig P, Bartels M, Schewe T, Rapoport S (1978, FEBS Lett 95(1):181-184, PMID 720600, DOI 10.1016/0014-5793(78)80079-9). Bibliographic indexing confirmed on PubMed and Wiley/Crossref: title indicates selective inactivation of the NADH-ubiquinone segment of the respiratory chain in submitochondrial particles by endogenous free fatty acids during hyperthermia. No digitized abstract is available in PubMed and full text was not retrievable through open APIs.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 720600",
+          "result_count": 1,
+          "summary": "Confirmed PubMed metadata and DOI 10.1016/0014-5793(78)80079-9; abstract field is null."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"10.1016/0014-5793(78)80079-9\" OR (\"Selective inactivation of the NADH-ubiquinone segment\" \"Ludwig\" \"1978\" \"hyperthermia\" \"submitochondrial\")",
+          "result_count": 3,
+          "summary": "Confirmed bibliographic citation only; no open abstract or full text accessible."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0845",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Bibliography-inferred citation (ref 30 in ms); PubMed confirms metadata only (PMID 720600, no abstract) and full text was not retrieved, so fidelity cannot be verified beyond the title's in vitro submitochondrial-particle scope."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2598",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Hiroisi S, Lee CC (1936), 'Origin of senile plaques,' Arch Neurol Psychiatry 35(4):827-838. Historical 1936 neuropathology paper confirmed bibliographically via library/web indexing as proposing oligodendrocyte degeneration as an early hypothesis for senile plaques, but neither abstract nor digitized primary full text is indexed in PubMed or openly retrievable.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Hiroisi\" \"Lee\" \"1936\" \"oligodendrocytes\" \"senile plaques\" \"Arch Neurol\"",
+          "result_count": 4,
+          "summary": "Confirmed bibliographic citation ('Origin of senile plaques', Arch Neurol Psychiatry 1936;35:827-838); no digitized abstract or primary full text retrieved."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0849",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Bibliographic existence of Hiroisi & Lee (1936, Arch Neurol Psychiatry 35:827-838) confirmed, but primary abstract/full text was not retrievable."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2599",
+      "doi": "10.1097/00005072-195001000-00006",
+      "pmid": "15409270",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/15409270/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Lowenberg-Scharenberg K, Bassett RC (1950, J Neuropathol Exp Neurol 9(1):93-102, PMID 15409270, DOI 10.1097/00005072-195001000-00006), 'Amyloid degeneration of the human brain following X-ray therapy.' Bibliographic metadata confirmed on PubMed and Crossref, but no digitized abstract or open full text is available.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Lowenberg-Scharenberg[au] AND Bassett[au]",
+          "result_count": 1,
+          "summary": "Resolved PMID 15409270 and DOI 10.1097/00005072-195001000-00006; PubMed abstract is null."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Lowenberg-Scharenberg\" \"Bassett\" \"1950\" \"Amyloid degeneration of the human brain following X-ray therapy\"",
+          "result_count": 1,
+          "summary": "Confirmed bibliographic citation only (J Neuropathol Exp Neurol 9(1):93-102); no digitized abstract or full text available."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0849",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "PubMed confirms title and metadata (PMID 15409270, 'Amyloid degeneration of the human brain following X-ray therapy'), but lacks an abstract or retrievable full text."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2908",
+      "doi": "10.1210/endo.136.7.7789323",
+      "pmid": "7789323",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7789323/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Boettger-Tong HL, Stancel GM (1995, Endocrinology 136(7):2975-2983, PMID 7789323, DOI 10.1210/endo.136.7.7789323), 'Retinoic acid inhibits estrogen-induced uterine stromal and myometrial cell proliferation.' In immature rats treated with 30 mg/kg all-trans-retinoic acid (ATRA) for 3 days prior to 17beta-estradiol (E2), ATRA reduced E2-induced DNA synthesis and cell division by ~50% in uterine STROMAL and MYOMETRIAL cells, but LUMINAL EPITHELIAL CELL PROLIFERATION WAS NOT INHIBITED, demonstrating strict cell-type specificity. The stromal/myometrial inhibition occurred without altering E2 receptor ligand binding or E2 induction of c-jun.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Boettger-Tong[au] AND Stancel[au] AND 1995[dp]",
+          "result_count": 3,
+          "summary": "Resolved exact target paper PMID 7789323 (Endocrinology 1995) with DOI and full PubMed abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0886",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "both",
+          "fidelity_note": "Direct own-source contradiction on both phenomenon and mechanism: Peat claims 'The antagonism between estrogen and vitamin A in controlling epithelial proliferation (and possibly other cell types: Boettger-Tong and Stancel, 1995) is clear wherever it has been tested; vitamin A restrains epithelial proliferation.' In fact, Boettger-Tong & Stancel (1995, PMID 7789323) explicitly found that all-trans-retinoic acid did NOT inhibit estrogen-induced uterine luminal epithelial cell proliferation (inhibiting only stromal and myometrial cells) and did not alter estrogen receptor ligand binding."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2909",
+      "doi": "10.1002/1097-0142(19821201)50:11<2417::aid-cncr2820501129>3.0.co;2-i",
+      "pmid": "7139535",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7139535/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Combined ref 29 in prostate-cancer cites three human breast pathology studies, all retrieved via PubMed: (1) Simpson HW et al. (1982, Cancer 50(11):2417-2422, PMID 7139535) audited 500 breast cancer mastectomies and found bimodal age-frequency concurrence of epitheliosis (high in early 40s, low late 50s, high in elderly), interpreting reproductive-age epitheliosis as ovary-dependent but noting elderly epitheliosis was only slightly higher than noncancerous post-mortem breasts and likely mostly indolent autonomous cancer (only a small proportion extraovarian estrogen); (2) Wellings SR, Jensen HM & Marcum RG (1975, J Natl Cancer Inst 55(2):231-273, PMID 169369) mapped terminal ductal-lobular units (TDLU) and atypical lobules as precancerous breast lesions; (3) Jensen HM, Rice JR & Wellings SR (1976, Science 191:295-297, PMID 1246614) confirmed atypical lobules form a continuum from normal breast epithelium to DCIS. None of the three papers examines prostate cancer, vitamin A, or thyroid hormone.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Simpson[au] AND epitheliosis AND 1982[dp]) OR (Wellings[au] AND \"Atlas of subgross pathology\" AND 1975[dp]) OR (Jensen[au] AND \"Preneoplastic lesions in the human breast\" AND 1976[dp])",
+          "result_count": 5,
+          "summary": "Resolved all three bundled papers (PMIDs 7139535, 169369, 1246614) with full abstracts."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0886",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Accurately reflects Simpson et al. (1982, PMID 7139535) on bimodal age distribution of breast epitheliosis and Wellings (1975)/Jensen (1976) on atypical breast TDLU lesions—though Simpson et al. explicitly noted elderly 'epitheliosis' is largely autonomous indolent cancer rather than estrogen-driven. None of the three breast pathology papers studies prostate tissue, vitamin A deficiency/supplementation, or thyroid prevention."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3032",
+      "doi": "10.1111/j.1749-6632.1976.tb43336.x",
+      "pmid": "1070274",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/1070274/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Antoniades HN, Westmoreland N (1976, Ann N Y Acad Sci 275:28-46, PMID 1070274, DOI 10.1111/j.1749-6632.1976.tb43336.x). Rat experimental thrombosis study showing that intravenous injection of a partially purified human serum procoagulant fraction caused no significant clotting abnormalities in normal fed rats, but produced hypercoagulability, thrombosis, and hemorrhage in fasted, diabetic, and obese rats—all of which had elevated serum free fatty acids. Glucose injection in fasted rats and insulin injection in diabetic rats lowered FFAs and reversed thrombosis susceptibility, whereas FFA-albumin infusion sensitized fed rats to the procoagulant challenge.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 1070274",
+          "result_count": 1,
+          "summary": "Verified PubMed metadata, DOI, and exact abstract matching Peat's pasted ref text."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0904",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Accurately supports that glucose injection reversed fasting/FFA-induced susceptibility to experimental procoagulant-triggered thrombosis and hemorrhage in rats. However, Peat extrapolates this acute rat procoagulant-injection model to bedtime/morning orange juice preventing human morning MI, stroke, edema, and cancer without human clinical evidence."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3033",
+      "doi": null,
+      "pmid": "9340175",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9340175/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Assanelli D, Bersatti F, Turla C, Restori M, Amariti ML, Romano A, Ferrari M (1997, Cardiologia 42(7):729-735, PMID 9340175; Italian article with English abstract). Retrospective autopsy study in Brescia (1984-1993) of 40 sudden cardiac death (SCD) patients <45 years with CAD and 12 SCD patients <30 years without CAD. Observed a morning circadian peak in both groups (more evident in non-CAD patients) and a winter peak in CAD patients, stressing the adrenergic/sympathetic system as a trigger. Notably, the authors explicitly state that 'the role of the sympathetic nervous system is more important than other risk factors (for example platelet aggregability and blood viscosity) to precipitate sudden cardiac death' and recommend antiarrhythmic chronotherapy—not dietary sugar or blood dilution.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 9340175",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata and full English abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0904",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports Peat's specific attribution that Assanelli et al. emphasized adrenergic activation in morning and winter sudden cardiac death, but Peat omits the next sentence of the abstract where the authors explicitly consider sympathetic triggering MORE important than blood viscosity and platelet aggregability (central to Peat's orange-juice blood-dilution claim) and suggest antiarrhythmic drugs rather than overnight/morning sugar."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3034",
+      "doi": null,
+      "pmid": "9645756",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9645756/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Dong Z, Patel Y, Saikumar P, Weinberg JM, Venkatachalam MA (1998, Lab Invest 78(6):657-668, PMID 9645756). In vitro study of Madin-Darby canine kidney (MDCK) cells depleted of ATP by a mitochondrial uncoupler in glucose-free medium with cytosolic free Ca2+ clamped at 100 nM. Physiologic glycine completely prevented the development of macromolecular plasma-membrane permeability pores (70-145 kDa exclusion) via inhibition of membrane protein rearrangement, explicitly through a mechanism INDEPENDENT of Ca2+ availability or cytosolic free Ca2+ alterations, and WITHOUT affecting cell swelling or blebbing.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 9645756",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata and full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0904",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Bibliography-inferred citation (ref 12 in bleeding-clotting-cancer) supports glycine preventing macromolecular plasma-membrane pores during ATP depletion/hypoxia in cultured canine kidney cells, but explicitly shows glycine acts INDEPENDENTLY of cytosolic Ca2+ overload and does NOT prevent cell swelling (edema) or blebbing, and does not study human thrombosis, hemorrhage, or tumors."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3107",
+      "doi": null,
+      "pmid": "29612017",
+      "pmcid": "PMC5410497",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/29612017/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Nicholson HO (1904, Trans Edinb Obstet Soc, PMID 29612017, PMCID PMC5410497), 'A Case of Puerperal Eclampsia, Treated by Large Doses of Thyroid Extract' (alongside Nicholson's 1901-1903 case reports/notes, PMIDs 29613195, 29611962, 29611940), historically cited in W. J. Dieckmann's monograph The Toxemias of Pregnancy (1952). PubMed confirms bibliographic records and titles of Nicholson's early-1900s uncontrolled case reports, but no digitized PubMed abstract exists and PMC BioC full-text retrieval was blocked by policy.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Nicholson[au] AND eclampsia AND thyroid",
+          "result_count": 4,
+          "summary": "Confirmed PubMed metadata and PMCIDs for Nicholson HO's 1901-1904 Trans Edinb Obstet Soc papers (including 1904 PMID 29612017, PMC5410497); all lack PubMed abstracts."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Nicholson\" \"1904\" \"thyroid\" \"eclampsia\" \"Dieckmann\" \"Toxemias of Pregnancy\"",
+          "result_count": 5,
+          "summary": "Confirmed Nicholson (1902-1904) advocated thyroid extract in uncontrolled eclampsia case reports later cataloged historically by Dieckmann (1952)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0914",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "PubMed confirms metadata for Nicholson's 1904 single-case report ('A Case of Puerperal Eclampsia, Treated by Large Doses of Thyroid Extract', PMID 29612017), but neither abstract nor full text could be retrieved."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3108",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "unretrievable",
+      "source_findings_summary": "Bare inline citation '1929, Barczi, of Budapest' in eclampsia paragraph 12 (absent from bibliography). Searches of PubMed, OpenAlex, and the web yielded zero indexed 1929 obstetrics/thyroid/eclampsia publications by Barczi/Barczi of Budapest (only raypeat.com itself repeats the citation).",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Barczi[au] AND (eclampsia OR thyroid)",
+          "result_count": 0,
+          "summary": "Zero PubMed matches for Barczi on eclampsia or thyroid."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Barczi\" \"1929\" \"eclampsia\" OR \"thyroid\" \"Budapest\"",
+          "result_count": 4,
+          "summary": "No 1929 Budapest eclampsia/thyroid publication by Barczi found."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Bárczi\" OR \"Barczi\" \"1929\" \"Eklampsie\" OR \"Schilddrüse\" OR \"thyroid\" OR \"eclampsia\" \"Zentralbl\" OR \"Orv\" OR \"Dieckmann\"",
+          "result_count": 1,
+          "summary": "Returned only raypeat.com itself; no verifiable primary bibliographic record exists in accessible databases."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0914",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "No primary 1929 Budapest publication by Barczi on thyroid therapy in eclampsia could be located in PubMed or web archives."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3109",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "unretrievable",
+      "source_findings_summary": "Anecdotal attribution to Broda O. Barnes claiming he delivered >2,000 babies with thyroid therapy and zero cases of pre-eclampsia (absent from article bibliography). PubMed queries of Barnes BO[au] returned papers on atherosclerosis (PMID 4720848), hypertension (PMID 1183088), and prednisone in arthritis (PMID 1206190), but ZERO peer-reviewed clinical studies, delivery series, or obstetrics datasets documenting >2,000 deliveries or preeclampsia outcomes; web searches confirm the anecdote circulates solely in popular/alternative books and Ray Peat essays.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Barnes BO[au] AND (eclampsia OR pregnancy OR toxemia)",
+          "result_count": 0,
+          "summary": "Zero PubMed matches for Broda O. Barnes on eclampsia, preeclampsia, pregnancy, or toxemia."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Barnes BO[au]",
+          "result_count": 8,
+          "summary": "Retrieved Barnes BO's indexed publications (1947-1975); none are obstetric delivery cohorts or preeclampsia trials."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Broda Barnes\" \"2,000\" OR \"2000\" \"pre-eclampsia\" OR \"preeclampsia\" OR \"toxemia\" thyroid",
+          "result_count": 6,
+          "summary": "Found only Ray Peat essays and secondary blogs repeating the anecdote; no peer-reviewed primary clinical series located."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0914",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "No verifiable primary clinical dataset or peer-reviewed publication by Broda Barnes documenting >2,000 deliveries with zero preeclampsia exists in PubMed or indexed clinical literature."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3295",
+      "doi": "10.1016/0531-5565(79)90032-9",
+      "pmid": "574830",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/574830/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Bare inline name mention of Soviet endocrinologist Vladimir M. Dilman in growth-hormone (absent from bottom bibliography). PubMed confirms Dilman's publications on hypothalamic elevation-threshold mechanisms of aging and age-related GH regulation (e.g., Dilman 1974, J Clin Endocrinol Metab 39(1):183, PMID 4835132; Dilman et al. 1979, Exp Gerontol, PMID 574830), none of which have digitized PubMed abstracts.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Dilman[au] AND aging AND growth hormone",
+          "result_count": 3,
+          "summary": "Confirmed PubMed metadata for Dilman 1974 (PMID 4835132) and Dilman et al. 1979 (PMID 574830); both lack abstracts."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0941",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Bare inline author mention without a specific cited work; Dilman's 1970s PubMed records on hypothalamic aging and GH (PMIDs 4835132, 574830) contain metadata only without abstracts."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3296",
+      "doi": "10.1002/(sici)1099-0496(199810)26:4<241::aid-ppul2>3.0.co;2-1",
+      "pmid": "9811073",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9811073/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Fitzgerald D, Van Asperen P, O'Leary P, Feddema P, Leslie G (1998, Pediatr Pulmonol 26(4):241-249, PMID 9811073, DOI 10.1002/(sici)1099-0496(199810)26:4<241::aid-ppul2>3.0.co;2-1). Longitudinal study of 23 preterm infants (16 with chronic neonatal lung disease [CNLD], 7 controls). Tachypneic CNLD infants (NREM RR >45) had lower birthweight, weight, length, and growth velocity and markedly elevated urinary GH excretion (1,932 vs 394 and 320 ng/g creatinine, P=0.024) in early infancy; when tachypnea resolved by mid-infancy, growth improved and U-GH normalized. The authors explicitly concluded that elevated U-GH 'may reflect stress, compromised nutrition (GH resistance), or a feedback loop involving a direct effect of GH on lung growth and repair'—NOT GH causing anti-growth or antithyroid pathology.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 9811073",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed metadata, DOI, and full abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0941",
+          "citation_fidelity": "misrepresents",
+          "contradiction_axis": "none",
+          "fidelity_note": "Peat cites Fitzgerald et al. (1998, PMID 9811073) as evidence that GH exerts antithyroid and 'anti-growth' effects in newborns associated with stress hyperventilation. In reality, the study examined sick preterm infants with chronic neonatal lung disease (tachypnea from pulmonary disease, not hyperventilation) and explicitly attributed elevated urinary GH to stress, malnutrition-induced GH resistance, or a compensatory feedback loop for GH-mediated lung growth and repair—inverting the authors' causal interpretation."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3588",
+      "doi": "10.1136/bmj.2.4637.1129",
+      "pmid": "15396087",
+      "pmcid": "PMC2051665",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/15396087/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Inline mention of Hans Selye's rat arthritis work in tissue-destruction paragraph 12 (no bibliography). PubMed confirms Selye's seminal arthritis papers (Selye 1949, Br Med J 2(4637):1129-1135, PMID 15396087, PMC2051665; Coutu & Selye 1950, Rev Can Biol, PMID 14776346; Ducommun, Jacot, Coutu, Koch & Selye 1952, Rev Can Biol, PMID 12994322), without PubMed abstracts (and PMC BioC full-text endpoint blocked by policy). Secondary bibliographic summaries note Selye induced experimental arthritis in rats via mineralocorticoid (desoxycorticosterone acetate, DOCA) overdosage, which glucocorticoids (cortisone) antagonized.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Selye[au] AND arthritis AND (desoxycorticosterone OR cortisone OR adrenal)",
+          "result_count": 3,
+          "summary": "Confirmed PubMed metadata for Selye 1949 BMJ (PMID 15396087, PMC2051665), Coutu & Selye 1950 (PMID 14776346), and Ducommun et al. 1952 (PMID 12994322); all lack PubMed abstracts."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Selye\" \"1949\" \"Further studies concerning the participation of the adrenal cortex in the pathogenesis of arthritis\" \"desoxycorticosterone\" OR \"cortisone\"",
+          "result_count": 4,
+          "summary": "Confirmed bibliographic context of Selye's 1949 BMJ paper (mineralocorticoid DOCA excess vs glucocorticoid cortisone antagonism); primary full text not directly retrieved."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0967",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Bare inline citation to Selye's rat arthritis experiments without a bibliography entry; Selye's 1949-1952 arthritis papers in PubMed (e.g., PMID 15396087) contain metadata only without retrievable abstract or full text."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3589",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=A040646",
+      "retrieval_status": "full_text",
+      "source_findings_summary": "Official FDA-approved oral Hydrocortisone Tablets labeling (ANDA040646; see also Solu-Cortef NDA009866), which is the exact regulatory text reprinted in the Physicians' Desk Reference (PDR). Under Section 2 (Rheumatic Disorders), oral hydrocortisone is indicated 'As adjunctive therapy for short-term administration (to tide the patient over an acute episode or exacerbation) in: Psoriatic arthritis, Rheumatoid arthritis (including juvenile rheumatoid arthritis), Ankylosing spondylitis, Acute and subacute bursitis, Acute nonspecific tenosynovitis, Acute gouty arthritis, Post-traumatic osteoarthritis, Synovitis of osteoarthritis, Epicondylitis.' Under Clinical Pharmacology (NDA009866), corticosteroids are used for replacement in primary/secondary adrenocortical insufficiency and for pharmacological anti-inflammatory effects in rheumatic disorders—NOT because rheumatic disorders stem from hypothyroidism-induced adrenal exhaustion.",
+      "search_logs": [
+        {
+          "tool_or_db": "openfda_search.py",
+          "query": "openfda.generic_name:\"HYDROCORTISONE\" AND openfda.route:\"ORAL\"",
+          "result_count": 2,
+          "summary": "Retrieved full FDA Indications and Usage and Warnings sections for oral Hydrocortisone Tablets (ANDA040646, ANDA220329), matching all 9 rheumatic disorders listed by Peat verbatim."
+        },
+        {
+          "tool_or_db": "openfda_search.py",
+          "query": "openfda.brand_name:\"CORTEF\"",
+          "result_count": 2,
+          "summary": "Retrieved FDA Clinical Pharmacology and Indications for Solu-Cortef (NDA009866) distinguishing endocrine replacement from anti-inflammatory rheumatic indications."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0967",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly confirms Peat's verbatim enumeration of the 9 FDA/PDR rheumatic indications for short-term adjunctive hydrocortisone therapy. However, Peat extrapolates these anti-inflammatory drug indications as evidence that arthritis, allergies, and colitis arise from hypothyroidism-induced 'adrenal exhaustion' / cortisone deficiency curable by thyroid, vitamin A, protein, or red/orange skin light—none of which is supported by FDA corticosteroid labeling."
+        }
+      ]
+    }
+  ]
+}

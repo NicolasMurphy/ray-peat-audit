@@ -1,0 +1,372 @@
+{
+  "sources": [
+    {
+      "source_id": "SRC-0953",
+      "doi": "10.1152/ajpendo.90903.2008",
+      "pmid": "19141680",
+      "pmcid": "PMC2670629",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/19141680/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Andrews ZB, Horvath TL (2009, Am J Physiol Endocrinol Metab 296(4):E621-E627; PMID 19141680, DOI 10.1152/ajpendo.90903.2008, PMCID PMC2670629). Investigated mitochondrial uncoupling protein-2 (UCP2) and mammalian lifespan. Found that higher tissue mitochondrial uncoupling activity predicted longer lifespan in rats relative to mice, that UCP2 reduced reactive oxygen species (ROS) production and oxidative stress across aging tissues in mice, that UCP2 knockout shortened lifespan in wild-type mice, and that UCP2 levels positively correlated with postnatal survival in Sod2-mutant mice.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 19141680",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract, DOI 10.1152/ajpendo.90903.2008, and PMCID PMC2670629 for Andrews & Horvath (2009)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0576",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports the core finding that higher UCP2-mediated mitochondrial uncoupling reduces ROS/oxidative stress and is associated with longer lifespan in rodents (UCP2 knockout shortened wild-type mouse lifespan). However, Peat extrapolates beyond Andrews & Horvath by attributing longevity benefits to elevated CO2 production and claiming uncoupled mitochondria selectively eliminate polyunsaturated fatty acids before membrane incorporation or inappropriate signaling—mechanisms Andrews & Horvath neither tested nor proposed."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0954",
+      "doi": "10.1016/j.cmet.2007.10.010",
+      "pmid": "18054318",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/18054318/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Gates AC, Bernal-Mizrachi C, Chinault SL, Feng C, Schneider JG, Coleman T, Malone JP, Townsend RR, Chakravarthy MV, Semenkovich CF (2007, Cell Metab 6(6):497-505; PMID 18054318, DOI 10.1016/j.cmet.2007.10.010). Skeletal muscle-specific UCP1 expression increased median survival in mice, lowered lymphoma incidence in females, reduced diet-induced atherosclerosis in apoE-null mice, and reversed diabetes and hypertension in agouti yellow mice. Uncoupled mice exhibited lower adiposity, higher body temperature and metabolic rate, elevated muscle SIRT and AMPK activity, higher serum adiponectin, and lower IGF-1 and fibrinogen. Authors concluded accelerating skeletal muscle metabolism does not appear to impact intrinsic aging per se but delays age-related disease.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 18054318",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and DOI 10.1016/j.cmet.2007.10.010 for Gates et al. (2007)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0576",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports that skeletal muscle UCP1-mediated respiratory uncoupling raises metabolic rate and increases median survival while reducing age-related pathology in mice. However, Peat extrapolates beyond Gates et al., who attributed benefits to decreased adiposity, elevated muscle SIRT/AMPK, higher adiponectin, and lower IGF-1/fibrinogen—explicitly noting it delayed age-related disease rather than altering intrinsic aging—and did not measure CO2 output, mitochondrial ROS reduction, or selective PUFA clearance."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1140",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "unretrievable",
+      "source_findings_summary": "Vague inline attribution in fishoil (paragraph 17) to gerontologist Alex Comfort (ca. 1970) with no specific journal, book, title, or reference entry provided. PubMed and web searches locate Alex Comfort's 1971 Nature paper on ethoxyquin and C3H mouse longevity (Comfort et al., 1971, Nature 229:254, PMID 4927196, no PubMed abstract) and his 1970 Lancet/1974 Mech Ageing Dev papers (no abstracts), plus his monograph The Biology of Senescence (1979), but no retrievable primary paper or passage from Comfort verifying his alleged ca.-1970 observation on animals refusing smelly fish-oil diets was found.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Comfort[au] AND (longevity OR lifespan OR antioxidant OR ethoxyquin OR fish OR caloric OR diet) AND 1965:1980[dp]",
+          "result_count": 6,
+          "summary": "Returned Comfort et al. (1971, Nature, ethoxyquin in C3H mice, PMID 4927196, no abstract), Comfort (1970, Lancet, PMID 4189727, no abstract), and Comfort (1974, Mech Ageing Dev, PMID 4605315, no abstract); zero PubMed records of Comfort evaluating fish-oil aversion or fish-oil longevity."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Alex Comfort\" \"fish oil\" OR \"ethoxyquin\" OR \"longevity\" \"reluctant to eat\" OR \"food intake\" 1970 OR 1971",
+          "result_count": 4,
+          "summary": "Only Ray Peat and Peat-derived sites connect Alex Comfort to smelly fish-oil aversion; historical gerontology sources identify Comfort's 1971 Nature study as testing ethoxyquin, not fish oil."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Comfort\" \"fish oil\" longevity OR lifespan -peat -raypeat -bioenergetic",
+          "result_count": 10,
+          "summary": "Excluding Ray Peat sources returned zero primary or historical records linking Alex Comfort to fish-oil animal longevity experiments."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0629",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Peat cites Alex Comfort inline ('Around 1970') without a bibliographic reference, and no primary publication or retrievable text by Comfort documenting food aversion in ca.-1970 fish-oil longevity experiments could be retrieved across PubMed and web searches (Comfort's famous 1971 Nature longevity study tested the synthetic antioxidant ethoxyquin, not fish oil)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1141",
+      "doi": null,
+      "pmid": "11507963",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/11507963/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Egeland GM, Meyer HE, Selmer R, Tverdal A, Vollset SE (2001, Int J Circumpolar Health 60(2):143-149; PMID 11507963). Prospective Norwegian cohort of 42,612 adults aged 35-54 screened in 1977-1983 and followed through December 1992 (9-15 years; 639 male and 118 female CHD deaths). Cod liver oil use (reported by 12.5%) was associated with significantly lower baseline triglycerides (p <= 0.05) but showed no overall association with CHD mortality (HR 1.0, 95% CI 0.8-1.3). Stratified HRs were non-significant in never smokers (0.7), current smokers (0.8), and former smokers (1.6). Authors concluded omega-3 supplementation as practiced in this cohort provided no significant CHD mortality benefit.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Egeland Cod liver oil consumption smoking coronary heart disease mortality Norway 2001",
+          "result_count": 1,
+          "summary": "Resolved exact PubMed record PMID 11507963 and retrieved full English abstract for Egeland et al. (2001)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0630",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Peat accurately reports the sample size (42,612 men and women), follow-up exceeding 9 years, and overall null hazard ratio for cod liver oil and coronary heart disease mortality (HR 1.0, 95% CI 0.8-1.3). Scope note: Egeland et al. noted significantly lower baseline triglycerides among cod liver oil users and explicitly framed their null finding as 'as practiced in this cohort' (single baseline self-report with 12.5% use)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1142",
+      "doi": "10.1176/appi.ajp.161.3.567",
+      "pmid": "14992986",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/14992986/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Hakkarainen R, Partonen T, Haukka J, Virtamo J, Albanes D, Lönnqvist J (2004, Am J Psychiatry 161(3):567-569; PMID 14992986, DOI 10.1176/appi.ajp.161.3.567). Prospective analysis of 29,133 Finnish men aged 50-69 participating in a population-based trial. Dietary omega-3 fatty acid intake and fish consumption calculated from a baseline diet history questionnaire showed no association with self-reported depressed mood, hospital admissions for major depressive disorder, or suicide.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 14992986",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and DOI 10.1176/appi.ajp.161.3.567 for Hakkarainen et al. (2004)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0630",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Accurately summarizes the cohort size (29,133 men) and null associations between fish/omega-3 intake and depressed mood, major depression hospitalization, and suicide. Minor wording note: Peat refers to 'use of omega-3 oil,' whereas Hakkarainen et al. estimated dietary omega-3 fatty acid and fish intake via baseline food questionnaire in older Finnish male participants rather than evaluating fish-oil supplement trials."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1204",
+      "doi": "10.1152/ajprenal.1990.259.1.F80",
+      "pmid": "2375394",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/2375394/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Baines AD, Shaikh N, Ho P (1990, Am J Physiol 259(1 Pt 2):F80-F87; PMID 2375394, DOI 10.1152/ajprenal.1990.259.1.F80). Evaluated individual amino acids (5 mM) in isolated perfused rat kidneys. Glycine and L-, D-, and beta-alanine prevented tubular functional deterioration and enzyme (LDH, alkaline phosphatase) leakage without requiring metabolic breakdown, suggesting physicochemical stabilization of membrane protein structure. Aspartate, glutamate, glutamine, taurine, and branched-chain amino acids were not protective, while serine, proline, and alpha-aminoisobutyric acid had only small protective effects.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 2375394",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and DOI 10.1152/ajprenal.1990.259.1.F80 for Baines et al. (1990)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0643",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports that 5 mM alanine matched glycine in protecting isolated perfused rat kidneys from tubular cell disruption. However, Peat overstates proline's potency—Baines et al. explicitly reported that proline had only 'small protective effects,' not protection 'almost as well' as glycine—and extrapolates an ex vivo rat kidney free-amino-acid perfusion experiment into a human dietary preference for whole gelatin (skin steroids, cartilage Mead acid) over purified glycine."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1341",
+      "doi": "10.1016/0024-3205(93)90229-v",
+      "pmid": "8445998",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8445998/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Gu XH, Kurose T, Kato S, Masuda K, Tsuda K, Ishida H, Seino Y (1993, Life Sci 52(8):687-694; PMID 8445998, DOI 10.1016/0024-3205(93)90229-v). Studied exogenous GABA (10-1000 uM) in isolated perfused rat pancreas and isolated rat islets. GABA dose-dependently inhibited first-phase arginine-induced insulin secretion in the presence of glucose, did not alter arginine-induced insulin secretion in the absence of glucose, inhibited both first- and second-phase glucose-stimulated insulin secretion (mimicked by GABAB agonist baclofen), and suppressed glucose-induced beta-cell cytosolic Ca2+ elevation. Concluded GABA suppresses beta-cell secretory activity primarily in response to glucose via GABAB receptors.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 8445998",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and DOI 10.1016/0024-3205(93)90229-v for Gu et al. (1993)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0690",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports a glucose-dependent differential effect of exogenous GABA in rat pancreas (inhibiting glucose-stimulated and glucose-plus-arginine insulin release via GABAB receptors while sparing glucose-free arginine-stimulated insulin release). Peat loosely extrapolates this pharmacological suppression of glucose-stimulated insulin secretion into beta-cells 'discriminating between amino acids and glucose,' and Gu et al. did not investigate glucagon suppression, glutamate dehydrogenase/decarboxylase, or linoleic acid ratios."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1342",
+      "doi": "10.1007/s00125-007-0601-8",
+      "pmid": "17318626",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/17318626/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Ligon B, Yang J, Morin SB, Ruberti MF, Steer ML (2007, Diabetologia 50(4):764-773; PMID 17318626, DOI 10.1007/s00125-007-0601-8). Investigated GABA as an endogenous islet growth and survival factor in freshly isolated rat pancreatic islets. Treatment with GABA or GABAB agonists increased islet DNA content, insulin content, and insulin secretion, upregulated anti-apoptotic Bcl-XL, reduced caspase-3 activation, and doubled cellular proliferation rates relative to untreated controls. Concluded GABA acts as an endogenous co-regulator of beta-cell mass.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 17318626",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and DOI 10.1007/s00125-007-0601-8 for Ligon et al. (2007)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0690",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports the specific clause attributed to Ligon et al. (2007)—that beta-cell GABA acts as a survival and growth/replication factor for neighboring islet cells (upregulating Bcl-XL, limiting caspase-3 activation, and doubling proliferation in isolated rat islets). Scope note: Ligon et al. studied rat islets ex vivo and did not address Peat's other clauses on glucagon inhibition, glutamate dehydrogenase/decarboxylase loss, or linoleic acid ratios."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1530",
+      "doi": "10.1111/j.1365-2222.2004.01852.x",
+      "pmid": "14987297",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/14987297/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Stoney RM, Woods RK, Hosking CS, Hill DJ, Abramson MJ, Thien FC (2004, Clin Exp Allergy 34(2):194-200; PMID 14987297, DOI 10.1111/j.1365-2222.2004.01852.x). Prospective Melbourne atopy cohort subset (224 women from atopic families; 73.2% maternal atopy; 194 colostrum and 118 three-month breast milk samples). Infants with food skin-prick sensitization at 6 months (n=29) or aeroallergen sensitization at 24 months (n=30) had significantly higher maternal colostrum total n-3 fatty acids, DPA, and DHA than non-sensitized infants. Authors concluded higher colostrum n-3 fatty acids did not appear protective and 'may be a risk factor' for atopy in high-risk breastfed infants.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 14987297",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and DOI 10.1111/j.1365-2222.2004.01852.x for Stoney et al. (2004)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0708",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Accurately reports the observational association found in Stoney et al. (2004) between higher maternal colostrum long-chain n-3 fatty acids and infant atopic sensitization. Scope note: the finding was limited to colostrum in a high-risk atopic family cohort (n=29-30 sensitized infants via skin prick test) rather than clinical allergic disease in general populations, and authors framed it cautiously as 'may be a risk factor.'"
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1531",
+      "doi": "10.1111/j.1651-2227.1996.tb14124.x",
+      "pmid": "8816203",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8816203/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Yu G, Kjellman NI, Björkstén B (1996, Acta Paediatr 85(6):679-683; PMID 8816203, DOI 10.1111/j.1651-2227.1996.tb14124.x). Analyzed umbilical cord serum phospholipid fatty acids in 33 newborns of allergic mothers versus 35 newborns of non-allergic mothers. Both omega-6 linoleic acid metabolites (C20:3, arachidonic acid C20:4, C22:4n-6) and omega-3 alpha-linolenic acid metabolites (EPA and DHA) were significantly higher (p < 0.05) in cord serum phospholipids of infants of allergic mothers, with altered n-6 and n-3/n-6 proportions in children later developing allergy over 6 years; authors noted large individual variation precluded predictive use.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 8816203",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and DOI 10.1111/j.1651-2227.1996.tb14124.x for Yu et al. (1996)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0708",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports higher relative EPA and DHA percentages specifically in umbilical cord serum phospholipids at birth among newborns of allergic mothers (n=33 vs 35). However, Peat extrapolates neonatal cord serum phospholipids to older children's 'tissues' and selectively omits that Yu et al. simultaneously found equally significant elevations in omega-6 metabolites (C20:3, arachidonic acid, C22:4n-6) and noted high inter-individual variability prevented allergy prediction."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1560",
+      "doi": "10.1536/ihj.46.975",
+      "pmid": "16394593",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/16394593/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Oda E, Hatada K, Kimura J, Aizawa Y, Thanikachalam PV, Watanabe K (2005, Int Heart J 46(6):975-985; PMID 16394593, DOI 10.1536/ihj.46.975). Small cross-sectional study of 42 Japanese adults (31 men aged 41-78, 11 women aged 54-77) modeling multiple-regression associations between serum fatty acids and BMI, leptin, blood pressure, lipids, fasting glucose, and CRP summarized into an ad hoc coronary risk factor score (CRFS). Reported positive CRFS totals for oleic acid (+2), linoleic acid (+3), and EPA (+4), versus a negative score for nervonic acid (-6), concluding nervonic acid may have preventive effects on obesity-related metabolic disorders.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 16394593",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and DOI 10.1536/ihj.46.975 for Oda et al. (2005)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0712",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Accurately summarizes Oda et al.'s reported CRFS findings (negative association for serum nervonic acid vs positive associations for oleic acid, linoleic acid, and EPA) and the authors' suggestion regarding obesity-related metabolic disorders. Scope note: Oda et al. was a tiny cross-sectional analysis (N=42) using a custom summed score without clinical cardiovascular endpoints or interventional data, and did not study brain development."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1613",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "unretrievable",
+      "source_findings_summary": "Vague inline reference '[1994, Curr. Conts.]' (Current Contents) in unsaturated-oils paragraph 42 with no author, title, journal, volume, or page number and no corresponding bottom bibliography entry. Although multiple 1994 publications examined olive oil antioxidants and cardiovascular/lipid peroxidation endpoints (e.g., Petroni et al. 1994, PMID 7532888; Parfitt et al. 1994, PMID 7925505; Quiles et al. 1994, PMID 7752849; Trichopoulou et al. 1994, PMID 7614424), no unique underlying primary article can be identified from this bare index pointer.",
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"extra virgin olive oil\" antioxidant \"heart disease\" \"cancer\" 1994 \"Current Contents\" OR \"Curr. Conts.\"",
+          "result_count": 1,
+          "summary": "Only matched Peat's own essay; no specific 1994 Current Contents citation could be identified."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"olive oil\"[tiab] AND antioxidant[tiab] AND 1994[dp]",
+          "result_count": 5,
+          "summary": "Confirmed multiple 1994 papers on olive oil antioxidants existed (PMIDs 7532888, 7614424, 7925505, 7752849), but none can be uniquely resolved as Peat's unnamed '[1994, Curr. Conts.]' source."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0715",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Peat's inline pointer '[1994, Curr. Conts.]' lacks author, title, journal, issue, and page details, making the specific source article unidentifiable and unretrievable."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2299",
+      "doi": "10.1006/taap.1993.1088",
+      "pmid": "8511784",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8511784/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Wey HE, Pyron L, Woolery M (1993, Toxicol Appl Pharmacol 120(1):72-79; PMID 8511784, DOI 10.1006/taap.1993.1088). Human keratinocytes cultured in serum-free medium become essential fatty acid deficient (EFAD) and showed negligible LDH cytotoxicity and minimal TBARS release when challenged with up to 2 mM t-butyl hydroperoxide (tBHP). Supplementing 10 uM linoleic acid corrected EFAD (raising cellular LA, arachidonic acid, and docosatetraenoic acid) and markedly increased tBHP-induced LDH and TBARS release. Co-supplementation with alpha-tocopherol succinate prevented tBHP-induced LDH release and lowered TBARS, though TBARS remained higher than in EFAD cultures. Authors framed EFAD as an in vitro culture artifact that should be corrected so toxicology models accurately mimic in vivo responses.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 8511784",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and DOI 10.1006/taap.1993.1088 for Wey et al. (1993)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1021",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports the narrow in vitro observation that EFAD human keratinocytes resisted acute tBHP-induced lipid peroxidation (LDH and TBARS release) more strongly than linoleic-acid-repleted cells even with alpha-tocopherol succinate. However, Wey et al. explicitly treated serum-free EFAD as an artifact distorting in vitro toxicology models relative to normal in vivo biology—whereas Peat extrapolates it into a human dietary recommendation approaching EFAD to intensify mitochondrial energy production and protect against cancer, trauma, shock, and infection."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2956",
+      "doi": "10.1016/0262-1746(82)90076-2",
+      "pmid": "6813873",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/6813873/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Rao GH, Reddy KR, White JG (1982, Prostaglandins Leukot Med 9(1):109-115; PMID 6813873, DOI 10.1016/0262-1746(82)90076-2). Tested whether salicylic acid or acetaminophen competes with aspirin for human platelet cyclo-oxygenase (COX). While the abstract opens by noting prior reports of salicylate competition, Rao et al.'s own experiments showed that neither salicylate nor acetaminophen at equimolar concentrations blocked aspirin inhibition of platelet COX or platelet function, and acetaminophen failed even at higher concentrations. Only supraphysiological salicylate (>5 mM) competed with aspirin—and did so by blocking aspirin's inhibition of COX, thereby preserving platelet COX activity and arachidonate-induced platelet aggregation.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 6813873",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and DOI 10.1016/0262-1746(82)90076-2 for Rao et al. (1982)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0893",
+          "citation_fidelity": "contradicts",
+          "contradiction_axis": "mechanism",
+          "fidelity_note": "Own-source mechanistic contradiction: Peat quotes only Rao et al.'s opening background sentence to argue that competition between aspirin, salicylate, and other anti-inflammatories at the COX active site demonstrates fatty-acid structural analogy enabling broad Mead-acid-surrogate defense against PUFAs. In reality, Rao et al.'s own experimental results found NO competition by equimolar salicylate or any dose of acetaminophen, and showed that when toxic (>5 mM) salicylate did compete with aspirin at platelet COX, it protected COX from aspirin inactivation and preserved arachidonate-induced platelet aggregation—directly undercutting Peat's claim that salicylate's COX-site binding acts as an anti-PUFA surrogate."
+        }
+      ]
+    }
+  ]
+}

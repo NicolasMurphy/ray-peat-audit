@@ -1,0 +1,1775 @@
+{
+  "verdicts": [
+    {
+      "claim_id": "CLM-0668",
+      "proposed_mechanism": "Stress-induced adrenaline elevates oxygen consumption via inefficient fat oxidation, and mobilized PUFAs spontaneously peroxidize to consume oxygen without generating ATP or CO2, whereas thyroid-supported glucose oxidation yields a higher CO2:O2 ratio.",
+      "phenomenon_status": "refuted",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat's bare clinical claim that CO2 production—and specifically single-breath end-tidal expired CO2 percentage (~5–6% of expired air)—is a far superior diagnostic indicator of stress-free, thyroid-stimulated metabolism compared with oxygen consumption is refuted by respiratory and thyroid physiology. While normal alveolar/end-tidal CO2 concentration is indeed approximately 5% (35–40 mmHg at sea level), end-tidal CO2 percentage is governed by the ratio of metabolic CO2 production to alveolar ventilation (PaCO2 = k * VCO2 / VA) and central chemoreceptor drive, NOT directly by thyroid metabolic rate. In fact, overt hypothyroidism and myxedema depress central hypoxic and hypercapnic ventilatory drives and produce alveolar hypoventilation with CO2 retention (hypercapnia), meaning severely hypothyroid patients can present with ELEVATED rather than reduced alveolar/end-tidal CO2 ([Zwillich et al., 1975, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/1113761/); [Nordqvist et al., 1960, Acta Med Scand](https://pubmed.ncbi.nlm.nih.gov/14427591/)). Furthermore, modern clinical indirect calorimetry and PET studies show that hyperthyroidism strongly elevates resting energy expenditure (+45%) alongside a 70% INCREASE in lipid oxidation rate—directly contradicting the premise that thyroid-stimulated metabolism selectively shifts substrate use away from fat oxidation toward higher-RQ glucose oxidation ([Lahesmaa et al., 2014, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/24152690/)). Conversely, prolonged physiological epinephrine infusion in healthy humans elevates resting energy expenditure (+12%) while INCREASING the respiratory quotient (0.832 to 0.879) via increased carbohydrate oxidation ([Ratheiser et al., 1998, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/9808221/)). Neither VCO2 nor single-breath end-tidal CO2 is validated or used for thyroid diagnosis; evidence-based AACE/ATA practice guidelines establish serum TSH (with free T4) as the single best diagnostic test for hypothyroidism ([Garber et al., 2012, Thyroid](https://pubmed.ncbi.nlm.nih.gov/22954017/)).",
+      "mechanism_rationale": "Only the basic stoichiometric premise of Peat's mechanism is correct: complete oxidation of carbohydrate yields a higher CO2:O2 respiratory quotient (RQ = 1.0) than fatty acid oxidation (RQ ≈ 0.70), and acute epinephrine infusion stimulates lipolysis and transient increases in lipid oxidation via free fatty acid mobilization ([Frayn, 1983, J Appl Physiol](https://pubmed.ncbi.nlm.nih.gov/6618956/); [Müller-Hess et al., 1975, Diabete Metab](https://pubmed.ncbi.nlm.nih.gov/1234578/)). However, the remaining mechanistic steps fail: (1) prolonged epinephrine elevation in humans actually raises RQ via carbohydrate oxidation rather than selectively lowering RQ ([Ratheiser et al., 1998, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/9808221/)); (2) thyroid hormone excess potently accelerates whole-body lipid oxidation (+70%) alongside glucose uptake ([Lahesmaa et al., 2014, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/24152690/)); (3) VCO2 and RQ calculations are confounded by lipogenesis, gluconeogenesis, ketogenesis, and acid-base buffering rather than cleanly isolating 'stress-free' thyroid respiration ([Frayn, 1983, J Appl Physiol](https://pubmed.ncbi.nlm.nih.gov/6618956/)); (4) single-breath end-tidal CO2 reflects ventilatory-to-metabolic coupling and rises during hypothyroid hypoventilation ([Zwillich et al., 1975, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/1113761/)); and (5) no primary evidence supports Peat's assumption that spontaneous non-enzymatic PUFA peroxidation consumes a physiologically meaningful fraction of whole-body resting VO2.",
+      "field_first_primary_year": 1975,
+      "field_consensus_year": 1983,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Using single-breath end-tidal CO2 percentage or VCO2 alone as a superior clinical biomarker of thyroid activity is an idiosyncratic Peat hypothesis never adopted by endocrinology or respiratory physiology. Decades before Peat's 2003–2008 essay, indirect calorimetry stoichiometry and its metabolic confounders were codified ([Frayn, 1983, J Appl Physiol](https://pubmed.ncbi.nlm.nih.gov/6618956/)), hypothyroid ventilatory depression and CO2 retention were established ([Zwillich et al., 1975, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/1113761/)), prolonged epinephrine was shown to raise RQ in humans ([Ratheiser et al., 1998, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/9808221/)), and modern guidelines confirmed serum TSH rather than respiratory gas proxies as the diagnostic standard ([Garber et al., 2012, Thyroid](https://pubmed.ncbi.nlm.nih.gov/22954017/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Zwillich et al., 1975, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1113761/",
+          "doi": "10.1056/NEJM197503272921302",
+          "pmid": "1113761",
+          "pub_year": 1975,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Demonstrated depressed hypoxic and hypercapnic ventilatory drives causing alveolar hypoventilation and CO2 retention in hypothyroidism/myxedema, reversing Peat's low-CO2 diagnostic premise.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Nordqvist et al., 1960, Acta Med Scand",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14427591/",
+          "doi": null,
+          "pmid": "14427591",
+          "pub_year": 1960,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Classic clinical demonstration of carbon dioxide retention (hypercapnia) in severe hypothyroidism (myxedema coma).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lahesmaa et al., 2014, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24152690/",
+          "doi": "10.1210/jc.2013-2312",
+          "pmid": "24152690",
+          "pub_year": 2014,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "PET + indirect calorimetry study showing overt hyperthyroidism elevates EE (+45%) and lipid oxidation (+70%), correlating strongly with fT3/fT4.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ratheiser et al., 1998, Am J Clin Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9808221/",
+          "doi": "10.1093/ajcn/68.5.1046",
+          "pmid": "9808221",
+          "pub_year": 1998,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "23-hour physiological epinephrine infusion in healthy humans raised REE by 12% and INCREASED RQ (0.832 to 0.879) from increased carbohydrate oxidation, not fat.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Müller-Hess et al., 1975, Diabete Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1234578/",
+          "doi": null,
+          "pmid": "1234578",
+          "pub_year": 1975,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Acute 150-min epinephrine infusion in humans elevated FFAs and increased lipid oxidation while decreasing carbohydrate oxidation after an initial rise.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Frayn, 1983, J Appl Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6618956/",
+          "doi": "10.1152/jappl.1983.55.2.628",
+          "pmid": "6618956",
+          "pub_year": 1983,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Standard indirect calorimetry equations establishing glucose vs fat RQ stoichiometry and showing lipogenesis/gluconeogenesis/ketogenesis confound gas-exchange inferences.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Garber et al., 2012, Thyroid",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22954017/",
+          "doi": "10.1089/thy.2012.0205",
+          "pmid": "22954017",
+          "pub_year": 2012,
+          "source_tier": "regulator_document",
+          "stance": "refutes_phenomenon",
+          "notes": "AACE/ATA clinical practice guidelines establishing serum TSH as the single best screening test for primary hypothyroidism.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(hypothyroidism OR hyperthyroidism) AND (\"respiratory quotient\" OR \"indirect calorimetry\") AND (glucose OR lipid OR fat)",
+          "result_count": 6,
+          "summary": "Retrieved Lahesmaa et al. 2014 JCEM (PMID 24152690) showing hyperthyroidism strongly increases lipid oxidation (+70%) and EE (+45%)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"end-tidal\" OR \"hypercapnia\" OR \"alveolar ventilation\") AND hypothyroidism AND (\"carbon dioxide\" OR PaCO2)",
+          "result_count": 6,
+          "summary": "Retrieved Nordqvist 1960 (PMID 14427591) and Marino 1991 confirming hypercapnia/CO2 retention in hypothyroidism."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Zwillich[au] AND hypothyroidism AND ventilatory) OR (Frayn[au] AND \"Calculation of substrate oxidation rates\" AND 1983[dp]) OR (Garber[au] AND \"Clinical practice guidelines for hypothyroidism\" AND 2012[dp])",
+          "result_count": 4,
+          "summary": "Retrieved Zwillich et al. 1975 NEJM (PMID 1113761), Frayn 1983 (PMID 6618956), and Garber et al. 2012 ATA/AACE guidelines (PMID 22954017)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(epinephrine[ti] AND (\"respiratory quotient\" OR \"lipid oxidation\" OR \"indirect calorimetry\")) AND human",
+          "result_count": 4,
+          "summary": "Retrieved Ratheiser et al. 1998 AJCN (PMID 9808221) and Muller-Hess et al. 1975 (PMID 1234578) on acute vs prolonged epinephrine effects on RQ and substrate oxidation."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0681",
+      "proposed_mechanism": "DHEA regenerates toxin-killed pancreatic insulin-producing cells, stimulates cellular absorption and oxidation of sugar, and raises metabolic heat production and caloric expenditure similarly to thyroid hormone.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat's bare/vague cluster of claims mixes a well-established endocrine fact and rodent preclinical findings with clinical claims that are refuted in rabbits and in definitive human randomized trials. First, the pronounced age-related decline in endogenous DHEA/DHEAS after young adulthood is confirmed: serum DHEAS peaks at ages 15–24 and falls steadily by >80% by age 70 ([Orentreich et al., 1984, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/6235241/)). Second, in diabetic rodents (db/db and multiple low-dose streptozotocin mice), dietary 0.4% DHEA did moderate hyperglycemia, improve insulin sensitivity, and preserve residual granulated beta-cells, though it did NOT block direct toxin cytotoxicity ([Coleman et al., 1982, Diabetes](https://pubmed.ncbi.nlm.nih.gov/6219024/)). However, Peat's headline claim that DHEA 'cures' experimental toxin-induced diabetes in rabbits by regenerating insulin-producing cells is directly contradicted by controlled rabbit experiments: in alloxan-induced diabetic rabbits, DHEA pretreatment reduced hepatic and renal oxidative stress and delayed onset, but explicitly DID NOT prevent or cure the development of diabetes ([Kiersztan et al., 2021, Biochimie](https://pubmed.ncbi.nlm.nih.gov/33771656/)). Third, in humans, while one small 6-month trial (n=56 elderly) reported modest abdominal fat loss and improved OGTT insulin sensitivity ([Villareal & Holloszy, 2004, JAMA](https://pubmed.ncbi.nlm.nih.gov/15536111/)), the definitive 2-year double-blind placebo-controlled trial (n=144 elderly) found NO physiologically relevant effect of DHEA replacement on body composition, insulin sensitivity, or peak oxygen consumption ([Nair et al., 2006, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/17050889/)), and a systematic review and meta-analysis of 23 RCTs (n=1,188 postmenopausal women) confirmed NO significant effect of systemic DHEA on serum glucose, body weight, or BMI ([Elraiyah et al., 2014, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/25279571/)). Earlier human clinical reviews likewise documented failure of DHEA to increase human energy expenditure or reduce body fat ([Clore, 1995, Obes Res](https://pubmed.ncbi.nlm.nih.gov/8697065/)).",
+      "mechanism_rationale": "Peat's proposed mechanism—beta-cell regeneration after toxin ablation plus thyroid-like thermogenesis and cellular glucose oxidation—fails in humans and mischaracterizes rodent data. In rodents (which naturally secrete negligible adrenal DHEA), high pharmacological DHEA doses alter hepatic metabolism via futile cycling, peroxisomal beta-oxidation, and reduced lipogenesis, causing energy waste/increased energy expenditure and hepatocarcinogenic promotion in rats ([Clore, 1995, Obes Res](https://pubmed.ncbi.nlm.nih.gov/8697065/); [Mayer & Forstner, 2004, Int J Oncol](https://pubmed.ncbi.nlm.nih.gov/15375552/)). Crucially, in streptozotocin-diabetic rats, DHEA actually LOWERED islet glucose oxidation and insulin secretion while improving peripheral insulin sensitivity so beta-cells avoided chronic hyperactivity ([Giroix et al., 1997, Biochem Mol Med](https://pubmed.ncbi.nlm.nih.gov/9232200/)), and in alloxan-treated rabbits DHEA acted via antioxidant enzymes (CAT, GPx, GSH/GSSG) without preventing beta-cell destruction or curing diabetes ([Kiersztan et al., 2021, Biochimie](https://pubmed.ncbi.nlm.nih.gov/33771656/)). In humans, DHEA acts primarily as an intracrine precursor to peripheral androgens and estrogens via 17beta-HSD isoenzymes rather than as a thyroid-like thermogenic or beta-cell-regenerating hormone ([Labrie et al., 1997, Steroids](https://pubmed.ncbi.nlm.nih.gov/9029730/)), and fails to raise human energy expenditure or insulin sensitivity over 2 years ([Nair et al., 2006, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/17050889/)).",
+      "field_first_primary_year": 1982,
+      "field_consensus_year": 2006,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Age-related DHEAS decline ([Orentreich et al., 1984, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/6235241/)) and mouse antidiabetic effects ([Coleman et al., 1982, Diabetes](https://pubmed.ncbi.nlm.nih.gov/6219024/)) were established over two decades before Peat's 2006–2007 essay, whereas human clinical studies had already failed to confirm thermogenic, anti-obesity, or insulin-sensitizing efficacy by 1995 ([Clore, 1995, Obes Res](https://pubmed.ncbi.nlm.nih.gov/8697065/)) and the landmark 2-year NEJM RCT decisively refuted metabolic and body-composition benefits in October 2006 ([Nair et al., 2006, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/17050889/)), prior to Peat's verified December 2007 Wayback snapshot.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Orentreich et al., 1984, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6235241/",
+          "doi": "10.1210/jcem-59-3-551",
+          "pmid": "6235241",
+          "pub_year": 1984,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Cross-sectional reference study (n=1,462) establishing peak serum DHEAS at ages 15-24 and steady steep decline throughout adulthood.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Coleman et al., 1982, Diabetes",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6219024/",
+          "doi": "10.2337/diab.31.9.830",
+          "pmid": "6219024",
+          "pub_year": 1982,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Showed 0.4% dietary DHEA improved glycemia and preserved residual beta-cells in db/db and low-dose STZ mice without blocking direct STZ cytotoxicity.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Kiersztan et al., 2021, Biochimie",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33771656/",
+          "doi": "10.1016/j.biochi.2021.03.010",
+          "pmid": "33771656",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Direct alloxan-diabetic rabbit experiment: DHEA reduced renal/hepatic oxidative stress and delayed onset but DID NOT prevent or cure diabetes.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Villareal & Holloszy, 2004, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15536111/",
+          "doi": "10.1001/jama.292.18.2243",
+          "pmid": "15536111",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Small 6-month RCT (n=56 elderly) reporting reduced abdominal fat and improved OGTT insulin sensitivity index with 50 mg/day DHEA.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Nair et al., 2006, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17050889/",
+          "doi": "10.1056/NEJMoa054629",
+          "pmid": "17050889",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Definitive 2-year double-blind placebo-controlled RCT (n=144 elderly): DHEA had NO significant effect on body composition, insulin sensitivity, or peak VO2.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Elraiyah et al., 2014, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25279571/",
+          "doi": "10.1210/jc.2014-2261",
+          "pmid": "25279571",
+          "pub_year": 2014,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Systematic review and meta-analysis of 23 RCTs (n=1,188): systemic DHEA had no significant effect on serum glucose, weight, or BMI.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Clore, 1995, Obes Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8697065/",
+          "doi": "10.1002/j.1550-8528.1995.tb00234.x",
+          "pmid": "8697065",
+          "pub_year": 1995,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Review documenting rodent anti-obesity mechanisms (futile cycling, peroxisomal beta-oxidation) vs failure of human studies to show changes in body fat, energy expenditure, or insulin sensitivity.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Giroix et al., 1997, Biochem Mol Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9232200/",
+          "doi": "10.1006/bmme.1997.2581",
+          "pmid": "9232200",
+          "pub_year": 1997,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Showed DHEA lowered pancreatic islet D-glucose oxidation and insulin release in STZ-diabetic rats while sparing beta-cells via peripheral sensitivity.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Mayer & Forstner, 2004, Int J Oncol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15375552/",
+          "doi": null,
+          "pmid": "15375552",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Reviews rodent-specific hepatic metabolic energy waste and hepatocarcinogenic promotion caused by high-dose DHEA in rats.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Labrie et al., 1997, Steroids",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9029730/",
+          "doi": "10.1016/s0039-128x(96)00174-2",
+          "pmid": "9029730",
+          "pub_year": 1997,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Establishes intracrine conversion of DHEA to active androgens and estrogens in human peripheral tissues via 17beta-HSD isoenzymes.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(dehydroepiandrosterone OR DHEA) AND (alloxan OR streptozotocin) AND (rabbit OR pancreas OR \"beta cell\" OR regeneration)",
+          "result_count": 4,
+          "summary": "Retrieved Coleman et al. 1982 (PMID 6219024), Giroix et al. 1997 (PMID 9232200), and Kiersztan et al. 2021 alloxan rabbit study (PMID 33771656)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Nair KS[au] AND DHEA AND 2006[dp]) OR (Villareal DT[au] AND DHEA AND 2004[dp]) OR (Elraiyah[au] AND dehydroepiandrosterone AND 2014[dp])",
+          "result_count": 3,
+          "summary": "Retrieved Nair et al. 2006 NEJM (PMID 17050889), Villareal & Holloszy 2004 JAMA (PMID 15536111), and Elraiyah et al. 2014 JCEM meta-analysis (PMID 25279571)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(dehydroepiandrosterone[ti] OR DHEA[ti]) AND (\"energy expenditure\" OR \"metabolic rate\" OR thermogenesis) AND (human OR men OR women)",
+          "result_count": 5,
+          "summary": "Retrieved Clore 1995 Obes Res (PMID 8697065) and Mayer & Forstner 2004 (PMID 15375552) distinguishing rodent energy waste from null human energy expenditure trials."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Orentreich[au] AND dehydroepiandrosterone AND 1984[dp]) OR (Labrie[au] AND dehydroepiandrosterone AND 1997[dp])",
+          "result_count": 6,
+          "summary": "Retrieved Orentreich et al. 1984 (PMID 6235241) on age-related DHEAS decline and Labrie et al. 1997 (PMID 9029730) on intracrinology."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0763",
+      "proposed_mechanism": "Estrogen mimics the shock phase of Selye's stress reaction (promoting LH secretion, correctable by progesterone and thyroid), while shock itself elevates blood estrogen.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "One specific component of Peat's claim is robustly confirmed in human critical care cohorts: sepsis and septic shock sharply elevate circulating estrogens (especially estrone E1 and estradiol E2) in both men and postmenopausal women, and higher ICU estradiol/estrone levels are strongly associated with illness severity and mortality ([Benassayag et al., 1984, Eur J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/6434324/); [Christeff et al., 1988, J Steroid Biochem](https://pubmed.ncbi.nlm.nih.gov/3374133/); [Christeff et al., 1992, Circ Shock](https://pubmed.ncbi.nlm.nih.gov/1623570/); [May et al., 2008, Crit Care Med](https://pubmed.ncbi.nlm.nih.gov/18090358/)). However, the remainder of Peat's thesis—that estrogen reproduces the shock phase of stress, drives elevated LH secretion, and fuels a lethal estrogen-shock vicious circle—is directly refuted by both experimental shock biology and Peat's own cited clinical paper. In Peat's own cited study ([Fourrier et al., 1994, Circ Shock](https://pubmed.ncbi.nlm.nih.gov/7895322/)), high estrogen occurred in sepsis/septic shock (not non-septic circulatory failure in men), was accompanied by DECREASED rather than increased LH and FSH, and showed NO difference between survivors and non-survivors. Moreover, decades of controlled animal trauma-hemorrhage and shock experiments demonstrate that exogenous 17beta-estradiol does NOT induce shock; rather, it is predominantly PROTECTIVE—restoring depressed cardiovascular and immune function after hemorrhage, attenuating hepatic necroptosis via GPER, and protecting against hemorrhagic-shock acute lung injury ([Chaudry et al., 2003, J Trauma](https://pubmed.ncbi.nlm.nih.gov/12768113/); [Xie et al., 2020, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/31837219/); [Li et al., 2022, J Physiol Biochem](https://pubmed.ncbi.nlm.nih.gov/34651286/)).",
+      "mechanism_rationale": "Peat's proposed causal mechanism is inverted on both axes. First, tonic elevated estrogen in shock and critical illness SUPPRESSES pituitary LH and FSH through classic hypothalamic-pituitary negative feedback—as explicitly documented in Peat's own cited source ([Fourrier et al., 1994, Circ Shock](https://pubmed.ncbi.nlm.nih.gov/7895322/)); conversely, high postmenopausal LH results from loss of ovarian estradiol negative feedback rather than from estrogen excess ([Welt et al., 2005, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/15705922/)). Second, hyperestrogenemia during human septic shock arises from cytokine- and stress-driven peripheral aromatization of adrenal and gonadal androgens (accompanied by steep falls in testosterone) and serves as a severity biomarker rather than an estrogen-driven shock-mimicking cause ([Christeff et al., 1988, J Steroid Biochem](https://pubmed.ncbi.nlm.nih.gov/3374133/); [May et al., 2008, Crit Care Med](https://pubmed.ncbi.nlm.nih.gov/18090358/)); early biochemical fractionation likewise established that natural estrone is NOT the direct cardiodepressant factor of septic shock ([Benassayag et al., 1984, Eur J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/6434324/)). Third, experimental administration of 17beta-estradiol ameliorates rather than reproduces circulatory shock pathology via estrogen-receptor and GPER signaling ([Chaudry et al., 2003, J Trauma](https://pubmed.ncbi.nlm.nih.gov/12768113/); [Li et al., 2022, J Physiol Biochem](https://pubmed.ncbi.nlm.nih.gov/34651286/)).",
+      "field_first_primary_year": 1984,
+      "field_consensus_year": 1994,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Hyperestrogenemia in human septic shock had already been established across a decade of ICU cohorts ([Benassayag et al., 1984, Eur J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/6434324/); [Christeff et al., 1988, J Steroid Biochem](https://pubmed.ncbi.nlm.nih.gov/3374133/); [Fourrier et al., 1994, Circ Shock](https://pubmed.ncbi.nlm.nih.gov/7895322/)) prior to Peat's 1995–2007 essay. Peat's overarching synthesis—that estrogen mimics Selye's shock phase, elevates LH, and perpetuates a shock-estrogen vicious circle—was contradicted at the time by Fourrier et al. (1994) itself and by protective experimental estradiol-in-shock biology ([Chaudry et al., 2003, J Trauma](https://pubmed.ncbi.nlm.nih.gov/12768113/)), and has never been adopted by endocrinology or critical care.",
+      "own_source_contradiction_note": "[SRC-1990] Fourrier et al. (1994, Circ Shock, PMID 7895322) directly contradicts Peat on both phenomenon and mechanism: high estrogen in septic shock DECREASED pituitary LH and FSH via negative feedback (opposite to Peat's claim that estrogen/shock elevates LH), occurred in sepsis/septic shock rather than non-septic circulatory failure in men, and did not differ between survivors and non-survivors.",
+      "evidence": [
+        {
+          "citation_label": "Fourrier et al., 1994, Circ Shock",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7895322/",
+          "doi": null,
+          "pmid": "7895322",
+          "pub_year": 1994,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's own cited paper: confirmed elevated E1/E2 in sepsis and septic shock, but found DECREASED LH/FSH via negative feedback and no correlation with mortality.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Benassayag et al., 1984, Eur J Clin Invest",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6434324/",
+          "doi": "10.1111/j.1365-2362.1984.tb01183.x",
+          "pmid": "6434324",
+          "pub_year": 1984,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Earliest demonstration of high E1/E2 in male septic shock (highest in non-survivors) while showing natural estrone is NOT a direct cardiodepressant factor.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Christeff et al., 1988, J Steroid Biochem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3374133/",
+          "doi": "10.1016/0022-4731(88)90254-3",
+          "pmid": "3374133",
+          "pub_year": 1988,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Confirmed 12-fold E1 and 6-fold E2 increases with 11-fold testosterone drops in fatal male septic shock, consistent with enhanced peripheral aromatization.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Christeff et al., 1992, Circ Shock",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1623570/",
+          "doi": null,
+          "pmid": "1623570",
+          "pub_year": 1992,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Serial monitoring showing E1 declines in recovering septic shock patients and rises progressively in fatal cases, with minimal gonadotropin elevation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "May et al., 2008, Crit Care Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18090358/",
+          "doi": "10.1097/01.CCM.0000292015.16171.6D",
+          "pmid": "18090358",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Prospective ICU cohort (n=301): highest vs lowest estradiol quartile had >3-fold higher mortality (29% vs 8%, P<0.001; OR 4.60 at 100 pg/mL).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Chaudry et al., 2003, J Trauma",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12768113/",
+          "doi": "10.1097/01.TA.0000064511.14322.F1",
+          "pmid": "12768113",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Reviews experimental trauma-hemorrhagic shock studies showing exogenous 17beta-estradiol restores depressed cardiovascular and immune function rather than mimicking shock.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Xie et al., 2020, Endocrinology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31837219/",
+          "doi": "10.1210/endocr/bqz031",
+          "pmid": "31837219",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Demonstrated elevated endogenous estrogen (via Est ablation) protected mice from hemorrhagic shock-induced acute lung injury in an estrogen-dependent manner.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Li et al., 2022, J Physiol Biochem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34651286/",
+          "doi": "10.1007/s13105-021-00846-5",
+          "pmid": "34651286",
+          "pub_year": 2022,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Demonstrated estradiol alleviates hemorrhagic shock/ischemia-reperfusion hepatic necroptosis and improves mitochondrial function via GPER.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Welt et al., 2005, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15705922/",
+          "doi": "10.1210/jc.2004-1985",
+          "pmid": "15705922",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Illustrates classic ovarian negative feedback: very low/absent estradiol drives postmenopausal-range LH elevation, opposite to Peat's estrogen-raises-LH claim.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Fourrier[au] AND \"Sex steroid hormones\" AND 1994[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Fourrier et al. 1994 (PMID 7895322) showing elevated E1/E2 in sepsis/septic shock with DECREASED LH/FSH and null survival difference."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(May AK[au] AND estradiol AND sepsis) OR (Dossett[au] AND estradiol AND critically) OR (Christeff[au] AND estrogens AND \"septic shock\")",
+          "result_count": 6,
+          "summary": "Retrieved Benassayag 1984 (PMID 6434324), Christeff 1988 (PMID 3374133), Christeff 1992 (PMID 1623570), and May et al. 2008 Crit Care Med (PMID 18090358)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(estradiol OR estrogen) AND (\"hemorrhagic shock\" OR \"septic shock\") AND (survival OR protective OR Chaudry)",
+          "result_count": 6,
+          "summary": "Retrieved Xie et al. 2020 (PMID 31837219) and Li et al. 2022 (PMID 34651286) confirming protective effects of estradiol in experimental shock."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(estradiol[ti] AND \"negative feedback\" AND \"luteinizing hormone\" AND postmenopausal) OR (Chaudry[au] AND \"17beta-estradiol\" AND \"hemorrhagic shock\" AND review)",
+          "result_count": 5,
+          "summary": "Retrieved Chaudry et al. 2003 J Trauma (PMID 12768113) and Welt et al. 2005 JCEM (PMID 15705922)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0785",
+      "proposed_mechanism": "Digoxin stimulates mitochondrial energy production and oxidative phosphorylation favoring glucose oxidation over fatty acid oxidation in skeletal and heart muscle, reinforcing thyroid hormone and exerting positive inotropy that secondarily slows heart rate and promotes diuresis.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Several clinical and biochemical observations in Peat's claim are confirmed by established pharmacology, whereas his metabolic-thyroid framing and endogenous-benefit extrapolation are inaccurate. Confirmed elements: (1) digoxin is indeed a positive inotropic cardiac glycoside that increases myocardial contractility and left ventricular ejection fraction, improves heart failure symptoms and exercise capacity, relieves congestion/edema, and reduces heart failure hospitalizations (RR 0.72, 95% CI 0.66–0.79, P<0.001) while having no effect on overall mortality (RR 0.99, P=0.80) in the landmark DIG randomized trial ([Digitalis Investigation Group, 1997, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/9036306/); [FDA Lanoxin Labeling, NDA020405](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=020405)); and (2) endogenous cardiotonic steroids (such as endogenous ouabain and marinobufagenin, and immunoreactive digoxin-like factors) are biosynthesized in mammals—particularly adrenal cortex—from pregnenolone/progesterone precursors ([Somogyi et al., 2004, Orv Hetil](https://pubmed.ncbi.nlm.nih.gov/15038319/); [Bagrov et al., 2009, Pharmacol Rev](https://pubmed.ncbi.nlm.nih.gov/19325075/)). However, Peat omits that digoxin has a very narrow therapeutic window with frequent cardiotoxicity and elevated serum digoxin levels linked to higher mortality ([Crane et al., 2024, Cleve Clin J Med](https://pubmed.ncbi.nlm.nih.gov/39089856/); [Hack et al., 2025, Am J Med](https://pubmed.ncbi.nlm.nih.gov/39265879/)), and endogenous cardiotonic steroids in excess promote hypertension, cardiac/renal fibrosis, preeclampsia, and congestive heart failure rather than benignly supporting thyroid metabolism ([Somogyi et al., 2004, Orv Hetil](https://pubmed.ncbi.nlm.nih.gov/15038319/); [Bagrov et al., 2009, Pharmacol Rev](https://pubmed.ncbi.nlm.nih.gov/19325075/)). Furthermore, no human or mammalian consensus shows digoxin increases skeletal-muscle mitochondrial glucose oxidation to support thyroid hormone.",
+      "mechanism_rationale": "Peat's proposed mechanism—that digoxin acts primarily by stimulating mitochondrial oxidative phosphorylation and glucose-over-fatty-acid oxidation in cardiac and skeletal muscle in support of thyroid hormone—is wrong. Official FDA clinical pharmacology and decades of cardiovascular physiology establish that ALL of digoxin's principal therapeutic and toxic actions are mediated through direct inhibition of the sarcolemmal Na+/K+-ATPase ('sodium pump'), which raises intracellular Na+, reduces Ca2+ extrusion via Na+/Ca2+ exchange, and increases sarcoplasmic intracellular Ca2+ availability to drive positive inotropy ([FDA Lanoxin Labeling, NDA020405](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=020405); [Norn & Kruse, 2004, Dan Medicinhist Arbog](https://pubmed.ncbi.nlm.nih.gov/15685783/)). Heart-rate slowing is NOT merely a passive secondary consequence of higher stroke volume; digoxin directly increases vagal/parasympathetic tone at the SA and AV nodes, reduces AV nodal conduction velocity, and sensitizes arterial baroreceptors to withdraw sympathetic outflow ([FDA Lanoxin Labeling, NDA020405](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=020405)). Even Peat's own cited endogenous-glycoside review ([Somogyi et al., 2004, Orv Hetil](https://pubmed.ncbi.nlm.nih.gov/15038319/)) attributes positive inotropy to Na+-pump inhibition and intracellular Ca2+, while his rat mitochondrial citation ([Tsyganii et al., 1982, Farmakol Toksikol](https://pubmed.ncbi.nlm.nih.gov/6459955/)) found no effect on alpha-ketoglutarate oxidative phosphorylation or cytochromes and never studied skeletal muscle, glucose vs fatty acid oxidation, or thyroid hormone. Non-pumping signaling of endogenous cardiotonic steroids via Na+/K+-ATPase (e.g., marinobufagenin activating PKC-delta/ERK/Snail) actually promotes myocardial and renal fibrosis ([Bagrov et al., 2009, Pharmacol Rev](https://pubmed.ncbi.nlm.nih.gov/19325075/); [Fedorova et al., 2009, Am J Physiol Renal Physiol](https://pubmed.ncbi.nlm.nih.gov/19176701/)).",
+      "field_first_primary_year": 1982,
+      "field_consensus_year": 1997,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Digoxin's Na+/K+-ATPase/Ca2+ inotropic mechanism, vagotonic AV-nodal slowing, clinical role in heart failure ([Digitalis Investigation Group, 1997, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/9036306/); [Eichhorn & Gheorghiade, 2002, Prog Cardiovasc Dis](https://pubmed.ncbi.nlm.nih.gov/12007081/)), and endogenous cardiotonic steroid biology ([Somogyi et al., 2004, Orv Hetil](https://pubmed.ncbi.nlm.nih.gov/15038319/); [Bagrov et al., 2009, Pharmacol Rev](https://pubmed.ncbi.nlm.nih.gov/19325075/)) were thoroughly established years before Peat's 2013–2015 essay. Peat's alternative hypothesis—that digoxin acts via mitochondrial glucose-over-fat oxidation to reinforce thyroid hormone—is idiosyncratic and never adopted by pharmacology or cardiology.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "FDA Lanoxin Labeling, NDA020405",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=020405",
+          "doi": null,
+          "pmid": null,
+          "pub_year": 2024,
+          "source_tier": "regulator_document",
+          "stance": "refutes_mechanism",
+          "notes": "Official FDA digoxin prescribing information establishing that all of digoxin's actions stem from Na+/K+-ATPase inhibition, intracellular Ca2+ elevation, parasympathetic SA/AV slowing, and baroreceptor sensitization."
+        },
+        {
+          "citation_label": "Digitalis Investigation Group, 1997, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9036306/",
+          "doi": "10.1056/NEJM199702203360801",
+          "pmid": "9036306",
+          "pub_year": 1997,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Landmark RCT (n=6,800): digoxin reduced HF hospitalizations (RR 0.72, P<0.001) without reducing overall mortality (RR 0.99, P=0.80).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bagrov et al., 2009, Pharmacol Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19325075/",
+          "doi": "10.1124/pr.108.000711",
+          "pmid": "19325075",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Authoritative review confirming mammalian endogenous cardiotonic steroids (ouabain, marinobufagenin) acting via Na+/K+-ATPase and implicated in hypertension, HF, preeclampsia, and fibrosis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Somogyi et al., 2004, Orv Hetil",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15038319/",
+          "doi": null,
+          "pmid": "15038319",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's own cited review: confirms adrenal biosynthesis from progesterone/pregnenolone but attributes inotropy to Na+-pump/Ca2+ and links high levels to hypertension and CHF.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Tsyganii et al., 1982, Farmakol Toksikol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6459955/",
+          "doi": null,
+          "pmid": "6459955",
+          "pub_year": 1982,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's cited rat study: digoxin increased myocardial phosphorylation on succinate and actomyosin ATPase, with no effect on alpha-ketoglutarate or cytochromes, and no skeletal muscle/glucose/thyroid tests.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Norn & Kruse, 2004, Dan Medicinhist Arbog",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15685783/",
+          "doi": null,
+          "pmid": "15685783",
+          "pub_year": 2004,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Historical synthesis from Withering (1785) to identification of Na+/K+-ATPase as the cardiac glycoside receptor and elevated endogenous glycosides in HF.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Eichhorn & Gheorghiade, 2002, Prog Cardiovasc Dis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12007081/",
+          "doi": "10.1053/pcad.2002.31591",
+          "pmid": "12007081",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Established pre-2013 clinical consensus on digoxin's role in systolic heart failure and atrial fibrillation rate control.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Fedorova et al., 2009, Am J Physiol Renal Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19176701/",
+          "doi": "10.1152/ajprenal.90605.2008",
+          "pmid": "19176701",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Demonstrated endogenous cardiotonic steroid marinobufagenin induces cardiac and renal fibrosis via Snail/EMT signaling.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Crane et al., 2024, Cleve Clin J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39089856/",
+          "doi": "10.3949/ccjm.91a.23105",
+          "pmid": "39089856",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Reviews digoxin's narrow therapeutic index, frequent arrhythmogenic toxicity, and association between elevated serum digoxin and higher mortality.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hack et al., 2025, Am J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39265879/",
+          "doi": "10.1016/j.amjmed.2024.08.018",
+          "pmid": "39265879",
+          "pub_year": 2025,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Expert consensus and systematic review documenting persistent clinical morbidity and mortality risks of digoxin toxicity.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "openfda_search.py",
+          "query": "openfda.brand_name:\"LANOXIN\"",
+          "result_count": 2,
+          "summary": "Retrieved official FDA Lanoxin (digoxin) labeling (NDA020405, NDA009330) detailing Na+/K+-ATPase mechanism, parasympathetic AV-nodal slowing, and HF/AF indications."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(digoxin[ti] AND (\"Na+,K+-ATPase\" OR \"sodium pump\" OR \"heart failure\" OR \"mechanism\") AND review) OR (\"Digitalis Investigation Group\" AND 1997[dp]) OR (digoxin AND \"mitochondrial\" AND \"glucose oxidation\")",
+          "result_count": 6,
+          "summary": "Retrieved DIG 1997 NEJM (PMID 9036306), Eichhorn & Gheorghiade 2002 (PMID 12007081), Crane 2024 (PMID 39089856), and Hack 2025 (PMID 39265879); zero hits for digoxin stimulating mitochondrial glucose oxidation."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Bagrov[au] AND Shapiro[au] AND Fedorova[au] AND 2009[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Bagrov et al. 2009 Pharmacol Rev (PMID 19325075) and Fedorova et al. 2009 (PMID 19176701) on endogenous cardiotonic steroids."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0806",
+      "proposed_mechanism": "Cholesterol directly binds and neutralizes hemolytic toxins (saponin, cobra poison) into innocuous compounds and confers chloroform resistance via tissue cholesteryl esters, while maintaining hepatic membrane/cell integrity and serving as precursor for brain-concentrated protective steroids.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat's composite claim combines several verified biochemical/physiological phenomena with overstated, unconfirmed, or contradicted generalizations. Confirmed elements: (1) free cholesterol directly forms hydrophobic/hydrogen-bonded complexes with plant saponins that dramatically neutralize saponin-induced hemolysis ([Wang et al., 2022, Colloids Surf B Biointerfaces](https://pubmed.ncbi.nlm.nih.gov/35306344/)); (2) neurosteroids—especially pregnenolone and DHEA—are synthesized de novo in nervous tissue independently of peripheral glands and accumulate at concentrations many-fold higher than plasma, including >=100-fold higher in human sciatic nerve ([Morfin et al., 1992, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/1386671/); [Robel et al., 1995, J Steroid Biochem Mol Biol](https://pubmed.ncbi.nlm.nih.gov/7626480/)); and (3) in a 6-week rat feeding experiment, omitting cholesterol from a semi-synthetic diet elevated serum AST/ALT relative to 2% cholesterol feeding, though 2% cholesterol simultaneously raised serum alkaline phosphatase and total cholesterol ([Laitinen et al., 1982, Int J Biochem](https://pubmed.ncbi.nlm.nih.gov/7067902/)). However, major parts of the claim fail modern scrutiny: (4) while Peat cites one 1986 male cohort finding low DHEAS linked to CVD mortality ([Barrett-Connor et al., 1986, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/2946952/)), later comprehensive reviews conclude observational data do NOT consistently support DHEAS deficiency as an independent CAD risk factor across sexes (with hyperandrogenism/elevated DHEAS often linked to adverse metabolic risk in women), even though a 2020 meta-analysis found low DHEAS associated with higher all-cause mortality in elderly cohorts ([Wu & von Eckardstein, 2003, Endocr Rev](https://pubmed.ncbi.nlm.nih.gov/12700179/); [Li et al., 2020, Ann Palliat Med](https://pubmed.ncbi.nlm.nih.gov/32921089/)); (5) dietary cholesterol is NOT essential for hepatic integrity in humans (whose livers synthesize cholesterol endogenously), and excess mitochondrial cholesterol actually impairs oxidative phosphorylation and promotes fatty liver and neurodegeneration ([Goicoechea et al., 2023, Redox Biol](https://pubmed.ncbi.nlm.nih.gov/36857930/)); and (6) puppy resistance to chloroform liver necrosis is NOT confirmed to be mediated by cholesteryl esters (the classic Johns Hopkins study attributed it to hepatic blood islands and later to sulfur/methionine and glycogen reserves, while modern toxicology proves chloroform hepatotoxicity is driven by CYP2E1/CYP2B bioactivation to phosgene; [Whipple, 1912, J Exp Med](https://pubmed.ncbi.nlm.nih.gov/19867521/); [Miller & Whipple, 1942, J Exp Med](https://pubmed.ncbi.nlm.nih.gov/19871248/); [Testai et al., 1996, J Biochem Toxicol](https://pubmed.ncbi.nlm.nih.gov/9176742/)).",
+      "mechanism_rationale": "Peat's mechanistic picture is partly accurate for saponin complexation, membrane fluidity, and steroidogenesis, but wrong on chloroform detoxification and oversimplified regarding cholesterol's universal cytoprotection. Cholesterol genuinely binds steroidal and triterpene saponins via hydrophobic and hydrogen-bonding interactions (blocking saponin pore formation in erythrocyte membranes; [Wang et al., 2022, Colloids Surf B Biointerfaces](https://pubmed.ncbi.nlm.nih.gov/35306344/)), serves as the obligatory inner-mitochondrial-membrane precursor for pregnenolone and neurosteroids ([Robel et al., 1995, J Steroid Biochem Mol Biol](https://pubmed.ncbi.nlm.nih.gov/7626480/)), and modulates hepatic microsomal membrane phospholipid composition and fluidity ([Hietanen et al., 1982, Drug Nutr Interact](https://pubmed.ncbi.nlm.nih.gov/6926835/)). Conversely, chloroform hepatotoxicity is mediated by cytochrome P450 (CYP2E1 at low concentrations, CYP2B1/2 at high concentrations) oxidative bioactivation to phosgene and covalent lipid/protein adduct formation rather than depletion of tissue cholesteryl esters, and hepatic protection depends on sulfur-containing amino acids/glutathione (methionine, cysteine) and glycogen ([Testai et al., 1996, J Biochem Toxicol](https://pubmed.ncbi.nlm.nih.gov/9176742/); [Miller & Whipple, 1942, J Exp Med](https://pubmed.ncbi.nlm.nih.gov/19871248/)). Moreover, supraphysiological mitochondrial cholesterol loading depletes mitochondrial glutathione, oxidizes cardiolipin, disrupts respiratory supercomplexes, and accelerates hepatotoxicity and Alzheimer's pathology rather than exerting uniform cytoprotection ([Goicoechea et al., 2023, Redox Biol](https://pubmed.ncbi.nlm.nih.gov/36857930/)).",
+      "field_first_primary_year": 1912,
+      "field_consensus_year": 1995,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "All confirmed components of Peat's 1986–2007 claim drew directly on established earlier biochemistry and physiology: cholesterol-saponin complexation was classic early-20th-century lipid chemistry, rat cholesterol-diet hepatic membrane shifts were published in 1982 ([Laitinen et al., 1982, Int J Biochem](https://pubmed.ncbi.nlm.nih.gov/7067902/)), male DHEAS-CVD observational data appeared in 1986 ([Barrett-Connor et al., 1986, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/2946952/)), and de novo nervous-system neurosteroid accumulation was established by Baulieu's group in the 1980s–1995 ([Morfin et al., 1992, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/1386671/); [Robel et al., 1995, J Steroid Biochem Mol Biol](https://pubmed.ncbi.nlm.nih.gov/7626480/)). Meanwhile, chloroform bioactivation via CYP2E1/phosgene ([Testai et al., 1996, J Biochem Toxicol](https://pubmed.ncbi.nlm.nih.gov/9176742/)) and inconsistent DHEAS-CAD epidemiology ([Wu & von Eckardstein, 2003, Endocr Rev](https://pubmed.ncbi.nlm.nih.gov/12700179/)) had already superseded Peat's textbook chloroform/DHEAS claims before his 2007 Wayback date.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Wang et al., 2022, Colloids Surf B Biointerfaces",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35306344/",
+          "doi": "10.1016/j.colsurfb.2022.112448",
+          "pmid": "35306344",
+          "pub_year": 2022,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Confirms equimolar cholesterol-saponin binding via hydrophobic and hydrogen-bonding forces markedly suppresses saponin hemolysis and organ toxicity.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Morfin et al., 1992, Proc Natl Acad Sci U S A",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1386671/",
+          "doi": "10.1073/pnas.89.15.6790",
+          "pmid": "1386671",
+          "pub_year": 1992,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Mass-spectrometric confirmation that pregnenolone accumulates in human nervous tissue at >=100-fold higher levels than plasma, citing prior rat brain oligodendrocyte synthesis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Robel et al., 1995, J Steroid Biochem Mol Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7626480/",
+          "doi": "10.1016/0960-0760(95)00074-a",
+          "pmid": "7626480",
+          "pub_year": 1995,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Establishes de novo cerebral biosynthesis and accumulation of pregnenolone, DHEA, and progesterone independent of adrenal/gonadal glands.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Laitinen et al., 1982, Int J Biochem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7067902/",
+          "doi": "10.1016/0020-711x(82)90145-8",
+          "pmid": "7067902",
+          "pub_year": 1982,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's cited ref [76]: cholesterol-free rat diet raised AST/ALT vs 2% cholesterol, but 2% cholesterol also kept alkaline phosphatase elevated throughout.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hietanen et al., 1982, Drug Nutr Interact",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6926835/",
+          "doi": null,
+          "pmid": "6926835",
+          "pub_year": 1982,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Companion study by the same group confirming dietary cholesterol alters hepatic microsomal phospholipids, fatty acids, and membrane fluidity.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Barrett-Connor et al., 1986, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2946952/",
+          "doi": "10.1056/NEJM198612113152405",
+          "pmid": "2946952",
+          "pub_year": 1986,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Peat's cited ref [1]: 12-year prospective cohort of 242 older men linking lower DHEAS to higher CVD and all-cause mortality.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Wu & von Eckardstein, 2003, Endocr Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12700179/",
+          "doi": "10.1210/er.2001-0025",
+          "pmid": "12700179",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Comprehensive review concluding observational studies do NOT support DHEAS deficiency as a consistent CAD risk factor and do not justify DHEA for CHD prevention.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Li et al., 2020, Ann Palliat Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32921089/",
+          "doi": "10.21037/apm-20-441",
+          "pmid": "32921089",
+          "pub_year": 2020,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Meta-analysis of longitudinal elderly cohorts evaluating mixed/modest links between low circulating DHEAS and all-cause/CVD mortality.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Whipple, 1912, J Exp Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19867521/",
+          "doi": "10.1084/jem.15.3.259",
+          "pmid": "19867521",
+          "pub_year": 1912,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Landmark Johns Hopkins study documenting puppy resistance to chloroform necrosis during weeks 1-3 of life, attributing it to hepatic hematopoietic blood islands rather than cholesteryl esters.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Miller & Whipple, 1942, J Exp Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19871248/",
+          "doi": "10.1084/jem.76.5.421",
+          "pmid": "19871248",
+          "pub_year": 1942,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Demonstrated hepatic sulfur/methionine (and cysteine+choline) protects dogs against chloroform liver necrosis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Testai et al., 1996, J Biochem Toxicol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9176742/",
+          "doi": "10.1002/(SICI)1522-7146(1996)11:6<305::AID-JBT6>3.0.CO;2-O",
+          "pmid": "9176742",
+          "pub_year": 1996,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Establishes CYP2E1 and CYP2B1/2 oxidative bioactivation of chloroform to toxic phosgene adducts as the actual mechanism of chloroform hepatotoxicity.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Goicoechea et al., 2023, Redox Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36857930/",
+          "doi": "10.1016/j.redox.2023.102643",
+          "pmid": "36857930",
+          "pub_year": 2023,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Reviews evidence that excess mitochondrial cholesterol depletes mitochondrial GSH, impairs oxidative phosphorylation, and promotes liver disease and neurodegeneration.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(saponin[ti] AND cholesterol AND hemolysis) OR (\"cobra venom\" AND cholesterol AND hemolysis) OR (neurosteroids AND pregnenolone AND brain AND serum AND concentration)",
+          "result_count": 6,
+          "summary": "Retrieved Wang et al. 2022 (PMID 35306344) confirming cholesterol-saponin complexation reduces hemolysis."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Corpechot[au] AND Baulieu[au] AND pregnenolone AND brain) OR (chloroform[ti] AND hepatotoxicity AND phosgene AND CYP2E1)",
+          "result_count": 6,
+          "summary": "Retrieved Morfin et al. 1992 PNAS (PMID 1386671), Robel et al. 1995 (PMID 7626480), and Testai et al. 1996 (PMID 9176742)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"dehydroepiandrosterone sulfate\" OR DHEAS) AND (\"cardiovascular\" OR \"mortality\") AND (\"meta-analysis\" OR \"prospective\") AND (women OR men)",
+          "result_count": 5,
+          "summary": "Retrieved Wu & von Eckardstein 2003 Endocr Rev (PMID 12700179) and Li et al. 2020 meta-analysis (PMID 32921089)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Whipple[au] AND chloroform AND pups) OR (Laitinen[au] AND \"Int J Biochem\"[ta] AND 1982[dp])",
+          "result_count": 4,
+          "summary": "Retrieved Whipple 1912 (PMID 19867521), Miller & Whipple 1942 (PMID 19871248), and Laitinen et al. 1982 (PMID 7067902)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0845",
+      "proposed_mechanism": "Relative hyperthermia mobilizes free fatty acids (already elevated by estrogen) that inactivate the mitochondrial respiratory chain, while excitants estrogen and cortisol dissipate cytoplasmic/water-protein internal structure ('melting' readiness to work, opposite to progesterone's structure-building effect), leaving MS nerves in a pre-fatigued state whose conduction worsens upon warming.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "The foundational clinical phenomenon Peat describes—impaired thermoregulation and paradoxical heat intolerance in multiple sclerosis (Uhthoff's phenomenon), wherein 60–80% of MS patients experience transient worsening of neurologic symptoms and slowed/blocked nerve conduction with mild temperature increases compared with cooler temperatures—is firmly confirmed ([Davis et al., 2010, J Appl Physiol](https://pubmed.ncbi.nlm.nih.gov/20671034/); [Frohman et al., 2013, Nat Rev Neurol](https://pubmed.ncbi.nlm.nih.gov/23732530/); [Davis et al., 2018, Handb Clin Neurol](https://pubmed.ncbi.nlm.nih.gov/30459034/)). However, Peat's endocrine and therapeutic claims—that estrogen worsens MS nerve function and that sodium, ATP, CO2, progesterone, magnesium, and gradual thyroid hormone reverse MS conduction defects—are contradicted by human clinical studies and randomized trials. In the landmark PRIMS prospective multicenter study (269 pregnancies in 254 women with MS), the third trimester of pregnancy—when circulating estrogens (especially estriol and estradiol) and progesterone are at their physiological peak—produced a ~70% REDUCTION in MS relapse rate (0.7 to 0.2 relapses/year, P<0.001), followed by a postpartum rebound (1.2/year, P<0.001) when estrogen and progesterone plummet ([Confavreux et al., 1998, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/9682040/)). Moreover, in a phase 2 randomized placebo-controlled trial (n=164 women with relapsing-remitting MS), oral estriol (8 mg/day) added to glatiramer acetate REDUCED annualized relapse rates (0.25 vs 0.37/year; adjusted rate ratio 0.63, P=0.077 meeting its prespecified phase 2 threshold) and shifted immune responses from Th1 to Th2, directly contradicting Peat's premise that estrogen degrades MS neurology ([Voskuhl et al., 2016, Lancet Neurol](https://pubmed.ncbi.nlm.nih.gov/26621682/); [Soldan et al., 2003, J Immunol](https://pubmed.ncbi.nlm.nih.gov/14634144/)). Conversely, no clinical RCT validates Peat's sodium/ATP/CO2/progesterone/thyroid protocol for Uhthoff's phenomenon (current clinical countermeasures are cooling/precooling and potassium-channel blockade such as dalfampridine).",
+      "mechanism_rationale": "Peat's biophysical and metabolic mechanism—that Uhthoff's phenomenon arises from hyperthermia-mobilized free fatty acids inhibiting mitochondrial respiration plus estrogen/cortisol 'melting' cytoplasmic water-protein structure into a pre-fatigued state—is wrong. Classic single-fiber electrophysiology and Hodgkin-Huxley cable modeling established in 1973–1974 that heat-induced conduction block in MS is a direct biophysical consequence of axonal DEMYELINATION: loss of the myelin sheath increases internodal membrane capacitance and current leakage, severely lowering the 'safety factor' for action-potential propagation; raising temperature accelerates voltage-gated sodium-channel inactivation kinetics and shortens action-potential duration, causing the reduced depolarizing current to fall below threshold and triggering reversible conduction block ([Rasminsky, 1973, Arch Neurol](https://pubmed.ncbi.nlm.nih.gov/4696011/); [Schauf & Davis, 1974, J Neurol Neurosurg Psychiatry](https://pubmed.ncbi.nlm.nih.gov/4362242/); [Smith, 2006, Rev Prat](https://pubmed.ncbi.nlm.nih.gov/16948217/); [Frohman et al., 2013, Nat Rev Neurol](https://pubmed.ncbi.nlm.nih.gov/23732530/)). Furthermore, CNS lesions in hypothalamic/autonomic thermoregulatory tracts impair eccrine sweating and heat dissipation ([Davis et al., 2018, Handb Clin Neurol](https://pubmed.ncbi.nlm.nih.gov/30459034/)), and note that Peat's own cited mitochondrial paper (Ludwig et al. 1978, PMID 720600, abstract unretrievable) studied isolated submitochondrial particles in vitro, not demyelinated CNS axons. Notably, Schauf & Davis (1974) calculated that lowering extracellular Ca2+ or raising pH (which is OPPOSITE to raising CO2/acidosis) can improve conduction in demyelinated axons.",
+      "field_first_primary_year": 1973,
+      "field_consensus_year": 1974,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Both the clinical phenomenon of MS heat intolerance (Uhthoff, 1890) and its definitive electrophysiological mechanism—temperature-dependent conduction block due to reduced safety factor and accelerated Na+-channel inactivation in demyelinated axons ([Rasminsky, 1973, Arch Neurol](https://pubmed.ncbi.nlm.nih.gov/4696011/); [Schauf & Davis, 1974, J Neurol Neurosurg Psychiatry](https://pubmed.ncbi.nlm.nih.gov/4362242/))—as well as the protective effect of high-estrogen third-trimester pregnancy on MS ([Confavreux et al., 1998, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/9682040/)) had been established years to decades BEFORE Peat's 2000–2009 essay proposed FFA-mitochondrial inhibition and cytoplasmic-structure 'melting.'",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Rasminsky, 1973, Arch Neurol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/4696011/",
+          "doi": "10.1001/archneur.1973.00490230023001",
+          "pmid": "4696011",
+          "pub_year": 1973,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Landmark single-fiber electrophysiology proving modest temperature elevation reversibly blocks conduction specifically in demyelinated axons.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Schauf & Davis, 1974, J Neurol Neurosurg Psychiatry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/4362242/",
+          "doi": "10.1136/jnnp.37.2.152",
+          "pmid": "4362242",
+          "pub_year": 1974,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Biophysical Hodgkin-Huxley model demonstrating demyelination alone explains heat-induced conduction block in MS (and showing increased pH, opposite to CO2 acidosis, restores conduction).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Frohman et al., 2013, Nat Rev Neurol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23732530/",
+          "doi": "10.1038/nrneurol.2013.98",
+          "pmid": "23732530",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Modern review confirming Uhthoff's phenomenon in MS is driven by ion-channel conduction modifications in demyelinated axons plus thermoregulatory impairment.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Davis et al., 2010, J Appl Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20671034/",
+          "doi": "10.1152/japplphysiol.00460.2010",
+          "pmid": "20671034",
+          "pub_year": 2010,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Confirms autonomic thermoregulatory dysfunction, impaired eccrine sweating, and heat-triggered motor fatigue in MS.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Davis et al., 2018, Handb Clin Neurol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30459034/",
+          "doi": "10.1016/B978-0-444-64074-1.00042-2",
+          "pmid": "30459034",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Documents that 60-80% of MS patients exhibit heat intolerance due to demyelinated axonal conduction block and central autonomic lesions.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Smith, 2006, Rev Prat",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16948217/",
+          "doi": null,
+          "pmid": "16948217",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Reviews demyelination, sodium-channel redistribution, Uhthoff conduction vulnerability, and chronic axonal transection in MS.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Confavreux et al., 1998, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9682040/",
+          "doi": "10.1056/NEJM199807303390501",
+          "pmid": "9682040",
+          "pub_year": 1998,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "PRIMS study (n=254 women, 269 pregnancies): MS relapse rates fell sharply in high-estrogen/progesterone third trimester (0.7 to 0.2/yr, P<0.001) and rebounded postpartum.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Voskuhl et al., 2016, Lancet Neurol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26621682/",
+          "doi": "10.1016/S1474-4422(15)00322-1",
+          "pmid": "26621682",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Phase 2 double-blind RCT (n=164): oral estriol 8 mg/day reduced MS relapse rate vs placebo (0.25 vs 0.37/yr, RR 0.63), contradicting Peat's claim that estrogen degrades MS.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Soldan et al., 2003, J Immunol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14634144/",
+          "doi": "10.4049/jimmunol.171.11.6267",
+          "pmid": "14634144",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Demonstrated oral estriol in MS patients reduced MRI enhancing lesions and shifted PBMCs from Th1 (TNF-alpha) to Th2 (IL-5, IL-10) cytokines.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"Uhthoff\" OR \"heat sensitivity\" OR \"temperature\") AND \"multiple sclerosis\" AND (\"conduction block\" OR \"sodium channels\" OR \"demyelinated\")",
+          "result_count": 6,
+          "summary": "Retrieved Davis 2010 (PMID 20671034), Davis 2018 (PMID 30459034), and Smith 2006 (PMID 16948217)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Rasminsky[au] AND 1973[dp] AND temperature) OR (Schauf[au] AND Davis[au] AND 1974[dp] AND demyelinated) OR (Frohman[au] AND Uhthoff AND 2013[dp])",
+          "result_count": 3,
+          "summary": "Retrieved Rasminsky 1973 (PMID 4696011), Schauf & Davis 1974 (PMID 4362242), and Frohman et al. 2013 Nat Rev Neurol (PMID 23732530)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Voskuhl[au] AND estriol AND \"multiple sclerosis\" AND randomized) OR (Confavreux[au] AND pregnancy AND \"multiple sclerosis\" AND 1998[dp])",
+          "result_count": 4,
+          "summary": "Retrieved Confavreux et al. 1998 NEJM (PMID 9682040), Soldan et al. 2003 (PMID 14634144), and Voskuhl et al. 2016 Lancet Neurol (PMID 26621682)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0849",
+      "proposed_mechanism": "Oligodendrocytes surround deteriorating neurons to supply pregnenolone and degenerate into mucoid amyloid-staining senile plaques when brain pregnenolone production fails prematurely (while thyroid/myelination remains intact, unlike in MS), with vitamin A deficiency both blocking steroidogenesis and driving excessive amyloid protein formation.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "animal_in_vivo",
+      "confidence": "high",
+      "phenomenon_rationale": "Modern neurobiology reveals a striking split in Peat's Alzheimer's disease (AD) thesis: several empirical associations he highlighted have genuine biological support—including an unexpected 2024 oligodendrocyte breakthrough—yet his overarching neuropathological equivalence and MS comparison are inaccurate. Confirmed or partially supported observations: (1) remarkably, two independent 2024 cell-type-specific Bace1-knockout studies in humanized APP knock-in mice proved that OLIGODENDROCYTES genuinely produce amyloid-beta (Aβ) and contribute ~29–33% of cortical and hippocampal plaque burden alongside excitatory neurons (though neurons are still required for rapid plaque seeding; [Sasmita et al., 2024, Nat Neurosci](https://pubmed.ncbi.nlm.nih.gov/39103558/); [Ishii et al., 2024, Mol Neurodegener](https://pubmed.ncbi.nlm.nih.gov/39548583/)); (2) GC/MS measurements of post-mortem human AD brains show generally lower brain neurosteroid concentrations inversely correlated with Aβ and phospho-tau burden ([Schumacher et al., 2003, Prog Neurobiol](https://pubmed.ncbi.nlm.nih.gov/14611864/)); (3) marginal or severe vitamin A deficiency exacerbates Aβ40/Aβ42 accumulation, neuritic plaques, and memory deficits in AD mouse models ([Reinhardt et al., 2016, Curr Alzheimer Res](https://pubmed.ncbi.nlm.nih.gov/27335034/); [Zeng et al., 2017, Acta Neuropathol](https://pubmed.ncbi.nlm.nih.gov/28130638/)); and (4) adults with Down syndrome indeed develop virtually universal AD-type Aβ plaque and tangle neuropathology by age 40 ([Lott & Head, 2019, Nat Rev Neurol](https://pubmed.ncbi.nlm.nih.gov/30733618/)). However, Peat's claims that AD is essentially non-specific generalized atrophy equivalent to boxers' dementia, slow-virus/prion disease, and X-ray injury, and that MS has 'no defects in the nerve cells themselves,' are refuted: AD has distinct diagnostic neuropathology (extracellular Aβ plaques + intraneuronal Braak-staged tau neurofibrillary tangles; [Trejo-Lopez et al., 2022, Neurotherapeutics](https://pubmed.ncbi.nlm.nih.gov/34729690/)), whereas boxers'/athletes' CTE is primarily a focal perivascular tauopathy ([McKee et al., 2013, Brain](https://pubmed.ncbi.nlm.nih.gov/23208308/)), Down syndrome AD is driven specifically by chromosome-21 APP gene triplication ([Lott & Head, 2019, Nat Rev Neurol](https://pubmed.ncbi.nlm.nih.gov/30733618/)), and MS involves pervasive chronic axonal transection and neuronal loss ([Smith, 2006, Rev Prat](https://pubmed.ncbi.nlm.nih.gov/16948217/)). Note that both of Peat's historical sources (Hiroisi & Lee 1936; Lowenberg-Scharenberg & Bassett 1950) lacked retrievable primary text.",
+      "mechanism_rationale": "Peat's proposed causal mechanism—that senile plaques are translucent 'mucoid' remnants of degenerating oligodendrocytes clustering around neurons to supply pregnenolone after premature cerebral pregnenolone failure (with vitamin A deficiency blocking steroidogenesis)—is wrong. Molecular neurobiology proved in the 1980s that senile plaques are extracellular fibrils of 40–42 amino-acid amyloid-beta (Aβ) peptides generated by sequential enzymatic proteolysis of transmembrane amyloid precursor protein (APP) by beta-secretase (BACE1) and gamma-secretase ([Glenner & Wong, 1984, Biochem Biophys Res Commun](https://pubmed.ncbi.nlm.nih.gov/6375662/); [O'Brien & Wong, 2011, Annu Rev Neurosci](https://pubmed.ncbi.nlm.nih.gov/21456963/); [Hur, 2022, Exp Mol Med](https://pubmed.ncbi.nlm.nih.gov/35396575/)). Even where oligodendrocytes contribute to plaque load in 2024 mouse studies, they do so via enzymatic APP/BACE1 cleavage secreting Aβ peptides—NOT by physically degenerating into mucoid amyloid corpses while failing to deliver pregnenolone ([Sasmita et al., 2024, Nat Neurosci](https://pubmed.ncbi.nlm.nih.gov/39103558/); [Ishii et al., 2024, Mol Neurodegener](https://pubmed.ncbi.nlm.nih.gov/39548583/)). Likewise, where vitamin A deficiency increases Aβ in rodent models, it acts via reduced retinoic acid receptor (RAR) transcription of non-amyloidogenic alpha-secretase ADAM10 and increased BACE1 expression—not via blocked pregnenolone synthesis ([Reinhardt et al., 2016, Curr Alzheimer Res](https://pubmed.ncbi.nlm.nih.gov/27335034/); [Zeng et al., 2017, Acta Neuropathol](https://pubmed.ncbi.nlm.nih.gov/28130638/)). Finally, Down syndrome AD pathology reflects trisomy-21 overexpression of the APP gene rather than nonspecific accelerated aging ([Lott & Head, 2019, Nat Rev Neurol](https://pubmed.ncbi.nlm.nih.gov/30733618/)).",
+      "field_first_primary_year": 1984,
+      "field_consensus_year": 2011,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "The biochemical identity of Alzheimer's amyloid-beta protein ([Glenner & Wong, 1984, Biochem Biophys Res Commun](https://pubmed.ncbi.nlm.nih.gov/6375662/)) and its origin from APP proteolytic cleavage ([O'Brien & Wong, 2011, Annu Rev Neurosci](https://pubmed.ncbi.nlm.nih.gov/21456963/)) were established well before Peat's 1993–2013 essay revived Hiroisi & Lee's 1936 mucoid-oligodendrocyte hypothesis. Although 2024 genetic studies unexpectedly revealed that oligodendrocytes enzymatically generate ~30% of Aβ plaques alongside neurons ([Sasmita et al., 2024, Nat Neurosci](https://pubmed.ncbi.nlm.nih.gov/39103558/)), mainstream neuroscience never adopted Peat's mucoid-degeneration, premature-pregnenolone-failure, or vitamin-A-steroidogenesis model of AD.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Glenner & Wong, 1984, Biochem Biophys Res Commun",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6375662/",
+          "doi": "10.1016/s0006-291x(84)80190-4",
+          "pmid": "6375662",
+          "pub_year": 1984,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Landmark purification and amino-acid sequencing of the beta-pleated-sheet amyloid protein (Aβ) in Alzheimer's disease.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "O'Brien & Wong, 2011, Annu Rev Neurosci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21456963/",
+          "doi": "10.1146/annurev-neuro-061010-113613",
+          "pmid": "21456963",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Establishes consensus molecular mechanism of extracellular Aβ senile plaque formation via BACE1 and gamma-secretase proteolysis of APP.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hur, 2022, Exp Mol Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35396575/",
+          "doi": "10.1038/s12276-022-00754-8",
+          "pmid": "35396575",
+          "pub_year": 2022,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Reviews beta-secretase and gamma-secretase proteolytic generation of Aβ peptides forming senile plaques in AD.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Sasmita et al., 2024, Nat Neurosci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39103558/",
+          "doi": "10.1038/s41593-024-01730-3",
+          "pmid": "39103558",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Cell-type-specific Bace1 knockout in APPNLGF mice proves oligodendrocytes produce Aβ and contribute to plaque burden alongside excitatory neurons (via APP/BACE1, not mucoid degeneration).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ishii et al., 2024, Mol Neurodegener",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39548583/",
+          "doi": "10.1186/s13024-024-00759-z",
+          "pmid": "39548583",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Oligodendrocyte-specific Bace1 deletion reduced hippocampal plaques by ~33% and cortical plaques by ~29% in AD knock-in mice.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Schumacher et al., 2003, Prog Neurobiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14611864/",
+          "doi": "10.1016/j.pneurobio.2003.09.004",
+          "pmid": "14611864",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Reports GC/MS post-mortem brain data showing generally reduced neurosteroid levels in AD regions negatively correlated with phospho-tau and Aβ.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Reinhardt et al., 2016, Curr Alzheimer Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27335034/",
+          "doi": "10.2174/1567205013666160603002105",
+          "pmid": "27335034",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Demonstrated vitamin A deficiency increases Aβ in mice and retinoic acid rescue reduces Aβ by upregulating alpha-secretase ADAM10 (not steroidogenesis).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Zeng et al., 2017, Acta Neuropathol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28130638/",
+          "doi": "10.1007/s00401-017-1669-y",
+          "pmid": "28130638",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Showed marginal vitamin A deficiency increases BACE1-mediated Aβ plaques and cognitive deficits in AD model mice.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lott & Head, 2019, Nat Rev Neurol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30733618/",
+          "doi": "10.1038/s41582-018-0132-6",
+          "pmid": "30733618",
+          "pub_year": 2019,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Confirms near-universal AD neuropathology by age 40 in Down syndrome due specifically to chromosome-21 APP gene triplication.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Trejo-Lopez et al., 2022, Neurotherapeutics",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34729690/",
+          "doi": "10.1007/s13311-021-01146-y",
+          "pmid": "34729690",
+          "pub_year": 2022,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Defines specific Thal/Braak/CERAD AD neuropathology as distinct from CTE, LATE, and vascular/other dementias.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "McKee et al., 2013, Brain",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23208308/",
+          "doi": "10.1093/brain/aws307",
+          "pmid": "23208308",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Characterizes CTE in boxers/athletes as a distinct progressive perivascular tauopathy rather than identical to AD senile-plaque pathology.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Smith, 2006, Rev Prat",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16948217/",
+          "doi": null,
+          "pmid": "16948217",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Refutes Peat's claim that MS involves no defects in nerve cells themselves, documenting chronic axonal transection and neuronal loss.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Glenner[au] AND Wong[au] AND 1984[dp] AND Alzheimer) OR (oligodendrocytes[ti] AND \"amyloid\" AND \"Alzheimer\" AND 2024[dp])",
+          "result_count": 6,
+          "summary": "Retrieved Glenner & Wong 1984 (PMID 6375662), Sasmita et al. 2024 Nat Neurosci (PMID 39103558), and Ishii et al. 2024 Mol Neurodegener (PMID 39548583)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Weill-Engerer[au] AND neurosteroids AND Alzheimer) OR (\"vitamin A deficiency\" AND \"amyloid\" AND \"Alzheimer\")",
+          "result_count": 5,
+          "summary": "Retrieved Schumacher et al. 2003 (PMID 14611864), Reinhardt et al. 2016 (PMID 27335034), and Zeng et al. 2017 Acta Neuropathol (PMID 28130638)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"Down syndrome\" AND \"APP\" AND \"chromosome 21\" AND \"Alzheimer\" AND review) OR (\"chronic traumatic encephalopathy\" AND tau AND amyloid)",
+          "result_count": 7,
+          "summary": "Retrieved Lott & Head 2019 (PMID 30733618), Trejo-Lopez et al. 2022 (PMID 34729690), and McKee et al. 2013 Brain (PMID 23208308)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0886",
+      "proposed_mechanism": "Vitamin A directly antagonizes estrogen's proliferative stimulation of glandular epithelial cells.",
+      "phenomenon_status": "refuted",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat's thesis—that vitamin A universally antagonizes estrogen to restrain glandular epithelial proliferation and that vitamin A supplementation helps prevent prostate hypertrophy, prostate cancer, and estrogen-linked breast neoplasia—is directly refuted by large human cohorts, phase III chemoprevention trials, and Peat's own cited experimental paper. First, in Peat's own cited study ([Boettger-Tong & Stancel, 1995, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/7789323/)), all-trans-retinoic acid did NOT inhibit estrogen-induced proliferation of uterine luminal epithelial cells (inhibiting only stromal and myometrial cells), negating Peat's assertion that vitamin A restrains epithelial proliferation 'wherever it has been tested.' Second, directly contradicting Peat's prostate cancer prevention recommendation, the largest prospective retinol cohort (ATBC, n=29,104 men, 2,041 prostate cancer cases) found that HIGHER serum retinol was associated with significantly ELEVATED prostate cancer risk (highest vs lowest quintile HR 1.19, 95% CI 1.03–1.36, P-trend=0.009; sustained high exposure HR 1.31, 95% CI 1.08–1.59; [Mondul et al., 2011, Am J Epidemiol](https://pubmed.ncbi.nlm.nih.gov/21389041/)), a finding replicated in an international pooled individual-participant analysis of 15 prospective studies (11,239 cases, 18,541 controls: highest vs lowest fifth retinol OR 1.13, 95% CI 1.04–1.22, P-trend=0.015; [Key et al., 2015, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/26447150/); [Mondul et al., 2017, World J Urol](https://pubmed.ncbi.nlm.nih.gov/27339624/)). Third, in randomized human chemoprevention trials, high-dose vitamin A (25,000 IU retinyl palmitate) plus beta-carotene in CARET (n=18,314) had NO protective effect against prostate or other cancers and significantly INCREASED lung cancer (RR 1.28, P=0.02) and all-cause mortality (RR 1.17; [Omenn et al., 1996, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/8602180/)); the phase III fenretinide RCT in 2,972 women with early breast cancer showed NO overall reduction in contralateral (P=0.642) or ipsilateral (P=0.177) second breast cancers—with an adverse trend in postmenopausal women ([Veronesi et al., 1999, J Natl Cancer Inst](https://pubmed.ncbi.nlm.nih.gov/10547391/))—and a 2018 meta-analysis of 19,450 breast cancer cases found retinol intake had NO effect on breast cancer survival ([He et al., 2018, Clin Breast Cancer](https://pubmed.ncbi.nlm.nih.gov/30190194/)).",
+      "mechanism_rationale": "Peat's mechanistic premise is partially right in narrow preclinical contexts but overgeneralized and contradicted in the very epithelial tissue he cited. Nuclear retinoic acid receptors (RAR/RXR) genuinely regulate epithelial cell differentiation and exhibit transcriptional crosstalk with estrogen receptors (ER) in specific ER-positive breast cancer cell models, where retinoids can arrest proliferation and induce differentiation—though retinoid resistance and rapid CYP26A1 catabolism frequently limit efficacy ([Tang & Gudas, 2011, Annu Rev Pathol](https://pubmed.ncbi.nlm.nih.gov/21073338/); [Wu et al., 2021, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/34389675/)). However, vitamin A does NOT universally antagonize estrogen in normal glandular epithelium: in Peat's own cited experiment ([Boettger-Tong & Stancel, 1995, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/7789323/)), all-trans-retinoic acid failed to inhibit E2-driven uterine luminal epithelial proliferation and did not alter ER ligand binding, proving strict cell-type specificity. Moreover, prostate cancer pathogenesis is primarily androgen-receptor driven rather than simple estrogenic 'epitheliosis' reversible by retinol, and higher retinol exposure correlates positively rather than inversely with prostate cancer risk ([Key et al., 2015, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/26447150/)).",
+      "field_first_primary_year": 1995,
+      "field_consensus_year": 1999,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Peat's own cited mechanistic source disproved universal epithelial antagonism in 1995 ([Boettger-Tong & Stancel, 1995, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/7789323/)), CARET demonstrated harm and zero cancer-prevention benefit from vitamin A + beta-carotene in 1996 ([Omenn et al., 1996, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/8602180/)), and the phase III fenretinide breast cancer trial reported overall null results in 1999 ([Veronesi et al., 1999, J Natl Cancer Inst](https://pubmed.ncbi.nlm.nih.gov/10547391/))—all well before Peat's verified 2013 Wayback capture (and CARET and Boettger-Tong predating even his 1998 lower bound), with ATBC and pooled cohort studies subsequently confirming higher retinol associates with elevated prostate cancer risk ([Mondul et al., 2011, Am J Epidemiol](https://pubmed.ncbi.nlm.nih.gov/21389041/); [Key et al., 2015, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/26447150/)).",
+      "own_source_contradiction_note": "[SRC-2908] Boettger-Tong & Stancel (1995, Endocrinology, PMID 7789323) directly contradicts Peat on both phenomenon and mechanism: while Peat cites it to claim estrogen-vitamin A antagonism in controlling epithelial proliferation 'is clear wherever it has been tested,' the paper explicitly demonstrated that all-trans-retinoic acid did NOT inhibit estrogen-induced uterine luminal epithelial proliferation (inhibiting only stromal and myometrial cells) and did not alter estrogen receptor ligand binding.",
+      "evidence": [
+        {
+          "citation_label": "Boettger-Tong & Stancel, 1995, Endocrinology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7789323/",
+          "doi": "10.1210/endo.136.7.7789323",
+          "pmid": "7789323",
+          "pub_year": 1995,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Peat's own cited study: ATRA inhibited E2-induced stromal/myometrial proliferation in rat uterus but explicitly DID NOT inhibit luminal epithelial proliferation or change ER binding.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Mondul et al., 2011, Am J Epidemiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21389041/",
+          "doi": "10.1093/aje/kwq429",
+          "pmid": "21389041",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "ATBC prospective cohort (n=29,104 men, 2,041 cases): higher serum retinol was associated with HIGHER prostate cancer risk (Q5 vs Q1 HR 1.19; sustained high HR 1.31).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Key et al., 2015, Am J Clin Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26447150/",
+          "doi": "10.3945/ajcn.115.114306",
+          "pmid": "26447150",
+          "pub_year": 2015,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Pooled analysis of 15 prospective studies (11,239 cases, 18,541 controls): circulating retinol was positively associated with overall prostate cancer risk (OR 1.13, P-trend=0.015).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Mondul et al., 2017, World J Urol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27339624/",
+          "doi": "10.1007/s00345-016-1878-3",
+          "pmid": "27339624",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Review summarizing prospective cohort and trial evidence linking higher circulating retinol and beta-carotene supplementation to elevated prostate cancer risk.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Omenn et al., 1996, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8602180/",
+          "doi": "10.1056/NEJM199605023341802",
+          "pmid": "8602180",
+          "pub_year": 1996,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "CARET RCT (n=18,314): 25,000 IU/day vitamin A + 30 mg beta-carotene stopped early for excess lung cancer (RR 1.28) and all-cause mortality (RR 1.17) with no benefit for other cancers.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Veronesi et al., 1999, J Natl Cancer Inst",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10547391/",
+          "doi": "10.1093/jnci/91.21.1847",
+          "pmid": "10547391",
+          "pub_year": 1999,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Phase III RCT (n=2,972 women): 5 years of vitamin A analog fenretinide did not significantly reduce contralateral or ipsilateral second breast cancers overall (adverse trend in postmenopausal women).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "He et al., 2018, Clin Breast Cancer",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30190194/",
+          "doi": "10.1016/j.clbc.2018.07.025",
+          "pmid": "30190194",
+          "pub_year": 2018,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Meta-analysis of 10 studies (19,450 breast cancer cases): retinol intake had no significant effect on breast cancer survival.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Tang & Gudas, 2011, Annu Rev Pathol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21073338/",
+          "doi": "10.1146/annurev-pathol-011110-130303",
+          "pmid": "21073338",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Reviews nuclear RAR-mediated epithelial differentiation and ER signaling crosstalk in breast cancer models, alongside clinical limitations from retinoid resistance.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Wu et al., 2021, Proc Natl Acad Sci U S A",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34389675/",
+          "doi": "10.1073/pnas.2104162118",
+          "pmid": "34389675",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Documents strong CYP26A1-mediated retinoic acid inactivation in triple-negative breast cancer, illustrating complex retinoid metabolism in malignancies.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Boettger-Tong[au] AND Stancel[au] AND 1995[dp]",
+          "result_count": 3,
+          "summary": "Retrieved Peat's cited paper (PMID 7789323) showing ATRA did NOT inhibit estrogen-induced uterine luminal epithelial proliferation."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Key TJ[au] AND retinol AND \"prostate cancer\" AND pooled) OR (Mondul[au] AND retinol AND \"prostate cancer\" AND 2011[dp])",
+          "result_count": 2,
+          "summary": "Retrieved Mondul et al. 2011 AJE (PMID 21389041) and Key et al. 2015 AJCN 15-study pooled analysis (PMID 26447150)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Omenn GS[au] AND 1996[dp] AND \"N Engl J Med\"[ta]) OR (Veronesi[au] AND fenretinide AND 1999[dp]) OR (\"vitamin A\" AND \"breast cancer\" AND \"meta-analysis\")",
+          "result_count": 5,
+          "summary": "Retrieved CARET 1996 NEJM (PMID 8602180), Veronesi 1999 JNCI (PMID 10547391), and He et al. 2018 meta-analysis (PMID 30190194)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"retinoic acid\" AND estrogen AND \"breast cancer\" AND proliferation)",
+          "result_count": 5,
+          "summary": "Retrieved Tang & Gudas 2011 Annu Rev Pathol (PMID 21073338) and Wu et al. 2021 PNAS (PMID 34389675)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0904",
+      "proposed_mechanism": "Sugar/glucose and niacin suppress adrenaline and lipolytic free fatty acid release while diluting concentrated overnight blood; progesterone and thyroid oppose estrogen and prevent hypoglycemia; magnesium and glycine prevent intracellular calcium overload and hypoxic membrane porosity; vitamin E and salicylic acid reduce inflammation.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat's dietary-hormonal claim builds on a confirmed chronobiological phenomenon—the morning circadian peak (6 a.m. to noon) and winter excess of acute myocardial infarction and sudden cardiac death ([Muller et al., 1985, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/2865677/); [Tofler et al., 1987, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/3587281/); [Assanelli et al., 1997, Cardiologia](https://pubmed.ncbi.nlm.nih.gov/9340175/))—and modest cardiometabolic benefits of chronic orange juice (attributed primarily to citrus flavanones such as hesperidin lowering systolic BP, total/LDL cholesterol, and CRP in short-term surrogate-endpoint RCTs; [Alhabeeb et al., 2022, Crit Rev Food Sci Nutr](https://pubmed.ncbi.nlm.nih.gov/33350317/); [Li et al., 2022, Food Funct](https://pubmed.ncbi.nlm.nih.gov/36383179/)). However, his core clinical prescriptions and claims are unsubstantiated or directly refuted by human outcome trials: (1) NO clinical trial shows that drinking orange juice or sugar at bedtime and before arising reduces morning myocardial infarction, stroke, bleeding, edema, or cancer; (2) extended-release niacin—explicitly recommended by Peat to suppress FFA lipolysis and prevent clotting/bleeding—FAILED to reduce major vascular events (RR 0.96, P=0.29) in the 25,673-patient HPS2-THRIVE randomized trial and instead significantly INCREASED serious bleeding (+0.7 percentage points, P<0.001) and diabetes disturbances (+3.7 percentage points, P<0.001; [HPS2-THRIVE Collaborative Group, 2014, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/25014686/)); (3) acute glucose ingestion (30 g) in healthy human volunteers had NO antiplatelet/antithrombotic benefit ([Witkowski et al., 2024, Arterioscler Thromb Vasc Biol](https://pubmed.ncbi.nlm.nih.gov/39114916/)), whereas elevated post-MI blood glucose alongside adrenaline was associated with HIGHER in vivo platelet activation ([Oswald et al., 1988, Br Heart J](https://pubmed.ncbi.nlm.nih.gov/2969254/)); and (4) no controlled human study substantiates Peat's uncited claim that running before breakfast causes blood-cell chromosomal breakage prevented by eating breakfast (strenuous endurance exercise produces transient, non-accumulating oxidative DNA strand breaks, while habitual running upregulates lymphocyte antioxidant and DNA-repair enzymes; [Okamura et al., 1997, Free Radic Res](https://pubmed.ncbi.nlm.nih.gov/9212344/); [Reichhold et al., 2009, Free Radic Res](https://pubmed.ncbi.nlm.nih.gov/19591014/); [Siu et al., 2011, Exp Physiol](https://pubmed.ncbi.nlm.nih.gov/21622964/)).",
+      "mechanism_rationale": "Several individual biochemical steps in Peat's multi-nutrient mechanism have narrow preclinical or physiological support, but his overarching causal model of morning cardiovascular events and nutrient protection is substantially flawed. Supported sub-mechanisms include: glucose lowering elevated FFAs and reversing experimental procoagulant-triggered thrombosis in fasted rats ([Antoniades & Westmoreland, 1976, Ann N Y Acad Sci](https://pubmed.ncbi.nlm.nih.gov/1070274/)), morning sympathetic/adrenergic activation contributing to circadian MI/SCD risk ([Muller et al., 1985, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/2865677/); [Assanelli et al., 1997, Cardiologia](https://pubmed.ncbi.nlm.nih.gov/9340175/)), and glycine inhibiting macromolecular plasma-membrane pore formation in ATP-depleted cells ([Dong et al., 1998, Lab Invest](https://pubmed.ncbi.nlm.nih.gov/9645756/)). However, key mechanistic claims are contradicted even by Peat's own cited papers and landmark cardiology studies: (1) the morning surge in platelet aggregability is triggered specifically by assuming upright posture and arising (absent when supine/inactive), NOT simply by overnight fasting/hemoconcentration ([Tofler et al., 1987, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/3587281/)), and Peat's own cited paper ([Assanelli et al., 1997, Cardiologia](https://pubmed.ncbi.nlm.nih.gov/9340175/)) explicitly judged sympathetic arrhythmogenesis MORE important than blood viscosity or platelet aggregability; (2) Peat's inferred glycine source ([Dong et al., 1998, Lab Invest](https://pubmed.ncbi.nlm.nih.gov/9645756/)) explicitly proved glycine's membrane-pore protection is INDEPENDENT of cytosolic Ca2+ overload and does NOT prevent cell swelling/edema; and (3) pharmacological antilipolysis with niacin increased rather than prevented bleeding and diabetes ([HPS2-THRIVE Collaborative Group, 2014, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/25014686/)).",
+      "field_first_primary_year": 1985,
+      "field_consensus_year": 1987,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "The morning circadian surge in myocardial infarction, sudden cardiac death, sympathetic tone, and posture-triggered platelet aggregability was established 16–22 years before Peat's 2003–2007 essay ([Muller et al., 1985, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/2865677/); [Tofler et al., 1987, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/3587281/)). Peat's dietary-endocrine preventive regimen (bedtime/pre-arising orange juice/sugar, niacin, progesterone, thyroid, gelatin/glycine to prevent morning MI, stroke, bleeding, edema, and cancer) is an idiosyncratic synthesis never validated by clinical trials, with niacin later failing in HPS2-THRIVE ([HPS2-THRIVE Collaborative Group, 2014, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/25014686/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Muller et al., 1985, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2865677/",
+          "doi": "10.1056/NEJM198511213132103",
+          "pmid": "2865677",
+          "pub_year": 1985,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Landmark study (n=2,999 MI patients) establishing the 6 a.m.–noon circadian peak (3-fold at 9 a.m.) blunted by beta-blockers.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Tofler et al., 1987, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3587281/",
+          "doi": "10.1056/NEJM198706113162405",
+          "pmid": "3587281",
+          "pub_year": 1987,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Demonstrated morning rise in platelet aggregability (6–9 a.m.) is triggered by arising/upright posture and NOT seen when subjects remain supine.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Assanelli et al., 1997, Cardiologia",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9340175/",
+          "doi": null,
+          "pmid": "9340175",
+          "pub_year": 1997,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's cited source: confirms morning/winter SCD peak and sympathetic triggering while explicitly stating adrenergic tone is more important than blood viscosity or platelet aggregability.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Antoniades & Westmoreland, 1976, Ann N Y Acad Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1070274/",
+          "doi": "10.1111/j.1749-6632.1976.tb43336.x",
+          "pmid": "1070274",
+          "pub_year": 1976,
+          "source_tier": "primary_literature",
+          "stance": "supports_mechanism",
+          "notes": "Peat's cited rat study: glucose reversed fasting/FFA-associated susceptibility to experimental procoagulant-triggered thrombosis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Dong et al., 1998, Lab Invest",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9645756/",
+          "doi": null,
+          "pmid": "9645756",
+          "pub_year": 1998,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's inferred glycine source: confirms glycine prevents macromolecular pores during ATP depletion in MDCK cells, but explicitly independently of Ca2+ and without preventing cell swelling/edema.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "HPS2-THRIVE Collaborative Group, 2014, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25014686/",
+          "doi": "10.1056/NEJMoa1300955",
+          "pmid": "25014686",
+          "pub_year": 2014,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Mega-RCT (n=25,673): extended-release niacin failed to reduce major vascular events (RR 0.96, P=0.29) and increased serious bleeding (+0.7%, P<0.001) and diabetes.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Alhabeeb et al., 2022, Crit Rev Food Sci Nutr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33350317/",
+          "doi": "10.1080/10408398.2020.1865263",
+          "pmid": "33350317",
+          "pub_year": 2022,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Meta-analysis of 10 RCTs showing modest improvements in surrogate biomarkers (total/LDL cholesterol, CRP, HOMA-IR) with chronic orange juice intake, without hard MI/stroke outcomes.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Li et al., 2022, Food Funct",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36383179/",
+          "doi": "10.1039/d2fo02195a",
+          "pmid": "36383179",
+          "pub_year": 2022,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Meta-analysis of 8 RCTs in overweight/obese adults showing slight systolic BP reduction (-0.98 mmHg) and HDL-C increase with chronic OJ, with null effects on glucose/CRP/lipids.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Witkowski et al., 2024, Arterioscler Thromb Vasc Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39114916/",
+          "doi": "10.1161/ATVBAHA.124.321019",
+          "pmid": "39114916",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Human interventional study showing acute glucose ingestion (30 g) neither reduced nor significantly increased platelet granule reactivity.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Oswald et al., 1988, Br Heart J",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2969254/",
+          "doi": "10.1136/hrt.59.6.663",
+          "pmid": "2969254",
+          "pub_year": 1988,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "In acute MI patients, higher blood glucose alongside adrenaline was positively associated with elevated in vivo platelet activation (beta-thromboglobulin).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Okamura et al., 1997, Free Radic Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9212344/",
+          "doi": "10.3109/10715769709097821",
+          "pmid": "9212344",
+          "pub_year": 1997,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Showed repeated strenuous distance running (30 km/day) raised urinary 8-OHdG without accumulating lymphocyte DNA 8-OHdG.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Reichhold et al., 2009, Free Radic Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19591014/",
+          "doi": "10.1080/10715760903040628",
+          "pmid": "19591014",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Ultra-endurance Ironman race caused transient day-1 lymphocyte strand breaks that resolved rapidly without prolonged DNA damage.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Siu et al., 2011, Exp Physiol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21622964/",
+          "doi": "10.1113/expphysiol.2011.058396",
+          "pmid": "21622964",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Habitual voluntary running reduced oxidant-induced lymphocyte DNA damage by 21–45% via upregulation of SOD2, catalase, and DNA-repair enzymes.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Muller JE[au] AND \"Circadian variation\" AND \"myocardial infarction\" AND 1985[dp]) OR (Tofler[au] AND \"platelet aggregability\" AND 1987[dp]) OR (\"HPS2-THRIVE\" AND niacin AND 2014[dp])",
+          "result_count": 6,
+          "summary": "Retrieved Muller 1985 NEJM (PMID 2865677), Tofler 1987 NEJM (PMID 3587281), and HPS2-THRIVE 2014 NEJM (PMID 25014686)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"orange juice\" AND (thrombosis OR \"platelet\" OR \"cardiovascular\") AND \"randomized\")",
+          "result_count": 6,
+          "summary": "Retrieved Alhabeeb et al. 2022 (PMID 33350317) and Li et al. 2022 (PMID 36383179) meta-analyses of orange juice RCTs."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(glucose[ti] AND \"platelet\" AND activation AND acute AND human) OR (exercise AND \"DNA damage\" AND lymphocytes AND (carbohydrate OR fasted OR fasting) AND running)",
+          "result_count": 8,
+          "summary": "Retrieved Witkowski 2024 (PMID 39114916), Oswald 1988 (PMID 2969254), Okamura 1997 (PMID 9212344), Reichhold 2009 (PMID 19591014), and Siu 2011 (PMID 21622964)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0914",
+      "proposed_mechanism": "Thyroid hormone prevents sodium wasting, supports hepatic albumin synthesis and estrogen inactivation, and (specifically as T3) directly promotes cellular uptake of magnesium, potassium, and phosphate.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "The first clause of Peat's claim is confirmed by modern epidemiology, whereas his therapeutic claims—that thyroid hormone therapy alone dramatically prevents and treats eclampsia and that active T3 should be used in pregnancy/eclampsia—are refuted by randomized trials and international clinical guidelines. In an individual-participant-data meta-analysis of 19 prospective cohorts (46,528 pregnant women), maternal subclinical hypothyroidism was significantly associated with increased preeclampsia risk compared with euthyroidism (3.6% vs 2.1%; OR 1.53, 95% CI 1.09–2.15), with a U-shaped TSH risk curve showing both high and low TSH elevate preeclampsia risk ([Toloza et al., 2022, Lancet Diabetes Endocrinol](https://pubmed.ncbi.nlm.nih.gov/35255260/)). However, thyroid hormone therapy alone does NOT prevent or treat preeclampsia/eclampsia: in two large multicenter double-blind placebo-controlled trials randomizing 1,203 pregnant women with subclinical hypothyroidism (n=677) or hypothyroxinemia (n=526) to levothyroxine versus placebo, levothyroxine produced NO significant reduction in adverse pregnancy outcomes ([Casey et al., 2017, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/28249134/)). Once preeclampsia develops, NO pharmacological agent cures the disease short of delivery; evidence-based prevention in high-risk pregnancies is prophylactic low-dose aspirin (ASPRE RCT, n=1,776: 62% reduction in preterm preeclampsia, OR 0.38, P=0.004; [Rolnik et al., 2017, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/28657417/)), and evidence-based eclampsia prevention/treatment is magnesium sulfate (Magpie Trial, n=10,141: 58% reduction in eclampsia; [Altman et al., 2002, Lancet](https://pubmed.ncbi.nlm.nih.gov/12057549/); [Chappell et al., 2021, Lancet](https://pubmed.ncbi.nlm.nih.gov/34051884/)). Crucially, Peat's recommendation of T3 supplementation in pregnancy/eclampsia is directly contravened by American Thyroid Association guidelines (2017 and 2026), which specify that ONLY levothyroxine (T4) should be used for maternal hypothyroidism in pregnancy because T3 does not adequately cross the fetal blood-brain barrier and risks fetal neurodevelopmental harm ([Alexander et al., 2017, Thyroid](https://pubmed.ncbi.nlm.nih.gov/28056690/); [Korevaar et al., 2026, Thyroid](https://pubmed.ncbi.nlm.nih.gov/42219800/); [Klubo-Gwiezdzinska & Wartofsky, 2022, Pol Arch Intern Med](https://pubmed.ncbi.nlm.nih.gov/35243857/)). All three of Peat's historical sources (Nicholson 1904 single-case report; Barczi 1929; Broda Barnes's >2,000-delivery anecdote) lacked retrievable clinical trial data.",
+      "mechanism_rationale": "Peat's proposed pathophysiological mechanism—that preeclampsia/eclampsia stems from thyroid-deficiency sodium wasting, hypoalbuminemia, and failed hepatic estrogen inactivation reversible by T3-driven intracellular mineral uptake—is wrong. Modern obstetric medicine establishes that preeclampsia is primarily a placental disorder characterized by abnormal spiral-artery remodeling and placental malperfusion, triggering placental release of soluble anti-angiogenic and inflammatory factors (such as sFlt-1) into the maternal circulation that cause widespread maternal vascular endothelial injury, vasoconstriction, hypertension, proteinuria, and multi-organ dysfunction ([Chappell et al., 2021, Lancet](https://pubmed.ncbi.nlm.nih.gov/34051884/)). The U-shaped association between maternal TSH and preeclampsia (where BOTH suppressed TSH/overt hyperthyroidism and elevated TSH increase risk) further refutes Peat's one-directional 'thyroid deficiency' model ([Toloza et al., 2022, Lancet Diabetes Endocrinol](https://pubmed.ncbi.nlm.nih.gov/35255260/)). Moreover, exogenous T3 lowers maternal free T4 via TSH suppression while failing to adequately cross the fetal blood-brain barrier, making T3 mechanistically unsafe in pregnancy ([Klubo-Gwiezdzinska & Wartofsky, 2022, Pol Arch Intern Med](https://pubmed.ncbi.nlm.nih.gov/35243857/)).",
+      "field_first_primary_year": 2002,
+      "field_consensus_year": 2017,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Although modern cohort meta-analyses confirmed a modest observational link between maternal subclinical hypothyroidism (as well as hyperthyroidism) and preeclampsia ([Toloza et al., 2022, Lancet Diabetes Endocrinol](https://pubmed.ncbi.nlm.nih.gov/35255260/)), mainstream obstetrics abandoned early-1900s thyroid-extract monotherapy for eclampsia a century ago, established magnesium sulfate via the 10,141-woman Magpie Trial in 2002 before Peat's 2007 Wayback date ([Altman et al., 2002, Lancet](https://pubmed.ncbi.nlm.nih.gov/12057549/)), and subsequently confirmed null pregnancy-outcome efficacy of levothyroxine in subclinical hypothyroidism ([Casey et al., 2017, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/28249134/)) and contraindicated T3 in pregnancy ([Alexander et al., 2017, Thyroid](https://pubmed.ncbi.nlm.nih.gov/28056690/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Toloza et al., 2022, Lancet Diabetes Endocrinol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35255260/",
+          "doi": "10.1016/S2213-8587(22)00007-9",
+          "pmid": "35255260",
+          "pub_year": 2022,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "supports_phenomenon",
+          "notes": "IPD meta-analysis of 19 cohorts (46,528 pregnant women): subclinical hypothyroidism raised preeclampsia risk (OR 1.53, 95% CI 1.09–2.15), with a U-shaped TSH relationship.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Casey et al., 2017, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28249134/",
+          "doi": "10.1056/NEJMoa1606205",
+          "pmid": "28249134",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Multicenter placebo-controlled RCTs (n=1,203 pregnant women): levothyroxine treatment of subclinical hypothyroidism or hypothyroxinemia did not improve pregnancy or neurocognitive outcomes.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Altman et al., 2002, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12057549/",
+          "doi": "10.1016/s0140-6736(02)08778-0",
+          "pmid": "12057549",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Magpie Trial (n=10,141): established magnesium sulfate as standard eclampsia prevention/treatment, reducing eclampsia by 58%.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Rolnik et al., 2017, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28657417/",
+          "doi": "10.1056/NEJMoa1704559",
+          "pmid": "28657417",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "ASPRE RCT (n=1,776): low-dose aspirin 150 mg/day reduced preterm preeclampsia by 62% (OR 0.38, P=0.004).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Chappell et al., 2021, Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34051884/",
+          "doi": "10.1016/S0140-6736(20)32335-7",
+          "pmid": "34051884",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Lancet Seminar establishing placental malperfusion and soluble-factor maternal endothelial injury as preeclampsia pathophysiology, with delivery as the only cure.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Alexander et al., 2017, Thyroid",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28056690/",
+          "doi": "10.1089/thy.2016.0457",
+          "pmid": "28056690",
+          "pub_year": 2017,
+          "source_tier": "regulator_document",
+          "stance": "refutes_phenomenon",
+          "notes": "2017 American Thyroid Association pregnancy guidelines establishing levothyroxine monotherapy and advising against T3/desiccated thyroid in pregnancy.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Korevaar et al., 2026, Thyroid",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42219800/",
+          "doi": "10.1177/10507256261445624",
+          "pmid": "42219800",
+          "pub_year": 2026,
+          "source_tier": "regulator_document",
+          "stance": "refutes_phenomenon",
+          "notes": "Updated 2026 ATA pregnancy thyroid guidelines representing current international multidisciplinary consensus.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Klubo-Gwiezdzinska & Wartofsky, 2022, Pol Arch Intern Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35243857/",
+          "doi": "10.20452/pamw.16222",
+          "pmid": "35243857",
+          "pub_year": 2022,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Explicitly notes that in pregnancy only levothyroxine (T4) is indicated because T3 does not sufficiently cross the fetal blood-brain barrier.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Toloza[au] AND preeclampsia AND thyroid AND 2022[dp]) OR (Casey BM[au] AND \"Subclinical Hypothyroidism\" AND pregnancy AND 2017[dp]) OR (Alexander EK[au] AND \"2017 Guidelines of the American Thyroid Association\" AND pregnancy)",
+          "result_count": 5,
+          "summary": "Retrieved Toloza et al. 2022 Lancet Diabetes Endocrinol (PMID 35255260), Casey et al. 2017 NEJM (PMID 28249134), Alexander et al. 2017 ATA (PMID 28056690), and Korevaar et al. 2026 ATA (PMID 42219800)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"Magpie Trial\" AND 2002[dp] AND Lancet[ta]) OR (Rolnik[au] AND aspirin AND preeclampsia AND 2017[dp]) OR (Chappell[au] AND \"Pre-eclampsia\" AND Lancet[ta] AND 2021[dp])",
+          "result_count": 6,
+          "summary": "Retrieved Magpie Trial 2002 Lancet (PMID 12057549), ASPRE 2017 NEJM (PMID 28657417), and Chappell et al. 2021 Lancet Seminar (PMID 34051884)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"triiodothyronine\" OR \"desiccated thyroid\") AND pregnancy AND \"hypothyroidism\" AND (\"not recommended\" OR \"avoid\" OR \"fetal brain\" OR \"levothyroxine\")",
+          "result_count": 4,
+          "summary": "Retrieved Klubo-Gwiezdzinska & Wartofsky 2022 (PMID 35243857) documenting poor T3 transfer across the fetal blood-brain barrier."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0941",
+      "proposed_mechanism": "Pituitary prolactin–GH peptides block thyroid hormone actions, depress cellular oxygen consumption, chronically elevate unsaturated free fatty acids, and increase vascular leakiness to drive cumulative aging degeneration.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "animal_in_vivo",
+      "confidence": "high",
+      "phenomenon_rationale": "One striking genetic aging phenomenon in Peat's claim is firmly confirmed in mice: isolated genetic GH deficiency in 'little' (Ghrhr^lit) mutant mice—as well as Ames (Prop1^df) and Snell (Pit1^dw) dwarf mice and GH-receptor knockout mice—produces a major extension of mean and maximum lifespan (23–40%+) and delayed immune/collagen aging ([Brown-Borg et al., 1996, Nature](https://pubmed.ncbi.nlm.nih.gov/8900272/); [Flurkey et al., 2001, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/11371619/); [Bartke et al., 2013, Physiol Rev](https://pubmed.ncbi.nlm.nih.gov/23589828/)). In humans, congenital GH receptor deficiency (Laron syndrome) markedly reduces cancer and diabetes incidence without proven extension of overall lifespan ([Guevara-Aguirre et al., 2011, Sci Transl Med](https://pubmed.ncbi.nlm.nih.gov/21325617/); [Bartke et al., 2013, Physiol Rev](https://pubmed.ncbi.nlm.nih.gov/23589828/)). However, the rest of Peat's claim is refuted: (1) W. D. Denckla's putative antithyroid 'death hormone' (DECO) was NEVER isolated or confirmed in over 50 years of endocrinology; (2) growth hormone does NOT depress human metabolic rate or oxygen consumption—in double-blind RCTs, recombinant human GH replacement significantly INCREASES basal metabolic rate (32.4 to 37.2 kcal/kg LBM/day, P<0.001) and lean mass while reducing fat mass ([Salomon et al., 1989, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/2687691/)); (3) GH does NOT block active thyroid hormone—in placebo-controlled human crossover trials, recombinant GH STIMULATES peripheral T4-to-T3 deiodination, INCREASING serum free/total T3 while lowering T4 and reverse T3 ([Jørgensen et al., 1989, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/2685007/)); and (4) elevated GH in growth-restricted preterm neonates or chronic kidney disease reflects peripheral GH RESISTANCE (impaired IGF-1 generation with loss of negative feedback) or compensatory repair—NOT GH causing 'anti-growth' effects, as Peat's own cited neonatal lung disease study explicitly concluded ([Fitzgerald et al., 1998, Pediatr Pulmonol](https://pubmed.ncbi.nlm.nih.gov/9811073/)).",
+      "mechanism_rationale": "Peat's proposed mechanism—that pituitary prolactin/GH peptides act as Denckla's thyroid-blocking 'death hormone' depressing O2 consumption and accelerating aging via thyroid blockade, elevated FFAs, and vascular leakiness—is wrong on multiple experimental fronts. First, GH does NOT block thyroid activation or oxygen consumption; it stimulates peripheral T4-to-T3 conversion ([Jørgensen et al., 1989, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/2685007/)) and elevates basal metabolic rate ([Salomon et al., 1989, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/2687691/)), and even Denckla's own rat study ([Bolla & Denckla, 1979, Biochem J](https://pubmed.ncbi.nlm.nih.gov/540057/)) showed GH and thyroid hormone acted ADDITIVELY to restore liver nuclear RNA synthesis in hypophysectomized rats. Second, Pit1^dw (Snell) and Prop1^df (Ames) dwarf mice are severely HYPOTHYROID as well as GH- and prolactin-deficient, yet pituitary transplantation (which restores prolactin) did NOT reverse Snell dwarf longevity ([Flurkey et al., 2001, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/11371619/)). Third, modern biogerontology establishes that reduced somatotropic (GH/IGF-1) signaling extends murine lifespan via evolutionarily conserved downregulation of IGF-1/insulin/mTOR/RAS/PKA signaling, enhanced insulin sensitivity, SOD2 and xenobiotic stress resistance, and reduced cancer—NOT via removal of a thyroid-blocking factor ([Bartke et al., 2013, Physiol Rev](https://pubmed.ncbi.nlm.nih.gov/23589828/); [Guevara-Aguirre et al., 2011, Sci Transl Med](https://pubmed.ncbi.nlm.nih.gov/21325617/)).",
+      "field_first_primary_year": 1974,
+      "field_consensus_year": 2001,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Lifespan extension in GH-deficient dwarf mice was published in 1996 (Ames dwarf; [Brown-Borg et al., 1996, Nature](https://pubmed.ncbi.nlm.nih.gov/8900272/)) and 2001 ('little' Ghrhr^lit and Snell dwarf; [Flurkey et al., 2001, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/11371619/))—years before Peat's verified 2013 Wayback capture—and GH's T4-to-T3 stimulation and BMR elevation had already been established in 1989 ([Jørgensen et al., 1989, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/2685007/); [Salomon et al., 1989, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/2687691/)). Peat's reinterpretation of GH/prolactin as Denckla's antithyroid, anti-growth 'death hormone' (DECO) was never adopted by biogerontology or endocrinology.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Flurkey et al., 2001, Proc Natl Acad Sci U S A",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11371619/",
+          "doi": "10.1073/pnas.111158898",
+          "pmid": "11371619",
+          "pub_year": 2001,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Demonstrated significant lifespan extension in GH-deficient 'little' (Ghrhr^lit) and >40% extension in Snell (Pit1^dw) mice, while showing prolactin restoration via pituitary graft does not reverse longevity.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Brown-Borg et al., 1996, Nature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8900272/",
+          "doi": "10.1038/384033a0",
+          "pmid": "8900272",
+          "pub_year": 1996,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Landmark discovery of markedly extended lifespan in GH/PRL/TSH-deficient Ames dwarf mice.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bartke et al., 2013, Physiol Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23589828/",
+          "doi": "10.1152/physrev.00006.2012",
+          "pmid": "23589828",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Definitive physiological review establishing that GH/IGF-1 deficiency extends murine lifespan via reduced IGF-1/insulin signaling, stress resistance, and metabolic adjustments (not anti-thyroid DECO), without proven human lifespan extension.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Guevara-Aguirre et al., 2011, Sci Transl Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21325617/",
+          "doi": "10.1126/scitranslmed.3001845",
+          "pmid": "21325617",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "22-year follow-up of Ecuadorian GHR-deficient (Laron) humans showing dramatic reductions in cancer and diabetes via lower RAS/PKA/TOR and higher SOD2/insulin sensitivity.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Jørgensen et al., 1989, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2685007/",
+          "doi": "10.1210/jcem-69-6-1127",
+          "pmid": "2685007",
+          "pub_year": 1989,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Double-blind placebo-controlled crossover RCT proving biosynthetic hGH enhances peripheral T4-to-T3 conversion (raising serum T3 and lowering T4 and rT3), directly refuting GH as a T3-blocking hormone.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Salomon et al., 1989, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2687691/",
+          "doi": "10.1056/NEJM198912283212605",
+          "pmid": "2687691",
+          "pub_year": 1989,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Double-blind placebo-controlled RCT showing rhGH significantly INCREASES basal metabolic rate (32.4 to 37.2 kcal/kg LBM/day, P<0.001), refuting metabolic/O2 depression.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Bolla & Denckla, 1979, Biochem J",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/540057/",
+          "doi": "10.1042/bj1840669",
+          "pmid": "540057",
+          "pub_year": 1979,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Denckla's own study showing thyroid hormone and growth hormone had an ADDITIVE stimulatory effect on liver nuclear RNA synthesis in hypophysectomized rats.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Fitzgerald et al., 1998, Pediatr Pulmonol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9811073/",
+          "doi": "10.1002/(sici)1099-0496(199810)26:4<241::aid-ppul2>3.0.co;2-1",
+          "pmid": "9811073",
+          "pub_year": 1998,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Peat's own cited neonatal study: attributes high urinary GH in tachypneic CNLD preterm infants to stress, malnutrition-induced GH resistance, or a lung-repair feedback loop—not GH causing growth suppression.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Flurkey[au] AND 2001[dp] AND lifespan) OR (Brown-Borg[au] AND 1996[dp] AND \"Dwarf mice\") OR (Salomon F[au] AND \"growth hormone\" AND \"metabolic rate\" AND 1989[dp])",
+          "result_count": 5,
+          "summary": "Retrieved Flurkey et al. 2001 PNAS (PMID 11371619), Brown-Borg et al. 1996 Nature (PMID 8900272), and Salomon et al. 1989 NEJM (PMID 2687691)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Bartke[au] AND \"growth hormone\" AND aging AND \"Physiol Rev\"[ta]) OR (Jorgensen JO[au] AND \"growth hormone\" AND \"thyroid\" AND triiodothyronine AND 1989[dp])",
+          "result_count": 2,
+          "summary": "Retrieved Bartke et al. 2013 Physiol Rev (PMID 23589828) and Jorgensen et al. 1989 JCEM (PMID 2685007)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Guevara-Aguirre[au] AND \"Growth hormone receptor deficiency\" AND 2011[dp]",
+          "result_count": 1,
+          "summary": "Retrieved Guevara-Aguirre et al. 2011 Sci Transl Med (PMID 21325617) on human Laron syndrome."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Denckla WD[au]",
+          "result_count": 15,
+          "summary": "Retrieved Denckla 1974 (PMID 11344572) and Bolla & Denckla 1979 (PMID 540057)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0967",
+      "proposed_mechanism": "Thyroid-driven cellular respiration is required to synthesize adrenal and reproductive steroids; stress and hypothyroidism lower blood sugar (the primary signal driving cortisone secretion), forcing higher cortisone demand while impairing adrenal synthesis—leading to either adrenal exhaustion/cortisone deficiency or prolonged excess cortisone toxicity unless underlying metabolic deficiencies (thyroid, vitamin A, protein, red/orange skin light) are corrected.",
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat's claim accurately notes two established clinical facts—that FDA/PDR-approved corticosteroids (such as oral hydrocortisone) are effective short-term adjunctive treatments across rheumatic/inflammatory disorders including rheumatoid arthritis, osteoarthritis synovitis, acute gout, bursitis, tenosynovitis, psoriatic arthritis, ankylosing spondylitis, and epicondylitis ([FDA Oral Hydrocortisone Labeling, ANDA040646](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=A040646)), and that low-dose glucocorticoids have a far more favorable risk-benefit profile than high pharmacological doses (though even low-dose 5 mg/day prednisolone over 2 years still increases adverse events—primarily non-severe infections—by 24% vs placebo in the GLORIA RCT; [Boers et al., 2022, Ann Rheum Dis](https://pubmed.ncbi.nlm.nih.gov/35641125/)). In addition, patients with active rheumatoid arthritis exhibit relative HPA-axis blunting in response to inflammatory/surgical stress ([Chikanza et al., 1992, Arthritis Rheum](https://pubmed.ncbi.nlm.nih.gov/1445443/)). However, Peat's core pathophysiological and therapeutic assertions are refuted: (1) primary hypothyroidism does NOT cause 'adrenal exhaustion' or circulating cortisol deficiency—24-hour frequent-sampling deconvolution studies prove hypothyroid patients have SIGNIFICANTLY ELEVATED mean 24-hour serum cortisol (419 vs 254 nmol/L, P<0.001) with NORMAL endogenous cortisol production rates and a doubled cortisol half-life (155 vs 73 min) due to reduced hepatic clearance ([Iranmanesh et al., 1990, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/2294128/)); (2) starting thyroid hormone (levothyroxine) in patients with coexisting undiagnosed adrenal insufficiency actually INCREASES cortisol clearance and can precipitate acute, life-threatening ADRENAL CRISIS rather than curing adrenal failure ([Tsinopoulou et al., 2025, Cureus](https://pubmed.ncbi.nlm.nih.gov/40688962/); [Himes et al., 2020, Mayo Clin Proc](https://pubmed.ncbi.nlm.nih.gov/33168157/)); and (3) NO clinical trial shows that rheumatoid arthritis, ulcerative colitis, or allergic diseases are cured by thyroid hormone, vitamin A, protein, or red/orange skin light.",
+      "mechanism_rationale": "Every major step of Peat's proposed endocrine mechanism is incorrect or inverted. First, primary hypothyroidism impairs hepatic cortisol CLEARANCE (prolonging cortisol half-life from 73 to 155 min) while leaving 24-hour cortisol production rates normal, resulting in mild hypercortisolemia—the exact opposite of hypothyroid 'adrenal exhaustion' or cortisone deficiency—and levothyroxine replacement LOWERS serum cortisol by restoring hepatic clearance ([Iranmanesh et al., 1990, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/2294128/)). Second, in rheumatoid arthritis, the documented blunted cortisol response to surgical stress occurs despite NORMAL CRH stimulation tests, localizing the relative HPA defect to the HYPOTHALAMUS (altered neuroimmune CRH regulation) with intact pituitary and adrenal gland capacity—NOT exhausted adrenal glands ([Chikanza et al., 1992, Arthritis Rheum](https://pubmed.ncbi.nlm.nih.gov/1445443/); [Nunez et al., 2025, Int J Mol Sci](https://pubmed.ncbi.nlm.nih.gov/41155288/)). Third, corticosteroids relieve arthritis, allergies, and ulcerative colitis via glucocorticoid-receptor-mediated transrepression of pro-inflammatory cytokines, chemokines, and adhesion molecules—not by correcting systemic cortisone deficiency ([Czock et al., 2005, Clin Pharmacokinet](https://pubmed.ncbi.nlm.nih.gov/15634032/)). Fourth, while human skin does possess a local paracrine steroidogenic HPA-equivalent system, cutaneous glucocorticoid synthesis is stimulated by noxious ULTRAVIOLET B (UVB) radiation via local CRH/POMC/ACTH/CYP11A1 signaling—not by red/orange visible light directly synthesizing systemic steroids ([Skobowiat et al., 2013, Gene](https://pubmed.ncbi.nlm.nih.gov/23962689/); [Slominski et al., 2013, J Steroid Biochem Mol Biol](https://pubmed.ncbi.nlm.nih.gov/23435015/)).",
+      "field_first_primary_year": 1990,
+      "field_consensus_year": 1992,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Both the true cortisol kinetics of primary hypothyroidism (normal production rate, prolonged half-life, elevated 24-hour serum cortisol; [Iranmanesh et al., 1990, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/2294128/)) and the hypothalamic—not adrenal-exhaustion—localization of relative HPA blunting in rheumatoid arthritis ([Chikanza et al., 1992, Arthritis Rheum](https://pubmed.ncbi.nlm.nih.gov/1445443/)) were published 14–17 years before Peat's 2006–2007 essay. Peat's unified hypothesis—that hypothyroidism drives adrenal exhaustion/cortisone deficiency causing arthritis, allergies, and colitis, curable by thyroid, vitamin A, protein, and red/orange light—has never been accepted by endocrinology or rheumatology.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Iranmanesh et al., 1990, J Clin Endocrinol Metab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2294128/",
+          "doi": "10.1210/jcem-70-1-155",
+          "pmid": "2294128",
+          "pub_year": 1990,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "24-hour deconvolution study proving hypothyroid men have significantly ELEVATED serum cortisol (419 vs 254 nmol/L, P<0.001), NORMAL cortisol production rate, and doubled half-life (155 vs 73 min), reversed by LT4.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Chikanza et al., 1992, Arthritis Rheum",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1445443/",
+          "doi": "10.1002/art.1780351107",
+          "pmid": "1445443",
+          "pub_year": 1992,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Showed blunted HPA response to surgical stress in RA despite high IL-1beta/IL-6, with NORMAL CRH stimulation tests proving intact pituitary/adrenal glands (hypothalamic defect, not adrenal exhaustion).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "FDA Oral Hydrocortisone Labeling, ANDA040646",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=A040646",
+          "doi": null,
+          "pmid": null,
+          "pub_year": 2026,
+          "source_tier": "regulator_document",
+          "stance": "supports_phenomenon",
+          "notes": "Official FDA oral hydrocortisone label (source of PDR indications) confirming short-term adjunctive anti-inflammatory indications across all 9 rheumatic disorders listed by Peat."
+        },
+        {
+          "citation_label": "Boers et al., 2022, Ann Rheum Dis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35641125/",
+          "doi": "10.1136/annrheumdis-2021-221957",
+          "pmid": "35641125",
+          "pub_year": 2022,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "GLORIA pragmatic RCT (n=451 RA patients): low-dose prednisolone 5 mg/day improved disease activity and joint damage with a favorable balance, yet still increased adverse events (mostly non-severe infections) by 24% (RR 1.24, P=0.02).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Czock et al., 2005, Clin Pharmacokinet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15634032/",
+          "doi": "10.2165/00003088-200544010-00003",
+          "pmid": "15634032",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Establishes glucocorticoid-receptor-mediated cytokine/chemokine repression as the anti-inflammatory mechanism in RA, asthma, and autoimmune diseases.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Nunez et al., 2025, Int J Mol Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41155288/",
+          "doi": "10.3390/ijms26209994",
+          "pmid": "41155288",
+          "pub_year": 2025,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Reviews chronic-stress HPA dysregulation and glucocorticoid receptor resistance in autoimmune diseases (RA, SLE, MS) rather than hypothyroid adrenal failure.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Tsinopoulou et al., 2025, Cureus",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40688962/",
+          "doi": "10.7759/cureus.86299",
+          "pmid": "40688962",
+          "pub_year": 2025,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Illustrates classic endocrine risk: initiating levothyroxine in hypothyroid patients with undiagnosed adrenal insufficiency precipitates adrenal crisis by accelerating cortisol clearance.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Himes et al., 2020, Mayo Clin Proc",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33168157/",
+          "doi": "10.1016/j.mayocp.2020.05.004",
+          "pmid": "33168157",
+          "pub_year": 2020,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Clinical review of perioperative management of hypothyroidism and true primary/secondary adrenal insufficiency.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Skobowiat et al., 2013, Gene",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23962689/",
+          "doi": "10.1016/j.gene.2013.08.035",
+          "pmid": "23962689",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Demonstrates cutaneous corticosterone synthesis is driven by noxious UVB radiation activating local skin CRH/POMC/ACTH/CYP11A1—not red/orange light.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Slominski et al., 2013, J Steroid Biochem Mol Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23435015/",
+          "doi": "10.1016/j.jsbmb.2013.02.006",
+          "pmid": "23435015",
+          "pub_year": 2013,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Reviews local cutaneous steroidogenesis regulating skin immunity via UVB/neuropeptide cAMP-PKA pathways rather than orange/red light restoring systemic adrenal steroids.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Iranmanesh[au] AND hypothyroidism AND cortisol AND 1990[dp]) OR (hypothyroidism AND \"adrenal crisis\" AND levothyroxine AND clearance) OR (Slominski[au] AND skin AND steroidogenesis AND ultraviolet)",
+          "result_count": 6,
+          "summary": "Retrieved Iranmanesh et al. 1990 JCEM (PMID 2294128), Tsinopoulou 2025 (PMID 40688962), Skobowiat et al. 2013 (PMID 23962689), and Slominski et al. 2013 (PMID 23435015)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Chikanza[au] AND \"hypothalamic-pituitary-adrenal\" AND 1992[dp]) OR (Boers[au] AND GLORIA AND prednisolone AND 2022[dp])",
+          "result_count": 4,
+          "summary": "Retrieved Chikanza et al. 1992 Arthritis Rheum (PMID 1445443) and Boers et al. 2022 GLORIA RCT (PMID 35641125)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"rheumatoid arthritis\" AND (\"HPA axis\" OR \"cortisol\" OR \"adrenal insufficiency\")) OR (hypothyroidism AND (\"cortisol\" OR \"adrenal insufficiency\" OR \"HPA axis\"))",
+          "result_count": 8,
+          "summary": "Retrieved Czock et al. 2005 (PMID 15634032), Himes et al. 2020 (PMID 33168157), and Nunez et al. 2025 (PMID 41155288)."
+        },
+        {
+          "tool_or_db": "openfda_search.py",
+          "query": "openfda.generic_name:\"HYDROCORTISONE\" AND openfda.route:\"ORAL\"",
+          "result_count": 2,
+          "summary": "Retrieved official FDA Oral Hydrocortisone Tablets labeling (ANDA040646) confirming all 9 PDR rheumatic indications."
+        }
+      ]
+    }
+  ]
+}
