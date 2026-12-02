@@ -17,13 +17,15 @@ date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 6
-cited_source_count: 38
+article_count: 8
+cited_source_count: 48
 articles:
   - "[[breastcancer]]"
   - "[[cancer-progesterone]]"
   - "[[estrogen-progesterone-cancer]]"
   - "[[progesterone-deceptions]]"
+  - "[[progesterone-summaries]]"
+  - "[[ru486]]"
   - "[[the-cancer-matrix]]"
   - "[[three-hormones]]"
 tags:
@@ -36,12 +38,17 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Progesterone exerts antiestrogenic, antiproliferative, pro-differentiative, and pro-apoptotic actions that prevent or reverse tumors when administered continuously rather than intermittently.
-- **First Asserted:** `1986–2006` (date_range) — Earliest Wayback verified in breastcancer (latest ref: 2001, copyright: 2006, Wayback: 2006-06-07); also asserted in 5 other article(s).
-- **Citation Status:** `mixed` (38 Peat-cited source(s) across 6 article(s))
+- **First Asserted:** `1986–2006` (date_range) — Earliest Wayback verified in breastcancer (latest ref: 2001, copyright: 2006, Wayback: 2006-06-07); also asserted in 7 other article(s).
+- **Citation Status:** `mixed` (48 Peat-cited source(s) across 8 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
 ## Peat's Cited Sources
+- [[SRC-3145 - Unknown (1939)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[ru486]])
+- [[SRC-3141 - Unknown (1945)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[ru486]])
+- [[SRC-3142 - Unknown (1962)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[ru486]])
+- [[SRC-3143 - Unknown (1962)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[ru486]])
+- [[SRC-3140 - Dao (1971)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[ru486]])
 - [[SRC-0660 - Cowan (1981)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cancer-progesterone]])
 - [[SRC-0671 - Secreto (1984)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
 - [[SRC-0671 - Secreto (1984)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cancer-progesterone]])
@@ -51,16 +58,21 @@ tags:
 - [[SRC-0652 - Elliott (1992)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cancer-progesterone]])
 - [[SRC-1651 - Lin (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cancer-progesterone]])
 - [[SRC-0662 - Formby (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
+- [[SRC-0662 - Formby (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[ru486]])
 - [[SRC-0674 - Ueda (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
 - [[SRC-0661 - Formby (1999)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
+- [[SRC-0661 - Formby (1999)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[ru486]])
 - [[SRC-0655 - Persson (2000)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
 - [[SRC-0664 - Hu (2000)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
+- [[SRC-3144 - Kalinina (2000)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[ru486]])
 - [[SRC-0665 - Ivarsson (2001)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
 - [[SRC-1648 - Unknown (2001)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cancer-progesterone]])
 - [[SRC-0654 - Kaaks (2002)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
 - [[SRC-1652 - Peck (2002)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cancer-progesterone]])
 - [[SRC-0653 - Estrogen (2003)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
 - [[SRC-1650 - Leonetti (2003)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cancer-progesterone]])
+- [[SRC-3138 - Alkhalaf (2003)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[ru486]])
+- [[SRC-3139 - Blumenthal (2003)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[ru486]])
 - [[SRC-0670 - Micheli (2004)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
 - [[SRC-0670 - Micheli (2004)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cancer-progesterone]])
 - [[SRC-0672 - Sturgeon (2004)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
@@ -74,7 +86,8 @@ tags:
 - [[SRC-0663 - Gizard (2006)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
 - [[SRC-0675 - U (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
 - [[SRC-0685 - Plu-Bureau (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
-- [[SRC-1653 - Unknown (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cancer-progesterone]])
+- [[SRC-1653 - Unknown (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[cancer-progesterone]]) — Bibliographic existence of Hertz et al. (1951, JNCI PMID 14850955; Blakiston symposium pp. 366-374) is confirmed, but no abstract or open-access full text could be retrieved to verify the extent of cervical tumor regression or continuous-vs-intermittent dosing claims.
+- [[SRC-3147 - Plu-Bureau (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[ru486]])
 - [[SRC-0677 - Unknown (1946)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
 - [[SRC-0678 - Lipschutz (1950)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
 - [[SRC-0682 - Ulfelder (1962)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
@@ -85,6 +98,7 @@ tags:
 - [[SRC-0660 - Cowan (1981)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
 - [[SRC-0684 - Grubbs (1983)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
 - [[SRC-0676 - IARC (1987)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
+- [[SRC-3146 - Mauvais-Jarvis (1989)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[ru486]])
 - [[SRC-0686 - Kordon (1993)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
 
 ## Wording Variants & Adduced Evidence Occurrences
@@ -107,6 +121,15 @@ tags:
 #### [[progesterone-deceptions]] (¶9, `asserted_bare`)
 > In spite of the toxicity of the vehicle, several beneficial effects can be obtained with injected progesterone, in serious conditions such as epilepsy or caner of the breast or uterus.
 - *Attribution note:* Asserted directly without citation in this article (original spelling 'caner' preserved verbatim); see companion article estrogen-progesterone-cancer for extensive citations.
+
+#### [[progesterone-summaries]] (¶5, `vague_attribution`)
+> A progesterone deficiency has often been associated with increased susceptibility to cancer, and progesterone has been used to treat some types of cancer.
+- *Attribution note:* Uses passive clinical attribution ('has often been associated... has been used') without naming studies.
+
+#### [[ru486]] (¶2, `bibliography_inferred`)
+> Women and other mammals that are deficient in progesterone, and/or that have an excess of estrogen, have a higher than average incidence of cancer. Animal experiments have shown that administering progesterone could prevent cancer.
+- *Local mechanism phrasing:* Progesterone opposes estrogen-driven proliferation, inflammation, and mutagenesis without damaging genes, using comparable protective mechanisms across both uterus and breast.
+- *Attribution note:* General synthesis in P2 backed by numerous bottom bibliography studies on progesterone preventing or inhibiting cancer: refs 1 (Alkhalaf 2003), 3 (Blumenthal 2003), 11 (Dao 1971), 16–17 (Formby & Wiley 1998/1999), 23 (Heiman 1945), 24 (Huggins et al. 1962), 27 (Jolles 1962), 28 (Kalinina et al. 2000), and 36 (Lipschutz et al. 1939).
 
 #### [[the-cancer-matrix]] (¶24, `vague_attribution`)
 > Although the lumpectomy was eventually accepted by the profession, the evidence that the long term survival rate was higher when the surgery was done during the luteal phase in premenopausal women has been generally ignored, because the cancer ideology maintains that the fate of the cancer is in the cells, rather than in the patient's hormone balance.
@@ -185,6 +208,22 @@ tags:
 #### [[estrogen-progesterone-cancer]] (¶98, `explicitly_cited`)
 > a 1993 publication by Kordon, et al., which had no control group for reference, and instead compared progesterone with different doses of medroxyprogesterone acetate, finding that the fewest tumors occurred in the progesterone group.*)
 - *Attribution note:* Explicitly cites Kordon et al. (1993) inline; absent from bottom bibliography.
+
+#### [[ru486]] (¶3, `vague_attribution`)
+> As a result of the early studies in both humans and animals, progesterone was used by many physicians to treat the types of cancer that were clearly caused by estrogen, especially uterine, breast, and kidney cancers.
+- *Attribution note:* Refers to "early studies in both humans and animals" without specific inline reference.
+
+#### [[ru486]] (¶47, `asserted_bare`)
+> The medical mainstream has recognized for 30 years that progesterone protects the uterus against cancer; that was the reason for adding Provera to the standard menopausal hormonal treatment. The new claim that natural progesterone causes breast cancer should oblige them to explain why the hormone would have opposite effects in different organs, but the mechanisms of action of estrogen and progesterone are remarkably similar in both organs, even when examined at the molecular level.
+- *Attribution note:* Mechanistic consistency argument asserted without citation.
+
+#### [[ru486]] (¶48, `asserted_bare`)
+> Estrogen causes mutations and other forms of genetic instability, as well as cancer itself. Progesterone doesn't harm genes or cause genetic instability.
+- *Attribution note:* Asserted without citation.
+
+#### [[ru486]] (¶71, `explicitly_cited`)
+> The current campaign against progesterone can be expected to cause many unnecessary cancer deaths (e.g., Plu-Bureau, et al., Mauvais-Jarvis, et al.), while distracting the public from the culpability of the estrogen industry.
+- *Attribution note:* Explicitly cites Mauvais-Jarvis et al. (ref 41, Ann. Endocrinol. 1989) and Plu-Bureau et al. (inline-only).
 
 #### [[the-cancer-matrix]] (¶27, `asserted_bare`)
 > When the cure rate, for example for breast cancer surgery, varies with the amount of progesterone in the body, there is very little interest in investigating the processes involved, because lucrative products aren't involved.

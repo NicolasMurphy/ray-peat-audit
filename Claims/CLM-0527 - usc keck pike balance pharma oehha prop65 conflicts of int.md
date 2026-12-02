@@ -40,7 +40,7 @@ tags:
 - [[SRC-0734 - Larta (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
 - [[SRC-0736 - B (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
 - [[SRC-0735 - Henderson (1982)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
-- [[SRC-0656 - Women's (2002)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
+- [[SRC-0500 - Women's (2002)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `tangential`, in [[estrogen-progesterone-cancer]]) — The 2002 WHI clinical trial paper contains no information on California Proposition 65, USC committee membership (Anna Wu, Thomas Mack, Malcolm Pike), Balance Pharmaceuticals, Larta Institute, or Juliet Singh/Trans Pharma Corporation.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions

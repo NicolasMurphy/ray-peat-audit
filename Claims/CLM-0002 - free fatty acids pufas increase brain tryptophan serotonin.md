@@ -12,14 +12,16 @@ own_source_contradiction_count: 0
 evidence_scope: human_rct_or_regulator
 confidence: high
 timing_vs_field: divergent_no_consensus
-first_asserted_date: 2005–2006
+first_asserted_date: 2000–2006
 date_precision: date_range
 field_first_primary_year: 1973
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 3
-cited_source_count: 9
+article_count: 5
+cited_source_count: 10
 articles:
+  - "[[fatigue-aging-recuperation]]"
+  - "[[ms]]"
   - "[[serotonin-disease-aging-inflammation]]"
   - "[[tryptophan-serotonin-aging]]"
   - "[[unsaturatedfats]]"
@@ -33,8 +35,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Free fatty acids (especially PUFAs) displace albumin-bound tryptophan, increasing free plasma tryptophan transport across the blood-brain barrier and upregulating tryptophan hydroxylase-mediated serotonin synthesis.
-- **First Asserted:** `2005–2006` (date_range) — Earliest Wayback verified in tryptophan-serotonin-aging (latest ref: 2006, copyright: 2006, Wayback: 2006-07-16); also asserted in 2 other article(s).
-- **Citation Status:** `mixed` (9 Peat-cited source(s) across 3 article(s))
+- **First Asserted:** `2000–2006` (date_range) — Earliest Wayback verified in tryptophan-serotonin-aging (latest ref: 2006, copyright: 2006, Wayback: 2006-07-16); also asserted in 4 other article(s).
+- **Citation Status:** `mixed` (10 Peat-cited source(s) across 5 article(s))
 - **Phenomenon Verdict:** `mixed_or_contested` | **Mechanism Verdict:** `partially_right` | **Timing vs. Field:** `divergent_no_consensus`
 - **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
 
@@ -76,8 +78,10 @@ The fatty acid–albumin–free tryptophan hypothesis originated nearly three de
 - [[SRC-0072 - Knott (1977)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[serotonin-disease-aging-inflammation]]) — Supports a link between acute rises in total plasma unesterified fatty acids (UFA), elevated free tryptophan (in some experiments), and elevated brain tryptophan and 5-HIAA in 24-h fasted rats, but does not distinguish polyunsaturated fatty acids (PUFAs) from saturated or monounsaturated FFAs and does not test dietary PUFAs or albumin displacement by PUFAs specifically.
 - [[SRC-0072 - Knott (1977)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[tryptophan-serotonin-aging]]) — Supports a link between acute rises in total plasma unesterified fatty acids (UFA), elevated free tryptophan (in some experiments), and elevated brain tryptophan and 5-HIAA in 24-h fasted rats, but does not distinguish polyunsaturated fatty acids (PUFAs) from saturated or monounsaturated FFAs and does not test dietary PUFAs or albumin displacement by PUFAs specifically. | Directly links acute disturbance stress in 24-h fasted rats to rapid rises in plasma UFA, increased percentage (and in some experiments absolute concentration) of free tryptophan, and—when absolute free tryptophan rose markedly—elevated brain tryptophan and 5-HIAA, though it notes that absolute free tryptophan rose only in some experiments.
 - [[SRC-0124 - Hery (1977)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
+- [[SRC-2574 - Pena (1983)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[ms]])
 - [[SRC-0100 - Bailey (1993)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
 - [[SRC-0108 - Chaouloff (1997)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[tryptophan-serotonin-aging]]) — Supports lipolysis-derived free fatty acids displacing albumin-bound tryptophan and raising brain tryptophan entry during acute running in rats, but addresses total lipolysis-derived FFAs rather than specifically PUFAs and explicitly cautions that brain 5-HT synthesis increases 'only to a low extent' due to feedback regulation. | Directly supports that acute physical exercise triggers lipolysis-elicited FFA release, displacing tryptophan from albumin, raising the free-tryptophan:competing-amino-acid ratio and brain tryptophan entry, and increasing brain 5-HT synthesis—though Chaouloff explicitly qualifies that 5-HT synthesis rises 'only to a low extent' owing to feedback mechanisms.
+- [[SRC-0108 - Chaouloff (1997)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[ms]])
 - [[SRC-0128 - Levine (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
 - [[SRC-0157 - Str (1999)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
 - [[SRC-0102 - B (2001)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
@@ -86,6 +90,16 @@ The fatty acid–albumin–free tryptophan hypothesis originated nearly three de
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[fatigue-aging-recuperation]] (¶65, `asserted_bare`)
+> Free fatty acids release tryptophan from albumin, contributing to the formation of serotonin, which increases the sense of fatigue.
+- *Local mechanism phrasing:* Free fatty acids displace bound tryptophan from serum albumin, raising free tryptophan available for serotonin synthesis, which increases fatigue.
+- *Attribution note:* Biochemical FFA–tryptophan–serotonin fatigue pathway asserted directly without citation.
+
+#### [[ms]] (¶21, `bibliography_inferred`)
+> If the liberated fatty acids are unsaturated, they will cause serotonin to be secreted, and both serotonin and the unsaturated fatty acids will suppress mitochondrial respiration, exacerbating the hypoglycemia. They will stimulate the release of cytokines, activating a variety of immunological and inflammatory processes, and they will cause blood vessels to become leaky, creating edema and starting the first stages of fibrosis. Both adrenaline and serotonin will stimulate the release of cortisol, which mobilizes amino acids from tissues such as the large skeletal muscles. Those muscles contain a large amount of cysteine and tryptophan, which, among other effects, suppress the thyroid. The increased tryptophan, especially in the presence of free fatty acids, is likely to be converted into additional serotonin, since fatty acids release tryptophan from albumin, increasing its entry into the brain. Free fatty acids and increased serotonin reduce metabolic efficiency (leading to insulin resistance, for example) and promote an inflammatory state.
+- *Local mechanism phrasing:* Liberated unsaturated free fatty acids trigger serotonin secretion and displace tryptophan from serum albumin, increasing brain tryptophan uptake (further accelerated as the excited, fatigued brain exchanges glutamine for tryptophan), elevating serotonin and suppressing mitochondrial respiration and insulin sensitivity.
+- *Attribution note:* Directly supported in bibliography by Chaouloff 1997 (ref 12, lipolysis-released FFA displacing tryptophan from albumin to raise brain 5-HT synthesis) and Pena et al. 1983 (ref 46, Intralipid/NEFA raising free plasma tryptophan).
+
 #### [[serotonin-disease-aging-inflammation]] (¶31, `bibliography_inferred`)
 > Polyunsaturated fatty acids promote the absorption of tryptophan by the brain, and its conversion to serotonin.
 - *Attribution note:* No inline citation for this sentence; Knott, Hutson & Curzon (1977) [45] ('Fatty acid and tryptophan changes on disturbing groups of rats and caging them singly') addresses fatty acid and tryptophan dynamics in rats, though it investigates plasma free fatty acids under isolation stress rather than specifically dietary PUFAs or serotonin conversion.
@@ -109,6 +123,11 @@ The fatty acid–albumin–free tryptophan hypothesis originated nearly three de
 - *Attribution note:* Asserted directly without citation in para 28.
 
 ### Adduced Evidence & Single-Study Citations Collapsed Under This Thesis
+#### [[ms]] (¶22, `asserted_bare`)
+> The stimulated, excited and fatigued brain exchanges glutamine for tryptophan, accelerating its uptake from the blood.
+- *Local mechanism phrasing:* Brain glutamine-for-tryptophan exchange increases cerebral tryptophan entry under fatigue/excitation.
+- *Attribution note:* Mechanistic statement without inline citation.
+
 #### [[serotonin-disease-aging-inflammation]] (¶31, `explicitly_cited`, collapsed from `CLM-0231`)
 > (A "deficiency" of polyunsaturated fat decreases the expression of the enzyme that synthesizes serotonin [McNamara, et al., 2009).
 - *Attribution note:* Explicitly cites McNamara et al. (2009) [48] inline (omega-3 fatty acid deficiency during perinatal development decreases midbrain TPH2 expression in adult female rats).

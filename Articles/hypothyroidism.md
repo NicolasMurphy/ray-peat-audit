@@ -28,7 +28,7 @@ tags:
 - [[CLM-0385 - high altitude adaptation mitochondria t3 neuroprotection]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
 - [[CLM-0401 - hypothyroidism and stress trigger compensatory adrenaline]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0489 - serum cholesterol inversely regulated by thyroid rate]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0657 - pbi test and synthetic t4 marketing cut hypothyroid norms]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0657 - pbi test and synthetic t4 marketing cut hypothyroid norms]] (`phenomenon: partially_confirmed`, `mechanism: none_proposed`)
 - [[CLM-0658 - elevated tsh directly pathogenic proinflammatory healthy b]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0660 - free hormone hypothesis invalid protein bound and rbc t3 a]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0662 - pure t4 monotherapy inferior excess t4 antithyroid brain p]] (`phenomenon: unverified`, `mechanism: unverified`)

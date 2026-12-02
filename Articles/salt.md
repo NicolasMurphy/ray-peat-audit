@@ -29,7 +29,7 @@ tags:
 - [[CLM-0400 - body temperature metabolic rate progesterone and bedtime s]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0401 - hypothyroidism and stress trigger compensatory adrenaline]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0408 - carbon dioxide stabilizes mitochondria drives biogenesis o]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0422 - protein deficiency increases estrogen exposure]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0422 - protein deficiency increases estrogen exposure]] (`phenomenon: mixed_or_contested`, `mechanism: none_proposed`)
 - [[CLM-0554 - salt losing diuretics and salt restriction cause edema and]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0555 - salt restriction increases mortality and coronary events]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0556 - sodium albumin maintains blood volume preventing edema hyp]] (`phenomenon: unverified`, `mechanism: unverified`)

@@ -12,14 +12,16 @@ own_source_contradiction_count: 0
 evidence_scope: null
 confidence: null
 timing_vs_field: null
-first_asserted_date: 2005–2008
+first_asserted_date: 2000–2007
 date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 1
-cited_source_count: 8
+article_count: 3
+cited_source_count: 13
 articles:
+  - "[[aging-eyes]]"
+  - "[[ms]]"
   - "[[unsaturatedfats]]"
 tags:
   - ray-peat-audit
@@ -31,8 +33,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Absence of dietary PUFAs eliminates arachidonic-acid-derived prostaglandins and inflammatory eicosanoids (while allowing anti-inflammatory n-9 eicosatrienoic acid), reducing systemic stress, immune-mediated tissue injury, and inflammatory edema.
-- **First Asserted:** `2005–2008` (date_range) — Earliest Wayback verified in unsaturatedfats (latest ref: 2005, copyright: 2006, Wayback: 2008-01-19).
-- **Citation Status:** `mixed` (8 Peat-cited source(s) across 1 article(s))
+- **First Asserted:** `2000–2007` (date_range) — Earliest Wayback verified in aging-eyes (latest ref: 2001, copyright: 2006, Wayback: 2007-12-29); also asserted in 2 other article(s).
+- **Citation Status:** `mixed` (13 Peat-cited source(s) across 3 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
@@ -43,11 +45,26 @@ tags:
 - [[SRC-1518 - Korotkova (2005)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
 - [[SRC-1324 - Wright (1988)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
 - [[SRC-1514 - Unknown (1989)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
+- [[SRC-2581 - Morganroth (1989)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[ms]])
+- [[SRC-0455 - Li (1990)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[ms]])
 - [[SRC-1515 - Bazan (1990)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
+- [[SRC-2580 - Harris (1990)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[ms]])
+- [[SRC-2582 - Takahashi (1992)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[ms]])
 - [[SRC-1516 - Benhamou (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
+- [[SRC-2579 - Ayre (1996)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[ms]])
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[aging-eyes]] (¶41, `asserted_bare`)
+> When animals are made deficient in all the exogenous polyunsaturated fatty acids, linoleic and arachidonic acid as well as linolenic and DHA, they become remarkably resistant to all sorts of stress and toxins.
+- *Local mechanism phrasing:* Eliminating peroxidizable linoleic, arachidonic, linolenic, and DHA fats prevents stress-triggered oxidative and inflammatory cascades.
+- *Attribution note:* Generalization from EFA-deficiency literature asserted without direct reference here.
+
+#### [[ms]] (¶29, `explicitly_cited`)
+> Animals that lack the unsaturated fatty acids have a higher metabolic rate and ability to use glucose, converting it to CO2 more readily, have a greater resistance to toxins (Harris, et al., 1990; even cobra venom: Morganroth, et al., 1989), including endotoxin (Li, et al., 1990)--preventing excessive vascular leakage--and to immunological damage (Takahashi, et al., 1992), and to trauma, and their neuromuscular response is accelerated while fast twitch muscles are less easily fatigued (Ayre and Hulber, 1996).
+- *Local mechanism phrasing:* Absence of dietary PUFAs raises metabolic rate and oxidative glucose-to-CO2 conversion, prevents endotoxin-induced vascular leakage, blocks immunological/inflammatory tissue damage, and accelerates neuromuscular recovery.
+- *Attribution note:* Explicitly cites Harris et al. 1990 (ref 20, puromycin renal protection), Morganroth et al. 1989 (ref 36, cobra venom lung injury), Li et al. 1990 (ref 29, endotoxin vascular permeability resistance), Takahashi et al. 1992 (ref 58, nephrotoxic nephritis), and Ayre and Hulbert 1996 (ref 3, isolated skeletal muscle function in EFAD rats).
+
 #### [[unsaturatedfats]] (¶33, `explicitly_cited`)
 > Several autoimmune disease models in animals (involving the eye, kidney, and pancreas) have been prevented by a deficiency of the EFA (Schreiner, et al., 1989, Bazan, et al., 1990, Benhamou, et al., 1995).
 - *Local mechanism phrasing:* Absence of dietary PUFAs eliminates arachidonic-acid-derived prostaglandins and inflammatory eicosanoids (while allowing anti-inflammatory n-9 eicosatrienoic acid), reducing systemic stress, immune-mediated tissue injury, and inflammatory edema.

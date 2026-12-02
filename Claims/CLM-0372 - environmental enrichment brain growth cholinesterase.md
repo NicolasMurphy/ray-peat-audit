@@ -12,15 +12,20 @@ own_source_contradiction_count: 1
 evidence_scope: human_observational
 confidence: high
 timing_vs_field: citing_established
-first_asserted_date: 2000–2016
+first_asserted_date: 1997–2008
 date_precision: date_range
 field_first_primary_year: 1960
 field_consensus_year: 1976
 citation_rollup: mixed
-article_count: 1
-cited_source_count: 5
+article_count: 6
+cited_source_count: 7
 articles:
   - "[[dark-side-of-stress-learned-helplessness]]"
+  - "[[genes-carbon-dioxide-adaptation]]"
+  - "[[howdoyouknow]]"
+  - "[[intelligence]]"
+  - "[[intuitive-knowledge]]"
+  - "[[stemcells]]"
 tags:
   - ray-peat-audit
   - claim
@@ -31,8 +36,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Enriched living elevates acetylcholinesterase activity to rapidly break down acetylcholine, limiting acetylcholine-driven nitric oxide synthesis and catabolic/autolytic processes so that tissue renewal and neurogenesis predominate rather than cortical thinning.
-- **First Asserted:** `2000–2016` (date_range) — Earliest Wayback verified in dark-side-of-stress-learned-helplessness (latest ref: none, copyright: 2000, Wayback: 2016-02-04).
-- **Citation Status:** `mixed` (5 Peat-cited source(s) across 1 article(s))
+- **First Asserted:** `1997–2008` (date_range) — Earliest Wayback verified in stemcells (latest ref: 2007, copyright: 2006, Wayback: 2008-03-16); also asserted in 5 other article(s).
+- **Citation Status:** `mixed` (7 Peat-cited source(s) across 6 article(s))
 - **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `wrong_mechanism` | **Timing vs. Field:** `citing_established`
 - **Own Cited Source Contradicts Claim:** `contradicts_phenomenon` (`1` contradicting source(s)) — SRC-0196 (Mychasiuk et al., 2012, Behav Brain Res, PMID 22173001) directly contradicts Peat's transgenerational brain-expansion claim, reporting that paternal environmental enrichment significantly decreased offspring brain weight at postnatal day 21 rather than enlarging offspring brains.
 
@@ -63,9 +68,11 @@ Experience-dependent cortical plasticity and biochemical alterations from enviro
 - [Madrid et al., 2021, Int J Biochem Cell Biol](https://pubmed.ncbi.nlm.nih.gov/33727042/) (PMID:33727042, DOI:10.1016/j.biocel.2021.105969) — `primary_literature` / `refutes_mechanism`: Reviewed trophic role of acetylcholine signaling in positively regulating adult hippocampal neurogenesis and cognition.
 
 ## Peat's Cited Sources
+- [[SRC-4162 - Marion (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[intelligence]])
 - [[SRC-0194 - KRECH (1960)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[dark-side-of-stress-learned-helplessness]]) — Peer-reviewed abstract and full text are unavailable in PubMed and OpenAlex (closed APA 1960 paywall; metadata_only), so direct fidelity cannot be verified beyond secondary bibliographic summaries indicating altered cortical-to-subcortical cholinesterase ratio.
 - [[SRC-0195 - Diamond (1976)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[dark-side-of-stress-learned-helplessness]]) — Supports enrichment/impoverishment-induced cortical depth differences in rat occipital cortex over 4–15 days, but explicitly found NO significant hippocampal depth differences between enriched and impoverished animals, and did not evaluate acetylcholinesterase, nitric oxide, transgenerational inheritance, or learned helplessness.
 - [[SRC-0197 - Rosellini (1976)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[dark-side-of-stress-learned-helplessness]]) — Directly supports Peat's specific adduced observation that isolation-reared rats died suddenly during stressful swimming while group-housed rats survived, but provides no evidence on acetylcholinesterase, acetylcholine/NO catabolism, cortical or hippocampal expansion, transgenerational effects, or cognitive decline.
+- [[SRC-4169 - Unknown (2000)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[intuitive-knowledge]])
 - [[SRC-0196 - Mychasiuk (2012)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `contradicts/phenomenon`, in [[dark-side-of-stress-learned-helplessness]]) — Directly contradicts Peat's transgenerational brain-expansion claim: while parental enrichment altered offspring behavior and lowered cortical/hippocampal DNA methylation, paternal enrichment significantly DECREASED offspring brain weight at P21 rather than producing larger brains, and the study measured neither acetylcholinesterase nor nitric oxide.
 - [[SRC-0193 - Freund (2013)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[dark-side-of-stress-learned-helplessness]]) — Directly supports Peat's adduced detail that exploratory activity in genetically identical mice in a large enriched environment diverges with age and correlates positively with adult hippocampal neurogenesis, but provides no evidence on acetylcholinesterase, acetylcholine/NO catabolism, cortical thickening, isolation stress, transgenerational effects, or learned helplessness.
 
@@ -75,6 +82,31 @@ Experience-dependent cortical plasticity and biochemical alterations from enviro
 > The increase of cholinesterase by enriched living serves to protect tissues against an accumulation of acetylcholine. The activation of nitric oxide synthesis by acetylcholine tends to block energy production, and to activate autolytic or catabolic processes, which are probably involved in the development of a thinner cerebral cortex in isolated or stressed animals. Breaking down acetylcholine rapidly, the tissue renewal processes are able to predominate in the enriched animals.
 - *Local mechanism phrasing:* Enriched living elevates acetylcholinesterase activity to rapidly break down acetylcholine, limiting acetylcholine-driven nitric oxide synthesis and catabolic/autolytic processes so that tissue renewal and neurogenesis predominate rather than cortical thinning.
 - *Attribution note:* Mechanistic synthesis asserted directly by Peat; specific supporting studies are cited inline in adduced_evidence (parsed references array is empty because REFERENCES are embedded in body_paragraphs[1]).
+
+#### [[genes-carbon-dioxide-adaptation]] (¶11, `asserted_bare`)
+> Curiosity, esthetics, creativity, and stimulation are necessarily and deeply linked to metabolic efficiency and structural-anatomical development. For example, the known effects of stimulation and success (or isolation and depression) on brain anatomy and function should be linked meaningfully with metabolic, hormonal and dietary processes.
+- *Local mechanism phrasing:* Curiosity, esthetics, creativity, and stimulation are integrated with metabolic efficiency, hormonal balance, and dietary processes to drive anatomical and functional brain development.
+- *Attribution note:* References 'known effects' of stimulation/success versus isolation/depression on brain anatomy without citation.
+
+#### [[howdoyouknow]] (¶42, `asserted_bare`)
+> Environmental enrichment causes brains to become larger, and to metabolize at a higher rate.
+- *Local mechanism phrasing:* Enriched environmental interaction mobilizes energy production, cell birth, and adaptive brain patterning as part of functional-system formation.
+- *Attribution note:* Asserted without inline or bottom-bibliography citation.
+
+#### [[intelligence]] (¶31, `explicitly_cited`)
+> The rat research of Marion Diamond and others at the University of California, however, showed that the structure, weight, and biochemistry of a rat's brain changes, according to the amount of environmental stimulation and opportunity for exploration. This improvement of brain structure and function is passed on to the next generation, giving it a head-start. It isn't likely that rats are more disposed than humans to benefit from mental activity, and in the years since Diamond's research there have been many discoveries showing that brains of all sorts complexify structurally and functionally in response to stimulation.
+- *Local mechanism phrasing:* Environmental stimulation and exploratory activity structurally and biochemically enlarge and complexify the brain, with structural/functional improvements transmitted to the next generation.
+- *Attribution note:* Explicitly cites Marion Diamond and colleagues at the University of California inline (absent from bottom bibliography).
+
+#### [[intuitive-knowledge]] (¶22, `bibliography_inferred`)
+> London taxi drivers were recently found to have an enlargement of part of the hippocampus, compared to the brains of other people, and the difference was greater, in proportion to the time they had been driving taxis. Their brains have been shaped by their activities.
+- *Local mechanism phrasing:* Active environmental engagement and learning dynamically remodel adult brain cellular anatomy (such as regional hippocampal expansion).
+- *Attribution note:* Supported directly in bottom bibliography by Maguire et al. (2000, ref 1, PNAS), showing posterior hippocampal enlargement in London taxi drivers positively correlated with time spent driving taxis.
+
+#### [[stemcells]] (¶73, `asserted_bare`)
+> Environmental enrichment, learning, high altitude, and thyroid hormone promote the formation of new mitochondria, and stimulate stem cell proliferation.
+- *Local mechanism phrasing:* Enriched sensory-motor stimulation and learning promote formation of new mitochondria and stimulate stem-cell proliferation to enlarge brain structure.
+- *Attribution note:* Asserted without direct citation (supported earlier in P71 by inline reference to Marion Diamond's 1960s enrichment studies).
 
 ### Adduced Evidence & Single-Study Citations Collapsed Under This Thesis
 #### [[dark-side-of-stress-learned-helplessness]] (¶1, `explicitly_cited`)
@@ -96,6 +128,19 @@ Experience-dependent cortical plasticity and biochemical alterations from enviro
 #### [[dark-side-of-stress-learned-helplessness]] (¶1, `vague_attribution`)
 > Over the years, some people have suspected that Alzheimer's disease might be caused partly by a lack of purpose and stimulation in their life, and have found that meaningful, interesting activity could improve their mental functioning.
 - *Attribution note:* Clinical/anecdotal observations that meaningful, stimulating activity can improve mental functioning in Alzheimer's disease.
+
+#### [[intelligence]] (¶50, `asserted_bare`)
+> If we know that rats nurtured in freedom, in an interesting environment, grow more intelligent, then it would seem obvious that we should experiment with similar approaches for children--if we are really interested in fostering intelligence.
+- *Attribution note:* Concluding inference from Diamond's rat enrichment research.
+
+#### [[intuitive-knowledge]] (¶5, `explicitly_cited`)
+> Bilingual people were thought to be intellectually inferior (though it turned out that bilingualism actually increases a person's mental abilities--possibly because of the brain development known to be produced by learning1.)
+- *Local mechanism phrasing:* Learning a second language stimulates adaptive structural brain development.
+- *Attribution note:* Inline footnote '1' ('learning1') explicitly points to ref 1 (Maguire et al., 2000) for learning-induced structural brain plasticity; the bilingualism cognitive-advantage claim itself has no separate reference.
+
+#### [[stemcells]] (¶52, `asserted_bare`)
+> An enriched environment causes a bigger brain to grow.
+- *Attribution note:* Asserted without citation in P52.
 
 ## Verification Search Log
 - `pubmed_search.py`: `Bennett[Author] AND Rosenzweig[Author] AND (cholinesterase OR acetylcholinesterase OR "Chemical and Anatomical Plasticity")` → Retrieved Bennett et al. 1964 Science and classic Berkeley plasticity publications.

@@ -35,6 +35,7 @@ tags:
 
 ## Dependent Claims
 - [[CLM-0711 - pufa inhibit proteolytic enzymes impairing digestion fibri]] (`bibliography_inferred`, fidelity: `pending`, in [[unsuitablefats]])
+- [[CLM-0711 - pufa inhibit proteolytic enzymes impairing digestion fibri]] (`explicitly_cited`, fidelity: `pending`, in [[fats-degeneration3]])
 
 ## Raw Citations in Peat's Articles
 - [[unsuitablefats]] (ref #19): Biochem J. 1994 May 15;300 ( Pt 1):251-5. Regulation of fibrinolysis by non-esterified fatty acids. Higazi AA, Aziza R, Samara AA, Mayer M. "Examination of the fatty acid specificity showed that a minimal chain length of 16 carbon atoms and the presence of at least one double bond, preferably in a cis configuration, were required for inhibition of the fibrinolytic activity of plasmin."

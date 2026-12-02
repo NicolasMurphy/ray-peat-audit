@@ -17,9 +17,10 @@ date_precision: date_range
 field_first_primary_year: 1955
 field_consensus_year: 2013
 citation_rollup: mixed
-article_count: 3
+article_count: 4
 cited_source_count: 11
 articles:
+  - "[[caffeine]]"
   - "[[serotonin-depression-aggression]]"
   - "[[thyroid-insanities]]"
   - "[[tryptophan-serotonin-aging]]"
@@ -33,8 +34,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Mast-cell and platelet release of serotonin (alongside histamine) stimulates TNF production and inflammatory vascular/airway signaling that must be balanced by high-energy oxidative metabolism.
-- **First Asserted:** `2000–2006` (date_range) — Earliest Wayback verified in tryptophan-serotonin-aging (latest ref: 2006, copyright: 2006, Wayback: 2006-07-16); also asserted in 2 other article(s).
-- **Citation Status:** `mixed` (11 Peat-cited source(s) across 3 article(s))
+- **First Asserted:** `2000–2006` (date_range) — Earliest Wayback verified in tryptophan-serotonin-aging (latest ref: 2006, copyright: 2006, Wayback: 2006-07-16); also asserted in 3 other article(s).
+- **Citation Status:** `mixed` (11 Peat-cited source(s) across 4 article(s))
 - **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `none_proposed` | **Timing vs. Field:** `citing_established`
 - **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
 
@@ -85,6 +86,11 @@ Serotonin storage in rodent mast cells alongside histamine was discovered in 195
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[caffeine]] (¶45, `asserted_bare`)
+> When platelets clump, they release various factors that contribute to the development of a clot. Serotonin is one of these, and is released by other kinds of cell, including mast cells and basophils and nerve cells. Serotonin produces vascular spasms and increased blood pressure, blood vessel leakiness and inflammation, and the release of many other stress mediators.
+- *Local mechanism phrasing:* Platelet aggregation and mast-cell/basophil degranulation liberate serotonin, which constricts vessels, increases capillary permeability and inflammation, and triggers secondary stress-mediator cascades.
+- *Attribution note:* Asserted without direct serotonin references in the bottom bibliography.
+
 #### [[serotonin-depression-aggression]] (¶25, `asserted_bare`)
 > Especially when it is released from mast cells, it is considered to be an inflammatory mediator, along with histamine.
 - *Attribution note:* Asserted bare without citation.

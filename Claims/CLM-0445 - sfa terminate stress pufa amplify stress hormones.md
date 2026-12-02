@@ -7,7 +7,7 @@ biological_context: mammalian_general
 verification_status: verified
 phenomenon_status: refuted
 mechanism_status: wrong_mechanism
-own_source_contradicts: not_applicable
+own_source_contradicts: "no"
 own_source_contradiction_count: 0
 evidence_scope: human_rct_or_regulator
 confidence: high
@@ -16,11 +16,12 @@ first_asserted_date: 2006–2008
 date_precision: date_range
 field_first_primary_year: 1989
 field_consensus_year: null
-citation_rollup: always_bare
-article_count: 3
-cited_source_count: 0
+citation_rollup: mixed
+article_count: 4
+cited_source_count: 4
 articles:
   - "[[cancer-disorder-energy]]"
+  - "[[fats-degeneration3]]"
   - "[[fats-functions-malfunctions]]"
   - "[[unsuitablefats]]"
 tags:
@@ -33,10 +34,10 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Free saturated fatty acids exert negative feedback inhibiting adrenaline and adrenal steroid production (keeping stress self-limiting), whereas mobilized free PUFAs (linoleic and arachidonic acids) stimulate ACTH, cortisol, adrenaline, glucagon, and prolactin, driving further lipolysis in a self-amplifying vicious circle.
-- **First Asserted:** `2006–2008` (date_range) — Earliest Wayback verified in unsuitablefats (latest ref: 2006, copyright: 2006, Wayback: 2008-02-06); also asserted in 2 other article(s).
-- **Citation Status:** `always_bare` (0 Peat-cited source(s) across 3 article(s))
+- **First Asserted:** `2006–2008` (date_range) — Earliest Wayback verified in unsuitablefats (latest ref: 2006, copyright: 2006, Wayback: 2008-02-06); also asserted in 3 other article(s).
+- **Citation Status:** `mixed` (4 Peat-cited source(s) across 4 article(s))
 - **Phenomenon Verdict:** `refuted` | **Mechanism Verdict:** `wrong_mechanism` | **Timing vs. Field:** `divergent_no_consensus`
-- **Own Cited Source Contradicts Claim:** `not_applicable` (`0` contradicting source(s))
+- **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
 
 ## Verdict Analysis
 ### Phenomenon
@@ -68,7 +69,10 @@ Peat asserted this bare thesis in 2011–2013, well after controlled human trial
 - [Ontiveros-Angel et al., 2024, Brain Behav Immun Health](https://pubmed.ncbi.nlm.nih.gov/39430879/) (PMID:39430879, DOI:10.1016/j.bbih.2024.100879) — `primary_literature` / `refutes_phenomenon`: Showed Western high-saturated-fat diet exacerbated stress-induced anxiety/neuroinflammation in rats and palmitate disrupted cortisol signaling in human microglia.
 
 ## Peat's Cited Sources
-- _None (asserted bare or vague attribution only)_
+- [[SRC-2296 - Hoffmann (1976)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
+- [[SRC-2293 - Iritani (1984)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
+- [[SRC-2294 - Fagan (1992)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
+- [[SRC-2295 - Vigouroux (2003)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
@@ -76,6 +80,11 @@ Peat asserted this bare thesis in 2011–2013, well after controlled human trial
 > The polyunsaturated fats directly stimulate the stress hormones, activate the excitatory amino acid signals, and directly excite cells, while the saturated fats have opposite effects, and are anti-inflammatory, and also don't interfere with mitochondrial function.
 - *Local mechanism phrasing:* Polyunsaturated fats directly stimulate stress hormones, activate excitatory amino acid signaling, and excite cells, whereas saturated fats exert opposite anti-inflammatory effects without impairing mitochondrial respiration.
 - *Attribution note:* Asserted bare in the dietary-cancer section; matches identical thesis extracted from fats-functions-malfunctions.
+
+#### [[fats-degeneration3]] (¶23, `explicitly_cited`)
+> Increasingly, the liberation of arachidonic acid from tissues during stress is seen as a central factor in all forms of stress, either acute (as in burns or exercise) or chronic (as in diabetes or aging). And, as the fat stores become more toxic, it seems that they more readily liberate the free fatty acids. (For example, see Iritani, et al., 1984)
+- *Local mechanism phrasing:* As adipose stores accumulate toxic PUFAs/arachidonic acid, they liberate free fatty acids more readily under stress (whereas EFA-deficient animals resist adrenaline lipolysis); prolonged stress becomes self-sustaining by impairing respiration, catabolizing muscle into amino acids, suppressing thyroid, and activating further phospholipase and lipase fatty-acid mobilization.
+- *Attribution note:* Explicitly cites Iritani et al. (1984) inline (not present in embedded REFERENCES).
 
 #### [[fats-functions-malfunctions]] (¶0, `asserted_bare`)
 > Saturated fatty acids terminate the stress reactions, polyunsaturated fatty acids amplify them.
@@ -88,6 +97,16 @@ Peat asserted this bare thesis in 2011–2013, well after controlled human trial
 - *Attribution note:* Asserted directly without citation in para 17.
 
 ### Adduced Evidence & Single-Study Citations Collapsed Under This Thesis
+#### [[fats-degeneration3]] (¶38, `bibliography_inferred`)
+> Prolonged stress eventually tends to be a self-sustaining process, impairing the efficient respiratory production of energy, converting muscle tissue to amino acids, suppressing the thyroid, and activating further mobilization of fatty acids. Fatty acids are mobilized from within the structure of cells by phospholipases, and from fat tissues by other lipases.
+- *Local mechanism phrasing:* ATP depletion and PUFA-enriched diets elevate calcium-dependent and proteasome muscle protein breakdown (45–250%).
+- *Attribution note:* Supported by embedded refs p78 (Fagan et al. 1992) and p135 (Vigouroux et al. 2003) on ATP-depletion and PUFA-driven muscle proteolysis.
+
+#### [[fats-degeneration3]] (¶46, `bibliography_inferred`)
+> As the fat tissues become more burdened with arachidonic acid, they release it more easily in response to moderately lipolytic stress signals. This could explain the increased levels of free fatty acids and lipid peroxidation that occur with aging. In animals that are "deficient" in the polyunsaturated fatty acids, adrenalin doesn't have the lipolytic effect that it does in animals on the standard diet.
+- *Local mechanism phrasing:* Tissue PUFA burden sensitizes adipose tissue to catecholamine-stimulated lipolysis.
+- *Attribution note:* Embedded ref p86 (Hoffmann 1976) examines age-dependence of catecholamine lipolysis.
+
 #### [[fats-functions-malfunctions]] (¶0, `asserted_bare`)
 > In good health, especially in children, the stress hormones are produced only in the amount needed, because of negative feedback from the free saturated fatty acids, which inhibit the production of adrenalin and adrenal steroids, and eating protein and carbohydrate will quickly end the stress. But when the fat stores contain mainly PUFA, the free fatty acids in the serum will be mostly linoleic acid and arachidonic acid, and smaller amounts of other unsaturated fatty acids. These PUFA stimulate the stress hormones, ACTH, cortisol, adrenaline, glucagon, and prolactin, which increase lipolysis, producing more fatty acids in a vicious circle. In the relative absence of PUFA, the stress reaction is self limiting, but under the influence of PUFA, the stress response becomes self-amplifying.
 - *Local mechanism phrasing:* Free saturated fatty acids provide negative feedback on adrenal/sympathetic stress hormones, whereas linoleic and arachidonic acids stimulate pituitary/adrenal/pancreatic stress hormones and further lipolysis.

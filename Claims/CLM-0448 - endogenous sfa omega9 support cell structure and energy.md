@@ -12,17 +12,22 @@ own_source_contradiction_count: 0
 evidence_scope: human_rct_or_regulator
 confidence: high
 timing_vs_field: behind_or_outdated
-first_asserted_date: 1997–2007
+first_asserted_date: 1986–2007
 date_precision: date_range
 field_first_primary_year: 1929
 field_consensus_year: 1970
 citation_rollup: mixed
-article_count: 6
-cited_source_count: 16
+article_count: 11
+cited_source_count: 19
 articles:
   - "[[cancer-disorder-energy]]"
+  - "[[fats-degeneration3]]"
   - "[[fats-functions-malfunctions]]"
   - "[[glycemia]]"
+  - "[[howdoyouknow]]"
+  - "[[membranes]]"
+  - "[[oils-in-context]]"
+  - "[[regeneration-degeneration]]"
   - "[[unsaturated-oils]]"
   - "[[unsaturatedfats]]"
   - "[[unsuitablefats]]"
@@ -36,8 +41,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Cells grown without dietary fat synthesize palmitate, stearate, oleic acid, and omega-9 PUFAs for chromosomal/nuclear, cytoskeletal, and mitochondrial functions, maintaining diet-resistant nuclear saturated fats even while structural phospholipids turn over rapidly and are distorted by stress.
-- **First Asserted:** `1997–2007` (date_range) — Earliest Wayback verified in unsaturated-oils (latest ref: 1997, copyright: 2006, Wayback: 2007-02-20); also asserted in 5 other article(s).
-- **Citation Status:** `mixed` (16 Peat-cited source(s) across 6 article(s))
+- **First Asserted:** `1986–2007` (date_range) — Earliest Wayback verified in unsaturated-oils (latest ref: 1997, copyright: 2006, Wayback: 2007-02-20); also asserted in 10 other article(s).
+- **Citation Status:** `mixed` (19 Peat-cited source(s) across 11 article(s))
 - **Phenomenon Verdict:** `refuted` | **Mechanism Verdict:** `wrong_mechanism` | **Timing vs. Field:** `behind_or_outdated`
 - **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
 
@@ -78,8 +83,11 @@ The strict mammalian requirement for dietary polyunsaturated essential fatty aci
 - [[SRC-0459 - Awad (1976)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[fats-functions-malfunctions]]) — Partially supports Peat's narrow adduced detail that nuclear saturated fatty acids and chromatin phospholipids resisted dietary coconut-vs-sunflower shifts in murine tumor cells (while omitting that chromatin-associated triglycerides and cholesterol esters WERE altered by diet), and provides no evidence that normal mammalian cells do not require dietary PUFAs.
 - [[SRC-0456 - B (1978)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[fats-functions-malfunctions]]) — Supports Peat's adduced background detail that tumor cell nuclei and chromatin contain neutral lipids (especially cholesterol esters), but provides no evidence on endogenous fatty acid synthesis, dietary PUFA dispensability, gene regulation, or mitochondrial bioenergetics.
 - [[SRC-0461 - Masuzawa (1984)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[fats-functions-malfunctions]]) — Supports Peat's narrow adduced detail of a ~5-hour turnover time for rat brain ethanolamine plasmalogens, while omitting Masuzawa's major biochemical finding that >65% of these brain lipids consist of tetraene, pentaene, and hexaene PUFAs (arachidonic acid/DHA) with the highest synthesis rate constants for hexaene and tetraene species—undercutting Peat's broader thesis that dietary PUFAs are unnecessary.
+- [[SRC-2267 - Unknown (1986)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[oils-in-context]])
 - [[SRC-0462 - Vance (1990)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[fats-functions-malfunctions]]) — Supports Peat's parenthetical adduced detail that liver-secreted lipoproteins contain ethanolamine plasmalogen, but provides no evidence regarding endogenous fatty acid synthesis without dietary PUFAs, nuclear lipids, or mitochondrial energy.
+- [[SRC-2809 - Al (1990)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[regeneration-degeneration]])
 - [[SRC-0458 - Shogomori (1993)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `misrepresents`, in [[fats-functions-malfunctions]]) — Peat cites Shogomori et al. (1993) to claim phospholipids associate with the cytoskeleton 'rather than in membranes'; in reality, the study examined M5 ganglioside (a glycosphingolipid, not a phospholipid) in sea urchin eggs and explicitly localized it to intracellular endoplasmic reticulum membranes and vesicles around the mitotic spindle, with zero evidence on mammalian PUFA dispensability.
+- [[SRC-2299 - Wey (1993)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
 - [[SRC-0457 - Irvine (2002)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[fats-functions-malfunctions]]) — Supports Peat's adduced detail that intranuclear phospholipids participate in cell-cycle and nuclear signaling, but provides no support for Peat's core thesis that mammalian cells synthesize all required lipids without needing dietary PUFAs.
 - [[SRC-0460 - Unknown (2004)]] (`explicitly_cited`, retrieval: `unretrievable`, fidelity: `unretrievable`, in [[fats-functions-malfunctions]]) — Unpublished SfN 2004 conference poster abstract could not be retrieved in PubMed, OpenAlex, or web archives outside Peat's own article.
 
@@ -90,6 +98,10 @@ The strict mammalian requirement for dietary polyunsaturated essential fatty aci
 - *Local mechanism phrasing:* Excess dietary carbohydrate beyond immediate oxidation is converted via de novo lipogenesis into saturated and omega-9 fatty acids that support mitochondrial energy production.
 - *Attribution note:* Asserted bare in the dietary-cancer section; matches identical thesis extracted from fats-functions-malfunctions.
 
+#### [[fats-degeneration3]] (¶30, `bibliography_inferred`)
+> One of the newer arguments for the essentiality of the PUFA is that "they are needed for making cell membranes."
+- *Attribution note:* Refutes membrane-essentiality argument; embedded ref p139 (Wey et al., 1993) studies EFA-deficient cultured human keratinocytes.
+
 #### [[fats-functions-malfunctions]] (¶0, `asserted_bare`)
 > The fatty molecules that participate in the normal cell functions are made by cells even when they are grown in a fat-free solution in a culture dish. They include saturated fatty acids such as palmitate and stearate, and omega-9 unsaturated fats, such as oleic acid and omega-9 polyunsaturated fatty acids.
 - *Local mechanism phrasing:* Cells grown without dietary fat synthesize palmitate, stearate, oleic acid, and omega-9 PUFAs for chromosomal/nuclear, cytoskeletal, and mitochondrial functions, maintaining diet-resistant nuclear saturated fats even while structural phospholipids turn over rapidly and are distorted by stress.
@@ -99,6 +111,25 @@ The strict mammalian requirement for dietary polyunsaturated essential fatty aci
 > When sugar (or starch) is turned into fat, the fats will be either saturated, or in the series derived from omega -9 monounsaturated fatty acids.
 - *Local mechanism phrasing:* Mammalian de novo lipogenesis from carbohydrate produces stable saturated fats (similar to coconut oil) and omega-9 unsaturated fats, and depriving animals of plant PUFAs allows endogenous synthesis of stable animal n-9 polyunsaturated fats.
 - *Attribution note:* No inline citation in para 33; bottom bibliography includes Douillet & Ciavatti (1995, ref 13) showing diabetes lowers endogenous monounsaturated fatty acids (especially palmitoleic acid) while increasing n-6 PUFAs.
+
+#### [[howdoyouknow]] (¶60, `asserted_bare`)
+> "Membranes are made from Essential Fatty Acids, therefore those fatty acids are nutritionally essential." But cells can multiply in a culture medium that provides no fats.
+- *Attribution note:* Asserted without inline or bottom-bibliography citation.
+
+#### [[membranes]] (¶12, `asserted_bare`)
+> Now, instead of demonstrating harm from a dietary lack of the "essential" fats, the presence of the Mead acid or omega-9 fatty acids is taken as evidence of a deficiency. Our cells (and animal cells) produce these unsaturated fats when their special desaturase enzymes are not suppressed by the presence of exogenous linoleic or linolenic acids.
+- *Local mechanism phrasing:* Human and animal cells synthesize Mead acid and omega-9 unsaturated fatty acids via endogenous desaturases whenever those enzymes are not suppressed by exogenous linoleic or linolenic acids, supporting a higher energetic state.
+- *Attribution note:* Asserted directly in prose without bibliography citation.
+
+#### [[oils-in-context]] (¶12, `explicitly_cited`)
+> Animals contain desaturase enzymes, and are able to produce specific unsaturated fats (from oleic and palmitoleic acids) when deprived of the ordinary "essential fatty acids," [7] so it can be assumed that these enzymes have a vital purpose.
+- *Local mechanism phrasing:* Animals possess desaturase enzymes that synthesize specific endogenous unsaturated fats from oleic and palmitoleic acids when deprived of dietary 'EFAs,' and synthesize saturated fats from carbohydrate or protein.
+- *Attribution note:* Explicitly cites ref [7] (Guarnieri, Adv. Lip. Res. 8, 115, 1970), concatenated in references[ref_index=1].
+
+#### [[regeneration-degeneration]] (¶1, `asserted_bare`)
+> Since the fetus is able to synthesize fat from glucose, the newborn animal usually contains a high proportion of saturated fats and their derivatives, such as stearic acid, oleic acid, and Mead acid, which can be synthesized from glucose or amino acids.
+- *Local mechanism phrasing:* Fetal tissues synthesize stearic, oleic, and Mead acid endogenously from glucose or amino acids, minimizing dependence on dietary PUFAs.
+- *Attribution note:* General fetal lipid-synthesis statement; supported immediately by Al et al., 1990 (ref 2) in adduced evidence.
 
 #### [[unsaturated-oils]] (¶6, `explicitly_cited`)
 > However, we are able to synthesize our own unsaturated fats when we don't eat the "EFA," so they are not "essential." The term thus appears to be a misnomer. [M. E. Hanke, "Biochemistry," Encycl. Brit. Book of the Year, 1948.]
@@ -138,6 +169,22 @@ The strict mammalian requirement for dietary polyunsaturated essential fatty aci
 #### [[glycemia]] (¶58, `asserted_bare`)
 > Simply making animals "deficient" in the unsaturated vegetable oils (which allows them to synthesize their own series of animal polyunsaturated fats, which are very stable),
 - *Attribution note:* Asserted directly without citation.
+
+#### [[membranes]] (¶12, `asserted_bare`)
+> (I think the "problem" is simply that they allow us to live at a higher energy level, with greater resistance to stress, better immunity, and quicker healing.)
+- *Attribution note:* Author's physiological interpretation asserted without citation.
+
+#### [[oils-in-context]] (¶13, `explicitly_cited`)
+> In vitro studies indicate that they are not required for human diploid cells to continue dividing in culture. [16]
+- *Attribution note:* Matches ref [16] (Bettger & Ham, Prog. Lipid Res. 20, 265-8, 1981), concatenated in references[ref_index=1].
+
+#### [[oils-in-context]] (¶19, `explicitly_cited`)
+> animals normally can produce enough saturated fat from dietary carbohydrate or protein, to prevent cardiac necrosis, unless the diet provides too much unsaturated fat.
+- *Attribution note:* Matches ref [29] (Kramer et al., Lipids 17(5), 372-82, 1982), concatenated in references[ref_index=1].
+
+#### [[regeneration-degeneration]] (¶1, `explicitly_cited`)
+> The fatty acids of newborn humans, and other non-ruminants, reflect their mothers" diets more closely, but Mead acid is still present in human newborns (Al, et al., 1990).
+- *Attribution note:* Explicitly cites Al et al., 1990 (ref 2).
 
 #### [[unsaturatedfats]] (¶12, `explicitly_cited`)
 > They believed that the animals were unable to synthesize fat without linoleic acid, although in another context they cited a study in which the fat of rats on a fat-free diet was similar in composition to lard: "McAmis, Anderson, and Mendel [37] fed rats a high sucrose, fat-free diet and rendered the fat of the entire animal. This fat had an iodine number of 64 to 71, a fairly normal value for lard."

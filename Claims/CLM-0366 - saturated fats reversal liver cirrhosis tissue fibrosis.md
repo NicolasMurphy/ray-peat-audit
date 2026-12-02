@@ -12,15 +12,18 @@ own_source_contradiction_count: 0
 evidence_scope: animal_in_vivo
 confidence: high
 timing_vs_field: citing_established
-first_asserted_date: 1997–2006
+first_asserted_date: 1986–2006
 date_precision: date_range
 field_first_primary_year: 2001
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 4
-cited_source_count: 3
+article_count: 7
+cited_source_count: 10
 articles:
+  - "[[fats-degeneration3]]"
   - "[[fats-functions-malfunctions]]"
+  - "[[leakiness]]"
+  - "[[oils-in-context]]"
   - "[[tryptophan-serotonin-aging]]"
   - "[[unsaturated-oils]]"
   - "[[unsaturatedfats]]"
@@ -34,8 +37,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** _None proposed_
-- **First Asserted:** `1997–2006` (date_range) — Earliest Wayback verified in tryptophan-serotonin-aging (latest ref: 2006, copyright: 2006, Wayback: 2006-07-16); also asserted in 3 other article(s).
-- **Citation Status:** `mixed` (3 Peat-cited source(s) across 4 article(s))
+- **First Asserted:** `1986–2006` (date_range) — Earliest Wayback verified in tryptophan-serotonin-aging (latest ref: 2006, copyright: 2006, Wayback: 2006-07-16); also asserted in 6 other article(s).
+- **Citation Status:** `mixed` (10 Peat-cited source(s) across 7 article(s))
 - **Phenomenon Verdict:** `mixed_or_contested` | **Mechanism Verdict:** `none_proposed` | **Timing vs. Field:** `citing_established`
 - **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
 
@@ -64,16 +67,37 @@ Peat asserted this claim in 2006 (Wayback 2006-07-16), explicitly citing [Nanji 
 - [Hodson et al., 2020, Proc Nutr Soc](https://pubmed.ncbi.nlm.nih.gov/30942685/) (PMID:30942685, DOI:10.1017/S0029665119000569) — `primary_literature` / `refutes_phenomenon`: Human metabolic review confirming diets enriched in saturated fat increase liver fat accumulation more than unsaturated fat-enriched diets.
 
 ## Peat's Cited Sources
+- [[SRC-2267 - Unknown (1986)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[oils-in-context]])
+- [[SRC-2359 - Nanji (1986)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
 - [[SRC-1603 - Unknown (1989)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturated-oils]])
 - [[SRC-1602 - Unknown (1994)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturated-oils]])
+- [[SRC-2362 - Nanji (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
+- [[SRC-2360 - Nanji (1996)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
+- [[SRC-2021 - Nanji (1997)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
+- [[SRC-2358 - Aleynik (1998)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
 - [[SRC-0537 - Nanji (2001)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[fats-functions-malfunctions]]) — Directly confirms that switching from fish oil to palm oil or medium-chain triglycerides reversed 6-week ethanol/fish-oil-induced hepatic inflammation, necrosis, and fibrosis in male Wistar rats (n=6/group) despite continued ethanol administration; however, Peat's broader thesis extrapolates from this short-term intragastric rodent alcohol/fish-oil model to general reversal of established tissue fibrosis and clinical liver cirrhosis without clinical or non-alcoholic evidence.
+- [[SRC-2363 - Nanji (2001)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[fats-degeneration3]] (¶48, `explicitly_cited`)
+> Although publicity has emphasized the anti-inflammatory effects of fish oil, experiments show that it is extremely effective in producing alcohol-related liver cirrhosis. Breakdown products of polyunsaturated fats (isoprostanes and 4-HNE) are found in the blood of people with alcoholic liver disease (Aleynik, et al., 1998). In the absence of polyunsaturated fats, alcohol doesn't produce cirrhosis. Saturated fats allow the fibrosis to regress:
+- *Local mechanism phrasing:* Ethanol requires dietary polyunsaturated fats (such as fish oil) to generate toxic lipid-peroxidation products (isoprostanes, 4-HNE), endotoxemia, COX-2/TNF-alpha inflammation, and cirrhosis; switching to saturated fats (palm oil or MCTs) reduces endotoxemia, lipid peroxidation, COX-2, and TNF-alpha, reversing established fibrosis even despite continued alcohol consumption.
+- *Attribution note:* Explicitly cites Aleynik et al. 1998 inline (matching embedded ref p58); also supported by Nanji's series in embedded refs p113–p117.
+
 #### [[fats-functions-malfunctions]] (¶0, `explicitly_cited`)
 > Some of the clearest evidence of the protective effects of saturated fats has been published by A.A. Nanji's group, showing that they can reverse the inflammation, necrosis, and fibrosis of alcoholic liver disease, even with continued alcohol consumption, while fish oil and other unsaturated fats exacerbate the problem (Nanji, et al., 2001).
 - *Local mechanism phrasing:* Dietary saturated fatty acids counteract lipid-peroxidation-driven hepatic inflammation, necrosis, and fibrogenesis even during continued ethanol exposure, whereas fish oil and PUFAs exacerbate injury.
 - *Attribution note:* Explicitly cites Nanji et al. 2001 (ref 57, J Pharmacol Exp Ther); directly matches existing thesis CLM-0366.
+
+#### [[leakiness]] (¶33, `asserted_bare`)
+> Saturated fats are protective against free radical damage and can reverse liver fibrosis.
+- *Local mechanism phrasing:* Saturated fats resist lipid peroxidation and protect tissues from free-radical inflammatory injury, enabling reversal of established hepatic fibrosis.
+- *Attribution note:* Asserted without citation.
+
+#### [[oils-in-context]] (¶47, `explicitly_cited`)
+> Essential for Liver Damage: Both experimental and epidemiological studies have shown that dietary linoleic acid is required for the development of alcoholic liver damage.[75] Animals fed tallow and ethanol had no liver injury, but even 0.7% or 2.5% linoleic acid with ethanol caused fatty liver, necrosis, and inflammation.
+- *Attribution note:* Explicitly cites ref [75] (Nanji & French, Life Sciences 44, 223-301, 1989), concatenated in references[ref_index=1].
 
 #### [[tryptophan-serotonin-aging]] (¶39, `vague_attribution`)
 > In specific fibrotic conditions, such as cirrhosis of the liver, it is known that glycine and saturated fats can reverse the fibrosis.
@@ -87,6 +111,20 @@ Peat asserted this claim in 2006 (Wayback 2006-07-16), explicitly citing [Nanji 
 #### [[unsaturatedfats]] (¶49, `asserted_bare`)
 > Saturated fats help to heal alcoholic liver cirrhosis.
 - *Attribution note:* Asserted directly without citation in unsaturatedfats.
+
+### Adduced Evidence & Single-Study Citations Collapsed Under This Thesis
+#### [[fats-degeneration3]] (¶24, `bibliography_inferred`)
+> and new studies were showing that they weren't susceptible to various fibrotic conditions, including alcoholic liver cirrhosis.
+- *Attribution note:* Supported by embedded ref p113 (Nanji & French 1986).
+
+#### [[fats-degeneration3]] (¶49, `explicitly_cited`)
+> "A diet enriched in saturated fatty acids effectively reverses alcohol-induced necrosis, inflammation, and fibrosis despite continued alcohol consumption. The therapeutic effects of saturated fatty acids may be explained, at least in part, by reduced endotoxemia and lipid peroxidation...." (Nanji, et al., 1995, 2001)
+- *Local mechanism phrasing:* Reduced endotoxemia and lipid peroxidation.
+- *Attribution note:* Explicitly cites Nanji et al. (1995, 2001) inline, matching embedded refs p114 and p117.
+
+#### [[fats-degeneration3]] (¶50, `bibliography_inferred`)
+> In these studies, the animals were switched from fish oil to either palm oil or medium chain triglycerides (a major fraction of coconut oil).
+- *Attribution note:* Follow-up specification of Nanji's palm-oil and MCT protocols (embedded refs p114, p115).
 
 ## Verification Search Log
 - `pubmed`: `("medium-chain triglycerides"[tiab] OR "saturated fat"[tiab]) AND "alcoholic liver"[tiab] AND ("fibrosis"[tiab] OR "Nanji"[tiab] OR "review"[pt])` → Retrieved Nanji 2001 (PMID 11602676), Kirpich et al. 2016 (PMID 26751488), and conflicting rat ethanol-lard fibrosis study Chen et al. 2015 (PMID 26151057).

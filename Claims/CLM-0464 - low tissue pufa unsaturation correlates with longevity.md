@@ -12,18 +12,20 @@ own_source_contradiction_count: 0
 evidence_scope: null
 confidence: null
 timing_vs_field: null
-first_asserted_date: 2005–2008
+first_asserted_date: 2001–2007
 date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 4
-cited_source_count: 16
+article_count: 6
+cited_source_count: 18
 articles:
   - "[[co2]]"
+  - "[[fats-degeneration3]]"
   - "[[fats-functions-malfunctions]]"
   - "[[unsaturatedfats]]"
   - "[[unsuitablefats]]"
+  - "[[vitamin-e]]"
 tags:
   - ray-peat-audit
   - claim
@@ -34,8 +36,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Lower membrane/tissue double-bond density reduces susceptibility to lipid peroxidation and mitochondrial/cellular energy decline over a lifespan.
-- **First Asserted:** `2005–2008` (date_range) — Earliest Wayback verified in unsaturatedfats (latest ref: 2005, copyright: 2006, Wayback: 2008-01-19); also asserted in 3 other article(s).
-- **Citation Status:** `mixed` (16 Peat-cited source(s) across 4 article(s))
+- **First Asserted:** `2001–2007` (date_range) — Earliest Wayback verified in vitamin-e (latest ref: 2001, copyright: 2006, Wayback: 2007-12-29); also asserted in 5 other article(s).
+- **Citation Status:** `mixed` (18 Peat-cited source(s) across 6 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
@@ -46,6 +48,7 @@ tags:
 - [[SRC-0534 - Pamplona (2000)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[fats-functions-malfunctions]])
 - [[SRC-1507 - Jeon (2001)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsuitablefats]])
 - [[SRC-1550 - Herrero (2001)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsuitablefats]])
+- [[SRC-3877 - Portero-Ot (2001)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[vitamin-e]])
 - [[SRC-0533 - Barja (2004)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[fats-functions-malfunctions]])
 - [[SRC-0535 - Solfrizzi (2005)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[fats-functions-malfunctions]])
 - [[SRC-1503 - Hulbert (2005)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
@@ -55,6 +58,7 @@ tags:
 - [[SRC-0536 - Valencak (2007)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[fats-functions-malfunctions]])
 - [[SRC-1504 - V (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
 - [[SRC-0531 - Grigorov (1991)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-functions-malfunctions]])
+- [[SRC-2311 - Herrero (2001)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
 - [[SRC-0530 - Mitchell (2007)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-functions-malfunctions]])
 
 ## Wording Variants & Adduced Evidence Occurrences
@@ -63,6 +67,11 @@ tags:
 > Birds have a higher metabolic rate than mammals of the same size, and live longer. Their tissues contain fewer of the highly unsaturated fatty acids. Queen bees, which live many times longer than worker bees, have mainly monounsaturated fats in their tissues, while the tissues of the short-lived worker bees, receiving a different diet, within a couple of weeks of hatching will contain highly unsaturated fats.
 - *Local mechanism phrasing:* Lower tissue accumulation of highly unsaturated fats (retained in birds and dietarily maintained as monounsaturated fats in queen bees versus PUFAs in short-lived worker bees) underlies much longer lifespans.
 - *Attribution note:* Asserted directly without inline or bibliographic citation in this article.
+
+#### [[fats-degeneration3]] (¶47, `bibliography_inferred`)
+> Several studies suggest that a high degree of unsaturation in the fats is fundamentally related to the aging process, since long lived species have a lower degree of unsaturation in their fats.
+- *Local mechanism phrasing:* Lower mitochondrial membrane fatty-acid double-bond density protects long-lived species against lipid/protein oxidative damage and mitochondrial H2O2 generation.
+- *Attribution note:* Prose says 'Several studies suggest'; directly supported by embedded ref body_paragraphs[83] (Herrero, Portero-Otin, Bellmunt, Pamplona & Barja, Mech. Ageing Dev. 2001).
 
 #### [[fats-functions-malfunctions]] (¶0, `explicitly_cited`)
 > Animals that naturally have a relatively low level of the highly unsaturated fats in their tissues have the greatest longevity. For example, the naked mole rate has a life expectancy of more than 28 years, about 9 times as long as other rodents of a similar size. Only about 2% to 6% of its phospholipids contain DHA, while about 27% to 57% of the phospholipids of mice contain DHA Mitchell, et al., 2007).
@@ -78,6 +87,11 @@ tags:
 > In aging and evolution, there are systematic changes in tissue water content that appear to correspond to changes in rate of metabolism, to the degree of unsaturation of cellular fats, and to thyroid function and temperature. Metabolic intensity and longevity can be modified by changing the degree of saturation of fats in the diet and tissues
 - *Local mechanism phrasing:* Systematic shifts in tissue water content across aging and evolution track metabolic rate, thyroid function, temperature, and cellular fat unsaturation; reducing tissue and mitochondrial PUFA double-bond content lowers peroxidation susceptibility and extends longevity.
 - *Attribution note:* No inline citations in para 26; extensively backed in bottom bibliography by Herrero et al. 2001 (ref 18), Hulbert 2005 (ref 21), Hulbert et al. 2006 (ref 22, wild-derived long-lived mice have reduced phospholipid DHA), Laganiere & Yu 1993 (ref 25), Lee et al. 1999 (ref 26), Leon et al. 2001 (ref 27), and McCay et al. 1935 (ref 31).
+
+#### [[vitamin-e]] (¶54, `bibliography_inferred`)
+> More recently several studies have demonstrated that the long lived species contain fewer highly unsaturated fats than the short lived species.
+- *Local mechanism phrasing:* Lower mitochondrial phospholipid fatty-acid unsaturation reduces susceptibility to lipid peroxidation and age-related respiratory decline across longer-lived species.
+- *Attribution note:* Supported in bottom bibliography by Portero-Otin et al. (2001, ref 28, correlating liver mitochondrial phospholipid unsaturation with mammalian maximum life span potential).
 
 ### Adduced Evidence & Single-Study Citations Collapsed Under This Thesis
 #### [[fats-functions-malfunctions]] (¶0, `explicitly_cited`)

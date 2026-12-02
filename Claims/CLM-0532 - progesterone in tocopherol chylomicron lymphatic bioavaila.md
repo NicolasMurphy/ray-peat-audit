@@ -17,10 +17,11 @@ date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 2
+article_count: 3
 cited_source_count: 1
 articles:
   - "[[progesterone-deceptions]]"
+  - "[[progesterone-summaries]]"
   - "[[three-hormones]]"
 tags:
   - ray-peat-audit
@@ -32,8 +33,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Progesterone dissolved in vitamin E is incorporated into chylomicrons absorbed via the intestinal lymphatics, bypassing portal-vein hepatic first-pass glucuronidation and prompt excretion that limit oral progesterone powder.
-- **First Asserted:** `1986–2007` (date_range) — Earliest Wayback verified in three-hormones (latest ref: none, copyright: 2006, Wayback: 2007-12-10); also asserted in 1 other article(s).
-- **Citation Status:** `mixed` (1 Peat-cited source(s) across 2 article(s))
+- **First Asserted:** `1986–2007` (date_range) — Earliest Wayback verified in three-hormones (latest ref: none, copyright: 2006, Wayback: 2007-12-10); also asserted in 2 other article(s).
+- **Citation Status:** `mixed` (1 Peat-cited source(s) across 3 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
@@ -46,6 +47,11 @@ tags:
 > According to a consultant for a major medical journal, the idea of dissolving progesterone, a fat soluble steroid hormone, in vitamin E which is then incorporated into chylomicrons absorbed via the lymphatics, and thus avoids the liver on the so called first pass is so simple it is amazing that the pharmaceutical companies have not jumped on it.
 - *Local mechanism phrasing:* Progesterone dissolved in vitamin E is incorporated into chylomicrons absorbed via the intestinal lymphatics, bypassing portal-vein hepatic first-pass glucuronidation and prompt excretion that limit oral progesterone powder.
 - *Attribution note:* Quotes an unnamed consultant for a major medical journal with no published citation in the bibliography.
+
+#### [[progesterone-summaries]] (¶24, `asserted_bare`)
+> For general purposes, it is most economical and effective to take progesterone dissolved in vitamin E orally, for example taking a few drops on the lips and tongue, or rubbing it into the gums. (It is good for the general health of the gums.) These membranes are very thin, and the progesterone quickly enters the blood. When it is swallowed, the vitamin E allows it to be absorbed through the walls of the stomach and intestine, and it can be assimilated along with food, in the chylomicrons, permitting it to circulate in the blood to all of the organs before being processed by the liver. These droplets are smaller than red blood cells, and some physicians seem to forget that red blood cells pass freely through the liver.
+- *Local mechanism phrasing:* Dissolved in vitamin E, progesterone diffuses immediately across thin oral mucous membranes and, when swallowed with food, is absorbed through the stomach and intestine in sub-erythrocyte-sized chylomicron droplets that circulate to all organs before hepatic processing.
+- *Attribution note:* Pharmacokinetic formulation claim asserted without citation.
 
 #### [[three-hormones]] (¶9, `asserted_bare`)
 > When dissolved in vitamin E, progesterone begins entering the blood stream almost as soon as it contacts any membrane, such as the lips, tongue, gums, or palate, but when it is swallowed, it continues to be absorbed as part of the digestive process. When taken with food, its absorption occurs at the same rate as the digestion and absorption of the food.
@@ -74,6 +80,15 @@ tags:
 #### [[progesterone-deceptions]] (¶21, `explicitly_cited`)
 > It is an indication of the tocopherol solution's high availability that medical researchers such as Roy Hertz (8), who thought they were administering maximal doses by combining injections with suppositories, never mentioned the problem of an anesthetic effect from an overdose. Similarly, it si evidence of the extremely poor availability of the micropulverized progesterone that the researchers have administered hundreds of milligrams per day, without mentioning the symptoms of an overdose.
 - *Attribution note:* Explicitly cites Roy Hertz (ref 8, White ed. 1951, p. 401); lack of anesthetic overdose with micropulverized progesterone is asserted without citation (original typo 'it si' preserved verbatim).
+
+#### [[progesterone-summaries]] (¶7, `asserted_bare`)
+> When dissolved in vitamin E, progesterone begins entering the blood stream almost as soon as it contacts any membrane, such as the lips, tongue, gums, or palate, but when it is swallowed, it continues to be absorbed as part of the digestive process. When taken with food, its absorption occurs at the same rate as the digestion and absorption of the food.
+- *Attribution note:* Asserted without citation.
+
+#### [[progesterone-summaries]] (¶15, `asserted_bare`)
+> The production of euphoria has been mentioned as a side effect, but I think euphoria is simply an indication of a good physiological state. (The history of official medical attitudes toward euphoria is a subject that deserves more attention.) Very large doses that are given in vitamin E solution, allowing complete absorption, can reach the level that is sometimes achieved late in pregnancy, producing both euphoria and a degree of anesthesis. To avoid unexpected anesthesia, the correct dose should be determined by taking about 10 mg. at a time allowing it to spread into the membranes of the mouth, and repeating the dose after 10 minutes until the symptoms are controlled.
+- *Local mechanism phrasing:* Complete vitamin-E-mediated systemic bioavailability reaches late-pregnancy neuro-anesthetic progesterone concentrations.
+- *Attribution note:* Clinical dosing observation asserted without citation.
 
 #### [[three-hormones]] (¶7, `asserted_bare`)
 > If progesterone is taken dissolved in vitamin E, it is absorbed very efficiently, and distributed quickly to all of the tissues.

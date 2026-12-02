@@ -1,6 +1,6 @@
 {
   "source_id": "SRC-1063",
-  "dependent_claim_count": 1,
+  "dependent_claim_count": 2,
   "sole_source_claim_count": 0,
   "canonical_citation": "Khan (1996). Changes in plasma electrolytes during acclimatization at high altitude. JPMA. The Journal of the Pakistan Medical Association.",
   "pmid": "8991369",
@@ -37,6 +37,13 @@
   "has_abstract": true,
   "dependent_claims": [
     {
+      "claim_id": "CLM-0544",
+      "article_id": "milk",
+      "attribution_type": "bibliography_inferred",
+      "canonical_statement": "Cellular respiration and carbon dioxide are the basic physiological antagonists of parathyroid hormone: elevated carbon dioxide and sodium bicarbonate favor bone formation and positive calcium balance (explaining negligible PTH in the high-CO2 fetus at birth), whereas decreased bicarbonate (metabolic acidosis) causes calcium loss from bone.",
+      "proposed_mechanism": "High cellular respiration and CO2 suppress PTH activity (and enhance intestinal calcium absorption/net positive balance without metabolic-acidosis PGE2-mediated bone resorption), whereas low bicarbonate drives bone calcium efflux; exogenous sodium bicarbonate stimulates osteoblasts and bone formation."
+    },
+    {
       "claim_id": "CLM-0607",
       "article_id": "osteoporosis-aging",
       "attribution_type": "explicitly_cited",
@@ -45,6 +52,11 @@
     }
   ],
   "raw_peat_refs": [
+    {
+      "article_id": "milk",
+      "ref_index": 25,
+      "raw_text": "J Pak Med Assoc. 1996 Jun;46(6):128-31. Changes in plasma electrolytes during acclimatization at high altitude. Khan DA, Aslam M, Khan ZU."
+    },
     {
       "article_id": "osteoporosis-aging",
       "ref_index": 33,

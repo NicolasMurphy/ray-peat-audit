@@ -17,9 +17,10 @@ date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 5
-cited_source_count: 6
+article_count: 6
+cited_source_count: 7
 articles:
+  - "[[fats-degeneration3]]"
   - "[[glucose-sucrose-diabetes]]"
   - "[[glycemia]]"
   - "[[lactate]]"
@@ -35,8 +36,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Both lactate isomers and lipid-peroxidation-derived MDA form reactive methylglyoxal that glycates proteins, replacing the protective carbamino action of CO2.
-- **First Asserted:** `2002–2008` (date_range) — Earliest Wayback verified in unsaturatedfats (latest ref: 2005, copyright: 2006, Wayback: 2008-01-19); also asserted in 4 other article(s).
-- **Citation Status:** `mixed` (6 Peat-cited source(s) across 5 article(s))
+- **First Asserted:** `2002–2008` (date_range) — Earliest Wayback verified in unsaturatedfats (latest ref: 2005, copyright: 2006, Wayback: 2008-01-19); also asserted in 5 other article(s).
+- **Citation Status:** `mixed` (7 Peat-cited source(s) across 6 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
@@ -49,9 +50,15 @@ tags:
 - [[SRC-1565 - Sandu (2005)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsuitablefats]])
 - [[SRC-1372 - Fu (1996)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
 - [[SRC-1372 - Fu (1996)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
+- [[SRC-2311 - Herrero (2001)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[fats-degeneration3]] (¶27, `bibliography_inferred`)
+> The age-related glycation products that are usually blamed on sugar, are largely the result of peroxidation of the polyunsaturated fatty acids.
+- *Local mechanism phrasing:* Lipid peroxidation of PUFAs generates reactive intermediates (such as malondialdehyde) that form glycation/carbonyl adducts on proteins.
+- *Attribution note:* No inline citation in p27, but embedded ref body_paragraphs[83] (Herrero et al., 2001) explicitly demonstrates elevated malondialdehyde-lysine, protein carbonyls, and N(e)-(carboxymethyl)lysine glycation adducts in heart mitochondria of rats fed highly unsaturated vs saturated oils.
+
 #### [[glucose-sucrose-diabetes]] (¶0, `asserted_bare`)
 > Oxidative damage of proteins is often described as glycation or glycosylation, but it really consists of many addition and crosslinking reactions, most often onto, or between, lysine groups. Carbon dioxide normally associates with lysine groups, so the destructive reactions are favored when carbon dioxide is displaced by lactic acid. The reactive fragments of polyunsaturated fatty acids are much more often the source of the protein-damaging radicals than the carbohydrates are.
 - *Local mechanism phrasing:* Carbon dioxide normally associates with protein lysine groups to shield them from reactive PUFA lipid peroxidation fragments; when lactic acid displaces CO2 under fat oxidation, PUFA fragments crosslink and damage lysine residues much more readily than carbohydrates do.

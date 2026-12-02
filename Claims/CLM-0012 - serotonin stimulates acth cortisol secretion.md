@@ -12,14 +12,15 @@ own_source_contradiction_count: 0
 evidence_scope: null
 confidence: null
 timing_vs_field: null
-first_asserted_date: 2001–2006
+first_asserted_date: 2000–2006
 date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 2
-cited_source_count: 2
+article_count: 3
+cited_source_count: 3
 articles:
+  - "[[intelligence]]"
   - "[[serotonin-disease-aging-inflammation]]"
   - "[[tryptophan-serotonin-aging]]"
 tags:
@@ -32,17 +33,23 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Serotonin activates the adrenal cortex directly, via pituitary ACTH release, and via the renin-angiotensin system to drive cortisol and aldosterone secretion.
-- **First Asserted:** `2001–2006` (date_range) — Earliest verified in tryptophan-serotonin-aging (floor Oct 2001, Wayback 2006-07-16); repeated in serotonin-disease-aging-inflammation.
-- **Citation Status:** `mixed` (2 Peat-cited source(s) across 2 article(s))
+- **First Asserted:** `2000–2006` (date_range) — Earliest Wayback verified in tryptophan-serotonin-aging (latest ref: 2006, copyright: 2006, Wayback: 2006-07-16); also asserted in 2 other article(s).
+- **Citation Status:** `mixed` (3 Peat-cited source(s) across 3 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
 ## Peat's Cited Sources
+- [[SRC-0013 - McEwen (1997)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[intelligence]])
 - [[SRC-0047 - Figueiredo (2007)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
 - [[SRC-0089 - Shansky (2010)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[intelligence]] (¶5, `bibliography_inferred`)
+> Serotonin activates the glucocorticoid system, which can produce brain atrophy.
+- *Local mechanism phrasing:* Excess serotonin activates the glucocorticoid/cortisol stress axis, driving brain atrophy (including hippocampal dendritic atrophy), vascular and immune weakening, and reduced longevity.
+- *Attribution note:* Supported in bottom bibliography by McEwen et al. (1997, ref 40), which links elevated glucocorticoids and stress-released serotonin to hippocampal CA3 dendritic atrophy and cognitive decline.
+
 #### [[serotonin-disease-aging-inflammation]] (¶21, `explicitly_cited`)
 > and to have reduced uptake of serotonin (prolonging its effects), which increases glucocorticoids and ACTH.
 - *Local mechanism phrasing:* Prolonged serotonergic signaling stimulates hypothalamic-pituitary-adrenal (ACTH and glucocorticoid) output.
@@ -61,6 +68,11 @@ tags:
 - *Canonicalization note:* Re-grained from CLM-0296: Overlapping restatement of serotonin stimulation of cortisol and aldosterone merged into CLM-0012.
 
 ### Adduced Evidence & Single-Study Citations Collapsed Under This Thesis
+#### [[intelligence]] (¶6, `asserted_bare`)
+> the excess cortisol resulting from hyperserotonemia can weaken blood vessels and the immune system, a person's longevity is likely to be shortened if something doesn't intervene to alter the patterns induced by stress early in life.
+- *Local mechanism phrasing:* Hyperserotonemia drives chronic excess cortisol that catabolically weakens vasculature and immunity.
+- *Attribution note:* Cortisol-mediated vascular/immune weakening and shortened longevity are asserted without direct bibliographic match.
+
 #### [[tryptophan-serotonin-aging]] (¶9, `asserted_bare`, collapsed from `CLM-0265`)
 > Since serotonin increases ACTH and cortisol secretion, the catabolic state tends to be self-perpetuating.
 - *Local mechanism phrasing:* Stress raises free fatty acids, brain tryptophan uptake, and serotonin, which stimulates ACTH and cortisol release and sustains catabolism.

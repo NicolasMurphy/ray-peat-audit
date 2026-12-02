@@ -17,9 +17,12 @@ date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 2
-cited_source_count: 14
+article_count: 5
+cited_source_count: 20
 articles:
+  - "[[aging-eyes]]"
+  - "[[autonomic-systems]]"
+  - "[[cholesterol-longevity]]"
   - "[[hypothyroidism]]"
   - "[[thyroid]]"
 tags:
@@ -32,8 +35,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Chronic excessive trophic stimulation by elevated TSH disorganizes thyroid gland tissue, analogous to excessive FSH promoting ovarian cancer.
-- **First Asserted:** `1999–2007` (date_range) — Earliest Wayback verified in thyroid (latest ref: 1999, copyright: 2006, Wayback: 2007-12-29); also asserted in 1 other article(s).
-- **Citation Status:** `mixed` (14 Peat-cited source(s) across 2 article(s))
+- **First Asserted:** `1999–2007` (date_range) — Earliest Wayback verified in cholesterol-longevity (latest ref: 2005, copyright: 2006, Wayback: 2007-05-01); also asserted in 4 other article(s).
+- **Citation Status:** `mixed` (20 Peat-cited source(s) across 5 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
@@ -41,6 +44,8 @@ tags:
 - [[SRC-1285 - Boeskor (1968)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[hypothyroidism]])
 - [[SRC-1287 - Melander (1971)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[hypothyroidism]])
 - [[SRC-1286 - Ericson (1972)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[hypothyroidism]])
+- [[SRC-2658 - Olafson (1976)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[aging-eyes]])
+- [[SRC-2662 - O'Steen (1977)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[aging-eyes]])
 - [[SRC-1280 - Latinville (1985)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[hypothyroidism]])
 - [[SRC-1281 - Mills (1988)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[hypothyroidism]])
 - [[SRC-1278 - Ghawche (1992)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[hypothyroidism]])
@@ -49,12 +54,31 @@ tags:
 - [[SRC-1283 - Thomas (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[hypothyroidism]])
 - [[SRC-1284 - Vrancken (2000)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[hypothyroidism]])
 - [[SRC-1289 - Braga (2001)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[hypothyroidism]])
+- [[SRC-2260 - Clejan (2002)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cholesterol-longevity]])
+- [[SRC-2261 - Fujimoto (2003)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cholesterol-longevity]])
+- [[SRC-2262 - Tuzcu (2005)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cholesterol-longevity]])
 - [[SRC-1276 - Wheatley (1983)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[hypothyroidism]])
+- [[SRC-3654 - Jaiswal (1996)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[autonomic-systems]])
 - [[SRC-1288 - Whetsell (1999)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[hypothyroidism]])
 - [[SRC-1277 - Gharib (2003)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[hypothyroidism]])
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[aging-eyes]] (¶49, `bibliography_inferred`)
+> The pituitary hormones, especially prolactin and TSH, are pro-inflammatory, and darkness increases TSH along with prolactin, so to compensate for a light deficiency, the pituitary should be well-suppressed by adequate thyroid.
+- *Local mechanism phrasing:* Darkness elevates pro-inflammatory pituitary TSH and prolactin, requiring adequate thyroid hormone to suppress pituitary output.
+- *Attribution note:* Pituitary/prolactin role in retinal degeneration supported by hypophysectomy and prolactin studies (Olafson & O'Steen 1976 [40], O'Steen & Kraeer 1977 [46]); TSH pro-inflammatory effect asserted bare.
+
+#### [[autonomic-systems]] (¶11, `asserted_bare`)
+> An excess of the thyroid stimulating hormone, for example, causes degeneration and cancer development in the thyroid gland,
+- *Local mechanism phrasing:* Chronic adaptive pituitary trophic overstimulation damages target endocrine glands and stimulates pro-inflammatory mast cell accumulation in peripheral organs such as the ovary.
+- *Attribution note:* Asserted without citation in P11.
+
+#### [[cholesterol-longevity]] (¶41, `bibliography_inferred`)
+> In hypothyroidism, the pituitary secretes more TSH to activate the thyroid gland, but TSH itself has a variety of pro-inflammatory actions. The C-reactive protein (CRP), which is recognized as a factor contributing to atherosclerosis, is increased in association with TSH. CRP activates mast cells, which are found in the atheroma plaques, to produce a variety of pro-inflammatory substances, including histamine.
+- *Local mechanism phrasing:* Elevated pituitary TSH in hypothyroidism exerts direct pro-inflammatory effects, increasing C-reactive protein (CRP), which activates mast cells within atheroma plaques to release pro-inflammatory mediators including histamine.
+- *Attribution note:* No inline citations in paragraph 41, but each step of the TSH -> CRP -> mast cell -> histamine -> CAD cascade matches a bottom-bibliography reference: Tuzcu et al. 2005 (ref 66, subclinical hypothyroidism associated with elevated hs-CRP), Fujimoto et al. 2003 (ref 26, mast cell activation via CRP), and Clejan et al. 2002 (ref 14, blood histamine associated with CAD, cardiac events, and atherosclerosis).
+
 #### [[hypothyroidism]] (¶19, `explicitly_cited`)
 > TSH has direct actions on many cell types other than the thyroid, and probably contributes directly to edema (Wheatley and Edwards, 1983), fibrosis, and mastocytosis.
 - *Local mechanism phrasing:* TSH acts directly on extrathyroidal cells—including fibroblasts, adipocytes, skin pigment cells, mast cells (releasing serotonin and histamine), and bone marrow cells (inducing inflammatory cytokines)—as well as driving thyroid tumor growth and lipolysis.
@@ -66,6 +90,10 @@ tags:
 - *Attribution note:* Asserted directly without citations in para 14.
 
 ### Adduced Evidence & Single-Study Citations Collapsed Under This Thesis
+#### [[autonomic-systems]] (¶33, `explicitly_cited`)
+> The number of mast cells in the ovaries is increased by the pituitary hormones (including the thyroid stimulating hormone), and by estrogen (Jaiswal and Krishna, 1996).
+- *Attribution note:* Explicitly cites Jaiswal and Krishna (1996) inline, matching embedded reference in body_paragraphs[63] (duplicated at [212]; parsed references array is empty).
+
 #### [[hypothyroidism]] (¶15, `explicitly_cited`)
 > In 2003, the American Association of Clinical Endocrinologists changed their guidelines for the normal range to 0.3 to 3.0 microIU/ml. But even though this lower range is less arbitrary than the older standards, it still isn't based on an understanding of the physiological meaning of TSH.
 - *Attribution note:* Cites 2003 AACE guidelines inline; absent from bottom references.

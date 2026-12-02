@@ -34,7 +34,7 @@ tags:
 - [[CLM-0450 - pufa promote cancer metastasis sfa stearate resist cancer]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0451 - palmitic acid lung surfactant vs pufa lung edema]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
 - [[CLM-0452 - pufa displace t4 vit a from ttr and estrogen from ssbg]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0453 - anti barrier membrane bulk lipophilicity protein entry]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0453 - anti barrier membrane bulk lipophilicity protein entry]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
 - [[CLM-0454 - albumin delivers sfa urinary ffas cause kidney damage]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0455 - pufa increase cell barrier permeability swelling ca death]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0456 - pufa mobilized first in stress sfa preferentially oxidized]] (`phenomenon: unverified`, `mechanism: unverified`)

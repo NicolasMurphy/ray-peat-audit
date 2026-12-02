@@ -1,7 +1,7 @@
 {
   "source_id": "SRC-2299",
-  "dependent_claim_count": 2,
-  "sole_source_claim_count": 0,
+  "dependent_claim_count": 4,
+  "sole_source_claim_count": 1,
   "canonical_citation": "Wey (1993). Essential fatty acid deficiency in cultured human keratinocytes attenuates toxicity due to lipid peroxidation. Toxicology and applied pharmacology.",
   "pmid": "8511784",
   "doi": "10.1006/taap.1993.1088",
@@ -53,7 +53,27 @@
       "attribution_type": "explicitly_cited",
       "canonical_statement": "Mammalian cells endogenously synthesize the saturated (palmitic, stearic) and omega-9 unsaturated fatty acids (including from dietary carbohydrate) needed to support normal cell structure, gene regulation, and mitochondrial energy production without requiring dietary polyunsaturated fats.",
       "proposed_mechanism": "Cells grown without dietary fat synthesize palmitate, stearate, oleic acid, and omega-9 PUFAs for chromosomal/nuclear, cytoskeletal, and mitochondrial functions, maintaining diet-resistant nuclear saturated fats even while structural phospholipids turn over rapidly and are distorted by stress."
+    },
+    {
+      "claim_id": "CLM-0490",
+      "article_id": "vitamin-e",
+      "attribution_type": "explicitly_cited",
+      "canonical_statement": "Polyunsaturated fatty acids (linoleic and linolenic acid) are not essential nutrients; George and Mildred Burr's experimental 'essential fatty acid deficiency' syndrome in rats was caused by uncompensated B-vitamin and trace-mineral deficiencies triggered by an elevated metabolic rate on a PUFA-free diet, and saturated fats are superior hydrophobic skin waterproofing agents to unsaturated fats.",
+      "proposed_mechanism": "Eliminating dietary PUFAs sharply raises metabolic rate and oxygen consumption—increasing evaporative cooling and micronutrient demand—which unmasked deficiencies of unknown B vitamins and trace minerals (zinc, copper, manganese, molybdenum, selenium) missing from Burr's purified diet; skin waterproofing depends on cross-linked keratin and more-hydrophobic saturated fats rather than linoleic/linolenic acid."
+    },
+    {
+      "claim_id": "CLM-1021",
+      "article_id": "vitamin-e",
+      "attribution_type": "bibliography_inferred",
+      "canonical_statement": "The physiological requirement for vitamin E decreases proportionally as polyunsaturated fat consumption decreases—becoming minimal or negligible in the absence of dietary PUFAs—and keeping the diet as free of polyunsaturated fats as possible (approaching 'essential fatty acid deficiency') intensifies mitochondrial energy production and confers stronger protection against cancer, trauma, poison, shock, inflammation, and infection than vitamin E supplementation.",
+      "proposed_mechanism": "Because vitamin E's primary physiological demand arises from countering toxic polyunsaturated oils, eliminating dietary PUFAs removes the upstream suppressor of mitochondrial respiration and sensitizer to injury more completely than saturating tissues with imperfectly defined antioxidant supplements."
     }
   ],
-  "raw_peat_refs": []
+  "raw_peat_refs": [
+    {
+      "article_id": "vitamin-e",
+      "ref_index": 33,
+      "raw_text": "Toxicol Appl Pharmacol 1993 May;120(1):72-9. Essential fatty acid deficiency in cultured human keratinocytes attenuates toxicity due to lipid peroxidation. Wey HE, Pyron L, Human keratinocytes are commonly grown in culture with a serum-free medium. Under these conditions, keratinocytes become essential fatty acid deficient (EFAD), as determined by gas chromatographic analysis of cell phospholipid fatty acid composition. Exposure of EFAD keratinocytes for 2 hr to concentrations of t-butyl hydroperoxide (tBHP) up to 2 mM did not result in toxicity assessed by lactate dehydrogenase (LDH) release and only a small indication of lipid peroxidation assessed by the release of thiobarbituric acid-reactive substances (TBARS). Addition of 10 microM linoleic acid (LA) to serum-free medium alleviated the EFAD condition by increasing the phospholipid content of LA and its elongation and desaturation products, arachidonic acid and docosatetraenoic acid. Exposure of LA-supplemented keratinocytes to tBHP resulted in significant LDH (at 1 and 2 mM tBHP) and TBARS (tBHP concentration dependent) release. TBARS release was also significantly elevated in unexposed LA-supplemented keratinocytes (basal release). Co-supplementation with the antioxidant, alpha-tocopherol succinate (TS) prevented tBHP (1 mM)-induced LDH release in LA-supplemented cultures. TS supplementation also attenuated the effect of tBHP on TBARS release, but when compared to TS-supplemented EFAD cultures, LA supplementation still led to increased tBHP-induced TBARS release. Keratinocyte cultures are potentially useful as an alternative to animals in toxicology research and testing. It is important, however, that the cell model provide a response to toxic insult similar to that experienced in vivo. Our results suggest that fatty acid and antioxidant nutrition of cultured keratinocytes are important parameters in mediating the toxic effects of lipid peroxidation."
+    }
+  ]
 }

@@ -7,20 +7,25 @@ biological_context: cellular_in_vitro
 verification_status: verified
 phenomenon_status: refuted
 mechanism_status: none_proposed
-own_source_contradicts: not_applicable
+own_source_contradicts: "no"
 own_source_contradiction_count: 0
 evidence_scope: animal_in_vivo
 confidence: high
 timing_vs_field: divergent_no_consensus
-first_asserted_date: 1999–2012
+first_asserted_date: 1997–2006
 date_precision: date_range
 field_first_primary_year: 1999
 field_consensus_year: 2014
-citation_rollup: always_bare
-article_count: 3
-cited_source_count: 0
+citation_rollup: mixed
+article_count: 8
+cited_source_count: 21
 articles:
+  - "[[Estrogen-Receptors-what-do-they-explain]]"
+  - "[[aging-estrogen-progesterone]]"
+  - "[[aspirin-brain-cancer]]"
   - "[[cancer-disorder-energy]]"
+  - "[[estriol-des-ddt]]"
+  - "[[estrogen-age-stress]]"
   - "[[mitochondria-mortality]]"
   - "[[serotonin-depression-aggression]]"
 tags:
@@ -33,10 +38,10 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** _None proposed_
-- **First Asserted:** `1999–2012` (date_range) — Earliest Wayback verified in serotonin-depression-aggression (latest ref: 2000, copyright: 2006, Wayback: 2012-06-13); also asserted in 2 other article(s).
-- **Citation Status:** `always_bare` (0 Peat-cited source(s) across 3 article(s))
+- **First Asserted:** `1997–2006` (date_range) — Earliest Wayback verified in aging-estrogen-progesterone (latest ref: 2000, copyright: 2006, Wayback: 2006-08-10); also asserted in 7 other article(s).
+- **Citation Status:** `mixed` (21 Peat-cited source(s) across 8 article(s))
 - **Phenomenon Verdict:** `refuted` | **Mechanism Verdict:** `none_proposed` | **Timing vs. Field:** `divergent_no_consensus`
-- **Own Cited Source Contradicts Claim:** `not_applicable` (`0` contradicting source(s))
+- **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
 
 ## Verdict Analysis
 ### Phenomenon
@@ -62,14 +67,59 @@ Peat's bare assertion (earliest window 1999–2012, repeated in 2012–2013 essa
 - [Klinge, 2020, Redox Biol](https://pubmed.ncbi.nlm.nih.gov/32001259/) (PMID:32001259, DOI:10.1016/j.redox.2020.101435) — `primary_literature` / `refutes_mechanism`: Review detailing how estradiol via ERalpha/ERbeta activates NRF-1, PGC-1alpha, and TFAM to promote mitochondrial biogenesis, respiratory chain transcription, and oxidative metabolism.
 
 ## Peat's Cited Sources
-- _None (asserted bare or vague attribution only)_
+- [[SRC-1757 - Sipe (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[aging-estrogen-progesterone]])
+- [[SRC-1758 - Thomas (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[aging-estrogen-progesterone]])
+- [[SRC-1768 - Guti (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[aging-estrogen-progesterone]])
+- [[SRC-1767 - Gutierrez-Correa (1999)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[aging-estrogen-progesterone]])
+- [[SRC-1764 - L (1974)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[aging-estrogen-progesterone]])
+- [[SRC-1762 - Kocsis (1979)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[aging-estrogen-progesterone]])
+- [[SRC-1763 - L (1981)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[aging-estrogen-progesterone]])
+- [[SRC-1761 - Kocsis (1987)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[aging-estrogen-progesterone]])
+- [[SRC-1815 - Rajakumar (1987)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-age-stress]])
+- [[SRC-1760 - Kocsis (1988)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[aging-estrogen-progesterone]])
+- [[SRC-3265 - McEnery (1989)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[Estrogen-Receptors-what-do-they-explain]])
+- [[SRC-1812 - Desjardins (1992)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-age-stress]])
+- [[SRC-1809 - Lew (1993)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-age-stress]])
+- [[SRC-1811 - Brawer (1993)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-age-stress]])
+- [[SRC-1814 - Schipper (1994)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-age-stress]])
+- [[SRC-1813 - Desjardins (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-age-stress]])
+- [[SRC-1810 - Nakagawa-Yagi (1996)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-age-stress]])
+- [[SRC-3266 - Troyan (1997)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[Estrogen-Receptors-what-do-they-explain]])
+- [[SRC-1759 - Unknown (1998)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[aging-estrogen-progesterone]])
+- [[SRC-1766 - McCaig (1998)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[aging-estrogen-progesterone]])
+- [[SRC-1765 - Yang (1999)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[aging-estrogen-progesterone]])
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[Estrogen-Receptors-what-do-they-explain]] (¶5, `bibliography_inferred`)
+> immediately increase the cell's affinity for water, or modify ionic balances, or act on mitochondria
+- *Local mechanism phrasing:* Estrogens act directly on mitochondria independently of nuclear receptors—depolarizing mitochondrial membrane potential (via cytosolic Ca2+ uptake) and interacting with the mitochondrial F0F1-ATPase proton channel to uncouple or disrupt ATP synthesis.
+- *Attribution note:* Matches McEnery et al. 1989 (PDF p. 8: DES directly inhibits/uncouples liver mitochondrial F0F1-ATPase) and Troyan et al. 1997 (PDF pp. 10–11: estradiol lowers osteoblast mitochondrial membrane potential by 6–13% over 200–300 s).
+
+#### [[aging-estrogen-progesterone]] (¶34, `bibliography_inferred`)
+> The energy failure resulting from estrogen excess has been remarkably well characterized (but the meaning of this for the cell hasn't been explored). The electron transfer process of the mitochondria is interrupted by the futile redox cycling catalyzed by estrogens.
+- *Local mechanism phrasing:* Estrogens directly catalyze futile NAD/NADH and NADP/NADPH redox cycling (alongside nitric oxide cycling), diverting electrons before ubiquinone (CoQ10), consuming oxygen non-mitochondrially without producing normal CO2, increasing lipid peroxidation and lactic acid, oxidizing glutathione and protein sulfhydryls, and starving tissues of oxygen.
+- *Attribution note:* No inline citation in p34; bottom refs 25 (Sipe et al. 1994: futile metabolism of estradiol by lactoperoxidase oxidizing NADH and glutathione while consuming oxygen) and 27 (Thomas & Roy 1995: mitochondrial enzyme-catalyzed redox cycling of DES with NADH) directly support estrogen-catalyzed futile redox cycling.
+
+#### [[aspirin-brain-cancer]] (¶21, `asserted_bare`)
+> Estrogen activates the glycolytic pathway, while interfering with mitochondrial respiration. This resembles the aged or stressed metabolism, in which lactic acid is produced instead of carbon dioxide.
+- *Local mechanism phrasing:* Estrogen activates glycolysis while interfering with mitochondrial respiration, shifting metabolism from carbon dioxide toward lactic acid production.
+- *Attribution note:* Asserted directly without citation.
+
 #### [[cancer-disorder-energy]] (¶0, `asserted_bare`)
 > Estrogen in turn produces hypoxia, swelling, lactic acid formation, and stimulates cell multiplication.
 - *Local mechanism phrasing:* Estrogen impairs cytochrome c oxidase and oxidative respiration, driving intracellular hypoxia, swelling, lactic acid formation, and cell proliferation.
 - *Attribution note:* Asserted bare in prose; matches existing canonical thesis CLM-0138.
+
+#### [[estriol-des-ddt]] (¶28, `asserted_bare`)
+> Estrogen's effects, ranging from shock to cancer, all seem to relate to an interference with the use of oxygen. Different estrogens have different affinities for various tissues, and a given substance is likely to have effects other than estrogenicity, and the presence of other substances will modify the way a tissue responds, but the stressful shift away from oxidative production of energy is the factor that all estrogens have in common. Otherwise, how could suffocation and x-irradiation have estrogenic effects?
+- *Local mechanism phrasing:* All estrogens share the common property of interfering with oxygen utilization and driving a stressful shift away from oxidative energy production (accounting for why hypoxia/suffocation and x-irradiation themselves produce estrogenic effects).
+- *Attribution note:* Asserted as unifying bioenergetic mechanism without citation in p28.
+
+#### [[estrogen-age-stress]] (¶7, `bibliography_inferred`)
+> I believe that estrogen's "principle," in all of its actions, is to interfere with the respiratory mode of energy production.
+- *Local mechanism phrasing:* Estrogen's unifying biological principle across tissues is direct interference with oxidative mitochondrial respiration, causing immediate energy failure and brain-cell death.
+- *Attribution note:* Estrogen's antirespiratory unifying principle is proposed without inline citation in p7; embedded references in body_paragraphs[53, 57, 60–63, 84] document direct estradiol/metabolite neurotoxicity and hypothalamic cell destruction (parsed references array is empty).
 
 #### [[mitochondria-mortality]] (¶47, `asserted_bare`)
 > estrogen causes increased levels of free fatty acids, increases the tendency to metabolize them at the expense of glucose metabolism, increases the tissue content of unsaturated fatty acids, and inhibits thyroid functions.
@@ -81,6 +131,26 @@ Peat's bare assertion (earliest window 1999–2012, repeated in 2012–2013 essa
 - *Attribution note:* Asserted bare; none of the bibliography entries study estrogen's effects on ATP or oxidative metabolism.
 
 ### Adduced Evidence & Single-Study Citations Collapsed Under This Thesis
+#### [[aging-estrogen-progesterone]] (¶9, `asserted_bare`)
+> Estrogen steals oxygen from mitochondria, shifting patterns of growth and adaptation.
+- *Local mechanism phrasing:* Diverts oxygen away from mitochondrial respiration.
+- *Attribution note:* Core summary statement asserted bare in p9.
+
+#### [[aging-estrogen-progesterone]] (¶12, `asserted_bare`)
+> This stimulation by estrogen doesn't produce the normal amount of carbon dioxide, so the tissue experiences oxygen deprivation, leading to swelling and cell division. (Along with the reduced carbon dioxide production, there is increased lipid peroxidation).
+- *Local mechanism phrasing:* Non-oxidative stimulation lowers CO2 production while increasing lipid peroxidation and tissue hypoxia.
+- *Attribution note:* Asserted without citation in p12.
+
+#### [[aging-estrogen-progesterone]] (¶28, `explicitly_cited`)
+> Estrogen does increase the blood flow to particular organs, but apparently less than it increases their oxygen demand, as can be seen from the color change of estrogenized tissues, toward purple, rather than pink. Measurements of oxygen tension in the tissue show that estrogen decreases the relative availability of oxygen. And when the level of estrogen is very high, metabolically demanding tissues, such as the kidney and adrenal cortex, simply die, especially under conditions that restrict blood flow. [E.g., Kocsis, et al., 1988, McCaig, et al., 1998, Yang, et al., 1999.] When estrogen's effects overlap with the stimulating effects of other hormones, such as pituitary hormones, particular organs undergo something similar to excitotoxicity. When estrogen overlaps with endotoxin (as it tends to do), multiple organ failure is the result.
+- *Local mechanism phrasing:* Estrogen raises oxygen demand faster than blood supply, causing severe tissue hypoxia/necrosis and excitotoxicity-like organ failure when combined with vasopressin/pituitary hormones or endotoxin.
+- *Attribution note:* Explicitly cites Kocsis et al. 1988 (ref 12; related Kocsis/Laszlo renal cortical necrosis papers are refs 13–16), Yang et al. 1999 (ref 29: estriol increasing perfused rat liver oxygen consumption and toxicity), and McCaig et al. 1998 (absent from bibliography); ref 7 (Garrison et al. 1998) supports bacteremia/endotoxin microvascular constriction in multiple organ failure.
+
+#### [[aging-estrogen-progesterone]] (¶41, `bibliography_inferred`)
+> At least some of the redox cycles involving NAD/NADH and NADP/NADPH keep electrons from moving beyond ubiquinone (coQ10) and energizing the mitochondria. The cycle that makes nitric oxide is one of these, but some forms of estrogen participate directly as catalysts in this energy-stealing process. One of the effects of blocking electron transfer in the mitochondria is to lower the energy charge of the cells, mimicking the function of the age-damaged mitochondria. Glutathione and protein sulfhydryls are oxidized, because the normal energy pathways that maintain them have been disrupted.
+- *Local mechanism phrasing:* Futile NAD/NADH and NADP/NADPH redox cycling catalyzed by estrogens and NO pathways diverts electrons before CoQ10, disrupting reduction of glutathione and protein sulfhydryls.
+- *Attribution note:* No inline citation in p41; bottom refs 25 (Sipe et al. 1994: estradiol phenoxyl radical oxidizing GSH and NADH), 27 (Thomas & Roy 1995: mitochondrial NADH redox cycling of DES), and 9–10 (Gutierrez-Correa & Stoppani 1998, 1999: peroxidase-generated reactive species oxidizing essential thiol groups of myocardial dihydrolipoamide dehydrogenase) match directly.
+
 #### [[cancer-disorder-energy]] (¶0, `asserted_bare`)
 > Increased estrogen exposure, decreased thyroid hormone, an increased ratio of iron to copper, and lack of light, are other factors that impair the cytochrome oxidase enzyme.
 - *Local mechanism phrasing:* Excess estrogen impairs mitochondrial cytochrome c oxidase.

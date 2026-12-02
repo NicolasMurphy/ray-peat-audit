@@ -17,12 +17,13 @@ date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 4
-cited_source_count: 19
+article_count: 5
+cited_source_count: 22
 articles:
   - "[[diabetes]]"
   - "[[glucose-sucrose-diabetes]]"
   - "[[glycemia]]"
+  - "[[heart-hormones]]"
   - "[[sugar-issues]]"
 tags:
   - ray-peat-audit
@@ -34,8 +35,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Fructose bypasses fatty-acid-inhibited steps in glycolysis and shifts cellular redox balance toward oxidation, catalyzing net hepatic glucose uptake and oxidation even when insulin secretion is compromised.
-- **First Asserted:** `1995–2007` (date_range) — Earliest Wayback verified in diabetes (latest ref: 1995, copyright: 2006, Wayback: 2007-12-29); also asserted in 3 other article(s).
-- **Citation Status:** `mixed` (19 Peat-cited source(s) across 4 article(s))
+- **First Asserted:** `1995–2007` (date_range) — Earliest Wayback verified in diabetes (latest ref: 1995, copyright: 2006, Wayback: 2007-12-29); also asserted in 4 other article(s).
+- **Citation Status:** `mixed` (22 Peat-cited source(s) across 5 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
@@ -57,6 +58,9 @@ tags:
 - [[SRC-1362 - Unknown (1947)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
 - [[SRC-1362 - Unknown (1947)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
 - [[SRC-0622 - Shibata (1987)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[sugar-issues]])
+- [[SRC-2163 - Rupp (1988)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[heart-hormones]])
+- [[SRC-2162 - Rupp (1989)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[heart-hormones]])
+- [[SRC-2161 - Rupp (1994)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[heart-hormones]])
 - [[SRC-0623 - Milne (2000)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[sugar-issues]])
 - [[SRC-1313 - Spolarics (2000)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[glucose-sucrose-diabetes]])
 - [[SRC-0618 - Moyer (2003)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[sugar-issues]])
@@ -78,6 +82,11 @@ tags:
 > More important than the physiological vacuity of a simple glycemic measurement was the ideology within which the whole issue developed, namely, the idea that diabetes (conceived as chronic hyperglycemia) is caused by eating too much sugar, i.e., chronic hyperglycemia the illness is caused by the recurrent hyperglycemia of sugar gluttony. The experiments of Bernardo Houssay (1947 Nobel laureate) in the 1940s, in which sugar and coconut oil protected against diabetes, followed by Randle's demonstration of the antagonism between fats and glucose assimilation, and the growing recognition that polyunsaturated fatty acids cause insulin resistance and damage the pancreas, have made it clear that the dietetic obsession with sugar in relation to diabetes has been a dangerous diversion that has retarded the understanding of degenerative metabolic diseases.
 - *Local mechanism phrasing:* Dietary sugar/fructose supports oxidative glucose assimilation and thermogenesis without worsening diabetic glycemia or lipemia, refuting the dogma that sugar gluttony causes diabetes.
 - *Attribution note:* Explicitly names Bernardo Houssay (1940s), matching refs 29 (Houssay & Martinez 1947) and 30 (Houssay et al. 1947 on prolonged glucose administration).
+
+#### [[heart-hormones]] (¶17, `explicitly_cited`)
+> Providing a small amount of sugar (0.8% sucrose in their drinking water) restored the calcium binding and heart function, without increasing either thyroid hormone or insulin (Rupp, et al., 1988, 1999, 1994). Serum glucose was lowered, as the ability to oxidize sugar was restored by lowering free fatty acids. Activity of the sympathetic nervous system is lowered as efficiency is increased.
+- *Local mechanism phrasing:* Small sucrose supplementation lowers circulating free fatty acids, restoring cellular glucose oxidation (which lowers serum glucose), normalizing SR Ca2+-pump calcium binding and heart function without raising thyroid hormone or insulin, and lowering sympathetic nervous system activity.
+- *Attribution note:* Explicitly cites Rupp et al. 1988 (ref 34), 1994 (ref 32), and '1999' (which clearly corresponds to Rupp, Elimban & Dhalla 1989, ref 33, on sucrose preventing intermittent-fasting diabetes-like SR Ca2+-pump impairment; year '1999' in prose is a likely typo for 1989).
 
 #### [[sugar-issues]] (¶1, `explicitly_cited`)
 > If fructose can by-pass the fatty acids' inhibition of glucose metabolism, to be oxidized when glucose can't, and if the metabolism of diabetes involves the oxidation of fatty acids instead of glucose, then we would expect there to be less than the normal amount of fructose in the serum of diabetics, although their defining trait is the presence of an increased amount of glucose. According to Osuagwu and Madumere (2008), that is the case. If a fructose deficiency exists in diabetes, then it is appropriate to supplement it in the diet.

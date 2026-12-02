@@ -17,9 +17,10 @@ date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 2
+article_count: 3
 cited_source_count: 5
 articles:
+  - "[[fatigue-aging-recuperation]]"
   - "[[iron-dangers]]"
   - "[[sugar-issues]]"
 tags:
@@ -32,8 +33,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** When oxygen does not continuously accept electrons from cellular metabolism (due to hypoxia, stress, or poisons such as cyanide, carbon monoxide, or ethanol), accumulated electrons reduce intracellular iron and react inappropriately to form activated oxygen and free radicals.
-- **First Asserted:** `1994–2007` (date_range) — Earliest Wayback verified in iron-dangers (latest ref: 1994, copyright: 2006, Wayback: 2007-12-29); also asserted in 1 other article(s).
-- **Citation Status:** `mixed` (5 Peat-cited source(s) across 2 article(s))
+- **First Asserted:** `1994–2007` (date_range) — Earliest Wayback verified in iron-dangers (latest ref: 1994, copyright: 2006, Wayback: 2007-12-29); also asserted in 2 other article(s).
+- **Citation Status:** `mixed` (5 Peat-cited source(s) across 3 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
@@ -46,6 +47,11 @@ tags:
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[fatigue-aging-recuperation]] (¶58, `asserted_bare`)
+> Thyroid stimulation of oxygen consumption tends to prevent lactic acid production, because it keeps the cytoplasm in a state of relative oxidation, i.e., it keeps the concentration of NAD+ hundreds of times higher than that of NADH. NADH is required for the conversion of pyruvate to lactate. It is also the source of reducing potential in many kinds of toxic redox cycling, that generate lipid peroxides, and it maintains the sulfhydryl system, involving the balance of reduced glutathione with the sulfhydryl-disulfide system of protein bonds, which governs the cell's electronic state and affects its balance of hydrophobicity and hydrophilicity.
+- *Local mechanism phrasing:* By stimulating oxygen consumption, thyroid hormone keeps cytoplasmic NAD+ hundreds of times higher than NADH—preventing NADH-dependent reduction of pyruvate to lactate and NADH-fueled toxic redox cycling while preserving the glutathione/protein sulfhydryl-disulfide system that governs cellular electronic hydrophobicity.
+- *Attribution note:* Biochemical mechanism of oxidative NAD+/NADH balance preventing lactate and lipid peroxidation asserted directly without citation.
+
 #### [[iron-dangers]] (¶56, `bibliography_inferred`)
 > It is often the deficiency of oxygen which unleashes the dangerous free-radical processes.
 - *Local mechanism phrasing:* Deficiency of oxygen (ischemia/hypoxia) delocalizes endogenous iron and triggers destructive free-radical lipid peroxidation.

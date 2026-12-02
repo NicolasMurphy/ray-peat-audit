@@ -15,7 +15,7 @@ resolution_method: pubmed
 retrieval_status: pending
 dependent_claim_count: 1
 sole_source_claim_count: 0
-listed_in_article_count: 1
+listed_in_article_count: 2
 tags:
   - ray-peat-audit
   - source
@@ -31,10 +31,12 @@ tags:
 - **URL:** https://pubmed.ncbi.nlm.nih.gov/7514666/
 - **Retrieval Status:** `pending` (resolved via `pubmed`)
 - **Language / Region:** eng / Standard
-- **Citation Graph Centrality:** `1` dependent claims (`0` sole-source), listed in `1` article(s)
+- **Citation Graph Centrality:** `1` dependent claims (`0` sole-source), listed in `2` article(s)
 
 ## Dependent Claims
 - [[CLM-0461 - estrogen and pufa amplify neural excitotoxicity and aging]] (`explicitly_cited`, fidelity: `pending`, in [[fishoil]])
+- [[CLM-0461 - estrogen and pufa amplify neural excitotoxicity and aging]] (`explicitly_cited`, fidelity: `pending`, in [[rosacea-inflammation-aging]])
 
 ## Raw Citations in Peat's Articles
 - [[fishoil]] (ref #38): J Physiol. 1994 Feb 15;475(1):83-93. Facilitatory effect of docosahexaenoic acid on N-methyl-D-aspartate response in pyramidal neurones of rat cerebral cortex. Nishikawa M, Kimura S, Akaike N.
+- [[rosacea-inflammation-aging]] (ref #33): J Physiol. 1994 Feb 15;475(1):83-93. Facilitatory effect of docosahexaenoic acid on N-methyl-D-aspartate response in pyramidal neurones of rat cerebral cortex. Nishikawa M, Kimura S, Akaike N.

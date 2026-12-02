@@ -12,15 +12,16 @@ own_source_contradiction_count: 0
 evidence_scope: null
 confidence: null
 timing_vs_field: null
-first_asserted_date: 1999–2016
+first_asserted_date: 1999–2008
 date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 1
+article_count: 2
 cited_source_count: 6
 articles:
   - "[[mitochondria-mortality]]"
+  - "[[stemcells]]"
 tags:
   - ray-peat-audit
   - claim
@@ -31,8 +32,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Physiological stressors (including lactic acid, stressful exercise, and nitric oxide) cause mtDNA damage, while restoring oxidative energy and eliminating stress enables direct mtDNA strand repair and selective replacement ('recruitment') of mutated mitochondria by undamaged ones.
-- **First Asserted:** `1999–2016` (date_range) — Earliest Wayback verified in mitochondria-mortality (latest ref: 1999, copyright: 2006, Wayback: 2016-02-23).
-- **Citation Status:** `mixed` (6 Peat-cited source(s) across 1 article(s))
+- **First Asserted:** `1999–2008` (date_range) — Earliest Wayback verified in stemcells (latest ref: 2007, copyright: 2006, Wayback: 2008-03-16); also asserted in 1 other article(s).
+- **Citation Status:** `mixed` (6 Peat-cited source(s) across 2 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
@@ -50,6 +51,11 @@ tags:
 > The stressful conditions that physiologically harm mitochondria are now being seen as the probable cause for the mitochondrial genetic defects that accumulate with aging. Stressful exercise, which has been known to cause breakage of the nuclear chromosomes, is now seen to damage mitochondrial genes, too. Providing energy, while reducing stress, seems to be all it takes to reverse the accumulated mitochondrial genetic damage.
 - *Local mechanism phrasing:* Physiological stressors (including lactic acid, stressful exercise, and nitric oxide) cause mtDNA damage, while restoring oxidative energy and eliminating stress enables direct mtDNA strand repair and selective replacement ('recruitment') of mutated mitochondria by undamaged ones.
 - *Attribution note:* No inline authors named; bibliography includes Sakai et al. (1999, ref 3, exercise mtDNA deletions), Taivassalo et al. (1999, ref 4, gene shifting in mitochondrial myopathy), Grishko et al. (1999, ref 19, NO-induced mtDNA damage and repair), Bonilla et al. (1999, duplicate refs 1 & 27, mitochondrial involvement in Alzheimer's), Barja (1998, ref 17, mitochondrial free radicals and aging), and Lee et al. (1999, ref 18, aging gene expression and caloric restriction).
+
+#### [[stemcells]] (¶76, `asserted_bare`)
+> The replacement of injured cells means that mutations need not accumulate. Cell renewal with elimination of mutant cells has been observed in sun-damaged skin simply by stopping the damage, and mitochondria with damaged DNA can be replaced by healthy mitochondria simply by doing the right kind of exercise.
+- *Local mechanism phrasing:* Stopping ongoing tissue injury enables regenerative cell turnover to clear mutant cells, while appropriate exercise drives recruitment of healthy mitochondria to replace mtDNA-damaged mitochondria.
+- *Attribution note:* Asserted without inline or bottom-bibliography citations.
 
 ### Adduced Evidence & Single-Study Citations Collapsed Under This Thesis
 #### [[mitochondria-mortality]] (¶4, `bibliography_inferred`)

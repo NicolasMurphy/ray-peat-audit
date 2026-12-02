@@ -7,9 +7,9 @@ raw_copyright: © Ray Peat Ph.D. 2009. All Rights Reserved. www.RayPeat.com; ©2
 wayback_first_seen: 2010-01-12
 latest_cited_year: 2008
 word_count: 6012
-claim_count: 0
+claim_count: 9
 reference_count: 11
-extraction_status: fetched
+extraction_status: canonicalized
 tags:
   - ray-peat-audit
   - article
@@ -21,8 +21,22 @@ tags:
 - **Copyright Notice:** © Ray Peat Ph.D. 2009. All Rights Reserved. www.RayPeat.com; ©2006-2025 Ray Peat and Ray Peat Publishing
 - **Latest Cited Reference Year (Lower Bound):** `2008`
 - **Wayback Earliest Capture (Upper Bound):** `2010-01-12` ([snapshot](https://web.archive.org/web/20100112140355/http://raypeat.com:80/articles/articles/authoritarians.shtml))
-- **Extracted Canonical Claims:** `0` | **Bibliography Entries:** `11`
+- **Extracted Canonical Claims:** `9` | **Bibliography Entries:** `11`
 
 ## Claims Asserted in This Article
+- [[CLM-0879 - weismann and morgan neo darwinism suppressed regeneration]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-1059 - chimpanzee flexible learning vs child cultural overimitati]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-1060 - cytoplasmic maternal environmental construction of develop]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-1061 - critique of chomsky universal grammar and poverty of the s]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-1062 - cross taxa biological pattern recognition generalization a]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-1063 - synectics analogical metaphorical creative problem solving]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-1064 - authoritarian personality reasoning deficits and academic]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-1065 - konrad lorenz nazi race policy articles recycled and prais]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-1066 - cancer and inflammation single systemic pathological proce]] (`phenomenon: unverified`, `mechanism: unverified`)
 
 ## Bibliography
+1. [[SRC-4203 - Unknown (2007)]] — Unknown (2007). New Yorker, April 16, 2007, "The Interpreter: Has a remote Amazonian tribe upended our understanding of language?" by John Colapinto. "Dan E.
+2. [[SRC-4205 - Unknown (2003)]] — Unknown (2003). Language & Communication Volume 23, Issue 1, January 2003, Pages 1-43. "Remarks on the origins of morphophonemics in American structuralist.
+9. [[SRC-4200 - Horner (2005)]] — Horner (2005). Causal knowledge and imitation/emulation switching in chimpanzees (Pan troglodytes) and children (Homo sapiens). Animal cognition.
+10. [[SRC-4201 - Whiten (2004)]] — Whiten (2004). How do apes ape?. Learning & behavior.
+11. [[SRC-4204 - Unknown (nd)]] — Unknown (n.d.). http://www.ucc.vt.edu/stdysk/vocabula.html.

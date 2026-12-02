@@ -26,7 +26,7 @@ tags:
 ## Claims Asserted in This Article
 - [[CLM-0372 - environmental enrichment brain growth cholinesterase]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
 - [[CLM-0373 - us mind control psychiatry seligman learned helplessness h]] (`phenomenon: partially_confirmed`, `mechanism: none_proposed`)
-- [[CLM-0374 - cholinergic overactivation mediates learned helplessness a]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0374 - cholinergic overactivation mediates learned helplessness a]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
 - [[CLM-0375 - ubiquitous non neuronal cholinesterase cell metabolism]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0376 - cholinergic excitotoxicity drives tbi neurodegeneration an]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
 - [[CLM-0377 - cholinergic activation raises gh to somatostatin ratio in]] (`phenomenon: unverified`, `mechanism: unverified`)
@@ -40,7 +40,7 @@ tags:
 - [[CLM-0385 - high altitude adaptation mitochondria t3 neuroprotection]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
 - [[CLM-0386 - bright light reverses cholinergic stress effects]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0387 - thyroid deficiency drives learned helplessness and nitric]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0388 - organophosphate insecticides and airline cabin air drive d]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0388 - organophosphate insecticides and airline cabin air drive d]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
 - [[CLM-0389 - niacinamide inhibits no aids brain injury and alzheimers]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0390 - reduce phosphate iron pufa endotoxin against cholinergic s]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
 

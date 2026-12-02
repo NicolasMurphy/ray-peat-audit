@@ -15,7 +15,7 @@ resolution_method: pubmed
 retrieval_status: pending
 dependent_claim_count: 1
 sole_source_claim_count: 0
-listed_in_article_count: 1
+listed_in_article_count: 2
 tags:
   - ray-peat-audit
   - source
@@ -31,10 +31,12 @@ tags:
 - **URL:** https://pubmed.ncbi.nlm.nih.gov/2100739/
 - **Retrieval Status:** `pending` (resolved via `pubmed`)
 - **Language / Region:** eng / Standard
-- **Citation Graph Centrality:** `1` dependent claims (`0` sole-source), listed in `1` article(s)
+- **Citation Graph Centrality:** `1` dependent claims (`0` sole-source), listed in `2` article(s)
 
 ## Dependent Claims
 - [[CLM-0404 - glycolysis lactic acid pyruvate suppress mitochondrial res]] (`bibliography_inferred`, fidelity: `pending`, in [[mitochondria-mortality]])
+- [[CLM-0404 - glycolysis lactic acid pyruvate suppress mitochondrial res]] (`explicitly_cited`, fidelity: `pending`, in [[altitude-mortality]])
 
 ## Raw Citations in Peat's Articles
+- [[altitude-mortality]] (ref #13): J Dev Physiol 1990 Sep;14(3):139-46. Effect of lactate and beta-hydroxybutyrate infusions on brain metabolism in the fetal sheep. Harding JE, Charlton VE Department of Pediatrics, University of California, San Francisco 94143. Brain uptake of substrates other than glucose has been demonstrated in neonatal but not fetal animals in vivo. This study was undertaken to investigate the ability of the fetal sheep brain to use potential alternative substrates when they were provided in increased amounts. Brain substrate uptake was measured in chronically catheterised fetal sheep during 2-h infusions of neutralised lactate (n = 12) or beta-hydroxybutyrate (n = 12). Despite large increases in fetal arterial lactate and beta-hydroxybutyrate during the respective infusions, no significant uptake of either substrate was demonstrated. However during both types of infusion, the brain arterio-venous difference for glucose decreased 30% (P less than 0.05). Since the brain arterio-venous difference for oxygen was unchanged, and blood flow to the cerebral hemispheres (measured in 11 studies) was also unchanged, the infusions appeared to cause a true decrease in brain glucose uptake. This decrease paralleled the rise in lactate concentration during lactate infusions, and the rise in lactate and butyrate concentrations during the butyrate infusions. Both substrates have metabolic actions that may inhibit brain glucose uptake. We speculate that the deleterious effects of high lactate and ketone states in the perinatal period may in part be due to inhibition of brain glucose uptake.
 - [[mitochondria-mortality]] (ref #23): JDev Physiol 1990 Sep;14(3): 139-46. Effect of lactate and beta-hydroxybutyrate infusions on brain metabolism in the fetal sheep. Harding JE, Charlton VE.

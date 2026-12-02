@@ -12,14 +12,15 @@ own_source_contradiction_count: 0
 evidence_scope: null
 confidence: null
 timing_vs_field: null
-first_asserted_date: 2000–2016
+first_asserted_date: 2000–2007
 date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 1
+article_count: 2
 cited_source_count: 6
 articles:
+  - "[[autonomic-systems]]"
   - "[[dark-side-of-stress-learned-helplessness]]"
 tags:
   - ray-peat-audit
@@ -31,8 +32,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Blocking excessive central cholinergic signaling reduces cholinergic excitotoxicity and organophosphate- or trauma-induced nitric oxide overproduction.
-- **First Asserted:** `2000–2016` (date_range) — Earliest Wayback verified in dark-side-of-stress-learned-helplessness (latest ref: none, copyright: 2000, Wayback: 2016-02-04).
-- **Citation Status:** `mixed` (6 Peat-cited source(s) across 1 article(s))
+- **First Asserted:** `2000–2007` (date_range) — Earliest Wayback verified in autonomic-systems (latest ref: none, copyright: 2006, Wayback: 2007-12-29); also asserted in 1 other article(s).
+- **Citation Status:** `mixed` (6 Peat-cited source(s) across 2 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
@@ -46,6 +47,11 @@ tags:
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[autonomic-systems]] (¶36, `asserted_bare`)
+> The success of anticholinergic drugs in treating several degenerative brain diseases is probably embarrassing to the companies whose cholinergic-intensifying drugs arent very successful. Conveniently for them, these formerly anticholinergic drugs are now being called anti-excitotoxic or anti-glutamatergic drugs.
+- *Local mechanism phrasing:* Antagonizing excess cholinergic activity prevents cholinergic/excitotoxic neuronal damage in degenerative brain disorders.
+- *Attribution note:* Asserted without citation.
+
 #### [[dark-side-of-stress-learned-helplessness]] (¶1, `explicitly_cited`)
 > A cholinergic excitotoxic process is known to be involved in the traumatic degeneration of nerves (Lyeth and Hayes, 1992), and the use of anticholinergic drugs has been recommended for many years to treat traumatic brain injuries (e.g., Ward, 1950: Ruge, 1954; Hayes, et al., 1986).
 - *Local mechanism phrasing:* Blocking excessive central cholinergic signaling reduces cholinergic excitotoxicity and organophosphate- or trauma-induced nitric oxide overproduction.

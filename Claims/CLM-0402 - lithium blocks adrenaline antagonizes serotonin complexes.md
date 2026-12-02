@@ -16,10 +16,11 @@ first_asserted_date: 2000–2012
 date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
-citation_rollup: always_cited
-article_count: 1
-cited_source_count: 1
+citation_rollup: mixed
+article_count: 2
+cited_source_count: 2
 articles:
+  - "[[fatigue-aging-recuperation]]"
   - "[[thyroid-insanities]]"
 tags:
   - ray-peat-audit
@@ -31,16 +32,22 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Lithium blocks adrenal catecholamine release, antagonizes serotonin, complexes with mitochondrial-toxic ammonia, and directly restores brain mitochondrial oxidative phosphorylation.
-- **First Asserted:** `2000–2012` (date_range) — Earliest Wayback verified in thyroid-insanities (latest ref: 2000, copyright: 2006, Wayback: 2012-06-13).
-- **Citation Status:** `always_cited` (1 Peat-cited source(s) across 1 article(s))
+- **First Asserted:** `2000–2012` (date_range) — Earliest Wayback verified in thyroid-insanities (latest ref: 2000, copyright: 2006, Wayback: 2012-06-13); also asserted in 1 other article(s).
+- **Citation Status:** `mixed` (2 Peat-cited source(s) across 2 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
 ## Peat's Cited Sources
+- [[SRC-4027 - Singh (1981)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[fatigue-aging-recuperation]])
 - [[SRC-0340 - Gulidova (1977)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[thyroid-insanities]])
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[fatigue-aging-recuperation]] (¶64, `bibliography_inferred`)
+> Lithium happens to complex electronically with ammonia, and I think that accounts for some of its therapeutic effects
+- *Local mechanism phrasing:* Lithium forms an electronic complex with ammonia, neutralizing hyperammonemic disturbances of neural excitability.
+- *Attribution note:* No inline citation in prose; backed by bottom-bibliography study Singh & Banister 1981 [54] showing lithium modifies sustained blood and brain hyperammonemia and seizures caused by hyperbaric oxygen in rats.
+
 #### [[thyroid-insanities]] (¶68, `explicitly_cited`)
 > Chronic consumption of lithium blocks the release of adrenalin from the adrenal glands, and it also has extensive antiserotonin effects, inhibiting its release from some sites, and blocking its actions at others.
 - *Local mechanism phrasing:* Lithium blocks adrenal catecholamine release, antagonizes serotonin, complexes with mitochondrial-toxic ammonia, and directly restores brain mitochondrial oxidative phosphorylation.

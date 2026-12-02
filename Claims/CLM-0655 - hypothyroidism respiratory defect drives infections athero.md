@@ -12,15 +12,20 @@ own_source_contradiction_count: 0
 evidence_scope: null
 confidence: null
 timing_vs_field: null
-first_asserted_date: 1999–2007
+first_asserted_date: 1999–2006
 date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 1
-cited_source_count: 9
+article_count: 6
+cited_source_count: 14
 articles:
+  - "[[autonomic-systems]]"
+  - "[[cholesterol-longevity]]"
+  - "[[coronaryprogesterone]]"
+  - "[[rosacea-inflammation-aging]]"
   - "[[thyroid]]"
+  - "[[tissue-destruction]]"
 tags:
   - ray-peat-audit
   - claim
@@ -31,30 +36,70 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Thyroid hormone deficiency impairs basal oxygen consumption via the same cellular respiratory enzyme system (cytochrome c oxidase) implicated by Warburg in cancer.
-- **First Asserted:** `1999–2007` (date_range) — Earliest Wayback verified in thyroid (latest ref: 1999, copyright: 2006, Wayback: 2007-12-29).
-- **Citation Status:** `mixed` (9 Peat-cited source(s) across 1 article(s))
+- **First Asserted:** `1999–2006` (date_range) — Earliest Wayback verified in coronaryprogesterone (latest ref: 1999, copyright: 2006, Wayback: 2006-06-07); also asserted in 5 other article(s).
+- **Citation Status:** `mixed` (14 Peat-cited source(s) across 6 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
 ## Peat's Cited Sources
+- [[SRC-2179 - Unknown (1938)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cholesterol-longevity]])
+- [[SRC-3532 - Rivlin (1969)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[rosacea-inflammation-aging]])
 - [[SRC-1246 - Unknown (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[thyroid]])
 - [[SRC-1247 - Novitzky (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[thyroid]])
 - [[SRC-1248 - Novik (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[thyroid]])
 - [[SRC-1249 - Novitzky (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[thyroid]])
 - [[SRC-1250 - Unknown (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[thyroid]])
+- [[SRC-3571 - Gupta (2005)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[rosacea-inflammation-aging]])
+- [[SRC-0625 - Broda (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[coronaryprogesterone]])
 - [[SRC-1242 - Broda (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[thyroid]])
 - [[SRC-1243 - Otto (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[thyroid]])
 - [[SRC-1244 - Broda (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[thyroid]])
 - [[SRC-1245 - Unknown (1951)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[thyroid]])
+- [[SRC-3626 - Polezhaev (1991)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[autonomic-systems]])
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[autonomic-systems]] (¶40, `bibliography_inferred`)
+> In polycystic ovaries, menopausal symptoms, arthritis, angina pectoris, multiple sclerosis, some kinds of dementia, migraine, and emphysema, the relief achieved with a simple improvement of cellular energy can be rapid and complete. Presumably a similar process of biological reorganization is involved in the occasional spontaneous regression of tumors.
+- *Local mechanism phrasing:* Improving mitochondrial cellular energy restores autonomic balance and triggers biological reorganization of remodeled vasculature, mast cells, and abnormal tissues.
+- *Attribution note:* Clinical relief across listed disorders is largely asserted bare; embedded reference in body_paragraphs[73] (Polezhaev et al., 1991) relates to structural normalization of dystrophic cortical neurons in neurodegenerative/neuropsychic diseases (parsed references array is empty).
+
+#### [[cholesterol-longevity]] (¶40, `bibliography_inferred`)
+> The studies in the 1930s that showed the protective effects of thyroid hormone against atherosclerosis and heart disease have sometimes been interpreted to mean that the thyroid is protective because it lowers the cholesterol, but since cholesterol is protective, rather than harmful, something else explains the protective effect.
+- *Local mechanism phrasing:* Thyroid hormone protects against atherosclerosis and heart disease not merely by lowering cholesterol, but by accelerating cholesterol turnover (preventing buildup of toxic oxidized cholesterol) and converting cholesterol into anti-inflammatory protective steroid hormones.
+- *Attribution note:* Refers to 1930s thyroid-atherosclerosis studies (Friedland 1933 cited in para 2; Turner et al. 1938 in ref 65).
+
+#### [[coronaryprogesterone]] (¶17, `explicitly_cited`)
+> Broda Barnes was right when he said that the “riddle of heart attacks” was solved when he demonstrated that hypothyroidism caused heart attacks, and that they were prevented by correcting hypothyroidism. He also observed that correcting hypothyroidism prevented the degenerative conditions (including heart disease) that so often occur in diabetics.
+- *Local mechanism phrasing:* Impaired mitochondrial respiration in hypothyroidism drives heart attacks and diabetic vascular/degenerative disease, prevented by correcting thyroid deficiency.
+- *Attribution note:* Explicitly cites Broda Barnes inline; no Broda Barnes work appears in the bottom bibliography.
+
+#### [[rosacea-inflammation-aging]] (¶0, `bibliography_inferred`)
+> People suffering from rosacea have been found to be more likely than average to have suffered from styes in childhood, to have varicose veins and spider veins, and to suffer from migraines and depression. Hypothyroidism has been identified as a factor in all of those. Good thyroid function is necessary for resistance to bacterial infection, for regulation of blood sugar, neurotransmitters, and hormones related to mood, and for the formation of progesterone.
+- *Local mechanism phrasing:* Good thyroid function sustains resistance to bacterial infection, regulates blood sugar, neurotransmitters, and mood-related hormones, and is required for progesterone synthesis, whereas hypothyroidism underlies rosacea and its associated vascular, infectious, neurological, and mood comorbidities.
+- *Attribution note:* Rosacea-depression comorbidity supported in bibliography by Gupta et al. (2005, ref 16); riboflavin-thyroid interaction supported by Rivlin & Wolf (1969, ref 45).
+
 #### [[thyroid]] (¶7, `explicitly_cited`)
 > Broda Barnes, more than 60 years ago, summed up the major effects of hypothyroidism on health very neatly when he pointed out that if hypothyroid people don't die young from infectious diseases, such as tuberculosis, they die a little later from cancer or heart disease. He did his PhD research at the University of Chicago, just a few years after Otto Warburg, in Germany, had demonstrated the role of a "respiratory defect" in cancer. At the time Barnes was doing his research, hypothyroidism was diagnosed on the basis of a low basal metabolic rate, meaning that only a small amount of oxygen was needed to sustain life. This deficiency of oxygen consumption involved the same enzyme system that Warburg was studying in cancer cells.
 - *Local mechanism phrasing:* Thyroid hormone deficiency impairs basal oxygen consumption via the same cellular respiratory enzyme system (cytochrome c oxidase) implicated by Warburg in cancer.
 - *Attribution note:* Explicitly names Broda Barnes and Otto Warburg inline; neither appears in the bottom references array.
 
+#### [[tissue-destruction]] (¶14, `asserted_bare`)
+> Hypothyroidism is a common cause of adrenal insufficiency, but it also has some direct effects on joint tissues. In chronic hypothyroidism (myxedema and cretinism), knees and elbows are often bent abnormally.
+- *Local mechanism phrasing:* Hypothyroidism directly impairs joint tissues (producing bent knees and elbows in chronic myxedema/cretinism) and lowers respiratory stress resistance and adrenal capacity, precipitating arthritis that resolves when thyroid hormone is restored.
+- *Attribution note:* Asserted without citation.
+
 ### Adduced Evidence & Single-Study Citations Collapsed Under This Thesis
+#### [[autonomic-systems]] (¶39, `asserted_bare`)
+> but especially when the energy deficiency has caused anatomical adjustments (redistribution of blood vessels and mast cells, for example) its important to make the environment supportive in as many ways as possible.
+- *Local mechanism phrasing:* Chronic energy deficiency causes structural redistribution of blood vessels and mast cells requiring multifaceted energetic support to reverse.
+- *Attribution note:* Asserted without citation.
+
+#### [[cholesterol-longevity]] (¶40, `asserted_bare`)
+> Thyroid hormone, by increasing the turnover of cholesterol and its conversion into the protective steroids, is a major factor in keeping the inflammatory processes under control.
+- *Local mechanism phrasing:* Accelerated cholesterol turnover and conversion into anti-inflammatory steroid hormones.
+- *Attribution note:* Mechanistic explanation asserted without citation.
+
 #### [[thyroid]] (¶8, `explicitly_cited`)
 > Barnes experimented on rabbits, and found that when their thyroid glands were removed, they developed atherosclerosis, just as hypothyroid people did.
 - *Local mechanism phrasing:* Loss of thyroid hormone directly causes atherosclerotic arterial disease.
@@ -68,3 +113,15 @@ tags:
 #### [[thyroid]] (¶44, `explicitly_cited`)
 > Thomas H. McGavack's 1951 book, The Thyroid, was representative of the earlier approach to the study of thyroid physiology. Familiarity with the different effects of abnormal thyroid function under different conditions, at different ages, and the effects of gender, were standard parts of medical education that had disappeared by the end of the century. Arthritis, irregularities of growth, wasting, obesity, a variety of abnormalities of the hair and skin, carotenemia, amenorrhea, tendency to miscarry, infertility in males and females, insomnia or somnolence, emphysema, various heart diseases, psychosis, dementia, poor memory, anxiety, cold extremities, anemia, and many other problems were known reasons to suspect hypothyroidism.
 - *Attribution note:* Explicitly cites Thomas H. McGavack, The Thyroid (1951), matched to ref 1.
+
+#### [[tissue-destruction]] (¶12, `asserted_bare`)
+> A very healthy 71 year-old man was under his house repairing the foundation, when a support slipped and let the house fall far enough to break some facial bones. During his recovery, he developed arthritis in his hands. It is fairly common for arthritis to appear shortly after an accident, a shock, or surgery
+- *Attribution note:* Clinical case report.
+
+#### [[tissue-destruction]] (¶13, `asserted_bare`)
+> The examination showed low thyroid function, and the doctor prescribed a supplement of thyroid extract, explaining that arthritis is one of the many symptoms of hypothyroidism. The patient agreed to take the thyroid, but for several days he grumbled about the doctor 'fixing something that wasn't wrong' with him, and ignoring his arthritis. But in less than two weeks, the arthritis had entirely disappeared. He lived to be 89, without a recurrence of arthritis.
+- *Attribution note:* Clinical case report.
+
+#### [[tissue-destruction]] (¶31, `asserted_bare`)
+> Besides many people whose arthritis improved with only thyroid supplementation, I have seen 30 people use one or more of these other natural hormones for various types of arthritis, usually with a topical application.
+- *Attribution note:* Peat's personal observational report.

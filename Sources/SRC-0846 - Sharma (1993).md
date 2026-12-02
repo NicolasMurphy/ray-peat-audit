@@ -13,9 +13,9 @@ language: eng
 region_note: null
 resolution_method: pubmed
 retrieval_status: pending
-dependent_claim_count: 1
+dependent_claim_count: 2
 sole_source_claim_count: 0
-listed_in_article_count: 1
+listed_in_article_count: 2
 tags:
   - ray-peat-audit
   - source
@@ -31,10 +31,13 @@ tags:
 - **URL:** https://pubmed.ncbi.nlm.nih.gov/7510737/
 - **Retrieval Status:** `pending` (resolved via `pubmed`)
 - **Language / Region:** eng / Standard
-- **Citation Graph Centrality:** `1` dependent claims (`0` sole-source), listed in `1` article(s)
+- **Citation Graph Centrality:** `2` dependent claims (`0` sole-source), listed in `2` article(s)
 
 ## Dependent Claims
 - [[CLM-0341 - increased dietary sodium intake serotonin adrenaline levels]] (`explicitly_cited`, fidelity: `pending`, in [[salt]])
+- [[CLM-0341 - increased dietary sodium intake serotonin adrenaline levels]] (`bibliography_inferred`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
+- [[CLM-0400 - body temperature metabolic rate progesterone and bedtime s]] (`bibliography_inferred`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
 
 ## Raw Citations in Peat's Articles
+- [[edema-heart-failure-hypertension-sarcopenia]] (ref #52): J Hypertens. 1993 Dec;11(12):1381-6. Effect of dietary salt restriction on urinary serotonin and 5-hydroxyindoleacetic acid excretion in man. Sharma AM, Schorr U, Thiede HM, Distler A. "During the low-salt diet, 24-h urinary excretion of serotonin increased by 42%, accompanied by a 52% rise in the excretion of 5-HIAA. Salt restriction also increased noradrenaline excretion by 77% and VMA excretion by 40%." "Salt restriction stimulates the serotonergic system in man."
 - [[salt]] (ref #78): J Hypertens. 1993 Dec;11(12):1381-6. Effect of dietary salt restriction on urinary serotonin and 5-hydroxyindoleacetic acid excretion in man. Sharma AM, Schorr U, Thiede HM, Distler A.

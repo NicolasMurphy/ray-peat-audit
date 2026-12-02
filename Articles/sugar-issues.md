@@ -61,7 +61,7 @@ tags:
 5. [[SRC-0635 - Brosnan (2008)]] — Brosnan (2008). Hepatic effects of a fructose diet in the stroke-prone spontaneously hypertensive rat. American journal of hypertension.
 6. [[SRC-0628 - Unknown (1964)]] — Unknown (1964). -Influences of dietary carohydrate-fat combinations on various functions associated with glycolysis and lipogenesis in rats. II. Glucose vs. sucrose with corn oil and two hydrogenated oils. Nutr.
 7. [[SRC-0636 - Chakir (1998)]] — Chakir (1998). Reduction of capillary permeability in the fructose-induced hypertensive rat. American journal of hypertension.
-8. [[SRC-0643 - Diamond (1976)]] — Diamond (1976). Effects of environment on morphology of rat cerebral cortex and hippocampus. Journal of neurobiology.
+8. [[SRC-0195 - Diamond (1976)]] — Diamond MC et al., 1976 (embedded in body_paragraphs[1] notes: J Neurobiol. 1976 Jan;7(1):75-85. Effects of environment on morphology of rat cerebral cortex and hippocampus.)
 9. [[SRC-0634 - Dulloo (1989)]] — Dulloo (1989). Energy expenditure and diet-induced thermogenesis in presence and absence of hyperphagia induced by insulin. The American journal of physiology.
 10. [[SRC-0629 - Jauniaux (2005)]] — Jauniaux (2005). Polyol concentrations in the fluid compartments of the human conceptus during the first trimester of pregnancy: maintenance of redox potential in a low oxygen environment. The Journal of clinical endocrinology and metabolism.
 11. [[SRC-0630 - Kelly (1967)]] — Kelly (1967). Relationship between serum phosphate concentration and bone resorption in osteoporosis. The Journal of laboratory and clinical medicine.

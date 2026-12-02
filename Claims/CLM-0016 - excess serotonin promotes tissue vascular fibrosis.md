@@ -17,9 +17,10 @@ date_precision: wayback_upper_bound
 field_first_primary_year: 1954
 field_consensus_year: 2007
 citation_rollup: mixed
-article_count: 3
+article_count: 4
 cited_source_count: 1
 articles:
+  - "[[leakiness]]"
   - "[[serotonin-disease-aging-inflammation]]"
   - "[[the-cancer-matrix]]"
   - "[[tryptophan-serotonin-aging]]"
@@ -33,8 +34,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Serotonin stimulates cell proliferation and connective-tissue/collagen deposition across vascular, capillary, cardiac, and parenchymal tissues.
-- **First Asserted:** `2006` (wayback_upper_bound) — Earliest Wayback verified in tryptophan-serotonin-aging (latest ref: 2006, copyright: 2006, Wayback: 2006-07-16); also asserted in 2 other article(s).
-- **Citation Status:** `mixed` (1 Peat-cited source(s) across 3 article(s))
+- **First Asserted:** `2006` (wayback_upper_bound) — Earliest Wayback verified in tryptophan-serotonin-aging (latest ref: 2006, copyright: 2006, Wayback: 2006-07-16); also asserted in 3 other article(s).
+- **Citation Status:** `mixed` (1 Peat-cited source(s) across 4 article(s))
 - **Phenomenon Verdict:** `confirmed` | **Mechanism Verdict:** `confirmed` | **Timing vs. Field:** `concurrent`
 - **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
 
@@ -80,6 +81,11 @@ Peat asserted this claim in 2001–2006 (inferentially linked to [Kasho et al., 
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[leakiness]] (¶34, `asserted_bare`)
+> The antiserotonin drugs are being increasingly used to treat fibrotic diseases, and other problems related to vascular leakage.
+- *Local mechanism phrasing:* Blocking serotonin's pro-inflammatory, vascular-permeabilizing, and pro-fibrotic actions treats fibrotic and vascular-leakage diseases.
+- *Attribution note:* Asserted without citation.
+
 #### [[the-cancer-matrix]] (¶28, `asserted_bare`)
 > serotonin is a major promoter of collagen synthesis and fibrosis.
 - *Local mechanism phrasing:* Platelet-released serotonin directly promotes collagen synthesis and progressive extracellular matrix fibrosis.

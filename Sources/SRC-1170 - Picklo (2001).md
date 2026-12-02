@@ -15,7 +15,7 @@ resolution_method: pubmed
 retrieval_status: pending
 dependent_claim_count: 1
 sole_source_claim_count: 0
-listed_in_article_count: 1
+listed_in_article_count: 2
 tags:
   - ray-peat-audit
   - source
@@ -31,10 +31,12 @@ tags:
 - **URL:** https://pubmed.ncbi.nlm.nih.gov/11342003/
 - **Retrieval Status:** `pending` (resolved via `pubmed`)
 - **Language / Region:** eng / Standard
-- **Citation Graph Centrality:** `1` dependent claims (`0` sole-source), listed in `1` article(s)
+- **Citation Graph Centrality:** `1` dependent claims (`0` sole-source), listed in `2` article(s)
 
 ## Dependent Claims
 - [[CLM-0460 - pufa and peroxidation products impair mitochondrial cox]] (`explicitly_cited`, fidelity: `pending`, in [[fishoil]])
+- [[CLM-0460 - pufa and peroxidation products impair mitochondrial cox]] (`explicitly_cited`, fidelity: `pending`, in [[rosacea-inflammation-aging]])
 
 ## Raw Citations in Peat's Articles
 - [[fishoil]] (ref #42): Biochim Biophys Acta. 2001 Feb 14;1535(2):145-52. Acrolein inhibits respiration in isolated brain mitochondria. Picklo MJ, Montine TJ.
+- [[rosacea-inflammation-aging]] (ref #40): Biochim Biophys Acta. 2001 Feb 14;1535(2):145-52. Acrolein inhibits respiration in isolated brain mitochondria. Picklo MJ, Montine TJ.

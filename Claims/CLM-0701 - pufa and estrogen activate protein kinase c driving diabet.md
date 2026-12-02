@@ -17,10 +17,11 @@ date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 1
-cited_source_count: 1
+article_count: 2
+cited_source_count: 2
 articles:
   - "[[diabetes]]"
+  - "[[epilepsy-progesterone]]"
 tags:
   - ray-peat-audit
   - claim
@@ -31,13 +32,14 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Free linoleic and linolenic acids and estrogen directly stimulate intracellular PKC (like carcinogenic phorbol esters) while blocking mitochondrial energy production needed to respond, causing cellular calcium entry, vascular hyper-contractility, and generalized PKC overactivation in diabetes.
-- **First Asserted:** `1995–2007` (date_range) — Earliest Wayback verified in diabetes (latest ref: 1995, copyright: 2006, Wayback: 2007-12-29).
-- **Citation Status:** `mixed` (1 Peat-cited source(s) across 1 article(s))
+- **First Asserted:** `1995–2007` (date_range) — Earliest Wayback verified in epilepsy-progesterone (latest ref: 1996, copyright: 2006, Wayback: 2007-10-05); also asserted in 1 other article(s).
+- **Citation Status:** `mixed` (2 Peat-cited source(s) across 2 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
 ## Peat's Cited Sources
 - [[SRC-1418 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
+- [[SRC-2645 - J (1996)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[epilepsy-progesterone]])
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
@@ -45,6 +47,11 @@ tags:
 > recent studies are finding that free linoleic and linolenic acids act as intracellular regulators, stimulating the protein kinase C (PKC) system, which is also stimulated by estrogen and the (cancer promoting) phorbol esters. They stimulate the cell while blocking the energy it needs to respond.
 - *Local mechanism phrasing:* Free linoleic and linolenic acids and estrogen directly stimulate intracellular PKC (like carcinogenic phorbol esters) while blocking mitochondrial energy production needed to respond, causing cellular calcium entry, vascular hyper-contractility, and generalized PKC overactivation in diabetes.
 - *Attribution note:* Vague inline attribution ('recent studies are finding'); bottom bibliography contains Hattori et al. (1995, ref 22) on heightened phorbol-ester PKC responsiveness in diabetic rat aorta (linked in adduced_evidence).
+
+#### [[epilepsy-progesterone]] (¶14, `explicitly_cited`)
+> Protein kinase C (promoted by unsaturated fats and estrogen) facilitates the release of excitatory amino acids. (See J. W. Phillis and M. H. O'Regan, "Mechanisms of glutamate and aspartate release in the ischemic rat cerebral cortex," Br. Res. 730(1-2), 150-164, 1996.)
+- *Local mechanism phrasing:* Unsaturated fats and estrogen activate protein kinase C (PKC), which facilitates synaptic release of excitotoxic glutamate and aspartate.
+- *Attribution note:* Explicitly cites Phillis & O'Regan 1996 inline; this 1996 paper is absent from the bottom bibliography.
 
 ### Adduced Evidence & Single-Study Citations Collapsed Under This Thesis
 #### [[diabetes]] (¶25, `asserted_bare`)

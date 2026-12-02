@@ -17,12 +17,15 @@ date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 4
-cited_source_count: 18
+article_count: 7
+cited_source_count: 31
 articles:
   - "[[diabetes]]"
   - "[[glucose-sucrose-diabetes]]"
   - "[[glycemia]]"
+  - "[[growth-hormone]]"
+  - "[[heart-hormones]]"
+  - "[[immunodeficiency]]"
   - "[[sugar-issues]]"
 tags:
   - ray-peat-audit
@@ -34,8 +37,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Stress, starvation, maturation, and aging mobilize circulating free fatty acids that suppress cellular glucose oxidation and lower metabolic rate and respiratory quotient, replacing youthful sugar oxidation with fat oxidation.
-- **First Asserted:** `1995–2007` (date_range) — Earliest Wayback verified in diabetes (latest ref: 1995, copyright: 2006, Wayback: 2007-12-29); also asserted in 3 other article(s).
-- **Citation Status:** `mixed` (18 Peat-cited source(s) across 4 article(s))
+- **First Asserted:** `1995–2007` (date_range) — Earliest Wayback verified in diabetes (latest ref: 1995, copyright: 2006, Wayback: 2007-12-29); also asserted in 6 other article(s).
+- **Citation Status:** `mixed` (31 Peat-cited source(s) across 7 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
@@ -53,11 +56,24 @@ tags:
 - [[SRC-1432 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
 - [[SRC-1433 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
 - [[SRC-1434 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
+- [[SRC-3085 - Malpuech-Brug (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[immunodeficiency]])
+- [[SRC-3086 - Malpuech-Brug (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[immunodeficiency]])
+- [[SRC-3083 - F (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[immunodeficiency]])
+- [[SRC-3084 - Hans (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[immunodeficiency]])
 - [[SRC-1421 - Unknown (1899)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
 - [[SRC-1378 - Clejan (1986)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
+- [[SRC-2158 - Burton (1986)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[heart-hormones]])
+- [[SRC-2157 - Jeremy (1992)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[heart-hormones]])
 - [[SRC-1422 - Unknown (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
+- [[SRC-2153 - Sidossis (1996)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[heart-hormones]])
+- [[SRC-2159 - Zarain-Herzberg (1999)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[heart-hormones]])
+- [[SRC-2160 - McKnight (1999)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[heart-hormones]])
 - [[SRC-1377 - Grynberg (2001)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
+- [[SRC-2156 - Ivanics (2001)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[heart-hormones]])
 - [[SRC-1335 - Chandler (2003)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[glucose-sucrose-diabetes]])
+- [[SRC-2152 - Mori (2012)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[heart-hormones]])
+- [[SRC-2154 - Unknown (2013)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[heart-hormones]])
+- [[SRC-2155 - Mori (2013)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[heart-hormones]])
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
@@ -75,6 +91,21 @@ tags:
 > The diabetic condition is similar in many ways to stress, inflammation, and aging, for example in the chronic elevation of free fatty acids, and in various mediators of inflammation, such as tumor necrosis factor (TNF).
 - *Local mechanism phrasing:* Stress hormones (GH, adrenaline, prolactin, ACTH, estrogen) mobilize and drive oxidation of fatty acids—raising cardiac oxygen demand and consuming energy/lowering cellular ATP during unsaturated fat oxidation—while stressed cells waste available glucose into lactic acid and fat.
 - *Attribution note:* General comparison asserted directly; supported by Grynberg (2001, ref 23) and Clejan et al. (1986, ref 9) in adduced_evidence.
+
+#### [[growth-hormone]] (¶3, `asserted_bare`)
+> The diabetes-like state that sets in at puberty involves the relative inability to metabolize glucose, which is an oxygen-efficient energy source, and a shift to fat oxidation, in which more free radicals are produced, and in which mitochondrial function is depressed. Diabetics, even though it is supposedly an inability of their cells to absorb glucose that defines their disease, habitually waste glucose, producing lactic acid even when they aren't "stressed" or exerting themselves enough to account for this seemingly anaerobic metabolism.
+- *Local mechanism phrasing:* Loss of oxygen-efficient glucose oxidation shifts cells to fat oxidation, which generates more free radicals, depresses mitochondrial function, and causes diabetics to waste glucose as lactic acid even at rest.
+- *Attribution note:* Metabolic characterization of puberty/diabetes asserted without specific citation (preceding Denckla and Dilman discussion).
+
+#### [[heart-hormones]] (¶16, `explicitly_cited`)
+> Stress, in the form of pressure-overload (Zhabyeyev, et al., 2013), or overactivity of the renin-angiotensin system (Mori, et al., 2013) and sympathetic nervous system or adrenergic chemicals (Mori, et al., 2012), or a failure of energy caused by diabetes, insulin deficiency, or hypothyroidism, causes a shift of energy production from the oxidation of glucose to the oxidation of fatty acids, with the release, rather than oxidation, of the lactic acid produced from glucose.
+- *Local mechanism phrasing:* Stressors, fasting, diabetes, and hypothyroidism elevate free fatty acids and shift cardiac metabolism away from glucose oxidation toward fatty acid oxidation with lactic acid release; because glucose oxidation is required to activate the cardiac calcium-binding protein (SR Ca2+-ATPase/phospholamban) and prevent free calcium and arachidonic acid accumulation, fatty-acid inhibition of glucose oxidation drives diastolic dysfunction and heart failure.
+- *Attribution note:* Explicitly cites Zhabyeyev et al. 2013 (ref 46) and Mori et al. 2012 (ref 24); Mori et al. 2013 is cited inline only (absent from bibliography). Sidossis et al. 1996 (ref 38, glucose+insulin control of mitochondrial fatty acid entry) is also present in the bottom bibliography.
+
+#### [[immunodeficiency]] (¶15, `explicitly_cited`)
+> F. Z. Meerson's work showed that cortisol, and the free fatty acids mobilized by stress, have a toxic influence on the mitochondrial energy production system. Both cortisol and the free fatty acids block the efficient use of glucose for producing energy, creating a diabetes-like condition. The exhaustion problem caused by excessive stress is generalized, not just a matter of adrenal insufficiency. Meerson's work created the basis for undersanding several degenerative processes, especially the phenomenon of "excitotoxicity," in which the combination of excessive stimulation and deficient energy supply damages or kills cells. Selye believed that some hormones are antagonistic to each other. A few of the oppositions that he identified have been thoroughly researched, especially the catabolic/anabolic functions of glucocorticoids and androgens, and the shock/antishock functions of estrogen and progesterone, respectively. Puberty, because of hormonal changes, especially increased estrogen, can be seen as the first stage of a chronic stress, resembling diabetes, since elevated free fatty acids cause "insulin resistance," with slightly impaired oxidation of glucose. The thymus shrinks considerably at puberty, under the influence of the hormonal changes and the increased free fatty acids (caused mainly by estrogen). The degenerative diseases can be seen as the cumulative result of stress, in which tissue damage results from the diabetes-like impairment of energy production.
+- *Local mechanism phrasing:* Cortisol and stress-mobilized free fatty acids poison mitochondrial glucose oxidation (creating a generalized diabetes-like energy deficiency rather than mere adrenal exhaustion); when cellular stimulation coincides with deficient energy supply (amplified by the 'calcium catastrophe'), cells suffer excitotoxic injury and death.
+- *Attribution note:* Explicitly names F. Z. Meerson and Hans Selye inline; neither is in the bottom bibliography.
 
 #### [[sugar-issues]] (¶1, `asserted_bare`)
 > From the beginning of an animal's life, sugars are the primary source of energy, and with maturation and aging there is a shift toward replacing sugar oxidation with fat oxidation. Old people are able to metabolize fat at the same rate as younger people, but their overall metabolic rate is lower, because they are unable to oxidize sugar at the same high rate as young people. Fat people have a similar selectively reduced ability to oxidize sugar.
@@ -115,6 +146,21 @@ tags:
 > Since cell injury and death generally involve an imbalance between excitation and the ability to produce energy, it is significant that the oxidation of unsaturated fatty acids seems to consume energy, lowering cellular ATP (Clejan, et al, 1986).
 - *Local mechanism phrasing:* Oxidizing highly unsaturated fatty acids consumes NADPH/ATP energy rather than efficiently restoring cellular ATP.
 - *Attribution note:* Explicitly cites Clejan and Schulz (1986, ref 9).
+
+#### [[heart-hormones]] (¶16, `explicitly_cited`)
+> Glucose oxidation apparently is necessary for preventing the intracellular accumulation of free calcium and fatty acids (Jeremy, et al., 1992; Burton, et al., 1986; Ivanics, et al., 2001). The calcium binding protein which is activated by thyroid and inhibited by estrogen seems to be activated by glucose and inhibited by fatty acids (Zarain-Herzberg and Rupp, 1999).
+- *Local mechanism phrasing:* Glucose oxidation activates SR calcium-binding proteins and suppresses intracellular free calcium and fatty acid accumulation.
+- *Attribution note:* Explicitly cites Jeremy et al. 1992 (ref 16) and Ivanics et al. 2001 (ref 15); Burton et al. 1986 and Zarain-Herzberg & Rupp 1999 are absent from the bibliography.
+
+#### [[heart-hormones]] (¶17, `explicitly_cited`)
+> Diabetes or fasting increases free fatty acids, and forces cells to shift from oxidation of glucose to oxidation of fatty acids, inhibiting the binding of calcium (McKnight, et al., 1999).
+- *Local mechanism phrasing:* Elevated free fatty acids displace glucose oxidation and impair SR calcium sequestration.
+- *Attribution note:* Explicitly cites McKnight et al. 1999 (ref 22).
+
+#### [[immunodeficiency]] (¶15, `bibliography_inferred`)
+> Stress, no matter what the specific cause, has a particularly destructive effect on three organ systems: The nervous system, the immune system, and the reproductive system. Inflammation, lipid peroxidation, tissue atrophy, the "calcium catastrophe" (when almost anything goes wrong, calcium can transmit and amplify and extend the problem, but isn't itself the source of the problem), mitochondrial decay, and similar events help to define the stress reaction in greater detail.
+- *Local mechanism phrasing:* Abnormal intracellular calcium homeostasis amplifies and propagates diverse primary energetic/stress insults.
+- *Attribution note:* Abnormal calcium handling amplifying immune stress inflammation aligns with bibliography refs 48 & 49 (Malpuech-Brugere et al., 1998 on magnesium-deficiency calcium dysregulation).
 
 #### [[sugar-issues]] (¶1, `asserted_bare`)
 > Stress and starvation lead to a relative reliance on the fats stored in the tissues, and the mobilization of these as circulating free fatty acids contributes to a slowing of metabolism and a shift away from the use of glucose for energy.

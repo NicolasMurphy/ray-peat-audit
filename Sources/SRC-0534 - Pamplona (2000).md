@@ -13,9 +13,9 @@ language: eng
 region_note: null
 resolution_method: pubmed
 retrieval_status: pending
-dependent_claim_count: 1
+dependent_claim_count: 2
 sole_source_claim_count: 0
-listed_in_article_count: 1
+listed_in_article_count: 2
 tags:
   - ray-peat-audit
   - source
@@ -31,10 +31,12 @@ tags:
 - **URL:** https://pubmed.ncbi.nlm.nih.gov/10687923/
 - **Retrieval Status:** `pending` (resolved via `pubmed`)
 - **Language / Region:** eng / Standard
-- **Citation Graph Centrality:** `1` dependent claims (`0` sole-source), listed in `1` article(s)
+- **Citation Graph Centrality:** `2` dependent claims (`0` sole-source), listed in `2` article(s)
 
 ## Dependent Claims
+- [[CLM-0460 - pufa and peroxidation products impair mitochondrial cox]] (`bibliography_inferred`, fidelity: `pending`, in [[aging-eyes]])
 - [[CLM-0464 - low tissue pufa unsaturation correlates with longevity]] (`bibliography_inferred`, fidelity: `pending`, in [[fats-functions-malfunctions]])
 
 ## Raw Citations in Peat's Articles
+- [[aging-eyes]] (ref #48): Mech Ageing Dev 2000 Jan 10;112(3):169-83. Double bond content of phospholipids and lipid peroxidation negatively correlate with maximum longevity in the heart of mammals. Pamplona R, Portero-Otin M, Ruiz C, Gredilla R, Herrero A, Barja G.
 - [[fats-functions-malfunctions]] (ref #61): Mech Ageing Dev. 2000 Jan 10;112(3):169-83. Double bond content of phospholipids and lipid peroxidation negatively correlate with maximum longevity in the heart of mammals. Pamplona R, Portero-Otin M, Ruiz C, Gredilla R, Herrero A, Barja G.

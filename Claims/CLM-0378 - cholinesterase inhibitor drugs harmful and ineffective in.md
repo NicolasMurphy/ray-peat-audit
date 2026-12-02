@@ -12,14 +12,16 @@ own_source_contradiction_count: 0
 evidence_scope: human_rct_or_regulator
 confidence: high
 timing_vs_field: citing_established
-first_asserted_date: 2000–2016
+first_asserted_date: 1995–2006
 date_precision: date_range
 field_first_primary_year: 1994
 field_consensus_year: 2006
 citation_rollup: mixed
-article_count: 1
+article_count: 3
 cited_source_count: 3
 articles:
+  - "[[alzheimers2]]"
+  - "[[autonomic-systems]]"
   - "[[dark-side-of-stress-learned-helplessness]]"
 tags:
   - ray-peat-audit
@@ -31,8 +33,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Inactivating cholinesterase causes acetylcholine accumulation, mimicking inescapable stress/learned helplessness and stimulating excessive nitric oxide formation that damages muscle and neural tissues.
-- **First Asserted:** `2000–2016` (date_range) — Earliest Wayback verified in dark-side-of-stress-learned-helplessness (latest ref: none, copyright: 2000, Wayback: 2016-02-04).
-- **Citation Status:** `mixed` (3 Peat-cited source(s) across 1 article(s))
+- **First Asserted:** `1995–2006` (date_range) — Earliest Wayback verified in alzheimers2 (latest ref: 1995, copyright: 2006, Wayback: 2006-10-31); also asserted in 2 other article(s).
+- **Citation Status:** `mixed` (3 Peat-cited source(s) across 3 article(s))
 - **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `partially_right` | **Timing vs. Field:** `citing_established`
 - **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
 
@@ -64,18 +66,33 @@ Peat's essay (2000–2016; citing 1981–2011 studies) drew on well-established 
 - [FDA Bethanechol Label, ANDA 091256](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=A091256) — `regulator_document` / `refutes_phenomenon`: Official FDA label approving peripheral muscarinic agonist bethanechol for nonobstructive urinary retention and neurogenic bladder atony.
 
 ## Peat's Cited Sources
-- [[SRC-0198 - Anisman (1981)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `extrapolates`, in [[dark-side-of-stress-learned-helplessness]]) — Supports that acute central cholinesterase inhibition (physostigmine) reproduces inescapable-shock escape interference in mice, but authors attributed this to non-associative motor deficits; the study does not test Alzheimer's cholinesterase inhibitors, human dementia progression, hepatotoxicity, myopathy, or nitric oxide.
+- [[SRC-0198 - Anisman (1981)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[dark-side-of-stress-learned-helplessness]]) — Shows acute physostigmine disrupted sustained active escape responding in mice via central cholinergic mechanisms, but never evaluated Alzheimer's disease, Tacrine or clinical cholinesterase inhibitors, human cognition, liver toxicity, nitric oxide, myopathy, bethanechol, or benzpyrinium.
 - [[SRC-0210 - Pike (1997)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[dark-side-of-stress-learned-helplessness]]) — Directly supports that chronic tacrine impaired spatial water-maze learning in both TBI and sham-injured rats, but extrapolates from one rat TBI drug study to condemn all modern Alzheimer's cholinesterase inhibitors and peripheral cholinomimetics (while omitting Pike et al.'s own background note that other cholinomimetics improved post-TBI cognition); does not study liver toxicity, myopathy, or nitric oxide.
 - [[SRC-0211 - Jeyarasasingam (2000)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[dark-side-of-stress-learned-helplessness]]) — Directly supports that supraphysiological rat doses of tacrine (15 mg/kg/day) and paraoxon cause NO-mediated skeletal myopathy via neuromuscular nicotinic receptor overstimulation, but extrapolates from high-dose rodent NMJ myopathy to clinical Alzheimer's therapy, neural tissue damage, liver toxicity, and peripheral muscarinic agents like bethanechol.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[alzheimers2]] (¶13, `asserted_bare`)
+> The specific approaches of this orientation --to energize but quiet the brain--are diametrically opposed to some of the "therapies" for Alzheimer's disease that have been promoted recently by the drug industries: Things to increase stimulation, especially to increase cholinergic excitation; even the excitotoxic amino acids themselves and their analogs; and estrogen, which is a multiple brain excitant, proconvulsant, excitotoxic promoter, and anti-memory agent.
+- *Local mechanism phrasing:* Increasing cholinergic stimulation, excitotoxic amino acids, or estrogen directly opposes the brain's need to be energized yet quieted (protective inhibition), amplifying excitotoxicity and memory impairment.
+- *Attribution note:* Critique of pro-cholinergic and excitatory Alzheimer's drug therapies asserted without direct citation in Part 2 (building on Savolainen et al. 1994 in Part 1).
+
+#### [[autonomic-systems]] (¶36, `asserted_bare`)
+> In Alzheimers disease, there has been a great investment in the doctrine that drugs to promote the function of cholinergic (acetylcholine forming) nerves will restore lost mental function, or at least retard the progression of the disease.
+- *Local mechanism phrasing:* Cholinergic processes, like serotonergic processes, are closely linked to excitotoxic neuronal injury, explaining why acetylcholine-intensifying Alzheimer's drugs fail to reliably restore cognition or halt progression.
+- *Attribution note:* Critique of cholinergic Alzheimer's drugs asserted without citation.
+
 #### [[dark-side-of-stress-learned-helplessness]] (¶1, `asserted_bare`)
 > Drugs to increase the stimulating effects of acetylcholine in the brain (by inactivating cholinesterase) were promoted as treatment for Alzheimer's disease. Although herbal inhibitors were well known, profitable new drugs, starting with Tacrine, were put into use. It was soon evident that Tacrine was causing serious liver damage, but wasn't slowing the rate of mental deterioration.
 - *Local mechanism phrasing:* Inactivating cholinesterase causes acetylcholine accumulation, mimicking inescapable stress/learned helplessness and stimulating excessive nitric oxide formation that damages muscle and neural tissues.
 - *Attribution note:* Tacrine hepatotoxicity and lack of clinical efficacy in Alzheimer's asserted bare; experimental cognitive impairment and myopathy are cited in adduced_evidence.
 
 ### Adduced Evidence & Single-Study Citations Collapsed Under This Thesis
+#### [[autonomic-systems]] (¶36, `asserted_bare`)
+> There is no serious conflict in the terminology, since the cholinergic processes (like the serotonergic processes) are closely associated with excitotoxic nerve damage. The cholinergic drugs will probably be sold as long as their patents are effective, and then will be quietly forgotten.
+- *Local mechanism phrasing:* Excessive cholinergic and serotonergic signaling promotes excitotoxic neuronal injury.
+- *Attribution note:* Asserted without citation.
+
 #### [[dark-side-of-stress-learned-helplessness]] (¶1, `explicitly_cited`)
 > This kind of experiment would suggest that the anticholinesterase drugs still being used for Alzheimer's disease treatment aren't biologically helpful.
 - *Attribution note:* Infers from physostigmine inducing learned helplessness in Anisman et al. (1981) that Alzheimer's anticholinesterase drugs are biologically unhelpful.

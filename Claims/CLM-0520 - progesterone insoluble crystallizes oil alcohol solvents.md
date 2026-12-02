@@ -17,12 +17,13 @@ date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 3
+article_count: 4
 cited_source_count: 1
 articles:
   - "[[cancer-progesterone]]"
   - "[[estrogen-progesterone-cancer]]"
   - "[[progesterone-deceptions]]"
+  - "[[ru486]]"
 tags:
   - ray-peat-audit
   - claim
@@ -33,8 +34,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Hot 3% corn-oil solutions crystallize upon cooling, and alcohol-based vehicles (>10% progesterone in benzyl alcohol/ethanol/ethyl oleate) precipitate solid progesterone crystals when contacting tissue water, leaving unabsorbed deposits.
-- **First Asserted:** `1986–2007` (date_range) — Earliest Wayback verified in cancer-progesterone (latest ref: 2006, copyright: 2006, Wayback: 2007-12-29); also asserted in 2 other article(s).
-- **Citation Status:** `mixed` (1 Peat-cited source(s) across 3 article(s))
+- **First Asserted:** `1986–2007` (date_range) — Earliest Wayback verified in cancer-progesterone (latest ref: 2006, copyright: 2006, Wayback: 2007-12-29); also asserted in 3 other article(s).
+- **Citation Status:** `mixed` (1 Peat-cited source(s) across 4 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
@@ -57,6 +58,11 @@ tags:
 > Progesterone is extremely insoluble in water, and, though it is vastly more soluble in vegetable oil than in water, it does not stay in solution at room temperature even at the low concentration of 1 part in 1000 parts of a typical vegetable oil.
 - *Local mechanism phrasing:* Progesterone is extremely hydrophobic and fails to stay dissolved even at 1:1000 in vegetable oil at room temperature; water-miscible alcohols (ethanol, benzyl alcohol) decompose on contact with tissue water, precipitating progesterone crystals.
 - *Attribution note:* Physicochemical solubility claim asserted directly without citation.
+
+#### [[ru486]] (¶22, `asserted_bare`)
+> In some cases, the solvent allows the hormone to crystallize, especially if the solvent is water-miscible, and fails to distribute it evenly through the medium and cells as the experimenter assumed would happen, and so the experimenter reports that the hormone is not effective in that kind of cell, even though the hormone didn't reach the cells in the amount intended.
+- *Local mechanism phrasing:* Water-miscible alcohol solvents allow hydrophobic progesterone to crystallize and fail to distribute evenly to cells (causing false-negative reports), while very low ethanol concentrations independently mimic hormonal effects when solvent controls are omitted.
+- *Attribution note:* Experimental artifact mechanism asserted without citation.
 
 ### Adduced Evidence & Single-Study Citations Collapsed Under This Thesis
 #### [[cancer-progesterone]] (¶73, `asserted_bare`)
@@ -83,3 +89,12 @@ tags:
 > Crystals of progesterone are visible in the suppositories I have examined, and this material is obviously wasted.
 - *Local mechanism phrasing:* Undissolved crystalline progesterone in suppositories is poorly absorbed and wasted.
 - *Attribution note:* Peat's direct observation without external citation.
+
+#### [[ru486]] (¶21, `vague_attribution`)
+> The importance of the solvent was seen by an experimenter studying the effect of vitamin E on age pigment in nerves. It occurred to that experimenter to test the ethyl alcohol alone, and he found that it produced almost the same effect as that produced by the solution of alcohol and vitamin E. Workers with hormones often just assume that a little alcohol wouldn't affect their system. But when the effects of alcohol by itself have been studied, many of the effects produced by very low concentrations happen to be the same effects that have been ascribed to hormones, such as progesterone.
+- *Attribution note:* Refers vaguely to "an experimenter" and "when the effects of alcohol by itself have been studied" without citations.
+
+#### [[ru486]] (¶24, `vague_attribution`)
+> Many years ago, experimenters who wanted to minimize the problems involved in administering progesterone in toxic solvents found that, with careful effort, progesterone could be transferred to a protein, such as albumin, and that the albumin-progesterone complex could be washed to remove the solvent. In this form, the progesterone can be delivered to cells in a form that isn't radically different from the form in which it naturally circulates in the body.
+- *Local mechanism phrasing:* Albumin binding carries hydrophobic progesterone into aqueous media without toxic solvents or crystallization.
+- *Attribution note:* Refers vaguely to "experimenters... Many years ago" without specific citation.

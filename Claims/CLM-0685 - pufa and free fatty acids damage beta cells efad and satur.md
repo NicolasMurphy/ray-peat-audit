@@ -17,10 +17,11 @@ date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 3
-cited_source_count: 21
+article_count: 4
+cited_source_count: 23
 articles:
   - "[[diabetes]]"
+  - "[[edema-heart-failure-hypertension-sarcopenia]]"
   - "[[glucose-sucrose-diabetes]]"
   - "[[glycemia]]"
 tags:
@@ -33,8 +34,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Free polyunsaturated fatty acids impair mitochondrial respiration, generate reactive oxygen species and toxic lipid breakdown products in insulin-sensitive tissues and pancreatic beta-cells (with 'autoimmune' antibodies representing clearance of metabolically damaged cells), whereas essential fatty acid deficiency or saturated coconut oil prevents lipotoxic beta-cell death and inflammation.
-- **First Asserted:** `1995–2007` (date_range) — Earliest Wayback verified in diabetes (latest ref: 1995, copyright: 2006, Wayback: 2007-12-29); also asserted in 2 other article(s).
-- **Citation Status:** `mixed` (21 Peat-cited source(s) across 3 article(s))
+- **First Asserted:** `1995–2007` (date_range) — Earliest Wayback verified in diabetes (latest ref: 1995, copyright: 2006, Wayback: 2007-12-29); also asserted in 3 other article(s).
+- **Citation Status:** `mixed` (23 Peat-cited source(s) across 4 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
@@ -46,11 +47,13 @@ tags:
 - [[SRC-1321 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glucose-sucrose-diabetes]])
 - [[SRC-1395 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
 - [[SRC-1468 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
-- [[SRC-0377 - Bolon (1997)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
+- [[SRC-0377 - Bolon (1997)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `tangential`, in [[glycemia]]) — Studied cultured renal proximal tubular cells exposed to 0.4 mM palmitate, not pancreatic beta-cells, insulin secretion, polyunsaturated fatty acids, coconut oil, or diabetes.
 - [[SRC-1397 - Dobbins (2002)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
 - [[SRC-1398 - Gravena (2002)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
 - [[SRC-1318 - Girard (2003)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glucose-sucrose-diabetes]])
 - [[SRC-1320 - Girard (2005)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glucose-sucrose-diabetes]])
+- [[SRC-3427 - Mao (2009)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
+- [[SRC-3426 - Boden (2012)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
 - [[SRC-1322 - Bernardo (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[glucose-sucrose-diabetes]])
 - [[SRC-1361 - Unknown (1947)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
 - [[SRC-1324 - Wright (1988)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[glucose-sucrose-diabetes]])
@@ -68,6 +71,11 @@ tags:
 > On a diet lacking the "essential" unsaturated fatty acids, Benhamou (1995) found that nonobese diabetic mice didn't develop diabetes, that is, the unsaturated fats themselves, without obesity, are sufficient to cause diabetes. (Also see Girard; Golay, et al., and Kusunoki, et al.)
 - *Local mechanism phrasing:* Polyunsaturated vegetable/pork fats themselves—even in the absence of obesity—are sufficient to cause autoimmune and insulin-resistant diabetes by impairing beta-cells and mitochondrial energy production, whereas eliminating dietary 'essential' unsaturated fatty acids prevents NOD autoimmune diabetes and saturated coconut oil protects mitochondria, thyroid, and beta-cells (0% mortality vs 100% on lard).
 - *Attribution note:* Explicitly cites Benhamou et al. (1995, ref 7), Girard (1995, ref 19), Golay et al. (1995, ref 20), and Kusunoki et al. (1995, ref 31).
+
+#### [[edema-heart-failure-hypertension-sarcopenia]] (¶0, `bibliography_inferred`)
+> Stress, increasing the need for energy, increases the formation of cortisol and free fatty acids when glucose isn't available, and those--while they provide alternative sources of energy--interfere with the ability to produce energy from glucose. Free fatty acids and cortisol can cause the insulin-secreting beta cells to die.
+- *Local mechanism phrasing:* When glucose is unavailable during stress, elevated cortisol and mobilized free fatty acids interfere with glucose oxidation and directly trigger pancreatic beta-cell death/apoptosis.
+- *Attribution note:* Supported in bibliography by Boden (2012, ref 5, FFA inhibition of beta-cell proliferation in type 2 diabetes) and Mao et al. (2009, ref 33, free fatty acid-induced apoptosis in rat RINm5F beta cells).
 
 #### [[glucose-sucrose-diabetes]] (¶0, `bibliography_inferred`)
 > The antimetabolic and toxic effects of the polyunsaturated fatty acids can account for the "insulin resistance" that characterizes type-2 diabetes, but similar actions in the pancreatic beta-cells can impair or kill those cells, creating a deficiency of insulin, resembling type-1 diabetes.

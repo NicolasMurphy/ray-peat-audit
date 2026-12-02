@@ -7,20 +7,21 @@ biological_context: mammalian_general
 verification_status: verified
 phenomenon_status: partially_confirmed
 mechanism_status: wrong_mechanism
-own_source_contradicts: not_applicable
+own_source_contradicts: "no"
 own_source_contradiction_count: 0
 evidence_scope: animal_in_vivo
 confidence: high
 timing_vs_field: behind_or_outdated
-first_asserted_date: 2011–2013
+first_asserted_date: 1986–2007
 date_precision: date_range
 field_first_primary_year: 1976
 field_consensus_year: 2001
-citation_rollup: always_bare
-article_count: 1
-cited_source_count: 0
+citation_rollup: mixed
+article_count: 2
+cited_source_count: 1
 articles:
   - "[[fats-functions-malfunctions]]"
+  - "[[oils-in-context]]"
 tags:
   - ray-peat-audit
   - claim
@@ -31,10 +32,10 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Lower water solubility and distinct surface-active properties allow palmitic acid to stabilize alveolar surfaces, whereas higher water solubility of unsaturated fats disrupts surfactant function and induces lung edema.
-- **First Asserted:** `2011–2013` (date_range) — Earliest Wayback verified in fats-functions-malfunctions (latest ref: 2011, copyright: 2006, Wayback: 2013-07-02).
-- **Citation Status:** `always_bare` (0 Peat-cited source(s) across 1 article(s))
+- **First Asserted:** `1986–2007` (date_range) — Earliest Wayback verified in oils-in-context (latest ref: 1986, copyright: 2006, Wayback: 2007-05-01); also asserted in 1 other article(s).
+- **Citation Status:** `mixed` (1 Peat-cited source(s) across 2 article(s))
 - **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `wrong_mechanism` | **Timing vs. Field:** `behind_or_outdated`
-- **Own Cited Source Contradicts Claim:** `not_applicable` (`0` contradicting source(s))
+- **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
 
 ## Verdict Analysis
 ### Phenomenon
@@ -63,7 +64,7 @@ By 1995–2001—more than a decade before Peat's 2011–2013 assertion—pulmon
 - [Collada et al., 2025, Chem Phys Lipids](https://pubmed.ncbi.nlm.nih.gov/39581437/) (PMID:39581437, DOI:10.1016/j.chemphyslip.2024.105459) — `primary_literature` / `refutes_mechanism`: Updated biophysical review showing alveolar surfactant films are dynamic multi-lipid reservoirs orchestrated by hydrophobic proteins SP-B and SP-C.
 
 ## Peat's Cited Sources
-- _None (asserted bare or vague attribution only)_
+- [[SRC-2267 - Unknown (1986)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[oils-in-context]])
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
@@ -71,6 +72,11 @@ By 1995–2001—more than a decade before Peat's 2011–2013 assertion—pulmon
 > The polyunsaturated fatty acids are many times more water soluble than saturated fatty acids of the same length. This property probably explains why only palmitic acid functions as a surfactant in the lungs, allowing the air sacs to stay open, while unsaturated fats cause lung edema and respiratory failure.
 - *Local mechanism phrasing:* Lower water solubility and distinct surface-active properties allow palmitic acid to stabilize alveolar surfaces, whereas higher water solubility of unsaturated fats disrupts surfactant function and induces lung edema.
 - *Attribution note:* Asserted bare with no inline citation or matching pulmonary surfactant entry in the bibliography.
+
+#### [[oils-in-context]] (¶49, `explicitly_cited`)
+> The presence of palmitate in the lung surfactant phospholipids[78] suggests that maternal overload with unsaturated fats might interfere with the formation of these important substances, causing breathing problems in the newborn.
+- *Local mechanism phrasing:* Because lung surfactant phospholipids rely on saturated palmitate, maternal unsaturated-fat overload may interfere with surfactant synthesis and impair newborn respiration.
+- *Attribution note:* Explicitly cites ref [78] (Sato & Akino, Lipids 17(12), 884-92, 1982), concatenated in references[ref_index=1].
 
 ## Verification Search Log
 - `pubmed`: `("Vorum H"[au] AND "solubility"[tiab] AND "fatty acids"[tiab]) OR ("solubility"[tiab] AND "palmitic"[tiab] AND "linoleic"[tiab] AND "aqueous"[tiab])` → Retrieved Vorum et al. 1992 (PMID 1627615) and Smith & Lough 1976 (PMID 1082) on long-chain fatty acid aqueous/micellar solubility.

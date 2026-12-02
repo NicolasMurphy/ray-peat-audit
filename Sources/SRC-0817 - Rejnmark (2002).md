@@ -34,7 +34,7 @@ tags:
 - **Citation Graph Centrality:** `1` dependent claims (`0` sole-source), listed in `1` article(s)
 
 ## Dependent Claims
-- [[CLM-0550 - nocturnal pth prolactin cortisol surge drives bone loss an]] (`bibliography_inferred`, fidelity: `pending`, in [[calcium]])
+- [[CLM-0620 - nocturnal catabolic bone calcium loss mitigated by calcium]] (`bibliography_inferred`, fidelity: `pending`, in [[calcium]])
 
 ## Raw Citations in Peat's Articles
 - [[calcium]] (ref #59): Eur J Endocrinol 2002 May;146(5):635-42. Diurnal rhythm of plasma 1,25-dihydroxyvitamin D and vitamin D-binding protein in postmenopausal women: relationship to plasma parathyroid hormone and calcium and phosphate metabolism. Rejnmark L, Lauridsen AL, Vestergaard P, Heickendorff L, Andreasen F, Mosekilde L. With the disclosure of a diurnal rhythm of total plasma 1,25(OH)(2)D, all major hormones and minerals related to calcium homeostasis have now been shown to exhibit diurnal variations.

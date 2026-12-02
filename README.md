@@ -7,11 +7,11 @@ tags:
 # Ray Peat Audit — Index
 
 ## Headline Corpus Stats
-- **Bare Assertion Rate (Full Corpus):** **`109 / 474` canonical theses (`23.0%`)** have **zero** Peat-cited sources anywhere (`own_source_contradicts = not_applicable`); at the individual passage level, **`772 / 1828` thesis occurrences (`42.2%`)** are asserted bare or with vague attribution only.
-- **Canonical Theses:** `474` (`52` verified; `365` cited / `109` bare; backed by `1828` thesis + adduced-evidence occurrences across `94` articles)
-- **Own-Source Contradictions:** `12` verified thesis(es) (`13` total incl. pre-audited Wave 2+ links; `16` contradicting `claim → source` links)
+- **Bare Assertion Rate (Full Corpus):** **`149 / 823` canonical theses (`18.1%`)** have **zero** Peat-cited sources anywhere (`own_source_contradicts = not_applicable`); at the individual passage level, **`1954 / 4397` thesis occurrences (`44.4%`)** are asserted bare or with vague attribution only.
+- **Canonical Theses:** `823` (`68` verified; `674` cited / `149` bare; backed by `4397` thesis + adduced-evidence occurrences across `94` articles)
+- **Own-Source Contradictions:** `19` verified thesis(es) (`19` total incl. pre-audited Wave 2+ links; `27` contradicting `claim → source` links)
 - **Background Trivia (tagged separately):** `54` | **Dropped Rhetoric (archived):** `17`
-- **Canonical Peat-Cited Sources:** `1752` (`139` audited; `2064` claim→source citation edges)
+- **Canonical Peat-Cited Sources:** `4248` (`200` audited; `5045` claim→source citation edges)
 
 ## Dashboards (Obsidian Bases)
 - [[Views/Claims Dashboard.base|Claims Dashboard]] — Dual verdicts (Phenomenon vs. Mechanism), Timing vs. Field, Bare vs. Cited
@@ -19,7 +19,7 @@ tags:
 - [[Views/Unverifiable Queue.base|Unverifiable Claims & Unretrievable Sources]]
 
 ## Articles Audited
-- [[Articles/Estrogen-Receptors-what-do-they-explain|Estrogen Receptors - what do they explain?]] (latest cited: `None`, Wayback first seen: `2014-06-26`)
+- [[Articles/Estrogen-Receptors-what-do-they-explain|Estrogen Receptors - what do they explain?]] (latest cited: `1998`, Wayback first seen: `2014-06-26`)
 - [[Articles/adaptive-substance|Adaptive substance, creative regeneration: Mainstream science, repression, and creativity]] (latest cited: `2005`, Wayback first seen: `2008-01-19`)
 - [[Articles/aging-estrogen-progesterone|Aging, estrogen, and progesterone.]] (latest cited: `2000`, Wayback first seen: `2006-08-10`)
 - [[Articles/aging-eyes|Aging Eyes, Infant Eyes, and Excitable Tissues]] (latest cited: `2001`, Wayback first seen: `2007-12-29`)

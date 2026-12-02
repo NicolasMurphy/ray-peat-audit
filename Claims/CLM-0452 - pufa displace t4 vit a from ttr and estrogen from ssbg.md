@@ -12,16 +12,19 @@ own_source_contradiction_count: 0
 evidence_scope: null
 confidence: null
 timing_vs_field: null
-first_asserted_date: 2002–2009
+first_asserted_date: 1995–2006
 date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 2
-cited_source_count: 2
+article_count: 5
+cited_source_count: 9
 articles:
+  - "[[alzheimers2]]"
   - "[[fats-functions-malfunctions]]"
   - "[[glycemia]]"
+  - "[[natural-estrogens]]"
+  - "[[prostate-cancer]]"
 tags:
   - ray-peat-audit
   - claim
@@ -32,17 +35,29 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** PUFAs compete for lipophilic double-bond-binding sites on carrier proteins, displacing thyroxine and vitamin A from transthyretin (blocking their delivery) and displacing estrogen from SSBG (increasing free bioactive estrogen and preventing hormone-free SSBG from neutralizing intracellular estrogen).
-- **First Asserted:** `2002–2009` (date_range) — Earliest Wayback verified in glycemia (latest ref: 2002, copyright: 2006, Wayback: 2009-09-02); also asserted in 1 other article(s).
-- **Citation Status:** `mixed` (2 Peat-cited source(s) across 2 article(s))
+- **First Asserted:** `1995–2006` (date_range) — Earliest Wayback verified in alzheimers2 (latest ref: 1995, copyright: 2006, Wayback: 2006-10-31); also asserted in 4 other article(s).
+- **Citation Status:** `mixed` (9 Peat-cited source(s) across 5 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
 ## Peat's Cited Sources
+- [[SRC-1899 - Martin (1986)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[natural-estrogens]])
+- [[SRC-1900 - Reed (1986)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[natural-estrogens]])
+- [[SRC-1901 - Benassayag (1986)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[natural-estrogens]])
+- [[SRC-1898 - Vallette (1988)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[natural-estrogens]])
+- [[SRC-1902 - Bruning (1988)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[natural-estrogens]])
+- [[SRC-2467 - Unknown (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers2]])
+- [[SRC-2466 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers2]])
 - [[SRC-0475 - Reed (1986)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-functions-malfunctions]])
 - [[SRC-0474 - Reed (1993)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-functions-malfunctions]])
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[alzheimers2]] (¶44, `bibliography_inferred`)
+> Deposit of abnormal proteins, such as transthyretin-amyloid; albumin binding of PUFA, vs. transport of thyroid and retinol.
+- *Local mechanism phrasing:* Unsaturated nonesterified fatty acids bind transport proteins (albumin, TBG, transthyretin) and displace thyroxine and retinol, contributing to impaired hormone delivery and transthyretin-amyloid deposition.
+- *Attribution note:* Matches Lim et al. (1995, ref 87, unsaturated NEFAs inhibiting T4 binding to TBG/transthyretin while saturated NEFAs are inactive) and Jarvis et al. (1994, ref 107, transthyretin amyloid fibrils).
+
 #### [[fats-functions-malfunctions]] (¶0, `explicitly_cited`)
 > While the competition by PUFA for protein binding sites blocks the effects of thyroid hormone and vitamin A, the action of PUFA on the sex steroid binding protein (SBP, or SSBG, for sex steroid binding globulin) increases the activity of estrogen. That's because the SSBG neutralizes estrogen by binding it, keeping it out of cells; free PUFA keep it from binding estrogen (Reed, et al., 1986). People with low SSBG/estrogen ratio have an increased risk of cancer.
 - *Local mechanism phrasing:* PUFAs compete for lipophilic double-bond-binding sites on carrier proteins, displacing thyroxine and vitamin A from transthyretin (blocking their delivery) and displacing estrogen from SSBG (increasing free bioactive estrogen and preventing hormone-free SSBG from neutralizing intracellular estrogen).
@@ -52,6 +67,16 @@ tags:
 > For example, they bind to the "receptor" proteins for cortisol, progesterone, and estrogen, and to all of the major proteins related to thyroid function, and to the vesicles that take up nerve transmitter substances, such as glutamic acid.
 - *Local mechanism phrasing:* Polyunsaturated fatty acids bind directly to steroid hormone receptor proteins and major thyroid-function proteins, disrupting endocrine signaling.
 - *Attribution note:* Steroid-receptor and thyroid-protein binding by PUFAs asserted directly without citation in this article.
+
+#### [[natural-estrogens]] (¶12, `bibliography_inferred`)
+> The accumulation of the essential fatty acids, the polyunsaturated oils, in the tissues promotes the action of estrogen in a variety of ways, and this effect of diet tends to be cumulative, and to be self-accelerating.
+- *Local mechanism phrasing:* Unsaturated free fatty acids inhibit estradiol binding to human sex hormone-binding protein (SHBG/SBP)—increasing biologically available free estradiol—and potentiate estradiol binding to uterine and breast tissue proteins 2- to 10-fold.
+- *Attribution note:* No inline citation in p12; bottom refs 15 (Vallette et al. 1988), 16–17 (duplicate entries of Martin et al. 1986: unsaturated NEFAs inhibit estradiol binding to human SHBG while saturated NEFAs increase it 1.5–2x), 18 (Reed et al. 1986: unsaturated FFAs raise available plasma estradiol), 19 (Benassayag et al. 1986: unsaturated NEFAs increase estradiol binding to human breast/uterine/melanoma cytosol 2–10x), and 20 (Bruning & Bonfrer 1988: FFAs lower SHBG binding in breast cancer) directly document these mechanisms.
+
+#### [[prostate-cancer]] (¶30, `asserted_bare`)
+> The unsaturated fatty acids, but not the saturated fatty acids, free estrogen from the serum proteins that bind it, and increase its availability and activity in tissue cells.
+- *Local mechanism phrasing:* Unsaturated fatty acids displace estrogen from serum carrier proteins, increasing its tissue availability and intracellular activity.
+- *Attribution note:* Asserted without citation.
 
 ### Adduced Evidence & Single-Study Citations Collapsed Under This Thesis
 #### [[fats-functions-malfunctions]] (¶0, `asserted_bare`)

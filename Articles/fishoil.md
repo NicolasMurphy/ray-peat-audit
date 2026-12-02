@@ -29,7 +29,7 @@ tags:
 - [[CLM-0455 - pufa increase cell barrier permeability swelling ca death]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0460 - pufa and peroxidation products impair mitochondrial cox]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
 - [[CLM-0461 - estrogen and pufa amplify neural excitotoxicity and aging]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0626 - fda fish oil policy reversal gras school lunches industry]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0626 - fda fish oil policy reversal gras school lunches industry]] (`phenomenon: partially_confirmed`, `mechanism: none_proposed`)
 - [[CLM-0627 - fish oil experiments confounded without fat soluble vitami]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0628 - fish oil antiinflammatory effects driven by prostaglandin]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0629 - fish oil animal longevity claims caloric restriction artif]] (`phenomenon: unverified`, `mechanism: unverified`)

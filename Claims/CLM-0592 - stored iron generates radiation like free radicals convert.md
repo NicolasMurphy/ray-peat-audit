@@ -17,9 +17,10 @@ date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 2
+article_count: 3
 cited_source_count: 7
 articles:
+  - "[[aging-eyes]]"
   - "[[diabetes]]"
   - "[[iron-dangers]]"
 tags:
@@ -32,8 +33,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Like other heavy metals, stored excess iron catalyzes uncontrolled free-radical reactions (amplified by catecholamines and ischemia) that oxidize cellular lipids and nuclear structures and convert stress into fibrotic/oxidative tissue damage.
-- **First Asserted:** `1994–2007` (date_range) — Earliest Wayback verified in diabetes (latest ref: 1995, copyright: 2006, Wayback: 2007-12-29); also asserted in 1 other article(s).
-- **Citation Status:** `mixed` (7 Peat-cited source(s) across 2 article(s))
+- **First Asserted:** `1994–2007` (date_range) — Earliest Wayback verified in aging-eyes (latest ref: 2001, copyright: 2006, Wayback: 2007-12-29); also asserted in 2 other article(s).
+- **Citation Status:** `mixed` (7 Peat-cited source(s) across 3 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
@@ -42,12 +43,17 @@ tags:
 - [[SRC-1034 - Unknown (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[iron-dangers]])
 - [[SRC-1035 - Unknown (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[iron-dangers]])
 - [[SRC-1036 - Unknown (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[iron-dangers]])
-- [[SRC-1039 - Hans (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[iron-dangers]])
+- [[SRC-1039 - Hans (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[iron-dangers]]) — Bare author name ('Hans Selye') without a specific publication citation; while Selye's 1962 calciphylaxis monograph used iron preparations as challengers in experimental cutaneous calcification/sclerosis models, no specific Selye text comparing stored iron to ionizing radiation or showing vitamin E prevention of experimental scleroderma could be retrieved for fidelity scoring.
 - [[SRC-1457 - Hans (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
 - [[SRC-1037 - Unknown (1989)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[iron-dangers]])
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[aging-eyes]] (¶6, `asserted_bare`)
+> Iron, which accumulates prenatally, and then again with aging, reacts with unsaturated fats during stress to destroy cells.
+- *Local mechanism phrasing:* Excess iron reacts with polyunsaturated fatty acids during stress and vitamin E deficiency to catalyze destructive free radicals.
+- *Attribution note:* Asserted without inline or bibliographic citation in this article.
+
 #### [[diabetes]] (¶14, `asserted_bare`)
 > When cells are de-energized, they tend to activate iron by chemical reduction, producing lipid peroxidation. This could explain the presence of chemically active iron, but an actual increase in the iron concentration suggests that there has been prolonged injury (oxidative stress) to the cell, with increased production of the heme group, which binds iron.
 - *Local mechanism phrasing:* De-energized cells chemically reduce and activate iron, catalyzing free-radical lipid peroxidation (and heme accumulation under prolonged oxidative stress); heavy metals plus local irritation induce oxidative scleroderma/calcification preventable by vitamin E, while estrogen promotes iron retention.
@@ -59,6 +65,14 @@ tags:
 - *Attribution note:* No inline pointer in para 4; backed by bottom bibliography refs [1] (Allen et al. 1994, catecholamines + ferritin enhancing hydroxyl radical generation), [6] (Chiao et al. 1994, iron delocalization during ischemia), [10] (Galleano & Puntarulo 1994, mild iron overload damage to rat liver nuclei), [12] (Kainova et al. 1989, iron-induced brain lipid peroxidation prevented by vitamin E), and [14] (Kozlov et al. 1984, endogenous free iron in lipid peroxidation during ischemia).
 
 ### Adduced Evidence & Single-Study Citations Collapsed Under This Thesis
+#### [[aging-eyes]] (¶9, `asserted_bare`)
+> Iron supplements and the use of supplemental oxygen, especially with a vitamin E deficiency exacerbated by excessive unsaturated fats in the diet, are still commonly used exactly when they can do the most damage.
+- *Attribution note:* Clinical critique asserted without citation.
+
+#### [[aging-eyes]] (¶32, `asserted_bare`)
+> The fetus accumulates a very large amount of iron, and it absorbs melatonin from the maternal circulation.
+- *Attribution note:* Asserted without citation.
+
 #### [[diabetes]] (¶13, `vague_attribution`)
 > For many years, histologists have observed that calcium and iron tend to be deposited together in "devitalized" tissues.
 - *Attribution note:* Vague attribution ('histologists have observed') with no bibliography match.

@@ -12,14 +12,15 @@ own_source_contradiction_count: 0
 evidence_scope: null
 confidence: null
 timing_vs_field: null
-first_asserted_date: 2001–2006
+first_asserted_date: 2000–2006
 date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 4
+article_count: 5
 cited_source_count: 14
 articles:
+  - "[[bonedensity]]"
   - "[[breastcancer]]"
   - "[[cancer-disorder-energy]]"
   - "[[cancer-progesterone]]"
@@ -34,8 +35,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Injured and dying cells release serotonin, nitric oxide, apoptotic growth signals, and inflammatory mediators while locally synthesizing estrogen and cortisol and stimulating systemic endocrine glands, activating cell-replacement and invasion pathways that cause recurrence and spread unless organismal recuperative capacity is improved.
-- **First Asserted:** `2001–2006` (date_range) — Earliest Wayback verified in breastcancer (latest ref: 2001, copyright: 2006, Wayback: 2006-06-07); also asserted in 3 other article(s).
-- **Citation Status:** `mixed` (14 Peat-cited source(s) across 4 article(s))
+- **First Asserted:** `2000–2006` (date_range) — Earliest Wayback verified in breastcancer (latest ref: 2001, copyright: 2006, Wayback: 2006-06-07); also asserted in 4 other article(s).
+- **Citation Status:** `mixed` (14 Peat-cited source(s) across 5 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
@@ -57,6 +58,11 @@ tags:
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[bonedensity]] (¶11, `vague_attribution`)
+> X-ray damage is not limited to the area being investigated. Deflected x-rays affect adjacent areas, and toxins produced by irradiated cells travel in the bloodstream, causing systemic effects. Dental x-rays cause thyroid cancer and eye cancer. Recent experiments have shown that low doses of radiation cause delayed death of brain cells. The action of x-rays produces tissue inflammation, and diseases as different as Alzheimer’s disease and heart disease result from prolonged inflammatory processes.
+- *Local mechanism phrasing:* Deflected X-rays damage adjacent tissues, toxins produced by irradiated cells travel through the bloodstream to cause systemic bystander effects, and X-rays trigger prolonged tissue inflammation implicated in Alzheimer's disease and heart disease, with no safe dose threshold.
+- *Attribution note:* Refers vaguely to 'Recent experiments have shown' for low-dose radiation causing delayed brain cell death; remaining claims about deflected X-rays, bloodstream bystander toxins, dental X-rays causing thyroid/eye cancer, and X-ray-induced inflammatory Alzheimer's/heart disease are asserted without references.
+
 #### [[breastcancer]] (¶27, `bibliography_inferred`)
 > Estrogen and ionizing radiation are the most clearly documented causes of breast cancer. Their excitatory effects lead to inflammation, edema, fibrosis, and interruption of intercellular regulatory processes. Radiation is estrogenic, and increased estrogenic stimulation produces growth and temporary loss of differentiated functions.
 - *Local mechanism phrasing:* Ionizing radiation acts estrogenically, producing cellular excitation, inflammation, edema, fibrosis, interruption of intercellular regulatory processes, and temporary loss of differentiated function.
@@ -78,6 +84,23 @@ tags:
 - *Attribution note:* Directly refers to Goldstein & Mascitelli (2011, ref 6, 'Surgery and cancer promotion: are we trading beauty for cancer?'), cited in the immediately preceding sentence of p21.
 
 ### Adduced Evidence & Single-Study Citations Collapsed Under This Thesis
+#### [[bonedensity]] (¶1, `asserted_bare`)
+> If a thick area like the thigh or hip is to be measured, are they aware that the x-ray dose received at the surface where the radiation enters might be 20 times more intense than the radiation that reaches the film, and that the 90 or 95% of the missing energy has been absorbed by the person’s cells?
+- *Local mechanism phrasing:* Overexposure of thick soft tissues absorbs 90–95% of incoming X-ray energy before reaching the detector.
+- *Attribution note:* Asserted without citation.
+
+#### [[bonedensity]] (¶9, `asserted_bare`)
+> X-rays accelerate the rate of bone loss.
+- *Attribution note:* Asserted without citation.
+
+#### [[bonedensity]] (¶10, `asserted_bare`)
+> X-rays do their harm at any dose; there is no threshold at which the harm begins.
+- *Attribution note:* Asserted without citation.
+
+#### [[bonedensity]] (¶13, `asserted_bare`)
+> The radiation exposure used to measure bone density may be higher (especially when the thigh and hip are x-rayed) than the exposure in dental x-rays, but dental x-rays are known to increase the incidence of cancer.
+- *Attribution note:* Asserted without citation.
+
 #### [[breastcancer]] (¶19, `bibliography_inferred`)
 > If every year more people are treated for cancer, and every year more people die of cancer, one simply wonders whether fewer people would die if few were treated.
 - *Attribution note:* Ref 6 (Goodwin et al. 1998) in bottom bibliography finds 26% higher breast cancer mortality in older New England women despite only 3% higher incidence, pointing to differences in cancer control practices affecting survival.

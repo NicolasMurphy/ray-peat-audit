@@ -12,14 +12,16 @@ own_source_contradiction_count: 0
 evidence_scope: null
 confidence: null
 timing_vs_field: null
-first_asserted_date: 2000–2008
+first_asserted_date: 2000–2006
 date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 4
-cited_source_count: 6
+article_count: 6
+cited_source_count: 8
 articles:
+  - "[[aging-estrogen-progesterone]]"
+  - "[[aging-eyes]]"
   - "[[serotonin-depression-aggression]]"
   - "[[serotonin-disease-aging-inflammation]]"
   - "[[thyroid-insanities]]"
@@ -34,8 +36,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Declining food supply, cold exposure, and high dietary PUFA increase brain tryptophan/serotonin while lowering serotonin-degrading MAO (decreasing 5-HIAA) and raising norepinephrine-degrading MAO to induce hypometabolic withdrawal.
-- **First Asserted:** `2000–2008` (date_range) — Earliest Wayback verified in unsaturatedfats (latest ref: 2005, copyright: 2006, Wayback: 2008-01-19); also asserted in 3 other article(s).
-- **Citation Status:** `mixed` (6 Peat-cited source(s) across 4 article(s))
+- **First Asserted:** `2000–2006` (date_range) — Earliest Wayback verified in aging-estrogen-progesterone (latest ref: 2000, copyright: 2006, Wayback: 2006-08-10); also asserted in 5 other article(s).
+- **Citation Status:** `mixed` (8 Peat-cited source(s) across 6 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
@@ -46,9 +48,21 @@ tags:
 - [[SRC-0332 - Kocsard-Varo (2000)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[thyroid-insanities]])
 - [[SRC-0333 - K (2000)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[thyroid-insanities]])
 - [[SRC-0334 - Deboer (2000)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[thyroid-insanities]])
+- [[SRC-1770 - Shvareva (1989)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[aging-estrogen-progesterone]])
+- [[SRC-1769 - Saltzman (1998)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[aging-estrogen-progesterone]])
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[aging-estrogen-progesterone]] (¶11, `explicitly_cited`)
+> Ordinarily, organisms react to stress with increased activity of the appropriate functional system, but when the stress is inescapable, organisms adopt the strategy of decreasing their demands, as in hibernation or the defensive inhibition that has been called parabiosis, the state of being not fully alive. In many situations, serotonin (which is closely associated with estrogen) seems to be an important inducer of this state. There are many indications that estrogen is a factor [e.g., Shvareva & Nevretdinova, 1989, Saltzman, et al., 1989] in functionally suppressed states such as hibernation, social subordination, learned helplessness and depression. Social subordination in animals often involves high estrogen and reduced fertility.
+- *Local mechanism phrasing:* When stress is inescapable, serotonin and estrogen induce a defensive hypometabolic inhibition ('parabiosis') reducing organismal demands.
+- *Attribution note:* Explicitly cites Shvareva & Nevretdinova 1989 (ref 23: estradiol secretion during hibernation in arctic ground squirrels) and 'Saltzman, et al., 1989' (a year typo for ref 22, Saltzman et al. 1998: elevated estradiol/estrone and lower progesterone in socially subordinate female marmosets).
+
+#### [[aging-eyes]] (¶28, `asserted_bare`)
+> Since a hibernating animal under the influence of melatonin can become very cold, the light-sensitizing function of melatonin is probably related to the biological need to be roused out of the torpor occasionally. (Hibernators apparently have to warm up occasionally to sleep in the ordinary manner.) Melatonin is said to intensify dreaming, which is part of the process of arousal from sleep.
+- *Local mechanism phrasing:* Melatonin cools hibernating animals into torpor while sensitizing them to light to aid periodic warming arousal for normal sleep and intensified dreaming.
+- *Attribution note:* Evolutionary/physiological interpretation of melatonin's role in hibernation torpor and arousal asserted without specific citation.
+
 #### [[serotonin-depression-aggression]] (¶21, `asserted_bare`, from `CLM-0087`)
 > Serotonin and its derivative, melatonin, are both involved in the biology of torpor and hibernation.
 - *Attribution note:* Asserted bare without citation.

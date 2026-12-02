@@ -12,19 +12,23 @@ own_source_contradiction_count: 0
 evidence_scope: human_rct_or_regulator
 confidence: high
 timing_vs_field: behind_or_outdated
-first_asserted_date: 2001–2006
+first_asserted_date: 1995–2006
 date_precision: date_range
 field_first_primary_year: 2002
 field_consensus_year: 2007
 citation_rollup: mixed
-article_count: 5
-cited_source_count: 17
+article_count: 9
+cited_source_count: 19
 articles:
+  - "[[aging-estrogen-progesterone]]"
   - "[[breastcancer]]"
   - "[[cancer-disorder-energy]]"
   - "[[cancer-progesterone]]"
+  - "[[estrogen-osteoporosis]]"
   - "[[estrogen-progesterone-cancer]]"
+  - "[[menopause]]"
   - "[[osteoporosis-aging]]"
+  - "[[ru486]]"
 tags:
   - ray-peat-audit
   - claim
@@ -35,8 +39,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** _None proposed_
-- **First Asserted:** `2001–2006` (date_range) — Earliest Wayback verified in breastcancer (latest ref: 2001, copyright: 2006, Wayback: 2006-06-07); also asserted in 4 other article(s).
-- **Citation Status:** `mixed` (17 Peat-cited source(s) across 5 article(s))
+- **First Asserted:** `1995–2006` (date_range) — Earliest Wayback verified in breastcancer (latest ref: 2001, copyright: 2006, Wayback: 2006-06-07); also asserted in 8 other article(s).
+- **Citation Status:** `mixed` (19 Peat-cited source(s) across 9 article(s))
 - **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `none_proposed` | **Timing vs. Field:** `behind_or_outdated`
 - **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
 
@@ -66,6 +70,7 @@ The WHI CEE+MPA primary report appeared in 2002 ([Rossouw et al., 2002, JAMA](ht
 
 ## Peat's Cited Sources
 - [[SRC-1644 - Vermeulen (1978)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cancer-progesterone]])
+- [[SRC-1771 - Holtzman (1981)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[aging-estrogen-progesterone]])
 - [[SRC-1645 - Vermeulen-Meiners (1984)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cancer-progesterone]])
 - [[SRC-1643 - Thijssen (1986)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cancer-progesterone]])
 - [[SRC-0652 - Elliott (1992)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
@@ -79,13 +84,20 @@ The WHI CEE+MPA primary report appeared in 2002 ([Rossouw et al., 2002, JAMA](ht
 - [[SRC-0653 - Estrogen (2003)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
 - [[SRC-0657 - B (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
 - [[SRC-1647 - Percival (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cancer-progesterone]])
+- [[SRC-2022 - Register-Guard (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-osteoporosis]])
+- [[SRC-1987 - Unknown (1985)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[menopause]])
 - [[SRC-0500 - Women's (2002)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `misrepresents`, in [[cancer-disorder-energy]]) — Peat cites the 2002 WHI report as showing 'estrogen caused cancer, dementia, strokes and heart attacks'; in fact, the 2002 trial tested combined conjugated equine estrogens PLUS medroxyprogesterone acetate (not estrogen alone), showed unchanged total cancer (HR 1.03) and lower colorectal cancer (HR 0.63) alongside higher invasive breast cancer (HR 1.26), CHD (HR 1.29), and stroke (HR 1.41), did not report dementia (published in WHIMS 2003), and did not report 2002–2005 U.S. incidence trends.
+- [[SRC-0500 - Women's (2002)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[estrogen-progesterone-cancer]]) — Confirms that combined CEE + MPA (Prempro) increased invasive breast cancer (HR 1.26), CHD (HR 1.29), stroke (HR 1.41), and PE (HR 2.13). However, Peat extrapolates by attributing these harms solely to 'medical estrogen' (WHI 2002 tested combined CEE+MPA, not unopposed estrogen), and this 2002 trial report did not report dementia outcomes or 2002-2005 U.S. SEER breast cancer incidence declines.
 - [[SRC-0500 - Women's (2002)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `misrepresents`, in [[osteoporosis-aging]]) — Peat cites the 2002 WHI report as showing 'estrogen caused cancer, dementia, strokes and heart attacks'; in fact, the 2002 trial tested combined conjugated equine estrogens PLUS medroxyprogesterone acetate (not estrogen alone), showed unchanged total cancer (HR 1.03) and lower colorectal cancer (HR 0.63) alongside higher invasive breast cancer (HR 1.26), CHD (HR 1.29), and stroke (HR 1.41), did not report dementia (published in WHIMS 2003), and did not report 2002–2005 U.S. incidence trends.
-- [[SRC-0656 - Women's (2002)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
 - [[SRC-0658 - Marcia (2006)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[aging-estrogen-progesterone]] (¶13, `asserted_bare`)
+> Although, as the 21st century begins, the US government hasn't decided whether to classify estrogen as a carcinogen, it was identified as a carcinogen in the first half of the 20th century--and a variety of carcinogens were found to be estrogenic.
+- *Local mechanism phrasing:* Prolonged estrogenic oxygen deprivation and inflammatory stimulation progress from inflammation and swelling to tissue atrophy, necrosis, or tumor formation.
+- *Attribution note:* Historical carcinogenicity claim asserted without inline citation; related estrogen-radiation carcinogenesis synergism appears in ref 11.
+
 #### [[breastcancer]] (¶10, `bibliography_inferred`)
 > Radiation, estrogen, and a variety of chemical pollutants are known to be the major causes of breast cancer, but the efforts of the cancer establishment have been directed toward denying that these avoidable agents are the cause of the great increase in breast cancer during the last several decades.
 - *Local mechanism phrasing:* Estrogen exerts excitatory effects that produce inflammation, edema, fibrosis, loss of differentiated functions, and disruption of intercellular regulation (with similar tissue changes also producible by vitamin A deficiency, hypothyroidism, chlorinated hydrocarbons, irritation, and hypoxia).
@@ -100,15 +112,37 @@ The WHI CEE+MPA primary report appeared in 2002 ([Rossouw et al., 2002, JAMA](ht
 - *Local mechanism phrasing:* Prolonged unopposed estrogen shares carcinogenic properties with polycyclic aromatic hydrocarbons, drives cellular excitation, inflammation, and bystander-like degeneration even in cells lacking classical estrogen receptors, and accumulates in perimenopausal/malignant tissues.
 - *Attribution note:* Prose says 'many studies have confirmed' without inline names; bottom references 74 (Thijssen et al. 1986: highest tissue estradiol in malignant breast samples), 81 (Yager 2000: endogenous estrogens as carcinogens), 62 & 65 (Santoro et al. 1996; Sengos et al. 2000: perimenopausal hyperestrogenism & gynecological morbidity), and 79–80 (Vermeulen 1978; Vermeulen-Meiners 1984: postmenopausal estradiol levels/50x higher endometrial tissue E2) support estrogen carcinogenesis.
 
+#### [[estrogen-osteoporosis]] (¶1, `explicitly_cited`)
+> Recently our local newspaper had a story at the bottom of the front page reporting that lean women who used estrogen and synthetic progestins had an 80% higher rate of breast cancer. Several days later, across the top of the front page, there was a rebuttal article, quoting some doctors including a "world class expert on hormone replacement therapy" and a woman who has taken Premarin for forty years and urges everyone to take it. The "protection against osteoporosis" and against heart disease, they said, must be weighed against a trifle such as the 80% increase in cancer. It appeared that the newspaper was apologizing for reporting a fact that could make millions of women nervous. (Jan 26, Register-Guard).
+- *Attribution note:* Cites a local newspaper report (Jan 26, Register-Guard) inline; no scholarly reference in bottom bibliography.
+
 #### [[estrogen-progesterone-cancer]] (¶11, `bibliography_inferred`)
 > the estrogen industry responds to the evidence that estrogen causes breast cancer, strokes, heart attacks, blood clots and Alzheimer's disease
 - *Attribution note:* No inline citation in paragraph 11; bottom bibliography supports estrogen carcinogenicity in mammary (ref 26 Elliott 1992), ovarian (ref 36 Ho 2003), and endometrial (ref 42 Kaaks 2002; ref 50 Persson 2000) tissues, while clinical trial outcomes (WHI 2002) for cardiovascular events and Alzheimer's disease are cited inline in paragraphs 14, 17, and 104.
+
+#### [[menopause]] (¶4, `explicitly_cited`)
+> P. W. F. Wilson, et al., reported that postmenopausal estrogen use was associated with an increased incidence of heart disease and stroke.3
+- *Attribution note:* Explicitly cites P. W. F. Wilson et al. [The Framingham Study] (NEJM 1985, ref 3).
 
 #### [[osteoporosis-aging]] (¶1, `explicitly_cited`)
 > The publication of the Women's Health Initiative results in 2002 (showing that the Prem-Pro treatment caused breast cancer, heart attacks, and dementia), led to a great decrease in the use of estrogen treatments everywhere. After the FDA approved estrogen's use in 1972 for the prevention of osteoporosis the number of women using it increased greatly, and by 1994, 44% of women in the US had used it. After the WHI results were published, the number of prescriptions for "HRT" fell by more than half, and following that decrease in estrogen sales, the incidence of breast cancer decreased by 9% in women between the ages of 50 and 54.
 - *Attribution note:* Explicitly cites the 2002 Women's Health Initiative (WHI) results inline (absent from bottom references); directly matches canonical thesis CLM-0468 (citing a 9% breast cancer decrease in women aged 50-54 here).
 
+#### [[ru486]] (¶71, `vague_attribution`)
+> The recent report that the incidence of breast cancer in the United States fell drastically between 2002 and 2004, following the great decline in estrogen sales, shows the magnitude of the injury and death caused by the falsifications of the estrogen industry--a matter of millions of unnecessary deaths, just in the years that I have been working on the estrogen issue.
+- *Attribution note:* Refers to "The recent report" on the 2002–2004 U.S. breast cancer incidence drop without naming authors or journal.
+
 ### Adduced Evidence & Single-Study Citations Collapsed Under This Thesis
+#### [[aging-estrogen-progesterone]] (¶12, `bibliography_inferred`)
+> Any similar stimulaton, whether it's produced by soot, or suffocation, or irradiation, will produce the broad range of estrogen's effects, beginning with inflammation but ending with atrophy or cancer if it is too prolonged.
+- *Local mechanism phrasing:* Shared hypoxic, low-CO2 inflammatory stimulation progresses to atrophy or cancer.
+- *Attribution note:* No inline citation; ref 11 (Holtzman et al. 1981: synergism of estrogens and X-rays in rat mammary carcinogenesis) supports the estrogen-irradiation link.
+
+#### [[aging-estrogen-progesterone]] (¶18, `asserted_bare`)
+> Necrosis, the death of sections of tissue, was produced acutely by extreme overdoses of estrogen, or gradually by less extreme overdoses, and if the estrogenic stimulation was milder but very prolonged, the result would usually be tumors, sometimes developing in the midst of atrophy or necrosis. An overdose of estrogen was used to shrink breasts and prevent lactation, and an even larger dose was used to kill breast tissue in treating cancer.
+- *Local mechanism phrasing:* Estrogen drives tissues to require more energy and oxygen than can be delivered.
+- *Attribution note:* Pathological dose-response description asserted without citation.
+
 #### [[breastcancer]] (¶27, `bibliography_inferred`)
 > Estrogen and radiation aren’t the only things that can cause these systematic changes in the structure of tissues--for example, vitamin A deficiencies, hypothyroidism, chlorinated hydrocarbons, irritation, and lack of oxygen can cause similar changes--but estrogen and irradiation have been studied enough to give us a fairly distinct picture of the real processes involved in the development of cancer.
 - *Local mechanism phrasing:* Excitatory inflammation, edema, fibrosis, loss of differentiation, and disrupted intercellular regulation.

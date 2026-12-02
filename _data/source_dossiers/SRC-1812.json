@@ -1,7 +1,7 @@
 {
   "source_id": "SRC-1812",
-  "dependent_claim_count": 1,
-  "sole_source_claim_count": 0,
+  "dependent_claim_count": 4,
+  "sole_source_claim_count": 1,
   "canonical_citation": "Desjardins (1992). Vitamin E protects hypothalamic beta-endorphin neurons from estradiol neurotoxicity. Endocrinology.",
   "pmid": "1425446",
   "doi": "10.1210/endo.131.5.1425446",
@@ -45,7 +45,39 @@
       "attribution_type": "explicitly_cited",
       "canonical_statement": "Estrogen lowers cellular ATP and interferes with oxidative metabolism.",
       "proposed_mechanism": null
+    },
+    {
+      "claim_id": "CLM-0709",
+      "article_id": "vitamin-e",
+      "attribution_type": "explicitly_cited",
+      "canonical_statement": "Vitamin E exerts antiestrogenic actions, prevents severe degenerative and reproductive toxicities caused by excessive dietary polyunsaturated fats (with ~100 units/day helping offset occasional restaurant PUFA exposure), and extends reproductive fertility in aging females—mirroring the antiestrogenic, anti-PUFA fertility-preserving effects of caloric restriction.",
+      "proposed_mechanism": "Vitamin E exerts antiestrogenic actions and blocks deadly effects of excess dietary PUFAs, explaining why both vitamin E supplementation and caloric-restriction-mediated PUFA reduction limit estrogen effects and extend fertility in aging female rodents."
+    },
+    {
+      "claim_id": "CLM-0750",
+      "article_id": "hot-flashes-energy-aging",
+      "attribution_type": "explicitly_cited",
+      "canonical_statement": "Hypothyroidism and liver impairment prevent hepatic glucuronidation and excretion of estrogen (while estrogen itself contributes to liver disease), causing systemic estrogen retention—which in turn directly obstructs the thyroid gland's ability to secrete thyroid hormone in a self-reinforcing vicious cycle.",
+      "proposed_mechanism": "Hypothyroidism and liver impairment prevent hepatic attachment of glucuronic acid to estrogen, increasing systemic retention of active estrogen, which in turn impairs thyroid hormone secretion and promotes liver disease."
+    },
+    {
+      "claim_id": "CLM-0752",
+      "article_id": "hot-flashes-energy-aging",
+      "attribution_type": "explicitly_cited",
+      "canonical_statement": "Menopause and female reproductive aging are not caused by the ovaries running out of eggs or by estrogen deficiency; rather, prolonged cumulative exposure to estrogen starting in puberty progressively desensitizes and destroys the hypothalamic nerves that regulate pituitary gonadotropins (producing elevated LH and FSH and ovarian failure), whereas early estrogen deprivation prevents hypothalamic atrophy and allows fertility to be prolonged into old age.",
+      "proposed_mechanism": "Prolonged cumulative estrogen exposure from puberty onward produces menopause (in bottom bibliography, via free-radical-mediated catechol-estrogen destruction of hypothalamic arcuate beta-endorphin neurons and impaired LH/pituitary-hypothalamic regulation), with unopposed postmenopausal tissue-bound estrogen causing even greater harm."
     }
   ],
-  "raw_peat_refs": []
+  "raw_peat_refs": [
+    {
+      "article_id": "hot-flashes-energy-aging",
+      "ref_index": 17,
+      "raw_text": "Endocrinology. 1992 Nov;131(5):2482-4. Vitamin E protects hypothalamic beta-endorphin neurons from estradiol neurotoxicity. Desjardins GC, Beaudet A, Schipper HM, Brawer JR."
+    },
+    {
+      "article_id": "vitamin-e",
+      "ref_index": 12,
+      "raw_text": "Endocrinology 1992 Nov;131(5):2482-4. Vitamin E protects hypothalamic beta-endorphin neurons from estradiol neurotoxicity. Desjardins GC, Beaudet A, Schipper HM, Brawer JR. Estradiol valerate (EV) treatment has been shown to result in the destruction of 60% of beta-endorphin neurons in the hypothalamic arcuate nucleus. Evidence suggests that the mechanism of EV-induced neurotoxicity involves the conversion of estradiol to catechol estrogen and subsequent oxidation to free radicals in local peroxidase-positive astrocytes. In this study, we examined whether treatment with the antioxidant, vitamin E, protects beta-endorphin neurons from the neurotoxic action of estradiol. Our results demonstrate that chronic vitamin E treatment prevents the decrement in hypothalamic beta-endorphin concentrations resulting from arcuate beta-endorphin cell loss, suggesting that the latter is mediated by free radicals. Vitamin E treatment also prevented the onset of persistent vaginal cornification and polycystic ovarian condition which have been shown to result from the EV-induced hypothalamic pathology."
+    }
+  ]
 }

@@ -12,16 +12,18 @@ own_source_contradiction_count: 0
 evidence_scope: human_rct_or_regulator
 confidence: high
 timing_vs_field: citing_established
-first_asserted_date: 2003–2006
+first_asserted_date: 2001–2006
 date_precision: date_range
 field_first_primary_year: 1993
 field_consensus_year: 2003
 citation_rollup: mixed
-article_count: 3
+article_count: 5
 cited_source_count: 21
 articles:
+  - "[[aging-eyes]]"
   - "[[fats-functions-malfunctions]]"
   - "[[gelatin]]"
+  - "[[leakiness]]"
   - "[[tryptophan-serotonin-aging]]"
 tags:
   - ray-peat-audit
@@ -33,8 +35,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Glycine inhibits serotonin-stimulated TNF production, suppresses serotonin synthesis in some contexts, and is potentiated by serotonin receptor antagonists.
-- **First Asserted:** `2003–2006` (date_range) — Earliest Wayback verified in tryptophan-serotonin-aging (latest ref: 2006, copyright: 2006, Wayback: 2006-07-16); also asserted in 2 other article(s).
-- **Citation Status:** `mixed` (21 Peat-cited source(s) across 3 article(s))
+- **First Asserted:** `2001–2006` (date_range) — Earliest Wayback verified in tryptophan-serotonin-aging (latest ref: 2006, copyright: 2006, Wayback: 2006-07-16); also asserted in 4 other article(s).
+- **Citation Status:** `mixed` (21 Peat-cited source(s) across 5 article(s))
 - **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `wrong_mechanism` | **Timing vs. Field:** `citing_established`
 - **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
 
@@ -98,6 +100,11 @@ Peat asserted this claim in 2006 (tryptophan-serotonin-aging) by aggregating an 
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[aging-eyes]] (¶49, `asserted_bare`)
+> There are several prescription drugs that protect against serotonin excess, but thyroid and gelatin (or glycine, as in magnesium glycinate) are protective against the serotonin and melatonin toxicities.
+- *Local mechanism phrasing:* Glycine/gelatin and thyroid hormone antagonize serotonergic and melatonergic stress toxicities.
+- *Attribution note:* Asserted bare in P49 (note Mironova et al. 1989 [38] in bibliography shows taurine blocks melatonin retinal dystrophy, while glycine/gelatin is asserted directly).
+
 #### [[fats-functions-malfunctions]] (¶0, `explicitly_cited`)
 > Glycine protects against fat accumulation in alcohol-induced liver injury (Senthilkumar, et al., 2003), suggesting that dietary gelatin would complement the protective effects of saturated fats.
 - *Local mechanism phrasing:* Glycine modulates hepatic lipid accumulation and protects liver tissue against alcohol toxicity, complementing dietary saturated fats.
@@ -107,6 +114,11 @@ Peat asserted this claim in 2006 (tryptophan-serotonin-aging) by aggregating an 
 > But in every type of cell, it apparently has the same kind of quieting, protective antistress action. The range of injuries produced by an excess of tryptophan and serotonin seems to be prevented or corrected by a generous supply of glycine. Fibrosis, free radical damage, inflammation, cell death from ATP depletion or calcium overload, mitochondrial damage, diabetes, etc., can be prevented or alleviated by glycine.
 - *Local mechanism phrasing:* Glycine exerts a cell-wide quieting, anti-excitatory effect that blocks NF-kappaB activation, suppresses superoxide, TNF-alpha, nitric oxide, and prostaglandins, attenuates intracellular calcium overload, and prevents ATP-depletion/necrotic cell death while intensifying cAMP-associated wound tissue repair.
 - *Attribution note:* No inline citations in para 29, but bottom bibliography directly supports glycine preventing hemorrhagic/endotoxic shock, hepatic necrosis, NF-kB, TNFalpha, and NO (ref 7 Mauriz et al. 2001), neutrophil calcium influx and superoxide production (ref 22 Wheeler et al. 2000), anti-inflammatory immunonutrition (ref 23 Wheeler et al. 1999), and ischemia/reperfusion, toxicant, shock, and necrotic pore-opening cytoprotection (split refs 26-27 Zhong et al. 2003).
+
+#### [[leakiness]] (¶32, `asserted_bare`)
+> Both proline and glycine (which are major amino acids in gelatin) are very protective for the liver, increasing albumin, and stopping oxidative damage.
+- *Local mechanism phrasing:* Glycine and proline (abundant in gelatin) exert direct anti-inflammatory and hepatoprotective effects that halt oxidative damage and increase protective albumin synthesis.
+- *Attribution note:* Asserted without citation.
 
 #### [[tryptophan-serotonin-aging]] (¶30, `bibliography_inferred`, from `CLM-0326`)
 > Its antitoxic and cytoprotective actions are remarkable.
@@ -132,6 +144,10 @@ Peat asserted this claim in 2006 (tryptophan-serotonin-aging) by aggregating an 
 > Glycine's inhibitory effects appear to oppose estrogen's actions generally, in sensory and motor nerves, in regulating angiogenesis, and in modulating the cytokines and "chemokines" that are involved in so many inflammatory and degenerative diseases, especially tumor necrosis factor (TNF), nitric oxide (NO), and prostaglandins.
 - *Local mechanism phrasing:* Glycine inhibits macrophage/inflammatory activation of TNF-alpha, nitric oxide, and prostaglandins.
 - *Attribution note:* No inline citation; ref 7 (Mauriz et al. 2001) directly reports blunted TNF-alpha and NO, and refs 23, 26-27 (Wheeler 1999; Zhong et al. 2003) review glycine suppression of inflammatory cytokines.
+
+#### [[leakiness]] (¶6, `asserted_bare`)
+> Antioxidants, thyroid hormone, progesterone, and antiinflammatory agents, including glycine or gelatin, niacin, and saturated fats, can prevent, and in many cases reverse, these degenerative inflammatory processes.
+- *Attribution note:* Asserted without citation.
 
 #### [[tryptophan-serotonin-aging]] (¶30, `bibliography_inferred`, collapsed from `CLM-0317`)
 > The simplest, nonessential, amino acid, glycine, has been found to protect against carcinogenesis, inflammation, fibrosis, neurological damage, shock, asthma, and hypertension.

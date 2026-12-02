@@ -31,7 +31,7 @@ tags:
 - [[CLM-0460 - pufa and peroxidation products impair mitochondrial cox]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
 - [[CLM-0467 - global us cancer mortality rising vs rare in antiquity]] (`phenomenon: refuted`, `mechanism: none_proposed`)
 - [[CLM-0468 - medical estrogen drives breast cancer whi 2002 decline]] (`phenomenon: partially_confirmed`, `mechanism: none_proposed`)
-- [[CLM-0469 - mutations neither sufficient nor necessary tissue cancer]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0469 - mutations neither sufficient nor necessary tissue cancer]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
 - [[CLM-0470 - excitation alkalinization gel swelling vs hyperosmotic]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0471 - lactic acid excitatory inflammatory angiogenic cancer]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0472 - cancer fat glutamine metabolism sugar starvation fails]] (`phenomenon: unverified`, `mechanism: unverified`)

@@ -26,10 +26,10 @@ tags:
 ## Claims Asserted in This Article
 - [[CLM-0267 - protein deficiency malnutrition inflammation serotonin dominance]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0302 - traditional whole animal diets dietary tryptophan proportion]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0453 - anti barrier membrane bulk lipophilicity protein entry]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0453 - anti barrier membrane bulk lipophilicity protein entry]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
 - [[CLM-0536 - stress energy loss drives intracellular calcium overload a]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0537 - low dietary calcium worsens soft tissue calcification and]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0538 - hard water calcium magnesium reduces cardiovascular and ca]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0538 - hard water calcium magnesium reduces cardiovascular and ca]] (`phenomenon: mixed_or_contested`, `mechanism: none_proposed`)
 - [[CLM-0539 - calcium deficiency not sodium excess explains hypertension]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0540 - magnesium is basic protective calcium antagonist and defic]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0541 - pth excess drives calcium influx hormonal inflammatory cas]] (`phenomenon: unverified`, `mechanism: unverified`)
@@ -41,10 +41,10 @@ tags:
 - [[CLM-0547 - intracellular calcium overload drives neurodegeneration op]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0548 - adequate animal protein lowers pth and prevents osteoporos]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0549 - vitamins k e a regulate calcium metabolism and prevent ost]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0550 - nocturnal pth prolactin cortisol surge drives bone loss an]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0551 - progesterone protects against calcification osteoporosis a]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0552 - aspirin inhibits pth il6 bone resorption hypercalcemia and]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0553 - pthrp drives cancer hypercalcemia and breast cancer bone m]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0620 - nocturnal catabolic bone calcium loss mitigated by calcium]] (`phenomenon: unverified`, `mechanism: unverified`)
 
 ## Bibliography
 1. [[SRC-0782 - Amann (1994)]] — Amann (1994). A role of parathyroid hormone for the activation of cardiac fibroblasts in uremia. Journal of the American Society of Nephrology : JASN.

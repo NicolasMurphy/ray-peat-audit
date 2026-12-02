@@ -15,7 +15,7 @@ resolution_method: pubmed
 retrieval_status: pending
 dependent_claim_count: 1
 sole_source_claim_count: 0
-listed_in_article_count: 1
+listed_in_article_count: 2
 tags:
   - ray-peat-audit
   - source
@@ -31,10 +31,12 @@ tags:
 - **URL:** https://pubmed.ncbi.nlm.nih.gov/14681716/
 - **Retrieval Status:** `pending` (resolved via `pubmed`)
 - **Language / Region:** eng / Standard
-- **Citation Graph Centrality:** `1` dependent claims (`0` sole-source), listed in `1` article(s)
+- **Citation Graph Centrality:** `1` dependent claims (`0` sole-source), listed in `2` article(s)
 
 ## Dependent Claims
 - [[CLM-0588 - hypoosmolarity hyponatremia osmotic swelling lipolysis gly]] (`explicitly_cited`, fidelity: `pending`, in [[lactate]])
+- [[CLM-0588 - hypoosmolarity hyponatremia osmotic swelling lipolysis gly]] (`bibliography_inferred`, fidelity: `pending`, in [[water]])
 
 ## Raw Citations in Peat's Articles
 - [[lactate]] (ref #28): Eur J Clin Nutr. 2003 Dec;57 Suppl 2:S69-74. Effects of changes in hydration on protein, glucose and lipid metabolism in man: impact on health. Keller U, Szinnai G, Bilz S, Berneis K.
+- [[water]] (ref #27): Eur J Clin Nutr. 2003 Dec;57 Suppl 2:S69-74. Effects of changes in hydration on protein, glucose and lipid metabolism in man: impact on health. Keller U, Szinnai G, Bilz S, Berneis K. Alterations of cell volume induced by changes of extracellular osmolality have been reported to regulate intracellular metabolic pathways. Hypo-osmotic cell swelling counteracts proteolysis and glycogen breakdown in the liver, whereas hyperosmotic cell shrinkage promotes protein breakdown, glycolysis and glycogenolysis.

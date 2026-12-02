@@ -17,10 +17,11 @@ date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 2
-cited_source_count: 6
+article_count: 3
+cited_source_count: 13
 articles:
   - "[[glucose-sucrose-diabetes]]"
+  - "[[phosphate-activation-aging]]"
   - "[[sugar-issues]]"
 tags:
   - ray-peat-audit
@@ -32,18 +33,25 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Chronic fructose/sucrose intake raises the respiratory quotient and CO2 production to promote renal phosphate excretion and lower serum phosphate while improving systemic retention of magnesium, calcium, and trace minerals.
-- **First Asserted:** `2008–2012` (date_range) — Earliest Wayback verified in sugar-issues (latest ref: 2010, copyright: 2006, Wayback: 2012-05-31); also asserted in 1 other article(s).
-- **Citation Status:** `mixed` (6 Peat-cited source(s) across 2 article(s))
+- **First Asserted:** `2008–2012` (date_range) — Earliest Wayback verified in sugar-issues (latest ref: 2010, copyright: 2006, Wayback: 2012-05-31); also asserted in 2 other article(s).
+- **Citation Status:** `mixed` (13 Peat-cited source(s) across 3 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
 ## Peat's Cited Sources
 - [[SRC-0647 - Anand (2005)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[sugar-issues]])
 - [[SRC-0626 - William (1936)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[sugar-issues]])
+- [[SRC-3490 - Brown (1938)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[phosphate-activation-aging]])
 - [[SRC-0632 - Thieden (1967)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[sugar-issues]])
 - [[SRC-1107 - Artus (1975)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[glucose-sucrose-diabetes]])
+- [[SRC-3493 - Messier (1979)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[phosphate-activation-aging]])
 - [[SRC-0634 - Dulloo (1989)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[sugar-issues]])
+- [[SRC-3491 - Green (1993)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[phosphate-activation-aging]])
+- [[SRC-3492 - Lu (1994)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[phosphate-activation-aging]])
 - [[SRC-0623 - Milne (2000)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[sugar-issues]])
+- [[SRC-3494 - Milne (2000)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[phosphate-activation-aging]])
+- [[SRC-3496 - Milne (2000)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[phosphate-activation-aging]])
+- [[SRC-3495 - Kirchner (2008)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[phosphate-activation-aging]])
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
@@ -52,12 +60,27 @@ tags:
 - *Local mechanism phrasing:* Sucrose sustains calcium homeostasis and normal bone development even during vitamin D deficiency, whereas dietary starch permits hypocalcemia, bone maldevelopment, osteoporosis, and obesity.
 - *Attribution note:* Explicitly cites Artus (1975, ref 1).
 
+#### [[phosphate-activation-aging]] (¶0, `explicitly_cited`)
+> In a 1938 experiment (Brown, et al.) that intended to show the essentiality of unsaturated fats, a man, William Brown, lived for six months on a 2500 calorie diet consisting of sucrose syrup, a gallon of milk (some of it in the form of cottage cheese), and the juice of half an orange, besides some vitamins and minerals. The experimenters remarked about the surprising disappearance of the normal fatigue after a day's work, as well as the normalization of his high blood pressure and high cholesterol, and the permanent disappearance of his frequent life-long migraine headaches. His respiratory quotient increased (producing more carbon dioxide), as well as his rate of resting metabolism. I think the most interesting part of the experiment was that his blood phosphate decreased. In two measurements during the experimental diet, his fasting plasma inorganic phosphorus was 3.43 and 2.64 mg. per 100 ml. of plasma, and six month after he had returned to a normal diet the number was 4.2 mg/100 ml.
+- *Local mechanism phrasing:* Fructose lowers intracellular phosphate (increasing respiratory rate and ATP efficiency), inhibits intestinal sodium-phosphate cotransporter absorption, increases renal phosphate excretion, and boosts oxidative CO2 production so calcium carbonate replaces phosphate in bones while sustaining positive Ca and Mg balance.
+- *Attribution note:* Explicitly cites Brown et al. (1938, ref 7); fructose lowering intracellular phosphate and inhibiting Na+/H+ antiporter supported by Green et al. (1993, ref 21) and Lu et al. (1994, ref 37).
+
 #### [[sugar-issues]] (¶1, `vague_attribution`)
 > Several later studies show that fructose increases the excretion of phosphate in the urine, while decreasing the level in the serum. However, a common opinion is that it's only the phosphorylation of fructose, increasing the amount in cells, that causes the decrease in the serum; that could account for the momentary drop in serum phosphate during a fructose load, but--since there is only so much phosphate that can be bound to intracellular fructose--it can't account for the chronic depression of the serum phosphate on a continuing diet of fructose or sucrose.
 - *Local mechanism phrasing:* Chronic fructose/sucrose intake raises the respiratory quotient and CO2 production to promote renal phosphate excretion and lower serum phosphate while improving systemic retention of magnesium, calcium, and trace minerals.
 - *Attribution note:* Refers to unnamed 'several later studies' for fructose-induced phosphaturia and hypophosphatemia.
 
 ### Adduced Evidence & Single-Study Citations Collapsed Under This Thesis
+#### [[phosphate-activation-aging]] (¶0, `explicitly_cited`)
+> In 2000, researchers who were convinced that fructose is harmful to the health, reasoned that its harmful effects would be exacerbated by consuming it in combination with a diet deficient in magnesium. Eleven men consumed, for six months, test diets with high fructose corn syrup or starch, along with some fairly normal U.S. foods, and with either extremely low magnesium content, or with slightly deficient magnesium content. The authors' conclusion was clearly stated in the title of their article, that the combination adversely affects the mineral balance of the body. However, looking at their results in the context of these other studies of the effects of fructose on phosphate, I don't think their conclusion is correct. Even on the extremely low magnesium intake, both their magnesium and calcium balances were positive, meaning that on average their bodies accumulated a little magnesium and calcium, even though men aged 22 to 40 presumably weren't growing very much. To steadily accumulate both calcium and magnesium, with the calcium retention much larger than the magnesium, the minerals were probably mostly being incorporated into their bones. Their phosphate balance, however, was slightly negative on the "high fructose" diet.
+- *Local mechanism phrasing:* Elevated CO2 from fructose oxidation promotes bone calcium carbonate deposition in place of phosphate.
+- *Attribution note:* Named later in prose as 'the Milne-Nielsen study' (absent from bibliography); CO2 bone calcium carbonate interpretation paired with Messier et al. (1979, ref 38).
+
+#### [[phosphate-activation-aging]] (¶0, `explicitly_cited`)
+> While fructose lowers intracellular phosphate, it also lowers the amount that the intestine absorbs from food (Kirchner, et al.,2008), and the Milne-Nielsen study suggests that it increases phosphate loss through the kidneys.
+- *Local mechanism phrasing:* Fructose downregulates intestinal Na-Pi cotransporters and enhances urinary phosphate clearance.
+- *Attribution note:* Explicitly cites Kirchner et al. (2008, ref 33) and the Milne-Nielsen study (inline-only).
+
 #### [[sugar-issues]] (¶1, `explicitly_cited`)
 > One of the observations in Brown, et al., was that the level of phosphate in the serum decreased during the experimental diet.
 - *Attribution note:* Cites Brown's 1936 sugar-and-milk diet observation (plasma inorganic phosphorus fell from 3.43 to 2.64 mg/100 cc, rebounding to 4.2 mg% on normal diet); absent from bottom references.

@@ -12,14 +12,15 @@ own_source_contradiction_count: 0
 evidence_scope: null
 confidence: null
 timing_vs_field: null
-first_asserted_date: 2011–2015
+first_asserted_date: 1997–2005
 date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 1
+article_count: 2
 cited_source_count: 2
 articles:
+  - "[[carrageenan]]"
   - "[[serotonin-disease-aging-inflammation]]"
 tags:
   - ray-peat-audit
@@ -31,8 +32,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Luminal enterosorption binds bacterial endotoxin and toxins, preventing gut irritation and serotonin absorption while avoiding continuous vitamin binding.
-- **First Asserted:** `2011–2015` (date_range) — Latest cited ref Mar 2011 (hard floor); posted ©2015, Wayback first capture 2015-10-17 (hard ceiling).
-- **Citation Status:** `mixed` (2 Peat-cited source(s) across 1 article(s))
+- **First Asserted:** `1997–2005` (date_range) — Earliest Wayback verified in carrageenan (latest ref: 1997, copyright: 2006, Wayback: 2005-12-16); also asserted in 1 other article(s).
+- **Citation Status:** `mixed` (2 Peat-cited source(s) across 2 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
@@ -42,6 +43,11 @@ tags:
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[carrageenan]] (¶33, `vague_attribution`)
+> I have previously discussed the use of antibiotics (and/or carrot fiber and/or charcoal) to relieve the premenstrual syndrome, and have mentioned the study in which the lifespan was extended by occasionally adding charcoal to the diet. A few years ago, I heard about a Mexican farmer who collected his neighbors' runt pigs, and got them to grow normally by adding charcoal to their diet. This probably achieves the same thing as adding antibiotics to their food, which is practiced by pig farmers in the US to promote growth and efficient use of food. Charcoal, besides binding and removing toxins, is also a powerful catalyst for the oxidative destruction of many toxic chemicals. In a sense, it anticipates the action of the protective enzymes of the intestinal wall and the liver.
+- *Local mechanism phrasing:* Activated charcoal both physically binds and removes intestinal toxins/endotoxin (paralleling feed antibiotics and carrot fiber) and acts as a catalyst promoting the oxidative destruction of toxic chemicals in the gut, anticipating intestinal-wall and hepatic detoxifying enzymes.
+- *Attribution note:* Refers to 'the study in which the lifespan was extended' and an anecdotal report of a Mexican farmer without bibliographic citations.
+
 #### [[serotonin-disease-aging-inflammation]] (¶33, `asserted_bare`)
 > Activated charcoal can absorb many toxins, including bacterial endotoxin, so it is likely to reduce serotonin absorption from the intestine.
 - *Local mechanism phrasing:* Binding and removal of luminal bacterial endotoxin and toxins prevents intestinal irritation and serotonin absorption.

@@ -17,9 +17,10 @@ date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 1
-cited_source_count: 10
+article_count: 2
+cited_source_count: 12
 articles:
+  - "[[cataracts-water-energy-light-aging]]"
   - "[[the-cancer-matrix]]"
 tags:
   - ray-peat-audit
@@ -31,25 +32,32 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Chronic inflammation, aging, foreign-body isolation, radiation, estrogen, and oxidized PUFAs increase collagen deposition and enzymatic/oxidative cross-linking (blocking macrophage clearance); cells migrate onto stiffer cross-linked collagen (durotaxis) and exert continuous energy-costly isotonic contraction, consuming oxygen and generating lactic acid, which reciprocally induces more collagen, angiogenesis, lysyl oxidase cross-linking, rigid capillary-plugging metastatic cells, and calcification.
-- **First Asserted:** `2013–2015` (date_range) — Earliest Wayback verified in the-cancer-matrix (latest ref: 2013, copyright: 2006, Wayback: 2015-10-05).
-- **Citation Status:** `mixed` (10 Peat-cited source(s) across 1 article(s))
+- **First Asserted:** `2013–2015` (date_range) — Earliest Wayback verified in the-cancer-matrix (latest ref: 2013, copyright: 2006, Wayback: 2015-10-05); also asserted in 1 other article(s).
+- **Citation Status:** `mixed` (12 Peat-cited source(s) across 2 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
 ## Peat's Cited Sources
 - [[SRC-1726 - Hans (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[the-cancer-matrix]])
 - [[SRC-1728 - Miyaji (1997)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[the-cancer-matrix]])
+- [[SRC-2746 - Mishra (1997)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
 - [[SRC-1724 - Sassi (2001)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[the-cancer-matrix]])
 - [[SRC-1723 - Huang (2005)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[the-cancer-matrix]])
 - [[SRC-1722 - Zimin (2010)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[the-cancer-matrix]])
 - [[SRC-1731 - Tan (2010)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[the-cancer-matrix]])
 - [[SRC-1730 - Lee (2011)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[the-cancer-matrix]])
+- [[SRC-2745 - Eldred (2011)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
 - [[SRC-1727 - Kraning-Rush (2012)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[the-cancer-matrix]])
 - [[SRC-1725 - Zhang (2013)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[the-cancer-matrix]])
 - [[SRC-1729 - Vincent (2013)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[the-cancer-matrix]])
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[cataracts-water-energy-light-aging]] (¶20, `explicitly_cited`)
+> In the failing heart and growing tumors, there is an increase in the quantity and the cross-linking of collagen in the extracellular matrix, contributing to the overall hardness, besides the contracted state of the cells themselves. In the cataract, cross-linking of various proteins, including collagen, also seems to be involved in the problem, along with the altered state of the water (Mishra, et al., 1997; Eldred, et al., 2011).
+- *Local mechanism phrasing:* Stressors induce transglutaminase and extracellular collagen/protein cross-linking alongside cellular contraction to harden diseased tissues.
+- *Attribution note:* Explicitly cites Mishra et al. 1997 [27] and Eldred et al. 2011 [17] for cataract collagen/fibrotic cross-linking.
+
 #### [[the-cancer-matrix]] (¶10, `explicitly_cited`)
 > The incidence of cancer increases exponentially with age, but when random mutations are seen as the cause of cancer, aging as an essential cause of cancer is disregarded. The total collagen content of the body increases with aging, and the stiffness of that collagen also increases. The total collagen content in cancer patients is higher than in people without cancer (Zimin, et al., 2010). This suggests that the processes in the body that produce aging are acting more intensely in those who develop cancer. As the collagen accumulates in the extracellular matrix, the whole body becomes more favorable for the appearance of cancer.
 - *Local mechanism phrasing:* Chronic inflammation, aging, foreign-body isolation, radiation, estrogen, and oxidized PUFAs increase collagen deposition and enzymatic/oxidative cross-linking (blocking macrophage clearance); cells migrate onto stiffer cross-linked collagen (durotaxis) and exert continuous energy-costly isotonic contraction, consuming oxygen and generating lactic acid, which reciprocally induces more collagen, angiogenesis, lysyl oxidase cross-linking, rigid capillary-plugging metastatic cells, and calcification.

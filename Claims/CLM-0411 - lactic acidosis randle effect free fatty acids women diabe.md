@@ -12,15 +12,17 @@ own_source_contradiction_count: 0
 evidence_scope: null
 confidence: null
 timing_vs_field: null
-first_asserted_date: 1995–2007
+first_asserted_date: 1995–2006
 date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 5
-cited_source_count: 14
+article_count: 7
+cited_source_count: 18
 articles:
+  - "[[aging-estrogen-progesterone]]"
   - "[[diabetes]]"
+  - "[[estrogen-age-stress]]"
   - "[[glucose-sucrose-diabetes]]"
   - "[[glycemia]]"
   - "[[lactate]]"
@@ -35,8 +37,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Elevated blood lactate signals high glucose consumption and stimulates free fatty acid mobilization, which blocks glucose oxidation via the Randle (glucose-fatty acid) cycle; higher estrogen and growth hormone in women sustain higher free fatty acid exposure and fat oxidation.
-- **First Asserted:** `1995–2007` (date_range) — Earliest Wayback verified in diabetes (latest ref: 1995, copyright: 2006, Wayback: 2007-12-29); also asserted in 4 other article(s).
-- **Citation Status:** `mixed` (14 Peat-cited source(s) across 5 article(s))
+- **First Asserted:** `1995–2006` (date_range) — Earliest Wayback verified in aging-estrogen-progesterone (latest ref: 2000, copyright: 2006, Wayback: 2006-08-10); also asserted in 6 other article(s).
+- **Citation Status:** `mixed` (18 Peat-cited source(s) across 7 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
@@ -56,13 +58,27 @@ tags:
 - [[SRC-1371 - P (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
 - [[SRC-1327 - P (1963)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[glucose-sucrose-diabetes]])
 - [[SRC-1328 - Kamikawa (1981)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[glucose-sucrose-diabetes]])
+- [[SRC-1821 - Chekulaev (1987)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-age-stress]])
+- [[SRC-1820 - Felley (1989)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-age-stress]])
+- [[SRC-1819 - Widmaier (1992)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-age-stress]])
+- [[SRC-1789 - Engstrom (1999)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[aging-estrogen-progesterone]])
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[aging-estrogen-progesterone]] (¶36, `explicitly_cited`)
+> Estrogen causes growth hormone to increase, and in the morning, young women's growth hormone has been found to be 28 times higher than men's.[Engstrom, et al., 1999] The growth hormone response to estrogen is probably the result of the changed use of glucose under estrogen's influence, making it necessary to mobilize free fatty acids from tissues.
+- *Local mechanism phrasing:* Estrogen alters cellular glucose utilization, prompting compensatory growth hormone elevation to mobilize free fatty acids from tissues.
+- *Attribution note:* Explicitly cites Engstrom et al. 1999 inline; absent from bottom references.
+
 #### [[diabetes]] (¶17, `bibliography_inferred`)
 > The picture that I think explains many of the features of diabetes is that an energy deficit produces an alarm state, causing increased production of adrenalin and cortisol. Adrenalin mobilizes fat from storage, and the free fatty acids create a chronic problem involving 1) blocked ATP production, 2) activation of the protein kinase C system (increasing tension in blood vessels), 3) inhibition of thyroid function with its energetic, hormonal, and tissue-structure consequences, 4) availability of fats for prostaglandin synthesis, and 5) possibly a direct effect on clot dissolving, besides the PAI-1 (plasminogen activator inhibitor) effect seen in diabetes (Ceriello, et al., Udvardy, et al., Vague, et al.).
 - *Local mechanism phrasing:* An energy deficit triggers an alarm state (adrenaline and cortisol) mobilizing free fatty acids that block mitochondrial ATP production and the Krebs cycle, suppress thyroid function, activate PKC, supply prostaglandin substrates, and impair fibrinolysis.
 - *Attribution note:* Inline citations Ceriello/Udvardy/Vague apply specifically to clause 5 (PAI-1); clauses 1–4 on FFA-mediated blockade of glucose oxidation/ATP and stress hormones are supported in the bottom bibliography by Asakuma et al. (1995, ref 4: beta-blockers increase RQ/carb use and reduce fat use), Colberg et al. (1995, ref 14), Golay et al. (1995, ref 20: FFAs depress glucose oxidation/storage), and Trumper et al. (1995, ref 50: early morning insulin demand linked to cortisol and nocturnal GH).
+
+#### [[estrogen-age-stress]] (¶7, `bibliography_inferred`)
+> The inefficiency of metabolism which doesn't use oxygen in the normal way causes glucose to be used rapidly, and this in itself is enough to trigger the release of pituitary ACTH and adrenal cortisol. The ACTH, and related hormones, liberate free fatty acids, which cells take up instead of glucose, and this (in the so-called Randall cycle) further limits the body's ability to oxidize glucose.
+- *Local mechanism phrasing:* Inefficient non-oxidative metabolism rapidly depletes glucose, triggering pituitary ACTH and adrenal cortisol release; ACTH and related hormones mobilize free fatty acids that cells take up instead of glucose, further blocking glucose oxidation via the Randle cycle (and FFAs reciprocally activate the HPA axis).
+- *Attribution note:* Names the 'Randall [Randle] cycle' without formal citation; embedded refs in body_paragraphs[48, 75, 76] directly document FFA inhibition of human glucose disposal and FFA positive-feedback activation of the HPA axis (parsed references array is empty).
 
 #### [[glucose-sucrose-diabetes]] (¶0, `explicitly_cited`)
 > In 1963, P.J. Randle clearly described the inhibition of glucose oxidation by free fatty acids. Later, when lipid emulsions came into use for intravenous feeding in hospitals, it was found that they blocked glucose oxidation, lowered the metabolic rate, suppressed immunity, and increased lipid peroxidation and oxidative stress.

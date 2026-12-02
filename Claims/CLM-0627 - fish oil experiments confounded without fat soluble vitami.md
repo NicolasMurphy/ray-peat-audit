@@ -12,15 +12,16 @@ own_source_contradiction_count: 0
 evidence_scope: null
 confidence: null
 timing_vs_field: null
-first_asserted_date: 2005–2008
+first_asserted_date: 1993–2008
 date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 1
+article_count: 2
 cited_source_count: 2
 articles:
   - "[[fishoil]]"
+  - "[[membranes]]"
 tags:
   - ray-peat-audit
   - claim
@@ -31,8 +32,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Fish liver oils contain biologically active vitamins A and D and variable non-fatty-acid toxins while rapidly depleting vitamin E, confounding comparisons against standard diets lacking matched vitamins and fat-free controls.
-- **First Asserted:** `2005–2008` (date_range) — Earliest Wayback verified in fishoil (latest ref: 2005, copyright: 2006, Wayback: 2008-01-19).
-- **Citation Status:** `mixed` (2 Peat-cited source(s) across 1 article(s))
+- **First Asserted:** `1993–2008` (date_range) — Earliest Wayback verified in fishoil (latest ref: 2005, copyright: 2006, Wayback: 2008-01-19); also asserted in 1 other article(s).
+- **Citation Status:** `mixed` (2 Peat-cited source(s) across 2 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
@@ -46,6 +47,11 @@ tags:
 > In nutritional experiments with fish oil, controls must receive similar amounts of vitamins A, D, E, and K, and should include fat free or "EFA" deficient diets for comparison.
 - *Local mechanism phrasing:* Fish liver oils contain biologically active vitamins A and D and variable non-fatty-acid toxins while rapidly depleting vitamin E, confounding comparisons against standard diets lacking matched vitamins and fat-free controls.
 - *Attribution note:* Methodological standard asserted directly in para 3; supported by vitamin A/D and oil-toxin citations in para 14.
+
+#### [[membranes]] (¶36, `vague_attribution`)
+> Recent studies of the effects of fish oils on night vision or development of the retina, for example, seem to forget that fish oil contains vitamin A, and that vitamin A has the effects that are being ascribed to the unsaturated fatty acids.
+- *Local mechanism phrasing:* Fish oil naturally contains vitamin A, which produces the improvements in night vision and retinal development that uncritically designed studies attribute to omega-3 unsaturated fatty acids.
+- *Attribution note:* Refers vaguely to 'Recent studies' without citing specific publications.
 
 ### Adduced Evidence & Single-Study Citations Collapsed Under This Thesis
 #### [[fishoil]] (¶14, `explicitly_cited`)

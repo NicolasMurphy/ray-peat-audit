@@ -37,7 +37,7 @@ tags:
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
 ## Peat's Cited Sources
-- [[SRC-0643 - Diamond (1976)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[sugar-issues]])
+- [[SRC-0195 - Diamond (1976)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[sugar-issues]])
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions

@@ -12,17 +12,24 @@ own_source_contradiction_count: 1
 evidence_scope: human_rct_or_regulator
 confidence: high
 timing_vs_field: behind_or_outdated
-first_asserted_date: 1997–2007
+first_asserted_date: 1986–2007
 date_precision: date_range
 field_first_primary_year: 1984
 field_consensus_year: 2006
 citation_rollup: mixed
-article_count: 6
-cited_source_count: 28
+article_count: 13
+cited_source_count: 50
 articles:
+  - "[[aging-eyes]]"
   - "[[cancer-disorder-energy]]"
+  - "[[estrogen-age-stress]]"
+  - "[[fatigue-aging-recuperation]]"
   - "[[fats-functions-malfunctions]]"
   - "[[fishoil]]"
+  - "[[membranes]]"
+  - "[[oils-in-context]]"
+  - "[[phosphate-activation-aging]]"
+  - "[[rosacea-inflammation-aging]]"
   - "[[unsaturated-oils]]"
   - "[[unsaturatedfats]]"
   - "[[unsuitablefats]]"
@@ -36,8 +43,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** PUFAs remodel mitochondrial cardiolipin toward unstable highly unsaturated fatty acids and break down into reactive aldehydes (acrolein, HHE) and neuroprostanes/isoprostanes that inhibit cytochrome c oxidase, glucose/oxygen utilization, and damage proteins and DNA, whereas PUFA elimination, saturated fats, and thyroid hormone preserve cardiolipin and restore respiration.
-- **First Asserted:** `1997–2007` (date_range) — Earliest Wayback verified in unsaturated-oils (latest ref: 1997, copyright: 2006, Wayback: 2007-02-20); also asserted in 5 other article(s).
-- **Citation Status:** `mixed` (28 Peat-cited source(s) across 6 article(s))
+- **First Asserted:** `1986–2007` (date_range) — Earliest Wayback verified in unsaturated-oils (latest ref: 1997, copyright: 2006, Wayback: 2007-02-20); also asserted in 12 other article(s).
+- **Citation Status:** `mixed` (50 Peat-cited source(s) across 13 article(s))
 - **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `partially_right` | **Timing vs. Field:** `behind_or_outdated`
 - **Own Cited Source Contradicts Claim:** `contradicts_both` (`1` contradicting source(s)) — [SRC-0511] Rafael et al. (1984, J Nutr, PMID 6693988) directly contradicts Peat's claim that eliminating dietary PUFAs increases or restores mitochondrial respiration: EFA-deficient rats showed UNCHANGED isolated liver mitochondrial oxidative phosphorylation, UNCHANGED heart and skeletal muscle respiratory chain enzyme activities and mitochondrial content, and UNCHANGED per-animal basal respiration, with higher per-gram respiration arising solely from 25% growth retardation.
 
@@ -76,24 +83,49 @@ By 2011–2013 when Peat formulated this synthesis, the essential requirement of
 ## Peat's Cited Sources
 - [[SRC-1586 - Unknown (1977)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsaturated-oils]])
 - [[SRC-1508 - Noda (1982)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
+- [[SRC-1183 - Yu (1986)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[aging-eyes]])
+- [[SRC-1173 - Hillered (1988)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[aging-eyes]])
+- [[SRC-1182 - Chan (1988)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[aging-eyes]])
+- [[SRC-2682 - Hillered (1988)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[aging-eyes]])
+- [[SRC-1179 - Hillered (1989)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[aging-eyes]])
 - [[SRC-0603 - Takeuchi (1991)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[cancer-disorder-energy]]) — Supports in-vitro inhibition of isolated brain mitochondrial NAD-linked respiration and uncoupling by free arachidonic acid during cerebral ischemia, but notes monounsaturated C18:1/C20:1 FFAs acted identically, oxidized hydroperoxide/eicosanoid metabolites had no effect, and cytochrome c oxidase was scarcely inhibited—diverging from Peat's peroxidation-and-COX-inhibition mechanism.
 - [[SRC-1587 - Unknown (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsaturated-oils]])
+- [[SRC-2659 - Organisciak (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[aging-eyes]])
 - [[SRC-0513 - Ayre (1997)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[unsuitablefats]]) — Supports that a high n-3 PUFA diet reduced submaximal endurance in rats relative to a high n-6 PUFA diet (persisting 6 weeks after recovery), but does not support Peat's blanket anti-PUFA/pro-saturated-fat conclusion (since the superior comparator was a high omega-6 PUFA diet) and measured neither mitochondrial COX, cardiolipin, nor lipid peroxidation.
 - [[SRC-1549 - Cocco (1999)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsuitablefats]])
+- [[SRC-0534 - Pamplona (2000)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[aging-eyes]])
+- [[SRC-1154 - Song (2000)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[aging-eyes]])
 - [[SRC-1550 - Herrero (2001)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsuitablefats]])
+- [[SRC-2677 - Jin (2001)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[aging-eyes]])
+- [[SRC-2683 - Piergiacomi (2001)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[aging-eyes]])
 - [[SRC-0601 - Ochoa (2005)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `tangential`, in [[cancer-disorder-energy]]) — Tests CoQ10 antioxidant supplementation in rats all fed the same PUFA-rich diet without a low-PUFA or saturated-fat control arm, so it cannot establish that PUFAs impair mitochondria relative to saturated fats nor test cardiolipin remodeling, omega-3s, acrolein/HHE, endurance, or thyroid hormone.
 - [[SRC-1509 - Unknown (2005)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
 - [[SRC-0602 - Ochoa (2007)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `tangential`, in [[cancer-disorder-energy]]) — Evaluates CoQ10 supplementation on a uniform PUFA-rich background diet with no saturated-fat or PUFA-free comparison arm, so it does not test whether dietary PUFAs impair respiration relative to other fats, nor does it address cardiolipin remodeling, endurance, or thyroid hormone.
+- [[SRC-3490 - Brown (1938)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[phosphate-activation-aging]])
+- [[SRC-1859 - Chan (1978)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-age-stress]])
 - [[SRC-0511 - Rafael (1984)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `contradicts/both`, in [[fats-functions-malfunctions]]) — Directly negates both Peat's claimed phenomenon and mechanism ('Eliminating the polyunsaturated fats from the diet increases mitochondrial respiration'): Rafael et al. explicitly demonstrated that EFA deficiency left isolated liver mitochondrial oxidative phosphorylation, heart/skeletal muscle respiratory chain enzyme activities, mitochondrial content, and per-animal basal respiration UNCHANGED, with per-gram metabolic rate rising solely as an artifact of 25% growth retardation.
+- [[SRC-2267 - Unknown (1986)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[oils-in-context]])
 - [[SRC-0510 - Paradies (1988)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[fats-functions-malfunctions]]) — Supports that T3 treatment raises rat heart mitochondrial cardiolipin (>50%) and pyruvate-dependent respiration (+35–40%), but used a hyperthyroid rat model that actually increased the 20:4/18:2 arachidonic-to-linoleic PUFA ratio and did not test PUFA toxicity, peroxidation aldehydes, COX inhibition, or dietary interventions.
 - [[SRC-1173 - Hillered (1988)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fishoil]])
 - [[SRC-0598 - Yazbeck (1989)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `misrepresents`, in [[cancer-disorder-energy]]) — Peat cites Yazbeck et al. as showing PUFA elimination enhances mitochondrial energy production, but Yazbeck actually documented pathological EFA deficiency (21% growth retardation, 40% worse food efficiency, 88% elevated skin water loss, mitochondrial swelling) driving compensatory UNCOUPLED BAT heat dissipation rather than restored coupled ATP production or COX/cardiolipin preservation.
 - [[SRC-0509 - Hoch (1992)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[fats-functions-malfunctions]]) — Supports the narrow in-vitro reconstitution detail that dimyristoylphosphatidylcholine can support catalytic activity of delipidated cytochrome c oxidase (with Hoch's caveat that proton-pumping/multiprotein function was untested), while omitting Hoch's central finding that natural 18:2 (linoleic-acid PUFA) cardiolipins strongly bind and regulate OxPhos enzymes.
+- [[SRC-1860 - Volterra (1992)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-age-stress]])
+- [[SRC-1858 - Sanchez (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-age-stress]])
+- [[SRC-3551 - Ullrich (1996)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[rosacea-inflammation-aging]])
 - [[SRC-0507 - Paradies (1997)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[fats-functions-malfunctions]]) — Supports that age-linked cardiolipin depletion/peroxidation impairs rat heart cytochrome c oxidase and exogenous unperoxidized cardiolipin restores it in vitro, but does not test dietary PUFAs, omega-3s, saturated fats, PUFA elimination, thyroid hormone, or endurance (and note native heart cardiolipin is predominantly linoleic-acid-rich PUFA).
 - [[SRC-0513 - Ayre (1997)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[fats-functions-malfunctions]]) — Supports that a high n-3 PUFA diet reduced submaximal endurance in rats relative to a high n-6 PUFA diet (persisting 6 weeks after recovery), but does not support Peat's blanket anti-PUFA/pro-saturated-fat conclusion (since the superior comparator was a high omega-6 PUFA diet) and measured neither mitochondrial COX, cardiolipin, nor lipid peroxidation.
 - [[SRC-1145 - Osmundsen (1998)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fishoil]])
+- [[SRC-1861 - Valencia (1998)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-age-stress]])
+- [[SRC-1862 - Rabin (1998)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-age-stress]])
+- [[SRC-3547 - Humphries (1998)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[rosacea-inflammation-aging]])
+- [[SRC-3548 - Humphries (1998)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[rosacea-inflammation-aging]])
+- [[SRC-3549 - Picklo (1999)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[rosacea-inflammation-aging]])
+- [[SRC-3550 - Parola (1999)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[rosacea-inflammation-aging]])
 - [[SRC-1169 - Lovell (2000)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fishoil]])
+- [[SRC-1169 - Lovell (2000)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[rosacea-inflammation-aging]])
 - [[SRC-1170 - Picklo (2001)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fishoil]])
+- [[SRC-1170 - Picklo (2001)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[rosacea-inflammation-aging]])
+- [[SRC-3489 - Nogueira (2001)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[phosphate-activation-aging]])
 - [[SRC-1171 - Delarue (2003)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fishoil]])
 - [[SRC-1172 - Holness (2003)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fishoil]])
 - [[SRC-1168 - King (2004)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fishoil]])
@@ -106,10 +138,25 @@ By 2011–2013 when Peat formulated this synthesis, the essential requirement of
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[aging-eyes]] (¶39, `bibliography_inferred`)
+> It is most active when it is associated with a mitochondrial lipid, cardiolipin, that contains saturated palmitic acid; the substitution of polyunsaturated fats lowers its activity. Mitochonrial function in general is poisoned by the unsaturated fats, especially arachidonic acid and DHA.
+- *Local mechanism phrasing:* Replacing saturated palmitic acid in mitochondrial cardiolipin with polyunsaturated fats lowers cytochrome c oxidase activity, generates superoxide, and induces mitochondrial swelling and dysfunction.
+- *Attribution note:* Supported in bibliography by Hillered & Chan 1988-1989 [27, 28, 29, 30] (arachidonic acid/FFA mitochondrial swelling and respiratory inhibition), Chan et al. 1988 [9] (superoxide), Pamplona et al. 2000 [48], Piergiacomi et al. 2001 [49], and Song et al. 2000 [60] (DHA peroxidation).
+
 #### [[cancer-disorder-energy]] (¶0, `explicitly_cited`)
 > The accumulation of polyunsaturated fats is one of the factors that reduce the ability of mitochondria to produce energy (Zhang, et al., 2006, 2009; Yazbeck, et al., 1989).
 - *Local mechanism phrasing:* Age-related PUFA accumulation mobilizes mitochondrial Ca2+, drives peroxynitrite and oxidative stress, and impairs mitochondrial respiratory capacity, whereas essential fatty acid deficiency enhances brown-fat/mitochondrial oxidative activity.
 - *Attribution note:* Explicitly cites Zhang et al. 2006 (ref 71), Zhang et al. 2009 (ref 72), and Yazbeck et al. 1989 (ref 70); matches identical thesis extracted from fats-functions-malfunctions.
+
+#### [[estrogen-age-stress]] (¶13, `bibliography_inferred`)
+> The pro-estrogenic nature of the unsaturated fatty acids is probably the biggest barrier to the radical elimination of degenerative diseases. Various saturated fatty acids, including butyric, octanoic, and palmitic, have protective effects on mitochondrial respiration.
+- *Local mechanism phrasing:* Unsaturated fatty acids act pro-estrogenically, impair mitochondrial respiration, and cause astrocyte/brain swelling and excitotoxicity, whereas saturated fatty acids (butyric, octanoic, palmitic) protect mitochondrial respiration without inducing cellular edema.
+- *Attribution note:* No inline citation in p13; embedded references in body_paragraphs[49, 50, 67, 80, 82] document PUFA-specific brain edema and neurotoxicity contrasted with saturated fatty acids (parsed references array is empty).
+
+#### [[fatigue-aging-recuperation]] (¶59, `asserted_bare`)
+> The harmful lipid oxidation interferes with energy production and regulatory processes, and is responsible for some of the prolonged effects of fatigue, swelling, and hypothyroidism. These lingering effects of lipid oxidation are undoubtedly amplified by the presence of larger amounts of unstable polyunsaturated fats, as the energy demands of the fatigued state mobilize free fatty acids from the tissues.
+- *Local mechanism phrasing:* Energy demands during fatigue mobilize unstable tissue PUFAs, whose lipid oxidation leaves cumulative oxidative damage that interferes with energy production and degrades timely synthesis of progesterone, pregnenolone, DHEA, T3, GABA, and glycine—leaving primitive stress defenses and capillary-leaking hyperventilation chronically active.
+- *Attribution note:* Mechanistic synthesis linking fatigue-mobilized PUFAs to lingering lipid peroxidation asserted without citation.
 
 #### [[fats-functions-malfunctions]] (¶0, `asserted_bare`)
 > The most highly unsaturated fats found in fish oil break down into chemicals that block the use of glucose and oxygen.
@@ -120,6 +167,26 @@ By 2011–2013 when Peat formulated this synthesis, the essential requirement of
 > The acrolein which is released during lipid peroxidation inhibits mitochondrial function by poisoning the crucial respiratory enzyme, cytochrome oxidase, resulting in a decreased ability to produce energy (Picklo and Montine, 2001). (In the retina, the PUFA contribute to light-induced damage of the energy producing ability of the cells [King, 2004], by damaging the same crucial enzyme.) Besides inhibiting the ability of nerve cells to produce energy from the oxidation of glucose, acrolein inhibits the ability of cells to regulate the excitatory amino acid glutamate (Lovell, et al., 2000), contributing to the excitatory process.
 - *Local mechanism phrasing:* Tissue-incorporated PUFAs and their peroxidation product acrolein directly poison mitochondrial cytochrome c oxidase (including during blue-light exposure in retinal cells) and suppress neuronal and systemic glucose oxidation and fluxes.
 - *Attribution note:* Explicitly cites Picklo & Montine 2001 (ref 42), King 2004 (ref 29), and Lovell et al. 2000 (ref 35).
+
+#### [[membranes]] (¶14, `asserted_bare`)
+> Another type of :"membrane" argument was that the mitochondria are abnormal when animals don't get the essential fatty acids in their diet, because the mitochondria are supposed to be essentially membranous structures containing the essential fatty acids. (Actually, the deficient mitochondria produce more ATP than do mitochondria from animals fed the vegetable oils.)
+- *Local mechanism phrasing:* Eliminating dietary polyunsaturated vegetable oils enhances rather than impairs mitochondrial oxidative ATP synthesis.
+- *Attribution note:* Empirical claim about higher ATP synthesis in EFA-deficient mitochondria asserted without citation.
+
+#### [[oils-in-context]] (¶19, `explicitly_cited`)
+> In 1962, it was found that unsaturated fatty acids are directly toxic to mitochondria. [27] Since stress increases the amount of free fatty acids circulating in the blood (as well as lipid peroxides), and since lack of oxygen increases the intracellular concentration of free fatty acids, stored unsaturated fats would seem to represent a special danger to the stressed organism. Meerson and his colleagues [18] have demonstrated that stress liberates even local tissue fats in the heart during stress, and that systematic drug treatment, including antioxidants, can stop the enlargement of stress-induced infarctions.
+- *Local mechanism phrasing:* Long-chain unsaturated fatty acids uncouple mitochondria, inhibit electron transport, and decrease the P/O phosphorylation efficiency; stress and hypoxia liberate circulating and local cardiac tissue free fatty acids and lipid peroxides that enlarge myocardial infarctions.
+- *Attribution note:* Explicitly cites Borst et al. [27] (1962) and Meerson et al. (labeled '[18]' in body text, a typo for ref [28]: Meerson et al. 1982 & Kagan et al. 1983), concatenated in references[ref_index=1].
+
+#### [[phosphate-activation-aging]] (¶0, `explicitly_cited`)
+> While increased phosphate slows mitochondrial energy production, decreasing its intracellular concentration increases the respiratory rate and the efficiency of ATP formation. A "deficiency" of polyunsaturated fatty acids has this effect (Nogueira, et al., 2001), but so does the consumption of fructose (Green, et al., 1993; Lu, et al., 1994).
+- *Local mechanism phrasing:* Eliminating dietary polyunsaturated fats increases mitochondrial oxidative phosphorylation efficiency and lowers intracellular and blood phosphate.
+- *Attribution note:* Explicitly cites Nogueira et al. (2001, ref 40, mitochondrial adaptation to PUFA deficiency increasing phosphorylation efficiency); Green (1993) and Lu (1994) for fructose are matched under CLM-0505.
+
+#### [[rosacea-inflammation-aging]] (¶0, `explicitly_cited`)
+> their breakdown products inhibit mitochondrial respiration (Humphries, et al., 1998; Picklo, et al., 1999; Lovell, et al., 2000).
+- *Local mechanism phrasing:* Cytotoxic lipid-peroxidation aldehydes derived from PUFAs (4-hydroxy-2-nonenal and acrolein) selectively inactivate key mitochondrial respiratory enzymes (alpha-ketoglutarate dehydrogenase, pyruvate dehydrogenase) and impair neuronal glucose and glutamate uptake.
+- *Attribution note:* Explicitly cites Humphries et al. (1998, matched to both 1998 papers refs 17 and 18), Picklo et al. (1999, ref 39), and Lovell et al. (2000, ref 27); further supported in bibliography by Parola et al. (1999, ref 35), Picklo & Montine (2001, ref 40), and Ullrich et al. (1996, ref 54).
 
 #### [[unsaturated-oils]] (¶15, `bibliography_inferred`)
 > These oxidative processes can damage enzymes and other parts of cells, and especially their ability to produce energy.
@@ -137,10 +204,22 @@ By 2011–2013 when Peat formulated this synthesis, the essential requirement of
 - *Attribution note:* No inline citation in para 11; bottom bibliography documents PUFA mitochondrial suppression and endurance loss via Ayre & Hulbert 1997 (ref 5, high n-3 reduces rat endurance 44-50%), Cocco et al. 1999 (ref 11, arachidonic acid inhibits Complexes I & III and raises H2O2), and Herrero et al. 2001 (ref 18, unsaturated diet elevates heart mitochondrial oxidative damage and Complex III ROS).
 
 ### Adduced Evidence & Single-Study Citations Collapsed Under This Thesis
+#### [[aging-eyes]] (¶5, `bibliography_inferred`)
+> The polyunsaturated fats which accumulate in the brain and retina damage mitochondria.
+- *Attribution note:* Backed in bibliography by brain mitochondrial PUFA studies [9, 27, 28, 29, 30, 67], RPE mitochondrial DNA damage [32], and DHA peroxidation [60].
+
+#### [[aging-eyes]] (¶42, `bibliography_inferred`)
+> The polyunsaturated fats make the lungs more sensitive to excess oxygen or hyperventilation, they make the eyes more sensitive to light, and they make the brain more sensitive to fatigue.
+- *Attribution note:* Supported for eyes and brain in bibliography [9, 27, 28, 29, 41, 60, 67]; lung hyperoxia sensitization asserted bare.
+
 #### [[cancer-disorder-energy]] (¶0, `bibliography_inferred`)
 > With aging, cells have less ability to produce energy, and are often more easily stimulated.
 - *Local mechanism phrasing:* PUFA-rich diets and arachidonic acid induce mitochondrial oxidative stress and respiratory inhibition with aging.
 - *Attribution note:* Backed by uncited bibliography entries ref 39 (Ochoa et al. 2005), ref 40 (Ochoa et al. 2007: PUFA-rich diet age-related oxidative stress/mitochondrial dysfunction), and ref 61 (Takeuchi et al. 1991: arachidonic acid inhibition of mitochondrial respiration).
+
+#### [[fatigue-aging-recuperation]] (¶72, `asserted_bare`)
+> But, when the tissues contain large amounts of polyunsaturated fats, every episode of fatigue and prolonged excitation leaves a residue of oxidative damage, and the adaptive mechanisms become progressively less effective. When the most powerful adaptive mechanisms, such as the timely synthesis of progesterone, pregnenolone, DHEA, T3, and the inhibitory transmitters, GABA and glycine, fail, then some of the primitive defense mechanisms will become chronically activated, and even sleep may fail to restore normal cellular water and metabolism. Hyperventilation often becomes a problem, making capillary leakiness worse.
+- *Attribution note:* Synthesizes cumulative PUFA-fatigue degeneration directly without citation.
 
 #### [[fats-functions-malfunctions]] (¶0, `explicitly_cited`)
 > The crucial mitochondrial respiratory enzyme, cytochrome c oxidase, declines with aging (Paradies, et al., 1997), as the lipid cardiolipin declines, and the enzyme's activity can be restored to the level of young animals by adding cardiolipin. The composition of cardiolipin changes with aging, "specifically an increase in highly unsaturated fatty acids" (Lee, et al., 2006).
@@ -181,6 +260,15 @@ By 2011–2013 when Peat formulated this synthesis, the essential requirement of
 > The PUFA inhibited the respiration of mitochondria in brain cells (Hillered and Chan, 1988), and at a higher concentration, caused them to swell (Hillered and Chan, 1989), but saturated fatty acids didn't produce edema.
 - *Local mechanism phrasing:* Free PUFAs directly impair brain mitochondrial oxidative phosphorylation.
 - *Attribution note:* Explicitly cites Hillered & Chan 1988 (ref 21) for brain mitochondrial respiratory dysfunction.
+
+#### [[oils-in-context]] (¶19, `explicitly_cited`)
+> Several other recent studies show that the "essential" fatty acids decrease the P/O ratio, or the phosphorylation efficiency, [30] the amount of usable energy produced by cellular respiration.
+- *Local mechanism phrasing:* Inhibition of respiratory-chain components reduces ATP yield per oxygen consumed.
+- *Attribution note:* Matches ref [30] (Rapoport & Schewe 1977; Abuirmeileh & Nelson 1980), concatenated in references[ref_index=1].
+
+#### [[phosphate-activation-aging]] (¶0, `explicitly_cited`)
+> Both the deficiency of the "essential" unsaturated fatty acids, and the high sucrose intake probably contributed to lowering the phosphate.
+- *Attribution note:* Refers directly to the 1938 Brown et al. experiment cited earlier in the same paragraph (ref 7).
 
 #### [[unsaturatedfats]] (¶29, `asserted_bare`)
 > The direct effects of the PUFA on the endocrine and nervous systems, as illustrated by the hibernating squirrel, interact with their effects on intercellular communication (including the formation of prostaglandins and related substances), and the effects of their oxidative breakdown products, such as acrolein.

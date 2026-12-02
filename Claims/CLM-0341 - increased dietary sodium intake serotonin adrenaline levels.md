@@ -17,9 +17,10 @@ date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 3
-cited_source_count: 8
+article_count: 4
+cited_source_count: 14
 articles:
+  - "[[edema-heart-failure-hypertension-sarcopenia]]"
   - "[[salt]]"
   - "[[thyroid-insanities]]"
   - "[[tryptophan-serotonin-aging]]"
@@ -33,13 +34,20 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Adequate/higher dietary sodium suppresses serotonin and adrenaline secretion, explaining sodium's anti-inflammatory and diuretic effects.
-- **First Asserted:** `2000–2006` (date_range) — Earliest Wayback verified in tryptophan-serotonin-aging (latest ref: 2006, copyright: 2006, Wayback: 2006-07-16); also asserted in 2 other article(s).
-- **Citation Status:** `mixed` (8 Peat-cited source(s) across 3 article(s))
+- **First Asserted:** `2000–2006` (date_range) — Earliest Wayback verified in tryptophan-serotonin-aging (latest ref: 2006, copyright: 2006, Wayback: 2006-07-16); also asserted in 3 other article(s).
+- **Citation Status:** `mixed` (14 Peat-cited source(s) across 4 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
 ## Peat's Cited Sources
+- [[SRC-3405 - Ljungqvist (1975)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
+- [[SRC-3406 - Miyahara (1977)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
 - [[SRC-0849 - Alicandri (1982)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[salt]])
+- [[SRC-3409 - Waser (1988)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
+- [[SRC-3404 - Gougeon (1991)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
+- [[SRC-0846 - Sharma (1993)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
+- [[SRC-3408 - Tuz (2005)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
+- [[SRC-3407 - Salas (2007)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
 - [[SRC-0845 - Unknown (1975)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[salt]])
 - [[SRC-0847 - Warren (1980)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[salt]])
 - [[SRC-0844 - Kaufman (1984)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[salt]])
@@ -50,6 +58,11 @@ tags:
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[edema-heart-failure-hypertension-sarcopenia]] (¶0, `bibliography_inferred`)
+> Both low sodium (hyponatremia) and low osmotic pressure stimulate the adrenergic nervous system. The increase of adrenalin,f caused by a deficiency of sodium, is one of the factors that can increase blood pressure; if the tissues's glycogen stores are depleted, the adrenalin will mobilize free fatty acids from the tissues, which tends to inhibit energy production from glucose, and to increase leakiness.
+- *Local mechanism phrasing:* Hyponatremia and low osmotic pressure stimulate the adrenergic nervous system (and serotonergic system); elevated adrenaline raises blood pressure and, when glycogen is depleted, mobilizes free fatty acids that impair glucose oxidation and worsen vascular leakiness.
+- *Attribution note:* Supported in bibliography by Sharma et al. (1993, ref 52, salt restriction increasing urinary serotonin by 42% and noradrenaline by 77%), Gougeon et al. (1991, ref 15, sodium lowering plasma norepinephrine), Tuz & Pasantes-Morales (2005, ref 59, hyposmolarity evoking norepinephrine efflux), Ljungqvist (1975, ref 28), Miyahara et al. (1977, ref 35), Salas et al. (2007, ref 48), and Waser et al. (1988, ref 61).
+
 #### [[salt]] (¶13, `explicitly_cited`)
 > The increase of adrenalin caused by salt restriction has many harmful effects, including insomnia. Many old people have noticed that a low sodium diet disturbs their sleep, and that eating their usual amount of salt restores their ability to sleep. The activity of the sympathetic nervous system increases with aging, so salt restriction is exacerbating one of the basic problems of aging. Chronically increased activity of the sympathetic (adrenergic) nervous system contributes to capillary leakage, insulin resistance (with increased free fatty acids in the blood), and degenerative changes in the brain (Griffith and Sutin, 1996).
 - *Local mechanism phrasing:* Restricting dietary sodium increases serotonin and sympathetic adrenaline activity—compounding age-related sympathetic hyperactivity—which disturbs sleep, decreases vascular compliance (promoting hypertension), increases capillary leakage and free fatty acids (causing insulin resistance), and promotes adrenergic degenerative changes in the brain.

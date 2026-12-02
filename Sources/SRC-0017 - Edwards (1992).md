@@ -13,9 +13,9 @@ language: eng
 region_note: null
 resolution_method: pubmed
 retrieval_status: abstract_only
-dependent_claim_count: 1
+dependent_claim_count: 2
 sole_source_claim_count: 0
-listed_in_article_count: 1
+listed_in_article_count: 2
 tags:
   - ray-peat-audit
   - source
@@ -31,15 +31,17 @@ tags:
 - **URL:** https://pubmed.ncbi.nlm.nih.gov/1387924/
 - **Retrieval Status:** `abstract_only` (resolved via `pubmed`)
 - **Language / Region:** eng / Standard
-- **Citation Graph Centrality:** `1` dependent claims (`0` sole-source), listed in `1` article(s)
+- **Citation Graph Centrality:** `2` dependent claims (`0` sole-source), listed in `2` article(s)
 
 ## Verified Source Findings
 Correlational ex vivo neurochemical study comparing learned helpless (LH), non-learned helpless (NLH), and naive control rats after uncontrollable shock training. Found bidirectional, region-specific presynaptic serotonergic changes in LH rats: in the hippocampus, significant increases in K+-induced [3H]-5-HT release, high-affinity [3H]-5-HT uptake, and [3H]-paroxetine uptake-site binding density (Bmax); in the hypothalamus, significant decreases in all three presynaptic 5-HT measures; and no uptake-site binding changes in other examined brain regions. Concluded that presynaptic 5-HT mechanisms in a limbic-hypothalamic pathway are implicated in behavioral deficits after uncontrollable shock.
 
 ## Dependent Claims
+- [[CLM-0019 - early life stress malnutrition tryptophan adult serotonin dominance]] (`bibliography_inferred`, fidelity: `pending`, in [[intelligence]])
 - [[CLM-0117 - excess serotonin learned helplessness]] (`bibliography_inferred`, fidelity: `extrapolates`, in [[serotonin-depression-aggression]]) — While Edwards et al. (1992a) found elevated hippocampal presynaptic 5-HT release and uptake in LH rats, they simultaneously reported a significant decrease in all three presynaptic 5-HT measures in the hypothalamus (and no change elsewhere), and the study was explicitly correlational rather than establishing causal induction by global serotonin excess. Notably, Peat's bibliography excerpt omitted the sentences reporting the hypothalamic decrease. | Edwards et al. (1992a) did not inject serotonin or experimentally increase serotonergic activity to induce sedation, helplessness, or apathy; it measured correlational ex vivo presynaptic 5-HT release/uptake in rats after shock and found opposite directional changes in hippocampus (increase) versus hypothalamus (decrease). | Uses uncontrollable shock and shock-escape performance in rats; does not involve a swimming/drowning assay and does not attribute helplessness to insufficient mental or physical energy.
 
 ## Raw Citations in Peat's Articles
+- [[intelligence]] (ref #16): Neuropharmacology 1992 Apr;31(4):323-30. Presynaptic serotonin mechanisms in rats subjected to inescapable shock. Edwards E, Kornrich W, Houtten PV, Henn FA. "After exposure to uncontrollable shock training, two distinct groups of rats can be defined in terms of their performance in learning to escape from a controllable stress. Learned helpless rats do not learn to terminate the controllable stress, whereas non-learned helpless rats learn this response as readily as naive control rats do." "These results implicate presynaptic serotonin mechanisms in the behavioral deficit caused by uncontrollable shock. In addition, a limbic-hypothalamic pathway may serve as a control center for the behavioral response to stress."
 - [[serotonin-depression-aggression]] (ref #17): Neuropharmacology 1992 Apr;31(4):323-30. Presynaptic serotonin mechanisms in rats subjected to inescapable shock. Edwards E, Kornrich W, Houtten PV, Henn FA. "After exposure to uncontrollable shock training, two distinct groups of rats can be defined in terms of their performance in learning to escape from a controllable stress. Learned helpless rats do not learn to terminate the controllable stress, whereas non-learned helpless rats learn this response as readily as naive control rats do." "These results implicate presynaptic serotonin mechanisms in the behavioral deficit caused by uncontrollable shock. In addition, a limbic-hypothalamic pathway may serve as a control center for the behavioral response to stress."
 
 ## Retrieval Search Log

@@ -13,9 +13,9 @@ language: eng
 region_note: null
 resolution_method: pubmed
 retrieval_status: abstract_only
-dependent_claim_count: 1
+dependent_claim_count: 2
 sole_source_claim_count: 0
-listed_in_article_count: 1
+listed_in_article_count: 2
 tags:
   - ray-peat-audit
   - source
@@ -31,15 +31,17 @@ tags:
 - **URL:** https://pubmed.ncbi.nlm.nih.gov/1303140/
 - **Retrieval Status:** `abstract_only` (resolved via `pubmed`)
 - **Language / Region:** eng / Standard
-- **Citation Graph Centrality:** `1` dependent claims (`0` sole-source), listed in `1` article(s)
+- **Citation Graph Centrality:** `2` dependent claims (`0` sole-source), listed in `2` article(s)
 
 ## Verified Source Findings
 Correlational in vitro brain-slice study of Sprague-Dawley rats separated into learned helpless (LH), non-learned helpless (NLH), and naive control (NC) groups following uncontrollable shock. Found a statistically significant increase in endogenous and K+-stimulated serotonin (5-HT) release in hippocampal slices of LH rats compared with NLH and NC rats, with no apparent differences in hippocampal acetylcholine, dopamine, or noradrenaline release. Authors noted these correlations further implicate presynaptic hippocampal 5-HT mechanisms in the behavioral deficit induced by uncontrollable shock.
 
 ## Dependent Claims
+- [[CLM-0019 - early life stress malnutrition tryptophan adult serotonin dominance]] (`bibliography_inferred`, fidelity: `pending`, in [[intelligence]])
 - [[CLM-0117 - excess serotonin learned helplessness]] (`bibliography_inferred`, fidelity: `extrapolates`, in [[serotonin-depression-aggression]]) — Directly supports increased endogenous and K+-stimulated 5-HT release in hippocampal slices of LH rats, but only establishes a regional ex vivo correlation rather than global serotonin elevation or experimental proof of causal induction. | Correlational in vitro measurement of endogenous and K+-evoked hippocampal slice 5-HT release in LH rats; did not inject serotonin or experimentally elevate serotonin to test induction of sedation, helplessness, or apathy. | Uses the uncontrollable shock / shock-escape learned helplessness paradigm in rats; contains no swimming/drowning experiment and no energy-depletion hypothesis.
 
 ## Raw Citations in Peat's Articles
+- [[intelligence]] (ref #17): Neurochem Int 1992 Jul;21(1):29-35. In vitro neurotransmitter release in an animal model of depression. Edwards E, Kornrich W, van Houtten P, Henn FA. "Sprague-Dawley rats exposed to uncontrollable shock can be separated by a subsequent shock escape test into two groups: a "helpless" (LH) group which demonstrates a deficit in escape behavior, and a "nonlearned helpless" (NLH) group which shows no escape deficit and acquires the escape response as readily as naive control rats (NC) do." "The major finding concerned a significant increase in endogenous and K(+)-stimulated serotonin (5-HT) release in the hippocampal slices of LH rats. There were no apparent differences in acetylcholine, dopamine and noradrenaline release in the hippocampus of LH rats as compared to NLH and NC rats. These results add further support to previous studies in our laboratory which implicate presynaptic 5-HT mechanisms in the behavioral deficit caused by uncontrollable shock."
 - [[serotonin-depression-aggression]] (ref #18): Neurochem Int 1992 Jul;21(1):29-35. In vitro neurotransmitter release in an animal model of depression. Edwards E, Kornrich W, van Houtten P, Henn FA. "Sprague-Dawley rats exposed to uncontrollable shock can be separated by a subsequent shock escape test into two groups: a "helpless" (LH) group which demonstrates a deficit in escape behavior, and a "nonlearned helpless" (NLH) group which shows no escape deficit and acquires the escape response as readily as naive control rats (NC) do." "The major finding concerned a significant increase in endogenous and K(+)-stimulated serotonin (5-HT) release in the hippocampal slices of LH rats. There were no apparent differences in acetylcholine, dopamine and noradrenaline release in the hippocampus of LH rats as compared to NLH and NC rats. These results add further support to previous studies in our laboratory which implicate presynaptic 5-HT mechanisms in the behavioral deficit caused by uncontrollable shock."
 
 ## Retrieval Search Log

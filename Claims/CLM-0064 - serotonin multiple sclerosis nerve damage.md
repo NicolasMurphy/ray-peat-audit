@@ -12,14 +12,15 @@ own_source_contradiction_count: 0
 evidence_scope: human_rct_or_regulator
 confidence: high
 timing_vs_field: divergent_no_consensus
-first_asserted_date: 2000–2012
+first_asserted_date: 2000–2009
 date_precision: date_range
 field_first_primary_year: 2005
 field_consensus_year: 2020
 citation_rollup: mixed
-article_count: 1
-cited_source_count: 1
+article_count: 2
+cited_source_count: 10
 articles:
+  - "[[ms]]"
   - "[[serotonin-depression-aggression]]"
 tags:
   - ray-peat-audit
@@ -31,8 +32,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Elevated estrogen-to-progesterone ratios activate mast cells to release histamine and serotonin (causing brain edema and demyelination), while platelets in lesion-associated blood clots release neurotoxic serotonin.
-- **First Asserted:** `2000–2012` (date_range) — Cites Boston Globe May 2000 & FDA Sarafem approval Jul 2000 (hard floor, likely ~2000 newsletter); posted ©2012, Wayback first capture 2012-06-13 (hard web ceiling).
-- **Citation Status:** `mixed` (1 Peat-cited source(s) across 1 article(s))
+- **First Asserted:** `2000–2009` (date_range) — Earliest Wayback verified in ms (latest ref: 2000, copyright: 2006, Wayback: 2009-10-08); also asserted in 1 other article(s).
+- **Citation Status:** `mixed` (10 Peat-cited source(s) across 2 article(s))
 - **Phenomenon Verdict:** `mixed_or_contested` | **Mechanism Verdict:** `none_proposed` | **Timing vs. Field:** `divergent_no_consensus`
 - **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
 
@@ -68,15 +69,35 @@ Peat asserted this claim in 2000–2012 by extrapolating from stroke platelet-cu
 - [Stoll et al. (2024), Neurol Res Pract](https://pubmed.ncbi.nlm.nih.gov/39582054/) (PMID:39582054, DOI:10.1186/s42466-024-00355-y) — `systematic_review_or_meta` / `qualifies_phenomenon`: Modern review confirming human pial collateral platelet-leukocyte thrombo-inflammation and no-reflow in acute ischemic stroke without implicating direct 5-HT neurotoxicity.
 
 ## Peat's Cited Sources
+- [[SRC-2551 - Neu (1982)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[ms]])
+- [[SRC-2570 - Vinegar (1987)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[ms]])
 - [[SRC-0021 - Joseph (1991)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[serotonin-depression-aggression]]) — Joseph et al. (1991) hypothesize platelet-serotonin neurotoxicity in cerebral arterial thrombus/stroke based on in vitro spinal cord cultures; the paper does not investigate or mention multiple sclerosis or demyelinating lesions. | Directly reflects Joseph et al. (1991)'s central hypothesis and preliminary in vitro summary that platelet-rich thrombi locally release concentrated serotonin with neurotoxic effects in organotypic spinal cord cultures, though Peat states as settled fact what Joseph et al. framed as an in vitro-supported hypothesis.
+- [[SRC-2567 - del (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[ms]])
+- [[SRC-2568 - Rice (1997)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[ms]])
+- [[SRC-2566 - Macleod (2000)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[ms]])
+- [[SRC-0021 - Joseph (1991)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[ms]])
+- [[SRC-2569 - Skaper (1996)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[ms]])
+- [[SRC-2572 - Parkinson (1997)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[ms]])
+- [[SRC-2573 - Santiago (1998)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[ms]])
+- [[SRC-2571 - Barger (2000)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[ms]])
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[ms]] (¶31, `bibliography_inferred`)
+> Mast cells, which promote inflammation by releasing substances such as histamine and serotonin (and make blood vessels leaky), are more numerous in the brain in multiple sclerosis than in normal brains. Since platelet clumping releases serotonin, and also because serotonin excess is suggested by so many other features of MS, serotonin antagonists (ondansetron and ketanserin, for example) have been used therapeutically with success.
+- *Local mechanism phrasing:* Increased brain mast cells and clumping platelets release serotonin (and histamine), increasing vascular leakiness, suppressing mitochondrial respiration to cause neurotoxicity, and promoting polydipsia/prolactin-linked myelin disruption; blocking serotonin receptors with ondansetron or ketanserin relieves MS symptoms.
+- *Attribution note:* Strongly supported in bibliography by Macleod 2000 (ref 31, ondansetron in MS vertigo/nausea), Rice et al. 1997 (ref 49, double-blind trial of ondansetron improving cerebellar tremor in MS), Skaper et al. 1996 (ref 56, brain mast cell activation causing delayed neurodegeneration), Neu et al. 1982 (ref 38, platelet aggregation in MS), Joseph et al. 1991 (ref 25, platelet serotonin neurotoxicity), del Real et al. 1996 (ref 48, SSRI exacerbating spasticity), and Vinegar et al. 1987 (ref 63, mast cell/antiserotonin edema).
+
 #### [[serotonin-depression-aggression]] (¶16, `bibliography_inferred`)
 > There are good reasons for thinking that serotonin contributes to the nerve damage seen in multiple sclerosis and Alzheimer's disease.
 - *Attribution note:* Ref 21 (Joseph et al., 1991) demonstrates neurotoxicity of platelet-derived serotonin from clots, which Peat connects to MS brain lesions in paragraph 17.
 
 ### Adduced Evidence & Single-Study Citations Collapsed Under This Thesis
+#### [[ms]] (¶14, `explicitly_cited`)
+> Nitric oxide and serotonin are both neurotoxic (Joseph, et al., 1991; Skaper, et al., 1996; Parkinson, et al., 1997; Santiago, et al., 1998; Barger, et al., 2000), as a result of suppressing mitochondrial respiration.
+- *Local mechanism phrasing:* Suppression of mitochondrial respiration produces neurotoxicity.
+- *Attribution note:* Explicitly cites Joseph et al. 1991 (ref 25), Skaper et al. 1996 (ref 56), Parkinson et al. 1997 (ref 41), Santiago et al. 1998 (ref 52), and Barger et al. 2000 (ref 7).
+
 #### [[serotonin-depression-aggression]] (¶17, `asserted_bare`, collapsed from `CLM-0067`)
 > The number of brain lesions is associated with the ratio of estrogen to progesterone.
 - *Attribution note:* Clinical correlation asserted bare without citation.

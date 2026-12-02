@@ -12,14 +12,15 @@ own_source_contradiction_count: 0
 evidence_scope: human_rct_or_regulator
 confidence: high
 timing_vs_field: behind_or_outdated
-first_asserted_date: 2000–2012
+first_asserted_date: 2000–2007
 date_precision: date_range
 field_first_primary_year: 1998
 field_consensus_year: 2014
 citation_rollup: mixed
-article_count: 2
-cited_source_count: 5
+article_count: 3
+cited_source_count: 7
 articles:
+  - "[[madcow]]"
   - "[[serotonin-depression-aggression]]"
   - "[[serotonin-disease-aging-inflammation]]"
 tags:
@@ -32,8 +33,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Elevated serotonergic activity (reflected in harm-avoidance traits) suppresses cerebral energy expenditure as a hibernation-like defensive shutdown and elevates cortisol, impairing brain glucose metabolism and destroying neurons.
-- **First Asserted:** `2000–2012` (date_range) — Earliest in serotonin-depression-aggression (floor Jul 2000, Wayback 2012-06-13); repeated in serotonin-disease-aging-inflammation.
-- **Citation Status:** `mixed` (5 Peat-cited source(s) across 2 article(s))
+- **First Asserted:** `2000–2007` (date_range) — Earliest Wayback verified in madcow (latest ref: 2004, copyright: 2006, Wayback: 2007-03-12); also asserted in 2 other article(s).
+- **Citation Status:** `mixed` (7 Peat-cited source(s) across 3 article(s))
 - **Phenomenon Verdict:** `refuted` | **Mechanism Verdict:** `none_proposed` | **Timing vs. Field:** `behind_or_outdated`
 - **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
 
@@ -61,13 +62,20 @@ Even prior to Peat's 2000–2012 essay, postmortem neurochemistry and early imag
 
 ## Peat's Cited Sources
 - [[SRC-0013 - McEwen (1997)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[serotonin-depression-aggression]]) — McEwen et al. (1997) studied stress- and corticosterone-induced CA3 dendritic remodeling in rat hippocampus—not neuronal death or Alzheimer's pathology—and only speculated in closing about general implications for age-related cognitive impairment and dementia risk, without studying Alzheimer's disease or demonstrating that serotonin causes AD neurodegeneration.
+- [[SRC-0021 - Joseph (1991)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[madcow]])
 - [[SRC-0078 - Mamelak (1997)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
 - [[SRC-0066 - Heininger (2000)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
 - [[SRC-0083 - Perry (2002)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
+- [[SRC-2531 - Fraser (2003)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[madcow]])
 - [[SRC-0038 - Cl (2010)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[madcow]] (¶42, `explicitly_cited`)
+> In the prion diseases, the severely damaged brain appears to have a “pathological overactivity” of the serotonergic systems (Fraser, et al., 2003). This is an interesting parallel to Alzheimer’s disease, since it has been known for several years that the blood platelets have an increased tendency to release serotonin in that more common form of dementia. Serotonin itself is toxic to nerves, and is part of the adaptive system that gets out of control during prolonged inflammation. Serotonin is an important activator of the phospholipases.
+- *Local mechanism phrasing:* During prolonged brain inflammation, overactive central serotonergic systems and hyper-releasable platelet serotonin directly injure neurons and activate phospholipases that liberate polyunsaturated fatty acids.
+- *Attribution note:* Explicitly cites Fraser et al. (2003, ref 45, serotonergic system in human spongiform encephalopathies); Joseph et al. (1991, ref 54) in bibliography supports platelet secretory neurotoxicity.
+
 #### [[serotonin-depression-aggression]] (¶16, `bibliography_inferred`)
 > There are good reasons for thinking that serotonin contributes to the nerve damage seen in multiple sclerosis and Alzheimer's disease.
 - *Attribution note:* Ref 13 (McEwen et al., 1997) links stress-released serotonin to hippocampal dendritic atrophy in rats and discusses implications for aging-related hippocampal atrophy and dementia.

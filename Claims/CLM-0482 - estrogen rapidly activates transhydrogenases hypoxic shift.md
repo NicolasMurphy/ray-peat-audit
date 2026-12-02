@@ -12,14 +12,15 @@ own_source_contradiction_count: 0
 evidence_scope: null
 confidence: null
 timing_vs_field: null
-first_asserted_date: 2006–2007
+first_asserted_date: 1995–2006
 date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 3
-cited_source_count: 16
+article_count: 4
+cited_source_count: 17
 articles:
+  - "[[alzheimers2]]"
   - "[[cancer-disorder-energy]]"
   - "[[cancer-progesterone]]"
   - "[[lactate]]"
@@ -33,8 +34,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Because new enzyme synthesis requires >=30 minutes, estrogen's immediate (<30 min) induction of water uptake, lipogenesis, and lactate occurs via direct activation of existing pyridine-nucleotide transhydrogenases / 17beta-estradiol dehydrogenases that divert electrons for hypoxic growth/repair, terminated by progesterone.
-- **First Asserted:** `2006–2007` (date_range) — Earliest Wayback verified in cancer-progesterone (latest ref: 2006, copyright: 2006, Wayback: 2007-12-29); also asserted in 2 other article(s).
-- **Citation Status:** `mixed` (16 Peat-cited source(s) across 3 article(s))
+- **First Asserted:** `1995–2006` (date_range) — Earliest Wayback verified in alzheimers2 (latest ref: 1995, copyright: 2006, Wayback: 2006-10-31); also asserted in 3 other article(s).
+- **Citation Status:** `mixed` (17 Peat-cited source(s) across 4 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
@@ -44,6 +45,7 @@ tags:
 - [[SRC-0608 - HERSHEY (1958)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[lactate]])
 - [[SRC-0999 - HOLLANDER (1959)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[lactate]])
 - [[SRC-1000 - JONAS (1959)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[lactate]])
+- [[SRC-2450 - Unknown (1961)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers2]])
 - [[SRC-0612 - SEELICH (1965)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cancer-disorder-energy]])
 - [[SRC-0607 - Evans (1966)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cancer-disorder-energy]])
 - [[SRC-0611 - Salvenmoser (1966)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cancer-disorder-energy]])
@@ -59,6 +61,11 @@ tags:
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[alzheimers2]] (¶22, `bibliography_inferred`)
+> Lactic acid, the production of which is promoted by estrogen, lowers the availability of carbon dioxide, leading to impairment of blood supply to the brain.
+- *Local mechanism phrasing:* Estrogen shifts cellular metabolism toward anaerobic glycolysis and lactic acid formation, depleting vasodilatory carbon dioxide and impairing cerebral perfusion.
+- *Attribution note:* Bibliography includes Gross (1961, ref 14) showing estrogen induces a 98% increase in anaerobic glycolytic metabolism, opposed by progestational steroids.
+
 #### [[cancer-disorder-energy]] (¶0, `bibliography_inferred`)
 > When a tissue is exposed to estrogen, within minutes it takes up water, and begins to synthesize fat, with a tendency to produce lactic acid at the same time. The alkalizing effect of lactic acid production is apparently what accounts for the uptake of water. Since it takes longer, at least 30 minutes, to produce a significant amount of new enzymes, these early changes are explained by the activation of existing enzymes by estrogen. The transhydrogenases, or the transhydrogenase function of the steroid dehydrogenases, which shift metabolic energy between glycolytic and oxidative systems, have been shown to explain these effects of estrogen, but the transhydrogenases can be activated by many stressors. The biological function of the transhydrogenases seems to be to allow cells to continue growth and repair processes in a hypoxic environment. Estrogen can start the process by creating new pathways for electrons, and will promote processes that are started by something else, and progesterone is estrogen's natural antagonist, terminating the process.
 - *Local mechanism phrasing:* Because new enzyme synthesis requires >=30 minutes, estrogen's immediate (<30 min) induction of water uptake, lipogenesis, and lactate occurs via direct activation of existing pyridine-nucleotide transhydrogenases / 17beta-estradiol dehydrogenases that divert electrons for hypoxic growth/repair, terminated by progesterone.

@@ -17,9 +17,12 @@ date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 3
-cited_source_count: 14
+article_count: 6
+cited_source_count: 16
 articles:
+  - "[[adaptive-substance]]"
+  - "[[fatigue-aging-recuperation]]"
+  - "[[regeneration-degeneration]]"
   - "[[salt]]"
   - "[[unsaturatedfats]]"
   - "[[unsuitablefats]]"
@@ -33,8 +36,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Uncoupled mitochondrial respiration consumes substantial fuel and oxygen even at rest to produce more carbon dioxide without proportionate ATP generation, lowering reactive cellular damage and supporting longer lifespan.
-- **First Asserted:** `2005–2008` (date_range) — Earliest Wayback verified in unsaturatedfats (latest ref: 2005, copyright: 2006, Wayback: 2008-01-19); also asserted in 2 other article(s).
-- **Citation Status:** `mixed` (14 Peat-cited source(s) across 3 article(s))
+- **First Asserted:** `2005–2008` (date_range) — Earliest Wayback verified in adaptive-substance (latest ref: 2005, copyright: 2001, Wayback: 2008-01-19); also asserted in 5 other article(s).
+- **Citation Status:** `mixed` (16 Peat-cited source(s) across 6 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
@@ -50,12 +53,29 @@ tags:
 - [[SRC-1500 - Unnamed (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
 - [[SRC-1501 - Raymond (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
 - [[SRC-1499 - John (1916)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
+- [[SRC-4033 - Smoake (1977)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fatigue-aging-recuperation]])
 - [[SRC-0870 - Unknown (2000)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[salt]])
 - [[SRC-0872 - Unknown (2002)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[salt]])
+- [[SRC-4034 - Speakman (2004)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fatigue-aging-recuperation]])
 - [[SRC-0869 - Unknown (2005)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[salt]])
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[adaptive-substance]] (¶49, `vague_attribution`)
+> In aging, the growth and regenerative processes are slowed. There is some evidence that even cell death is slower in old age, at least in some tissues. Since animals with the highest metabolic rate live the longest, the slowing rate of metabolism during aging probably accounts for those changes in the rate of cell renewal.
+- *Local mechanism phrasing:* Higher metabolic rate drives longevity and vigorous streaming cell renewal, whereas declining metabolic rate in old age slows both cell regeneration and cell death.
+- *Attribution note:* Refers to 'some evidence' for slower aged cell death and asserts metabolic-rate longevity rule without citation.
+
+#### [[fatigue-aging-recuperation]] (¶67, `bibliography_inferred`)
+> Uncoupling of mitochondrial oxidative metabolism from ATP production helps to consume the sugar which otherwise would be diverted into lactic acid, and converts it into carbon dioxide instead.
+- *Local mechanism phrasing:* Uncoupling oxidative metabolism from ATP synthesis burns glucose that would otherwise divert into lactic acid and converts it into protective carbon dioxide, reducing cellular damage and extending lifespan.
+- *Attribution note:* Core uncoupling statement in p.67 has no inline citation, while p.69 explicitly cites Speakman et al. 2004 [58] and bottom bibliography includes Smoake et al. 1977 [57] on hypermetabolic squirrel monkeys.
+
+#### [[regeneration-degeneration]] (¶1, `asserted_bare`)
+> In birds and mammals, longevity generally corresponds to brain size and metabolic rate. (For example, a pet crow, Tata, died at the age of 59 in 2006 in New York; parrots sometimes live more than 100 years.) These (altricious) birds are the opposite of precocious, they preserve embryonic or infantile traits into adulthood.
+- *Local mechanism phrasing:* A consistently high metabolic rate and body temperature maximize brain development and function, while preserving embryonic/infantile (altricial) traits supports prolonged brain growth and longevity.
+- *Attribution note:* General comparative longevity claim with anecdotal example (59-year-old pet crow Tata; >100-year-old parrots) and no bibliography citation.
+
 #### [[salt]] (¶20, `bibliography_inferred`)
 > In recent years, Weissman's "wear-and-tear" theory of aging, and Pearl's "rate of living" theory have been clearly refuted by metabolic studies that are showing that intensified mitochondrial respiration decreases cellular damage, and supports a longer life-span.
 - *Local mechanism phrasing:* Uncoupled mitochondrial respiration consumes substantial fuel and oxygen even at rest to produce more carbon dioxide without proportionate ATP generation, lowering reactive cellular damage and supporting longer lifespan.
@@ -72,6 +92,25 @@ tags:
 - *Attribution note:* Asserted directly without citation in para 26.
 
 ### Adduced Evidence & Single-Study Citations Collapsed Under This Thesis
+#### [[fatigue-aging-recuperation]] (¶68, `asserted_bare`)
+> A drug that used to be used for weight reduction, DNP, also uncouples mitochondrial metabolism, and, surprisingly, it has some of the beneficial effects of thyroid and aspirin. It stimulates the consumption of lactic acid and the formation of carbon dioxide.
+- *Local mechanism phrasing:* Uncoupling accelerates oxidation of glucose and lactate into CO2.
+- *Attribution note:* Asserted directly without bottom-bibliography citation.
+
+#### [[fatigue-aging-recuperation]] (¶69, `explicitly_cited`)
+> The squirrel monkey, which on average weighs about 2 or 3 pounds as an adult, lives much longer than other mammals of its size, usually about 20 years, as long as 27. It has an extremely high rate of oxygen consumption. This is probably the result of natural uncoupling of the mitochondria, similar to that seen in long-lived mice. Mice with 17% higher resting oxygen consumption lived 36% longer than slow respiring mice of a related strain (Speakman, et al., 2004).
+- *Local mechanism phrasing:* Natural mitochondrial uncoupling drives high oxygen consumption and extends mammalian lifespan.
+- *Attribution note:* Explicitly cites Speakman et al. 2004 [58]; bottom bibliography includes Smoake et al. 1977 [57] ('Oxygen consumption and thyroid function in the squirrel monkey').
+
+#### [[fatigue-aging-recuperation]] (¶70, `asserted_bare`)
+> Living at a high altitude, people tend to eat more and stay leaner than when they live near sea level. Apparently, their mitochondria are relatively uncoupled, and they have more mitochondria, which would partly account for their lower production of lactic acid during muscular exertion.
+- *Attribution note:* Asserted directly without inline or matching bibliography citation.
+
+#### [[regeneration-degeneration]] (¶1, `asserted_bare`)
+> Another factor involved in developing a large brain is the metabolic rate, which is closely associated with the temperature. Birds have larger brains relative to their bodies than reptiles do, and birds maintain a consistently high body temperature, sometimes as high as 110 degrees F, while reptiles" temperature varies somewhat according to the temperature of their surroundings and their level of activity. Amphibians have much lower metabolic rates, and are generally unable to live at the higher temperatures required by reptiles.
+- *Local mechanism phrasing:* Higher metabolic rate and consistent elevated temperature support larger and more effective brains.
+- *Attribution note:* Comparative vertebrate physiology stated without citation.
+
 #### [[salt]] (¶21, `explicitly_cited`)
 > Many dog owners are aware that small dogs eat much more food in proportion to their size than big dogs do. And small dogs have a much greater life expectancy than big dogs, in some cases about twice as long (Speakman, 2003).
 - *Attribution note:* Explicitly cites Speakman, 2003; bibliography ref 83 is Speakman 2005 (J Exp Biol 208:1717-1730, 'Body size, energy metabolism, and lifespan') — a 2-year citation date discrepancy in prose.

@@ -33,7 +33,7 @@ tags:
 - [[CLM-0417 - lactated ringers solution toxic shock resuscitation apopto]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0418 - bacterial lactic acid fermented foods yogurt sauerkraut to]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0419 - dichloroacetic acid treats lactic acidosis but carcinogeni]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
-- [[CLM-0420 - nontoxic metabolic therapies suppress lactic acid increase]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0420 - nontoxic metabolic therapies suppress lactic acid increase]] (`phenomenon: refuted`, `mechanism: partially_right`)
 - [[CLM-0471 - lactic acid excitatory inflammatory angiogenic cancer]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0472 - cancer fat glutamine metabolism sugar starvation fails]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0478 - aspirin synergizes niacinamide prog sugar co2 red light]] (`phenomenon: mixed_or_contested`, `mechanism: partially_right`)

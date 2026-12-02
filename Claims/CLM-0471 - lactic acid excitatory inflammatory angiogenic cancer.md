@@ -17,12 +17,13 @@ date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 4
-cited_source_count: 21
+article_count: 5
+cited_source_count: 24
 articles:
   - "[[cancer-disorder-energy]]"
   - "[[cancer-progesterone]]"
   - "[[lactate]]"
+  - "[[rosacea-inflammation-aging]]"
   - "[[the-cancer-matrix]]"
 tags:
   - ray-peat-audit
@@ -34,18 +35,20 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Lactate directly excites nerves and signals immune/stromal/tumor cells to upregulate arachidonate/prostaglandins, TNF, HIF, matrix-degrading enzymes, chemoattractants, and angiogenic factors while suppressing anticancer immunity, reinforced reciprocally by arachidonic acid, TNF-alpha, and IFN-gamma.
-- **First Asserted:** `2006–2007` (date_range) — Earliest Wayback verified in cancer-progesterone (latest ref: 2006, copyright: 2006, Wayback: 2007-12-29); also asserted in 3 other article(s).
-- **Citation Status:** `mixed` (21 Peat-cited source(s) across 4 article(s))
+- **First Asserted:** `2006–2007` (date_range) — Earliest Wayback verified in cancer-progesterone (latest ref: 2006, copyright: 2006, Wayback: 2007-12-29); also asserted in 4 other article(s).
+- **Citation Status:** `mixed` (24 Peat-cited source(s) across 5 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
 ## Peat's Cited Sources
+- [[SRC-3526 - Wilhelmi (1968)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[rosacea-inflammation-aging]])
 - [[SRC-0986 - Lu (2002)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[lactate]])
 - [[SRC-0988 - Nareika (2005)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[lactate]])
 - [[SRC-1698 - Sivridis (2005)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cancer-progesterone]])
 - [[SRC-0989 - Sakamaki (2006)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[lactate]])
 - [[SRC-0987 - Miller (2007)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[lactate]])
 - [[SRC-1730 - Lee (2011)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[the-cancer-matrix]])
+- [[SRC-0639 - Otto (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[rosacea-inflammation-aging]])
 - [[SRC-0556 - Holley (1974)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cancer-disorder-energy]])
 - [[SRC-0560 - Uchida (1975)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cancer-disorder-energy]])
 - [[SRC-0982 - Nagy (1985)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[lactate]])
@@ -53,6 +56,7 @@ tags:
 - [[SRC-0562 - Taylor (1992)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cancer-disorder-energy]])
 - [[SRC-0563 - Neumann (1993)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cancer-disorder-energy]])
 - [[SRC-0984 - Dawes (1994)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[lactate]])
+- [[SRC-3527 - Rendl (2001)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[rosacea-inflammation-aging]])
 - [[SRC-0557 - Lu (2002)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cancer-disorder-energy]])
 - [[SRC-0561 - Meroni (2003)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cancer-disorder-energy]])
 - [[SRC-0983 - Puig-Kr'ger (2003)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[lactate]])
@@ -78,6 +82,11 @@ tags:
 > Lactate and inflammation promote each other in a vicious cycle (Kawauchi, et al., 2008).
 - *Local mechanism phrasing:* Lactate mimics hypoxic signaling even in normoxia to stimulate angiogenesis, collagen deposition, VEGF-mediated vascular leakiness, macrophage/fibroblast PGE2 release (which promotes bone resorption and estrogen synthesis), impaired dendritic-cell maturation, and activation of HIF, NF-kappaB, kinase cascades, cyclin D1, and heme oxygenase in a self-reinforcing positive-feedback loop with inflammation.
 - *Attribution note:* Explicitly cites Kawauchi et al. (2008) (ref 27, Nat Cell Biol 10(5):611-8, positive-feedback loop whereby glycolysis drives IKK-NF-kappaB activation; bottom ref 30 Komarova et al. 2005 also discusses p53 suppressing inflammation).
+
+#### [[rosacea-inflammation-aging]] (¶0, `bibliography_inferred`)
+> When mitochondria are damaged, active cells produce increased amounts of lactic acid, even in the presence of adequate oxygen. Otto Warburg identified this kind of metabolism, aerobic glycolysis, as an essential feature of cancer, and showed that it could be produced by stress, ionizing radiation, carcinogenic toxins, and even by a simple oxygen deficiency. Other investigators around the same time showed that lactic acid produces vasodilation (for example, in the cornea), and more recently it has been shown to promote the development of fibrosis, and it has been called a "phlogogen," a promoter of inflammation.
+- *Local mechanism phrasing:* Mitochondrial injury, oxygen deprivation, estrogen, or nitric oxide shifts cells into aerobic glycolysis producing lactic acid even in the presence of oxygen; diffusing lactic acid directly dilates blood vessels, promotes inflammation, stimulates VEGF and angiogenesis, and drives fibroblast proliferation and fibrous connective tissue accumulation.
+- *Attribution note:* Refers to Otto Warburg inline and matches the term 'phlogogen' directly to Wilhelmi & Gdynia (1968, ref 57, 'On the phlogogenic properties of lactic acid in animal experiments').
 
 #### [[the-cancer-matrix]] (¶16, `bibliography_inferred`)
 > The increased lactic acid and decreased oxygen availability stimulate the synthesis of more collagen, the growth of new blood vessels, expression of enzymes for increasing the stiffness of the collagen, and other processes associated with inflammation, aging, and cancer.
@@ -138,3 +147,13 @@ tags:
 > There are several specific signals produced by lactate that can promote growth and other features of cancer, and it happens that aspirin antagonizes those: HIF, NF-kappaB, the kinase cascades, cyclin D1, and heme oxygenase.
 - *Local mechanism phrasing:* Lactate activates oncogenic/inflammatory transcription and cell-cycle pathways including HIF, NF-kappaB, kinase cascades, cyclin D1, and heme oxygenase.
 - *Attribution note:* Directly backed by bottom bibliography ref 37 (Lu et al. 2002, HIF-1 activation by aerobic glycolysis), ref 41 (Miller et al. 2007, lactate activates NF-kappaB & CD44 shedding), ref 44 (Nareika et al. 2005, sodium lactate enhances AP-1 & NF-kappaB cytokine/MMP expression), and ref 50 (Sakamaki et al. 2006, cyclin D1 determines mitochondrial function).
+
+#### [[rosacea-inflammation-aging]] (¶0, `asserted_bare`)
+> Lactic acid, produced under the influence of estrogen, nitric oxide, or other problems of energy formation, besides causing vasodilation, also stimulates the growth of fibroblasts. Oxygen deprivation, or damage to mitochondria, will increase lactic acid formation, and so it will immediately cause vasodilation, and if the problem is prolonged, new blood vessels will grow, and fibrous connective tissue will increase.
+- *Local mechanism phrasing:* Lactic acid acts as a local vasodilatory, angiogenic, and fibroblast-stimulating signal.
+- *Attribution note:* Asserted without direct inline citation.
+
+#### [[rosacea-inflammation-aging]] (¶0, `explicitly_cited`)
+> In the same way that topical lactate can cause vasodilation and disturbed energy metabolism (Rendl, et al., 2001), topical niacinamide, progesterone, vitamin K, and coenzyme Q10 can improve the metabolism and function of the local tissues.
+- *Local mechanism phrasing:* Topical lactic acid stimulates epidermal VEGF release and local vascular dilation.
+- *Attribution note:* Explicitly cites Rendl et al. (2001), matched to ref 44.

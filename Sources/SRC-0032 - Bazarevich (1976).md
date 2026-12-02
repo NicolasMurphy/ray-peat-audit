@@ -13,9 +13,9 @@ language: Russian/Eastern European
 region_note: Soviet/Eastern European journal
 resolution_method: pubmed
 retrieval_status: pending
-dependent_claim_count: 0
+dependent_claim_count: 1
 sole_source_claim_count: 0
-listed_in_article_count: 1
+listed_in_article_count: 2
 tags:
   - ray-peat-audit
   - source
@@ -31,10 +31,11 @@ tags:
 - **URL:** https://pubmed.ncbi.nlm.nih.gov/1029497/
 - **Retrieval Status:** `pending` (resolved via `pubmed`)
 - **Language / Region:** Russian/Eastern European / Soviet/Eastern European journal
-- **Citation Graph Centrality:** `0` dependent claims (`0` sole-source), listed in `1` article(s)
+- **Citation Graph Centrality:** `1` dependent claims (`0` sole-source), listed in `2` article(s)
 
 ## Dependent Claims
-- _Background bibliography entry (not directly mapped to an extracted body claim)_
+- [[CLM-0863 - metabolic and anti inflammatory interventions protect reti]] (`bibliography_inferred`, fidelity: `pending`, in [[aging-eyes]])
 
 ## Raw Citations in Peat's Articles
+- [[aging-eyes]] (ref #4): Biull Eksp Biol Med 1976 Oct;82(10):1181-3. [Role of the biological activity of serotonin in the production of the "shock lung" syndrome.] ; Bazarevich GI, Deviataev AM, Likhtenshtein AO, Natsvlishvili BP, Sadeko MK.
 - [[serotonin-disease-aging-inflammation]] (ref #4): Biull Eksp Biol Med 1976, 82(10): 1181-3, Role of the biological activity of serotonin in the productin of the "shock lung" syndrome, Bazarevich GIa, Deviataev AM, Likhtenshtein AO, Natsvlishvili BP, Sadeko MKh.

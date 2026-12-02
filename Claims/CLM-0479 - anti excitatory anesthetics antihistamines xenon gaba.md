@@ -17,9 +17,10 @@ date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 2
+article_count: 3
 cited_source_count: 2
 articles:
+  - "[[autonomic-systems]]"
   - "[[cancer-disorder-energy]]"
   - "[[cancer-progesterone]]"
 tags:
@@ -32,8 +33,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Blocking excitatory signaling (e.g., AMPA/NMDA blockade by xenon or beta-adrenergic/excitatory antagonism by GABA and antihistamines) prevents intracellular alkalinization and swelling, allowing oxidative respiration to re-dominate over glycolysis.
-- **First Asserted:** `2006–2007` (date_range) — Earliest Wayback verified in cancer-progesterone (latest ref: 2006, copyright: 2006, Wayback: 2007-12-29); also asserted in 1 other article(s).
-- **Citation Status:** `mixed` (2 Peat-cited source(s) across 2 article(s))
+- **First Asserted:** `2006–2007` (date_range) — Earliest Wayback verified in autonomic-systems (latest ref: none, copyright: 2006, Wayback: 2007-12-29); also asserted in 2 other article(s).
+- **Citation Status:** `mixed` (2 Peat-cited source(s) across 3 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
@@ -43,6 +44,11 @@ tags:
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[autonomic-systems]] (¶35, `asserted_bare`)
+> Although mast cells have been known to be a common component of tumors for many years, it is only recently that antihistamines and other antiinflammatory drugs have been recognized as valuable therapies in cancer. The whole issue of the role of nerves in tumor development and physiology has been submerged by the mystique of the intrinsically bad cancer cell.
+- *Local mechanism phrasing:* Blocking histamine and inflammatory mediators released by tumor-infiltrating mast cells counteracts proliferative parasympathetic/inflammatory tumor support.
+- *Attribution note:* Asserted without direct inline or embedded reference.
+
 #### [[cancer-disorder-energy]] (¶0, `explicitly_cited`)
 > Since excitation leads to intracellular alkalinity and swelling, reducing the excitation seems reasonable, and many things which protect cells against excitation also have demonstrated anticancer effects. Local anesthetics, antihistamines, and antiinflammatory substances and some anesthetics such as xenon (Weigt, et al., 2009) are safe. Inhibitory substances related to GABA are being investigated for their ability to stop tumor growth. Simply stopping excessive excitation tends to restore the dominance of oxidative respiration over glycolysis.
 - *Local mechanism phrasing:* Blocking excitatory signaling (e.g., AMPA/NMDA blockade by xenon or beta-adrenergic/excitatory antagonism by GABA and antihistamines) prevents intracellular alkalinization and swelling, allowing oxidative respiration to re-dominate over glycolysis.

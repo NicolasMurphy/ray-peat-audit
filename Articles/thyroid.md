@@ -24,11 +24,11 @@ tags:
 - **Extracted Canonical Claims:** `12` | **Bibliography Entries:** `34`
 
 ## Claims Asserted in This Article
-- [[CLM-0453 - anti barrier membrane bulk lipophilicity protein entry]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0453 - anti barrier membrane bulk lipophilicity protein entry]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
 - [[CLM-0489 - serum cholesterol inversely regulated by thyroid rate]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0655 - hypothyroidism respiratory defect drives infections athero]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0656 - brief hypoxia and respiratory defects drive lipid peroxida]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0657 - pbi test and synthetic t4 marketing cut hypothyroid norms]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0657 - pbi test and synthetic t4 marketing cut hypothyroid norms]] (`phenomenon: partially_confirmed`, `mechanism: none_proposed`)
 - [[CLM-0658 - elevated tsh directly pathogenic proinflammatory healthy b]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0659 - radioactive iodine scan and trh test misleading and hazard]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0660 - free hormone hypothesis invalid protein bound and rbc t3 a]] (`phenomenon: unverified`, `mechanism: unverified`)
@@ -60,10 +60,10 @@ tags:
 21. [[SRC-1266 - Azimova (1984)]] — Azimova (1984). [The nature of thyroid hormone receptors. Translocation of thyroid hormones through plasma membranes]. Biokhimiia (Moscow, Russia).
 22. [[SRC-1267 - Luxon (1997)]] — Luxon (1997). Cytoplasmic codiffusion of fatty acids is not specific for fatty acid binding protein. The American journal of physiology.
 23. [[SRC-1268 - Unknown (nd)]] — Unknown (n.d.). [The nature of thyroid hormone receptors. Thyroxine- and triiodothyronine-binding proteins of mitochondria] Azimova ShS; Umarova GD; Petrova.
-24. [[SRC-1269 - Unknown (1984)]] — Unknown (1984). T4- and T3-binding proteins of rat liver were studied. It was found that the external mitochondrial membranes and matrix contain a protein whose electrophoretic mobility is similar to that of thyroxine-binding blood serum prealbumin (TBPA). Biokhimiia.
-25. [[SRC-1270 - Unknown (nd)]] — Unknown (n.d.). Radioimmunoprecipitation with monospecific antibodies against TBPA revealed that this protein also the antigenic determinants common with th.
+24. [[SRC-1268 - Unknown (nd)]] — Unknown (n.d.). [The nature of thyroid hormone receptors. Thyroxine- and triiodothyronine-binding proteins of mitochondria] Azimova ShS; Umarova GD; Petrova.
+25. [[SRC-1268 - Unknown (nd)]] — Unknown (n.d.). [The nature of thyroid hormone receptors. Thyroxine- and triiodothyronine-binding proteins of mitochondria] Azimova ShS; Umarova GD; Petrova.
 26. [[SRC-1266 - Azimova (1984)]] — Azimova (1984). [The nature of thyroid hormone receptors. Translocation of thyroid hormones through plasma membranes]. Biokhimiia (Moscow, Russia).
-27. [[SRC-1271 - Unknown (1984)]] — Unknown (1984). The in vivo translocation of thyroxine- binding blood serum prealbumin (TBPA) was studied. It was found that the TBPA-hormone complex penetrates-through the plasma membrane into the cytoplasm of target cells. Electron microscopic autoradi. Biokhimiia.
+27. [[SRC-1266 - Azimova (1984)]] — Azimova (1984). [The nature of thyroid hormone receptors. Translocation of thyroid hormones through plasma membranes]. Biokhimiia (Moscow, Russia).
 28. [[SRC-1272 - Goumaz (1987)]] — Goumaz (1987). Brain cortex reverse triiodothyronine (rT3) and triiodothyronine concentrations under steady state infusions of thyroxine and rT3. Endocrinology.
 29. [[SRC-1259 - McLeese (1996)]] — McLeese (1996). Characteristics of the uptake of 3,5,3'-triiodo-L-thyronine and L-thyroxine into red blood cells of rainbow trout (Oncorhynchus mykiss). General and comparative endocrinology.
 30. [[SRC-1260 - Moreau (1998)]] — Moreau (1998). Increase in red blood cell triiodothyronine uptake in untreated unipolar major depressed patients compared to healthy volunteers. Progress in neuro-psychopharmacology & biological psychiatry.

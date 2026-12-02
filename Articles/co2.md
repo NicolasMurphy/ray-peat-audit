@@ -26,7 +26,7 @@ tags:
 ## Claims Asserted in This Article
 - [[CLM-0015 - carbon dioxide protects against platelet serotonin release]] (`phenomenon: partially_confirmed`, `mechanism: none_proposed`)
 - [[CLM-0263 - cysteine methionine tryptophan thyroid function]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0279 - methionine restricted diet longevity]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0279 - methionine restricted diet longevity]] (`phenomenon: confirmed`, `mechanism: none_proposed`)
 - [[CLM-0408 - carbon dioxide stabilizes mitochondria drives biogenesis o]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0410 - intense exercise damages mitochondria concentric work rest]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0416 - light activates cytochrome oxidase glucose oxidation darkn]] (`phenomenon: unverified`, `mechanism: unverified`)

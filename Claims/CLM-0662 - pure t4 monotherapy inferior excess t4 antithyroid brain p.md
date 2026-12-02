@@ -12,15 +12,16 @@ own_source_contradiction_count: 0
 evidence_scope: null
 confidence: null
 timing_vs_field: null
-first_asserted_date: 1999–2007
+first_asserted_date: 1993–2007
 date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 2
+article_count: 3
 cited_source_count: 4
 articles:
   - "[[hypothyroidism]]"
+  - "[[multiple-sclerosis]]"
   - "[[thyroid]]"
 tags:
   - ray-peat-audit
@@ -32,8 +33,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Most T3 is converted from T4 in the liver rather than the brain; in tissues with low T4-to-T3 conversion, excess T4 suppresses respiration and increases local cerebral reverse T3 (rT3), exerting an antithyroid effect, whereas the brain actively concentrates T3 while expelling T4.
-- **First Asserted:** `1999–2007` (date_range) — Earliest Wayback verified in thyroid (latest ref: 1999, copyright: 2006, Wayback: 2007-12-29); also asserted in 1 other article(s).
-- **Citation Status:** `mixed` (4 Peat-cited source(s) across 2 article(s))
+- **First Asserted:** `1993–2007` (date_range) — Earliest Wayback verified in thyroid (latest ref: 1999, copyright: 2006, Wayback: 2007-12-29); also asserted in 2 other article(s).
+- **Citation Status:** `mixed` (4 Peat-cited source(s) across 3 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
@@ -49,6 +50,11 @@ tags:
 > If TSH is itself pathogenic, because of its pro-inflammatory actions, then that approach isn't entirely useless, even when they treat the TSH with only thyroxine, which often isn't well converted into the active triiodothyronine, T3. But the relief of a few symptoms in a small percentage of the population is serving to blind the medical world to the real possibilities of thyroid therapy.
 - *Local mechanism phrasing:* Exogenous T4 is frequently poorly converted into active T3, and excess thyroxine directly inhibits the actions of T3 alongside reverse T3 and polyunsaturated fatty acids.
 - *Attribution note:* Asserted directly in para 18 without citations.
+
+#### [[multiple-sclerosis]] (¶0, `vague_attribution`)
+> (When I refer to a "thyroid supplement" I mean one that contains some T3. Many people experience "neurological symptoms" when they take thyroxine by itself. Experimentally, it has been found to suppress brain respiration, probably by diluting the T3 that was already present in the brain tissue.)
+- *Local mechanism phrasing:* Exogenous thyroxine (T4) alone suppresses brain respiration—likely by diluting existing active T3 in brain tissue—inducing neurological symptoms unless T3 is included.
+- *Attribution note:* States 'Experimentally, it has been found' without naming or listing the study.
 
 #### [[thyroid]] (¶36, `explicitly_cited`)
 > In fact, the addition of thyroxine to brain slices suppressed their respiration by 6% during the experiment. Since most T3 is produced from T4 in the liver, not in the brain, I think that experiment had great significance, despite the ignorant interpretation of the author. An excess of thyroxine, in a tissue that doesn't convert it rapidly to T3, has an antithyroid action. (See Goumaz, et al, 1987.) This happens in many women who are given thyroxine; as their dose is increased, their symptoms get worse.

@@ -1,0 +1,40 @@
+---
+type: source
+source_id: SRC-2177
+first_author: Stillman
+year: 2013
+journal_or_venue: Headache
+source_type: journal_article
+doi: 10.1111/j.1526-4610.2012.02299.x
+pmid: 23216298
+pmcid: null
+canonical_url: "https://pubmed.ncbi.nlm.nih.gov/23216298/"
+language: eng
+region_note: null
+resolution_method: pubmed
+retrieval_status: pending
+dependent_claim_count: 1
+sole_source_claim_count: 1
+listed_in_article_count: 1
+tags:
+  - ray-peat-audit
+  - source
+  - journal_article
+---
+
+# SRC-2177: Stillman (2013). QT prolongation, Torsade de Pointes, myocardial ischemia from coronary vasospasm, and headache medications. Part 2: review of headache medications, drug-drug interactions, QTc prolongation, and other arrhythmias. Headache.
+
+## Bibliographic Metadata
+- **Authors:** Stillman MJ, Tepper DE, Tepper SJ, Cho L
+- **Year:** `2013` | **Venue:** Headache
+- **Identifiers:** PMID `23216298` | DOI `10.1111/j.1526-4610.2012.02299.x` | PMCID `none`
+- **URL:** https://pubmed.ncbi.nlm.nih.gov/23216298/
+- **Retrieval Status:** `pending` (resolved via `pubmed`)
+- **Language / Region:** eng / Standard
+- **Citation Graph Centrality:** `1` dependent claims (`1` sole-source), listed in `1` article(s)
+
+## Dependent Claims
+- [[CLM-0791 - serotonergic drugs cause cardiac arrhythmias qt prolongati]] (`explicitly_cited`, fidelity: `pending`, in [[heart-hormones]])
+
+## Raw Citations in Peat's Articles
+- [[heart-hormones]] (ref #40): Headache. 2013 Jan;53(1):217-24. QT prolongation, Torsade de Pointes, myocardial ischemia from coronary vasospasm, and headache medications. Part 2: review of headache medications, drug-drug interactions, QTc prolongation, and other arrhythmias. Stillman MJ, Tepper DE, Tepper SJ, Cho L.

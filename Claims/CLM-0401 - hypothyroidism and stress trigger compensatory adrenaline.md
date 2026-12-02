@@ -12,14 +12,15 @@ own_source_contradiction_count: 0
 evidence_scope: null
 confidence: null
 timing_vs_field: null
-first_asserted_date: 2000–2008
+first_asserted_date: 2000–2007
 date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: always_bare
-article_count: 3
+article_count: 4
 cited_source_count: 0
 articles:
+  - "[[autonomic-systems]]"
   - "[[hypothyroidism]]"
   - "[[salt]]"
   - "[[thyroid-insanities]]"
@@ -33,8 +34,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Low thyroid function reduces basal heat production and depletes sodium/glucose, triggering compensatory sympathetic adrenaline and cortisol secretion that constricts skin vessels (maintaining or elevating morning temperature) until eating carbohydrate/salt lowers adrenaline and cortisol.
-- **First Asserted:** `2000–2008` (date_range) — Earliest Wayback verified in hypothyroidism (latest ref: 2003, copyright: 2006, Wayback: 2008-01-19); also asserted in 2 other article(s).
-- **Citation Status:** `always_bare` (0 Peat-cited source(s) across 3 article(s))
+- **First Asserted:** `2000–2007` (date_range) — Earliest Wayback verified in autonomic-systems (latest ref: none, copyright: 2006, Wayback: 2007-12-29); also asserted in 3 other article(s).
+- **Citation Status:** `always_bare` (0 Peat-cited source(s) across 4 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `not_applicable` (`0` contradicting source(s))
 
@@ -43,6 +44,11 @@ tags:
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[autonomic-systems]] (¶39, `asserted_bare`)
+> In hypothyroidism, it is common for there to be an excess of adrenalin/noradrenalin, serotonin, histamine, and some of the pituitary hormones. Correcting thyroid function can immediately correct many problems,
+- *Local mechanism phrasing:* Deficient cellular oxidative energy in hypothyroidism provokes compensatory excess of sympathetic catecholamines, serotonin, histamine, and pituitary hormones, which restoring thyroid function rapidly reverses.
+- *Attribution note:* Asserted without citation.
+
 #### [[hypothyroidism]] (¶46, `asserted_bare`)
 > After eating breakfast, the cortisol (and adrenalin, if it stayed high despite the increased cortisol) will start returning to a more normal, lower level, as the blood sugar is sustained by food, instead of by the stress hormones. In some hypothyroid people, this is a good time to measure the temperature and pulse rate. In a normal person, both temperature and pulse rate rise after breakfast, but in very hypothyroid people either, or both, might fall.
 - *Local mechanism phrasing:* Hypothyroid individuals store little liver glycogen and lose sodium easily, triggering nocturnal adrenaline (~1–2 AM) and dawn cortisol surges (catabolizing muscle thermogenically and constricting extremity vessels to preserve core heat); breakfast restores blood sugar and lowers stress hormones, causing temperature and/or pulse to fall in severely hypothyroid people rather than rise normally.

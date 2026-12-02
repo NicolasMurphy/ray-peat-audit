@@ -12,14 +12,15 @@ own_source_contradiction_count: 0
 evidence_scope: human_rct_or_regulator
 confidence: high
 timing_vs_field: divergent_no_consensus
-first_asserted_date: 2006–2007
+first_asserted_date: 2002–2007
 date_precision: date_range
 field_first_primary_year: 1992
 field_consensus_year: 2019
 citation_rollup: vague_only
-article_count: 2
+article_count: 3
 cited_source_count: 0
 articles:
+  - "[[aspirin-brain-cancer]]"
   - "[[cancer-disorder-energy]]"
   - "[[cancer-progesterone]]"
 tags:
@@ -32,8 +33,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Opiates trigger histamine release, which amplifies inflammation and accelerates tumor growth.
-- **First Asserted:** `2006–2007` (date_range) — Earliest Wayback verified in cancer-progesterone (latest ref: 2006, copyright: 2006, Wayback: 2007-12-29); also asserted in 1 other article(s).
-- **Citation Status:** `vague_only` (0 Peat-cited source(s) across 2 article(s))
+- **First Asserted:** `2002–2007` (date_range) — Earliest Wayback verified in aspirin-brain-cancer (latest ref: 2002, copyright: 2006, Wayback: 2007-12-25); also asserted in 2 other article(s).
+- **Citation Status:** `vague_only` (0 Peat-cited source(s) across 3 article(s))
 - **Phenomenon Verdict:** `mixed_or_contested` | **Mechanism Verdict:** `wrong_mechanism` | **Timing vs. Field:** `divergent_no_consensus`
 - **Own Cited Source Contradicts Claim:** `not_applicable` (`0` contradicting source(s))
 
@@ -68,6 +69,11 @@ Morphine-specific (vs fentanyl-absent) mast-cell histamine release was establish
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[aspirin-brain-cancer]] (¶32, `asserted_bare`)
+> Opiates are the standard medical prescription for pain control in cancer, but they are usually prescribed in inadequate quantities, "to prevent addiction." Biologically, they are the most inappropriate means of pain control, since they increase the release of histamine, which synergizes with the tumor-derived factors to suppress immunity and stimulate tumor growth.
+- *Local mechanism phrasing:* Opiates stimulate histamine release, which synergizes with tumor-derived factors to suppress host immunity and promote tumor proliferation.
+- *Attribution note:* Asserted directly without citation.
+
 #### [[cancer-disorder-energy]] (¶0, `asserted_bare`)
 > Decisions about pain control usually disregard the effects of the drugs on tumor growth and general vitality--for example, the opiates stimulate histamine release, which increases inflammation and tumor growth.
 - *Local mechanism phrasing:* Opiates trigger histamine release, which amplifies inflammation and accelerates tumor growth.

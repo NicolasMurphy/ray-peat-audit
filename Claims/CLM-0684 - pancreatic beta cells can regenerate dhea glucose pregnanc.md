@@ -17,10 +17,11 @@ date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 2
-cited_source_count: 4
+article_count: 3
+cited_source_count: 12
 articles:
   - "[[diabetes]]"
+  - "[[edema-heart-failure-hypertension-sarcopenia]]"
   - "[[glucose-sucrose-diabetes]]"
 tags:
   - ray-peat-audit
@@ -32,16 +33,24 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Adequate glucose suppresses mitochondrial superoxide generation in beta-cells (and neurons) and promotes beta-cell survival or transdifferentiation/recruitment ('streaming'); progesterone favors glucose oxidation over fat oxidation during pregnancy; and DHEA restores islet beta-cell regeneration after chemical poisoning.
-- **First Asserted:** `1995–2007` (date_range) — Earliest Wayback verified in diabetes (latest ref: 1995, copyright: 2006, Wayback: 2007-12-29); also asserted in 1 other article(s).
-- **Citation Status:** `mixed` (4 Peat-cited source(s) across 2 article(s))
+- **First Asserted:** `1995–2007` (date_range) — Earliest Wayback verified in diabetes (latest ref: 1995, copyright: 2006, Wayback: 2007-12-29); also asserted in 2 other article(s).
+- **Citation Status:** `mixed` (12 Peat-cited source(s) across 3 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
 ## Peat's Cited Sources
+- [[SRC-3427 - Mao (2009)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
+- [[SRC-3426 - Boden (2012)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
 - [[SRC-1316 - Hartmann (1989)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[glucose-sucrose-diabetes]])
+- [[SRC-3415 - Unknown (1990)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
 - [[SRC-1314 - Martens (2005)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[glucose-sucrose-diabetes]])
 - [[SRC-1315 - Isaev (2008)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[glucose-sucrose-diabetes]])
 - [[SRC-1317 - Jetton (2008)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[glucose-sucrose-diabetes]])
+- [[SRC-3421 - Chung (2010)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
+- [[SRC-3423 - Noguchi (2010)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
+- [[SRC-3424 - Sangan (2010)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
+- [[SRC-3425 - Thorel (2010)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
+- [[SRC-3422 - Desgraz (2011)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
@@ -50,12 +59,22 @@ tags:
 - *Local mechanism phrasing:* DHEA treatment induces regeneration of pancreatic islet beta-cells after chemical destruction by alloxan.
 - *Attribution note:* Vague attribution ('In rabbit studies') with no bibliography match.
 
+#### [[edema-heart-failure-hypertension-sarcopenia]] (¶0, `explicitly_cited`)
+> While Zajicek has demonstrated the conversion of one kind of cell, such as a pancreatic ductal epithelial or acinar cell into insulin-secreting beta cells, other researchers have shown that after injury to the pancreas beta cells can be formed from glucagon-secreting alpha cells, as well as from other beta cells.
+- *Local mechanism phrasing:* Mature pancreatic ductal epithelial, acinar, and glucagon-secreting alpha cells can convert into new beta cells after injury, and glucose together with insulin promotes beta-cell regeneration by supporting glucose oxidation and lowering free fatty acids.
+- *Attribution note:* Explicitly names Zajicek (ref 64, Streaming Pancreas); 'other researchers' matched in bibliography to Chung et al. (2010, ref 7), Desgraz et al. (2011, ref 9), Noguchi (2010, ref 38), Sangan & Tosh (2010, ref 49), and Thorel & Herrera (2010, ref 57).
+
 #### [[glucose-sucrose-diabetes]] (¶0, `vague_attribution`)
 > Twenty-five years ago, some rabbits were made diabetic with a poison that killed their insulin-secreting pancreatic beta-cells, and when some of them recovered from the diabetes after being given supplemental DHEA, it was found that their beta-cells had regenerated. The more recent interest in stem cells has led several research groups to acknowledge that in animals the insulin-producing cells are able to regenerate.
 - *Local mechanism phrasing:* Adequate glucose suppresses mitochondrial superoxide generation in beta-cells (and neurons) and promotes beta-cell survival or transdifferentiation/recruitment ('streaming'); progesterone favors glucose oxidation over fat oxidation during pregnancy; and DHEA restores islet beta-cell regeneration after chemical poisoning.
 - *Attribution note:* Refers to a rabbit DHEA regeneration experiment (~25 years prior) and 'several research groups' without naming citations here; backed by explicit citations in adduced_evidence.
 
 ### Adduced Evidence & Single-Study Citations Collapsed Under This Thesis
+#### [[edema-heart-failure-hypertension-sarcopenia]] (¶0, `bibliography_inferred`)
+> Glucose, and insulin which allows glucose to be used for energy production, while it lowers the formation of free fatty acids, promotes the regeneration of the beta-cells. Although several research groups have demonstrated the important role of glucose in regeneration of the pancreas, and many other groups have demonstrated the destructive effect of free fatty acids on the beta cells, the mainstream medical culture still claims that "sugar causes diabetes."
+- *Local mechanism phrasing:* Insulin enables oxidative glucose utilization and suppresses beta-cell-toxic free fatty acids.
+- *Attribution note:* Supported in bibliography by Desgraz et al. (2011, ref 9), Boden (2012, ref 5), and Mao et al. (2009, ref 33).
+
 #### [[glucose-sucrose-diabetes]] (¶0, `vague_attribution`)
 > Later, glucose itself was found to protect the pancreatic beta-cells from poisons.
 - *Attribution note:* Asserted with passive attribution ('was found') and no citation.

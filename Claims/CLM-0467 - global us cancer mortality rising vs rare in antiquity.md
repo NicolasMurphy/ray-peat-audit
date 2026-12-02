@@ -12,17 +12,18 @@ own_source_contradiction_count: 1
 evidence_scope: human_observational
 confidence: high
 timing_vs_field: behind_or_outdated
-first_asserted_date: 2001–2006
+first_asserted_date: 2000–2006
 date_precision: date_range
 field_first_primary_year: 1999
 field_consensus_year: 2012
 citation_rollup: mixed
-article_count: 3
+article_count: 4
 cited_source_count: 3
 articles:
   - "[[breastcancer]]"
   - "[[cancer-disorder-energy]]"
   - "[[cancer-progesterone]]"
+  - "[[estrogen-osteoporosis]]"
 tags:
   - ray-peat-audit
   - claim
@@ -33,8 +34,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** _None proposed_
-- **First Asserted:** `2001–2006` (date_range) — Earliest Wayback verified in breastcancer (latest ref: 2001, copyright: 2006, Wayback: 2006-06-07); also asserted in 2 other article(s).
-- **Citation Status:** `mixed` (3 Peat-cited source(s) across 3 article(s))
+- **First Asserted:** `2000–2006` (date_range) — Earliest Wayback verified in breastcancer (latest ref: 2001, copyright: 2006, Wayback: 2006-06-07); also asserted in 3 other article(s).
+- **Citation Status:** `mixed` (3 Peat-cited source(s) across 4 article(s))
 - **Phenomenon Verdict:** `refuted` | **Mechanism Verdict:** `none_proposed` | **Timing vs. Field:** `behind_or_outdated`
 - **Own Cited Source Contradicts Claim:** `contradicts_phenomenon` (`1` contradicting source(s)) — [SRC-0539] Official World Health Organization global mortality reports and Fact Sheet No. 297 directly contradict Peat's claim that 'According to the World Health Organization, cancer is now the leading cause of death in the world': WHO consistently ranks cardiovascular diseases (ischaemic heart disease and stroke) #1 worldwide (~30% of deaths) and describes cancer as 'a leading cause' (#2 broad category, ~13% of deaths).
 
@@ -67,8 +68,8 @@ By 2012–2013 when Peat wrote cancer-disorder-energy, multiple ancient Egyptian
 
 ## Peat's Cited Sources
 - [[SRC-0539 - World (nd)]] (`explicitly_cited`, retrieval: `full_text`, fidelity: `contradicts/phenomenon`, in [[cancer-disorder-energy]]) — WHO's official global mortality reports and Fact Sheet No. 297 directly contradict Peat's claim that 'According to the World Health Organization, cancer is now the leading cause of death in the world': WHO explicitly lists cardiovascular diseases (ischaemic heart disease and stroke) as the #1 global cause of death and describes cancer as 'a leading cause' (~13% of global deaths, #2 broad category).
-- [[SRC-1617 - Liff (1991)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[breastcancer]])
-- [[SRC-1616 - Cole (1996)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[breastcancer]])
+- [[SRC-1617 - Liff (1991)]] (`explicitly_cited`, retrieval: `full_text`, fidelity: `extrapolates`, in [[breastcancer]]) — Supports a genuine increase in age-adjusted invasive breast cancer incidence in Atlanta (1979-1986) beyond mammographic screening alone, but does not measure cancer mortality, total U.S. cancer deaths vs population growth, global leading causes of death, or ancient cancer prevalence.
+- [[SRC-1616 - Cole (1996)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `contradicts/phenomenon`, in [[breastcancer]]) — Directly contradicts Peat's narrative of relentlessly worsening U.S. cancer death rates since 1971 by demonstrating that overall age-adjusted U.S. cancer mortality reversed in 1991 and fell 3.1% between 1990 and 1995 (driven by declines in lung and smoking-related cancers plus lower case fatality).
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
@@ -83,6 +84,10 @@ By 2012–2013 when Peat wrote cancer-disorder-energy, multiple ancient Egyptian
 #### [[cancer-progesterone]] (¶1, `asserted_bare`)
 > All through the last century, as more and more resources were devoted to solving "the cancer problem," the death rate from cancer increased every year.
 - *Attribution note:* Opening epidemiological assertion stated without citation.
+
+#### [[estrogen-osteoporosis]] (¶1, `asserted_bare`)
+> The government declared victory in the war on cancer, though the age-specific death rate from cancer keeps increasing.
+- *Attribution note:* Asserted without bibliographic reference.
 
 ### Adduced Evidence & Single-Study Citations Collapsed Under This Thesis
 #### [[breastcancer]] (¶3, `asserted_bare`)

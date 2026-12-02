@@ -12,16 +12,17 @@ own_source_contradiction_count: 0
 evidence_scope: null
 confidence: null
 timing_vs_field: null
-first_asserted_date: 2002–2006
+first_asserted_date: 2000–2006
 date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 3
+article_count: 4
 cited_source_count: 2
 articles:
   - "[[calcium]]"
   - "[[gelatin]]"
+  - "[[ms]]"
   - "[[tryptophan-serotonin-aging]]"
 tags:
   - ray-peat-audit
@@ -33,8 +34,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Gelatin/collagen lacks tryptophan and cysteine while being rich in glycine, offsetting the high tryptophan and cysteine content of muscle meats.
-- **First Asserted:** `2002–2006` (date_range) — Earliest Wayback verified in tryptophan-serotonin-aging (latest ref: 2006, copyright: 2006, Wayback: 2006-07-16); also asserted in 2 other article(s).
-- **Citation Status:** `mixed` (2 Peat-cited source(s) across 3 article(s))
+- **First Asserted:** `2000–2006` (date_range) — Earliest Wayback verified in tryptophan-serotonin-aging (latest ref: 2006, copyright: 2006, Wayback: 2006-07-16); also asserted in 3 other article(s).
+- **Citation Status:** `mixed` (2 Peat-cited source(s) across 4 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
@@ -53,6 +54,11 @@ tags:
 > When only the muscle meats are eaten, the amino acid balance entering our blood stream is the same as that produced by extreme stress, when cortisol excess causes our muscles to be broken down to provide energy and material for repair. The formation of serotonin is increased by the excess tryptophan in muscle, and serotonin stimulates the formation of more cortisol, while the tryptophan itself, along with the excess muscle-derived cysteine, suppresses the thyroid function.
 - *Local mechanism phrasing:* Gelatin (35% glycine, 21% proline/hydroxyproline, 11% alanine) lacks tryptophan and has very little cysteine, methionine, and histidine; consuming only muscle meat reproduces the bloodstream amino acid pattern of cortisol-driven stress proteolysis, whereas combining gelatin (e.g., 5–10 g with large meat servings or as a large share of ~100 g/day adult protein) restores whole-animal amino acid balance.
 - *Attribution note:* Asserted directly without scholarly citation; broader dietary-balance claims cite Weston Price and NAS inline in adduced_evidence.
+
+#### [[ms]] (¶36, `asserted_bare`)
+> Although people in the northern countries aren't normally protein-starved, they do tend to get a large part of their protein from the muscle meats. In traditional cultures, all parts of the food animals were eaten--chicken feet, heads, and necks, animals' ears and eyeballs, etc.--and so the amino acid balance was favorable for maintaining a high metabolic rate and preventing stress.
+- *Local mechanism phrasing:* Eating collagen/gelatin-rich animal parts alongside or instead of pure muscle meat avoids excess antithyroid, serotonin-precursor tryptophan and cysteine, supporting a higher metabolic rate.
+- *Attribution note:* Anthropological/nutritional observation asserted without citation.
 
 #### [[tryptophan-serotonin-aging]] (¶22, `asserted_bare`)
 > In the traditional diet, rather than just eating muscle meats, all the animal parts were used. Since collagen makes up about 50% of the protein in an animal, and is free of tryptophan, this means that people were getting about half as much tryptophan in proportion to other amino acids when they used foods such as "head cheese," ox-tails, and chicken feet.
@@ -89,6 +95,11 @@ tags:
 > If a person eats a large serving of meat, it's probably helpful to have 5 or 10 grams of gelatin at approximately the same time, so that the amino acids enter the blood stream in balance.
 - *Local mechanism phrasing:* Co-ingested gelatin balances the amino acid profile absorbed into blood from muscle meat.
 - *Attribution note:* Practical dietary guidance asserted without citation.
+
+#### [[ms]] (¶51, `asserted_bare`)
+> Balanced proteins, such as cheese, potatoes, eggs, and beef- or lamb-broth (for the gelatin and mineral content in particular) will prevent the tryptophan excess that suppresses the thyroid and is potentially a nerve toxin.
+- *Local mechanism phrasing:* Gelatin- and balanced-amino-acid proteins limit relative tryptophan intake.
+- *Attribution note:* Dietary recommendation in MS synthesis.
 
 #### [[tryptophan-serotonin-aging]] (¶22, `asserted_bare`, collapsed from `CLM-0300`)
 > Since collagen makes up about 50% of the protein in an animal

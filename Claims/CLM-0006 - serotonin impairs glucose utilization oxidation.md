@@ -39,7 +39,7 @@ tags:
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
 ## Peat's Cited Sources
-- [[SRC-0191 - McCullough (1965)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
+- [[SRC-0191 - McCullough (1965)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[serotonin-disease-aging-inflammation]]) — Only bibliographic metadata and title (PMID 14327783) are retrievable across PubMed, OpenAlex, and web searches; no abstract or full text is available to evaluate any claim regarding serotonin impairing glucose oxidation.
 - [[SRC-0081 - Moore (2004)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
 
 ## Wording Variants & Adduced Evidence Occurrences

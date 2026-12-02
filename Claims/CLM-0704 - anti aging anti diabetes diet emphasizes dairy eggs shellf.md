@@ -12,14 +12,15 @@ own_source_contradiction_count: 0
 evidence_scope: null
 confidence: null
 timing_vs_field: null
-first_asserted_date: 1995–2007
+first_asserted_date: 1995–2006
 date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
-citation_rollup: always_bare
-article_count: 1
+citation_rollup: vague_only
+article_count: 2
 cited_source_count: 0
 articles:
+  - "[[alzheimers2]]"
   - "[[diabetes]]"
 tags:
   - ray-peat-audit
@@ -31,8 +32,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Minimizing oxidizable unsaturated fats, iron, and starch while supplying complete protein, protective minerals, antioxidants, fruit sugars, and saturated coconut oil preserves thyroid function and mitochondrial energy metabolism.
-- **First Asserted:** `1995–2007` (date_range) — Earliest Wayback verified in diabetes (latest ref: 1995, copyright: 2006, Wayback: 2007-12-29).
-- **Citation Status:** `always_bare` (0 Peat-cited source(s) across 1 article(s))
+- **First Asserted:** `1995–2006` (date_range) — Earliest Wayback verified in alzheimers2 (latest ref: 1995, copyright: 2006, Wayback: 2006-10-31); also asserted in 1 other article(s).
+- **Citation Status:** `vague_only` (0 Peat-cited source(s) across 2 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `not_applicable` (`0` contradicting source(s))
 
@@ -41,6 +42,11 @@ tags:
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[alzheimers2]] (¶59, `vague_attribution`)
+> As a source of protein, milk is uniquely low in its iron content. Potatoes, because of the high quality of their protein, are probably relatively free of toxic signal-substances. Many tropical fruits, besides having relatively saturated fats, are also low in iron, and often contain important quantities of amino acids and proteins. In this context, Jeanne Calment's life-long, daily consumption of chocolate comes to mind: As she approaches her 121st birthday, she is still eating chocolate, though she has stopped smoking and drinking wine. The saturated fats in chocolate have been found to block the toxicity of oils rich in linoleic acid, and its odd proteins seem to have an anabolic action.
+- *Local mechanism phrasing:* Milk supplies protein uniquely low in iron, potatoes provide high-quality low-toxin protein, tropical fruits supply saturated fats, amino acids, and low iron, and chocolate's saturated fats block linoleic-acid oil toxicity while its proteins exert an anabolic effect.
+- *Attribution note:* States chocolate's saturated fats 'have been found' to block linoleic-acid oil toxicity without citing a study; cites Jeanne Calment's daily chocolate intake.
+
 #### [[diabetes]] (¶28, `asserted_bare`)
 > I think the basic anti-aging diet is also the best diet for prevention and treatment of diabetes, scleroderma, and the various "connective tissue diseases." This would emphasize high protein, low unsaturated fats, low iron, and high antioxidant consumption, with a moderate or low starch consumption. In practice, this means that a major part of the diet should be milk, cheese, eggs, shellfish, fruits and coconut oil, with vitamin E and salt as the safest supplements.
 - *Local mechanism phrasing:* Minimizing oxidizable unsaturated fats, iron, and starch while supplying complete protein, protective minerals, antioxidants, fruit sugars, and saturated coconut oil preserves thyroid function and mitochondrial energy metabolism.

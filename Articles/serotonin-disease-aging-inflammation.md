@@ -26,7 +26,7 @@ tags:
 ## Claims Asserted in This Article
 - [[CLM-0001 - serotonin inhibits mitochondrial respiration atp]] (`phenomenon: mixed_or_contested`, `mechanism: wrong_mechanism`)
 - [[CLM-0002 - free fatty acids pufas increase brain tryptophan serotonin]] (`phenomenon: mixed_or_contested`, `mechanism: partially_right`)
-- [[CLM-0004 - progesterone reduces excess serotonin formation release]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0004 - progesterone reduces excess serotonin formation release]] (`phenomenon: mixed_or_contested`, `mechanism: partially_right`)
 - [[CLM-0006 - serotonin impairs glucose utilization oxidation]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0007 - hypothyroidism increases serotonin synthesis activity]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0012 - serotonin stimulates acth cortisol secretion]] (`phenomenon: unverified`, `mechanism: unverified`)

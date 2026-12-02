@@ -17,10 +17,12 @@ date_precision: date_range
 field_first_primary_year: 1972
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 5
-cited_source_count: 1
+article_count: 7
+cited_source_count: 2
 articles:
   - "[[co2]]"
+  - "[[leakiness]]"
+  - "[[ms]]"
   - "[[serotonin-disease-aging-inflammation]]"
   - "[[the-cancer-matrix]]"
   - "[[thyroid-insanities]]"
@@ -35,8 +37,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Adequate CO2 stabilizes platelet serotonin storage and pulmonary endothelial serotonin binding (proposed by Peat to enable indoleamine 2,3-dioxygenase clearance), whereas hypocapnia causes release and impaired clearance.
-- **First Asserted:** `2000–2006` (date_range) — Earliest Wayback verified in tryptophan-serotonin-aging (latest ref: 2006, copyright: 2006, Wayback: 2006-07-16); also asserted in 4 other article(s).
-- **Citation Status:** `mixed` (1 Peat-cited source(s) across 5 article(s))
+- **First Asserted:** `2000–2006` (date_range) — Earliest Wayback verified in tryptophan-serotonin-aging (latest ref: 2006, copyright: 2006, Wayback: 2006-07-16); also asserted in 6 other article(s).
+- **Citation Status:** `mixed` (2 Peat-cited source(s) across 7 article(s))
 - **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `none_proposed` | **Timing vs. Field:** `divergent_no_consensus`
 - **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
 
@@ -69,6 +71,7 @@ The in vitro dependence of platelet aggregation and 14C-serotonin release on CO2
 
 ## Peat's Cited Sources
 - [[SRC-0267 - Kelly (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[thyroid-insanities]])
+- [[SRC-2585 - Unknown (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[ms]])
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
@@ -76,6 +79,16 @@ The in vitro dependence of platelet aggregation and 14C-serotonin release on CO2
 > A quick reduction of carbon dioxide caused by hyperventilation can provoke an epileptic seizure, and can increase muscle spasms and vascular leakiness, and (by releasing serotonin and histamine) contribute to inflammation and clotting disorders.
 - *Local mechanism phrasing:* Rapid reduction of carbon dioxide via hyperventilation triggers release of serotonin and histamine, promoting systemic inflammation and clotting disorders.
 - *Attribution note:* Asserted without inline or bibliographic citation in this article.
+
+#### [[leakiness]] (¶30, `asserted_bare`)
+> The blood platelets that become incontinent and leak serotonin in the absence of carbon dioxide are undergoing the same structural stresses experience by endothelial cells, smooth muscle cells, mast cells and all other cells when carbon dioxide is depleted.
+- *Local mechanism phrasing:* Depletion of carbon dioxide subjects blood platelets to the same structural electron/permeability stress as endothelial, smooth muscle, and mast cells, making platelets incontinent so they leak serotonin.
+- *Attribution note:* Asserted without citation.
+
+#### [[ms]] (¶49, `bibliography_inferred`)
+> Hyperventilation, by causing a loss of carbon dioxide, releases both histamine and serotonin, making blood more viscous, while making blood vessels more permeable, and causing them to constrict.
+- *Local mechanism phrasing:* Hyperventilation depletes CO2, triggering release of histamine and serotonin, hemoconcentration/increased blood viscosity, vasoconstriction, and enhanced transcapillary vascular permeability.
+- *Attribution note:* Supported in bibliography by Steurer et al. 1996 (ref 57, voluntary hyperventilation provoking hemoconcentration and enhanced transcapillary diffusion/capillary permeability).
 
 #### [[serotonin-disease-aging-inflammation]] (¶30, `asserted_bare`)
 > A lack of carbon dioxide makes platelets release their stored serotonin

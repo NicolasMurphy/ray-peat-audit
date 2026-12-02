@@ -12,16 +12,17 @@ own_source_contradiction_count: 0
 evidence_scope: human_observational
 confidence: high
 timing_vs_field: divergent_no_consensus
-first_asserted_date: 2000–2008
+first_asserted_date: 2000–2007
 date_precision: date_range
 field_first_primary_year: 1995
 field_consensus_year: null
-citation_rollup: always_cited
-article_count: 2
+citation_rollup: mixed
+article_count: 3
 cited_source_count: 2
 articles:
   - "[[dark-side-of-stress-learned-helplessness]]"
   - "[[hypothyroidism]]"
+  - "[[madcow]]"
 tags:
   - ray-peat-audit
   - claim
@@ -32,8 +33,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Adaptation to high altitude promotes formation of new mitochondria and elevates active thyroid hormone (T3), supporting respiratory energy production against neurodegeneration.
-- **First Asserted:** `2000–2008` (date_range) — Earliest Wayback verified in hypothyroidism (latest ref: 2003, copyright: 2006, Wayback: 2008-01-19); also asserted in 1 other article(s).
-- **Citation Status:** `always_cited` (2 Peat-cited source(s) across 2 article(s))
+- **First Asserted:** `2000–2007` (date_range) — Earliest Wayback verified in madcow (latest ref: 2004, copyright: 2006, Wayback: 2007-03-12); also asserted in 2 other article(s).
+- **Citation Status:** `mixed` (2 Peat-cited source(s) across 3 article(s))
 - **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `wrong_mechanism` | **Timing vs. Field:** `divergent_no_consensus`
 - **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
 
@@ -75,6 +76,11 @@ High-altitude 'low T3' expedition responses were already documented in 1995 ([Ha
 > The altitude itself helps the thyroid to function normally. For example, one study (Savourey, et al., 1998) showed an 18% increase in T3 at a high altitude, and mitochondria become more numerous and are more efficient at preventing lactic acid production, capillary leakiness, etc.
 - *Local mechanism phrasing:* High altitude increases active T3 production and makes mitochondria more numerous and efficient, preventing lactic acid production and capillary leakiness.
 - *Attribution note:* Explicitly cites Savourey et al. 1998 (ref 20) for the 18% T3 increase at high altitude.
+
+#### [[madcow]] (¶47, `asserted_bare`)
+> The scarcity of degenerative brain disease in high altitude populations is consistent with a protective role for carbon dioxide.
+- *Local mechanism phrasing:* Higher tissue carbon dioxide retention at high altitude stabilizes protein conformation and cellular metabolism, protecting against degenerative brain diseases.
+- *Attribution note:* Epidemiological observation asserted without bibliographic citation.
 
 ## Verification Search Log
 - `pubmed_search.py`: `("high altitude" OR "hypobaric hypoxia") AND ("mitochondrial volume density" OR "mitochondrial biogenesis")` → Retrieved Murray 2016, Murray & Horscroft 2016, and Schytz 2025 human altitude mitochondrial biopsy studies.

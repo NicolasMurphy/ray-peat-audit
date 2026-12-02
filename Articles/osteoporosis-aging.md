@@ -25,7 +25,7 @@ tags:
 
 ## Claims Asserted in This Article
 - [[CLM-0174 - estrogen increased serotonin synthesis activity]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0360 - estrogen collagen formation]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0360 - estrogen collagen formation]] (`phenomenon: mixed_or_contested`, `mechanism: partially_right`)
 - [[CLM-0370 - hypophysectomy antiestrogenic slows aging degenerative diseases]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0468 - medical estrogen drives breast cancer whi 2002 decline]] (`phenomenon: partially_confirmed`, `mechanism: none_proposed`)
 - [[CLM-0606 - osteoporosis caused by estrogen exposure not deficiency]] (`phenomenon: unverified`, `mechanism: unverified`)

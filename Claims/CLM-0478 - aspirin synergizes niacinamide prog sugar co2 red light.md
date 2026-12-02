@@ -12,18 +12,22 @@ own_source_contradiction_count: 0
 evidence_scope: human_rct_or_regulator
 confidence: high
 timing_vs_field: divergent_no_consensus
-first_asserted_date: 2001–2006
+first_asserted_date: 1998–2006
 date_precision: date_range
 field_first_primary_year: 2007
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 5
-cited_source_count: 12
+article_count: 9
+cited_source_count: 25
 articles:
+  - "[[aspirin-brain-cancer]]"
+  - "[[bleeding-clotting-cancer]]"
   - "[[breastcancer]]"
   - "[[cancer-disorder-energy]]"
   - "[[cancer-progesterone]]"
+  - "[[fats-degeneration3]]"
   - "[[lactate]]"
+  - "[[prostate-cancer]]"
   - "[[the-cancer-matrix]]"
 tags:
   - ray-peat-audit
@@ -35,8 +39,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Aspirin, niacinamide, progesterone, dietary carbohydrate/sugar, CO2, and red light converge to suppress adipose free fatty acid mobilization and COX-2/prostaglandin conversion.
-- **First Asserted:** `2001–2006` (date_range) — Earliest Wayback verified in breastcancer (latest ref: 2001, copyright: 2006, Wayback: 2006-06-07); also asserted in 4 other article(s).
-- **Citation Status:** `mixed` (12 Peat-cited source(s) across 5 article(s))
+- **First Asserted:** `1998–2006` (date_range) — Earliest Wayback verified in breastcancer (latest ref: 2001, copyright: 2006, Wayback: 2006-06-07); also asserted in 8 other article(s).
+- **Citation Status:** `mixed` (25 Peat-cited source(s) across 9 article(s))
 - **Phenomenon Verdict:** `mixed_or_contested` | **Mechanism Verdict:** `partially_right` | **Timing vs. Field:** `divergent_no_consensus`
 - **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
 
@@ -68,6 +72,13 @@ Peat asserted this claim in 2012–2013 after landmark long-term colorectal canc
 ## Peat's Cited Sources
 - [[SRC-1015 - Laborit (1973)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[lactate]])
 - [[SRC-1012 - Berg (1977)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[lactate]])
+- [[SRC-2962 - Vald (1991)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[aspirin-brain-cancer]])
+- [[SRC-2959 - Hwang (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[aspirin-brain-cancer]])
+- [[SRC-2960 - Rioux (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[aspirin-brain-cancer]])
+- [[SRC-2963 - Wong (1999)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[aspirin-brain-cancer]])
+- [[SRC-2958 - Casper (2000)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[aspirin-brain-cancer]])
+- [[SRC-2957 - Arango (2001)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[aspirin-brain-cancer]])
+- [[SRC-2961 - Rozic (2001)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[aspirin-brain-cancer]])
 - [[SRC-1014 - Ho (2003)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[lactate]])
 - [[SRC-1707 - Yu (2003)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cancer-progesterone]])
 - [[SRC-1013 - Cuesta (2005)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[lactate]])
@@ -75,12 +86,27 @@ Peat asserted this claim in 2012–2013 after landmark long-term colorectal canc
 - [[SRC-0590 - Mayahara (2010)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[cancer-disorder-energy]]) — Supports in vitro suppression of COX-2 and cPLA2-alpha mRNA by 830 nm near-infrared laser in mechanically compressed dental periodontal cells, but provides no evidence on cancer, circulating free fatty acids, or synergy with aspirin, niacinamide, progesterone, sugar, or CO2.
 - [[SRC-0591 - Yang (2010)]] (`bibliography_inferred`, retrieval: `full_text`, fidelity: `extrapolates`, in [[cancer-disorder-energy]]) — Supports in vitro inhibition of cPLA2 phosphorylation and inflammatory/oxidative signaling by 632.8 nm red laser in Aβ-treated rat astrocytes, but provides no evidence on cancer therapy, circulating free fatty acids, or synergy with aspirin, niacinamide, progesterone, sugar, or CO2.
 - [[SRC-0589 - Kumar (2012)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[cancer-disorder-energy]]) — Supports a preclinical antineoplastic effect of intratumoral/oral aspirin in a murine T-cell lymphoma model, but does not measure free fatty acids or prostaglandins and provides zero evidence of clinical anticancer efficacy or synergy with niacinamide, progesterone, dietary sugar, CO2, or red light.
+- [[SRC-2289 - Komoriya (1978)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
+- [[SRC-2927 - Unknown (1980)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[prostate-cancer]])
 - [[SRC-1011 - Beynen (1982)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[lactate]])
+- [[SRC-2926 - Unknown (1988)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[prostate-cancer]])
 - [[SRC-1732 - Kalkman (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[the-cancer-matrix]])
+- [[SRC-2290 - Massiera (2003)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
+- [[SRC-2291 - Tanaka (2003)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
+- [[SRC-2292 - Molina (2003)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
 - [[SRC-1733 - Wu (2012)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[the-cancer-matrix]])
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[aspirin-brain-cancer]] (¶31, `bibliography_inferred`)
+> The recognized anti-metastatic effect of aspirin, and its ability to inhibit the development of new blood vessels that would support the tumor's growth, make it an appropriate drug to use for pain control, even if it doesn't shrink the tumor. In studies of many kinds of tumor, though, it does cause regression, or at least slows tumor growth. And it protects against many of the systemic consequences of cancer, including wasting (cachexia), immunosuppression, and strokes.
+- *Local mechanism phrasing:* Aspirin inhibits tumor neovascularization (angiogenesis), suppresses tumor cell migration/invasion and COX-mediated inflammation, and reverses systemic tumor-driven metabolic stress.
+- *Attribution note:* Refers to 'studies of many kinds of tumor' matching bibliography refs 3 (Arango 2001 endometrial), 9 (Casper 2000 glioma), 26 (Hwang 1998 breast COX), 36 (Rioux 1998 lung), 38 (Rozic 2001 mammary migration/angiogenesis), 45 (Valdez 1991 fibrosarcoma regression), and 54 (Wong 1999 gastric cancer apoptosis).
+
+#### [[bleeding-clotting-cancer]] (¶41, `vague_attribution`)
+> Aspirin is known to have a variety of anticancer activities, including the prevention of metastasis,
+- *Attribution note:* Uses 'is known to have' without citing specific aspirin studies in this article's bibliography.
+
 #### [[breastcancer]] (¶38, `asserted_bare`)
 > Aspirin is coming to be widely accepted as an anticancer agent, and at moderate doses can cause cancer cells to die. It, like progesterone and thyroid, has a wide variety of anti-estrogenic effects. Especially when a tumor is painfully inflamed, aspirin’s effects can be quick and dramatic.
 - *Local mechanism phrasing:* Aspirin exerts anti-inflammatory, antioxidative, and broad anti-estrogenic effects (similar to progesterone and thyroid), inducing cancer cell death at moderate doses and rapidly relieving painfully inflamed tumors.
@@ -96,10 +122,20 @@ Peat asserted this claim in 2012–2013 after landmark long-term colorectal canc
 - *Local mechanism phrasing:* Aspirin and salicylic acid block COX-2 conversion of arachidonic acid into aromatase-activating prostaglandins, inhibit NF-kappaB (alongside progesterone, testosterone, saturated fats, and glycine), inhibit cPLA2, and block angiogenesis.
 - *Attribution note:* No inline citations; bottom references 10 (Borthwick et al. 2006: therapeutic aspirin and salicylate inhibit angiogenesis via COX-independent mechanism) and 82 (Yu et al. 2003: aspirin inhibits cPLA2 to trigger growth inhibition and apoptosis in colon cancer cells) support aspirin's anticancer actions.
 
+#### [[fats-degeneration3]] (¶22, `asserted_bare`)
+> But many very useful drugs that already existed, including cortisol and aspirin, were found to achieve some of their most important effects by inhibiting the formation of the prostaglandins. It was the body's load of polyunsaturated fats which made it very susceptible to inflammation, stress, trauma, infection, radiation, hormone imbalance, and other fundamental problems, and drugs like aspirin and cortisone, which limit the activation of the stored "essential fatty acids," gain their remarkable range of beneficial effects partly by the restraint they impose on those stored toxins.
+- *Local mechanism phrasing:* Tissue stores of polyunsaturated fats sensitize the organism to inflammation, stress, trauma, infection, radiation, and hormone imbalance via prostaglandin formation; aspirin and cortisone gain much of their broad therapeutic utility by inhibiting prostaglandin synthesis and restraining activation of stored PUFAs.
+- *Attribution note:* General pharmacological synthesis asserted bare; related PGI2 and aspirin-synergy studies appear in embedded REFERENCES.
+
 #### [[lactate]] (¶43, `explicitly_cited`)
 > Aspirin protects cells in many ways, interrupting excitotoxic processes by blocking nitric oxide and prostaglandins, and consequently it inhibits cell proliferation, and in some cases inhibits glycolysis, but the fact that it can inhibit FAS (Beynen, et al., 1982) is very important in understanding its role in cancer.
 - *Local mechanism phrasing:* Aspirin interrupts excitotoxicity by blocking nitric oxide and prostaglandins, inhibits fatty acid synthase (FAS) and sometimes glycolysis, and directly antagonizes lactate-driven oncogenic signals (HIF, NF-kappaB, kinase cascades, cyclin D1, and heme oxygenase).
 - *Attribution note:* Explicitly cites Beynen et al. (1982) (ref 8, Toxicology 24(1):33-43, inhibition of hepatic lipogenesis by salicylate). Additional bottom bibliography refs support aspirin's metabolic and anticancer actions (captured in adduced evidence).
+
+#### [[prostate-cancer]] (¶28, `explicitly_cited`)
+> The prostaglandins were discovered in prostatic fluid, where they occur in significant concentrations. They are so deeply involved with the development of cancers of all sorts that aspirin and other prostaglandin inhibitors should be considered as a basic part of cancer therapy. The prostaglandins have local and systemic effects that promote cancer growth. ("The prostaglandins and related eicosanoids synthesized from polyunsaturated fatty acid precursors have been implicated as modulators of tumor metastasis, host immunoregulation, tumor promotion, and cell proliferation." Hubbard, et al., 1988.)
+- *Local mechanism phrasing:* PUFA-derived prostaglandins (abundant in prostatic fluid) exert local and systemic tumor-promoting, proliferative, immunomodulatory, and pro-metastatic effects that aspirin and prostaglandin inhibitors block.
+- *Attribution note:* Explicitly cites Hubbard et al., 1988 (ref 11); bibliography also includes Rolland et al., 1980 (ref 25, elevated prostaglandins as marker of metastatic potential in human breast cancer).
 
 #### [[the-cancer-matrix]] (¶9, `explicitly_cited`)
 > Aspirin is commonly recommended for preventing heart attacks, because it helps to prevent abnormal blood clots, but it has other effects that are beneficial in heart disease, for example reducing the generalized fibrosis of the heart that develops after a heart attack (Kalkman, et al., 1995; Wu, et al., 2012). It also protects against fibrosis in other organs, by a variety of mechanisms, and this effect on the extracellular matrix seems to be one of ways in which it protects against cancer.
@@ -107,6 +143,10 @@ Peat asserted this claim in 2012–2013 after landmark long-term colorectal canc
 - *Attribution note:* Explicitly cites Kalkman et al. (1995, ref 12) and Wu et al. (2012, ref 34) on aspirin reducing cardiac collagen deposition/hypertrophy.
 
 ### Adduced Evidence & Single-Study Citations Collapsed Under This Thesis
+#### [[aspirin-brain-cancer]] (¶31, `asserted_bare`)
+> Several years ago, a woman whose doctors said it would be impossible to operate on her extremely painful "inflammatory breast cancer," had overnight complete relief of the pain and swelling from taking a few aspirins.
+- *Attribution note:* Unpublished personal clinical anecdote reported by Peat.
+
 #### [[cancer-disorder-energy]] (¶0, `asserted_bare`)
 > Carbohydrates in the diet also help to decrease the mobilization of fatty acids from storage; niacinamide and aspirin support that effect.
 - *Local mechanism phrasing:* Dietary carbohydrates, niacinamide, and aspirin suppress lipolytic release of stored fatty acids.
@@ -116,6 +156,18 @@ Peat asserted this claim in 2012–2013 after landmark long-term colorectal canc
 > Various antiinflammatory agents, including aspirin, progesterone, testosterone, saturated fats, and glycine, can inhibit the production of NF kappaB.
 - *Local mechanism phrasing:* Inhibition of NF-kappaB suppresses downstream TNF-mediated cancer promotion.
 - *Attribution note:* Asserted without citation.
+
+#### [[fats-degeneration3]] (¶20, `asserted_bare`)
+> Since some of the prostaglandins suppress immunity, cause inflammation and promote cancer growth, some people have divided them into the "good prostaglandins" and the "bad prostaglandins."
+- *Attribution note:* Asserted bare.
+
+#### [[fats-degeneration3]] (¶21, `bibliography_inferred`)
+> PGI2, or prostacyclin, is considered to be a good prostaglandin, because it causes vasodilatation, and so drug companies have made their own synthetic equivalents: Epoprostenol, iloprost, taprostene, ciprostene, UT-15, beraprost, and cicaprost. Some of these are being investigated for possible use in killing cancer.
+- *Attribution note:* Embedded refs p96, p107, and p132 document pro-inflammatory, adipogenic, and tumor-extravasation actions of PGI2/beraprost.
+
+#### [[fats-degeneration3]] (¶39, `explicitly_cited`)
+> An opposite effect is seen when a long chain fatty acid synergizes with aspirin, to restrain clotting (Molina, et al., 2003).
+- *Attribution note:* Explicitly cites Molina et al., 2003 inline, matching embedded ref body_paragraphs[110].
 
 #### [[lactate]] (¶44, `bibliography_inferred`)
 > There are several specific signals produced by lactate that can promote growth and other features of cancer, and it happens that aspirin antagonizes those: HIF, NF-kappaB, the kinase cascades, cyclin D1, and heme oxygenase.

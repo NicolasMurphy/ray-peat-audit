@@ -40,7 +40,7 @@ tags:
 
 ## Peat's Cited Sources
 - [[SRC-0632 - Thieden (1967)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[sugar-issues]])
-- [[SRC-0643 - Diamond (1976)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[sugar-issues]])
+- [[SRC-0195 - Diamond (1976)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[sugar-issues]])
 - [[SRC-0644 - Sonoda (1983)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[sugar-issues]])
 - [[SRC-0634 - Dulloo (1989)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[sugar-issues]])
 - [[SRC-0636 - Chakir (1998)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[sugar-issues]])

@@ -25,7 +25,7 @@ tags:
 
 ## Claims Asserted in This Article
 - [[CLM-0001 - serotonin inhibits mitochondrial respiration atp]] (`phenomenon: mixed_or_contested`, `mechanism: wrong_mechanism`)
-- [[CLM-0004 - progesterone reduces excess serotonin formation release]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0004 - progesterone reduces excess serotonin formation release]] (`phenomenon: mixed_or_contested`, `mechanism: partially_right`)
 - [[CLM-0007 - hypothyroidism increases serotonin synthesis activity]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0009 - increased serotonin impairs learning consolidation]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0011 - serotonin proinflammatory mediator promotes inflammation]] (`phenomenon: partially_confirmed`, `mechanism: none_proposed`)

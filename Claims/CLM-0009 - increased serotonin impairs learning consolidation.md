@@ -17,9 +17,10 @@ date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 3
-cited_source_count: 6
+article_count: 4
+cited_source_count: 12
 articles:
+  - "[[intelligence]]"
   - "[[serotonin-depression-aggression]]"
   - "[[thyroid-insanities]]"
   - "[[tryptophan-serotonin-aging]]"
@@ -33,21 +34,33 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Elevated central serotonergic signaling inhibits memory consolidation, whereas tryptophan depletion or serotonin receptor antagonism disinhibits learning and alertness.
-- **First Asserted:** `2000–2006` (date_range) — Earliest Wayback verified in tryptophan-serotonin-aging (latest ref: 2006, copyright: 2006, Wayback: 2006-07-16); also asserted in 2 other article(s).
-- **Citation Status:** `mixed` (6 Peat-cited source(s) across 3 article(s))
+- **First Asserted:** `2000–2006` (date_range) — Earliest Wayback verified in tryptophan-serotonin-aging (latest ref: 2006, copyright: 2006, Wayback: 2006-07-16); also asserted in 3 other article(s).
+- **Citation Status:** `mixed` (12 Peat-cited source(s) across 4 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
 ## Peat's Cited Sources
+- [[SRC-4159 - K (1975)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[intelligence]])
+- [[SRC-0076 - Malick (1976)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[intelligence]])
 - [[SRC-0335 - Barnes (1990)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[thyroid-insanities]])
+- [[SRC-0016 - Martin (1992)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[intelligence]])
 - [[SRC-0336 - Carey (1992)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[thyroid-insanities]])
+- [[SRC-0020 - Petty (1994)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[intelligence]])
+- [[SRC-4160 - Kamoun (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[intelligence]])
 - [[SRC-0114 - Gonz (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
 - [[SRC-0013 - McEwen (1997)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[serotonin-depression-aggression]]) — McEwen et al. (1997) showed chronic restraint stress impaired initial radial-arm maze learning and that tianeptine prevented this deficit whereas fluoxetine did not; however, the authors did not directly administer serotonin to impair learning, did not report that fluoxetine impaired learning or memory consolidation, and proposed a multi-factor glucocorticoid-glutamate-serotonin interaction rather than proving increased serotonin alone interferes with consolidation.
+- [[SRC-0013 - McEwen (1997)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[intelligence]])
 - [[SRC-0115 - Gonz (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
 - [[SRC-0107 - Cassaday (2000)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
+- [[SRC-4154 - Buhot (2000)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[intelligence]])
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[intelligence]] (¶5, `bibliography_inferred`)
+> Antiserotonin agents protect against brain atrophy and many other effects of stress.
+- *Local mechanism phrasing:* Blocking serotonergic receptor signaling or enhancing synaptic serotonin clearance prevents serotonin- and glucocorticoid-mediated hippocampal dendritic atrophy, learned helplessness, aggression, and cognitive deficits.
+- *Attribution note:* Supported in bottom bibliography by McEwen et al. (1997, ref 40) showing tianeptine prevents stress-induced hippocampal CA3 dendritic atrophy and maze-learning impairment; Martin et al. (1992, ref 15) showing 5-HT3 antagonists reverse learned helplessness; Kahling et al. (1975, ref 20), Malick & Barnett (1976, ref 26), and Kamoun et al. (1994, ref 28) showing antiserotonin agents/PCPA/tianeptine block isolation-induced aggression and despair; plus Buhot et al. (2000, ref 7) and Petty et al. (1994, ref 19).
+
 #### [[serotonin-depression-aggression]] (¶23, `bibliography_inferred`)
 > Increased serotonin interferes with the consolidation of learning.
 - *Attribution note:* Ref 13 (McEwen et al., 1997) reports that stress-induced serotonin release impairs radial arm maze learning in rats, prevented by the serotonin-uptake enhancer tianeptine.

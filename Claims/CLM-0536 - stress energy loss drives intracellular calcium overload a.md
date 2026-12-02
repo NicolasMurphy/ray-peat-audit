@@ -17,11 +17,15 @@ date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 2
-cited_source_count: 15
+article_count: 6
+cited_source_count: 21
 articles:
+  - "[[adaptive-substance]]"
   - "[[calcium]]"
+  - "[[cataracts-water-energy-light-aging]]"
   - "[[diabetes]]"
+  - "[[eclampsia]]"
+  - "[[osteoporosis]]"
 tags:
   - ray-peat-audit
   - claim
@@ -32,8 +36,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Stressed or de-energized cells lose intracellular magnesium and potassium and take up sodium and calcium; mitochondrial calcium binding eventually reaches an inactivating threshold that forces glycolytic lactic acid production and begins abnormal calcification in mitochondria, creating a vicious cycle of cellular excitation, energy inhibition, inflammation, fibrosis, and gross soft-tissue calcification.
-- **First Asserted:** `1995–2007` (date_range) — Earliest Wayback verified in diabetes (latest ref: 1995, copyright: 2006, Wayback: 2007-12-29); also asserted in 1 other article(s).
-- **Citation Status:** `mixed` (15 Peat-cited source(s) across 2 article(s))
+- **First Asserted:** `1995–2007` (date_range) — Earliest Wayback verified in diabetes (latest ref: 1995, copyright: 2006, Wayback: 2007-12-29); also asserted in 5 other article(s).
+- **Citation Status:** `mixed` (21 Peat-cited source(s) across 6 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
@@ -49,24 +53,58 @@ tags:
 - [[SRC-1447 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
 - [[SRC-1448 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
 - [[SRC-1451 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
+- [[SRC-2049 - Unknown (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[osteoporosis]])
 - [[SRC-0758 - Ramsey-Goldman (2001)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[calcium]])
 - [[SRC-0759 - Hans (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[calcium]])
 - [[SRC-1449 - F (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
+- [[SRC-2050 - Gajdusek (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[osteoporosis]])
 - [[SRC-1450 - Unknown (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
+- [[SRC-2048 - Unknown (1996)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[osteoporosis]])
+- [[SRC-2743 - R (2000)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
+- [[SRC-2744 - Hu (2000)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
+- [[SRC-2742 - Heys (2008)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[adaptive-substance]] (¶43, `asserted_bare`)
+> In extreme physiological states, such as epilepsy or malignant hyperthermia, nerves or muscles become incapable of relaxing. Insomnia and muscle cramps are milder degrees of a defective relaxation process. Excitoxicity and inflammation describe less generalized cases of a similar process, in which there is an imbalance between excitation and the restorative ability to stop the excitation. Prolonged excitation, resulting in excessive fatigue, can cause a cell to disintegrate, in the process of cell death called apoptosis, "falling away."
+- *Local mechanism phrasing:* When restorative cellular inhibition fails, prolonged excitation produces fatigue leading to cramps, seizures, excitotoxicity, inflammation, apoptotic disintegration, or loss of orderly tissue quiescence; CO2 and progesterone restore cellular inhibition.
+- *Attribution note:* Unified excitation-relaxation pathology model asserted without citation.
+
 #### [[calcium]] (¶4, `bibliography_inferred`)
 > When cells are excited, stressed, or de-energized, they lose magnesium and potassium, and take up sodium and calcium. The mitochondria can bind a certain amount of calcium during stress, but accumulating calcium can reach a point at which it inactivates the mitochondria, forcing cells to increase their inefficient glycolytic energy production, producing an excess of lactic acid. Abnormal calcification begins in the mitochondria. When cells are stressed or dying, they take up calcium, which tends to excite the cells at the same time that it inhibits their energy production, intensifying their stress. A cramp or a seizure is an example of uncontrolled cellular excitation. Prolonged excitation and stress contribute to tissue inflammation and fibrosis. Gross calcification generally follows the fibrosis that is produced by inflammation.
 - *Local mechanism phrasing:* Stressed or de-energized cells lose intracellular magnesium and potassium and take up sodium and calcium; mitochondrial calcium binding eventually reaches an inactivating threshold that forces glycolytic lactic acid production and begins abnormal calcification in mitochondria, creating a vicious cycle of cellular excitation, energy inhibition, inflammation, fibrosis, and gross soft-tissue calcification.
 - *Attribution note:* No inline citation in prose, but bibliography refs 18 (Fujita 1985), 20 (Fujita 1991), and 52 (Proschek & Jasmin 1982, linking abnormal calcium influx, mitochondrial respiratory impairment, and cardiac degeneration) directly support stress/disease-linked mitochondrial calcium overload and soft-tissue calcification.
+
+#### [[cataracts-water-energy-light-aging]] (¶19, `explicitly_cited`)
+> The failing heart muscle, unable to relax fully, becomes harder as its water content increases, and cancer cells, locked into a contracted excited state, become stiffer as their water content increases. Similarly, cataracts have been described as more rigid than normal lens tissue (Heys and Truscott, 2008; Hu, et al., 2000), yet their water content is higher (Racz, et al., 2000). Along with the increased water, the stressed cells take up very large amounts of calcium, and sodium increases while potassium decreases.
+- *Local mechanism phrasing:* Energy depletion and excitation cause cells to lose K and Mg while taking up water, Na, Pi, and Ca, locking cells into a stiff contracted state and activating proteolysis.
+- *Attribution note:* Explicitly cites Heys & Truscott 2008 [21], Hu et al. 2000 [49], and Racz et al. 2000 [37] for cataract stiffness and hydration; parallel heart/cancer comparison asserted bare.
 
 #### [[diabetes]] (¶13, `asserted_bare`)
 > Now we know that cell death from a great variety of causes involves the cell's absorption of increased amounts of calcium. Simply the lack of energy increases the amount of calcium in a cell, and stimulation or excitation does the same, creating or exaggerating a deficiency of energy.
 - *Local mechanism phrasing:* Lack of cellular energy and excessive stimulation cause intracellular calcium and sodium accumulation (alongside mobilized fatty acids damaging mitochondria and potentially forming insoluble calcium soaps), producing stiff heart/vascular muscles, rigid blood cells, vascular calcification, and concurrent skeletal bone loss.
 - *Attribution note:* General cellular-calcium thesis stated directly; Meerson, Garnier et al. (1995, ref 17), and bone/vascular calcification refs in adduced_evidence.
 
+#### [[eclampsia]] (¶27, `asserted_bare`)
+> When a muscle is fatigued, it swells, taking up sodium and water, and it is likely to become sore. Energy depletion causes any cell to take up water and sodium, and to lose potassium. An abnormal excess of potassium in the blood, especially when sodium is low, affects nerve, muscle, and secretory cells; a high level of potassium can stop the heart, for example. Cellular energy can be depleted by a combination of work, insufficient food or oxygen, or a deficiency of the hormones needed for energy production. When the swelling happens suddenly, the movement of water and sodium from the blood plasma into cells decreases the volume of blood, while the quantity of red cells remains the same, making the blood more viscous.
+- *Local mechanism phrasing:* Depleting cellular energy causes cells (such as fatigued muscle) to take up water and sodium while losing potassium into blood, contracting plasma volume relative to red cells (raising viscosity) and risking hyperkalemic disruption of nerve, muscle, cardiac, and secretory cells.
+- *Attribution note:* Biophysical mechanism asserted without citation.
+
+#### [[osteoporosis]] (¶18, `bibliography_inferred`)
+> For example, healthy high energy metabolism requires the exclusion of most calcium from cells, and when calcium enters the stimulated or deenergized cell, it is likely to trigger a series of reactions that lower energy production, interfering with oxidative metabolism.
+- *Local mechanism phrasing:* Healthy high-energy oxidative metabolism excludes calcium from cells; respiratory limitations or cellular de-energization allow calcium influx that further inhibits oxidative metabolism and initiates pathological calcification inside damaged mitochondria (e.g., heart, kidneys, arteries, and hypoxic fetal/newborn pituitaries).
+- *Attribution note:* No inline citation in p18; supported across this article by explicitly cited Groisman et al. (ref 18 in p1, fetal/newborn pituitary calcifications) and uncited bottom ref 28 (Etcharry et al. 1995: basal ganglia calcification / Fahr's disease associated with mitochondrial myopathy; Danielsen et al. 1996: aortic calcification).
+
 ### Adduced Evidence & Single-Study Citations Collapsed Under This Thesis
+#### [[adaptive-substance]] (¶43, `asserted_bare`)
+> Sensitivity, the ability to respond appropriately to the environment, is probably a missing factor in the development of a tumor. The ability to become quiescent, to quietly participate in the ensemble of cells, is an essential feature of the sensitivity and responsiveness of the cells of complex organisms. The factors that support organized appropriate functioning are the factors that help cells to inhibit the excitatory state.
+- *Attribution note:* Asserted without citation.
+
+#### [[adaptive-substance]] (¶47, `asserted_bare`)
+> Progesterone is another very general agent of restorative inhibition.
+- *Attribution note:* Asserted without citation.
+
 #### [[calcium]] (¶1, `bibliography_inferred`)
 > Inflammation leads to excessive uptake of calcium by cells, and is a factor in obesity, depression, and the degenerative diseases.
 - *Local mechanism phrasing:* Inflammation drives excessive intracellular calcium uptake, contributing to metabolic, mood, and degenerative disorders.
@@ -109,3 +147,21 @@ tags:
 #### [[diabetes]] (¶18, `bibliography_inferred`)
 > Increased entry of calcium into cells is complexly related to increased exposure to unsaturated fatty acids, decreased energy, and lipid peroxidation. Osteoporosis, calcification of soft tissues and high blood pressure are promoted by multiple stresses, hypothyroidism, and magnesium deficiency.
 - *Attribution note:* Bottom bibliography includes Kahn & Song (1995, ref 29: insulin lowering vascular smooth muscle Ca2+ influx).
+
+#### [[osteoporosis]] (¶1, `explicitly_cited`)
+> During pregnancy, a woman's ability to retain dietary calcium and iron increases, and the baby seems to be susceptible to overloading. A normal baby doesn't need dietary iron for several months, as it uses the iron stored in its tissue, and recently it has been reported that normal fetuses and babies may have calcified pituitary glands. Pituitary cell death is sometimes seen with the concretions. (Groisman, et al.) Presumably, the calcification is resorbed as the baby grows. This is reminiscent of the "age pigment" that can be found in newborns, representing fetal stress from hypoxia, since that too disappears shortly after birth. Iron overload, age pigment, and calcification of soft tissues are so commonly associated with old age, that it is important to recognize that the same cluster occurs at the other extreme of (young) age, and that respiratory limitations characterize both of these periods of life.
+- *Local mechanism phrasing:* Respiratory limitations (fetal hypoxia and aging respiratory decline) produce the shared triad of iron overload, lipofuscin, and soft-tissue calcification.
+- *Attribution note:* Explicitly cites Groisman et al. (ref 18, Human Pathology 1996: calcified concretions in anterior pituitary of fetuses and newborns); newborn iron/age-pigment claims asserted bare.
+
+#### [[osteoporosis]] (¶18, `asserted_bare`)
+> In the heart and kidneys, the mitochondria (rich in copper-enzymes) are often the location showing the earliest calcification, for example when magnesium is deficient.
+- *Attribution note:* Asserted without citation.
+
+#### [[osteoporosis]] (¶20, `explicitly_cited`)
+> In brain degeneration, the regions that sometimes accumulate aluminum, will accumulate other metals instead, if they predominate in the environment; calcium is found in this part of the brain in some of the Pacific regions studied by Gajdusek.
+- *Attribution note:* Names Gajdusek inline without a bottom bibliography entry.
+
+#### [[osteoporosis]] (¶21, `bibliography_inferred`)
+> Since damaged mitochondria are known to start the process of pathological calcification in the heart and kidneys, it probably occurs in other tissues that are respiratorily stressed.
+- *Local mechanism phrasing:* Mitochondrial respiratory damage initiates soft-tissue calcification.
+- *Attribution note:* Matches uncited bottom ref 28 (Etcharry et al. 1995: Fahr's disease basal ganglia calcification associated with mitochondrial myopathy).

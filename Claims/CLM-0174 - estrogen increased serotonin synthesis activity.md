@@ -12,15 +12,18 @@ own_source_contradiction_count: 0
 evidence_scope: null
 confidence: null
 timing_vs_field: null
-first_asserted_date: 2000–2007
+first_asserted_date: 2000–2006
 date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 5
-cited_source_count: 10
+article_count: 8
+cited_source_count: 12
 articles:
+  - "[[aging-estrogen-progesterone]]"
+  - "[[autonomic-systems]]"
   - "[[cancer-progesterone]]"
+  - "[[ms]]"
   - "[[osteoporosis-aging]]"
   - "[[serotonin-depression-aggression]]"
   - "[[serotonin-disease-aging-inflammation]]"
@@ -35,18 +38,20 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Estrogen upregulates rate-limiting serotonin synthesis enzymes (tryptophan hydroxylase), inhibits serotonin degradation by MAO-A, and activates mast cells to release serotonin and histamine.
-- **First Asserted:** `2000–2007` (date_range) — Earliest Wayback verified in cancer-progesterone (latest ref: 2006, copyright: 2006, Wayback: 2007-12-29); also asserted in 4 other article(s).
-- **Citation Status:** `mixed` (10 Peat-cited source(s) across 5 article(s))
+- **First Asserted:** `2000–2006` (date_range) — Earliest Wayback verified in aging-estrogen-progesterone (latest ref: 2000, copyright: 2006, Wayback: 2006-08-10); also asserted in 7 other article(s).
+- **Citation Status:** `mixed` (12 Peat-cited source(s) across 8 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
 ## Peat's Cited Sources
 - [[SRC-0266 - Eidelman (1978)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[thyroid-insanities]])
 - [[SRC-0280 - Vaccari (1981)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[thyroid-insanities]])
-- [[SRC-0279 - Luine (1983)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[thyroid-insanities]])
+- [[SRC-0279 - Luine (1983)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[thyroid-insanities]]) — Directly supports estrogen-induced decreases in MAO-A activity in specific rat hypothalamic subregions (PVE, VMN, Ar-ME), but does not measure serotonin concentrations, tryptophan hydroxylase expression, histamine, or mast cell activation.
 - [[SRC-0278 - Ichida (1984)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[thyroid-insanities]])
-- [[SRC-0277 - Youdim (1989)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[thyroid-insanities]])
+- [[SRC-0277 - Youdim (1989)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[thyroid-insanities]]) — Supports ~50% inhibition of endothelial MAO-A in bovine adrenal medullary endothelial cells by 17-alpha-estradiol (note: the 17-alpha stereoisomer rather than principal endogenous 17-beta-estradiol), but does not test tryptophan hydroxylase, serotonin levels/release, histamine, or mast cells.
+- [[SRC-2569 - Skaper (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[ms]])
 - [[SRC-0042 - Di (1983)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
+- [[SRC-3654 - Jaiswal (1996)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[autonomic-systems]])
 - [[SRC-0034 - Bethea (2000)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `supports`, in [[serotonin-disease-aging-inflammation]]) — Directly demonstrates that estradiol (and conjugated equine estrogens) strongly increases dorsal raphe TPH protein mass (4- to 6-fold) in ovariectomized macaques, expanding enzymatic capacity for central serotonin synthesis. | Directly demonstrates a 4- to 6-fold upregulation of dorsal raphe tryptophan hydroxylase (TPH) protein mass after 28-day estradiol administration in ovariectomized macaques.
 - [[SRC-0033 - Berman (2006)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[serotonin-disease-aging-inflammation]]) — Observed higher TPH-1 mRNA and protein in mouse trigeminal ganglia at high-estrogen proestrus versus diestrus, consistent with ovarian-cycle regulation, but 24-hour physiological 17beta-estradiol failed to increase TPH protein in primary rat trigeminal cultures and actual serotonin synthesis/activity was not measured.
 - [[SRC-0068 - Hiroi (2006)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `supports`, in [[serotonin-disease-aging-inflammation]]) — Directly shows that two-week estrogen administration increases TPH2 mRNA expression in discrete rat midbrain raphe subregions, increasing transcriptional capacity for central serotonin synthesis (with subregion-specific behavioral correlates including lower anxiety in caudal DRN). | Directly demonstrates selective estrogen-induced upregulation of TPH2 mRNA (the brain-specific rate-limiting serotonin synthesis enzyme) in mid-ventromedial/caudal DRN and caudal MRN of ovariectomized rats.
@@ -54,10 +59,25 @@ tags:
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[aging-estrogen-progesterone]] (¶37, `asserted_bare`)
+> Estrogen increases, and acts through, the inflammatory mediators, serotonin and histamine, to increase vascular leakiness, at the same time that it causes cells to take up water and calcium. The formation of lactic acid, in place of carbon dioxide, tends to coordinate these effects.
+- *Local mechanism phrasing:* Estrogen elevates and acts through inflammatory serotonin and histamine to increase vascular permeability and cellular water/calcium uptake, coordinated by lactic acid replacing carbon dioxide.
+- *Attribution note:* Mechanistic synthesis asserted without citation in p37.
+
+#### [[autonomic-systems]] (¶33, `explicitly_cited`)
+> Estrogen is the most potent of these hormones in causing the cells to release histamine.
+- *Local mechanism phrasing:* Estradiol both increases mast cell abundance throughout the ovarian complex and potently triggers mast-cell degranulation releasing histamine across hilum, medulla, bursa, and cortex.
+- *Attribution note:* Directly follows the inline citation to Jaiswal and Krishna (1996) in the preceding sentence, matching embedded reference in body_paragraphs[63] (duplicated at [212]; parsed references array is empty).
+
 #### [[cancer-progesterone]] (¶44, `asserted_bare`)
 > Another enzyme system that affects the body's reactions to stress and modifies processes of inflammation and growth, the monoamino-oxidases, is affected oppositely by estrogen and progesterone. Estrogen's effects are partly mediated by increased formation of serotonin, progesterone's, by decreasing it. Histamine is another promoter of inflammation that is increased by estrogen, decreased by progesterone.
 - *Local mechanism phrasing:* Estrogen alters monoamine oxidase activity to increase serotonin formation and also elevates pro-inflammatory histamine.
 - *Attribution note:* Asserted directly without citation in this essay.
+
+#### [[ms]] (¶32, `bibliography_inferred`)
+> Estrogen causes mast cells to release their inflammatory mediators, and it causes platelets to aggregate, releasing their serotonin.
+- *Local mechanism phrasing:* Estrogen stimulates mast cell degranulation of histamine/serotonin and induces platelet aggregation releasing serotonin.
+- *Attribution note:* Supported in bibliography by Skaper et al. 1996 (ref 56, 17-beta-estradiol synergizing with myelin basic protein in mast cell-associated neuronal injury).
 
 #### [[osteoporosis-aging]] (¶1, `asserted_bare`)
 > Estrogen increases serotonin, which besides promoting the secretion of prolactin, also stimulates the production of parathyroid hormone and cortisol, both of which remove calcium from bone, and contribute to the calcification of blood vessels.
@@ -79,6 +99,10 @@ tags:
 - *Attribution note:* Matched to bottom references [10] (Youdim 1989), [12] (Luine & Rhodes 1983), and [13] (Vaccari 1981) on estradiol inhibition of MAO, plus [9] (Eidelman 1978) and [11] (Ichida 1984) on estradiol potentiating vascular/uterine serotonin responses.
 
 ### Adduced Evidence & Single-Study Citations Collapsed Under This Thesis
+#### [[ms]] (¶14, `vague_attribution`)
+> Recently well publicized articles have suggested that estrogen protects the brain (even against stroke!) because it increases serotonin and NO.
+- *Attribution note:* Refers vaguely to 'recently well publicized articles'.
+
 #### [[serotonin-depression-aggression]] (¶17, `asserted_bare`, collapsed from `CLM-0068`)
 > Estrogen activates mast cells to release histamine and serotonin
 - *Attribution note:* Asserted bare without citation.

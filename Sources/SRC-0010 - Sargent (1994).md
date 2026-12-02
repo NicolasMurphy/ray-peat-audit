@@ -15,7 +15,7 @@ resolution_method: pubmed
 retrieval_status: pending
 dependent_claim_count: 2
 sole_source_claim_count: 0
-listed_in_article_count: 2
+listed_in_article_count: 3
 tags:
   - ray-peat-audit
   - source
@@ -31,12 +31,14 @@ tags:
 - **URL:** https://pubmed.ncbi.nlm.nih.gov/8001650/
 - **Retrieval Status:** `pending` (resolved via `pubmed`)
 - **Language / Region:** eng / Standard
-- **Citation Graph Centrality:** `2` dependent claims (`0` sole-source), listed in `2` article(s)
+- **Citation Graph Centrality:** `2` dependent claims (`0` sole-source), listed in `3` article(s)
 
 ## Dependent Claims
 - [[CLM-0011 - serotonin proinflammatory mediator promotes inflammation]] (`bibliography_inferred`, fidelity: `pending`, in [[thyroid-insanities]])
 - [[CLM-0101 - platelet derived serotonin vasoconstriction vasospasm blood clotting]] (`bibliography_inferred`, fidelity: `pending`, in [[thyroid-insanities]])
+- [[CLM-0101 - platelet derived serotonin vasoconstriction vasospasm blood clotting]] (`bibliography_inferred`, fidelity: `pending`, in [[intelligence]])
 
 ## Raw Citations in Peat's Articles
+- [[intelligence]] (ref #37): Eur J Pharmacol 1994 Aug 11;261(1-2):25-32. The effect of alpha 2-adrenoceptor antagonists in isolated globally ischemic rat hearts. Sargent CA, Dzwonczyk S, Grover G.J. "The alpha 2-adrenoceptor antagonist, yohimbine, has been reported to protect hypoxic myocardium. Yohimbine has several other activities, including 5-HT receptor antagonism, at the concentrations at which protection was found." "Pretreatment with yohimbine (1-10 microM) caused a concentration-dependent increase in reperfusion left ventricular developed pressure and a reduction in end diastolic pressure and lactate dehydrogenase release. The structurally similar compound rauwolscine (10 microM) also protected the ischemic myocardium. In contrast, idozoxan (0.3-10 microM) or tolazoline (10 microM) had no protective effects. The cardioprotective effects of yohimbine were partially reversed by 30 microM 5-HT. These results indicate that the mechanism for the cardioprotective activity of yohimbine may involve 5-HT receptor antagonistic activity."
 - [[serotonin-depression-aggression]] (ref #10): Eur J Pharmacol 1994 Aug 11;261(1-2):25-32. The effect of alpha 2-adrenoceptor antagonists in isolated globally ischemic rat hearts. Sargent CA, Dzwonczyk S, Grover G.J. "The alpha 2-adrenoceptor antagonist, yohimbine, has been reported to protect hypoxic myocardium. Yohimbine has several other activities, including 5-HT receptor antagonism, at the concentrations at which protection was found." "Pretreatment with yohimbine (1-10 microM) caused a concentration-dependent increase in reperfusion left ventricular developed pressure and a reduction in end diastolic pressure and lactate dehydrogenase release. The structurally similar compound rauwolscine (10 microM) also protected the ischemic myocardium. In contrast, idozoxan (0.3-10 microM) or tolazoline (10 microM) had no protective effects. The cardioprotective effects of yohimbine were partially reversed by 30 microM 5-HT. These results indicate that the mechanism for the cardioprotective activity of yohimbine may involve 5-HT receptor antagonistic activity."
 - [[thyroid-insanities]] (ref #76): Eur J Pharmacol 1994 Aug 11;261(1-2):25-32. The effect of alpha 2-adrenoceptor antagonists in isolated globally ischemic rat hearts. Sargent CA, Dzwonczyk S, Grover GJ. "The alpha 2-adrenoceptor antagonist, yohimbine, has been reported to protect hypoxic myocardium. Yohimbine has several other activities, including 5-HT receptor antagonism, at the concentrations at which protection was found." "The cardioprotective effects of yohimbine were partially reversed by 30 microM 5-HT. These results indicate that the mechanism for the cardioprotective activity of yohimbine may involve 5-HT receptor antagonistic activity."

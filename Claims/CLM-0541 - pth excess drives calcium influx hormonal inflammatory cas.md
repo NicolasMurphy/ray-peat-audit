@@ -17,11 +17,13 @@ date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 2
-cited_source_count: 25
+article_count: 4
+cited_source_count: 35
 articles:
   - "[[calcium]]"
   - "[[glucose-sucrose-diabetes]]"
+  - "[[milk]]"
+  - "[[phosphate-activation-aging]]"
 tags:
   - ray-peat-audit
   - claim
@@ -32,8 +34,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Calcium or magnesium deficiency (and estrogen/serotonin-elevated prolactin) triggers PTH secretion, which removes calcium from bone, drives intracellular calcium accumulation, elevates platelet calcium, and mutually stimulates IL-6 and serotonin secretion to promote inflammatory tissue fibrosis, erythropoietic/marrow anemia, hypercoagulation, polyuric dehydration, neuromuscular paralysis, and antimetabolic aging/diabetes.
-- **First Asserted:** `2002–2010` (date_range) — Earliest Wayback verified in calcium (latest ref: 2002, copyright: 2006, Wayback: 2010-01-10); also asserted in 1 other article(s).
-- **Citation Status:** `mixed` (25 Peat-cited source(s) across 2 article(s))
+- **First Asserted:** `2002–2010` (date_range) — Earliest Wayback verified in calcium (latest ref: 2002, copyright: 2006, Wayback: 2010-01-10); also asserted in 3 other article(s).
+- **Citation Status:** `mixed` (35 Peat-cited source(s) across 4 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
@@ -62,7 +64,17 @@ tags:
 - [[SRC-0787 - Gregory (2000)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[calcium]])
 - [[SRC-0788 - Konecna (2000)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[calcium]])
 - [[SRC-0786 - Unknown (2002)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[calcium]])
+- [[SRC-3728 - Kato (2002)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[milk]])
+- [[SRC-3732 - Zaitsu (2007)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[milk]])
+- [[SRC-3735 - Sabbatini (2002)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[milk]])
+- [[SRC-3733 - Costa-Hong (2007)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[milk]])
 - [[SRC-1344 - Unknown (2008)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[glucose-sucrose-diabetes]])
+- [[SRC-3731 - Soilu-H (2008)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[milk]])
+- [[SRC-3734 - Esposito (2008)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[milk]])
+- [[SRC-3729 - Ahlstr (2009)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[milk]])
+- [[SRC-3730 - Hjelmesaeth (2009)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[milk]])
+- [[SRC-3511 - Unknown (2011)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[phosphate-activation-aging]])
+- [[SRC-3512 - Yuan (2012)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[phosphate-activation-aging]])
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
@@ -75,6 +87,16 @@ tags:
 > In a vitamin D deficiency, or a calcium deficiency, the parathyroid hormone increases, and this hormone can contribute to many inflammatory and degenerative processes, including diabetes. Consuming enough calcium and vitamin D to keep the parathyroid hormone suppressed is important to protect against the degenerative conditions.
 - *Local mechanism phrasing:* Calcium or vitamin D deficiency elevates PTH, which acts lipolytically to raise circulating free fatty acids that suppress cellular metabolism and impair glucose utilization.
 - *Attribution note:* Bottom bibliography includes Kumar et al. (1994, ref 18) showing impaired glucose tolerance and insulin insensitivity in primary hyperparathyroidism; Kuwabara (2008) cited explicitly in adduced_evidence.
+
+#### [[milk]] (¶30, `bibliography_inferred`)
+> If dietary calcium isn't sufficient, causing blood calcium to decrease, the PTH increases, and removes calcium from bones to maintain a normal amount in the blood. PTH has many other effects, contributing to inflammation, calcification of soft tissues, and decreased respiratory energy production.
+- *Local mechanism phrasing:* Insufficient dietary calcium lowers blood calcium and raises PTH, which resorbs bone, promotes soft-tissue calcification, suppresses mitochondrial respiratory energy production, activates nitric oxide synthase (increasing vascular leakiness in MS), and triggers mast-cell release of histamine and serotonin (which along with nitric oxide reciprocally elevate PTH).
+- *Attribution note:* Kato et al. (2002, ref 23) in bottom bibliography demonstrates decreased bone mineral density (and secondary estrogen rise) from a calcium-deficient diet in aged male rats; PTH's soft-tissue calcification and respiratory-energy effects are asserted without inline pointer.
+
+#### [[phosphate-activation-aging]] (¶0, `explicitly_cited`)
+> Lowering the amount of phosphate in the blood allows the parathyroid hormone to decrease. While the parathyroid hormone also prevents phosphate reabsorption by the kidneys, it causes mast cells to release serotonin (and serotonin increases the kidneys' reabsorption of phosphate), and possibly has other pro-inflammatory effects. For example, deleting the PTH gene compensates for the harmful (accelerated calcification and osteoporosis) effects of deleting the klotho gene, apparently by preventing the increase of osteopontin (Yuan, et al., 2012).
+- *Local mechanism phrasing:* Although PTH promotes renal phosphaturia, it stimulates mast cells to release serotonin (which reversely increases renal phosphate reabsorption) and drives pro-inflammatory osteopontin elevation, causing calcification and osteoporosis—evidenced by PTH deletion rescuing Klotho-knockout skeletal and calcification pathology.
+- *Attribution note:* Explicitly cites Yuan et al. (2012, ref 61, PTH deletion rescuing Klotho-/- mice via lower osteopontin); pro-inflammatory PTH effects supported in bibliography by Emam et al. (2011, ref 17, inflammatory biomarkers in primary hyperparathyroidism).
 
 ### Adduced Evidence & Single-Study Citations Collapsed Under This Thesis
 #### [[calcium]] (¶4, `bibliography_inferred`)
@@ -106,3 +128,22 @@ tags:
 > The contribution of PTH to inflammation and degeneration is just being acknowledged (e.g., Kuwabara, 2008), but the mechanism undoubtedly involves the fact that it is lipolytic, increasing the concentration of free fatty acids that suppress metabolism and interfere with the use of glucose.
 - *Local mechanism phrasing:* PTH stimulates lipolysis, raising free fatty acids that suppress cellular metabolism and block glucose utilization.
 - *Attribution note:* Explicitly cites Kuwabara (2008, ref 20).
+
+#### [[milk]] (¶33, `explicitly_cited`)
+> The "metabolic syndrome," that involves diabetes, hypertension, and obesity, is associated with high PTH (Ahlstr'm, et al., 2009; Hjelmesaeth, et al., 2009).
+- *Attribution note:* Explicitly cites Ahlstr'm et al. (2009, ref 3) and Hjelmesaeth et al. (2009, ref 20).
+
+#### [[milk]] (¶35, `explicitly_cited`)
+> Multiple sclerosis relapses consistently occur at times of high PTH, and remissions consistently occur at times of low PTH (Soilu-H'nninen, et al., 3008). PTH increases the activity of nitric oxide synthase, and nitric oxide is a factor in the vascular leakiness that is so important in MS.
+- *Local mechanism phrasing:* PTH increases nitric oxide synthase activity, raising nitric oxide and driving vascular leakiness central to MS lesions.
+- *Attribution note:* Explicitly cites Soilu-H'nninen et al. (2008, ref 33; year misprinted as '3008' in body text).
+
+#### [[milk]] (¶39, `bibliography_inferred`)
+> PTH (like estrogen) causes mast cells to release promoters of inflammation, including histamine and serotonin. Serotonin and nitric oxide contribute to increasing PTH secretion.
+- *Local mechanism phrasing:* Positive feedback loop in which PTH (like estrogen) triggers mast-cell histamine/serotonin release, and serotonin and nitric oxide further stimulate PTH secretion.
+- *Attribution note:* Supported for estradiol-induced mast-cell activation via calcium influx by Zaitsu et al. (2007, ref 43) in bottom bibliography.
+
+#### [[milk]] (¶40, `explicitly_cited`)
+> Removal of the parathyroid gland has reduced heart problems and mortality (Costa-Hong, et al., 2007) and insomnia (Esposito, et al., 2008; Sabbatini, et al., 2002) in people with kidney disease and excess PTH.
+- *Local mechanism phrasing:* Surgical elimination of excess PTH relieves PTH-driven cardiovascular injury and sleep disruption.
+- *Attribution note:* Explicitly cites Costa-Hong et al. (2007, ref 9), Esposito et al. (2008, ref 14), and Sabbatini et al. (2002, ref 32).

@@ -13,7 +13,7 @@ language: null
 region_note: null
 resolution_method: pubmed_checked_miss
 retrieval_status: pending
-dependent_claim_count: 1
+dependent_claim_count: 2
 sole_source_claim_count: 0
 listed_in_article_count: 0
 tags:
@@ -30,9 +30,10 @@ tags:
 - **Identifiers:** PMID `none` | DOI `none` | PMCID `none`
 - **URL:** _Unresolved_
 - **Retrieval Status:** `pending` (resolved via `pubmed_checked_miss`)
-- **Citation Graph Centrality:** `1` dependent claims (`0` sole-source), listed in `0` article(s)
+- **Citation Graph Centrality:** `2` dependent claims (`0` sole-source), listed in `0` article(s)
 
 ## Dependent Claims
 - [[CLM-0488 - blood lipids saturated fat cholesterol no causal cvd]] (`explicitly_cited`, fidelity: `pending`, in [[sugar-issues]])
+- [[CLM-0655 - hypothyroidism respiratory defect drives infections athero]] (`explicitly_cited`, fidelity: `pending`, in [[coronaryprogesterone]])
 
 ## Raw Citations in Peat's Articles

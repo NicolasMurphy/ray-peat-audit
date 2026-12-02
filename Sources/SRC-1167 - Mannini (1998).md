@@ -35,6 +35,7 @@ tags:
 
 ## Dependent Claims
 - [[CLM-0450 - pufa promote cancer metastasis sfa stearate resist cancer]] (`bibliography_inferred`, fidelity: `pending`, in [[fishoil]])
+- [[CLM-0450 - pufa promote cancer metastasis sfa stearate resist cancer]] (`explicitly_cited`, fidelity: `pending`, in [[fats-degeneration3]])
 
 ## Raw Citations in Peat's Articles
 - [[fishoil]] (ref #36): Clin Exp Metastasis 1998 Jul;16(5):407-14. Diminution of the development of experimental metastases produced by murine metastatic lines in essential fatty acid-deficient host mice. Mannini A, Calorini L, Mugnai G, Ruggieri S.

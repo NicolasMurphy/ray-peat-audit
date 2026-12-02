@@ -12,14 +12,15 @@ own_source_contradiction_count: 0
 evidence_scope: null
 confidence: null
 timing_vs_field: null
-first_asserted_date: 2000–2012
+first_asserted_date: 1995–2007
 date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
-citation_rollup: always_bare
-article_count: 1
+citation_rollup: vague_only
+article_count: 2
 cited_source_count: 0
 articles:
+  - "[[menopause]]"
   - "[[serotonin-depression-aggression]]"
 tags:
   - ray-peat-audit
@@ -31,8 +32,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Estrogen elevates serotonergic signaling and lowers body temperature, both of which impair learning consolidation.
-- **First Asserted:** `2000–2012` (date_range) — Cites Boston Globe May 2000 & FDA Sarafem approval Jul 2000 (hard floor, likely ~2000 newsletter); posted ©2012, Wayback first capture 2012-06-13 (hard web ceiling).
-- **Citation Status:** `always_bare` (0 Peat-cited source(s) across 1 article(s))
+- **First Asserted:** `1995–2007` (date_range) — Earliest Wayback verified in menopause (latest ref: 1995, copyright: 2006, Wayback: 2007-12-29); also asserted in 1 other article(s).
+- **Citation Status:** `vague_only` (0 Peat-cited source(s) across 2 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `not_applicable` (`0` contradicting source(s))
 
@@ -41,6 +42,11 @@ tags:
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[menopause]] (¶10, `vague_attribution`)
+> It was established in the 1950s that estrogen "erases" memories in well trained animals. I suppose that acute effect is related to the chronic toxicity that leads to cell death.
+- *Local mechanism phrasing:* Acute memory-erasing effect is proposed to be linked to estrogen's chronic neurotoxicity leading to neuronal cell death.
+- *Attribution note:* Refers vaguely to 'established in the 1950s' without citation.
+
 #### [[serotonin-depression-aggression]] (¶23, `asserted_bare`)
 > these effects help to explain the long-observed interference of estrogen with learning.
 - *Local mechanism phrasing:* Estrogen increases serotonergic activity and lowers body temperature, both of which impair learning consolidation.

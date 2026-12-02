@@ -12,14 +12,15 @@ own_source_contradiction_count: 0
 evidence_scope: null
 confidence: null
 timing_vs_field: null
-first_asserted_date: 1999–2009
+first_asserted_date: 1999–2007
 date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 2
-cited_source_count: 16
+article_count: 3
+cited_source_count: 18
 articles:
+  - "[[altitude-mortality]]"
   - "[[lactate]]"
   - "[[mitochondria-mortality]]"
 tags:
@@ -32,8 +33,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Loss of mitochondrial oxidative respiration (potentially caused by excess lactic acid) reverts cells to a primitive glycolytic state prior to subsequent genetic mutations, while lactate activates catabolic wasting pathways in cachexia.
-- **First Asserted:** `1999–2009` (date_range) — Earliest Wayback verified in lactate (latest ref: 2008, copyright: 2006, Wayback: 2009-08-03); also asserted in 1 other article(s).
-- **Citation Status:** `mixed` (16 Peat-cited source(s) across 2 article(s))
+- **First Asserted:** `1999–2007` (date_range) — Earliest Wayback verified in altitude-mortality (latest ref: 1999, copyright: 2006, Wayback: 2007-10-18); also asserted in 2 other article(s).
+- **Citation Status:** `mixed` (18 Peat-cited source(s) across 3 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
@@ -53,10 +54,17 @@ tags:
 - [[SRC-0639 - Otto (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[lactate]])
 - [[SRC-0971 - W (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[lactate]])
 - [[SRC-0972 - Albert (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[lactate]])
+- [[SRC-4068 - Harry (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[altitude-mortality]])
 - [[SRC-0970 - Otto (1920)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[lactate]])
+- [[SRC-4067 - Mothersill (1983)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[altitude-mortality]])
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[altitude-mortality]] (¶29, `explicitly_cited`)
+> The presence of lactic acid, which indicates stress or defective respiration, interferes with energy metabolism in ways that tend to be self-promoting. Harry Rubins experiments demonstrated that cells become cancerous before genetic changes appear. The mere presence of lactic acid can make cells more susceptible to the transformation into cancer cells. (Mothersill, et al., 1983.) The implications of this for the increased susceptibility to cancer during stress, and for the increased resistance to cancer at high altitude, are obvious.
+- *Local mechanism phrasing:* Respiratory impairment and lactic acid accumulation alter cellular redox/energetic state to induce malignant transformation prior to chromosomal/genetic changes.
+- *Attribution note:* Explicitly cites Mothersill et al. 1983 [1] (5 mM lactate increases radiation transformation 3-to-10-fold) and Harry Rubin inline (absent from bottom bibliography).
+
 #### [[lactate]] (¶10, `bibliography_inferred`)
 > The presence of lactic acid in our tissues is very meaningful, but it is normally treated as only an indicator, rather than as a cause, of biological problems. Its presence in rosacea, arthritis, heart disease, diabetes, neurological diseases and cancer has been recognized, and recently it is being recognized that suppressing it can be curative, after fifty years of denial.
 - *Local mechanism phrasing:* Defective cellular oxygen utilization produces aerobic glycolysis and pathogenic lactic acid, which acts causally (not merely as a biomarker) in cancer and inflammatory/excitatory degenerative diseases; suppressing lactate and restoring oxidative respiration can be curative.

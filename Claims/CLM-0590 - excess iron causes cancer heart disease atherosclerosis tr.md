@@ -17,9 +17,10 @@ date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 1
-cited_source_count: 10
+article_count: 2
+cited_source_count: 12
 articles:
+  - "[[cholesterol-longevity]]"
   - "[[iron-dangers]]"
 tags:
   - ray-peat-audit
@@ -31,8 +32,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Stored excess iron acts as a toxic heavy metal generating destructive free radicals (oxidizing LDL and unsaturated fats into age pigment/lipofuscin), impairing immunity, and supplying an essential growth requirement for cancer cell proliferation.
-- **First Asserted:** `1994–2007` (date_range) — Earliest Wayback verified in iron-dangers (latest ref: 1994, copyright: 2006, Wayback: 2007-12-29).
-- **Citation Status:** `mixed` (10 Peat-cited source(s) across 1 article(s))
+- **First Asserted:** `1994–2007` (date_range) — Earliest Wayback verified in cholesterol-longevity (latest ref: 2005, copyright: 2006, Wayback: 2007-05-01); also asserted in 1 other article(s).
+- **Citation Status:** `mixed` (12 Peat-cited source(s) across 2 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
@@ -47,9 +48,16 @@ tags:
 - [[SRC-1027 - Unknown (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[iron-dangers]])
 - [[SRC-1029 - Unknown (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[iron-dangers]])
 - [[SRC-1032 - Unknown (1984)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[iron-dangers]])
+- [[SRC-2214 - Kirchgessner (1994)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cholesterol-longevity]])
+- [[SRC-2213 - Kiechl (1997)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cholesterol-longevity]])
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[cholesterol-longevity]] (¶20, `explicitly_cited`)
+> The hemolysis which is promoted by polyunsaturated fats and an imbalance of antioxidants and oxidants, releases iron and heme into the blood stream. The incidence of atherosclerosis is increased when the body iron stores are high (Kiechl, et al., 1997), probably because of its role in lipid peroxidation and lipofuscin formation.
+- *Local mechanism phrasing:* Polyunsaturated fats and oxidant/antioxidant imbalance promote erythrocyte hemolysis releasing iron and heme, and high body iron stores catalyze lipid peroxidation and lipofuscin formation driving atherosclerosis.
+- *Attribution note:* Explicitly cites Kiechl et al. 1997 (ref 33, Bruneck study linking body iron stores to carotid atherosclerosis); PUFA effects on erythrocyte osmotic fragility appear in Kirchgessner et al. 1994 (ref 35).
+
 #### [[iron-dangers]] (¶9, `bibliography_inferred`)
 > During aging, our tissues tend to store an excess of iron. There is a remarkably close association between the amount of iron stored in our tissues and the risk of death from cancer, heart disease, or from all causes. This relationship between iron and death rate exists even during childhood, but the curve is downward until the age of 12, and then it rises steadily until death. The shape of this curve, representing the iron burden, is amazingly similar to the curves representing the rate of death in general, and the rate of death from cancer.
 - *Local mechanism phrasing:* Stored excess iron acts as a toxic heavy metal generating destructive free radicals (oxidizing LDL and unsaturated fats into age pigment/lipofuscin), impairing immunity, and supplying an essential growth requirement for cancer cell proliferation.

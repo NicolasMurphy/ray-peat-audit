@@ -12,14 +12,15 @@ own_source_contradiction_count: 0
 evidence_scope: null
 confidence: null
 timing_vs_field: null
-first_asserted_date: 1999–2011
+first_asserted_date: 1999–2008
 date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 2
+article_count: 3
 cited_source_count: 5
 articles:
+  - "[[adaptive-substance]]"
   - "[[co2]]"
   - "[[mitochondria-mortality]]"
 tags:
@@ -32,8 +33,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Intense stressful exercise elevates lactate and free fatty acids and causes oxidative/mtDNA damage, whereas integrated and concentric muscular activity increases carbon dioxide, circulation, and selective mitochondrial restoration without age-related decline.
-- **First Asserted:** `1999–2011` (date_range) — Earliest Wayback verified in co2 (latest ref: 2011, copyright: 2006, Wayback: 2011-02-25); also asserted in 1 other article(s).
-- **Citation Status:** `mixed` (5 Peat-cited source(s) across 2 article(s))
+- **First Asserted:** `1999–2008` (date_range) — Earliest Wayback verified in adaptive-substance (latest ref: 2005, copyright: 2001, Wayback: 2008-01-19); also asserted in 2 other article(s).
+- **Citation Status:** `mixed` (5 Peat-cited source(s) across 3 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
@@ -46,6 +47,11 @@ tags:
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[adaptive-substance]] (¶58, `vague_attribution`)
+> They found that "concentric" contraction, that is, causing the muscle to contract against resistance, improves the muscle's function, without injuring it. (Walking up a mountain causes concentric contractions to dominate in the leg muscles. Walking down the mountain injures the muscles, by stretching them, forcing them to elongate while bearing a load; they call that eccentric contraction.) Old people, who had extensively damaged mitochondrial DNA, were given a program of concentric exercise, and as their muscles adapted to the new activity, their mitochondrial DNA was found to have become normal.
+- *Local mechanism phrasing:* Concentric contraction against resistance stimulates healthy adaptive remodeling that restores normal mitochondrial DNA, whereas eccentric elongation under load mechanically injures muscle fibers.
+- *Attribution note:* Refers to 'Exercise physiologists' and a concentric-exercise mtDNA study in elderly subjects without naming authors or bibliography reference.
+
 #### [[co2]] (¶7, `asserted_bare`)
 > The brain's role in protecting against injury by stress, when it sees a course of action, has a parallel in the differences between concentric (positive, muscle shortening) and eccentric (negative, lengthening under tension) exercise, and also with the differences between innervated and denervated muscles. In eccentric exercise and denervation, less oxygen is used and less carbon dioxide is produced, while lactic acid increases, displacing carbon dioxide, and more fat is oxidized. Prolonged stress similarly decreases carbon dioxide and increases lactate, while increasing the use of fat.
 - *Local mechanism phrasing:* Eccentric (lengthening under tension) muscular work and prolonged stress parallel denervation by decreasing oxygen consumption and CO2 generation while raising lactic acid (which displaces CO2) and fat oxidation, whereas concentric muscle action parallels protective neural control.
@@ -57,6 +63,10 @@ tags:
 - *Attribution note:* No inline citations; bibliography includes Tate et al. (1982, ref 8, exercise-induced alterations of hepatic mitochondria), Vollestad (1995, ref 28, metabolic correlates of fatigue from different exercise types), Sakai et al. (1999, ref 3, acute exercise mtDNA deletions), Taivassalo et al. (1999, ref 4, gene shifting in mitochondrial myopathy), and Manzelmann & Harmon (1987, ref 6, lack of age-dependent changes in rat heart mitochondria).
 
 ### Adduced Evidence & Single-Study Citations Collapsed Under This Thesis
+#### [[adaptive-substance]] (¶59, `asserted_bare`)
+> There are probably the equivalents of constructive "concentric" activity and destructively stressful "eccentric" activity in the brain. For example, "rote learning" is analogous to eccentric muscle contraction, and learning by asking questions is "concentric."
+- *Attribution note:* Speculative neurocognitive analogy asserted without citation.
+
 #### [[mitochondria-mortality]] (¶4, `bibliography_inferred`)
 > Intense exercise damages cells in ways that cumulatively impair metabolism.
 - *Attribution note:* No inline citation; matched to Tate et al. (1982, ref 8) and Vollestad (1995, ref 28).

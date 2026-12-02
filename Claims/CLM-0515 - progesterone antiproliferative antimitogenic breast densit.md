@@ -17,11 +17,12 @@ date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 2
-cited_source_count: 34
+article_count: 3
+cited_source_count: 48
 articles:
   - "[[cancer-progesterone]]"
   - "[[estrogen-progesterone-cancer]]"
+  - "[[ru486]]"
 tags:
   - ray-peat-audit
   - claim
@@ -32,8 +33,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Progesterone inhibits breast epithelial mitosis, promotes differentiation and apoptosis, and suppresses mitogenic, angiogenic, inflammatory, and anti-apoptotic factors (IGF-I, nitric oxide, VEGF, Bcl-2, polyamines, and prostaglandins), whereas estrogen, prolactin, and IGF-I increase cell division and mammographic density.
-- **First Asserted:** `2006–2007` (date_range) — Earliest Wayback verified in cancer-progesterone (latest ref: 2006, copyright: 2006, Wayback: 2007-12-29); also asserted in 1 other article(s).
-- **Citation Status:** `mixed` (34 Peat-cited source(s) across 2 article(s))
+- **First Asserted:** `2006–2007` (date_range) — Earliest Wayback verified in cancer-progesterone (latest ref: 2006, copyright: 2006, Wayback: 2007-12-29); also asserted in 2 other article(s).
+- **Citation Status:** `mixed` (48 Peat-cited source(s) across 3 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
@@ -77,10 +78,25 @@ tags:
 - [[SRC-0663 - Gizard (2006)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cancer-progesterone]])
 - [[SRC-0689 - Brisson (2006)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
 - [[SRC-1666 - Prueitt (2006)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cancer-progesterone]])
+- [[SRC-3175 - Soderqvist (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[ru486]])
+- [[SRC-3167 - Coutts (1994)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[ru486]])
+- [[SRC-3174 - Manni (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[ru486]])
+- [[SRC-3171 - Kim (1996)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[ru486]])
+- [[SRC-3170 - Groshong (1997)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[ru486]])
 - [[SRC-0662 - Formby (1998)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
+- [[SRC-3176 - Owen (1998)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[ru486]])
 - [[SRC-0661 - Formby (1999)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
+- [[SRC-3172 - Lin (1999)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[ru486]])
 - [[SRC-0664 - Hu (2000)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
+- [[SRC-3177 - Lin (2000)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[ru486]])
 - [[SRC-0687 - Boyd (2002)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
+- [[SRC-3166 - Carmody (2002)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[ru486]])
+- [[SRC-3173 - Lin (2003)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[ru486]])
+- [[SRC-3165 - Chen (2005)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[ru486]])
+- [[SRC-3168 - Gizard (2005)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[ru486]])
+- [[SRC-3169 - Gizard (2005)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[ru486]])
+- [[SRC-0663 - Gizard (2006)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[ru486]])
+- [[SRC-3178 - Ling (2006)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[ru486]])
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
@@ -93,6 +109,11 @@ tags:
 > Breast mitogens correspond to both breast density and the risk of breast cancer (Boyd), but progesterone (antimitogen) corresponds to factors associated with low risk of breast cancer. Progesterone may reduce breast density by inhibiting some growth factors, including IGF, NO (nitric oxide), VEGF (vascular endothelial growth factor), bcl-2 (a protein that inhibits apoptosis), polyamines, and prostaglandins.
 - *Local mechanism phrasing:* Progesterone inhibits breast epithelial mitosis, promotes differentiation and apoptosis, and suppresses mitogenic, angiogenic, inflammatory, and anti-apoptotic factors (IGF-I, nitric oxide, VEGF, Bcl-2, polyamines, and prostaglandins), whereas estrogen, prolactin, and IGF-I increase cell division and mammographic density.
 - *Attribution note:* Explicitly cites Boyd (ref 19, Boyd et al. 2002) for breast mitogens predicting mammographic density and breast cancer risk; progesterone's downregulation of anti-apoptotic bcl-2 is supported in bottom bibliography by Formby & Wiley 1998/1999 (refs 29, 30) and Hu & Deng 2000 (ref 38). Suppression of IGF, NO, VEGF, polyamines, and prostaglandins has no specific bibliography citation in this article.
+
+#### [[ru486]] (¶50, `explicitly_cited`)
+> A paper by Soderqvist has been cited as proof that progesterone increases the proliferation of breast cells. He saw more mitoses in the breasts during the luteal phase of the menstrual cycle, and said the slightly increased mitotic rate was "associated with" progesterone. Of course, estrogen increased at the same time, and estrogen causes sustained proliferation of breast cells, while progesterone stimulation causes only two cell divisions, ending with the differentiation of the cell. (Groshong, et al., 1997, Owen, et al., 1998)
+- *Local mechanism phrasing:* Whereas estrogen drives sustained breast-cell proliferation and activates Id-1 while inhibiting PTEN and p21, progesterone permits at most two cell divisions ending in differentiation—keeping retinoblastoma protein (pRB) unphosphorylated and active, activating PTEN and p21/p27, and repressing Id-1.
+- *Attribution note:* Explicitly cites Groshong et al. 1997 (ref 21) plus Soderqvist and Owen et al. 1998 (inline-only); progesterone's antiproliferative molecular mechanisms are further supported by bibliography refs 6 (Carmody 2002), 10 (Coutts 1994), 19–20 (Gizard 2005), 29 (Kim 1996), 30/33 (Lin VC 1999, duplicate), 32 (Lin VC 2003), and 40 (Manni 1995).
 
 ### Adduced Evidence & Single-Study Citations Collapsed Under This Thesis
 #### [[cancer-progesterone]] (¶38, `bibliography_inferred`)
@@ -119,3 +140,13 @@ tags:
 > This line of reasoning gained adherents in the USC Keck School of Medicine, despite an overwhelming amount of contrary evidence, accumulated over more than 50 years, that progesterone protects against breast cancer, partly by inhibiting cell division, and that increased breast density is significantly associated with breast mitogens, such as serum insulin-like growth factor-I (IGF), prolactin, and estrogens, rather than with progesterone.
 - *Local mechanism phrasing:* Progesterone inhibits breast cell division, whereas increased breast density is associated with IGF-I, prolactin, and estrogens.
 - *Attribution note:* No inline citation in paragraph 102; extensively supported by bottom bibliography on progesterone suppressing human breast mitosis/proliferation (refs 18, 24, 25, 28, 31, 43, 44), mammographic density/mitogens (refs 19, 20, 33, 47), and critique of Pike (ref 57 Sturtevant 1984).
+
+#### [[ru486]] (¶51, `explicitly_cited`)
+> One of the ways that progesterone stops proliferation and promotes differentiation is by keeping the retinoblastoma protein in its unphosphorylated, active protective state (Gizard, et al., 2006) The effects of estrogen and progesterone on that protein are reciprocal (Chen, et al., 2005).
+- *Local mechanism phrasing:* Progesterone maintains unphosphorylated active pRB (blocking estrogen's PI3K-AKT-GSK3beta-cyclin D1-pRB cascade).
+- *Attribution note:* Explicitly cites Gizard et al. 2006 (ref 18) and Chen et al. 2005 (ref 8).
+
+#### [[ru486]] (¶64, `explicitly_cited`)
+> The inhibitor of differentiation, Id-1, is inhibited by progesterone, activated by estrogen (Lin, et al., 2000). Proteins acting in the opposite direction, PTEN and p21, for example, are activated by progesterone, and inhibited by estrogen.
+- *Local mechanism phrasing:* Progesterone represses transcription of Id-1 and activates PTEN and p21 to enforce cell differentiation.
+- *Attribution note:* Explicitly cites Lin et al. 2000 (ref 31, Cancer Res. 2000); also matches bibliography ref 34 (Ling et al. 2006 on Id-1 in cancer).

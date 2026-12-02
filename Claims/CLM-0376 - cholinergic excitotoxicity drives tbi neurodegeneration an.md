@@ -12,14 +12,15 @@ own_source_contradiction_count: 1
 evidence_scope: human_observational
 confidence: high
 timing_vs_field: behind_or_outdated
-first_asserted_date: 2000–2016
+first_asserted_date: 1995–2007
 date_precision: date_range
 field_first_primary_year: 1992
 field_consensus_year: 2003
 citation_rollup: mixed
-article_count: 1
-cited_source_count: 3
+article_count: 2
+cited_source_count: 4
 articles:
+  - "[[alzheimers]]"
   - "[[dark-side-of-stress-learned-helplessness]]"
 tags:
   - ray-peat-audit
@@ -31,8 +32,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Traumatic brain injury consistently lowers acetylcholinesterase activity, causing brain acetylcholine to accumulate and drive cholinergic excitotoxicity (compounded by high cortisol, hypoglycemia, and nitric oxide).
-- **First Asserted:** `2000–2016` (date_range) — Earliest Wayback verified in dark-side-of-stress-learned-helplessness (latest ref: none, copyright: 2000, Wayback: 2016-02-04).
-- **Citation Status:** `mixed` (3 Peat-cited source(s) across 1 article(s))
+- **First Asserted:** `1995–2007` (date_range) — Earliest Wayback verified in alzheimers (latest ref: 1995, copyright: 2006, Wayback: 2007-12-29); also asserted in 1 other article(s).
+- **Citation Status:** `mixed` (4 Peat-cited source(s) across 2 article(s))
 - **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `wrong_mechanism` | **Timing vs. Field:** `behind_or_outdated`
 - **Own Cited Source Contradicts Claim:** `contradicts_mechanism` (`1` contradicting source(s)) — [SRC-0207] Donat et al. (2007, Brain Injury, PMID 17891565) directly contradicts Peat's mechanism that TBI consistently and persistently lowers brain acetylcholinesterase (AChE): rats showed a 30% INCREASE in basal forebrain AChE at 2–24 hours, only a transient 2-hour decrease in hippocampus/hypothalamus, and NO AChE alterations at 72 hours.
 
@@ -60,11 +61,17 @@ Although this essay carries a copyright date of 2000 and earliest Wayback captur
 
 ## Peat's Cited Sources
 - [[SRC-0205 - Lyeth (1992)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[dark-side-of-stress-learned-helplessness]]) — Supports that acute acetylcholine-mediated excitotoxic mechanisms participate in experimental TBI pathophysiology, but does not address chronic later-life dementia, high-cortisol/hypoglycemia synergy, nitric oxide, or persistent post-injury reductions in acetylcholinesterase.
+- [[SRC-2389 - Unknown (1994)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers]])
 - [[SRC-0207 - Donat (2007)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `contradicts/mechanism`, in [[dark-side-of-stress-learned-helplessness]]) — Directly negates Peat's mechanistic claim that TBI 'consistently lowers' AChE activity and causes 'persistent post-injury reductions': Donat et al. found a 30% INCREASE in basal forebrain AChE at 2–24 hours, only a transient 2-hour decrease in hippocampus/hypothalamus, and NO AChE alterations at 72 hours, attributing the findings to short-term regulation and impaired cholinergic transmission.
 - [[SRC-0206 - Unknown (2011)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `misrepresents`, in [[dark-side-of-stress-learned-helplessness]]) — Accurately notes lowered neocortical AChE PET activity >1 year after human TBI, but inverts its neurobiological meaning: in chronic TBI neuroimaging, reduced [11C]MP4A AChE reflects degeneration/loss of cholinergic projections (chronic cholinergic hypofunction supporting pro-cholinergic therapy), NOT acetylcholine accumulation driving chronic excitotoxicity.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[alzheimers]] (¶44, `explicitly_cited`)
+> Estrogen and acetylcholine, excitotoxins; see Savolainen, et al., 1994. The information on this is overwhelmingly clear, and the publicity to the contrary is a horrifying example of the corruption of the mass media by the drug industry.
+- *Local mechanism phrasing:* Acetylcholine activates calcium-mobilizing receptors via G-proteins and phospholipase C/IP3 to elevate intracellular brain calcium, provoke convulsions, and injure basal forebrain and hippocampal neurons, with heightened sensitivity in females and aged animals.
+- *Attribution note:* Explicitly cites Savolainen et al. (1994), matched to ref 10.
+
 #### [[dark-side-of-stress-learned-helplessness]] (¶1, `asserted_bare`)
 > Excessive cholinergic stimulation, however, can contribute to excitotoxic cell death, for example when it's combined with high cortisol and/or hypoglycemia.
 - *Local mechanism phrasing:* Traumatic brain injury consistently lowers acetylcholinesterase activity, causing brain acetylcholine to accumulate and drive cholinergic excitotoxicity (compounded by high cortisol, hypoglycemia, and nitric oxide).

@@ -17,9 +17,10 @@ date_precision: date_range
 field_first_primary_year: 1964
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 4
+article_count: 5
 cited_source_count: 11
 articles:
+  - "[[cascara-energy-cancer-fda-laxative-abuse]]"
   - "[[serotonin-depression-aggression]]"
   - "[[serotonin-disease-aging-inflammation]]"
   - "[[thyroid-insanities]]"
@@ -34,8 +35,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Serotonin directly inhibits mitochondrial respiratory enzymes, impairs oxidative phosphorylation, and reduces tissue oxygen delivery via vasoconstriction.
-- **First Asserted:** `2000–2006` (date_range) — Earliest Wayback verified in tryptophan-serotonin-aging (latest ref: 2006, copyright: 2006, Wayback: 2006-07-16); also asserted in 3 other article(s).
-- **Citation Status:** `mixed` (11 Peat-cited source(s) across 4 article(s))
+- **First Asserted:** `2000–2006` (date_range) — Earliest Wayback verified in tryptophan-serotonin-aging (latest ref: 2006, copyright: 2006, Wayback: 2006-07-16); also asserted in 4 other article(s).
+- **Citation Status:** `mixed` (11 Peat-cited source(s) across 5 article(s))
 - **Phenomenon Verdict:** `mixed_or_contested` | **Mechanism Verdict:** `wrong_mechanism` | **Timing vs. Field:** `divergent_no_consensus`
 - **Own Cited Source Contradicts Claim:** `contradicts_both` (`3` contradicting source(s)) — Mahler & Humoller (1968): MAO blockade completely abolished respiratory/P:O inhibition and 3-indole-acetaldehyde reproduced it, directly contradicting Peat's direct intact-serotonin respiratory enzyme inhibition mechanism. Medvedev & Gorkin (1991), explicitly cited inline by Peat for direct ETC enzyme inhibition, showed MAO inhibitors (clorgyline + deprenyl) completely prevented inhibition, proving MAO-generated reactive aldehyde mediation rather than direct inhibition by serotonin. Watanabe et al. (1969) showed serotonin-induced rat liver mitochondrial swelling REQUIRED active NAD-linked electron transport (prevented by rotenone, amytal, antimycin A, cyanide, and DNP) and prevented ascorbate lysis—directly contradicting inhibition of mitochondrial respiration.
 
@@ -98,6 +99,11 @@ In vitro studies testing serotonin on isolated mammalian liver and brain mitocho
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[cascara-energy-cancer-fda-laxative-abuse]] (¶0, `asserted_bare`)
+> Zelnorm was said to "act like serotonin." Serotonin slows metabolism, reduces oxygen consumption, and increases free radicals such as superoxide and nitric oxide; the production of reactive oxygen species is probably an essential part of its normal function.
+- *Local mechanism phrasing:* Serotonin reduces cellular oxygen consumption and generates reactive oxygen species (superoxide and nitric oxide) as part of its physiological action, contrasting directly with emodin's pro-metabolic effect.
+- *Attribution note:* Biochemical thesis on serotonin's antimetabolic, ROS- and NO-generating actions asserted without bottom-bibliography citation.
+
 #### [[serotonin-depression-aggression]] (¶21, `bibliography_inferred`)
 > Serotonin inhibits mitochondrial respiration.
 - *Attribution note:* Directly addressed by bibliography entries on serotonin's effects on mitochondrial respiratory chain, Ca2+ transport, oxidative metabolism, and phosphorylation (refs 6, 7, 9, 11, 12).

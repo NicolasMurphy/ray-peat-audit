@@ -13,9 +13,9 @@ language: eng
 region_note: null
 resolution_method: pubmed
 retrieval_status: pending
-dependent_claim_count: 1
+dependent_claim_count: 2
 sole_source_claim_count: 0
-listed_in_article_count: 1
+listed_in_article_count: 2
 tags:
   - ray-peat-audit
   - source
@@ -31,10 +31,12 @@ tags:
 - **URL:** https://pubmed.ncbi.nlm.nih.gov/8936684/
 - **Retrieval Status:** `pending` (resolved via `pubmed`)
 - **Language / Region:** eng / Standard
-- **Citation Graph Centrality:** `1` dependent claims (`0` sole-source), listed in `1` article(s)
+- **Citation Graph Centrality:** `2` dependent claims (`0` sole-source), listed in `2` article(s)
 
 ## Dependent Claims
 - [[CLM-0655 - hypothyroidism respiratory defect drives infections athero]] (`bibliography_inferred`, fidelity: `pending`, in [[thyroid]])
+- [[CLM-0786 - thyroid hormone t3 exerts positive inotropic lusitropic ca]] (`explicitly_cited`, fidelity: `pending`, in [[heart-hormones]])
 
 ## Raw Citations in Peat's Articles
+- [[heart-hormones]] (ref #28): Thyroid 1996 Oct;6(5):531-6. Novel actions of thyroid hormone: the role of triiodothyronine in cardiac transplantation. Novitzky D
 - [[thyroid]] (ref #17): Thyroid 1996 Oct;6(5):531-6. Novel actions of thyroid hormone: the role of triiodothyronine in cardiac transplantation.

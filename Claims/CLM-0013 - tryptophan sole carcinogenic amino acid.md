@@ -17,9 +17,10 @@ date_precision: date_range
 field_first_primary_year: 1950
 field_consensus_year: 1978
 citation_rollup: vague_only
-article_count: 2
+article_count: 3
 cited_source_count: 0
 articles:
+  - "[[coconut-oil]]"
   - "[[serotonin-depression-aggression]]"
   - "[[tryptophan-serotonin-aging]]"
 tags:
@@ -32,8 +33,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Tryptophan mimics estrogen by promoting prolactin release, which is proposed to underlie its carcinogenicity.
-- **First Asserted:** `2000–2006` (date_range) — Asserted in both serotonin-depression-aggression (floor Jul 2000, web 2012-06-13) and tryptophan-serotonin-aging (floor Oct 2001, Wayback verified 2006-07-16).
-- **Citation Status:** `vague_only` (0 Peat-cited source(s) across 2 article(s))
+- **First Asserted:** `2000–2006` (date_range) — Earliest Wayback verified in tryptophan-serotonin-aging (latest ref: 2006, copyright: 2006, Wayback: 2006-07-16); also asserted in 2 other article(s).
+- **Citation Status:** `vague_only` (0 Peat-cited source(s) across 3 article(s))
 - **Phenomenon Verdict:** `refuted` | **Mechanism Verdict:** `wrong_mechanism` | **Timing vs. Field:** `behind_or_outdated`
 - **Own Cited Source Contradicts Claim:** `not_applicable` (`0` contradicting source(s))
 
@@ -69,6 +70,10 @@ Cocarcinogenesis research linking dietary tryptophan to 2-AAF-induced rat bladde
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[coconut-oil]] (¶20, `asserted_bare`)
+> and tryptophan by itself is carcinogenic. Treating any complex natural product as the drug industry does, as a raw material to be fractionated in the search for "drug" products, is risky, because the relevant knowledge isn't sought in the search for an association between a single chemical and a single disease.
+- *Attribution note:* Asserted without citation.
+
 #### [[serotonin-depression-aggression]] (¶36, `vague_attribution`)
 > The only amino acid that has ever been found to be carcinogenic is tryptophan. Its ability to mimic estrogen in promoting the release of prolactin is probably responsible.
 - *Local mechanism phrasing:* Tryptophan mimics estrogen by promoting prolactin release, which is likely responsible for its carcinogenicity.

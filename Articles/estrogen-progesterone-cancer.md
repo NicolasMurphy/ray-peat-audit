@@ -37,7 +37,7 @@ tags:
 - [[CLM-0522 - immature rat ovary converts progesterone to estrogen]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0523 - benzyl alcohol toxicity nerve damage infant deaths progest]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0524 - saccharin mild carcinogen human urine calcium phosphate]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0525 - estrogen industry pr campaign pricing whi compounding peti]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0525 - estrogen industry pr campaign pricing whi compounding peti]] (`phenomenon: partially_confirmed`, `mechanism: none_proposed`)
 - [[CLM-0526 - iarc ntp oehha progesterone carcinogen listing unfounded]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0527 - usc keck pike balance pharma oehha prop65 conflicts of int]] (`phenomenon: unverified`, `mechanism: unverified`)
 

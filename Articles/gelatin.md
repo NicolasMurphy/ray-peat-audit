@@ -32,7 +32,7 @@ tags:
 - [[CLM-0302 - traditional whole animal diets dietary tryptophan proportion]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0324 - glycine improves learning and memory]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0328 - glycine protective anti inflammatory effects act as antiserotonin]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
-- [[CLM-0365 - glycine reversal liver cirrhosis tissue fibrosis]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0365 - glycine reversal liver cirrhosis tissue fibrosis]] (`phenomenon: partially_confirmed`, `mechanism: none_proposed`)
 - [[CLM-0639 - stress starvation hibernation hypothyroidism preferential]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0640 - cysteine and heavy metal restriction extend lifespan witho]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0641 - glycine alanine nonmetabolic physical lipophilic cytoprote]] (`phenomenon: unverified`, `mechanism: unverified`)

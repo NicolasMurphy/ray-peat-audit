@@ -41,9 +41,9 @@ tags:
 - [[CLM-0417 - lactated ringers solution toxic shock resuscitation apopto]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0418 - bacterial lactic acid fermented foods yogurt sauerkraut to]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0419 - dichloroacetic acid treats lactic acidosis but carcinogeni]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
-- [[CLM-0420 - nontoxic metabolic therapies suppress lactic acid increase]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0420 - nontoxic metabolic therapies suppress lactic acid increase]] (`phenomenon: refuted`, `mechanism: partially_right`)
 - [[CLM-0421 - stress intracellular calcium free fatty acid soaps iron po]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0422 - protein deficiency increases estrogen exposure]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0422 - protein deficiency increases estrogen exposure]] (`phenomenon: mixed_or_contested`, `mechanism: none_proposed`)
 
 ## Bibliography
 1. [[SRC-0362 - Bonilla (1999)]] — Bonilla (1999). Mitochondrial involvement in Alzheimer's disease. Biochimica et biophysica acta.

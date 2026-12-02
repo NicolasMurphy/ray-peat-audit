@@ -12,16 +12,18 @@ own_source_contradiction_count: 0
 evidence_scope: null
 confidence: null
 timing_vs_field: null
-first_asserted_date: 1986–2007
+first_asserted_date: 1986–2006
 date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 2
-cited_source_count: 9
+article_count: 4
+cited_source_count: 10
 articles:
+  - "[[coronaryprogesterone]]"
   - "[[estrogen-progesterone-cancer]]"
   - "[[progesterone-deceptions]]"
+  - "[[ru486]]"
 tags:
   - ray-peat-audit
   - claim
@@ -32,14 +34,15 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Synthetic progestins exert anti-progesterone, anti-gestational actions and can damage chromosomes, producing carcinogenic and toxic effects opposite to natural progesterone.
-- **First Asserted:** `1986–2007` (date_range) — Earliest Wayback verified in estrogen-progesterone-cancer (latest ref: 2006, copyright: 2006, Wayback: 2007-12-29); also asserted in 1 other article(s).
-- **Citation Status:** `mixed` (9 Peat-cited source(s) across 2 article(s))
+- **First Asserted:** `1986–2006` (date_range) — Earliest Wayback verified in coronaryprogesterone (latest ref: 1999, copyright: 2006, Wayback: 2006-06-07); also asserted in 3 other article(s).
+- **Citation Status:** `mixed` (10 Peat-cited source(s) across 4 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
 ## Peat's Cited Sources
 - [[SRC-0701 - Unknown (1979)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
 - [[SRC-0702 - Unknown (1980)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
+- [[SRC-2107 - Hulley (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[coronaryprogesterone]])
 - [[SRC-0691 - Unknown (2002)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
 - [[SRC-0659 - Campagnoli (2005)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
 - [[SRC-0700 - Unknown (1974)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
@@ -50,6 +53,10 @@ tags:
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[coronaryprogesterone]] (¶26, `bibliography_inferred`)
+> In some studies, it’s hard to tell whether idiocy or subterfuge is responsible for the way the experiment was designed and described, for example when synthetic chemicals with anti-progesterone activity are described as “progesterone.”
+- *Attribution note:* Hulley et al. 1998 HERS trial (ref 1) tested synthetic medroxyprogesterone acetate rather than natural progesterone; Peat's broader allegations of research fraud and an unnamed PMS researcher's admission are uncited.
+
 #### [[estrogen-progesterone-cancer]] (¶27, `asserted_bare`)
 > The corruption of the term "progestin" or "progestogen" by the industry and the drug regulators has been terribly consequential. The synthetic chemicals classified as progestins often have anti-progesterone actions, and shouldn't be called progestins at all, because they don't support gestation, contrary to what the term falsely implies. It is exactly their anti-progesterone/antigestational action that led to their use as contraceptives.
 - *Local mechanism phrasing:* Synthetic progestins exert anti-progesterone, anti-gestational actions and can damage chromosomes, producing carcinogenic and toxic effects opposite to natural progesterone.
@@ -59,6 +66,11 @@ tags:
 > Medroxyprogesterone acetate is considered a progestin (though it is not supportive of gestation), because it modifies the uterus in approximately the wasy progesterone does, but it is luteolytic, and lowers the ovaries' production of progesterone while progesterone itself has a positive effect on the corpus luteum, stimulating progesterone synthesis. Defining progestin in a narrow way allows many synthetics to be sold as progestogens, though some of them are strongly estrogenic, allowing them to function as contraceptives--it is odd that contraceptives and agents which suppress progesterone synthesis should be officially called supported of pregnancy.
 - *Local mechanism phrasing:* Medroxyprogesterone acetate is luteolytic and suppresses ovarian progesterone production (whereas natural progesterone stimulates corpus luteum progesterone synthesis), and some synthetic progestins are strongly estrogenic.
 - *Attribution note:* Asserted directly without citation (original typos 'wasy' and 'supported of pregnancy' preserved verbatim).
+
+#### [[ru486]] (¶4, `asserted_bare`)
+> Unfortunately, those synthetic compounds have a variety of functions unlike progesterone, including some estrogenic and/or androgenic and/or glucocorticoid and/or antiprogesterone functions, besides other special, idiosyncratic side effects. The rationale for their use was that they were "like progesterone, only better." The unpleasant and unwanted truth is that, as a group, they are seriously carcinogenic, besides being toxic in a variety of other ways. Thousands of researchers have drawn conclusions about the effects of progesterone on the basis of their experiments with a synthetic progestin.
+- *Local mechanism phrasing:* Patented synthetic analogs classified as 'progestins' by a single tissue assay possess estrogenic, androgenic, glucocorticoid, antiprogesterone, and proliferative properties absent in natural progesterone.
+- *Attribution note:* Asserted without direct citation.
 
 ### Adduced Evidence & Single-Study Citations Collapsed Under This Thesis
 #### [[estrogen-progesterone-cancer]] (¶25, `explicitly_cited`)
@@ -85,3 +97,11 @@ tags:
 #### [[progesterone-deceptions]] (¶18, `asserted_bare`)
 > If the category called progestogens or progestins is to be defined on the basis of a single tissue reaction, then it is possible to classify progesterone with the toxic synthetic substances, but then it becomes highly deceptive to imply that progesterone is just a progestin, or that it has any of the other properties of the toxic synthetics, but this continues to be done.
 - *Attribution note:* Asserted directly without citation.
+
+#### [[ru486]] (¶17, `asserted_bare`)
+> The natural hormones eventually were assigned any of the toxic properties that were observed for the pharmaceutical products "in their class." If synthetic progestins caused heart disease, birth defects, and cancer, then the "natural progestin" was assumed to do that, too.
+- *Attribution note:* Asserted without citation.
+
+#### [[ru486]] (¶49, `asserted_bare`)
+> And synthetic progestins often do imitate estrogen and increase cellular proliferation.
+- *Attribution note:* Asserted without citation.

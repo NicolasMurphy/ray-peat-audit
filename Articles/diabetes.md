@@ -24,7 +24,7 @@ tags:
 - **Extracted Canonical Claims:** `25` | **Bibliography Entries:** `61`
 
 ## Claims Asserted in This Article
-- [[CLM-0360 - estrogen collagen formation]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0360 - estrogen collagen formation]] (`phenomenon: mixed_or_contested`, `mechanism: partially_right`)
 - [[CLM-0411 - lactic acidosis randle effect free fatty acids women diabe]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0415 - unsaturated oils pufas inhibit thyroid displace cardiolipi]] (`phenomenon: unverified`, `mechanism: unverified`)
 - [[CLM-0461 - estrogen and pufa amplify neural excitotoxicity and aging]] (`phenomenon: unverified`, `mechanism: unverified`)

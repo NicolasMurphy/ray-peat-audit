@@ -12,16 +12,17 @@ own_source_contradiction_count: 0
 evidence_scope: null
 confidence: null
 timing_vs_field: null
-first_asserted_date: 2001–2006
+first_asserted_date: 1998–2006
 date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 3
+article_count: 4
 cited_source_count: 6
 articles:
   - "[[breastcancer]]"
   - "[[cancer-disorder-energy]]"
+  - "[[prostate-cancer]]"
   - "[[the-cancer-matrix]]"
 tags:
   - ray-peat-audit
@@ -33,8 +34,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Healthy systemic vitality and immune clearance eliminate implanted or emergent tumors via localized resolving inflammation, whereas impaired host vitality allows tumor persistence.
-- **First Asserted:** `2001–2006` (date_range) — Earliest Wayback verified in breastcancer (latest ref: 2001, copyright: 2006, Wayback: 2006-06-07); also asserted in 2 other article(s).
-- **Citation Status:** `mixed` (6 Peat-cited source(s) across 3 article(s))
+- **First Asserted:** `1998–2006` (date_range) — Earliest Wayback verified in breastcancer (latest ref: 2001, copyright: 2006, Wayback: 2006-06-07); also asserted in 3 other article(s).
+- **Citation Status:** `mixed` (6 Peat-cited source(s) across 4 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
@@ -56,6 +57,10 @@ tags:
 > Many years ago, Harry Rubin was impressed by hearing from a pathologist that he had been able to find diagnosable cancer somewhere in the body of every person over the age of 50 that he had autopsied. If everyone has cancer by the age of 50, that means that cancer is harmless for most people, and that small cancers might frequently appear, and be spontaneously removed as part of the body's regular house-cleaning. One of the reasons that spontaneous regression of tumors seems so rare is undoubtedly that most tumors are quickly cut out by surgeons.
 - *Local mechanism phrasing:* Healthy systemic vitality and immune clearance eliminate implanted or emergent tumors via localized resolving inflammation, whereas impaired host vitality allows tumor persistence.
 - *Attribution note:* Attributed informally to an unnamed pathologist reported via Harry Rubin, with no published study cited.
+
+#### [[prostate-cancer]] (¶10, `vague_attribution`)
+> Apparently, many physicians who were experts in conventional cancer treatment hadn't been impressed by the happiness of their patients who were receiving estrogen, because a survey at a conference of physicians found that many of them would choose to have no treatment if they learned they had prostate cancer. And more recently, there have been recommendations that older patients shouldn't be treated aggressively, because their cancers are usually so slow growing that they are likely to die of something else related to old age.
+- *Attribution note:* Refers to an unnamed physician conference survey and recent clinical recommendations without citations.
 
 #### [[the-cancer-matrix]] (¶21, `explicitly_cited`)
 > In 36% of women who had had a breast removed, from 7 to 22 years previously, identifiable (by the same tests used to diagnose breast cancer) cancer cells could be found circulating in their blood stream (Meng, et al., 2004). Tissue biopsies would be able to find the sources of those circulating cells, nests of similar cells throughout the body, which were dying about as fast as they were replicating. In 1969, Harry Rubin described an autopsy study which found that everyone over the age of 50 had at least one diagnosable cancer in some tissue. "Occult microscopic cancers are exceedingly common in the general population and are held in a dormant state by a balance between cell proliferation and cell death and also an intact host immune surveillance"(Goldstein and Mascitelli, 2011).
@@ -79,6 +84,10 @@ tags:
 #### [[cancer-disorder-energy]] (¶0, `explicitly_cited`)
 > In 1889, Stephen Paget had noticed that cancers metastasize only into certain organs, and compared the cancer cells to seeds that "can only live and grow if they fall on congenial soil."
 - *Attribution note:* Explicitly cites Stephen Paget (1889) inline; absent from bottom references.
+
+#### [[prostate-cancer]] (¶16, `vague_attribution`)
+> In 1935, an autopsy study showed carcinoma in the prostates of 30% of men by the age of 50.
+- *Attribution note:* Refers to an unnamed 1935 autopsy study (likely Rich 1935) without author or bibliography reference.
 
 #### [[the-cancer-matrix]] (¶28, `asserted_bare`)
 > When abnormal "metastatic" cells circulate in the blood or lymph, most of them die spontaneously when they stick in a place that doesn't support their growth. Many of the nests of cells that have started to grow probably regress spontaneously when conditions in the body change. Even large, clearly diagnosed tumors occasionally regress spontaneously.

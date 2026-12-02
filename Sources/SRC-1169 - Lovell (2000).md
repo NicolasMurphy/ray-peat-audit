@@ -15,7 +15,7 @@ resolution_method: pubmed
 retrieval_status: pending
 dependent_claim_count: 2
 sole_source_claim_count: 0
-listed_in_article_count: 1
+listed_in_article_count: 2
 tags:
   - ray-peat-audit
   - source
@@ -31,11 +31,13 @@ tags:
 - **URL:** https://pubmed.ncbi.nlm.nih.gov/11053772/
 - **Retrieval Status:** `pending` (resolved via `pubmed`)
 - **Language / Region:** eng / Standard
-- **Citation Graph Centrality:** `2` dependent claims (`0` sole-source), listed in `1` article(s)
+- **Citation Graph Centrality:** `2` dependent claims (`0` sole-source), listed in `2` article(s)
 
 ## Dependent Claims
 - [[CLM-0460 - pufa and peroxidation products impair mitochondrial cox]] (`explicitly_cited`, fidelity: `pending`, in [[fishoil]])
+- [[CLM-0460 - pufa and peroxidation products impair mitochondrial cox]] (`explicitly_cited`, fidelity: `pending`, in [[rosacea-inflammation-aging]])
 - [[CLM-0461 - estrogen and pufa amplify neural excitotoxicity and aging]] (`explicitly_cited`, fidelity: `pending`, in [[fishoil]])
 
 ## Raw Citations in Peat's Articles
 - [[fishoil]] (ref #35): Free Radic Biol Med. 2000 Oct 15;29(8):714-20. Acrolein, a product of lipid peroxidation, inhibits glucose and glutamate uptake in primary neuronal cultures. Lovell MA, Xie C, Markesbery WR.
+- [[rosacea-inflammation-aging]] (ref #27): Free Radic Biol Med. 2000 Oct 15;29(8):714-20. Acrolein, a product of lipid peroxidation, inhibits glucose and glutamate uptake in primary neuronal cultures. Lovell MA, Xie C, Markesbery WR.

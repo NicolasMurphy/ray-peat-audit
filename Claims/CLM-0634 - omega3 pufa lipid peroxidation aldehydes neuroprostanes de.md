@@ -12,16 +12,19 @@ own_source_contradiction_count: 0
 evidence_scope: null
 confidence: null
 timing_vs_field: null
-first_asserted_date: 1997–2007
+first_asserted_date: 1986–2007
 date_precision: date_range
 field_first_primary_year: null
 field_consensus_year: null
 citation_rollup: mixed
-article_count: 5
-cited_source_count: 20
+article_count: 8
+cited_source_count: 33
 articles:
+  - "[[coconut-oil]]"
+  - "[[fats-degeneration3]]"
   - "[[fishoil]]"
   - "[[glycemia]]"
+  - "[[oils-in-context]]"
   - "[[unsaturated-oils]]"
   - "[[unsaturatedfats]]"
   - "[[unsuitablefats]]"
@@ -35,8 +38,8 @@ tags:
 
 ## Summary
 - **Proposed Mechanism:** Incorporation of unstable omega-3 PUFAs into plasma and tissue phospholipids depletes vitamin E and fuels free-radical lipid peroxidation into toxic reactive aldehydes (acrolein, malondialdehyde, 4-hydroxynonenal, crotonaldehyde), alkanes (ethane, pentane), and prostaglandin-like isoprostanes and DHA-derived neuroprostanes that damage DNA, proteins, and organs.
-- **First Asserted:** `1997–2007` (date_range) — Earliest Wayback verified in unsaturated-oils (latest ref: 1997, copyright: 2006, Wayback: 2007-02-20); also asserted in 4 other article(s).
-- **Citation Status:** `mixed` (20 Peat-cited source(s) across 5 article(s))
+- **First Asserted:** `1986–2007` (date_range) — Earliest Wayback verified in coconut-oil (latest ref: none, copyright: 2006, Wayback: 2007-02-20); also asserted in 7 other article(s).
+- **Citation Status:** `mixed` (33 Peat-cited source(s) across 8 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
@@ -59,12 +62,35 @@ tags:
 - [[SRC-1149 - Grundt (2003)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[fishoil]])
 - [[SRC-1533 - Sekine (2003)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
 - [[SRC-1543 - Dav (2005)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsuitablefats]])
+- [[SRC-2317 - Chan (1980)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
+- [[SRC-2267 - Unknown (1986)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[oils-in-context]])
 - [[SRC-1580 - H (1989)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturated-oils]])
+- [[SRC-2312 - Malis (1990)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
+- [[SRC-2279 - Takeuchi (1991)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
 - [[SRC-1578 - Unknown (1994)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturated-oils]])
+- [[SRC-2309 - de (1994)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
+- [[SRC-2313 - Mlakar (1994)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
+- [[SRC-2316 - Roberts (1998)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
+- [[SRC-2308 - Cocco (1999)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
 - [[SRC-1154 - Song (2000)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fishoil]])
+- [[SRC-2310 - Di (2000)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
+- [[SRC-2318 - Homayoun (2000)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
+- [[SRC-2311 - Herrero (2001)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
+- [[SRC-2314 - Moran (2001)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
+- [[SRC-2315 - Pan (2002)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
+#### [[coconut-oil]] (¶18, `vague_attribution`)
+> Lipid peroxidation occurs during seizures, and antioxidants such as vitamin E have some anti-seizure activity. Currently, lipid peroxidation is being found to be involved in the nerve cell degeneration of Alzheimer's disease.
+- *Local mechanism phrasing:* Lipid peroxidation damages brain neurons during seizures (partially counteracted by vitamin E) and drives age-related and Alzheimer's neurodegeneration.
+- *Attribution note:* Uses 'is being found' without naming studies; no bibliography.
+
+#### [[fats-degeneration3]] (¶27, `bibliography_inferred`)
+> Substances very much like the prostaglandins, called isoprostanes and neuroprostanes, are formed spontaneously from highly unsaturated fatty acids, and are useful as indicators of the rate of lipid peroxidation in the body. Most of the products of lipid peroxidation are toxic, as a result of their reactions with proteins, DNA, and the mitochondria.
+- *Local mechanism phrasing:* Highly unsaturated fatty acids spontaneously peroxidize in vivo into prostaglandin-like isoprostanes, neuroprostanes, epoxides/diols, and reactive aldehydes that form oxidative DNA adducts, modify proteins, promote mitochondrial ROS and cytochrome c release, and sensitize mitochondria to calcium/PLA2 damage.
+- *Attribution note:* No inline citation in p27, but ten embedded REFERENCES directly substantiate in vivo DHA neuroprostanes (Roberts 1998), oxidative DNA/cyclic-dG adducts (de Kok 1994; Pan & Chung 2002), mitochondrial ROS/cytochrome c/Ca2+ damage (Cocco 1999; Di Paola 2000; Herrero 2001; Malis 1990; Takeuchi 1991), and linolenic/linoleic peroxidation toxins (Mlakar 1994; Moran 2001).
+
 #### [[fishoil]] (¶25, `bibliography_inferred`)
 > The degenerative diseases are all associated with disturbances involving fat metabolism and lipid peroxidation. Alzheimer's disease, alcoholic and nonalcoholic liver disease, retinal degeneration, epilepsy, AIDS, diabetes, and a variety of circulatory problems involve breakdown products of the PUFA. The products of PUFA decomposition include acrolein, malondialdehyde, hydroxynonenal, crotonaldehyde, ethane, pentane, and the neuroprostanes, which are prostaglandin-like molecules formed from DHA by free radical lipid peroxidation products, especially in the brain and at a higher level in Alzheimer's disease.
 - *Local mechanism phrasing:* Incorporation of unstable omega-3 PUFAs into plasma and tissue phospholipids depletes vitamin E and fuels free-radical lipid peroxidation into toxic reactive aldehydes (acrolein, malondialdehyde, 4-hydroxynonenal, crotonaldehyde), alkanes (ethane, pentane), and prostaglandin-like isoprostanes and DHA-derived neuroprostanes that damage DNA, proteins, and organs.
@@ -74,6 +100,11 @@ tags:
 > Fish oil, which is extremely unstable in the presence of oxygen and metals such as iron, produces some of these dangerous products very rapidly. The polyunsaturated "essential fatty acids" and their products, arachidonic acid and many of the prostaglandin-like materials, also produce them.
 - *Local mechanism phrasing:* Extreme chemical instability of omega-3 fish oils in the presence of oxygen and iron rapidly generates reactive aldehydes (HNE, MDA, acrolein, glyoxal) and enriches mitochondrial membranes with peroxidizable lipids vulnerable to Ca2+, ROS, and phospholipase A2.
 - *Attribution note:* No inline citation in para 44; bottom bibliography includes Hammes et al. (1996, ref 24: omega-3 fish oil accelerated acellular diabetic retinal capillaries by 75% in rats) and Malis et al. (1990, ref 45: marine lipids impaired mitochondrial site 1 activity and increased Ca2+/ROS/PLA2 damage vs beef tallow).
+
+#### [[oils-in-context]] (¶8, `explicitly_cited`)
+> , , , enrichment of the tissues with highly unsaturated fatty acids results in an increase in lipid peroxidation in vivo even in the presence of normal concentrations of vitamin E. Fasting for more than 24 hours also results in an increase in MDA excretion, implying that lipolysis is associated with peroxidation of the fatty acids released.
+- *Local mechanism phrasing:* Because human adipose fatty acids have a ~600-day half-life (~4-year persistence), tissue enrichment with highly unsaturated fatty acids increases in vivo lipid peroxidation even with normal vitamin E, amplified by >24-hour fasting lipolysis and advancing age.
+- *Attribution note:* Explicitly cites Draper et al. [5] (Lipids 21(4), 305-7, 1986), concatenated in references[ref_index=1].
 
 #### [[unsaturated-oils]] (¶27, `bibliography_inferred`)
 > This process is accelerated at higher temperatures. The free radicals produced in this process react with parts of cells, such as molecules of DNA and protein and may become attached to those molecules, causing abnormalities of structure and function.
@@ -91,6 +122,14 @@ tags:
 - *Attribution note:* No inline citations in para 6; bottom bibliography includes Song et al. 2000 (ref 40, dietary DHA increases membrane susceptibility to peroxidation and disrupts antioxidant defenses) and Davi et al. 2005 (ref 12, lipid peroxidation in diabetes).
 
 ### Adduced Evidence & Single-Study Citations Collapsed Under This Thesis
+#### [[coconut-oil]] (¶7, `vague_attribution`)
+> General aging, and especially aging of the brain, is increasingly seen as being closely associated with lipid peroxidation.
+- *Attribution note:* Uses passive attribution ('is increasingly seen').
+
+#### [[fats-degeneration3]] (¶54, `bibliography_inferred`)
+> There is now enough information regarding the neurotoxic effects of fish oil to justify avoidance of the fatty fish.
+- *Attribution note:* Supported by embedded neurotoxicity refs p70, p87, and p122.
+
 #### [[fishoil]] (¶4, `explicitly_cited`)
 > In declaring EPA and DHA to be safe, the FDA neglected to evaluate their antithyroid, immunosuppressive, lipid peroxidative (Song et al., 2000), light sensitizing, and antimitochondrial effects, their depression of glucose oxidation (Delarue et al., 2003), and their contribution to metastatic cancer (Klieveri, et al., 2000), lipofuscinosis and liver damage, among other problems.
 - *Local mechanism phrasing:* Dietary DHA increases peroxidation-susceptible omega-3 fatty acids in plasma and tissue lipids.
@@ -105,6 +144,19 @@ tags:
 > Acrolein reacts with DNA, causing "genetic" damage
 - *Local mechanism phrasing:* Reactive acrolein forms DNA adducts causing oxidative/genetic damage.
 - *Attribution note:* No inline citation; ref 56 (Umegaki et al. 2001) documents DHA-increased oxidative DNA damage in aged rat bone marrow.
+
+#### [[oils-in-context]] (¶7, `explicitly_cited`)
+> Unfortunately, there isn't much reason to think that just supplementing vitamin E will provide general protection against the unsaturated fats. The half-life of fats in human adipose tissue is about 600 days, meaning that significant amounts of previously consumed oils will still be present up to four years after they have been removed from the diet. [4]
+- *Local mechanism phrasing:* Long adipose half-life (~600 days) maintains tissue PUFA stores for years.
+- *Attribution note:* Matches ref [4] (Beynen et al., Am. J. Clin. Nutr. 33(1), 81-5, 1980), concatenated in references[ref_index=1].
+
+#### [[oils-in-context]] (¶9, `explicitly_cited`)
+> According to Lemeshko, et al., it seems that this effect increases with the age of the animal. [6]
+- *Attribution note:* Matches ref [6] (Lemeshko et al., Uk. Biokhim. Zh. 54(3), 325-7, 1982), concatenated in references[ref_index=1].
+
+#### [[oils-in-context]] (¶42, `explicitly_cited`)
+> Other studies are investigating the involvement of lipid peroxidation in seizures.[72]
+- *Attribution note:* Matches ref [72] (Kryzhanovskii et al., Bull. Exp. Biol. Med. 103(4), 444-6, 1987), concatenated in references[ref_index=1].
 
 #### [[unsaturated-oils]] (¶4, `bibliography_inferred`)
 > When unsaturated oils are exposed to free radicals they can create chain reactions of free radicals that spread the damage in the cell, and contribute to the cell's aging.
