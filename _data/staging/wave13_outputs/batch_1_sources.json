@@ -1,0 +1,546 @@
+{
+  "sources": [
+    {
+      "source_id": "SRC-0679",
+      "doi": null,
+      "pmid": "830422",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/830422/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Jones LA, Bern HA (1977, Cancer Res 37(1):67-75). Neonatal female BALB/cfC3H mice (which carry mouse mammary tumor virus, MMTV) received 5 daily injections of 17beta-estradiol and/or progesterone (100 ug/day) starting within 36 h of birth; half were ovariectomized at Day 40 and all killed at 12 months. Progesterone alone induced ovary-dependent persistent vaginal cornification, vaginal and cervical epithelial hyperplastic downgrowths/lesions (less extensive than estradiol alone), and—critically—both low-dose estradiol alone and progesterone alone resulted in an earlier age of onset and a HIGHER incidence of mammary tumors. Concurrent progesterone + estradiol lowered genital-lesion incidence compared with estradiol alone but increased lesion severity and also increased mammary tumors; Day-40 ovariectomy prevented mammary tumor formation across all groups.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 830422",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed record and full abstract for Jones & Bern (1977, Cancer Res 37:67-75, PMID 830422)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0521",
+          "citation_fidelity": "misrepresents",
+          "contradiction_axis": "none",
+          "fidelity_note": "Adversarial citation: Peat explicitly critiques IARC and other regulatory agencies for relying on Jones & Bern (1977) to classify progesterone as carcinogenic. Although Peat accurately quotes their remark that results in BALB/cfC3H mice were mammary-tumor-virus-dependent, he minimizes their mammary findings as mere nodules and asserts they did not observe actual cancers while pivoting to claim progesterone opposes MMTV expression—whereas Jones & Bern's verified abstract explicitly reports that neonatal progesterone alone produced an earlier age of onset and higher incidence of mammary tumors (and combined E2+P4 increased lesion severity and mammary tumors) in MMTV-bearing mice."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0713",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "unretrievable",
+      "source_findings_summary": "Bare surname-only inline attribution ('Strong') with no year, title, or journal. Historical searches identify Leonell C. Strong (developer of the C3H mammary-tumor-prone inbred mouse strain; 60-year review in Cytobios 1980, PMID 6260434, plus collaborations with F. H. J. Figge such as Science 1941 PMID 17836030 and Cancer Res 1946 PMID 20994198), but no specific study by Strong demonstrating that progesterone opposes mouse mammary tumor virus (MMTV) expression is identifiable from Peat's citation.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Strong LC[au] AND mammary AND (estrogen OR progesterone OR virus))",
+          "result_count": 4,
+          "summary": "Returned Strong LC 1980 Cytobios review (PMID 6260434) and Knudson/Strong/Anderson 1973 (PMID 4351406); no specific Strong paper testing estrogen vs. progesterone regulation of MMTV expression was identified."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Strong[au] AND Figge[au]) OR (Strong[au] AND 1935:1965[dp] AND mammary AND (estrogen OR progesterone OR milk))",
+          "result_count": 5,
+          "summary": "Returned Strong & Figge 1941 Science (Harderian gland fluorescence, PMID 17836030) and 1946 Cancer Res (diet/methylcholanthrene, PMID 20994198), plus unrelated clinical papers by J.A. Strong; no retrievable primary study matching Peat's specific MMTV estrogen/progesterone claim."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Strong\" \"Figge\" \"mammary tumor virus\" OR \"mammary cancer\" \"progesterone\" \"estrogen\" C3H",
+          "result_count": 8,
+          "summary": "Confirmed L.C. Strong developed the C3H strain and collaborated with F.H.J. Figge on C3H/Fg sublines and porphyrin fluorescence; no specific paper by Strong establishing progesterone inhibition of MMTV expression was identified."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0521",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Peat cites only the surname 'Strong' ('as studied by Strong, Figge, and others for about 40 years') without specifying a paper, year, or journal; no verifiable primary article by L.C. Strong demonstrating progesterone suppression of MMTV expression could be retrieved."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-0714",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "unretrievable",
+      "source_findings_summary": "Bare surname-only inline attribution ('Figge') with no year, title, or journal. Historical searches identify Frank H. J. Figge (anatomist who collaborated with L.C. Strong on C3H mouse Harderian-gland porphyrin fluorescence and carcinogenesis, e.g., Science 1941 PMID 17836030 and Cancer Res 1946 PMID 20994198), but no specific Figge study showing that progesterone opposes mouse mammary tumor virus (MMTV) expression is identifiable from Peat's text.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Figge FH[au] AND mammary AND (estrogen OR progesterone OR tumor)) OR (Figge[au] AND 1940:1965[dp] AND mammary)",
+          "result_count": 0,
+          "summary": "Zero PubMed hits linking Figge FH specifically to estrogen/progesterone regulation of MMTV mammary tumors."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "(\"Frank H. J. Figge\" OR \"Figge FH\") (\"mammary tumor\" OR \"mammary cancer\") (progesterone OR estrogen OR virus)",
+          "result_count": 7,
+          "summary": "Confirmed F.H.J. Figge's primary work concerned porphyrin fluorescence and C3H strain susceptibility in collaboration with Strong; no specific primary paper on progesterone opposing MMTV expression could be retrieved."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0521",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Peat cites only the surname 'Figge' without a specific reference; PubMed and web searches locate Figge's porphyrin/C3H collaborations with Strong but no specific identifiable paper demonstrating progesterone antagonism of MMTV expression."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1047",
+      "doi": "10.1159/000204327",
+      "pmid": "8091940",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8091940/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Bartal M, Mazor D, Dvilansky A, Meyerstein N (1994, Acta Haematol 91(3):170, DOI 10.1159/000204327, indexed under PMID 8091940 together with S. Ozsoylu's comment). One-page correspondence reply ('Lipid peroxidation in iron deficiency anemia--Reply') with no PubMed abstract and paywalled Karger text. Notably, the underlying 1993 primary study by the same authors (Bartal et al., Acta Haematol 1993, PMID 8285025) actually reported that red blood cells from IRON-DEFICIENT anemia patients—not iron-overloaded patients—had decreased antioxidant enzymes and heightened susceptibility to in vitro oxidative stress and malondialdehyde (MDA) formation.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Bartal[au] AND \"Acta Haematol\"[ta] AND 1994[dp]) OR (Bartal[au] AND \"iron deficiency\" AND peroxidation)",
+          "result_count": 2,
+          "summary": "Retrieved Bartal et al. 1993 primary paper (PMID 8285025, abstract showing IDA erythrocytes are more susceptible to oxidative stress) and confirmed the 1994 Acta Haematol 91(3):170 exchange is indexed under PMID 8091940 with no abstract."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"10.1159/000204327\" \"Ozsoylu\" OR \"Bartal\" abstract OR text",
+          "result_count": 4,
+          "summary": "Confirmed Karger correspondence DOI 10.1159/000204327 (Acta Haematol 1994;91(3):170) has no structured abstract or open-access full text."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0599",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Bibliographic record for the 1994 1-page reply (Acta Haematol 91(3):170, PMID 8091940, DOI 10.1159/000204327) is confirmed as metadata_only with no retrievable abstract or open full text, so direct fidelity is scored unretrievable per strict Rule 1 (though Bartal et al.'s preceding 1993 study, PMID 8285025, actually found enhanced oxidative lipid peroxidation susceptibility in iron-DEFICIENT rather than iron-replete erythrocytes)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1048",
+      "doi": "10.1159/000204327",
+      "pmid": "8091940",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8091940/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Ozsoylu S (1994, Acta Haematol 91(3):170, PMID 8091940, DOI 10.1159/000204327). One-page letter to the editor ('Lipid peroxidation in iron deficiency anemia') commenting on Bartal et al. (1993, PMID 8285025). Indexed on PubMed as a Comment/Letter with no abstract and paywalled Karger full text.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Ozsoylu[au] AND \"Acta Haematol\"[ta] AND 1994[dp]",
+          "result_count": 3,
+          "summary": "Resolved PMID 8091940 and DOI 10.1159/000204327 ('Lipid peroxidation in iron deficiency anemia', Acta Haematol 1994;91(3):170); confirmed no PubMed abstract."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Ozsoylu\" \"Bartal\" \"Lipid peroxidation in iron deficiency anemia\" 1994 \"170\" vitamin E OR MDA OR iron",
+          "result_count": 2,
+          "summary": "Confirmed correspondence record on Karger/PubMed (DOI 10.1159/000204327, PMID 8091940); letter text is paywalled and not openly retrievable."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0599",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Confirmed bibliographic metadata for Ozsoylu (1994, Acta Haematol 91(3):170, PMID 8091940), a 1-page comment letter without an abstract or retrievable open full text; scored unretrievable under strict Rule 1."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1121",
+      "doi": "10.1055/s-0029-1210404",
+      "pmid": "6543193",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/6543193/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Ljunhgall S [Ljunghall S], Akerström G, Benson L, Hetta J, Rudberg C, Wide L (1984, Exp Clin Endocrinol 84(3):313-318). Stepwise IV epinephrine infusions (2.5-10 ug/min) in healthy human subjects caused a clear rise in serum PTH starting at the lowest dose alongside a fall in serum calcium; PTH promptly normalized after infusion ceased whereas hypocalcemia persisted up to 30 min, indicating a primary stimulatory response of PTH to epinephrine. Pretreatment and co-infusion with propranolol completely abolished both the PTH rise and serum calcium fall. Norepinephrine infusion (0.5-2.0 ug/min) caused no consistent changes in PTH or calcium. Authors concluded there is no basal adrenergic tone normally modulating PTH, though beta-adrenergic stimulation may matter during acute stress.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"Exp Clin Endocrinol\"[ta] AND 1984[dp] AND 84[vi] AND 313[pg]",
+          "result_count": 1,
+          "summary": "Resolved PMID 6543193 (author surname misspelled 'Ljunhgall' on PubMed as in Peat's citation), DOI 10.1055/s-0029-1210404, and retrieved full verified abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0622",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports Peat's specific inline statement that epinephrine elevates serum PTH in humans via beta-adrenergic signaling (abolished by propranolol). However, Ljunhgall et al. tested only acute IV infusions in healthy subjects, found NO effect of norepinephrine and NO basal adrenergic tone regulating PTH, and did not evaluate CO2, lactic acid, serotonin, estrogen, immobility, or bone resorption/osteoporosis."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1122",
+      "doi": "10.1517/13543784.14.3.251",
+      "pmid": "15833057",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/15833057/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Whitfield JF (2005, Expert Opin Investig Drugs 14(3):251-264). Review of bone-anabolic intermittent PTH peptides (such as teriparatide) and leptin in osteoporosis and regenerative medicine. Notes that leptin has direct PTH-like osteogenic actions on osteoblasts but two major drawbacks: (1) via hypothalamic ventromedial nuclei it reduces estrogenic activity by promoting osteoblast-suppressing adrenergic activity, and (2) it stimulates vascular and heart valve ossification.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Whitfield[au] AND \"Parathyroid hormone and leptin\" AND 2005[dp]",
+          "result_count": 1,
+          "summary": "Resolved PMID 15833057, DOI 10.1517/13543784.14.3.251, and retrieved full verified PubMed abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0622",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports the general premise that sympathetic/adrenergic signaling suppresses osteoblasts (which Peat pasted into his bibliography), but Peat drops the first half of Whitfield's abstract describing intermittent PTH peptides as bone-anabolic (teriparatide) and ignores Whitfield's explicit framing that hypothalamic adrenergic tone harms bone in part by REDUCING bone-protective estrogenic activity—not because estrogen drives adrenaline-induced bone loss—nor does Whitfield address CO2, lactic acid, or propranolol blockade of immobility bone loss."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1212",
+      "doi": "10.1016/s0891-5849(01)00716-x",
+      "pmid": "11705702",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/11705702/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Mauriz JL, Matilla B, Culebras JM, González P, González-Gallego J (2001, Free Radic Biol Med 31(10):1236-1244). Rats fed a 5% glycine diet prior to hemorrhagic shock (1 h at 35-40 mm Hg) and resuscitation showed significantly reduced mortality, plasma transaminases, hepatic necrosis, oxidative stress (TBARS, GSSG/GSH ratio), NF-kappaB activation, iNOS overexpression, and elevations of plasma TNF-alpha and nitric oxide (NO). Estrogen, prostaglandins, angiogenesis, and neural excitability were not studied.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 11705702",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and DOI 10.1016/s0891-5849(01)00716-x for Mauriz et al. (2001)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0646",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Accurately supports that high-dose (5%) dietary glycine blunts plasma TNF-alpha, nitric oxide (iNOS), NF-kappaB activation, and liver injury during hemorrhagic shock in rats. However, Mauriz et al. never studied estrogen, antiestrogenic activity, prostaglandins, angiogenesis, sensory/motor nerves, or early-life glycine deficiency—Peat extrapolates acute shock anti-inflammatory signaling into a sweeping 'antiestrogenic' classification."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1220",
+      "doi": null,
+      "pmid": "191897",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/191897/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Durelli L, Quattrocolo G, Buffa C, Valentini C, Mutani R (1976, Riv Neurol 46(3):254-261). Cortical perfusion of taurine was tested in cats with Premarin (conjugated equine estrogens) and cobalt cortical epileptogenic foci. Taurine abolished EEG epileptiform discharges in all animals, acting faster on Premarin foci than cobalt foci, suggesting a direct inhibitory cortical effect against Premarin foci versus a possibly metabolite-mediated effect on cobalt foci.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 191897",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed English abstract for Durelli et al. (1976, Riv Neurol 46:254-261, PMID 191897)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0646",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports that direct cortical perfusion of taurine suppresses topical Premarin-induced (as well as cobalt-induced) epileptiform EEG foci in cats via inhibitory neurotransmission. However, Durelli et al. tested neither glycine nor systemic estrogen antagonism across angiogenesis, lipolysis, cytokines/prostaglandins, or developmental programming, and taurine suppressed non-estrogenic cobalt foci too—reflecting general neuronal inhibition rather than specific antiestrogenic pharmacology."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1779",
+      "doi": null,
+      "pmid": "9363208",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9363208/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Dickey RP, Hower JF (1996, Early Pregnancy 2(2):113-120). Vaginal Doppler ultrasound was performed 118 times in 43 early-pregnancy patients (gestational weeks 5-16). After correcting for gestational age, serum estradiol correlated negatively with uterine artery flow volume (p<0.05), diameter (p<0.05), AND negatively with pulsatility index (p<0.05) and resistance index (p<0.01) across weeks 5-16 (and diameter after week 9). Progesterone correlated positively with flow volume (p<0.05) and velocity (p<0.01) for weeks 5-16 and volume for weeks 5-9. Spiral artery resistance was unrelated to either hormone. Authors suggested high estradiol at/after week 10 may be associated with decreased uterine artery flow volume.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 9363208",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract for Dickey & Hower (1996, Early Pregnancy 2:113-120, PMID 9363208)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0735",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Accurately cites Dickey & Hower's observational finding that gestational-age-adjusted serum progesterone correlated positively and estradiol negatively with early-pregnancy uterine artery flow volume and diameter in 43 women. However, Peat omits that estradiol ALSO correlated negatively with uterine artery resistance index (p<0.01) and pulsatility index (p<0.05)—inconsistent with simple vasoconstrictive high resistance—and extrapolates a small observational early-pregnancy correlation into a general rule that estrogen constricts systemic arteries, decreases perfusion, and causes fetal growth retardation and birth defects."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1780",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "canonical_url": null,
+      "retrieval_status": "unretrievable",
+      "source_findings_summary": "Unreferenced inline attribution ('Szent-Gyorgyi... investigated the effects of estrogen and progesterone on the heart muscle. He showed that estrogen excess prevents the increase of stroke volume as the speed increases, but that progesterone increases the stroke volume as the heart accelerates'). PubMed and web searches locate Hajdu & Szent-Gyorgyi's classic 1952 frog-heart staircase papers in Am J Physiol (PMIDs 14903124 and 14903125), which tested deoxycorticosterone (DOC), serum, and digitalis glucosides (no abstracts online), and Csapo & Corner (1952, Endocrinology 51:378, PMID 13010191), which studied estrogen vs. progesterone on the staircase phenomenon in UTERINE rather than cardiac muscle. No verifiable Szent-Gyorgyi primary publication showing estrogen vs. progesterone oppositely regulating cardiac stroke volume during rate acceleration could be retrieved.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Hajdu[au] AND \"Szent-Gyorgyi\"[au] AND heart) OR (\"Szent-Gyorgyi\"[au] AND (progesterone OR estrogen) AND heart) OR (Csapo[au] AND Corner[au] AND staircase AND 1952[dp])",
+          "result_count": 4,
+          "summary": "Retrieved Hajdu & Szent-Gyorgyi 1952 frog-heart papers on DOC/serum (PMID 14903124) and digitalis (PMID 14903125) and Csapo & Corner 1952 on estrogen/progesterone uterine staircase (PMID 13010191), all lacking abstracts; no Szent-Gyorgyi cardiac estrogen/progesterone stroke-volume study found."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Hajdu\" \"Szent-Gyorgyi\" \"1952\" \"Action of DOC and serum on the frog heart\" progesterone estrogen staircase",
+          "result_count": 6,
+          "summary": "Confirmed Hajdu & Szent-Gyorgyi (1952) tested DOC/serum/digitalis on frog-heart staircase while Csapo & Corner (1952) tested estrogen vs. progesterone on uterine smooth muscle staircase; no retrievable Szent-Gyorgyi cardiac estrogen/progesterone experiment."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0735",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "No specific paper is cited by Peat, and searches across PubMed and scholarly archives find no Szent-Gyorgyi primary study demonstrating opposite estrogen/progesterone effects on cardiac stroke volume during heart-rate acceleration (Peat appears to conflate Hajdu & Szent-Gyorgyi's 1952 frog-heart DOC/digitalis staircase papers, PMIDs 14903124/14903125, with Csapo & Corner's 1952 estrogen/progesterone uterine-muscle staircase paper, PMID 13010191, none of which has retrievable online full text/abstract)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1956",
+      "doi": "10.3181/00379727-208-43834",
+      "pmid": "7892299",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7892299/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Register B, Bethel MA, Thompson N, Walmer D, Blohm P, Ayyash L, Hughes C Jr (1995, Proc Soc Exp Biol Med 208(1):72-76). Neonatal rats injected Days 1-10 with DES (0.1 ug), beta-sitosterol (3 or 30 ug), or coumestrol (0.1, 1, or 10 ug) and castrated at Day 21 were challenged with GnRH at Day 42. All beta-sitosterol and coumestrol doses raised basal LH in females (and most doses in males), while DES and 10 ug coumestrol prevented the GnRH-induced LH surge in females; neither DES nor phytoestrogens significantly altered sexually dimorphic nucleus (SDN-POA) volume in either sex.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Register[au] AND coumestrol AND 1995[dp]",
+          "result_count": 1,
+          "summary": "Resolved PMID 7892299, DOI 10.3181/00379727-208-43834, and retrieved full verified PubMed abstract."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0755",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports the narrow comparative point that neonatal developmental endocrine disruption in rats is not unique to DES (high-dose coumestrol similarly blunted female GnRH-induced LH surges), but Register et al. did not examine human pregnancy, maternal cancer/miscarriages/thrombosis, transgenerational (grandchildren) effects, anatomical deformities, or estrogen-receptor binding affinities."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-1957",
+      "doi": "10.1016/0022-4731(77)90039-5",
+      "pmid": "405533",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/405533/",
+      "retrieval_status": "metadata_only",
+      "source_findings_summary": "Elsner CW, Illingworth DV, De Groot K, Flickinger GL, Mikhail G (1977, J Steroid Biochem 8(2):151-155), 'Cytosol and nuclear estrogen receptor in the genital tract of the rhesus monkey.' Bibliographic indexing is confirmed on PubMed (PMID 405533) and Elsevier DOI (10.1016/0022-4731(77)90039-5), but neither a PubMed abstract nor open-access full text is retrievable to verify the specific competitive binding comparison between estriol and DES asserted by Peat.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "\"J Steroid Biochem\"[ta] AND 1977[dp] AND 8[vi] AND 151[pg]",
+          "result_count": 1,
+          "summary": "Resolved PMID 405533 and DOI 10.1016/0022-4731(77)90039-5 (Elsner et al. 1977); confirmed no PubMed abstract."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"10.1016/0022-4731(77)90039-5\" OR \"Cytosol and nuclear estrogen receptor in the genital tract of the rhesus monkey\" abstract",
+          "result_count": 5,
+          "summary": "Confirmed Elsevier bibliographic record (J Steroid Biochem 1977;8(2):151-155) has no retrievable online abstract or open-access full text."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0755",
+          "citation_fidelity": "unretrievable",
+          "contradiction_axis": "none",
+          "fidelity_note": "Bibliographic indexing for Elsner et al. (1977, J Steroid Biochem 8(2):151-155, PMID 405533) is confirmed as metadata_only with no retrievable abstract or open full text; direct citation fidelity is scored unretrievable per Rule 1 (while noting that established ER pharmacology refutes Peat's claim that DES binds ERs more weakly than estriol)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2107",
+      "doi": "10.1001/jama.280.7.605",
+      "pmid": "9718051",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9718051/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Hulley S, Grady D, Bush T, Furberg C, Herrington D, Riggs B, Vittinghoff E; HERS Research Group (1998, JAMA 280(7):605-613). Randomized, blinded, placebo-controlled secondary prevention trial in 2,763 postmenopausal women with established CHD (mean age 66.7) assigned to 0.625 mg conjugated equine estrogens + 2.5 mg medroxyprogesterone acetate daily vs. placebo for 4.1 years. No overall reduction in nonfatal MI or CHD death (172 vs. 176; RH 0.99, 95% CI 0.80-1.22) despite 11% lower LDL and 10% higher HDL, with a significant time trend of increased CHD events in year 1 (fewer in years 4-5) and higher venous thromboembolism (RH 2.89) and gallbladder disease (RH 1.38). Explicitly contrasted observational CHD benefit with null RCT efficacy.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Hulley[au] AND 1998[dp] AND JAMA[ta] AND \"secondary prevention of coronary heart disease\"",
+          "result_count": 1,
+          "summary": "Resolved PMID 9718051, DOI 10.1001/jama.280.7.605, and retrieved full verified PubMed abstract for the HERS trial."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0781",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports Peat's core epidemiological thesis that randomized clinical trial evidence failed to confirm the apparent cardiovascular protection reported in observational estrogen studies (with the clinical qualification that HERS evaluated combined oral CEE+MPA for secondary prevention in older women with established CHD)."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-2119",
+      "doi": "10.1093/oxfordjournals.aje.a008678",
+      "pmid": "8629615",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8629615/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Matthews KA, Kuller LH, Wing RR, Meilahn EN, Plantinga P (1996, Am J Epidemiol 143(10):971-978). Prospective Healthy Women Study of 541 premenopausal women followed ~8 years (355 became postmenopausal; 157 used ERT). Prior to starting ERT, women who subsequently elected ERT were already better educated (81% vs. 63% college) and had higher HDL/HDL2/HDL3 cholesterol, higher leisure physical activity, and lower apoB, systolic/diastolic BP, weight, and fasting insulin than nonusers, supporting the hypothesis that preexisting healthy-user selection bias explains part of the observational CHD benefit of ERT.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 8629615",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and DOI 10.1093/oxfordjournals.aje.a008678 for Matthews et al. (1996)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0781",
+          "citation_fidelity": "supports",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly and accurately supports Peat's statement that women who elect postmenopausal estrogen therapy are healthier at baseline than nonusers, confounding observational comparisons."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3257",
+      "doi": "10.1016/0361-9230(88)90172-4",
+      "pmid": "3370499",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/3370499/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "RESOLVER CORRECTION: Upstream ingestion mis-linked SRC-3257 to O'Regan & Phillis (1988, Brain Res, PMID 3370471, triazolam/adenosine). Peat's actual bibliography entry in Estrogen-Receptors-what-do-they-explain (p. 10) is Phillis JW, O'Regan MH (1988, Brain Res Bull 20(2):151-155, PMID 3370499, DOI 10.1016/0361-9230(88)90172-4), 'Effects of estradiol on cerebral cortical neurons and their responses to adenosine.' Iontophoretic 17alpha- and 17beta-estradiol esters depressed spontaneous firing in ~50% of rat cerebral cortical neurons tested. 17beta-estradiol potentiated adenosine-evoked depression on 26% of neurons and antagonized adenosine on 42% (and antagonized the uptake-resistant analog NECA on 76%), suggesting adenosine antagonism may contribute to CNS excitant actions of 17beta-estradiol.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "Phillis[au] AND O'Regan[au] AND (estrogen OR estradiol OR adenosine) AND 1988[dp]",
+          "result_count": 7,
+          "summary": "Identified the exact paper cited by Peat (Phillis & O'Regan 1988, Brain Res Bull 20(2):151-155, PMID 3370499, DOI 10.1016/0361-9230(88)90172-4) and confirmed upstream resolver had mistakenly linked PMID 3370471 (triazolam)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0929",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Evaluated against Peat's actual cited paper (Phillis & O'Regan 1988, Brain Res Bull, PMID 3370499; corrected from mis-resolved triazolam PMID 3370471). Supports that iontophoretic 17beta-estradiol rapidly antagonized adenosine-mediated depression in 42% of rat cortical neurons (and NECA in 76%), potentially contributing to CNS excitability; however, estradiol depressed spontaneous firing in ~50% of neurons and potentiated adenosine in 26%, and the paper never addressed cancer initiation, microtubule/mitotic disruption, free radicals, birth defects, or clinical hysterectomy/mastectomy rationales."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3264",
+      "doi": "10.1152/ajpendo.1988.254.6.E775",
+      "pmid": "3377076",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/3377076/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Szego CM, Sjöstrand BM, Seeler BJ, Baumer JW, Sjöstrand FS (1988, Am J Physiol 254(6 Pt 1):E775-E785). IV 17beta-estradiol (0.5 ug/100 g) in ovariectomized rats caused rapid, transient, biphasic ultrastructural reorganization in non-mitotic endometrial epithelial cells: cytoplasmic microtubules decreased by 35 s and were nearly depleted by ~80 s alongside microvillar elongation, then inverted—microtubules began reappearing within 2 min and were substantial again by 30 min. Authors interpreted this as a coordinated, reciprocal, limited physiological membrane-signaling reorganization.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 3377076",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and DOI 10.1152/ajpendo.1988.254.6.E775 for Szego et al. (1988)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0929",
+          "citation_fidelity": "misrepresents",
+          "contradiction_axis": "none",
+          "fidelity_note": "Szego et al. (1988) documented a rapid, transient, coordinated, and reversible cytoplasmic microtubule remodeling (depletion at 35-80 s, reappearing within 2 min and largely restored by 30 min) in interphase rat endometrial epithelial cells during normal estrogen signal propagation. Peat misrepresents this reversible 2-minute physiological cytoskeletal signaling response as pathological mitotic-spindle disorganization, multipolar cell division, chromosome loss/gain, cancer initiation, and cellular disintegration independent of target-cell receptors."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3648",
+      "doi": "10.2174/156720506775697160",
+      "pmid": "16472197",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/16472197/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Brinton RD, Wang JM (2006, Curr Alzheimer Res 3(1):11-17). Preclinical review/proof-of-concept showing that the neuroactive progesterone metabolite allopregnanolone (APalpha) dose-dependently increased proliferation of rat hippocampal neural progenitor cells (NPCs) and human cortical neural stem cells in vitro, with stereoisomer/steroid specificity (related steroids did not increase 3H-thymidine uptake), via GABA-A receptor-activated L-type calcium channel Ca2+ influx and mitotic cell-cycle gene upregulation. Preliminary 24-h in vivo data showed increased dentate gyrus BrdU+ neurogenesis in 3-month-old male 3xTgAD Alzheimer's mice. Traumatic brain injury, songbird brains, and menstrual-cycle organ renewal were not examined.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 16472197",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and DOI 10.2174/156720506775697160 for Brinton & Wang (2006)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-0975",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Directly supports that the progesterone metabolite allopregnanolone penetrates the blood-brain barrier without apparent toxicity and stimulates neural progenitor proliferation in vitro and in a transgenic Alzheimer's mouse dentate gyrus. However, Peat cites Brinton & Wang (2006) directly for improving recovery after traumatic brain injury—which this paper did NOT study—and extrapolates steroid-specific allopregnanolone neurogenesis in AD mice to progesterone itself, songbird spring brain growth, and cyclical multi-organ cell renewal across the human menstrual cycle."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3807",
+      "doi": "10.1016/s0091-3057(00)00237-9",
+      "pmid": "10837842",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/10837842/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Concas A, Porcu P, Sogliano C, Serra M, Purdy RH, Biggio G (2000, Pharmacol Biochem Behav 66(1):39-45). Single high-dose intraperitoneal caffeine injections (significant at 25 mg/kg, maximal at 100 mg/kg at 30 min) in rats increased cerebral cortex and plasma pregnenolone, progesterone, and allopregnanolone (+188%, +388%, +71% in cortex at 100 mg/kg) alongside increased plasma corticosterone, with no effect on DHEA or THDOC. Crucially, caffeine had NO effect on brain or plasma pregnenolone, progesterone, or allopregnanolone in adrenalectomized-orchiectomized rats, demonstrating peripheral adrenal/gonadal stress-axis origin rather than de novo neurosteroidogenesis.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 10837842",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and DOI 10.1016/s0091-3057(00)00237-9 for Concas et al. (2000)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1004",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports the narrow rodent finding that acute intraperitoneal caffeine (25-100 mg/kg) increases plasma and brain pregnenolone, progesterone, and allopregnanolone. However, Peat omits that these high anxiogenic doses simultaneously elevated plasma corticosterone via acute HPA-axis activation (abolished by adrenalectomy-orchiectomy, ruling out direct local brain synthesis) and extrapolates 25-100 mg/kg rat injections to dietary human coffee intake as rational premenstrual self-medication and exogenous progesterone-supplement potentiation."
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-3808",
+      "doi": "10.1080/01635589809514635",
+      "pmid": "9507508",
+      "pmcid": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9507508/",
+      "retrieval_status": "abstract_only",
+      "source_findings_summary": "Nagata C, Kabuto M, Shimizu H (1998, Nutr Cancer 30(1):21-24). Cross-sectional study of 50 premenopausal Japanese women assessed by food-frequency questionnaire with blood draws on cycle Days 11 and 22. Higher caffeinated coffee, green tea, and total caffeine intakes correlated positively with SHBG on Days 11 and 22 (Spearman r = 0.23-0.31). Green tea—but NOT caffeinated coffee—correlated inversely with Day-11 estradiol (r = -0.32, p = 0.04). Progesterone was not measured, and authors cautioned caffeine effects could not be separated from coffee/green tea.",
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "--pmids 9507508",
+          "result_count": 1,
+          "summary": "Retrieved verified PubMed abstract and DOI 10.1080/01635589809514635 for Nagata et al. (1998)."
+        }
+      ],
+      "claim_fidelities": [
+        {
+          "claim_id": "CLM-1004",
+          "citation_fidelity": "extrapolates",
+          "contradiction_axis": "none",
+          "fidelity_note": "Supports a modest cross-sectional correlation between caffeinated beverage intake and higher SHBG in 50 premenopausal Japanese women, but caffeinated coffee did NOT correlate with lower estradiol (only green tea did), progesterone was never measured, and the study does not test caffeine-progesterone synergy, premenstrual coffee craving, or exogenous progesterone potentiation."
+        }
+      ]
+    }
+  ]
+}

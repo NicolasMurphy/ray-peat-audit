@@ -1,0 +1,1620 @@
+{
+  "verdicts": [
+    {
+      "claim_id": "CLM-0927",
+      "proposed_mechanism": null,
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat's institutional critique combines well-documented pharmacovigilance failures regarding unvalidated surrogate endpoints with major clinical and pharmacological misrepresentations of SERMs, HIV therapy, and oral contraceptives. Two core historical charges are genuinely confirmed: (1) reliance on laboratory surrogate markers rather than hard clinical outcomes has repeatedly misled medicine and regulation—exemplified by postmenopausal oral estrogen plus progestin, which improved lipid markers (lowering LDL and raising HDL) yet failed to prevent coronary events while increasing venous thromboembolism in HERS ([Hulley et al., 1998, JAMA](https://pubmed.ncbi.nlm.nih.gov/9718051/)) and increasing CHD, stroke, pulmonary embolism, and invasive breast cancer in WHI ([Rossouw et al., 2002, JAMA](https://pubmed.ncbi.nlm.nih.gov/12117397/)), alongside broader critiques showing surrogate endpoints frequently fail to predict patient survival in clinical trials and FDA accelerated oncology approvals ([Fleming & DeMets, 1996, Ann Intern Med](https://pubmed.ncbi.nlm.nih.gov/8815760/); [Gyawali et al., 2019, JAMA Intern Med](https://pubmed.ncbi.nlm.nih.gov/31135808/)); and (2) diethylstilbestrol (DES) was widely prescribed for miscarriage prevention despite a negative controlled trial ([Dieckmann et al., 1953, Am J Obstet Gynecol](https://pubmed.ncbi.nlm.nih.gov/13104505/)) and caused severe transgenerational harm, specifically vaginal clear-cell adenocarcinoma in exposed daughters ([Herbst et al., 1971, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/5549830/)). However, three of Peat's flagship examples are directly refuted by clinical trial evidence: (1) raloxifene (Evista) was not approved solely on receptor-binding markers—its tissue-selective SERM pharmacology (estrogen-agonist in bone, estrogen-antagonist in breast and endometrium) was validated on hard clinical outcomes in large randomized trials, cutting radiographic vertebral fractures by 30–50% ([Ettinger et al., 1999, JAMA](https://pubmed.ncbi.nlm.nih.gov/10517716/)) and reducing ER-positive invasive breast cancer by 76–90% in MORE ([Cummings et al., 1999, JAMA](https://pubmed.ncbi.nlm.nih.gov/10376571/)) and 44% in RUTH—even though RUTH confirmed no coronary protection alongside higher fatal stroke and VTE risk ([Barrett-Connor et al., 2006, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/16837676/)) and CORE showed no nonvertebral fracture benefit ([Siris et al., 2005, J Bone Miner Res](https://pubmed.ncbi.nlm.nih.gov/16059623/)); (2) Peat's insinuation that HIV antivirals are sold to healthy people 'who might not even have the virus' on antibodies alone is decisively refuted by the randomized START trial (n=4,685), which proved immediate antiretroviral therapy in asymptomatic HIV-positive adults with CD4 >500 cells/mm3 reduced serious AIDS/non-AIDS events and death by 57% (HR 0.43, p<0.001; [INSIGHT START Study Group, 2015, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/26192873/)); and (3) combined estrogen-progestin oral contraceptives prevent ovulation via well-characterized hypothalamic-pituitary negative feedback rather than a contradictory marketing inversion of DES.",
+      "mechanism_rationale": "Peat did not propose a biological mechanism for this historical-institutional claim (proposed_mechanism is null). From a pharmacological perspective, tissue-selective SERM action arises from ligand-induced conformational changes in estrogen receptors (ER-alpha/ER-beta) recruiting tissue-specific coactivators in bone versus corepressors in breast epithelium ([Cummings et al., 1999, JAMA](https://pubmed.ncbi.nlm.nih.gov/10376571/)), while surrogate-endpoint failures occur when a biomarker lies off the true causal pathway or misses off-target toxicities such as thrombosis ([Fleming & DeMets, 1996, Ann Intern Med](https://pubmed.ncbi.nlm.nih.gov/8815760/)).",
+      "field_first_primary_year": 1996,
+      "field_consensus_year": 2002,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Mainstream biostatistics and clinical trials had already documented DES transgenerational carcinogenesis ([Herbst et al., 1971, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/5549830/)), formalized the pitfalls of unvalidated surrogate endpoints ([Fleming & DeMets, 1996, Ann Intern Med](https://pubmed.ncbi.nlm.nih.gov/8815760/)), and overturned surrogate-based estrogen cardioprotection in HERS ([Hulley et al., 1998, JAMA](https://pubmed.ncbi.nlm.nih.gov/9718051/)) and WHI ([Rossouw et al., 2002, JAMA](https://pubmed.ncbi.nlm.nih.gov/12117397/)) prior to or concurrent with Peat's 1998–2014 essay window (Wayback 2014-06-26), while his dismissals of raloxifene clinical endpoints and early HIV antiretroviral therapy ran counter to large randomized trials ([Ettinger et al., 1999, JAMA](https://pubmed.ncbi.nlm.nih.gov/10517716/); [INSIGHT START Study Group, 2015, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/26192873/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Dieckmann et al., 1953, Am J Obstet Gynecol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/13104505/",
+          "doi": "10.1016/s0002-9378(16)38617-3",
+          "pmid": "13104505",
+          "pub_year": 1953,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Landmark controlled clinical trial showing diethylstilbestrol (DES) had no therapeutic benefit in preventing miscarriage or pregnancy complications.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Herbst et al., 1971, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/5549830/",
+          "doi": "10.1056/NEJM197104222841604",
+          "pmid": "5549830",
+          "pub_year": 1971,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Established the association between maternal DES therapy during pregnancy and vaginal clear-cell adenocarcinoma in young female offspring.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Fleming & DeMets, 1996, Ann Intern Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8815760/",
+          "doi": "10.7326/0003-4819-125-7-199610010-00011",
+          "pmid": "8815760",
+          "pub_year": 1996,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Seminal biostatistical critique detailing how unvalidated surrogate endpoints frequently mislead drug evaluation and clinical practice.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hulley et al., 1998, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9718051/",
+          "doi": "10.1001/jama.280.7.605",
+          "pmid": "9718051",
+          "pub_year": 1998,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "HERS RCT (n=2,763) showing oral estrogen plus progestin failed to reduce CHD events despite improving LDL/HDL lipid surrogates and tripled VTE risk.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Cummings et al., 1999, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10376571/",
+          "doi": "10.1001/jama.281.23.2189",
+          "pmid": "10376571",
+          "pub_year": 1999,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "MORE RCT (n=7,705) demonstrating hard clinical efficacy of raloxifene in cutting ER+ invasive breast cancer by 90% (overall 76%) without endometrial cancer risk, while elevating VTE.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ettinger et al., 1999, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10517716/",
+          "doi": "10.1001/jama.282.7.637",
+          "pmid": "10517716",
+          "pub_year": 1999,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "MORE RCT proving raloxifene reduced radiographic vertebral fractures by 30-50% in osteoporotic women, refuting claims that approval relied solely on receptor assays.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Rossouw et al., 2002, JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12117397/",
+          "doi": "10.1001/jama.288.3.321",
+          "pmid": "12117397",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "WHI RCT (n=16,608) stopped early after estrogen+progestin increased invasive breast cancer, CHD, stroke, and PE, overturning surrogate/observational cardioprotection.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Siris et al., 2005, J Bone Miner Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16059623/",
+          "doi": "10.1359/JBMR.050509",
+          "pmid": "16059623",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "CORE 8-year follow-up trial showing raloxifene maintained BMD increases but did not reduce overall nonvertebral fracture risk (HR 1.00).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Barrett-Connor et al., 2006, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16837676/",
+          "doi": "10.1056/NEJMoa062462",
+          "pmid": "16837676",
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "RUTH RCT (n=10,101) confirming raloxifene reduced invasive breast cancer (HR 0.56) and clinical vertebral fracture (HR 0.65), had no CHD benefit (HR 0.95), and increased fatal stroke (HR 1.49) and VTE (HR 1.44).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "INSIGHT START Study Group, 2015, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26192873/",
+          "doi": "10.1056/NEJMoa1506816",
+          "pmid": "26192873",
+          "pub_year": 2015,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Landmark RCT (n=4,685) proving immediate antiretroviral therapy in asymptomatic HIV-positive adults with CD4 >500 cuts serious AIDS/non-AIDS events and death by 57% (HR 0.43).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gyawali et al., 2019, JAMA Intern Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31135808/",
+          "doi": "10.1001/jamainternmed.2019.0462",
+          "pmid": "31135808",
+          "pub_year": 2019,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Empirical regulatory audit showing only 19 of 93 FDA accelerated-approval cancer drug indications confirmed overall survival gains in postapproval trials.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(raloxifene[ti] AND (\"MORE\"[tiab] OR \"RUTH\"[tiab] OR \"STAR\"[tiab] OR \"osteoporosis\"[ti] OR \"breast cancer\"[ti]) AND \"randomized controlled trial\"[pt]) OR (\"surrogate endpoints\"[ti] AND FDA[tiab] AND (review[pt] OR \"accelerated approval\"[tiab])) OR (\"antiretroviral therapy\"[ti] AND asymptomatic[tiab] AND (\"START\"[tiab] OR \"mortality\"[tiab]) AND \"randomized controlled trial\"[pt])",
+          "result_count": 10,
+          "summary": "Retrieved START HIV RCT (PMID 26192873), CORE raloxifene trial (PMID 16059623), and FDA surrogate-endpoint reviews."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Ettinger[au] AND raloxifene[ti] AND 1999[dp]) OR (Barrett-Connor[au] AND raloxifene[ti] AND 2006[dp]) OR (Hulley[au] AND \"Heart and Estrogen/progestin\"[ti] AND 1998[dp]) OR (Fleming TR[au] AND \"Surrogate end points\"[ti] AND 1996[dp]) OR (Herbst AL[au] AND diethylstilbestrol[ti] AND 1971[dp]) OR (Dieckmann WJ[au] AND diethylstilbestrol[ti] AND 1953[dp])",
+          "result_count": 7,
+          "summary": "Retrieved Fleming & DeMets 1996 (PMID 8815760), Dieckmann 1953 (PMID 13104505), HERS 1998 (PMID 9718051), RUTH 2006 (PMID 16837676), and MORE 1999 (PMID 10517716)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Herbst AL[au] AND Ulfelder[au] AND 1971[dp]) OR (Gyawali B[au] AND \"accelerated approval\"[tiab] AND \"JAMA Intern Med\"[ta]) OR (Cummings SR[au] AND raloxifene[ti] AND \"breast cancer\"[ti] AND 1999[dp])",
+          "result_count": 10,
+          "summary": "Retrieved Herbst et al. 1971 (PMID 5549830), Cummings et al. 1999 MORE breast cancer RCT (PMID 10376571), and Gyawali et al. 2019 FDA accelerated approval audit (PMID 31135808)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-1065",
+      "proposed_mechanism": null,
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "Peer-reviewed history of science confirms the core historical indictment of Konrad Lorenz's Nazi-era writings and their conceptual continuity into his postwar work, while qualifying several specific overstatements in Peat's account. Confirmed: Konrad Lorenz (who shared the 1973 Nobel Prize in Physiology or Medicine with Nikolaas Tinbergen and Karl von Frisch) joined the Nazi Party in 1938 pledging his scientific work to National Socialist ideology, served as a lecturer associated with the NSDAP Office for Race Policy (Rassenpolitisches Amt), and published his notorious 1940 article ('Durch Domestikation verursachte Störungen arteigenen Verhaltens') equating human civilization/domestication with genetic degeneration, explicitly endorsing Nazi racial hygiene, and advocating ruthless state elimination ('Ausmerzung') of genetically 'defective' or 'asocial' individuals using a cancer-excision metaphor ([Kalikow, 1983, J Hist Biol](https://pubmed.ncbi.nlm.nih.gov/11611248/); [Brüne, 1998, Fortschr Neurol Psychiatr](https://pubmed.ncbi.nlm.nih.gov/9697004/); [Zupanc & Wanninger, 2024, J Comp Physiol A](https://pubmed.ncbi.nlm.nih.gov/38546849/)). Historians likewise confirm that Lorenz downplayed these writings after 1945, gained enormous popularity in the postwar United States, and recast his earlier eugenic/domestication degeneration anxieties into socially acceptable postwar works such as Civilized Man's Eight Deadly Sins (1973) and The Waning of Humaneness (1983) ([Vicedo, 2009, Isis](https://pubmed.ncbi.nlm.nih.gov/19653490/)). Qualified/unverified: (1) Lorenz's 1940 article targeted 'domesticated' and 'ethically defective' genetic variants (Ausfallsmutanten) for elimination in alignment with Nazi racial hygiene rather than literally naming 'Jews and Gypsies' as 'mongrels' for extermination in that paper; (2) his major 1938–1943 papers appeared in academic psychology/biology journals while he lectured for the Office for Race Policy rather than being written purely as RPA pamphlets; (3) Peat overstates U.S. scientific reception by claiming 'most biologists in the US praised' his degeneration book—in fact, prominent American comparative psychologists and evolutionary biologists sharply critiqued Lorenz's instinct determinism and exposed his Nazi publications from the 1950s–1970s onward; and (4) Peat's specific University of Oregon lecture-hall anecdote is an uncorroborated personal recollection.",
+      "mechanism_rationale": "Peat did not propose a biological or mechanistic hypothesis for this biographical-historical claim (proposed_mechanism is null). Historians of science explain Lorenz's postwar rehabilitation in the United States through Cold War intellectual networks—particularly the alliance between psychoanalytic attachment theorists and ethologists seeking biological authority for theories of maternal instinct and social cohesion ([Vicedo, 2009, Isis](https://pubmed.ncbi.nlm.nih.gov/19653490/)).",
+      "field_first_primary_year": 1983,
+      "field_consensus_year": 1983,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Historians of biology had already systematically exposed Lorenz's 1938–1943 Nazi-era racial-hygiene papers and traced their continuity into his postwar degeneration thesis—notably Theodora Kalikow's landmark archival analysis ([Kalikow, 1983, J Hist Biol](https://pubmed.ncbi.nlm.nih.gov/11611248/)) and subsequent European psychiatric/historical reviews ([Brüne, 1998, Fortschr Neurol Psychiatr](https://pubmed.ncbi.nlm.nih.gov/9697004/); [Vicedo, 2009, Isis](https://pubmed.ncbi.nlm.nih.gov/19653490/))—more than two decades before Peat's 2008–2010 essay (Wayback 2010-01-12).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Kalikow, 1983, J Hist Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11611248/",
+          "doi": "10.1007/BF00186675",
+          "pmid": "11611248",
+          "pub_year": 1983,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Foundational peer-reviewed historical study documenting Konrad Lorenz's 1938-1943 ethological writings integrating domestication/degeneration theory with Nazi racial hygiene.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Brüne, 1998, Fortschr Neurol Psychiatr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9697004/",
+          "doi": "10.1055/s-2007-995266",
+          "pmid": "9697004",
+          "pub_year": 1998,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Historical psychiatric review noting how evolutionary biology and ethology were abused for Nazi propaganda and genocide, contextualizing Lorenz's legacy.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Vicedo, 2009, Isis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19653490/",
+          "doi": "10.1086/599553",
+          "pmid": "19653490",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peer-reviewed history-of-science analysis showing how Lorenz gained postwar U.S. popularity and recast his earlier eugenic fears of degeneration in socially acceptable terms.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Zupanc & Wanninger, 2024, J Comp Physiol A",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38546849/",
+          "doi": "10.1007/s00359-024-01697-3",
+          "pmid": "38546849",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Recent historical scholarship documenting Nazi-era complicity and racial-hygiene rhetoric even among fellow 1973 ethology Nobel laureate Karl von Frisch.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"Konrad Lorenz\"[tiab] AND (Nazi[tiab] OR \"National Socialism\"[tiab] OR race[tiab] OR degeneration[tiab]))",
+          "result_count": 3,
+          "summary": "Retrieved Vicedo 2009 Isis (PMID 19653490), Brune 1998 (PMID 9697004), and Zupanc & Wanninger 2024 (PMID 38546849)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Kalikow[au] AND Lorenz[tiab])",
+          "result_count": 1,
+          "summary": "Retrieved Kalikow TJ (1983, J Hist Biol, PMID 11611248) documenting Lorenz's 1938-1943 Nazi-era ethological ideology."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Konrad Lorenz\" \"Office for Race Policy\" OR \"Rassenpolitisches Amt\" 1940 \"Durch Domestikation verursachte Störungen\" Nazi extermination peer reviewed history",
+          "result_count": 14,
+          "summary": "Confirmed Lorenz's 1938 Nazi party membership, RPA lecturing, 1940 domestication/Ausmerzung article, postwar continuity in Civilized Man's Eight Deadly Sins / Waning of Humaneness, and Salzburg's 2015 revocation of his honorary doctorate."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-1049",
+      "proposed_mechanism": null,
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "Peer-reviewed history of psychology and bioethics confirms that early American IQ pioneers Henry H. Goddard and Lewis M. Terman were committed eugenicists whose work helped legitimize racial hierarchies, compulsory sterilization, and nativist immigration restriction, but corrects Peat's claim about how IQ testing originated and clarifies key inaccuracies in his Goddard and Terman examples. Confirmed: in the United States, Goddard, Terman, and Robert Yerkes embedded intelligence testing within hereditarian eugenics, helping fuel state compulsory sterilization laws across 32 U.S. states (upheld in Buck v. Bell, 1927; [Lombardo, 2014, Perspect Biol Med](https://pubmed.ncbi.nlm.nih.gov/25959351/); [Lombardo, 2023, J Law Med Ethics](https://pubmed.ncbi.nlm.nih.gov/37226752/); [Lombardo, 2024, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/38436406/)) and nativist immigration debates ([Gelb, 1986, J Hist Behav Sci](https://pubmed.ncbi.nlm.nih.gov/11620949/)). Goddard's Ellis Island testing indeed reported 83% of tested Jewish, 80% Hungarian, 79% Italian, and 87% Russian subjects scoring as 'feeble-minded,' and Terman held explicit eugenic and racial-hierarchy beliefs (e.g., in The Measurement of Intelligence, 1916, and his membership in the American Eugenics Society and Human Betterment Foundation). Corrected/qualified: (1) standardized intelligence testing did NOT originate in eugenics or racial-superiority agendas—Alfred Binet and Théodore Simon created the original 1905–1911 Binet-Simon metric scale in France specifically to identify schoolchildren needing remedial educational support, and Binet rejected fixed hereditarian determinism before American eugenicists repurposed his test ([Teive et al., 2017, Arq Neuropsiquiatr](https://pubmed.ncbi.nlm.nih.gov/28977150/); [Eling, 2019, Front Neurol Neurosci](https://pubmed.ncbi.nlm.nih.gov/31220853/)); (2) Peat misdates Goddard's Ellis Island immigrant study to 1912 (the year of The Kallikak Family)—testing occurred in 1913 and was published in 1917—and omits that Goddard deliberately pre-selected steerage passengers suspected of cognitive deficits rather than randomly sampling all immigrants, though he still drew sweeping eugenic inferences ([Gelb, 1986, J Hist Behav Sci](https://pubmed.ncbi.nlm.nih.gov/11620949/); [Fancher, 1987, Am Psychol](https://pubmed.ncbi.nlm.nih.gov/3304042/)); (3) Terman's Genetic Studies of Genius tracked ~1,528 predominantly white affluent California children to refute 'mad genius' stereotypes rather than conducting interracial comparisons; and (4) U.S. IQ testing justified sterilization and immigration restriction, whereas state 'euthanasia' (Aktion T4) occurred under Nazi Germany rather than as a direct American IQ policy.",
+      "mechanism_rationale": "Peat proposed no biological mechanism for this historical-institutional claim (proposed_mechanism is null). Historians of psychology attribute the ideological shift from Binet's remedial educational scale to American eugenic determinism to the institutional merger of early-20th-century Mendelian hereditarianism, nativist immigration politics, and Progressive-era social engineering ([Gelb, 1986, J Hist Behav Sci](https://pubmed.ncbi.nlm.nih.gov/11620949/); [Lombardo, 2023, J Law Med Ethics](https://pubmed.ncbi.nlm.nih.gov/37226752/)).",
+      "field_first_primary_year": 1986,
+      "field_consensus_year": 1986,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "Critical historiography of Goddard's Ellis Island testing, Terman's eugenics, and the misuse of Binet's scale in American sterilization and immigration laws was thoroughly established in peer-reviewed scholarship ([Gelb, 1986, J Hist Behav Sci](https://pubmed.ncbi.nlm.nih.gov/11620949/); [Fancher, 1987, Am Psychol](https://pubmed.ncbi.nlm.nih.gov/3304042/)) more than a decade prior to Peat's 2000–2010 essay (Wayback 2010-01-20), while Peat echoed popular secondary simplifications (misdating Goddard to 1912 and overlooking Binet's non-eugenic French origin).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Gelb, 1986, J Hist Behav Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11620949/",
+          "doi": "10.1002/1520-6696(198610)22:4<324::aid-jhbs2300220404>3.0.co;2-y",
+          "pmid": "11620949",
+          "pub_year": 1986,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peer-reviewed historical analysis of Goddard's 1910-1917 immigrant studies, contextualizing his pre-selected Ellis Island testing and eugenic framing.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Fancher, 1987, Am Psychol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3304042/",
+          "doi": "10.1037//0003-066x.42.6.585",
+          "pmid": "3304042",
+          "pub_year": 1987,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Critical historical evaluation of Goddard's Kallikak Family study and historiographical nuances around Stephen Jay Gould's critique.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lombardo, 2014, Perspect Biol Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25959351/",
+          "doi": "10.1353/pbm.2014.0023",
+          "pmid": "25959351",
+          "pub_year": 2014,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Documents mainstream American eugenic sterilization debates culminating in Buck v. Bell (1927).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Teive et al., 2017, Arq Neuropsiquiatr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28977150/",
+          "doi": "10.1590/0004-282X20170097",
+          "pmid": "28977150",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Historical overview confirming Alfred Binet and Theodore Simon originally developed intelligence scales in France for educational/neuropsychological assessment, not eugenics.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Eling, 2019, Front Neurol Neurosci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31220853/",
+          "doi": "10.1159/000494963",
+          "pmid": "31220853",
+          "pub_year": 2019,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Traces intelligence testing's origins to Alfred Binet's study of individual differences before later transformation into American IQ testing.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lombardo, 2023, J Law Med Ethics",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37226752/",
+          "doi": "10.1017/jme.2023.47",
+          "pmid": "37226752",
+          "pub_year": 2023,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Documents coercive sexual sterilization statutes enacted across 32 U.S. states targeting citizens labeled 'unfit' or 'defective.'",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lombardo, 2024, N Engl J Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38436406/",
+          "doi": "10.1056/NEJMp2307346",
+          "pmid": "38436406",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Historical review documenting extensive medical and scientific institutional support for eugenics in the U.S. during 1906-1948.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"Henry Goddard\"[tiab] AND (\"Ellis Island\"[tiab] OR eugenics[tiab] OR Kallikak[tiab])) OR (\"Lewis Terman\"[tiab] AND eugenics[tiab])",
+          "result_count": 1,
+          "summary": "Retrieved Fancher 1987 Am Psychol (PMID 3304042) on Goddard and the Kallikak Family."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Lombardo PA[au] AND eugenics[tiab]) OR (\"Alfred Binet\"[tiab] AND (\"intelligence\"[tiab] OR \"IQ\"[tiab]) AND \"Historical Article\"[pt]) OR (\"Goddard\"[ti] AND \"immigrants\"[tiab])",
+          "result_count": 10,
+          "summary": "Retrieved Gelb 1986 (PMID 11620949), Lombardo 2014/2023/2024 (PMIDs 25959351, 37226752, 38436406), Teive 2017 (PMID 28977150), and Eling 2019 (PMID 31220853)."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Henry Goddard\" \"83 percent\" OR \"83%\" Jews \"87 percent\" OR \"87%\" Russians \"Journal of Delinquency\" 1917 \"Ellis Island\"",
+          "result_count": 7,
+          "summary": "Verified Goddard's 1917 Journal of Delinquency percentages, 1913 testing date, and deliberate pre-selection of steerage passengers."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-1067",
+      "proposed_mechanism": null,
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat's composite indictment of General Electric weaves together genuinely documented episodes of corporate cartels, patent infringement, and military cloud-seeding hubris alongside pervasive popular-history myths and oversimplifications. Confirmed episodes: (1) GE (via international subsidiaries) participated in the 1924–1939 Phoebus cartel that standardized incandescent bulb life at 1,000 hours with financial penalties for longer-lived bulbs ([Krajewski, 2014, IEEE Spectrum](https://doi.org/10.1109/MSPEC.2014.6905492)); (2) Irving Langmuir delivered his influential Dec 18, 1953 'Pathological Science' lecture at GE's Knolls Atomic Power Laboratory listing six symptoms of self-deception ([Langmuir & Hall, 1989, Physics Today](https://doi.org/10.1063/1.881205)), after personally leading GE and U.S. military Project Cirrus cloud-seeding experiments—including the notorious Oct 13, 1947 hurricane seeding in which Langmuir insisted seeding steered the storm into Georgia despite Weather Bureau scientists (including skeptical evaluator Ross Gunn) attributing the track to natural steering flows ([Willoughby et al., 1985, Bull Am Meteorol Soc](https://doi.org/10.1175/1520-0477%281985%29066%3C0505:PSASC%3E2.0.CO;2); [Fleming, 2006, Hist Stud Phys Biol Sci](https://doi.org/10.1525/hsps.2006.37.1.3)); and (3) the U.S. Court of Appeals for the Federal Circuit in Fonar Corp. v. General Electric Co. (1997) upheld GE's infringement of Raymond Damadian's/Fonar's MRI patents (U.S. Patents 3,789,832 and 4,871,966), and Damadian's exclusion from the 2003 Nobel Prize generated genuine debate ([Macchia et al., 2007, J Urol](https://pubmed.ncbi.nlm.nih.gov/17631325/)). Refuted or overstated episodes: (1) Edison's GE did NOT electrocute an elephant to defeat Tesla's AC—although Edison's camp conducted 1880s anti-AC animal demonstrations and backed AC for New York's electric chair, the famous 1903 electrocution of Topsy the elephant at Coney Island occurred a decade after the War of the Currents ended (1892, after which GE sold AC) and was organized by Luna Park's owners and merely filmed by an Edison crew; (2) Peat's 'fivefold' bulb-life claim ignores the physical blackbody efficiency-vs-lifetime tradeoff in tungsten filaments (running filaments hotter boosts luminous efficacy lumens/watt while shortening life; [Krajewski, 2014, IEEE Spectrum](https://doi.org/10.1109/MSPEC.2014.6905492)); (3) Ivar Giaever's 1973 J Immunol paper introduced unaided-eye visual immunoassay detection on evaporated indium films ([Giaever, 1973, J Immunol](https://pubmed.ncbi.nlm.nih.gov/4697836/)) distinct from Alexandre Rothen's optical ellipsometry ([Rothen, 1973, Biophys J](https://pubmed.ncbi.nlm.nih.gov/4696765/)) and cited Rothen's prior thin-film work, whereas Rothen's uncorroborated 1974–1975 claims of solar cosmic-ray circadian slide inactivation ([Rothen, 1975, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/1094472/)) drew skepticism; and (4) calling Damadian sole 'inventor of the MRI' overlooks that Paul Lauterbur ([Lauterbur, 1973, Nature](https://doi.org/10.1038/242190a0)) and Peter Mansfield invented the spatial magnetic-field-gradient imaging that makes MRI possible, building alongside Damadian's 1971 tumor relaxation-time discovery ([Damadian, 1971, Science](https://pubmed.ncbi.nlm.nih.gov/5544870/)).",
+      "mechanism_rationale": "Peat proposed no biological mechanism for this historical-institutional claim (proposed_mechanism is null). Technically, the incandescent bulb-lifespan standard reflects both cartel output restriction and the physical Stefan-Boltzmann/tungsten evaporation tradeoff between filament temperature (luminous efficacy) and lifespan ([Krajewski, 2014, IEEE Spectrum](https://doi.org/10.1109/MSPEC.2014.6905492)), while Project Cirrus hurricane-seeding claims failed due to the absence of randomized controls against huge natural atmospheric steering variability ([Willoughby et al., 1985, Bull Am Meteorol Soc](https://doi.org/10.1175/1520-0477%281985%29066%3C0505:PSASC%3E2.0.CO;2)).",
+      "field_first_primary_year": 1985,
+      "field_consensus_year": 2006,
+      "timing_vs_field": "citing_established",
+      "timing_rationale": "All documented historical pillars of Peat's GE critique—Project Cirrus's 1947 hurricane controversy ([Willoughby et al., 1985, Bull Am Meteorol Soc](https://doi.org/10.1175/1520-0477%281985%29066%3C0505:PSASC%3E2.0.CO;2); [Fleming, 2006, Hist Stud Phys Biol Sci](https://doi.org/10.1525/hsps.2006.37.1.3)), publication of Langmuir's 1953 talk ([Langmuir & Hall, 1989, Physics Today](https://doi.org/10.1063/1.881205)), and the 1997 Fonar v. GE MRI patent judgment and 2003 Nobel debate ([Macchia et al., 2007, J Urol](https://pubmed.ncbi.nlm.nih.gov/17631325/))—were already public historical record prior to Peat's 2007–2012 essay (Wayback 2012-06-08), while his Topsy-Edison anecdote repeated a widespread urban myth.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Damadian, 1971, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/5544870/",
+          "doi": "10.1126/science.171.3976.1151",
+          "pmid": "5544870",
+          "pub_year": 1971,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Damadian's foundational paper showing malignant rat tumors exhibit prolonged NMR T1 and T2 water relaxation times.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lauterbur, 1973, Nature",
+          "url": "https://doi.org/10.1038/242190a0",
+          "doi": "10.1038/242190a0",
+          "pmid": null,
+          "pub_year": 1973,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Paul Lauterbur's landmark Nature paper introducing magnetic-field-gradient spatial MRI reconstruction ('zeugmatography'), qualifying Peat's attribution of MRI solely to Damadian.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Giaever, 1973, J Immunol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/4697836/",
+          "doi": null,
+          "pmid": "4697836",
+          "pub_year": 1973,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Ivar Giaever's primary publication describing unaided-eye visual observation of antibody-antigen reactions on thin metal films.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Rothen, 1973, Biophys J",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/4696765/",
+          "doi": "10.1016/S0006-3495(73)85994-6",
+          "pmid": "4696765",
+          "pub_year": 1973,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Alexandre Rothen's concurrent biophysical paper on ellipsometric immunologic reactions at liquid-solid interfaces.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Rothen, 1975, Proc Natl Acad Sci U S A",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1094472/",
+          "doi": "10.1073/pnas.72.6.2462",
+          "pmid": "1094472",
+          "pub_year": 1975,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Rothen's controversial 1975 paper claiming nickel-plated immunologic slides were inactivated at midday by solar radiation blocked by 3.5 cm of lead.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Willoughby et al., 1985, Bull Am Meteorol Soc",
+          "url": "https://doi.org/10.1175/1520-0477%281985%29066%3C0505:PSASC%3E2.0.CO;2",
+          "doi": "10.1175/1520-0477(1985)066<0505:PSASC>2.0.CO;2",
+          "pmid": null,
+          "pub_year": 1985,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Scientific chronicle of hurricane modification projects documenting the 1947 Project Cirrus seeding controversy and lack of proof that seeding altered hurricane trajectories.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Langmuir & Hall, 1989, Physics Today",
+          "url": "https://doi.org/10.1063/1.881205",
+          "doi": "10.1063/1.881205",
+          "pmid": null,
+          "pub_year": 1989,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Published transcription of Irving Langmuir's Dec 18, 1953 General Electric colloquium on 'Pathological Science.'",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Fleming, 2006, Hist Stud Phys Biol Sci",
+          "url": "https://doi.org/10.1525/hsps.2006.37.1.3",
+          "doi": "10.1525/hsps.2006.37.1.3",
+          "pmid": null,
+          "pub_year": 2006,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peer-reviewed history of weather modification critically examining Langmuir's and GE's exaggerated Project Cirrus cloud-seeding claims.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Macchia et al., 2007, J Urol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17631325/",
+          "doi": "10.1016/j.juro.2007.05.019",
+          "pmid": "17631325",
+          "pub_year": 2007,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Historical review documenting Raymond Damadian's 1974 NMR scanning patent, MRI development timeline, and the 2003 Nobel Prize omission controversy.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Krajewski, 2014, IEEE Spectrum",
+          "url": "https://doi.org/10.1109/MSPEC.2014.6905492",
+          "doi": "10.1109/MSPEC.2014.6905492",
+          "pmid": null,
+          "pub_year": 2014,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Historical-engineering analysis of the Phoebus incandescent lightbulb cartel (including GE affiliates) documenting the 1,000-hour standardization alongside the physical efficacy-vs-lifespan tradeoff.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Edison\" \"Topsy\" elephant \"General Electric\" 1903 \"alternating current\" myth OR history \"Phoebus cartel\" incandescent bulb lifespan 1000 hours engineering tradeoff",
+          "result_count": 12,
+          "summary": "Refuted the Edison/GE Topsy elephant War-of-the-Currents myth (1903, a decade after the war ended) and documented the Phoebus cartel's 1,000-hour standard alongside the luminous-efficacy vs. lifespan tradeoff."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Project Cirrus\" 1947 hurricane \"Irving Langmuir\" \"General Electric\" \"Ross Gunn\" cloud seeding history peer reviewed",
+          "result_count": 10,
+          "summary": "Verified GE/military Project Cirrus Oct 13, 1947 hurricane seeding, Langmuir's disputed claims, and Ross Gunn's empirical skepticism."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Fonar Corp. v. General Electric\" 1997 Damadian MRI patent infringement Federal Circuit",
+          "result_count": 5,
+          "summary": "Verified Fonar Corp. v. General Electric Co., 107 F.3d 1543 (Fed. Cir. 1997) upholding GE's infringement of Damadian's MRI patents."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Damadian[tiab] AND (MRI[tiab] OR \"magnetic resonance\"[tiab]) AND (patent[tiab] OR Nobel[tiab] OR Ling[tiab])) OR (Giaever I[au] AND \"antibody-antigen\"[ti]) OR (Rothen[au] AND 1973:1975[dp])",
+          "result_count": 10,
+          "summary": "Retrieved Macchia et al. 2007 (PMID 17631325), Damadian 1971 (PMID 5544870), Giaever 1973 (PMID 4697836), Rothen 1973 (PMID 4696765), and Rothen 1975 (PMID 1094472)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0864",
+      "proposed_mechanism": null,
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat's thesis correctly notes the massive global scale of cataract surgery and the reality that even rare surgical complications affect thousands of eyes worldwide, yet misrepresents both why surgery dominates clinical care and the state of preventive research and informed consent. Confirmed/plausible figures: cataract extraction with intraocular lens (IOL) implantation is indeed the most frequently performed surgery worldwide (~20 million/year around 2010, ~3+ million/year in the U.S., with WHO/IAPB VISION 2020 setting targets of 20 million by 2010 and 32 million by 2020 to reduce avoidable cataract blindness globally), generating multibillion-dollar IOL sales. Serious sight-threatening complications such as postoperative endophthalmitis occur in roughly 0.06% of modern high-income surgeries ([Wejde et al., 2005, Acta Ophthalmol Scand](https://pubmed.ncbi.nlm.nih.gov/15715550/)) and ~1% in lower-resource settings ([Habib et al., 2026, Int Health](https://pubmed.ncbi.nlm.nih.gov/41878785/)), and roughly 28–30% of endophthalmitis cases remain worse than 20/200 visual acuity at 6 months ([Levin et al., 2023, Curr Opin Ophthalmol](https://pubmed.ncbi.nlm.nih.gov/36943680/))—meaning across 20+ million global procedures per year, thousands of eyes worldwide suffer severe permanent vision loss. Moreover, medicolegal literature acknowledges that commercial marketing promising 'risk-free' visual restoration can trivialize risks and fuel expectation gaps ([Nioi et al., 2025, J Clin Med](https://pubmed.ncbi.nlm.nih.gov/41095916/)). Refuted/misrepresented causal thesis: (1) Peat's own cited source ([Sasaki et al., 2000, Ophthalmologica](https://pubmed.ncbi.nlm.nih.gov/11053998/)) attributes surgical dominance in industrialized countries not to 'easy money' suppressing research, but to the remarkable clinical success and safety of modern phacoemulsification (improving vision in >90% of patients; [Srinivas et al., 2025, Asia Pac J Ophthalmol](https://pubmed.ncbi.nlm.nih.gov/40628343/)), explicitly notes anticataractogenic drug research had 'reemerged as a focus,' and explains the 'high hurdle' for clinical trials as methodological—slow cataract progression requires huge cohorts, long follow-up, and high-precision objective opacity imaging; (2) pharmacological cataract-reversal and prevention research remains very active—testing N-acetylcarnosine, N-acetylcysteine amide, lanosterol, and oxysterols such as VP1-001—with biological ocular delivery and clinical efficacy hurdles, not commercial suppression, preventing approval to date ([Lee & Afshari, 2023, Curr Opin Ophthalmol](https://pubmed.ncbi.nlm.nih.gov/36484206/); [Li et al., 2024, Antioxidants](https://pubmed.ncbi.nlm.nih.gov/39456502/)); and (3) documented informed consent covering sight-threatening risks is a mandatory medicolegal standard in cataract surgery ([Lee, 2015, Curr Opin Ophthalmol](https://pubmed.ncbi.nlm.nih.gov/25340683/); [Limoli et al., 2024, Aging Med](https://pubmed.ncbi.nlm.nih.gov/39777090/)).",
+      "mechanism_rationale": "Peat did not propose a biological mechanism for this institutional claim (proposed_mechanism is null). Mainstream ophthalmology identifies biological barriers—specifically poor topical drug bioavailability across the cornea into the avascular crystalline lens and decades-long crystallin protein aggregation—alongside strict objective clinical-trial endpoints as the primary obstacles to non-surgical anticataract drugs ([Sasaki et al., 2000, Ophthalmologica](https://pubmed.ncbi.nlm.nih.gov/11053998/); [Lee & Afshari, 2023, Curr Opin Ophthalmol](https://pubmed.ncbi.nlm.nih.gov/36484206/)).",
+      "field_first_primary_year": 2000,
+      "field_consensus_year": 2005,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "While global cataract-surgery volumes and postoperative endophthalmitis rates were established well before Peat's 2013–2015 essay (Wayback 2015-10-17; [Sasaki et al., 2000, Ophthalmologica](https://pubmed.ncbi.nlm.nih.gov/11053998/); [Wejde et al., 2005, Acta Ophthalmol Scand](https://pubmed.ncbi.nlm.nih.gov/15715550/)), Peat's central institutional inference—that 'easy money' in cataract surgery suppressed preventive medicine and concealed surgical blindness from patients—is an idiosyncratic contrarian reading contradicted by his own cited source ([Sasaki et al., 2000, Ophthalmologica](https://pubmed.ncbi.nlm.nih.gov/11053998/)) and never adopted by ophthalmic medicine ([Lee & Afshari, 2023, Curr Opin Ophthalmol](https://pubmed.ncbi.nlm.nih.gov/36484206/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Sasaki et al., 2000, Ophthalmologica",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11053998/",
+          "doi": "10.1159/000027531",
+          "pmid": "11053998",
+          "pub_year": 2000,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's own cited review: attributes reduced drug focus to surgical success, notes anticataract drug research has reemerged, and details scientific/methodological clinical-trial hurdles.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Wejde et al., 2005, Acta Ophthalmol Scand",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15715550/",
+          "doi": "10.1111/j.1600-0420.2005.00377.x",
+          "pmid": "15715550",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Swedish national prospective registry (188,151 cataract operations) documenting a low 0.0595% incidence of postoperative endophthalmitis, further reduced by intracameral antibiotics.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lee, 2015, Curr Opin Ophthalmol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25340683/",
+          "doi": "10.1097/ICU.0000000000000110",
+          "pmid": "25340683",
+          "pub_year": 2015,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Medicolegal review emphasizing mandatory thorough informed-consent discussion and documentation before cataract surgery, while noting federal billing audits of premium IOL practices.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Levin et al., 2023, Curr Opin Ophthalmol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36943680/",
+          "doi": "10.1097/ICU.0000000000000951",
+          "pmid": "36943680",
+          "pub_year": 2023,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Review of 112 post-cataract endophthalmitis eyes showing ~72% achieved >=20/200 and ~52% >=20/40 at 6 months, while ~28% suffered severe visual loss (<20/200).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lee & Afshari, 2023, Curr Opin Ophthalmol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36484206/",
+          "doi": "10.1097/ICU.0000000000000910",
+          "pmid": "36484206",
+          "pub_year": 2023,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Review documenting active pharmacological cataract-reversal research (N-acetylcarnosine, lanosterol, VP1-001, nanoparticle delivery) facing biological delivery and efficacy hurdles rather than commercial suppression.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Li et al., 2024, Antioxidants",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39456502/",
+          "doi": "10.3390/antiox13101249",
+          "pmid": "39456502",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Review of oxidative stress in lens epithelial cells highlighting active development of non-surgical antioxidant and pharmacological therapies to supplement cataract surgery.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Limoli et al., 2024, Aging Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39777090/",
+          "doi": "10.1002/agm2.12386",
+          "pmid": "39777090",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Clinical review emphasizing thorough informed consent covering risks, benefits, and limitations prior to phacoemulsification and IOL implantation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Srinivas et al., 2025, Asia Pac J Ophthalmol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40628343/",
+          "doi": "10.1016/j.apjo.2025.100224",
+          "pmid": "40628343",
+          "pub_year": 2025,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "International consensus confirming phacoemulsification's high clinical success rate as the global gold standard alongside mandatory informed consent.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Nioi et al., 2025, J Clin Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41095916/",
+          "doi": "10.3390/jcm14196838",
+          "pmid": "41095916",
+          "pub_year": 2025,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Confirms cataract surgery is among the safest procedures in medicine, while noting healthcare marketing promising risk-free outcomes can distort expectations and contribute to inadequate consent litigation.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Habib et al., 2026, Int Health",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41878785/",
+          "doi": "10.1093/inthealth/ihaf161",
+          "pmid": "41878785",
+          "pub_year": 2026,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Meta-analysis of cataract surgery outcomes in Nigeria finding 1.0% postoperative endophthalmitis and 4.0% posterior capsular rupture—illustrating higher global complication burden in low-resource settings.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(cataract[ti] AND (\"pharmacological\"[tiab] OR \"anticataract\"[tiab] OR \"lanosterol\"[tiab] OR \"drug\"[ti] OR \"prevention\"[ti]) AND (review[pt] OR \"clinical trial\"[pt])) OR (\"cataract surgery\"[ti] AND (\"complications\"[ti] OR \"endophthalmitis\"[ti] OR \"blindness\"[ti]) AND (review[pt] OR \"meta-analysis\"[pt]))",
+          "result_count": 7,
+          "summary": "Retrieved Lee & Afshari 2023 (PMID 36484206), Li et al. 2024 (PMID 39456502), and Levin et al. 2023 (PMID 36943680)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(\"cataract surgery\"[ti] AND \"visual outcome\"[tiab] AND \"endophthalmitis\"[tiab] AND (incidence[tiab] OR \"0.0\" OR \"rate\")) OR (\"cataract surgery\"[ti] AND \"informed consent\"[tiab] AND \"complications\"[tiab] AND review[pt])",
+          "result_count": 10,
+          "summary": "Retrieved Wejde et al. 2005 (PMID 15715550), Lee 2015 (PMID 25340683), Limoli 2024 (PMID 39777090), Srinivas 2025 (PMID 40628343), Nioi 2025 (PMID 41095916), and Habib 2026 (PMID 41878785)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-1055",
+      "proposed_mechanism": null,
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "Peer-reviewed history of psychology confirms Peat's point that Pavlov's Russian term uslovnyi refleks means 'conditional reflex,' that Watson's behaviorism rejected consciousness and distorted Pavlov into an S-R behaviorist, and that Pavlov emphasized the orienting ('what-is-it?') reflex after Sechenov's 1863 treatise—yet decisively refutes Peat's attribution of 'conditioned reflex' coinage to Watson and his portrayal of Pavlov as an anti-reductionist champion of consciousness. Confirmed: (1) John B. Watson's behaviorist manifesto explicitly sought to eliminate consciousness and introspection from psychology ([Watson, 1913, Psychol Rev](https://doi.org/10.1037/h0074428)), and Watson (1924) promoted the misleading impression that Pavlov was a fellow stimulus-response behaviorist ([Boakes, 2003, Span J Psychol](https://pubmed.ncbi.nlm.nih.gov/14628696/)); (2) Pavlov's Russian uslovnyi refleks translates strictly as 'conditional reflex' (a nuance preserved by Pavlov's collaborator W. Horsley Gantt in the journal Conditional Reflex; [Ruiz et al., 2003, Span J Psychol](https://pubmed.ncbi.nlm.nih.gov/14628697/)); and (3) I. M. Sechenov's landmark 1863 Reflexes of the Brain founded Russian reflexology and inspired Pavlov ([Berestova et al., 2024, Arkh Patol](https://pubmed.ncbi.nlm.nih.gov/38881009/)), who indeed described the innate orienting ('what-is-it?') reflex to novel stimuli ([Karve et al., 2017, J Neuropsychiatry Clin Neurosci](https://pubmed.ncbi.nlm.nih.gov/28464702/)). Refuted: (1) Watson did NOT introduce the term 'conditioned reflex' into English psychology—Robert M. Yerkes and Sergius Morgulis introduced 'conditioned reflex' in 1909 ([Yerkes & Morgulis, 1909, Psychol Bull](https://doi.org/10.1037/h0070886)), seven years before Watson's 1916 APA address, and G. V. Anrep's 1927 authorized translation of Pavlov's lectures entrenched it ([Coleman, 1988, Pavlov J Biol Sci](https://pubmed.ncbi.nlm.nih.gov/3050821/)); and (2) Peat's claim that 'for Pavlov, the study of psychology or physiology without consciousness was simply crazy' reverses historical reality—Pavlov championed a strictly objective, non-mentalistic physiological program that forbade subjective/anthropomorphic terms in his laboratory ([Todes, 1997, Isis](https://pubmed.ncbi.nlm.nih.gov/9325628/)), reduced consciousness to cortical reflex dynamics in a way that historians explicitly credit with eclipsing consciousness research ([Greenspan & Baars, 2005, Conscious Cogn](https://pubmed.ncbi.nlm.nih.gov/15766898/)), and led Pavlov to publicly reject psychoanalyst Paul Schilder's subjective-psychological approach in JAMA in 1932 ([Windholz, 1991, Integr Physiol Behav Sci](https://pubmed.ncbi.nlm.nih.gov/1954165/)).",
+      "mechanism_rationale": "Peat did not propose a biological mechanism for this historical-intellectual claim (proposed_mechanism is null). Historically, Pavlovian theory of higher nervous activity analyzed behavior via objective cortical excitation and inhibition rather than introspective mental states ([Windholz, 1991, Integr Physiol Behav Sci](https://pubmed.ncbi.nlm.nih.gov/1954165/); [Greenspan & Baars, 2005, Conscious Cogn](https://pubmed.ncbi.nlm.nih.gov/15766898/)).",
+      "field_first_primary_year": 1988,
+      "field_consensus_year": 2005,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Well before Peat's 2010–2011 essay (Wayback 2011-02-25), peer-reviewed history of psychology had already established that Yerkes & Morgulis (1909) preceded Watson in introducing 'conditioned reflex' ([Yerkes & Morgulis, 1909, Psychol Bull](https://doi.org/10.1037/h0070886); [Coleman, 1988, Pavlov J Biol Sci](https://pubmed.ncbi.nlm.nih.gov/3050821/)), that Watson did distort Pavlov into an S-R theorist ([Boakes, 2003, Span J Psychol](https://pubmed.ncbi.nlm.nih.gov/14628696/)), and crucially that Pavlov himself enforced strict anti-mentalist objective physiology rather than insisting psychology/physiology must center on consciousness ([Windholz, 1991, Integr Physiol Behav Sci](https://pubmed.ncbi.nlm.nih.gov/1954165/); [Greenspan & Baars, 2005, Conscious Cogn](https://pubmed.ncbi.nlm.nih.gov/15766898/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Yerkes & Morgulis, 1909, Psychol Bull",
+          "url": "https://doi.org/10.1037/h0070886",
+          "doi": "10.1037/h0070886",
+          "pmid": null,
+          "pub_year": 1909,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Introduced Pavlov's method and the English translation 'conditioned reflex' into American psychology seven years before Watson's 1916 APA address.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Watson, 1913, Psychol Rev",
+          "url": "https://doi.org/10.1037/h0074428",
+          "doi": "10.1037/h0074428",
+          "pmid": null,
+          "pub_year": 1913,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Watson's behaviorist manifesto explicitly proposing to eliminate consciousness and introspection from scientific psychology.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Coleman, 1988, Pavlov J Biol Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3050821/",
+          "doi": "10.1007/BF02701283",
+          "pmid": "3050821",
+          "pub_year": 1988,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Quantitative historical reassessment of Watson's versus Pavlov's actual influence on the early American conditioning enterprise.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Windholz, 1991, Integr Physiol Behav Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1954165/",
+          "doi": "10.1007/BF02912517",
+          "pmid": "1954165",
+          "pub_year": 1991,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Documents Pavlov's 1932 JAMA rebuttal defending strictly objective physiological methods over Paul Schilder's subjective/psychological approach.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Todes, 1997, Isis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9325628/",
+          "doi": "10.1086/383690",
+          "pmid": "9325628",
+          "pub_year": 1997,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Archival study of Pavlov's laboratory documenting his tightly controlled, objective physiological production ethos rather than a consciousness-centered psychology.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Boakes, 2003, Span J Psychol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14628696/",
+          "doi": "10.1017/s1138741600005242",
+          "pmid": "14628696",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Confirms that Watson (1924) promoted the misleading view that Pavlov was simply a fellow S-R theorist.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ruiz et al., 2003, Span J Psychol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14628697/",
+          "doi": "10.1017/s1138741600005254",
+          "pmid": "14628697",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Distinguishes Watson's symbolic/methodological appropriation of Pavlov from Gantt's fidelity to Pavlov's 'conditional reflex' physiological theory.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Greenspan & Baars, 2005, Conscious Cogn",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15766898/",
+          "doi": "10.1016/j.concog.2004.09.004",
+          "pmid": "15766898",
+          "pub_year": 2005,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Directly refutes Peat's claim about Pavlov's view of consciousness, documenting how Pavlov reduced consciousness to reflexes and associations and impeded its study as an independent topic.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Karve et al., 2017, J Neuropsychiatry Clin Neurosci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28464702/",
+          "doi": "10.1176/appi.neuropsych.17020035",
+          "pmid": "28464702",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Modern clinical study verifying Pavlov's concept of the orienting response ('what is it?' reflex) to novel stimuli.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Berestova et al., 2024, Arkh Patol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38881009/",
+          "doi": "10.17116/patol20248603174",
+          "pmid": "38881009",
+          "pub_year": 2024,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Confirms I. M. Sechenov's 1863 classic Reflexes of the Brain as the foundational text of the Russian physiological reflex school.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Windholz[au] AND Pavlov) OR (Todes[au] AND Pavlov) OR (Pavlov[ti] AND (\"orienting\"[tiab] OR \"what is it\"[tiab] OR \"consciousness\"[tiab] OR \"Watson\"[tiab])) OR (Sechenov[ti] AND 1863[tiab])",
+          "result_count": 10,
+          "summary": "Retrieved Windholz 1991 (PMID 1954165), Todes 1997 (PMID 9325628), Boakes 2003 (PMID 14628696), Ruiz 2003 (PMID 14628697), Greenspan & Baars 2005 (PMID 15766898), Coleman 1988 (PMID 3050821), Karve 2017 (PMID 28464702), and Berestova 2024 (PMID 38881009)."
+        },
+        {
+          "tool_or_db": "openalex_api",
+          "query": "https://api.openalex.org/works/https://doi.org/10.1037/h0070886; https://api.openalex.org/works/https://doi.org/10.1037/h0074428",
+          "result_count": 2,
+          "summary": "Verified DOIs for Yerkes & Morgulis (1909) and Watson (1913)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-1072",
+      "proposed_mechanism": null,
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat's historical-institutional critique of GE and nuclear power combines accurately verified historical and radioecological facts with two major quantitative and radiological falsehoods. Confirmed facts: (1) General Electric transitioned wartime Manhattan Project capabilities into commercial boiling-water reactors (including the Fukushima Daiichi Mark I units) and profitable x-ray equipment alongside postwar AEC/DOE subsidies and U.S. federal loan guarantees for new reactors; (2) Admiral Hyman Rickover genuinely testified before the U.S. Congress Joint Economic Committee on January 28, 1982 warning that radiation unleashes a 'horrible force' and calling for an international agreement to outlaw nuclear weapons first and then nuclear reactors; (3) Fukushima Daiichi Unit 1 began commercial operation on March 26, 1971—reaching its 40-year design milestone in March 2011—and Japanese regulator NISA had controversially approved a 10-year life extension in February 2011 just weeks before the March 11 catastrophe (note, however, that TEPCO had planned Units 7 and 8 prior to the meltdown and officially cancelled them afterward rather than applying anew during the disaster); and (4) radiocesium (137Cs) levels in Bavarian/German wild boars (linked to consuming underground deer truffles) remarkably failed to decline decades after Chernobyl, necessitating ongoing government hunter compensation ([Steinhauser et al., 2017, J Radioanal Nucl Chem](https://pubmed.ncbi.nlm.nih.gov/28835727/))—though nuclear forensics later revealed that 10–68% of that persistent 137Cs actually originated from 1960s nuclear weapons tests superimposed on Chernobyl fallout ([Stäger et al., 2023, Environ Sci Technol](https://pubmed.ncbi.nlm.nih.gov/37646445/)). Decisively refuted assertions: (1) Hirose Takashi's claim repeated by Peat that long-distance electrical transmission wastes ~50% of generated power is false by an order of magnitude—official U.S. Energy Information Administration data show average annual transmission and distribution losses are ~5% in the United States (and ~4–4.5% in Japan; [U.S. EIA Electricity T&D Losses FAQ](https://www.eia.gov/tools/faqs/faq.php?id=105&t=3)), apparently confusing grid transmission losses with thermal Carnot conversion losses at power stations; and (2) Helen Caldicott's claim that Fukushima is 'many times worse than Chernobyl' is refuted by international radiological assessments and radioepidemiology—Fukushima pediatric thyroid doses were roughly two orders of magnitude lower than Chernobyl's, with no confirmed radiation-induced increase in childhood thyroid cancer versus ~7,000 cases after Chernobyl ([UNSCEAR 2020/2021 Fukushima Report](https://www.unscear.org/unscear/en/areas-of-work/fukushima.html); [Ory et al., 2021, Endocrine](https://pubmed.ncbi.nlm.nih.gov/33025561/); [Drozd et al., 2021, Int J Environ Res Public Health](https://pubmed.ncbi.nlm.nih.gov/33810323/)), and Chernobyl's 137Cs impact on wild boars in southern Germany exceeded peak levels observed in Fukushima Prefecture ([Steinhauser & Saey, 2016, J Radioanal Nucl Chem](https://pubmed.ncbi.nlm.nih.gov/27003955/)).",
+      "mechanism_rationale": "Peat proposed no biological mechanism for this historical-institutional claim (proposed_mechanism is null). Radioecologically, persistent Bavarian wild-boar radiocesium reflects slow downward migration and fungal bioaccumulation of both Chernobyl and 1960s weapons-test 137Cs in hypogeous deer truffles ([Stäger et al., 2023, Environ Sci Technol](https://pubmed.ncbi.nlm.nih.gov/37646445/)), while modern high-voltage AC transmission minimizes resistive I^2R losses to ~4–5% across national grids ([U.S. EIA Electricity T&D Losses FAQ](https://www.eia.gov/tools/faqs/faq.php?id=105&t=3)).",
+      "field_first_primary_year": 1982,
+      "field_consensus_year": 2013,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "While Rickover's 1982 testimony, Fukushima Unit 1's 40-year design age, and persistent Bavarian wild-boar 137Cs were factual at the time of Peat's 2007–2012 essay (post-March 2011 revision, Wayback 2012-06-08), Peat uncritically repeated activist assertions (~50% grid transmission loss and Fukushima being 'many times worse than Chernobyl') that were already contradicted by national grid statistics ([U.S. EIA Electricity T&D Losses FAQ](https://www.eia.gov/tools/faqs/faq.php?id=105&t=3)) and decisively refuted by international radiological assessments ([UNSCEAR 2020/2021 Fukushima Report](https://www.unscear.org/unscear/en/areas-of-work/fukushima.html); [Steinhauser & Saey, 2016, J Radioanal Nucl Chem](https://pubmed.ncbi.nlm.nih.gov/27003955/)).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "U.S. EIA Electricity T&D Losses FAQ",
+          "url": "https://www.eia.gov/tools/faqs/faq.php?id=105&t=3",
+          "doi": null,
+          "pmid": null,
+          "pub_year": 2023,
+          "source_tier": "regulator_document",
+          "stance": "refutes_phenomenon",
+          "notes": "Official U.S. Energy Information Administration data documenting that annual electricity transmission and distribution losses average ~5%, refuting the 50% transmission-loss claim."
+        },
+        {
+          "citation_label": "Steinhauser & Saey, 2016, J Radioanal Nucl Chem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27003955/",
+          "doi": "10.1007/s10967-015-4417-6",
+          "pmid": "27003955",
+          "pub_year": 2016,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Confirms persistently high 137Cs (>10,000 Bq/kg) in southern German wild boars decades after Chernobyl, while showing Chernobyl's impact was much greater than Fukushima's (peak 7,900 Bq/kg in Fukushima boars).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Steinhauser et al., 2017, J Radioanal Nucl Chem",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28835727/",
+          "doi": "10.1007/s10967-017-5257-3",
+          "pmid": "28835727",
+          "pub_year": 2017,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Confirms the remarkable constancy/non-decline of 137Cs concentrations in Central European wild boar meat decades after Chernobyl.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "UNSCEAR 2020/2021 Fukushima Report",
+          "url": "https://www.unscear.org/unscear/en/areas-of-work/fukushima.html",
+          "doi": null,
+          "pmid": null,
+          "pub_year": 2021,
+          "source_tier": "regulator_document",
+          "stance": "refutes_phenomenon",
+          "notes": "UN Scientific Committee on the Effects of Atomic Radiation assessment establishing substantially lower radionuclide releases and population doses at Fukushima compared with Chernobyl."
+        },
+        {
+          "citation_label": "Ory et al., 2021, Endocrine",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33025561/",
+          "doi": "10.1007/s12020-020-02498-9",
+          "pmid": "33025561",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Review contrasting ~7,000 Chernobyl pediatric thyroid cancers with no established radiation-induced childhood thyroid cancer increase at Fukushima.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Drozd et al., 2021, Int J Environ Res Public Health",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33810323/",
+          "doi": "10.3390/ijerph18073444",
+          "pmid": "33810323",
+          "pub_year": 2021,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Comparative review reporting childhood thyroid radiation doses after Fukushima were roughly two orders of magnitude lower than after Chernobyl.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Stäger et al., 2023, Environ Sci Technol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37646445/",
+          "doi": "10.1021/acs.est.3c03565",
+          "pmid": "37646445",
+          "pub_year": 2023,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Nuclear forensic 135Cs/137Cs study confirming persistent Bavarian wild boar 137Cs (up to 15,000 Bq/kg, 25x regulatory limit) while discovering 10-68% came from 1960s nuclear weapons fallout mixed with Chernobyl.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Chernobyl[tiab] AND (\"wild boar\"[tiab] OR mushroom[tiab] OR truffle[tiab]) AND cesium[tiab] AND Germany[tiab]) OR (Fukushima[ti] AND Chernobyl[ti] AND (comparison[tiab] OR UNSCEAR[tiab] OR radiation[tiab]))",
+          "result_count": 10,
+          "summary": "Retrieved Ory et al. 2021 (PMID 33025561) and Drozd et al. 2021 (PMID 33810323) comparing Fukushima vs Chernobyl thyroid doses/cancers."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Steinhauser G[au] AND \"wild boar\"[tiab]) OR (\"wild boar\"[ti] AND cesium[tiab] AND Germany[tiab])",
+          "result_count": 3,
+          "summary": "Retrieved Stager/Steinhauser 2023 (PMID 37646445), Steinhauser 2017 (PMID 28835727), and Steinhauser & Saey 2016 (PMID 27003955)."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"EIA\" \"electricity transmission and distribution losses\" \"5%\" United States Japan World Bank OR IEA",
+          "result_count": 4,
+          "summary": "Confirmed U.S. EIA T&D losses average ~5% and Japan's ~4-4.5%, refuting Hirose's 50% claim."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"TEPCO\" \"March 2011\" \"two new reactors\" Fukushima Daiichi \"Units 7 and 8\" OR \"Unit 1\" \"March 26, 2011\" \"10-year extension\" February 2011 NISA",
+          "result_count": 9,
+          "summary": "Confirmed Unit 1 started March 26, 1971 and received a 10-year extension from NISA in Feb 2011, and that pre-disaster plans for Units 7-8 were abandoned after the meltdown."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0527",
+      "proposed_mechanism": null,
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "human_rct_or_regulator",
+      "confidence": "high",
+      "phenomenon_rationale": "Several institutional affiliations cited by Peat are factually real, yet his overarching conflict-of-interest narrative—implying USC faculty and biotech executives manipulated California's Proposition 65 carcinogen committee against progesterone—collapses on regulatory chronology and statutory structure. Factually confirmed components: (1) USC epidemiologists Thomas Mack (long-serving Chair) and Anna Wu served on OEHHA's Proposition 65 Carcinogen Identification Committee (CIC), and USC colleagues Brian E. Henderson, Malcolm C. Pike, Wu, and Mack extensively co-authored hormonal-carcinogenesis epidemiology ([Henderson et al., 1982, Cancer Res](https://pubmed.ncbi.nlm.nih.gov/7046921/)); (2) Malcolm Pike and USC oncologists Darcy Spicer and John Daniels founded Balance Pharmaceuticals (1992) to develop a GnRH-agonist plus low-dose add-back sex-steroid contraceptive aimed at suppressing ovarian hormone cycling to reduce breast and ovarian cancer risk ([Pike & Spicer, 2000, Endocr Relat Cancer](https://pubmed.ncbi.nlm.nih.gov/10903525/)); (3) Larta Institute (CEO Rohit Shukla) managed NIH SBIR Phase II commercialization programs (including Project T2) assisting biotech startups with FDA/regulatory pathways; and (4) under California Proposition 65 regulations and case law, FDA-approved prescription-drug labeling satisfies Prop 65 compliance, whereas OTC/compounded consumer progesterone creams require standalone consumer warnings. Critical refutations of Peat's conflict inference: (1) **Progesterone was added to California's Proposition 65 carcinogen list on January 1, 1988** ([California OEHHA Proposition 65 Progesterone Record](https://oehha.ca.gov/proposition-65/chemicals/progesterone))—four years BEFORE Balance Pharmaceuticals was even founded (1992) and ~18 years before Peat's 2006–2007 essay—pursuant to California's statutory adoption of authoritative international evaluations (IARC/NTP), NOT a mid-2000s CIC vote by Wu, Mack, or Singh; (2) Larta Institute is an independent 501(c)(3) nonprofit technology accelerator (not a state agency 'operated by the State of California' influencing Prop 65); (3) Pike's Balance Pharmaceuticals regimen suppressed BOTH ovarian estrogen and progesterone via a GnRH agonist rather than exclusively targeting progesterone; and (4) Juliet Singh's alleged CIC membership/Trans Pharma Corp. role could not be independently verified in current OEHHA archival listings outside mirrors of Peat's own essay.",
+      "mechanism_rationale": "Peat proposed no biological mechanism for this institutional conflict-of-interest claim (proposed_mechanism is null). Legally and institutionally, California Proposition 65's initial 1988 listing of progesterone resulted from statutory cross-listing of IARC/NTP carcinogen evaluations ([California OEHHA Proposition 65 Progesterone Record](https://oehha.ca.gov/proposition-65/chemicals/progesterone)), while federal FDA-labeling preemption/harmonization—not corporate self-dealing on the CIC—creates the compliance difference between prescription pharmaceuticals and OTC progesterone creams.",
+      "field_first_primary_year": 1988,
+      "field_consensus_year": 1988,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "California OEHHA listed progesterone under Proposition 65 on January 1, 1988 ([California OEHHA Proposition 65 Progesterone Record](https://oehha.ca.gov/proposition-65/chemicals/progesterone))—four years before Balance Pharmaceuticals existed (1992) and nearly two decades before Peat's 2006–2007 essay (Wayback 2007-12-29); Peat's attempt to weave real mid-2000s USC committee memberships and federal SBIR commercialization programs ([Pike & Spicer, 2000, Endocr Relat Cancer](https://pubmed.ncbi.nlm.nih.gov/10903525/)) into a regulatory conflict explaining progesterone's carcinogen listing is an idiosyncratic narrative unsupported by regulatory records.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Henderson et al., 1982, Cancer Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7046921/",
+          "doi": null,
+          "pmid": "7046921",
+          "pub_year": 1982,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Confirms USC epidemiology collaboration (Henderson, Ross, Pike, Casagrande) proposing endogenous sex hormones drive breast, endometrial, ovarian, and prostate carcinogenesis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "California OEHHA Proposition 65 Progesterone Record",
+          "url": "https://oehha.ca.gov/proposition-65/chemicals/progesterone",
+          "doi": null,
+          "pmid": null,
+          "pub_year": 1988,
+          "source_tier": "regulator_document",
+          "stance": "refutes_phenomenon",
+          "notes": "Official California OEHHA Proposition 65 chemical listing confirming progesterone was listed as a carcinogen on January 1, 1988—four years before Balance Pharmaceuticals was founded in 1992."
+        },
+        {
+          "citation_label": "Pike & Spicer, 2000, Endocr Relat Cancer",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10903525/",
+          "doi": "10.1677/erc.0.0070073",
+          "pmid": "10903525",
+          "pub_year": 2000,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Confirms Pike and Spicer's GnRH-agonist + low-dose add-back hormonal contraceptive strategy (underlying Balance Pharmaceuticals), suppressing overall ovarian estrogen/progesterone cycling rather than solely attacking progesterone.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Proposition 65\" \"Carcinogen Identification Committee\" \"Anna Wu\" OR \"Thomas Mack\" OR \"Juliet Singh\" progesterone OEHHA California",
+          "result_count": 10,
+          "summary": "Confirmed Thomas Mack (longtime CIC chair) and Anna Wu served on California OEHHA's CIC, while progesterone was initially listed on Jan 1, 1988."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"Balance Pharmaceuticals\" \"Malcolm Pike\" USC progesterone contraceptive SBIR OR \"Larta\"",
+          "result_count": 4,
+          "summary": "Confirmed Balance Pharmaceuticals was founded in 1992 by USC's Malcolm Pike, Darcy Spicer, and John Daniels to develop a GnRH-agonist nasal spray ('Libra')."
+        },
+        {
+          "tool_or_db": "search_web",
+          "query": "\"California\" \"Proposition 65\" \"prescription drugs\" warning exemption \"Title 27\" OR \"25600\" OR \"25607\" OEHHA progesterone listed 1988",
+          "result_count": 8,
+          "summary": "Verified Jan 1, 1988 Prop 65 carcinogen listing date for progesterone and FDA-labeling compliance framework for prescription drugs vs. OTC consumer creams."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Henderson[au] AND \"Cancer Res\"[ta] AND 1982[dp] AND \"Endogenous hormones\") OR (Spicer DV[au] AND Pike MC[au] AND 1993:2005[dp] AND \"GnRH\"[tiab])",
+          "result_count": 2,
+          "summary": "Retrieved Henderson et al. 1982 (PMID 7046921) and Pike & Spicer 2000 (PMID 10903525)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0182",
+      "proposed_mechanism": "Antagonism between serotonergic inhibition and dopaminergic activation structures temperament along the harm-avoidance versus novelty-seeking axis.",
+      "phenomenon_status": "mixed_or_contested",
+      "mechanism_status": "partially_right",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "Empirical support for Peat's claim is mixed and weak for the neurochemical-temperament correlations and wholly unestablished for his leap to 'authoritarian' versus 'anti-authoritarian' personalities. In small human neuroendocrine challenge studies from 1996–2000 (the exact studies Peat cites), several positive associations consistent with Cloninger's biosocial personality model were observed: Harm Avoidance (HA) correlated positively with serotonergic challenge responses (D-fenfluramine PRL/cortisol, flesinoxan PRL, and IV clomipramine cortisol; [Ruegg et al., 1997, Biol Psychiatry](https://pubmed.ncbi.nlm.nih.gov/9426882/); [Hansenne & Ansseau, 1999, Biol Psychol](https://pubmed.ncbi.nlm.nih.gov/10579422/); [Gerra et al., 2000, Psychoneuroendocrinology](https://pubmed.ncbi.nlm.nih.gov/10818282/)), while Novelty Seeking (NS) or Experience Seeking correlated with dopaminergic responsiveness or blunted 5-HT responses ([Netter et al., 1996, Neuropsychobiology](https://pubmed.ncbi.nlm.nih.gov/8916073/); [Gerra et al., 2000, Psychoneuroendocrinology](https://pubmed.ncbi.nlm.nih.gov/10818282/)). However, broader reviews and large meta-analyses failed to substantiate a robust, one-to-one mapping between serotonin/dopamine activity and HA/NS: Peat's own cited author Marc Hansenne concluded just three years later that 'correlation studies related serotonin activity to harm avoidance dimension have not yielded consistent findings' ([Hansenne et al., 2002, Acta Neuropsychiatr](https://pubmed.ncbi.nlm.nih.gov/26983967/)); replication studies failed to confirm DRD4-novelty seeking links ([Sullivan et al., 1998, Am J Psychiatry](https://pubmed.ncbi.nlm.nih.gov/9433345/)); systematic meta-analyses of 5-HTTLPR and DRD4 polymorphisms found null, publication-biased, or at most tiny (<3% variance) effects ([Munafò et al., 2003, Mol Psychiatry](https://pubmed.ncbi.nlm.nih.gov/12808427/); [Munafò et al., 2008, Biol Psychiatry](https://pubmed.ncbi.nlm.nih.gov/17574217/); [Munafò et al., 2009, Biol Psychiatry](https://pubmed.ncbi.nlm.nih.gov/18691701/)); and comprehensive reviews of 38 TPQ/TCI candidate-gene studies found contradictory results ([Oreland et al., 2018, J Neural Transm](https://pubmed.ncbi.nlm.nih.gov/28054193/)). Finally, equating high-serotonin Harm Avoidance with the 'authoritarian personality' and low-serotonin/high-dopamine Novelty Seeking with 'anti-authoritarians' is Peat's own unsupported ideological extrapolation—none of his cited neuroendocrine studies measured political authoritarianism (and only speculative commentary has juxtaposed Adorno's authoritarianism construct with Cloninger's model; [Hassler, 2002, Neuro Endocrinol Lett](https://pubmed.ncbi.nlm.nih.gov/12500156/)).",
+      "mechanism_rationale": "Peat's proposed mechanism—antagonism between serotonergic behavioral inhibition and dopaminergic approach/activation—is only partially right. While opponent interactions between midbrain dopaminergic reward/approach circuitry and raphe serotonergic aversive/inhibitory signaling represent a real motif in behavioral neuroscience (consistent with directional signals in small challenge paradigms; [Netter et al., 1996, Neuropsychobiology](https://pubmed.ncbi.nlm.nih.gov/8916073/); [Gerra et al., 2000, Psychoneuroendocrinology](https://pubmed.ncbi.nlm.nih.gov/10818282/)), modern neurogenetics and psychopharmacology reject Cloninger's simplified one-neurotransmitter-per-trait architecture: human temperament traits are highly polygenic, involve multiple interacting receptor subtypes (e.g., 5-HT1A vs. 5-HT2A, D2/D4, noradrenergic and glutamatergic circuits) plus environmental modulation, and cannot be reduced to global 'high serotonin' versus 'high dopamine' levels ([Hansenne et al., 2002, Acta Neuropsychiatr](https://pubmed.ncbi.nlm.nih.gov/26983967/); [Oreland et al., 2018, J Neural Transm](https://pubmed.ncbi.nlm.nih.gov/28054193/)).",
+      "field_first_primary_year": 1996,
+      "field_consensus_year": 2003,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Peat presented late-1990s neuroendocrine challenge findings ([Netter et al., 1996, Neuropsychobiology](https://pubmed.ncbi.nlm.nih.gov/8916073/); [Ruegg et al., 1997, Biol Psychiatry](https://pubmed.ncbi.nlm.nih.gov/9426882/); [Gerra et al., 2000, Psychoneuroendocrinology](https://pubmed.ncbi.nlm.nih.gov/10818282/)) as a settled 'newer view' in 2011–2015 (Wayback 2015-10-17), roughly a decade AFTER replication failures and meta-analyses—including by his own cited author ([Hansenne et al., 2002, Acta Neuropsychiatr](https://pubmed.ncbi.nlm.nih.gov/26983967/)) and [Munafò et al., 2003, Mol Psychiatry](https://pubmed.ncbi.nlm.nih.gov/12808427/) and [Munafò et al., 2008, Biol Psychiatry](https://pubmed.ncbi.nlm.nih.gov/17574217/)—had already exposed severe inconsistency and publication bias in simple monoamine-temperament models.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Netter et al., 1996, Neuropsychobiology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8916073/",
+          "doi": "10.1159/000119318",
+          "pmid": "8916073",
+          "pub_year": 1996,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat's cited study: high Experience Seeking/Disinhibition showed blunted 5-HT1A agonist responses and DA-agonist-induced nicotine craving, though no DA-PRL correlation or Harm Avoidance measure.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ruegg et al., 1997, Biol Psychiatry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9426882/",
+          "doi": "10.1016/s0006-3223(97)00009-7",
+          "pmid": "9426882",
+          "pub_year": 1997,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat's cited study (n=32): cortisol response to IV clomipramine correlated positively with Harm Avoidance; prolactin response correlated inversely with Novelty Seeking.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Sullivan et al., 1998, Am J Psychiatry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9433345/",
+          "doi": "10.1176/ajp.155.1.98",
+          "pmid": "9433345",
+          "pub_year": 1998,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Found no statistical association between DRD4 polymorphism and Cloninger's Novelty Seeking across two New Zealand cohorts (n=267).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hansenne & Ansseau, 1999, Biol Psychol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10579422/",
+          "doi": "10.1016/s0301-0511(99)00018-6",
+          "pmid": "10579422",
+          "pub_year": 1999,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat's cited study (n=23 healthy volunteers): found positive correlation between Harm Avoidance and prolactin response to 5-HT1A agonist flesinoxan, while noting controversial prior findings.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gerra et al., 2000, Psychoneuroendocrinology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10818282/",
+          "doi": "10.1016/s0306-4530(00)00004-4",
+          "pmid": "10818282",
+          "pub_year": 2000,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Peat's cited challenge study supporting positive HA correlations with D-fenfluramine PRL/cortisol and NS correlations with bromocriptine GH/PRL responses.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hansenne et al., 2002, Acta Neuropsychiatr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26983967/",
+          "doi": "10.1034/j.1601-5215.2002.140203.x",
+          "pmid": "26983967",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Review by Peat's own cited author concluding that correlation studies linking serotonin activity to Harm Avoidance have yielded inconsistent findings and mixed genetic results.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Hassler, 2002, Neuro Endocrinol Lett",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12500156/",
+          "doi": null,
+          "pmid": "12500156",
+          "pub_year": 2002,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Speculative editorial juxtaposing Adorno's authoritarian personality work with Cloninger's psychobiological temperament framework without empirical proof that serotonin causes authoritarianism.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Munafò et al., 2003, Mol Psychiatry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12808427/",
+          "doi": "10.1038/sj.mp.4001326",
+          "pmid": "12808427",
+          "pub_year": 2003,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_phenomenon",
+          "notes": "Meta-analysis of 46 candidate-gene personality studies showing 5-HTTLPR and DRD4 associations lost significance in mixed-effects and sensitivity analyses.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Munafò et al., 2008, Biol Psychiatry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17574217/",
+          "doi": "10.1016/j.biopsych.2007.04.006",
+          "pmid": "17574217",
+          "pub_year": 2008,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "qualifies_phenomenon",
+          "notes": "Meta-analysis and replication finding no DRD4 VNTR association with approach traits, publication bias, and at most <=3% variance for C-521T on novelty seeking.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Munafò et al., 2009, Biol Psychiatry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18691701/",
+          "doi": "10.1016/j.biopsych.2008.06.009",
+          "pmid": "18691701",
+          "pub_year": 2009,
+          "source_tier": "systematic_review_or_meta",
+          "stance": "refutes_mechanism",
+          "notes": "Systematic review and meta-analysis showing 5-HTTLPR candidate-gene effects are negligible and consistent with underpowered chance findings.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Oreland et al., 2018, J Neural Transm",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28054193/",
+          "doi": "10.1007/s00702-016-1672-9",
+          "pmid": "28054193",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Review of 38 TPQ/TCI monoaminergic candidate-gene studies documenting contradictory 5-HTTLPR findings and sparse replication for dopamine/serotonin receptor genes.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Cloninger[tiab] AND (\"harm avoidance\"[tiab] OR \"novelty seeking\"[tiab]) AND (serotonin[tiab] OR dopamine[tiab]) AND (meta-analysis[pt] OR review[pt] OR \"5-HTTLPR\"[tiab] OR \"DRD4\"[tiab]))",
+          "result_count": 8,
+          "summary": "Retrieved Oreland et al. 2018 (PMID 28054193) and Sullivan et al. 1998 (PMID 9433345) showing contradictory/null monoamine-gene replications."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Munafo[au] AND (\"harm avoidance\"[tiab] OR \"novelty seeking\"[tiab] OR \"DRD4\"[tiab] OR \"5-HTTLPR\"[tiab]) AND meta-analysis) OR (Cloninger[tiab] AND authoritarian[tiab])",
+          "result_count": 10,
+          "summary": "Retrieved Munafo 2003 (PMID 12808427), Munafo 2008 (PMID 17574217), Munafo 2009 (PMID 18691701), and Hassler 2002 (PMID 12500156)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0828",
+      "proposed_mechanism": null,
+      "phenomenon_status": "partially_confirmed",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat accurately captures two genuine historical threads in prion biology—Tikvah Alper's radiobiological evidence against intrinsic scrapie nucleic acid and intense initial molecular-biology resistance to non-nucleic-acid pathogens—yet commits a direct own-source contradiction regarding Alper's conclusions, miscredits E. J. Field with priority over J. S. Griffith, and misrepresents both Gajdusek's 1976 and Prusiner's 1997 Nobel Prizes. Confirmed: (1) Alper, Haig, and Clarke demonstrated that scrapie's UV inactivation spectrum (peak at 237 nm vs. 250–270 nm) argued against dependence on intrinsic DNA or RNA ([Alper et al., 1978, J Gen Virol](https://pubmed.ncbi.nlm.nih.gov/106090/)); (2) E. J. Field speculated in 1978 that scrapie/kuru/CJD and aging might involve transmissible 'membrane steric rearrangement (not necessarily by a classical virus)' ([Field, 1978, Age Ageing](https://pubmed.ncbi.nlm.nih.gov/416662/)); and (3) Stanley Prusiner's 1982 protein-only prion hypothesis indeed met fierce resistance from nucleic-acid-centered biology before achieving consensus ([Colby & Prusiner, 2011, Cold Spring Harb Perspect Biol](https://pubmed.ncbi.nlm.nih.gov/21421910/)). Directly contradicted/refuted: (1) OWN-SOURCE CONTRADICTION: Peat claims Alper and Field 'were clearly showing that the scrapie infection involved proteins, but not viruses with nucleic acids,' whereas Alper et al.'s own 1978 ionizing-radiation oxygen-sensitization data explicitly argued AGAINST both nucleic acid AND protein ('In dilute suspensions of test systems depending on the integrity of nucleic acid or protein, oxygen is almost invariably protective, but it was extremely sensitizing for inactivation of the scrapie agent'), concluding instead for a **lipid/lipopolysaccharide membrane component** ('membrane hypothesis'; [Alper et al., 1978, J Gen Virol](https://pubmed.ncbi.nlm.nih.gov/106090/)); (2) the first explicit theoretical proposal of self-replicating protein conformational conversion for scrapie was published by mathematician **J. S. Griffith in 1967**—11 years before Field (1978)—and is routinely credited in official prion histories ([Griffith, 1967, Nature](https://pubmed.ncbi.nlm.nih.gov/4964084/)); (3) Field's group never isolated PrP or demonstrated protease-sensitive protein infectivity—and Field (1978) still entertained endogenous latent viruses emerging with age—whereas Prusiner won the 1997 Nobel Prize for biochemically purifying the protease-sensitive scrapie protein, coining 'prion' ([Prusiner, 1982, Science](https://pubmed.ncbi.nlm.nih.gov/6801762/)), and enabling molecular confirmation via PrP-knockout resistance ([Weissmann et al., 1993, Intervirology](https://pubmed.ncbi.nlm.nih.gov/8407244/)); and (4) D. C. Gajdusek won the 1976 Nobel Prize not for an 'invalid theory,' but for proving experimentally that kuru and Creutzfeldt-Jakob disease are transmissible neurodegenerative diseases ([Gajdusek, 1977, Science](https://pubmed.ncbi.nlm.nih.gov/142303/)).",
+      "mechanism_rationale": "Peat did not propose a biological mechanism for this historical-priority claim (proposed_mechanism is null). Modern prion biology establishes that transmissible spongiform encephalopathies propagate via conformational conversion of normal host alpha-helical prion protein (PrP^C) into beta-sheet-rich, protease-resistant aggregates (PrP^Sc) encoded by the host PRNP gene—not Alper's lipid-membrane model or Field's non-specific erythrocyte/lymphocyte aging-antigen model ([Prusiner, 1982, Science](https://pubmed.ncbi.nlm.nih.gov/6801762/); [Weissmann et al., 1993, Intervirology](https://pubmed.ncbi.nlm.nih.gov/8407244/); [Colby & Prusiner, 2011, Cold Spring Harb Perspect Biol](https://pubmed.ncbi.nlm.nih.gov/21421910/)).",
+      "field_first_primary_year": 1967,
+      "field_consensus_year": 1997,
+      "timing_vs_field": "divergent_no_consensus",
+      "timing_rationale": "Griffith's 1967 protein-only hypothesis ([Griffith, 1967, Nature](https://pubmed.ncbi.nlm.nih.gov/4964084/)), Alper's 1978 lipid-membrane hypothesis ([Alper et al., 1978, J Gen Virol](https://pubmed.ncbi.nlm.nih.gov/106090/)), Prusiner's 1982 biochemical isolation ([Prusiner, 1982, Science](https://pubmed.ncbi.nlm.nih.gov/6801762/)), and PrP-knockout proof ([Weissmann et al., 1993, Intervirology](https://pubmed.ncbi.nlm.nih.gov/8407244/)) were all established well before Peat's 2004–2007 essay (Wayback 2007-03-12); Peat's revisionist priority narrative crediting Field and Alper with proving protein-mediated prion disease and dismissing Gajdusek's 1976 Nobel Prize diverges from both primary sources and mainstream history of biology.",
+      "own_source_contradiction_note": "[SRC-2486] Alper, Haig, & Clarke (1978, J Gen Virol, PMID 106090) directly contradicts Peat's claim that Alper showed scrapie infection involved proteins: while ruling out intrinsic nucleic acid, Alper et al.'s ionizing-radiation oxygen-sensitization experiments explicitly excluded protein-integrity systems too and argued instead for a lipid/lipopolysaccharide membrane agent ('membrane hypothesis').",
+      "evidence": [
+        {
+          "citation_label": "Griffith, 1967, Nature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/4964084/",
+          "doi": "10.1038/2151043a0",
+          "pmid": "4964084",
+          "pub_year": 1967,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Published 11 years before Field (1978), proposing the first explicit protein-only self-replication mechanism for scrapie.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gajdusek, 1977, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/142303/",
+          "doi": "10.1126/science.142303",
+          "pmid": "142303",
+          "pub_year": 1977,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Gajdusek's published 1976 Nobel Lecture documenting the landmark epidemiological and experimental proof of kuru and CJD transmissibility.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Field, 1978, Age Ageing",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/416662/",
+          "doi": "10.1093/ageing/7.1.28",
+          "pmid": "416662",
+          "pub_year": 1978,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Peat's own cited source: speculated on transmissible 'membrane steric rearrangement' in scrapie and aging while also entertaining latent endogenous viruses, without isolating PrP.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Alper et al., 1978, J Gen Virol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/106090/",
+          "doi": "10.1099/0022-1317-41-3-503",
+          "pmid": "106090",
+          "pub_year": 1978,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Peat's own cited source: argues against intrinsic nucleic acid, but explicitly contrasts scrapie against protein-integrity systems and supports a lipid/LPS 'membrane hypothesis.'",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Prusiner, 1982, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6801762/",
+          "doi": "10.1126/science.6801762",
+          "pmid": "6801762",
+          "pub_year": 1982,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Demonstrated six biochemical lines of evidence (including protease sensitivity) that a protein is required for scrapie infectivity, coining the term 'prion.'",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Weissmann et al., 1993, Intervirology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8407244/",
+          "doi": "10.1159/000150307",
+          "pmid": "8407244",
+          "pub_year": 1993,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Describes PrP knockout mice testing the PrP^C -> PrP^Sc protein-only conversion hypothesis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Colby & Prusiner, 2011, Cold Spring Harb Perspect Biol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21421910/",
+          "doi": "10.1101/cshperspect.a006833",
+          "pmid": "21421910",
+          "pub_year": 2011,
+          "source_tier": "primary_literature",
+          "stance": "supports_phenomenon",
+          "notes": "Confirms that Prusiner's 1982 infectious-protein discovery faced intense initial resistance from nucleic-acid-centered biology while establishing PrP^C to PrP^Sc conformational conversion.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(prion[tiab] AND (Alper[tiab] OR \"Field EJ\"[tiab] OR Griffith[tiab] OR Prusiner[tiab]) AND (history[tiab] OR \"Historical Article\"[pt] OR review[pt])) OR (\"Prusiner SB\"[au] AND 1982[dp] AND Science[ta]) OR (Griffith JS[au] AND scrapie[ti] AND 1967[dp])",
+          "result_count": 8,
+          "summary": "Retrieved Prusiner 1982 (PMID 6801762), Griffith 1967 (PMID 4964084), Weissmann 1993 (PMID 8407244), and Colby & Prusiner 2011 (PMID 21421910)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-1031",
+      "proposed_mechanism": null,
+      "phenomenon_status": "refuted",
+      "mechanism_status": "none_proposed",
+      "evidence_scope": "human_observational",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat's overarching historical-scientific thesis—that 20th-century Western biology rejected valid evidence of long-range liquid-crystalline cytoplasmic order, ice-like muscle water, water-clathrate anesthesia, mitogenetic radiation, and Gilbert Ling's pump-free biophysics out of ideological devotion to an 'impossible' membrane-pump dogma—is decisively refuted by structural biology, electrophysiology, neuropharmacology, and physical chemistry. While the individual historical researchers Peat names did produce real milestones—J. C. Bose invented the self-recovering coherer and drew analogies between metallic and plant electrical fatigue ([Bose, 1900, Proc R Soc Lond](https://doi.org/10.1098/rspl.1899.0020)), Michael Polanyi formulated multilayer adsorption and crystal dislocation theory ([Polanyi, 1934, Z Phys](https://doi.org/10.1007/BF01341481)), Szent-Györgyi studied muscle bioenergetics and dye binding ([Szent-Györgyi, 1956, Science](https://pubmed.ncbi.nlm.nih.gov/13380398/); [Karreman et al., 1957, PNAS](https://pubmed.ncbi.nlm.nih.gov/16590022/)), Linus Pauling proposed a hydrate/clathrate anesthesia hypothesis ([Pauling, 1961, Science](https://pubmed.ncbi.nlm.nih.gov/13733483/)), and Raymond Damadian—inspired by Ling's association-induction model ([Ling, 1982, Physiol Chem Phys](https://pubmed.ncbi.nlm.nih.gov/6294693/))—reported elevated T1/T2 NMR relaxation times in malignant rat tumors ([Damadian, 1971, Science](https://pubmed.ncbi.nlm.nih.gov/5544870/))—mainstream biology did NOT reject those bulk-water/anti-membrane models out of ideology. Rather, decisive empirical and atomic-resolution evidence refuted them: (1) Membrane ion pumps and selective channels are NOT 'merely theoretical' or 'impossible'—Jens Skou discovered the Na+/K+-ATPase in 1957 ([Skou, 1957, Biochim Biophys Acta](https://pubmed.ncbi.nlm.nih.gov/13412736/)), its ATP-driven electrogenic transport cycle and X-ray crystal structures are resolved at atomic resolution ([Li & Xie, 2009, Pflugers Arch](https://pubmed.ncbi.nlm.nih.gov/18283487/); [Lev et al., 2023, Biochim Biophys Acta](https://pubmed.ncbi.nlm.nih.gov/37479188/)), and Roderick MacKinnon solved atomic crystal structures of selective membrane potassium channels ([MacKinnon, 2003, FEBS Lett](https://pubmed.ncbi.nlm.nih.gov/14630320/)); (2) Pauling's 1961 clathrate anesthesia theory was empirically superseded—not ideologically suppressed—by stereoselectivity and molecular-target studies proving general anesthetics bind specific transmembrane pockets on ligand-gated and two-pore ion channels such as GABA_A and TREK-1 ([Franks & Lieb, 1982, Nature](https://pubmed.ncbi.nlm.nih.gov/6755267/); [Franks & Lieb, 1998, Toxicol Lett](https://pubmed.ncbi.nlm.nih.gov/10049127/); [Franks, 2008, Nat Rev Neurosci](https://pubmed.ncbi.nlm.nih.gov/18425091/); [Olsen, 2018, Neuropharmacology](https://pubmed.ncbi.nlm.nih.gov/29407219/)); (3) modern water biophysics proves hydration shells extend only ~1–3 molecular layers (~0.3–1 nm) around biomolecules while bulk cytoplasm remains dynamically liquid, refuting long-range ice-like cellular water ([Ball, 2008, Chem Rev](https://pubmed.ncbi.nlm.nih.gov/18095715/)); (4) while oxidative metabolism produces ultra-weak photon emission, Gurwitsch's mitogenetic signaling across barriers remains unreplicated as a physiological mechanism ([Gurwitsch, 1988, Experientia](https://pubmed.ncbi.nlm.nih.gov/3294029/); [Cifra & Pospíšil, 2014, J Photochem Photobiol B](https://pubmed.ncbi.nlm.nih.gov/24726298/)); and (5) actual MR spatial imaging was invented via magnetic field gradients by Paul Lauterbur ([Lauterbur, 1973, Nature](https://doi.org/10.1038/242190a0)) and Peter Mansfield independently of Ling's cell-water theory.",
+      "mechanism_rationale": "Peat did not specify a single biological mechanism at the canonical claim level (proposed_mechanism is null). Modern biophysics demonstrates that cellular excitability, ion homeostasis, and general anesthesia are governed by integral membrane proteins—ATP-driven ion pumps (Na+/K+-ATPase) and voltage-/ligand-gated ion channels—operating within fluid lipid bilayers alongside short-range (~1–3 layer) macromolecular hydration shells, rather than bulk liquid-crystalline/clathrate phase transitions of cytoplasmic water ([MacKinnon, 2003, FEBS Lett](https://pubmed.ncbi.nlm.nih.gov/14630320/); [Ball, 2008, Chem Rev](https://pubmed.ncbi.nlm.nih.gov/18095715/); [Franks, 2008, Nat Rev Neurosci](https://pubmed.ncbi.nlm.nih.gov/18425091/)).",
+      "field_first_primary_year": 1957,
+      "field_consensus_year": 2003,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "Before Peat's 2005–2014 essay (Wayback 2014-06-14), five decades of structural biology and pharmacology—from Skou's discovery of Na+/K+-ATPase ([Skou, 1957, Biochim Biophys Acta](https://pubmed.ncbi.nlm.nih.gov/13412736/)) and Franks & Lieb's protein-target anesthesia revolution ([Franks & Lieb, 1982, Nature](https://pubmed.ncbi.nlm.nih.gov/6755267/); [Franks & Lieb, 1998, Toxicol Lett](https://pubmed.ncbi.nlm.nih.gov/10049127/)) to MacKinnon's 2003 Nobel Prize for atomic potassium-channel structures ([MacKinnon, 2003, FEBS Lett](https://pubmed.ncbi.nlm.nih.gov/14630320/))—had decisively established membrane pumps, channels, and protein anesthetic sites while superseding Ling's association-induction hypothesis and Pauling's clathrate theory.",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Bose, 1900, Proc R Soc Lond",
+          "url": "https://doi.org/10.1098/rspl.1899.0020",
+          "doi": "10.1098/rspl.1899.0020",
+          "pmid": null,
+          "pub_year": 1900,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "J. C. Bose's Royal Society paper introducing the self-recovering coherer and studying metallic contact recovery.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Polanyi, 1934, Z Phys",
+          "url": "https://doi.org/10.1007/BF01341481",
+          "doi": "10.1007/BF01341481",
+          "pmid": null,
+          "pub_year": 1934,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Michael Polanyi's landmark crystal-plasticity paper introducing atomic lattice dislocations (fully integrated into mainstream solid-state physics).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Szent-Györgyi, 1956, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/13380398/",
+          "doi": "10.1126/science.124.3227.873",
+          "pmid": "13380398",
+          "pub_year": 1956,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Szent-Gyorgyi's Science essay presenting his bioenergetics and electronic/water-structure ideas.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Karreman et al., 1957, PNAS",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16590022/",
+          "doi": "10.1073/pnas.43.5.373",
+          "pmid": "16590022",
+          "pub_year": 1957,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Szent-Gyorgyi group's muscle fluorescent-dye (acridine orange) and ATP binding study.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Skou, 1957, Biochim Biophys Acta",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/13412736/",
+          "doi": "10.1016/0006-3002(57)90343-8",
+          "pmid": "13412736",
+          "pub_year": 1957,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Discovery of the Na+/K+-ATPase (sodium-potassium pump), demonstrating the enzymatic molecular machine responsible for active membrane ion transport.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Pauling, 1961, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/13733483/",
+          "doi": "10.1126/science.134.3471.15",
+          "pmid": "13733483",
+          "pub_year": 1961,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Linus Pauling's 1961 water-clathrate molecular theory of general anesthesia (published 1961, not 1960).",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Damadian, 1971, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/5544870/",
+          "doi": "10.1126/science.171.3976.1151",
+          "pmid": "5544870",
+          "pub_year": 1971,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Demonstrated NMR T1/T2 water relaxation-time differences in malignant rat tumors (inspired by Ling), though spatial MRI required Lauterbur's gradients.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lauterbur, 1973, Nature",
+          "url": "https://doi.org/10.1038/242190a0",
+          "doi": "10.1038/242190a0",
+          "pmid": null,
+          "pub_year": 1973,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Invented magnetic-field-gradient spatial MRI reconstruction independently of Ling's cell-water hypothesis.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ling, 1982, Physiol Chem Phys",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6294693/",
+          "doi": null,
+          "pmid": "6294693",
+          "pub_year": 1982,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Gilbert Ling's review presenting the association-induction hypothesis as an alternative to Hodgkin-Huxley-Katz membrane theory.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Franks & Lieb, 1982, Nature",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6755267/",
+          "doi": "10.1038/300487a0",
+          "pmid": "6755267",
+          "pub_year": 1982,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Landmark Nature review demonstrating general anesthetics act directly on specific protein targets rather than nonspecific lipid or water-clathrate phases.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Gurwitsch, 1988, Experientia",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3294029/",
+          "doi": "10.1007/BF01953301",
+          "pmid": "3294029",
+          "pub_year": 1988,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Historical review of A. G. Gurwitsch's 1923 mitogenetic radiation studies acknowledging causal biological signaling remained unsolved.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Franks & Lieb, 1998, Toxicol Lett",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10049127/",
+          "doi": "10.1016/s0378-4274(98)00158-1",
+          "pmid": "10049127",
+          "pub_year": 1998,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Stereoselectivity and clinical-concentration criteria establishing fast neurotransmitter-gated ion channels as principal molecular targets of general anesthetics.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "MacKinnon, 2003, FEBS Lett",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14630320/",
+          "doi": "10.1016/s0014-5793(03)01104-9",
+          "pmid": "14630320",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Nobel-winning atomic crystal structures of selective membrane K+ channels directly proving ion-channel selectivity, gating, and voltage sensing.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ball, 2008, Chem Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18095715/",
+          "doi": "10.1021/cr068037a",
+          "pmid": "18095715",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Comprehensive physical-chemistry review showing biomolecular hydration ordering extends only a few molecular layers rather than forming long-range bulk ice-like cytoplasmic phases.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Franks, 2008, Nat Rev Neurosci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18425091/",
+          "doi": "10.1038/nrn2372",
+          "pmid": "18425091",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Authoritative neuroscience review detailing specific ion-channel molecular targets and neural arousal pathways underlying general anesthesia.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Li & Xie, 2009, Pflugers Arch",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18283487/",
+          "doi": "10.1007/s00424-008-0470-0",
+          "pmid": "18283487",
+          "pub_year": 2009,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Review confirming Na+/K+-ATPase is the ATP-coupled plasma-membrane ion pump as well as a signaling scaffold.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Cifra & Pospíšil, 2014, J Photochem Photobiol B",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24726298/",
+          "doi": "10.1016/j.jphotobiol.2014.02.009",
+          "pmid": "24726298",
+          "pub_year": 2014,
+          "source_tier": "primary_literature",
+          "stance": "qualifies_phenomenon",
+          "notes": "Confirms ultra-weak photon emission arises from oxidative metabolic chemiluminescence rather than proving Gurwitsch's mitogenetic intercellular signaling.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Olsen, 2018, Neuropharmacology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29407219/",
+          "doi": "10.1016/j.neuropharm.2018.01.036",
+          "pmid": "29407219",
+          "pub_year": 2018,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Details specific subunit-interface transmembrane binding sites for general anesthetics on GABA_A receptor channels.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lev et al., 2023, Biochim Biophys Acta",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37479188/",
+          "doi": "10.1016/j.bbamcr.2023.119539",
+          "pmid": "37479188",
+          "pub_year": 2023,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Atomic X-ray structural and molecular-dynamics analysis of the Na+/K+-ATPase E2->E1 ion-pumping cycle in lipid bilayers.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Pauling[tiab] AND clathrate[tiab] AND anesthesia[tiab]) OR (\"anesthetic\"[tiab] AND \"GABA\"[tiab] AND \"ion channel\"[tiab] AND (\"membrane\"[tiab] OR \"protein\"[tiab]) AND review[pt]) OR (\"Na+/K+-ATPase\"[ti] AND (\"crystal structure\"[tiab] OR Skou[tiab]) AND review[pt])",
+          "result_count": 10,
+          "summary": "Retrieved Lev et al. 2023 (PMID 37479188), Olsen 2018 (PMID 29407219), and Li & Xie 2009 (PMID 18283487)."
+        },
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Franks NP[au] AND \"general anaesthesia\"[ti] AND review[pt]) OR (MacKinnon R[au] AND \"potassium channels\"[ti] AND review[pt]) OR (Skou JC[au] AND 1957[dp]) OR (\"Ball P\"[au] AND 2008[dp] AND \"Chem Rev\"[ta]) OR (Cifra M[au] AND \"ultra-weak photon\"[tiab])",
+          "result_count": 10,
+          "summary": "Retrieved Skou 1957 (PMID 13412736), Franks & Lieb 1982/1998 (PMIDs 6755267, 10049127), Franks 2008 (PMID 18425091), MacKinnon 2003 (PMID 14630320), Ball 2008 (PMID 18095715), and Cifra & Pospisil 2014 (PMID 24726298)."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-1071",
+      "proposed_mechanism": "Fine quartz/Pyrex capillary surfaces structure interfacial water into a denser, birefringent, strongly hydrogen-bonded phase with catalytic properties that dissolve trace silica from glass (analogous to clay interfacial water) and resist low-temperature evaporation unlike simple ionic solutions.",
+      "phenomenon_status": "refuted",
+      "mechanism_status": "wrong_mechanism",
+      "evidence_scope": "in_vitro_only",
+      "confidence": "high",
+      "phenomenon_rationale": "Peat's rehabilitation of 'polywater' as a genuine structured interfacial water phase—and his claims that its debunking was merely a politically motivated campaign by Philip Abelson and Denis Rousseau that obstructed medical MRI—is decisively refuted by primary analytical chemistry, Boris Derjaguin's own 1973 retraction in Nature, and modern water biophysics. Following Lippincott et al.'s 1969 Science proposal of polymeric water ([Lippincott et al., 1969, Science](https://pubmed.ncbi.nlm.nih.gov/17748524/)) and early NMR shifts ([Petsko, 1970, Science](https://pubmed.ncbi.nlm.nih.gov/17754132/)), multiple independent chemical analyses—not merely Rousseau's famous sweat/sodium-lactate infrared match ([Rousseau, 1971, Science](https://pubmed.ncbi.nlm.nih.gov/5538826/))—proved that 'polywater' samples prepared by standard protocols contained massive inorganic and organic impurities ([Rousseau & Porto, 1970, Science](https://pubmed.ncbi.nlm.nih.gov/17729617/)). Crucially, electron spectroscopy for chemical analysis (ESCA) demonstrated high concentrations of sodium, potassium, sulfate, chloride, nitrate, borates, silicates, and carbon-oxygen compounds with **very little water** ([Davis et al., 1971, Science](https://pubmed.ncbi.nlm.nih.gov/17751327/)), utterly disproving Peat's defense that only trace catalytically dissolved silica was present. Most decisively, Boris Derjaguin and Nikolai Churaev themselves published a formal retraction/reassessment in Nature in 1973 conceding that 'anomalous water' properties were caused by non-volatile dissolved impurities rather than a new allotrope of pure water ([Derjaguin & Churaev, 1973, Nature](https://doi.org/10.1038/244430a0)). Furthermore, Peat's assertion that rejecting polywater 'prevented the proper use of MRI scans in medical diagnosis' and artificially preserved lipid-bilayer membranes is baseless: MRI—grounded in tumor relaxation physics ([Damadian, 1971, Science](https://pubmed.ncbi.nlm.nih.gov/5544870/)) and magnetic-field-gradient imaging ([Lauterbur, 1973, Nature](https://doi.org/10.1038/242190a0))—flourished globally as a premier quantitative diagnostic modality, while lipid-bilayer membranes and integral ion channels are verified at atomic resolution ([MacKinnon, 2003, FEBS Lett](https://pubmed.ncbi.nlm.nih.gov/14630320/)).",
+      "mechanism_rationale": "Peat's proposed mechanism—that fine quartz/Pyrex capillary surfaces induce a dense, birefringent, strongly hydrogen-bonded bulk water phase whose catalytic activity explains trace silica dissolution—is physically and chemically wrong. First, ESCA and elemental analyses showed polywater residues were complex mixtures of sodium, potassium, sulfate, chloride, nitrate, borates, silicates, and organic carboxylates (e.g., lactate) containing very little H2O, not pure water plus trace catalytically dissolved SiO2 ([Rousseau & Porto, 1970, Science](https://pubmed.ncbi.nlm.nih.gov/17729617/); [Davis et al., 1971, Science](https://pubmed.ncbi.nlm.nih.gov/17751327/); [Rousseau, 1971, Science](https://pubmed.ncbi.nlm.nih.gov/5538826/)). Second, while genuine interfacial hydration shells exist next to mineral, clay, and biomolecular surfaces (producing sub-zero clay-water phase transitions), modern spectroscopy and physical chemistry establish that surface-induced water ordering decays within ~1–3 molecular layers (~0.3–1 nm) and NEVER propagates across micron-scale capillary diameters to form a stable, dense, nonvolatile room-temperature bulk polymer ([Ball, 2008, Chem Rev](https://pubmed.ncbi.nlm.nih.gov/18095715/)).",
+      "field_first_primary_year": 1970,
+      "field_consensus_year": 1973,
+      "timing_vs_field": "behind_or_outdated",
+      "timing_rationale": "The polywater hypothesis had already been conclusively refuted by independent chemical and ESCA analyses ([Rousseau & Porto, 1970, Science](https://pubmed.ncbi.nlm.nih.gov/17729617/); [Davis et al., 1971, Science](https://pubmed.ncbi.nlm.nih.gov/17751327/); [Rousseau, 1971, Science](https://pubmed.ncbi.nlm.nih.gov/5538826/)) and formally conceded by its principal Soviet champion Boris Derjaguin ([Derjaguin & Churaev, 1973, Nature](https://doi.org/10.1038/244430a0)) more than 34 years before Peat's 2007–2012 essay (Wayback 2012-06-08).",
+      "own_source_contradiction_note": null,
+      "evidence": [
+        {
+          "citation_label": "Lippincott et al., 1969, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17748524/",
+          "doi": "10.1126/science.164.3887.1482",
+          "pmid": "17748524",
+          "pub_year": 1969,
+          "source_tier": "primary_literature",
+          "stance": "establishes_timeline",
+          "notes": "Original 1969 Science paper coining 'polywater' based on vibrational spectra later explained by contaminants.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Petsko, 1970, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17754132/",
+          "doi": "10.1126/science.167.3915.171",
+          "pmid": "17754132",
+          "pub_year": 1970,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Early proton NMR report of a broad downfield-shifted resonance in anomalous water samples prior to impurity identification.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Rousseau & Porto, 1970, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17729617/",
+          "doi": "10.1126/science.167.3926.1715",
+          "pmid": "17729617",
+          "pub_year": 1970,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Demonstrated that polywater samples prepared by standard protocols contained high concentrations of chemical impurities explaining anomalous properties.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Davis et al., 1971, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17751327/",
+          "doi": "10.1126/science.171.3967.167",
+          "pmid": "17751327",
+          "pub_year": 1971,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "ESCA elemental spectra proving 'polywater' consisted primarily of Na, K, sulfate, chloride, nitrate, borates, silicates, and C-O compounds with very little water.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Rousseau, 1971, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/5538826/",
+          "doi": "10.1126/science.171.3967.170",
+          "pmid": "5538826",
+          "pub_year": 1971,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Showed 'polywater' IR spectrum matched sodium lactate (principal sweat constituent), consistent with independent analyses of domestic and foreign samples.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Damadian, 1971, Science",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/5544870/",
+          "doi": "10.1126/science.171.3976.1151",
+          "pmid": "5544870",
+          "pub_year": 1971,
+          "source_tier": "primary_literature",
+          "stance": "context",
+          "notes": "Foundational tumor NMR relaxation-time study showing diagnostic NMR developed without obstruction from the polywater controversy.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Derjaguin & Churaev, 1973, Nature",
+          "url": "https://doi.org/10.1038/244430a0",
+          "doi": "10.1038/244430a0",
+          "pmid": null,
+          "pub_year": 1973,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Formal Nature concession by Boris Derjaguin and Nikolai Churaev attributing 'anomalous water' to dissolved impurities rather than a novel phase of pure water.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Lauterbur, 1973, Nature",
+          "url": "https://doi.org/10.1038/242190a0",
+          "doi": "10.1038/242190a0",
+          "pmid": null,
+          "pub_year": 1973,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Invention of spatial gradient MRI published the very year polywater was retracted, refuting Peat's claim that rejecting polywater obstructed diagnostic MRI.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "MacKinnon, 2003, FEBS Lett",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14630320/",
+          "doi": "10.1016/s0014-5793(03)01104-9",
+          "pmid": "14630320",
+          "pub_year": 2003,
+          "source_tier": "primary_literature",
+          "stance": "refutes_phenomenon",
+          "notes": "Atomic structures of membrane ion channels refuting Peat's assertion that lipid-bilayer membrane theory survived only via anti-polywater dogma.",
+          "doi_pmid_validated": true
+        },
+        {
+          "citation_label": "Ball, 2008, Chem Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18095715/",
+          "doi": "10.1021/cr068037a",
+          "pmid": "18095715",
+          "pub_year": 2008,
+          "source_tier": "primary_literature",
+          "stance": "refutes_mechanism",
+          "notes": "Comprehensive review demonstrating biological and interfacial water ordering extends only ~1-3 molecular layers (~0.3-1 nm), not macroscopic capillary polymer phases.",
+          "doi_pmid_validated": true
+        }
+      ],
+      "search_logs": [
+        {
+          "tool_or_db": "pubmed_search.py",
+          "query": "(Rousseau DL[au] AND polywater[tiab]) OR (Davis RE[au] AND Rousseau[au] AND polywater) OR (Lippincott[au] AND polywater AND 1969[dp]) OR (\"Ball P\"[au] AND 2008[dp] AND \"Chem Rev\"[ta])",
+          "result_count": 5,
+          "summary": "Retrieved Lippincott 1969 (PMID 17748524), Rousseau & Porto 1970 (PMID 17729617), Davis/Rousseau/Board 1971 (PMID 17751327), Rousseau 1971 (PMID 5538826), and Ball 2008 (PMID 18095715)."
+        },
+        {
+          "tool_or_db": "openalex_api",
+          "query": "https://api.openalex.org/works/https://doi.org/10.1038/244430a0",
+          "result_count": 1,
+          "summary": "Verified Derjaguin & Churaev (1973, Nature 244:430-431, DOI 10.1038/244430a0) formal reassessment/retraction of 'anomalous water.'"
+        }
+      ]
+    }
+  ]
+}
