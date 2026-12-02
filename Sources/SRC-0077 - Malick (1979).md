@@ -34,7 +34,7 @@ tags:
 - **Citation Graph Centrality:** `1` dependent claims (`0` sole-source), listed in `1` article(s)
 
 ## Dependent Claims
-- [[CLM-0187 - early social isolation serotonin anxiety aggression disease]] (`explicitly_cited`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
+- [[CLM-0019 - early life stress malnutrition tryptophan adult serotonin dominance]] (`explicitly_cited`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
 
 ## Raw Citations in Peat's Articles
 - [[serotonin-disease-aging-inflammation]] (ref #50): Curr Dev Psychopharmacol. 1979;5:1-27. The pharmacology of isolation-induced aggressive behavior in mice. Malick JB.

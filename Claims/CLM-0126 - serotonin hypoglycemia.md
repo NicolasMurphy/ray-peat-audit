@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0126
+claim_tier: thesis
 claim_type: physiological
 biological_context: mammalian_general
 verification_status: unverified
@@ -38,8 +39,9 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[serotonin-depression-aggression]] (¶33, `asserted_bare`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-depression-aggression]] (¶33, `asserted_bare`)
 > Serotonin tends to cause hypoglycemia
 - *Attribution note:* Asserted bare without citation.
 

@@ -34,7 +34,7 @@ tags:
 - **Citation Graph Centrality:** `1` dependent claims (`0` sole-source), listed in `1` article(s)
 
 ## Dependent Claims
-- [[CLM-0326 - glycine antitoxic cytoprotective activity]] (`bibliography_inferred`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
+- [[CLM-0328 - glycine protective anti inflammatory effects act as antiserotonin]] (`bibliography_inferred`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
 
 ## Raw Citations in Peat's Articles
 - [[tryptophan-serotonin-aging]] (ref #66): Kidney Int 1996 Feb;49(2):449-60. Cytoprotection of kidney epithelial cells by compounds that target amino acid gated chloride channels. Venkatachalam MA, Weinberg JM, Patel Y, Saikumar P, Dong Z

@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0041
+claim_tier: thesis
 claim_type: clinical_outcome
 biological_context: human_clinical
 verification_status: unverified
@@ -38,7 +39,8 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[serotonin-depression-aggression]] (¶10, `vague_attribution`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-depression-aggression]] (¶10, `vague_attribution`)
 > In fact, statistics show that they are safer than the new generation of antidepressants.
 - *Attribution note:* Vaguely cites 'statistics show' with no matching reference in the bibliography.

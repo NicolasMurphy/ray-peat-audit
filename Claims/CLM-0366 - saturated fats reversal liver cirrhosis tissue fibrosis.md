@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0366
+claim_tier: thesis
 claim_type: dietary
 biological_context: mammalian_general
 verification_status: unverified
@@ -38,7 +39,8 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[tryptophan-serotonin-aging]] (¶39, `vague_attribution`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[tryptophan-serotonin-aging]] (¶39, `vague_attribution`)
 > In specific fibrotic conditions, such as cirrhosis of the liver, it is known that glycine and saturated fats can reverse the fibrosis.
 - *Attribution note:* Prose uses 'it is known that' without inline citation or any saturated-fat cirrhosis reversal study in the bibliography.

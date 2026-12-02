@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0024
+claim_tier: background_trivia
 claim_type: pharmacological
 biological_context: human_clinical
 verification_status: unverified
@@ -38,7 +39,8 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[serotonin-depression-aggression]] (¶6, `asserted_bare`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-depression-aggression]] (¶6, `asserted_bare`)
 > Reserpine is an ancient tranquilizer, derived from a plant used in India for centuries. It has a powerful tranquilizing action, has been used to treat hypertension
 - *Attribution note:* Asserted without inline citation or matching bibliography entry for historical/antihypertensive use.

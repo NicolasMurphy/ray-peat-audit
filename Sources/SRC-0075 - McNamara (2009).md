@@ -14,7 +14,7 @@ region_note: null
 resolution_method: pubmed
 retrieval_status: pending
 dependent_claim_count: 1
-sole_source_claim_count: 1
+sole_source_claim_count: 0
 listed_in_article_count: 1
 tags:
   - ray-peat-audit
@@ -31,10 +31,10 @@ tags:
 - **URL:** https://pubmed.ncbi.nlm.nih.gov/18986658/
 - **Retrieval Status:** `pending` (resolved via `pubmed`)
 - **Language / Region:** eng / Standard
-- **Citation Graph Centrality:** `1` dependent claims (`1` sole-source), listed in `1` article(s)
+- **Citation Graph Centrality:** `1` dependent claims (`0` sole-source), listed in `1` article(s)
 
 ## Dependent Claims
-- [[CLM-0231 - omega 3 pufa deficiency decreases tph2 expression]] (`explicitly_cited`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
+- [[CLM-0002 - free fatty acids pufas increase brain tryptophan serotonin]] (`explicitly_cited`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
 
 ## Raw Citations in Peat's Articles
 - [[serotonin-disease-aging-inflammation]] (ref #48): J Psychiatr Res. 2009 Mar;43(6):656-63. Omega-3 fatty acid deficiency during perinatal development increases serotonin turnover in the prefrontal cortex and decreases midbrain tryptophan hydroxylase-2 expression in adult female rats: dissociation from estrogenic effects. McNamara RK, Able J, Liu Y, Jandacek R, Rider T, Tso P, Lipton JW.

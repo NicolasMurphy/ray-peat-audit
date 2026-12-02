@@ -13,7 +13,7 @@ language: eng
 region_note: null
 resolution_method: pubmed
 retrieval_status: metadata_only
-dependent_claim_count: 3
+dependent_claim_count: 2
 sole_source_claim_count: 0
 listed_in_article_count: 1
 tags:
@@ -31,15 +31,14 @@ tags:
 - **URL:** https://pubmed.ncbi.nlm.nih.gov/13085323/
 - **Retrieval Status:** `metadata_only` (resolved via `pubmed`)
 - **Language / Region:** eng / Standard
-- **Citation Graph Centrality:** `3` dependent claims (`0` sole-source), listed in `1` article(s)
+- **Citation Graph Centrality:** `2` dependent claims (`0` sole-source), listed in `1` article(s)
 
 ## Verified Source Findings
 Gaddum JH (1953, J Physiol 121(1):15P; PMID 13085323) is a brief Physiological Society proceedings communication titled 'Antagonism between lysergic acid diethylamide and 5-hydroxytryptamine.' Note that Peat misstated the journal name as 'Quart J exp Physiol 1953, 121, 15P' instead of The Journal of Physiology. Direct retrieval of the verbatim primary text was not possible: PubMed contains bibliographic metadata and MeSH terms only (no abstract, no DOI, no PMCID); OpenAlex (W2416727632) confirms no DOI, no abstract, and no open-access repository copy; PMC indexes 63 items from J Physiol 1953 vol 121 (including 1P–2P and 19P–20P) but omits 15P as an indexed record; and web/Internet Archive/Wiley searches did not yield the verbatim text of 15P. Peer-reviewed historical reviews (Green 2008, Br J Pharmacol 154:1583–1599, PMC2518468; Nichols 2016, Pharmacol Rev 68:264–355, PMC4813425) document that Gaddum (1953) 15P reported LSD antagonism of 5-HT in peripheral smooth muscle, whereas Peat's verbatim CNS quotation ('that the mental effects of lysergic acid diethylamide are due to interference with the normal action of this HT') actually comes from Amin, Crawford & Gaddum (1954, J Physiol 126:596–618, PMC1365880).
 
 ## Dependent Claims
+- [[CLM-0030 - lysergic acid diethylamide serotonin antagonism]] (`explicitly_cited`, fidelity: `unretrievable`, in [[serotonin-disease-aging-inflammation]]) — Only MEDLINE metadata/MeSH (PMID 13085323) was directly retrievable after searching PubMed, PMC, OpenAlex, Wiley, and Internet Archive; although the title and secondary historical reviews (Green 2008 PMC2518468; Nichols 2016 PMC4813425) indicate peripheral smooth-muscle LSD–5-HT antagonism, verbatim primary text was not directly inspected. | Verbatim text of Gaddum (1953) 15P was not directly retrievable from PubMed, PMC, OpenAlex, Wiley, or Internet Archive. Note that historical reviews (Green 2008 PMC2518468; Nichols 2016 PMC4813425) indicate 15P reported peripheral tissue antagonism, and Peat's exact verbatim quotation ('that the mental effects of lysergic acid diethylamide are due to interference with the normal action of this HT') actually originates from Amin, Crawford & Gaddum (1954, J Physiol 126:596–618), not Gaddum (1953) 15P.
 - [[CLM-0157 - serotonin intestinal smooth muscle vascular contraction]] (`explicitly_cited`, fidelity: `unretrievable`, in [[serotonin-disease-aging-inflammation]]) — Only MEDLINE bibliographic metadata/MeSH (PMID 13085323) could be retrieved after checking PubMed, PMC (J Physiol 1953 vol 121), OpenAlex (W2416727632), Wiley, and Internet Archive; verbatim full text of page 15P was not directly accessible for primary fidelity verification.
-- [[CLM-0158 - lsd antagonizes serotonin smooth muscle contraction]] (`explicitly_cited`, fidelity: `unretrievable`, in [[serotonin-disease-aging-inflammation]]) — Only MEDLINE metadata/MeSH (PMID 13085323) was directly retrievable after searching PubMed, PMC, OpenAlex, Wiley, and Internet Archive; although the title and secondary historical reviews (Green 2008 PMC2518468; Nichols 2016 PMC4813425) indicate peripheral smooth-muscle LSD–5-HT antagonism, verbatim primary text was not directly inspected.
-- [[CLM-0160 - lsd mental effects via central serotonin interference]] (`explicitly_cited`, fidelity: `unretrievable`, in [[serotonin-disease-aging-inflammation]]) — Verbatim text of Gaddum (1953) 15P was not directly retrievable from PubMed, PMC, OpenAlex, Wiley, or Internet Archive. Note that historical reviews (Green 2008 PMC2518468; Nichols 2016 PMC4813425) indicate 15P reported peripheral tissue antagonism, and Peat's exact verbatim quotation ('that the mental effects of lysergic acid diethylamide are due to interference with the normal action of this HT') actually originates from Amin, Crawford & Gaddum (1954, J Physiol 126:596–618), not Gaddum (1953) 15P.
 
 ## Raw Citations in Peat's Articles
 - [[serotonin-disease-aging-inflammation]] (ref #24): Quart J exp Physiol 1953, 121, 15P, Antagonism between lysergic acid diethylamide and 5- hydroxytryptamine, Gaddum JH.

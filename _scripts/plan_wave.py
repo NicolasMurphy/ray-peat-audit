@@ -30,7 +30,7 @@ def plan_interleaved_wave(wave_size: int = 30, bare_ratio: float = 0.5) -> dict[
                 FROM claims c
                 LEFT JOIN claim_occurrences co ON co.claim_id = c.claim_id
                 LEFT JOIN claim_source_links csl ON csl.claim_id = c.claim_id
-                WHERE c.verification_status = 'unverified'
+                WHERE c.verification_status = 'unverified' AND c.claim_tier = 'thesis'
                 GROUP BY c.claim_id
                 ORDER BY article_count DESC, c.claim_id ASC
                 """

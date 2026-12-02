@@ -34,7 +34,7 @@ tags:
 - **Citation Graph Centrality:** `1` dependent claims (`0` sole-source), listed in `1` article(s)
 
 ## Dependent Claims
-- [[CLM-0293 - early life tryptophan stress malnutrition modifies adult pituitary]] (`bibliography_inferred`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
+- [[CLM-0019 - early life stress malnutrition tryptophan adult serotonin dominance]] (`bibliography_inferred`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
 
 ## Raw Citations in Peat's Articles
 - [[tryptophan-serotonin-aging]] (ref #37): Brain Res 1997 Nov 7;774(1-2):265-8. Tryptophan ingestion by gestant mothers alters prolactin and luteinizing hormone release in the adult male offspring. Martin L, Rodriguez Diaz M, Santana-Herrera C, Milena A, Santana C.

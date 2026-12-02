@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0077
+claim_tier: thesis
 claim_type: pharmacological
 biological_context: human_clinical
 verification_status: unverified
@@ -26,10 +27,10 @@ tags:
   - pharmacological
 ---
 
-# CLM-0077: Irritable bowel syndrome (IBS) can be effectively treated with anti-serotonin agents.
+# CLM-0077: Irritable bowel syndrome (IBS) is driven by estrogen/serotonin excess and can be effectively treated with anti-serotonin agents.
 
 ## Summary
-- **Proposed Mechanism:** _None proposed_
+- **Proposed Mechanism:** Elevated estrogen and gut serotonergic activity drive IBS bowel motility symptoms, which respond to serotonin antagonism.
 - **First Asserted:** `2000–2012` (date_range) — Cites Boston Globe May 2000 & FDA Sarafem approval Jul 2000 (hard floor, likely ~2000 newsletter); posted ©2012, Wayback first capture 2012-06-13 (hard web ceiling).
 - **Citation Status:** `always_bare` (0 Peat-cited source(s) across 1 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
@@ -38,7 +39,17 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[serotonin-depression-aggression]] (¶18, `asserted_bare`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-depression-aggression]] (¶18, `asserted_bare`)
 > Irritable bowel syndrome, another kind of "movement disorder," can be treated effectively with anti-serotonin agents.
 - *Attribution note:* Asserted bare without citation.
+
+### Adduced Evidence & Single-Study Citations Collapsed Under This Thesis
+#### [[serotonin-depression-aggression]] (¶18, `asserted_bare`, collapsed from `CLM-0078`)
+> This syndrome is very common in women, with premenstrual exacerbations, when estrogen is highest.
+- *Attribution note:* Asserted bare without citation.
+- *Collapse note:* Re-grained from CLM-0078: Clinical pattern (female predominance and premenstrual flare attributed to peak estrogen) adduced to link IBS to estrogen/serotonin in CLM-0077.
+
+## Related Claims
+- `related_to` → [[CLM-0192 - migraine caused by excess serotonin treated by antiserotonin drugs]] (Both document female predominance and menstrual/estrogen-cycle exacerbation of serotonin-associated clinical syndromes (IBS and migraine).)

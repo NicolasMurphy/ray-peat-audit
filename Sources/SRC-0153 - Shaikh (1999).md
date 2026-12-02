@@ -34,7 +34,7 @@ tags:
 - **Citation Graph Centrality:** `1` dependent claims (`0` sole-source), listed in `1` article(s)
 
 ## Dependent Claims
-- [[CLM-0326 - glycine antitoxic cytoprotective activity]] (`bibliography_inferred`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
+- [[CLM-0328 - glycine protective anti inflammatory effects act as antiserotonin]] (`bibliography_inferred`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
 
 ## Raw Citations in Peat's Articles
 - [[tryptophan-serotonin-aging]] (ref #58): Toxicology 1999 Feb 15;132(2-3):139-46. Protection against chronic cadmium toxicity by glycine. Shaikh ZA, Tang W

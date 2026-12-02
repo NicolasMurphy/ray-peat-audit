@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0365
+claim_tier: thesis
 claim_type: clinical_outcome
 biological_context: mammalian_general
 verification_status: unverified
@@ -26,7 +27,7 @@ tags:
   - clinical_outcome
 ---
 
-# CLM-0365: Glycine can reverse established tissue fibrosis in fibrotic conditions such as liver cirrhosis.
+# CLM-0365: Glycine protects against tissue fibrosis and can reverse established fibrosis in conditions such as liver cirrhosis.
 
 ## Summary
 - **Proposed Mechanism:** _None proposed_
@@ -38,10 +39,16 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[tryptophan-serotonin-aging]] (¶39, `vague_attribution`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[tryptophan-serotonin-aging]] (¶30, `vague_attribution`, from `CLM-0319`)
+> The simplest, nonessential, amino acid, glycine, has been found to protect against carcinogenesis, inflammation, fibrosis, neurological damage, shock, asthma, and hypertension.
+- *Attribution note:* Prose states 'has been found to protect against', but no entry in the bibliography specifically examines glycine preventing fibrosis.
+- *Canonicalization note:* Re-grained from CLM-0319: General antifibrotic claim paired with cirrhosis reversal in CLM-0365.
+
+#### [[tryptophan-serotonin-aging]] (¶39, `vague_attribution`)
 > In specific fibrotic conditions, such as cirrhosis of the liver, it is known that glycine and saturated fats can reverse the fibrosis.
 - *Attribution note:* Prose uses 'it is known that' without inline citation or any liver cirrhosis/fibrosis reversal study in the bibliography.
 
 ## Related Claims
-- `specializes` → [[CLM-0319 - glycine protects against tissue fibrosis]] (Glycine reversing liver cirrhosis specializes glycine's antifibrotic protection.)
+- `related_to` → [[CLM-0016 - excess serotonin promotes tissue vascular fibrosis]] (Glycine protects against fibrosis, opposing serotonin's pro-fibrotic action.)

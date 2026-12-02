@@ -8,9 +8,10 @@ tags:
 
 ## Status Snapshot
 - **Articles Ingested:** `3`
-- **Canonical Claims:** `372` (collapsed from `395` article occurrences; `39` verified)
-- **Canonical Peat-Cited Sources:** `192` (`39` audited; `283` claim→source citation edges)
-- **Own-Source Contradictions:** `2` verified claim(s) (`4` total incl. pre-audited Wave 2+ links; `6` contradicting `claim → source` links)
+- **Canonical Theses:** `114` (`20` verified; backed by `378` occurrences incl. adduced single-study evidence)
+- **Background Trivia (tagged separately):** `54` | **Dropped Rhetoric (archived):** `17`
+- **Canonical Peat-Cited Sources:** `192` (`39` audited; `216` claim→source citation edges)
+- **Own-Source Contradictions:** `3` verified thesis(es) (`4` total incl. pre-audited links; `6` contradicting `claim → source` links)
 
 ## Dashboards (Obsidian Bases)
 - [[Views/Claims Dashboard.base|Claims Dashboard]] — Dual verdicts (Phenomenon vs. Mechanism), Timing vs. Field, Bare vs. Cited

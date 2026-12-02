@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0284
+claim_tier: thesis
 claim_type: physiological
 biological_context: mammalian_general
 verification_status: unverified
@@ -39,8 +40,9 @@ tags:
 - [[SRC-0140 - Neckers (1975)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
 - [[SRC-0159 - Sze (1976)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
 
-## Wording Variants & Article Occurrences
-### [[tryptophan-serotonin-aging]] (¶16, `explicitly_cited`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[tryptophan-serotonin-aging]] (¶16, `explicitly_cited`)
 > Hypothyroidism increases the formation of serotonin, as does cortisol (Henley, et al., 1997, 1998; Neckers and Sze, 1976).
 - *Attribution note:* Explicitly cites 'Neckers and Sze, 1976', which conflates Neckers and Sze (1975, ref 45: hydrocortisone accelerates brain 5-HT accumulation and raises brain tryptophan) and solo-authored Sze (1976, ref 64: glucocorticoids stimulate synaptosomal tryptophan uptake).
 

@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0249
+claim_tier: background_trivia
 claim_type: dietary
 biological_context: mammalian_general
 verification_status: unverified
@@ -38,7 +39,8 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[tryptophan-serotonin-aging]] (¶5, `asserted_bare`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[tryptophan-serotonin-aging]] (¶5, `asserted_bare`)
 > Although several amino acids can be acutely or chronically toxic, even lethal, when too much is eaten
 - *Attribution note:* No reference in the bibliography addresses general acute/chronic lethality across multiple amino acids.

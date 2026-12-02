@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0111
+claim_tier: background_trivia
 claim_type: historical_institutional
 biological_context: institutional_historical
 verification_status: unverified
@@ -38,7 +39,8 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[serotonin-depression-aggression]] (¶28, `asserted_bare`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-depression-aggression]] (¶28, `asserted_bare`)
 > Lilly makes over $2 billion annually on Prozac.
 - *Attribution note:* Financial figure asserted bare without citation.

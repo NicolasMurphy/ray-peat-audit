@@ -13,8 +13,8 @@ language: eng
 region_note: null
 resolution_method: pubmed
 retrieval_status: pending
-dependent_claim_count: 2
-sole_source_claim_count: 1
+dependent_claim_count: 1
+sole_source_claim_count: 0
 listed_in_article_count: 1
 tags:
   - ray-peat-audit
@@ -31,11 +31,10 @@ tags:
 - **URL:** https://pubmed.ncbi.nlm.nih.gov/451617/
 - **Retrieval Status:** `pending` (resolved via `pubmed`)
 - **Language / Region:** eng / Standard
-- **Citation Graph Centrality:** `2` dependent claims (`1` sole-source), listed in `1` article(s)
+- **Citation Graph Centrality:** `1` dependent claims (`0` sole-source), listed in `1` article(s)
 
 ## Dependent Claims
-- [[CLM-0180 - lsd depresses raphe serotonergic neuron firing]] (`explicitly_cited`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
-- [[CLM-0181 - lsd raphe suppression produces reticular formation arousal]] (`explicitly_cited`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
+- [[CLM-0030 - lysergic acid diethylamide serotonin antagonism]] (`explicitly_cited`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
 
 ## Raw Citations in Peat's Articles
 - [[serotonin-disease-aging-inflammation]] (ref #65): Science 1979, 205:515-18, Dissociations between the effects of LSD on behavior and raphe unit activity in freely moving cats, Trulson ME & Jacobs BL.

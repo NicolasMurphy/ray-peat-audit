@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0099
+claim_tier: background_trivia
 claim_type: historical_institutional
 biological_context: institutional_historical
 verification_status: unverified
@@ -38,8 +39,9 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[serotonin-depression-aggression]] (¶25, `asserted_bare`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-depression-aggression]] (¶25, `asserted_bare`)
 > Serotonin's other names include thrombotonin, thrombocytin, enteramine, and 5-HT, its chemical name (5-hydroxytryptamine). These historical names derive from its role in the intestine and in blood vessels. In 1951, it was discovered that enteramine and thrombotonin were a single substance
 - *Attribution note:* Historical nomenclature claim asserted bare.
 

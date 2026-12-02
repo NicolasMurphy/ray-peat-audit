@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0131
+claim_tier: background_trivia
 claim_type: pharmacological
 biological_context: human_clinical
 verification_status: unverified
@@ -38,8 +39,9 @@ tags:
 ## Peat's Cited Sources
 - [[SRC-0022 - Miller (1991)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[serotonin-depression-aggression]])
 
-## Wording Variants & Article Occurrences
-### [[serotonin-depression-aggression]] (¶34, `bibliography_inferred`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-depression-aggression]] (¶34, `bibliography_inferred`)
 > Overdose with the serotonin reuptake inhibitors, or with 5-hydroxytryptophan, which has effects similar to serotonin, can cause the sometimes fatal "serotonin syndrome." Symptoms can include tremors, altered consciousness, poor coordination, cardiovascular disturbances, and seizures.
 - *Attribution note:* Ref 22 (Miller et al., 1991) reports severe complications (disseminated intravascular coagulation and acute myoglobinuric renal failure) of the serotonergic syndrome.
 

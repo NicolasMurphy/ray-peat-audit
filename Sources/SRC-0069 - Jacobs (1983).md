@@ -34,7 +34,7 @@ tags:
 - **Citation Graph Centrality:** `1` dependent claims (`0` sole-source), listed in `1` article(s)
 
 ## Dependent Claims
-- [[CLM-0179 - lsd weakens serotonergic inhibitory sensory filtering]] (`explicitly_cited`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
+- [[CLM-0030 - lysergic acid diethylamide serotonin antagonism]] (`explicitly_cited`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
 
 ## Raw Citations in Peat's Articles
 - [[serotonin-disease-aging-inflammation]] (ref #42): European J. Pharmacology 1983, 90:275-78, Raphe neurons-firing rate correlates with size of drug response, Jacobs BL.

@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0108
+claim_tier: thesis
 claim_type: pharmacological
 biological_context: mammalian_general
 verification_status: verified
@@ -15,23 +16,24 @@ first_asserted_date: 2000–2012
 date_precision: date_range
 field_first_primary_year: 1958
 field_consensus_year: 1960
-citation_rollup: inferred_only
-article_count: 1
-cited_source_count: 3
+citation_rollup: mixed
+article_count: 2
+cited_source_count: 4
 articles:
   - "[[serotonin-depression-aggression]]"
+  - "[[serotonin-disease-aging-inflammation]]"
 tags:
   - ray-peat-audit
   - claim
   - pharmacological
 ---
 
-# CLM-0108: Methysergide is an LSD-related ergot derivative with antiserotonin activity.
+# CLM-0108: Methysergide and related non-LSD ergot derivatives are potent serotonin antagonists that block peripheral serotonin effects even more effectively than LSD.
 
 ## Summary
 - **Proposed Mechanism:** _None proposed_
-- **First Asserted:** `2000–2012` (date_range) — Cites Boston Globe May 2000 & FDA Sarafem approval Jul 2000 (hard floor, likely ~2000 newsletter); posted ©2012, Wayback first capture 2012-06-13 (hard web ceiling).
-- **Citation Status:** `inferred_only` (3 Peat-cited source(s) across 1 article(s))
+- **First Asserted:** `2000–2012` (date_range) — Earliest in serotonin-depression-aggression (floor Jul 2000, Wayback 2012-06-13); repeated in serotonin-disease-aging-inflammation.
+- **Citation Status:** `mixed` (4 Peat-cited source(s) across 2 article(s))
 - **Phenomenon Verdict:** `confirmed` | **Mechanism Verdict:** `none_proposed` | **Timing vs. Field:** `citing_established`
 - **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
 
@@ -61,15 +63,24 @@ Methysergide's synthesis as a lysergic-acid ergot derivative and its potent sero
 - [[SRC-0024 - Brazenor (1982)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `supports`, in [[serotonin-depression-aggression]]) — Directly confirms competitive serotonin antagonism by methysergide in dog coronary arteries (while noting intrinsic coronary vasoconstrictor activity; LSD structural lineage is background chemistry not discussed in the abstract).
 - [[SRC-0025 - Ieni (1985)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `supports`, in [[serotonin-depression-aggression]]) — Explicitly classifies methysergide as a 'serotonin receptor antagonist,' confirming its antiserotonin activity (though the abstract does not mention its ergot or LSD-related chemical structure).
 - [[SRC-0026 - McMillen (1987)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `supports`, in [[serotonin-depression-aggression]]) — Explicitly describes methysergide as a 5-HT receptor blocker, supporting its antiserotonin pharmacology (though it does not mention its LSD-related ergot chemical structure).
+- [[SRC-0044 - DUBACH (1962)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
 
-## Wording Variants & Article Occurrences
-### [[serotonin-depression-aggression]] (¶27, `bibliography_inferred`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-depression-aggression]] (¶27, `bibliography_inferred`)
 > Methysergide, a related drug with antiserotonin activity
 - *Attribution note:* Refs 24, 25, and 26 all characterize and use methysergide as a serotonin receptor antagonist.
 
+### Adduced Evidence & Single-Study Citations Collapsed Under This Thesis
+#### [[serotonin-disease-aging-inflammation]] (¶8, `explicitly_cited`, collapsed from `CLM-0172`)
+> Other drugs, especially other ergot derivatives, were more successful than LSD in blocking the effects of serotonin (Dubach and Gsell, 1962).
+- *Attribution note:* Explicitly cites Dubach and Gsell (1962) [16] inline (alleviation of carcinoid diarrhea and flushing with Deseril and Ro 5-1025).
+- *Collapse note:* Re-grained from CLM-0172: Comparative ergot study (Dubach & Gsell 1962: methysergide/ergots block serotonin better than LSD) supporting CLM-0108.
+
 ## Related Claims
+- `related_to` → [[CLM-0030 - lysergic acid diethylamide serotonin antagonism]] (Compares the serotonin-blocking potency of non-LSD ergot derivatives against LSD.)
+- `specializes` → [[CLM-0030 - lysergic acid diethylamide serotonin antagonism]] (Non-LSD ergot derivatives block serotonin effects even more effectively than LSD.)
 - `upstream_of` → [[CLM-0109 - methysergide brain protection against stroke]] (Methysergide's antiserotonin activity is linked to its stroke-protective action.)
-- ← `specializes` [[CLM-0172 - other ergot derivatives block serotonin more effectively than lsd]] (Specifies that non-LSD ergot derivatives such as methysergide block serotonin effects even more effectively than LSD.)
 
 ## Verification Search Log
 - `pubmed`: `methysergide AND ("5-HT2B" OR "methylergometrine" OR "ergot" OR "fibrosis" OR "antiserotonin") AND (Review[pt] OR pharmacology)` → Retrieved Silberstein (1998, PMID 9793694) and Koehler & Tfelt-Hansen (2008, PMID 18644039).

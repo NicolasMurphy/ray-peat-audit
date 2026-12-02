@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0349
+claim_tier: thesis
 claim_type: physiological
 biological_context: mammalian_general
 verification_status: unverified
@@ -38,10 +39,11 @@ tags:
 ## Peat's Cited Sources
 - [[SRC-0116 - Grekin (1997)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
 
-## Wording Variants & Article Occurrences
-### [[tryptophan-serotonin-aging]] (¶35, `bibliography_inferred`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[tryptophan-serotonin-aging]] (¶35, `bibliography_inferred`)
 > while linoleic acid constricts blood vessels and promotes hypertension.
 - *Attribution note:* Grekin et al. (1997, ref 20) directly demonstrates that hepatic portal venous infusion of linoleate raises arterial blood pressure by 12.2 mmHg in rats (direct vasoconstriction is not demonstrated in that abstract).
 
 ## Related Claims
-- ← `related_to` [[CLM-0348 - capric acid vasorelaxation]] (Contrasts vasorelaxation by capric acid with vasoconstriction and hypertension promoted by linoleic acid.)
+- ← `related_to` [[CLM-0343 - short medium chain saturated fatty acids antiserotonin activity]] (Contrasts vasorelaxation by capric acid with vasoconstriction and hypertension promoted by linoleic acid.)

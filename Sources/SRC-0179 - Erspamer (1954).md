@@ -14,7 +14,7 @@ region_note: null
 resolution_method: inline_extracted
 retrieval_status: pending
 dependent_claim_count: 2
-sole_source_claim_count: 1
+sole_source_claim_count: 0
 listed_in_article_count: 0
 tags:
   - ray-peat-audit
@@ -30,10 +30,10 @@ tags:
 - **Identifiers:** PMID `none` | DOI `none` | PMCID `none`
 - **URL:** _Unresolved_
 - **Retrieval Status:** `pending` (resolved via `inline_extracted`)
-- **Citation Graph Centrality:** `2` dependent claims (`1` sole-source), listed in `0` article(s)
+- **Citation Graph Centrality:** `2` dependent claims (`0` sole-source), listed in `0` article(s)
 
 ## Dependent Claims
-- [[CLM-0161 - serotonin antidiuresis]] (`explicitly_cited`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
-- [[CLM-0162 - lsd antagonizes serotonin induced antidiuresis]] (`explicitly_cited`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
+- [[CLM-0030 - lysergic acid diethylamide serotonin antagonism]] (`explicitly_cited`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
+- [[CLM-0168 - carcinoid excess serotonin flushing sweating diarrhea nausea pain]] (`explicitly_cited`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
 
 ## Raw Citations in Peat's Articles

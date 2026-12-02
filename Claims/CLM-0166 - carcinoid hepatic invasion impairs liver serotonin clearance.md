@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0166
+claim_tier: background_trivia
 claim_type: physiological
 biological_context: human_clinical
 verification_status: unverified
@@ -38,15 +39,16 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[serotonin-disease-aging-inflammation]] (¶7, `asserted_bare`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-disease-aging-inflammation]] (¶7, `asserted_bare`)
 > Especially if the tumor has invaded the liver, the serotonin won't be destroyed by the liver in the usual way, and will circulate in the bloodstream at high levels
 - *Local mechanism phrasing:* Tumor invasion of the liver bypasses or impairs normal hepatic destruction of gut-derived serotonin.
 - *Attribution note:* Asserted bare without inline or bibliography citation.
 
 ## Related Claims
+- `upstream_of` → [[CLM-0016 - excess serotonin promotes tissue vascular fibrosis]] (Chronic high circulating serotonin in late-stage carcinoid causes right-sided cardiac valvular disease.)
+- `upstream_of` → [[CLM-0114 - increased serotonin aggressive behavior animals]] (High circulating serotonin in late-stage carcinoid contributes to aggressive behavior and psychosis.)
 - `upstream_of` → [[CLM-0168 - carcinoid excess serotonin flushing sweating diarrhea nausea pain]] (High circulating serotonin from liver-invading carcinoid tumors causes systemic carcinoid symptoms.)
-- `upstream_of` → [[CLM-0169 - late carcinoid right heart valve inflammation fibroma calcification]] (Chronic high circulating serotonin in late-stage carcinoid causes right-sided cardiac valvular disease.)
-- `upstream_of` → [[CLM-0170 - late stage carcinoid syndrome aggressive behavior psychosis]] (High circulating serotonin in late-stage carcinoid contributes to aggressive behavior and psychosis.)
 - `specializes` → [[CLM-0226 - liver detoxification bacterial endotoxin serotonin]] (Failure of hepatic serotonin clearance when carcinoid tumors invade the liver exemplifies disruption of normal hepatic serotonin detoxification.)
 - ← `upstream_of` [[CLM-0165 - tryptophan serotonin conversion 1 percent normal 60 percent carcinoid]] (Massive tryptophan-to-serotonin conversion in carcinoid tumors, combined with impaired hepatic clearance upon liver invasion, produces high circulating serotonin.)

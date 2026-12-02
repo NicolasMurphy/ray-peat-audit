@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0298
+claim_tier: background_trivia
 claim_type: physiological
 biological_context: mammalian_general
 verification_status: unverified
@@ -38,10 +39,11 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[tryptophan-serotonin-aging]] (¶21, `asserted_bare`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[tryptophan-serotonin-aging]] (¶21, `asserted_bare`)
 > Angiotensin is an important promoter of inflammation, and contributes to the degeneration of blood vessels with aging and stress.
 - *Attribution note:* Asserted without inline citation or matching reference in the bibliography.
 
 ## Related Claims
-- ← `upstream_of` [[CLM-0297 - serotonin renin angiotensin system aldosterone secretion]] (Activation of the renin-angiotensin system elevates angiotensin, promoting inflammation and vascular degeneration.)
+- ← `upstream_of` [[CLM-0012 - serotonin stimulates acth cortisol secretion]] (Activation of the renin-angiotensin system elevates angiotensin, promoting inflammation and vascular degeneration.)

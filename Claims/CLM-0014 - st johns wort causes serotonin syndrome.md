@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0014
+claim_tier: thesis
 claim_type: clinical_outcome
 biological_context: human_clinical
 verification_status: verified
@@ -64,13 +65,14 @@ The earliest clinical alerts linking St. John's wort and SSRIs to serotonergic t
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[serotonin-depression-aggression]] (¶35, `vague_attribution`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-depression-aggression]] (¶35, `vague_attribution`)
 > The serotonin syndrome has been reported in users of St. John's wort as an antidepressant.
 - *Attribution note:* Vaguely states 'has been reported' with no matching reference in the bibliography.
 - *Canonicalization note:* SDA-120 (serotonin syndrome has been reported in individuals using St. John's wort as an antidepressant) and TSA-053 (St. John's wort can cause serotonin syndrome) assert the same clinical adverse outcome across two articles.
 
-### [[tryptophan-serotonin-aging]] (¶17, `asserted_bare`)
+#### [[tryptophan-serotonin-aging]] (¶17, `asserted_bare`)
 > drugs such as St. John's wort (which can also cause the "serotonin syndrome")
 - *Attribution note:* Asserted without inline citation or matching bibliography entry.
 - *Canonicalization note:* SDA-120 (serotonin syndrome has been reported in individuals using St. John's wort as an antidepressant) and TSA-053 (St. John's wort can cause serotonin syndrome) assert the same clinical adverse outcome across two articles.

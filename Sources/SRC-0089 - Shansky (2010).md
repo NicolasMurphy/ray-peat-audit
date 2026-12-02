@@ -35,7 +35,7 @@ tags:
 
 ## Dependent Claims
 - [[CLM-0012 - serotonin stimulates acth cortisol secretion]] (`explicitly_cited`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
-- [[CLM-0201 - females greater stress susceptibility reduced serotonin uptake]] (`explicitly_cited`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
+- [[CLM-0202 - reduced serotonin uptake sert polymorphism stress depression]] (`explicitly_cited`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
 
 ## Raw Citations in Peat's Articles
 - [[serotonin-disease-aging-inflammation]] (ref #63): Cerebral Cortex 2010 Nov;20(11):2560-7. Estrogen promotes stress sensitivity in a prefrontal cortex-amygdala pathway,Shansky RM, Hamo C, Hof PR, Lou W, McEwen BS, Morrison JH.

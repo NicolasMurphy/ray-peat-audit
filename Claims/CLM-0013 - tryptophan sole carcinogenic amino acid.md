@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0013
+claim_tier: thesis
 claim_type: physiological
 biological_context: mammalian_general
 verification_status: verified
@@ -66,21 +67,27 @@ Cocarcinogenesis research linking dietary tryptophan to 2-AAF-induced rat bladde
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[serotonin-depression-aggression]] (¶36, `vague_attribution`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-depression-aggression]] (¶36, `vague_attribution`)
 > The only amino acid that has ever been found to be carcinogenic is tryptophan. Its ability to mimic estrogen in promoting the release of prolactin is probably responsible.
 - *Local mechanism phrasing:* Tryptophan mimics estrogen by promoting prolactin release, which is likely responsible for its carcinogenicity.
 - *Attribution note:* Vaguely states 'has ever been found' with no matching reference in the bibliography.
 - *Canonicalization note:* SDA-123 (tryptophan is the only amino acid that has ever been found to be carcinogenic) and TSA-008 (tryptophan is carcinogenic and is the only amino acid that causes cancer) are near-verbatim variants of the same proposition across two articles.
 
-### [[tryptophan-serotonin-aging]] (¶5, `asserted_bare`)
+#### [[tryptophan-serotonin-aging]] (¶5, `asserted_bare`)
 > tryptophan is the only amino acid that is also carcinogenic.
 - *Attribution note:* Asserted flatly with no inline citation and no tryptophan carcinogenesis study in the bibliography.
 - *Canonicalization note:* SDA-123 (tryptophan is the only amino acid that has ever been found to be carcinogenic) and TSA-008 (tryptophan is carcinogenic and is the only amino acid that causes cancer) are near-verbatim variants of the same proposition across two articles.
 
+### Adduced Evidence & Single-Study Citations Collapsed Under This Thesis
+#### [[serotonin-depression-aggression]] (¶36, `asserted_bare`, collapsed from `CLM-0135`)
+> Its ability to mimic estrogen in promoting the release of prolactin is probably responsible.
+- *Attribution note:* Asserted bare without citation.
+- *Collapse note:* Re-grained from CLM-0135: Proposed estrogen/prolactin-mimicking mechanism adduced directly in the next sentence to explain tryptophan carcinogenicity (CLM-0013).
+
 ## Related Claims
 - `related_to` → [[CLM-0313 - excess serotonin promotes cancer]] (Connects tryptophan's proposed carcinogenicity with excess serotonin promoting cancer.)
-- ← `upstream_of` [[CLM-0135 - tryptophan prolactin release]] (Tryptophan mimicking estrogen to promote prolactin release is proposed as the mechanism of tryptophan carcinogenicity.)
 
 ## Verification Search Log
 - `pubmed`: `"Bioassay of L-tryptophan for possible carcinogenicity" OR ("L-Isoleucine and L-leucine" AND "bladder cancer" AND Nishio) OR (Dunning[Author] AND tryptophane AND 2-acetylaminofluorene) OR (Cohen[Author] AND tryptophan AND bladder AND promoter)` → Retrieved NTP TR-71 (1978, PMID 12830226), Nishio et al. (1986, Science), Dunning et al. (1950), and Cohen (1981, 1983) proving L-tryptophan is non-carcinogenic alone and L-leucine/L-isoleucine are also rat bladder promoters.

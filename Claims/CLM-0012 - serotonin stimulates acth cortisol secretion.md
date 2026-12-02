@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0012
+claim_tier: thesis
 claim_type: physiological
 biological_context: mammalian_general
 verification_status: unverified
@@ -27,10 +28,10 @@ tags:
   - physiological
 ---
 
-# CLM-0012: Increased or prolonged serotonergic signaling (including via reduced cellular serotonin uptake) stimulates secretion of adrenocorticotropic hormone (ACTH) and glucocorticoids (cortisol).
+# CLM-0012: Increased or prolonged serotonergic signaling stimulates HPA-axis and adrenal steroid secretion—raising ACTH, cortisol, and aldosterone—and makes stress-induced catabolism self-perpetuating.
 
 ## Summary
-- **Proposed Mechanism:** Elevated or prolonged serotonergic signaling (such as from reduced serotonin uptake) stimulates hypothalamic-pituitary-adrenal (HPA) axis output of ACTH and glucocorticoids (cortisol).
+- **Proposed Mechanism:** Serotonin activates the adrenal cortex directly, via pituitary ACTH release, and via the renin-angiotensin system to drive cortisol and aldosterone secretion.
 - **First Asserted:** `2001–2006` (date_range) — Earliest verified in tryptophan-serotonin-aging (floor Oct 2001, Wayback 2006-07-16); repeated in serotonin-disease-aging-inflammation.
 - **Citation Status:** `mixed` (2 Peat-cited source(s) across 2 article(s))
 - **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
@@ -40,22 +41,48 @@ tags:
 - [[SRC-0047 - Figueiredo (2007)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
 - [[SRC-0089 - Shansky (2010)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
 
-## Wording Variants & Article Occurrences
-### [[serotonin-disease-aging-inflammation]] (¶21, `explicitly_cited`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-disease-aging-inflammation]] (¶21, `explicitly_cited`)
 > and to have reduced uptake of serotonin (prolonging its effects), which increases glucocorticoids and ACTH.
 - *Local mechanism phrasing:* Prolonged serotonergic signaling stimulates hypothalamic-pituitary-adrenal (ACTH and glucocorticoid) output.
 - *Attribution note:* Attributed within the same sentence citing Shansky et al. (2010) [63] and Figueiredo et al. (2007) [19].
 - *Canonicalization note:* SDAI-057 (reduced serotonin uptake prolonging serotonin's effects increases glucocorticoid and ACTH secretion) and TSA-025 (serotonin increases ACTH and cortisol secretion) express the same HPA-axis stimulatory effect of serotonergic signaling across two articles.
 
-### [[tryptophan-serotonin-aging]] (¶9, `asserted_bare`)
+#### [[tryptophan-serotonin-aging]] (¶9, `asserted_bare`)
 > Since serotonin increases ACTH and cortisol secretion, the catabolic state tends to be self-perpetuating.
 - *Attribution note:* Asserted without inline attribution; refs 45 and 64 test glucocorticoids increasing serotonin rather than serotonin stimulating ACTH/cortisol.
 - *Canonicalization note:* SDAI-057 (reduced serotonin uptake prolonging serotonin's effects increases glucocorticoid and ACTH secretion) and TSA-025 (serotonin increases ACTH and cortisol secretion) express the same HPA-axis stimulatory effect of serotonergic signaling across two articles.
 
+#### [[tryptophan-serotonin-aging]] (¶21, `asserted_bare`, from `CLM-0296`)
+> It stimulates the production of both cortisol and aldosterone.
+- *Local mechanism phrasing:* Direct adrenal cortex activation, pituitary activation, and stimulation of the renin-angiotensin system.
+- *Attribution note:* Asserted without inline citation or matching reference in the bibliography.
+- *Canonicalization note:* Re-grained from CLM-0296: Overlapping restatement of serotonin stimulation of cortisol and aldosterone merged into CLM-0012.
+
+### Adduced Evidence & Single-Study Citations Collapsed Under This Thesis
+#### [[tryptophan-serotonin-aging]] (¶9, `asserted_bare`, collapsed from `CLM-0265`)
+> Since serotonin increases ACTH and cortisol secretion, the catabolic state tends to be self-perpetuating.
+- *Local mechanism phrasing:* Stress raises free fatty acids, brain tryptophan uptake, and serotonin, which stimulates ACTH and cortisol release and sustains catabolism.
+- *Attribution note:* Mechanistic feedback-loop synthesis asserted without inline or bibliographic citation.
+- *Collapse note:* Re-grained from CLM-0265: Feedback-loop corollary (serotonin-driven ACTH/cortisol making stress catabolism self-perpetuating) supporting CLM-0012.
+
+#### [[tryptophan-serotonin-aging]] (¶21, `asserted_bare`, collapsed from `CLM-0295`)
+> It activates the adrenal cortex both directly and through activation of the pituitary.
+- *Attribution note:* Asserted without inline citation or matching reference in the bibliography.
+- *Collapse note:* Re-grained from CLM-0295: Mechanistic sub-step (direct adrenal cortex and indirect pituitary activation) supporting serotonin HPA/steroid thesis CLM-0012.
+
+#### [[tryptophan-serotonin-aging]] (¶21, `asserted_bare`, collapsed from `CLM-0297`)
+> It also activates aldosterone secretion by way of the renin-angiotensin system.
+- *Attribution note:* Asserted without inline citation or matching reference in the bibliography.
+- *Collapse note:* Re-grained from CLM-0297: Mechanistic sub-step (serotonin activating aldosterone via the renin-angiotensin system) supporting CLM-0012.
+
 ## Related Claims
-- `upstream_of` → [[CLM-0265 - serotonin acth cortisol self perpetuating catabolic state]] (Serotonin-stimulated ACTH and cortisol secretion makes the catabolic state self-perpetuating.)
+- `upstream_of` → [[CLM-0003 - excess serotonin promotes hypertension]] (Serotonin-stimulated cortisol and aldosterone secretion contributes to hypertension.)
 - `upstream_of` → [[CLM-0284 - cortisol serotonin formation]] (Serotonin elevates cortisol, and cortisol reciprocally increases brain serotonin formation, forming a positive feedback loop.)
+- `upstream_of` → [[CLM-0298 - angiotensin inflammation vascular degeneration]] (Activation of the renin-angiotensin system elevates angiotensin, promoting inflammation and vascular degeneration.)
+- `upstream_of` → [[CLM-0299 - angiotensin estrogen production]] (Activation of the renin-angiotensin system elevates angiotensin, promoting estrogen production.)
+- `upstream_of` → [[CLM-0368 - excess tryptophan estrogen pufas drive aging degeneration]] (The self-perpetuating stress-catabolism-serotonin cycle accelerates aging and contributes to aging and depression.)
 - ← `upstream_of` [[CLM-0002 - free fatty acids pufas increase brain tryptophan serotonin]] (Elevated serotonin drives ACTH and cortisol secretion.)
-- ← `upstream_of` [[CLM-0201 - females greater stress susceptibility reduced serotonin uptake]] (Reduced serotonin uptake in females prolongs serotonin's action, which increases ACTH and glucocorticoid secretion.)
-- ← `related_to` [[CLM-0221 - absorbed intestinal endotoxin serotonin excess cortisol production]] (Connects gut endotoxin-and-serotonin-driven excess cortisol with serotonergic stimulation of ACTH and glucocorticoids.)
-- ← `related_to` [[CLM-0296 - serotonin cortisol aldosterone production]] (Both assert serotonin stimulates cortisol secretion (TSA-067 additionally includes aldosterone).)
+- ← `upstream_of` [[CLM-0202 - reduced serotonin uptake sert polymorphism stress depression]] (Reduced serotonin uptake in females prolongs serotonin's action, which increases ACTH and glucocorticoid secretion.)
+- ← `related_to` [[CLM-0220 - intestinal irritation absorption bacterial endotoxin serotonin]] (Connects gut endotoxin-and-serotonin-driven excess cortisol with serotonergic stimulation of ACTH and glucocorticoids.)

@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0369
+claim_tier: thesis
 claim_type: dietary
 biological_context: mammalian_general
 verification_status: unverified
@@ -38,8 +39,9 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[tryptophan-serotonin-aging]] (¶40, `vague_attribution`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[tryptophan-serotonin-aging]] (¶40, `vague_attribution`)
 > Experiments have separately shown that reducing dietary tryptophan or unsaturated fats can extend the healthy lifespan
 - *Attribution note:* Prose says 'Experiments have separately shown', but no entry in the bibliography tests dietary unsaturated fat restriction on lifespan.
 

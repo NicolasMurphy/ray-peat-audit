@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0237
+claim_tier: thesis
 claim_type: dietary
 biological_context: mammalian_general
 verification_status: unverified
@@ -39,11 +40,12 @@ tags:
 - [[SRC-0094 - Yokogoshi (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
 - [[SRC-0093 - Yokogoshi (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
 
-## Wording Variants & Article Occurrences
-### [[serotonin-disease-aging-inflammation]] (¶34, `bibliography_inferred`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-disease-aging-inflammation]] (¶34, `bibliography_inferred`)
 > The amino acid theanine, found in tea, has been reported to decrease the amount of serotonin in the brain, probably by decreasing its synthesis and increasing its degradation.
 - *Local mechanism phrasing:* Theanine probably decreases brain serotonin synthesis and increases its degradation.
 - *Attribution note:* No inline citation in P34 ('has been reported'), but Yokogoshi et al. (1998) [67] ('Theanine-induced reduction of brain serotonin concentration in rats') and Yokogoshi et al. (1995) [68] ('Reduction effect of theanine on blood pressure and brain 5-hydroxyindoles in spontaneously hypertensive rats') directly support this claim.
 
 ## Related Claims
-- `related_to` → [[CLM-0206 - hibernation entry lower 5hiaa alongside higher serotonin action]] (Peat notes that theanine's suppression of serotonin synthesis and acceleration of degradation is the opposite of hibernation physiology.)
+- `related_to` → [[CLM-0203 - inhibitory serotonin hibernation analogous stress depression]] (Peat notes that theanine's suppression of serotonin synthesis and acceleration of degradation is the opposite of hibernation physiology.)

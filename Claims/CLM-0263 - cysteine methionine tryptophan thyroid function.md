@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0263
+claim_tier: thesis
 claim_type: physiological
 biological_context: mammalian_general
 verification_status: unverified
@@ -38,8 +39,9 @@ tags:
 ## Peat's Cited Sources
 - [[SRC-0106 - Carvalho (2000)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
 
-## Wording Variants & Article Occurrences
-### [[tryptophan-serotonin-aging]] (¶9, `explicitly_cited`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[tryptophan-serotonin-aging]] (¶9, `explicitly_cited`)
 > and cysteine, methionine, and tryptophan suppress thyroid function (Carvalho, et al., 2000).
 - *Attribution note:* Explicitly cites Carvalho et al. (2000, ref 10: 'Thyroid peroxidase activity is inhibited by amino acids').
 

@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0337
+claim_tier: thesis
 claim_type: physiological
 biological_context: mammalian_general
 verification_status: unverified
@@ -38,7 +39,8 @@ tags:
 ## Peat's Cited Sources
 - [[SRC-0165 - Vaccari (1978)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
 
-## Wording Variants & Article Occurrences
-### [[tryptophan-serotonin-aging]] (¶34, `bibliography_inferred`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[tryptophan-serotonin-aging]] (¶34, `bibliography_inferred`)
 > Carbon dioxide, high altitude, thyroid, progesterone, caffeine, aspirin, and decreased tryptophan consumption protect against excessive serotonin release.
 - *Attribution note:* Matches Vaccari, Brotman, Cimino, and Timiras (1978, ref 70: 'Adaptive changes induced by high altitude in the development of brain monoamine enzymes'; title only, no abstract excerpt confirms direction of serotonin release).

@@ -14,7 +14,7 @@ region_note: null
 resolution_method: pubmed
 retrieval_status: pending
 dependent_claim_count: 1
-sole_source_claim_count: 1
+sole_source_claim_count: 0
 listed_in_article_count: 1
 tags:
   - ray-peat-audit
@@ -31,10 +31,10 @@ tags:
 - **URL:** https://pubmed.ncbi.nlm.nih.gov/8728550/
 - **Retrieval Status:** `pending` (resolved via `pubmed`)
 - **Language / Region:** eng / Standard
-- **Citation Graph Centrality:** `1` dependent claims (`1` sole-source), listed in `1` article(s)
+- **Citation Graph Centrality:** `1` dependent claims (`0` sole-source), listed in `1` article(s)
 
 ## Dependent Claims
-- [[CLM-0214 - central serotonin facilitates conditioned fear inhibits fight flight]] (`explicitly_cited`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
+- [[CLM-0178 - central serotonergic system inhibitory sensory filtering]] (`explicitly_cited`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
 
 ## Raw Citations in Peat's Articles
 - [[serotonin-disease-aging-inflammation]] (ref #30): Pharmacol Biochem Behav. 1996 May;54(1):129-41. Role of 5-HT in stress, anxiety, and depression. Graeff FG, Guimarães FS, De Andrade TG, Deakin JF.

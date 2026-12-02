@@ -35,7 +35,7 @@ tags:
 
 ## Dependent Claims
 - [[CLM-0012 - serotonin stimulates acth cortisol secretion]] (`explicitly_cited`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
-- [[CLM-0201 - females greater stress susceptibility reduced serotonin uptake]] (`explicitly_cited`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
+- [[CLM-0202 - reduced serotonin uptake sert polymorphism stress depression]] (`explicitly_cited`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
 
 ## Raw Citations in Peat's Articles
 - [[serotonin-disease-aging-inflammation]] (ref #19): Am J Physiol Endocrinol Metab, 2007;292(4): E1173-E1182, Estrogen potentiates adrenocortical responses to stress in female rats, Figueiredo HF, Ulrich-Lai YM, Choi DC, Herman JP.

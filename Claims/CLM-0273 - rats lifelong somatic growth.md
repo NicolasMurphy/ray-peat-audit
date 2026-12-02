@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0273
+claim_tier: background_trivia
 claim_type: physiological
 biological_context: rodent_experimental
 verification_status: unverified
@@ -38,7 +39,8 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[tryptophan-serotonin-aging]] (¶13, `asserted_bare`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[tryptophan-serotonin-aging]] (¶13, `asserted_bare`)
 > In some ways, rats never really mature, since they keep growing for nearly their whole lifespan. Their growth stops just a short time before they die, which is usually around the age of two or three years.
 - *Attribution note:* Asserted without inline citation or matching bibliography entry.

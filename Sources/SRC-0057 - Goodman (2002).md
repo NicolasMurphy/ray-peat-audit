@@ -34,8 +34,8 @@ tags:
 - **Citation Graph Centrality:** `2` dependent claims (`0` sole-source), listed in `1` article(s)
 
 ## Dependent Claims
+- [[CLM-0030 - lysergic acid diethylamide serotonin antagonism]] (`explicitly_cited`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
 - [[CLM-0178 - central serotonergic system inhibitory sensory filtering]] (`explicitly_cited`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
-- [[CLM-0179 - lsd weakens serotonergic inhibitory sensory filtering]] (`explicitly_cited`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
 
 ## Raw Citations in Peat's Articles
 - [[serotonin-disease-aging-inflammation]] (ref #29): J. of Psychoactive Drugs 2002, 34(3), p. 266, The serotonergic system and mysticism: Could LSD and the nondrug-induced mystical experience share common neural mechanism? Goodman N.

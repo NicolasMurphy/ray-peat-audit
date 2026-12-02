@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0356
+claim_tier: background_trivia
 claim_type: mechanistic
 biological_context: mammalian_general
 verification_status: unverified
@@ -38,7 +39,8 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[tryptophan-serotonin-aging]] (¶37, `vague_attribution`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[tryptophan-serotonin-aging]] (¶37, `vague_attribution`)
 > In the collagen theory of aging, it is argued that changes in the extracellular matrix are responsible for isolating cells from their environment, reducing the availability of nutrients and oxygen, and reducing their ability to send and receive the chemical signals that are needed for correct adaptive functioning.
 - *Attribution note:* Attributed generically to unnamed proponents of 'the collagen theory of aging' with no matching reference in the bibliography.

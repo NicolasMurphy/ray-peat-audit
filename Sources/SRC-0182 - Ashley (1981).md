@@ -13,7 +13,7 @@ language: null
 region_note: null
 resolution_method: inline_extracted
 retrieval_status: pending
-dependent_claim_count: 2
+dependent_claim_count: 1
 sole_source_claim_count: 0
 listed_in_article_count: 0
 tags:
@@ -30,10 +30,9 @@ tags:
 - **Identifiers:** PMID `none` | DOI `none` | PMCID `none`
 - **URL:** _Unresolved_
 - **Retrieval Status:** `pending` (resolved via `inline_extracted`)
-- **Citation Graph Centrality:** `2` dependent claims (`0` sole-source), listed in `0` article(s)
+- **Citation Graph Centrality:** `1` dependent claims (`0` sole-source), listed in `0` article(s)
 
 ## Dependent Claims
-- [[CLM-0290 - early dietary tryptophan deprivation metabolic rate]] (`explicitly_cited`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
-- [[CLM-0291 - early dietary tryptophan deprivation body temperature regulation]] (`explicitly_cited`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
+- [[CLM-0017 - dietary tryptophan restriction extends rodent lifespan]] (`explicitly_cited`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
 
 ## Raw Citations in Peat's Articles

@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0232
+claim_tier: thesis
 claim_type: dietary
 biological_context: human_clinical
 verification_status: unverified
@@ -38,7 +39,8 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[serotonin-disease-aging-inflammation]] (¶32, `asserted_bare`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-disease-aging-inflammation]] (¶32, `asserted_bare`)
 > Some fruits, including bananas, pineapples, and tomatoes, contain enough serotonin to produce physiological effects in susceptible people.
 - *Attribution note:* Asserted bare without inline or bibliography citation.

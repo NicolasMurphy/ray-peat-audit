@@ -13,7 +13,7 @@ language: eng
 region_note: null
 resolution_method: pubmed
 retrieval_status: pending
-dependent_claim_count: 2
+dependent_claim_count: 1
 sole_source_claim_count: 0
 listed_in_article_count: 1
 tags:
@@ -31,11 +31,10 @@ tags:
 - **URL:** https://pubmed.ncbi.nlm.nih.gov/13149772/
 - **Retrieval Status:** `pending` (resolved via `pubmed`)
 - **Language / Region:** eng / Standard
-- **Citation Graph Centrality:** `2` dependent claims (`0` sole-source), listed in `1` article(s)
+- **Citation Graph Centrality:** `1` dependent claims (`0` sole-source), listed in `1` article(s)
 
 ## Dependent Claims
-- [[CLM-0161 - serotonin antidiuresis]] (`explicitly_cited`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
-- [[CLM-0168 - carcinoid excess serotonin flushing sweating diarrhea nausea pain]] (`bibliography_inferred`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
+- [[CLM-0168 - carcinoid excess serotonin flushing sweating diarrhea nausea pain]] (`explicitly_cited`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
 
 ## Raw Citations in Peat's Articles
 - [[serotonin-disease-aging-inflammation]] (ref #17): Br. J. Pharmacol Chemother. 1954; 9(1):31-6. Identification of the stable antidiuretic substance (stable ADS) of serum with 5-hydroxytryptamine, Erspamer V, Sala G.

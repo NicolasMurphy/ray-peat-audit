@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0110
+claim_tier: background_trivia
 claim_type: historical_institutional
 biological_context: institutional_historical
 verification_status: unverified
@@ -38,10 +39,8 @@ tags:
 ## Peat's Cited Sources
 - [[SRC-0001 - Richard (1956)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[serotonin-depression-aggression]])
 
-## Wording Variants & Article Occurrences
-### [[serotonin-depression-aggression]] (¶28, `explicitly_cited`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-depression-aggression]] (¶28, `explicitly_cited`)
 > If the therapeutic value of LSD and related drugs (e.g., methysergide) with expired patents,*note2 used as antiserotonin agents, became widely known, the existing system of power and profit would be threatened.
 - *Attribution note:* Explicitly linked via *note2 in paragraph 28 to *Note 2 / ref 1 (U.S. Patent 2,736,728, Feb 28, 1956, Richard P. Pioch assignor to Eli Lilly and Co.).
-
-## Related Claims
-- `upstream_of` → [[CLM-0104 - pharma commercialized antihistamines neglected antiserotonin drugs]] (Expired patents on LSD/methysergide are proposed as a reason antiserotonin drugs were not commercialized like antihistamines.)

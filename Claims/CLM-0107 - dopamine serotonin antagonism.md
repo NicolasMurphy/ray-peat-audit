@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0107
+claim_tier: thesis
 claim_type: physiological
 biological_context: mammalian_general
 verification_status: unverified
@@ -38,12 +39,13 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[serotonin-depression-aggression]] (¶27, `asserted_bare`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-depression-aggression]] (¶27, `asserted_bare`)
 > dopamine is pretty generally a serotonin antagonist.
 - *Attribution note:* Asserted bare without citation (note ref 20 actually reports dopamine/apomorphine perfusion increased cortical 5-HT release in rat MPC).
 
 ## Related Claims
 - `related_to` → [[CLM-0072 - dopamine parkinsons disease symptom relief serotonin antagonism]] (General antagonism between dopamine and serotonin underlies Peat's Parkinson's mechanism.)
 - `upstream_of` → [[CLM-0106 - bromocriptine serotonin antagonism]] (Dopamine's general antagonism to serotonin aligns with bromocriptine's serotonin-antagonist effects.)
-- `related_to` → [[CLM-0183 - high dopamine low serotonin novelty seeking anti authoritarian]] (Dopamine's general antagonism of serotonin aligns with high-dopamine/low-serotonin novelty-seeking traits.)
+- `related_to` → [[CLM-0182 - high serotonin behavioral inhibition harm avoidance authoritarian]] (Dopamine's general antagonism of serotonin aligns with high-dopamine/low-serotonin novelty-seeking traits.)

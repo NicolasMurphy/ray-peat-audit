@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0238
+claim_tier: thesis
 claim_type: pharmacological
 biological_context: mammalian_general
 verification_status: unverified
@@ -38,8 +39,9 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[serotonin-disease-aging-inflammation]] (¶35, `asserted_bare`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-disease-aging-inflammation]] (¶35, `asserted_bare`)
 > Progesterone, thyroid, and niacinamide (not nicotinic acid or inositol hexanicotinate) are other safe substances that help to reduce serotonin formation, and/or accelerate its elimination. (Niacinamide seems to increase serotonin uptake.)
 - *Local mechanism phrasing:* Niacinamide appears to increase cellular uptake of serotonin.
 - *Attribution note:* Asserted bare; no reference in the bibliography mentions niacinamide, nicotinic acid, or inositol hexanicotinate.

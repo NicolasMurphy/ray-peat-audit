@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0032
+claim_tier: thesis
 claim_type: physiological
 biological_context: human_clinical
 verification_status: unverified
@@ -26,7 +27,7 @@ tags:
   - physiological
 ---
 
-# CLM-0032: Claims that LSD causes genetic damage were already disproved in the 1960s.
+# CLM-0032: Claims that LSD causes genetic (chromosomal) damage were disproved in the 1960s and never publicly retracted by NIMH or U.S. government agencies.
 
 ## Summary
 - **Proposed Mechanism:** _None proposed_
@@ -38,10 +39,14 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[serotonin-depression-aggression]] (¶8, `asserted_bare`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-depression-aggression]] (¶8, `asserted_bare`)
 > The issue of genetic damage was already disproved in the 1960s
 - *Attribution note:* Asserted bare without citation.
 
-## Related Claims
-- `upstream_of` → [[CLM-0033 - nimh us agencies never retracted lsd genetic damage claims]] (Genetic damage from LSD was disproved in the 1960s, yet government agencies never acknowledged the disproof.)
+### Adduced Evidence & Single-Study Citations Collapsed Under This Thesis
+#### [[serotonin-depression-aggression]] (¶8, `asserted_bare`, collapsed from `CLM-0033`)
+> but this was never publicly acknowledged by the National Institutes of Mental Health or other government agency.
+- *Attribution note:* Institutional claim asserted without citation.
+- *Collapse note:* Re-grained from CLM-0033: Institutional follow-up clause from the same sentence as CLM-0032 regarding lack of NIMH public acknowledgement.

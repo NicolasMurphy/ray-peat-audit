@@ -13,8 +13,8 @@ language: eng
 region_note: null
 resolution_method: pubmed
 retrieval_status: metadata_only
-dependent_claim_count: 3
-sole_source_claim_count: 1
+dependent_claim_count: 2
+sole_source_claim_count: 0
 listed_in_article_count: 1
 tags:
   - ray-peat-audit
@@ -31,15 +31,14 @@ tags:
 - **URL:** https://pubmed.ncbi.nlm.nih.gov/922513/
 - **Retrieval Status:** `metadata_only` (resolved via `pubmed`)
 - **Language / Region:** eng / Standard
-- **Citation Graph Centrality:** `3` dependent claims (`1` sole-source), listed in `1` article(s)
+- **Citation Graph Centrality:** `2` dependent claims (`0` sole-source), listed in `1` article(s)
 
 ## Verified Source Findings
 Bibliographic indexing confirmed in MEDLINE/PubMed (PMID 922513) and OpenAlex (DOI 10.1016/0361-9230(77)90068-5): Miller M, Leahy JP, McConville F, Morgane PJ, Resnick O (1977), Brain Research Bulletin 2(5):347–353, MeSH-indexed for Brain, Kidney, Liver, Nerve Tissue Proteins, Protein Deficiency, Rats, and Tryptophan. Neither a verbatim abstract nor digitized open-access full text could be retrieved from PubMed, OpenAlex (closed paywall, no abstract), or ScienceDirect web searches. (A 1978 follow-up by the same authors, PMID 318192, notes in passing that prior studies examined 14C-tryptophan uptake/incorporation, but SRC-0136's specific results cannot be directly audited.)
 
 ## Dependent Claims
 - [[CLM-0019 - early life stress malnutrition tryptophan adult serotonin dominance]] (`bibliography_inferred`, fidelity: `unretrievable`, in [[tryptophan-serotonin-aging]]) — Only bibliographic metadata and MeSH terms are available in PubMed (PMID 922513), OpenAlex, and publisher search results; without an abstract or full text, citation fidelity cannot be scored.
-- [[CLM-0267 - protein deficiency malnutrition inflammation serotonin dominance]] (`bibliography_inferred`, fidelity: `unretrievable`, in [[tryptophan-serotonin-aging]]) — No abstract or full text could be retrieved for Miller et al. (1977, PMID 922513) across PubMed, OpenAlex, and ScienceDirect; citation fidelity is therefore unretrievable.
-- [[CLM-0268 - serotonin dominance diverts tryptophan from non serotonergic functions]] (`bibliography_inferred`, fidelity: `unretrievable`, in [[tryptophan-serotonin-aging]]) — No abstract or full text could be retrieved for Miller et al. (1977, PMID 922513) across PubMed, OpenAlex, and ScienceDirect (and Peat's own reference list provides only the title with no excerpt); citation fidelity is therefore unretrievable.
+- [[CLM-0267 - protein deficiency malnutrition inflammation serotonin dominance]] (`bibliography_inferred`, fidelity: `unretrievable`, in [[tryptophan-serotonin-aging]]) — No abstract or full text could be retrieved for Miller et al. (1977, PMID 922513) across PubMed, OpenAlex, and ScienceDirect; citation fidelity is therefore unretrievable. | No abstract or full text could be retrieved for Miller et al. (1977, PMID 922513) across PubMed, OpenAlex, and ScienceDirect (and Peat's own reference list provides only the title with no excerpt); citation fidelity is therefore unretrievable.
 
 ## Raw Citations in Peat's Articles
 - [[tryptophan-serotonin-aging]] (ref #41): Brain Res Bull 1977 Sep-Oct;2(5):347-53. Effects of developmental protein malnutrition on tryptophan utilization in brain and peripheral tissues. Miller M, Leahy JP, McConville F, Morgane PJ, Resnick O.

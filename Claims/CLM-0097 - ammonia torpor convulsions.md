@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0097
+claim_tier: background_trivia
 claim_type: physiological
 biological_context: mammalian_general
 verification_status: unverified
@@ -38,7 +39,8 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[serotonin-depression-aggression]] (¶24, `asserted_bare`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-depression-aggression]] (¶24, `asserted_bare`)
 > Although ammonia, produced by fatigue or liver inefficiency, creates torpor, it can also cause convulsions.
 - *Attribution note:* Asserted bare without citation.

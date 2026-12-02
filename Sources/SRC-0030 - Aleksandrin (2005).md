@@ -14,7 +14,7 @@ region_note: Soviet/Eastern European journal
 resolution_method: pubmed
 retrieval_status: pending
 dependent_claim_count: 1
-sole_source_claim_count: 1
+sole_source_claim_count: 0
 listed_in_article_count: 1
 tags:
   - ray-peat-audit
@@ -31,10 +31,10 @@ tags:
 - **URL:** https://pubmed.ncbi.nlm.nih.gov/16142278/
 - **Retrieval Status:** `pending` (resolved via `pubmed`)
 - **Language / Region:** Russian/Eastern European / Soviet/Eastern European journal
-- **Citation Graph Centrality:** `1` dependent claims (`1` sole-source), listed in `1` article(s)
+- **Citation Graph Centrality:** `1` dependent claims (`0` sole-source), listed in `1` article(s)
 
 ## Dependent Claims
-- [[CLM-0198 - serotonin excess pia mater venous engorgement depressed cbf]] (`bibliography_inferred`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
+- [[CLM-0192 - migraine caused by excess serotonin treated by antiserotonin drugs]] (`bibliography_inferred`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
 
 ## Raw Citations in Peat's Articles
 - [[serotonin-disease-aging-inflammation]] (ref #2): Bull Exp Biol Med. 2005 Jan;139(1):64-7. Effect of serotonin on respiration, cerebral circulation, and blood pressure in rats. Aleksandrin VV, Tarasova NN, Tarakanov IA. V. V. "Serotonin rapidly decreased local cerebral blood flow (by almost 30%) and blood pressure."

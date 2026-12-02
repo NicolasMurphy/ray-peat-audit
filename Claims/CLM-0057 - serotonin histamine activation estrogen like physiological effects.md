@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0057
+claim_tier: thesis
 claim_type: physiological
 biological_context: mammalian_general
 verification_status: unverified
@@ -38,10 +39,11 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[serotonin-depression-aggression]] (¶15, `asserted_bare`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-depression-aggression]] (¶15, `asserted_bare`)
 > and their activation mimics the effects of estrogen.
 - *Attribution note:* Asserted bare without citation.
 
 ## Related Claims
-- ← `related_to` [[CLM-0056 - estrogen serotonin histamine]] (Estrogen increases serotonin and histamine, whose activation reciprocally mimics estrogen.)
+- ← `related_to` [[CLM-0174 - estrogen increased serotonin synthesis activity]] (Estrogen increases serotonin and histamine, whose activation reciprocally mimics estrogen.)

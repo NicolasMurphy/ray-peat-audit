@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0217
+claim_tier: thesis
 claim_type: physiological
 biological_context: mammalian_general
 verification_status: unverified
@@ -26,7 +27,7 @@ tags:
   - physiological
 ---
 
-# CLM-0217: In certain physiological contexts, increased serotonin causes gastrointestinal ulcers.
+# CLM-0217: Serotonin exerts context-dependent effects on gastrointestinal ulcers—causing ulcers in some physiological contexts while serotonergic nerves protect against ulcer formation under acute stress.
 
 ## Summary
 - **Proposed Mechanism:** _None proposed_
@@ -38,10 +39,14 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[serotonin-disease-aging-inflammation]] (¶26, `asserted_bare`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-disease-aging-inflammation]] (¶26, `asserted_bare`)
 > In other contexts, though, increased serotonin can cause ulcers.
 - *Attribution note:* Asserted bare without inline or bibliography citation.
 
-## Related Claims
-- ← `related_to` [[CLM-0216 - serotonergic nerves during stress prevention ulcers]] (Context-dependent opposite effects of serotonin on ulcer prevention vs ulcer induction.)
+### Adduced Evidence & Single-Study Citations Collapsed Under This Thesis
+#### [[serotonin-disease-aging-inflammation]] (¶26, `asserted_bare`, collapsed from `CLM-0216`)
+> In a stressful situation, the serotonergic nerves can prevent ulcers.
+- *Attribution note:* Asserted bare without inline or bibliography citation.
+- *Collapse note:* Re-grained from CLM-0216: Context-dependent protective half of the two-sentence serotonin-ulcer contrast combined into CLM-0217.

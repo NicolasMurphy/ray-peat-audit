@@ -34,7 +34,7 @@ tags:
 - **Citation Graph Centrality:** `1` dependent claims (`0` sole-source), listed in `1` article(s)
 
 ## Dependent Claims
-- [[CLM-0326 - glycine antitoxic cytoprotective activity]] (`bibliography_inferred`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
+- [[CLM-0328 - glycine protective anti inflammatory effects act as antiserotonin]] (`bibliography_inferred`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
 
 ## Raw Citations in Peat's Articles
 - [[tryptophan-serotonin-aging]] (ref #61): Hepatology 1999 Mar;29(3):737-45. Glycine and uridine prevent D-galactosamine hepatotoxicity in the rat: role of Kupffer cells. Stachlewitz RF, Seabra V, Bradford B, Bradham CA, Rusyn I, Germolec D, Thurman RG.

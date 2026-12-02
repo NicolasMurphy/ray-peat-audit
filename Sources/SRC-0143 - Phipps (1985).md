@@ -34,7 +34,7 @@ tags:
 - **Citation Graph Centrality:** `1` dependent claims (`0` sole-source), listed in `1` article(s)
 
 ## Dependent Claims
-- [[CLM-0266 - stress tryptophan serotonin cycle accelerates aging depression]] (`bibliography_inferred`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
+- [[CLM-0368 - excess tryptophan estrogen pufas drive aging degeneration]] (`bibliography_inferred`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
 
 ## Raw Citations in Peat's Articles
 - [[tryptophan-serotonin-aging]] (ref #48): Age Ageing 1985 Mar;14(2):71-5. Plasma tryptophan, age and depression. Phipps DA, Powell C. Plasma, obtained from 131 nondepressed, otherwise healthy subjects aged from 17 to 102 years, and 22 depressed subjects aged over 70 years, was analysed for total and free tryptophan. Variation with age was found in total tryptophan. This association has not been described hitherto. There was a significant increase in total tryptophan and a non-significant increase in free tryptophan with depression. This is in contrast to some studies in younger people showing a decline in plasma tryptophan in depressed subjects.

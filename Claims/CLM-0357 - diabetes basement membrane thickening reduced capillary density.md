@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0357
+claim_tier: background_trivia
 claim_type: clinical_outcome
 biological_context: human_clinical
 verification_status: unverified
@@ -38,10 +39,11 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[tryptophan-serotonin-aging]] (¶38, `asserted_bare`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[tryptophan-serotonin-aging]] (¶38, `asserted_bare`)
 > In diabetes, basement membranes are thickened, and in a given volume of tissue there are fewer capillaries.
 - *Attribution note:* Pathological observation asserted without inline citation on this sentence (Kasho et al. 1998 in the next sentence addresses type IV collagen production in mesangial cells).
 
 ## Related Claims
-- ← `upstream_of` [[CLM-0358 - serotonin diabetic basement membrane thickening capillary rarefaction]] (Excessive serotonin is proposed as a causal driver of diabetic basement membrane thickening and capillary loss.)
+- ← `upstream_of` [[CLM-0016 - excess serotonin promotes tissue vascular fibrosis]] (Excessive serotonin is proposed as a causal driver of diabetic basement membrane thickening and capillary loss.)

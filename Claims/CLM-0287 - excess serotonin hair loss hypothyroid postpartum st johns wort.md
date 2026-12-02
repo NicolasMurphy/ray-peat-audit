@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0287
+claim_tier: thesis
 claim_type: clinical_outcome
 biological_context: human_clinical
 verification_status: unverified
@@ -38,8 +39,9 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[tryptophan-serotonin-aging]] (¶17, `asserted_bare`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[tryptophan-serotonin-aging]] (¶17, `asserted_bare`)
 > The hair loss that occurs in hypothyroidism, postpartum syndrome, and with the use of drugs such as St. John's wort (which can also cause the "serotonin syndrome") could be another effect of excess serotonin.
 - *Attribution note:* Asserted speculatively without inline citation or matching hair-loss study in the bibliography.
 

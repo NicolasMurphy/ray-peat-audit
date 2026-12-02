@@ -124,6 +124,7 @@ def export_all() -> None:
                 {
                     "type": "claim",
                     "claim_id": cid,
+                    "claim_tier": c.get("claim_tier", "thesis"),
                     "claim_type": c["claim_type"],
                     "biological_context": c["biological_context"],
                     "verification_status": c["verification_status"],
@@ -207,17 +208,35 @@ def export_all() -> None:
                 parts.append("- _None (asserted bare or vague attribution only)_")
             parts.append("")
 
-            parts.append("## Wording Variants & Article Occurrences")
-            for o in occs:
-                parts.append(f"### [[{o['article_id']}]] (¶{o['paragraph_index']}, `{o['attribution_status']}`)")
-                parts.append(f"> {o['verbatim_quote']}")
-                if o["local_proposed_mechanism"]:
-                    parts.append(f"- *Local mechanism phrasing:* {o['local_proposed_mechanism']}")
-                if o["attribution_note"]:
-                    parts.append(f"- *Attribution note:* {o['attribution_note']}")
-                if o["merge_rationale"]:
-                    parts.append(f"- *Canonicalization note:* {o['merge_rationale']}")
-                parts.append("")
+            parts.append("## Wording Variants & Adduced Evidence Occurrences")
+            thesis_occs = [o for o in occs if (o["occurrence_role"] if "occurrence_role" in o.keys() else "thesis_assertion") != "adduced_evidence"]
+            ev_occs = [o for o in occs if ("occurrence_role" in o.keys() and o["occurrence_role"] == "adduced_evidence")]
+            if thesis_occs:
+                parts.append("### Thesis Assertions")
+                for o in thesis_occs:
+                    orig = f", from `{o['origin_claim_id']}`" if ("origin_claim_id" in o.keys() and o["origin_claim_id"]) else ""
+                    parts.append(f"#### [[{o['article_id']}]] (¶{o['paragraph_index']}, `{o['attribution_status']}`{orig})")
+                    parts.append(f"> {o['verbatim_quote']}")
+                    if o["local_proposed_mechanism"]:
+                        parts.append(f"- *Local mechanism phrasing:* {o['local_proposed_mechanism']}")
+                    if o["attribution_note"]:
+                        parts.append(f"- *Attribution note:* {o['attribution_note']}")
+                    if o["merge_rationale"]:
+                        parts.append(f"- *Canonicalization note:* {o['merge_rationale']}")
+                    parts.append("")
+            if ev_occs:
+                parts.append("### Adduced Evidence & Single-Study Citations Collapsed Under This Thesis")
+                for o in ev_occs:
+                    orig = f", collapsed from `{o['origin_claim_id']}`" if ("origin_claim_id" in o.keys() and o["origin_claim_id"]) else ""
+                    parts.append(f"#### [[{o['article_id']}]] (¶{o['paragraph_index']}, `{o['attribution_status']}`{orig})")
+                    parts.append(f"> {o['verbatim_quote']}")
+                    if o["local_proposed_mechanism"]:
+                        parts.append(f"- *Local mechanism phrasing:* {o['local_proposed_mechanism']}")
+                    if o["attribution_note"]:
+                        parts.append(f"- *Attribution note:* {o['attribution_note']}")
+                    if o["merge_rationale"]:
+                        parts.append(f"- *Collapse note:* {o['merge_rationale']}")
+                    parts.append("")
 
             if rels_out or rels_in:
                 parts.append("## Related Claims")
@@ -406,6 +425,8 @@ def export_all() -> None:
 properties:
   claim_id:
     displayName: "ID"
+  claim_tier:
+    displayName: "Tier"
   claim_type:
     displayName: "Type"
   phenomenon_status:
@@ -431,7 +452,10 @@ properties:
 
 views:
   - type: table
-    name: "All Canonical Claims"
+    name: "All Canonical Theses"
+    filters:
+      and:
+        - 'claim_tier == "thesis"'
     order:
       - file.name
       - phenomenon_status
@@ -447,6 +471,7 @@ views:
     name: "Own Source Contradicts Claim"
     filters:
       and:
+        - 'claim_tier == "thesis"'
         - 'own_source_contradiction_count > 0'
     order:
       - file.name
@@ -459,6 +484,7 @@ views:
     name: "Phenomenon Real, Mechanism Diverges"
     filters:
       and:
+        - 'claim_tier == "thesis"'
         - or:
             - 'phenomenon_status == "confirmed"'
             - 'phenomenon_status == "partially_confirmed"'
@@ -476,6 +502,7 @@ views:
     name: "Ahead of Field"
     filters:
       and:
+        - 'claim_tier == "thesis"'
         - 'timing_vs_field == "ahead_of_field"'
     order:
       - file.name
@@ -484,9 +511,10 @@ views:
       - first_asserted_date
       - field_consensus_year
   - type: table
-    name: "Asserted Bare"
+    name: "Asserted Bare (Theses)"
     filters:
       and:
+        - 'claim_tier == "thesis"'
         - or:
             - 'citation_rollup == "always_bare"'
             - 'citation_rollup == "vague_only"'
@@ -496,6 +524,16 @@ views:
       - article_count
       - phenomenon_status
       - mechanism_status
+  - type: table
+    name: "Background Trivia"
+    filters:
+      and:
+        - 'claim_tier == "background_trivia"'
+    order:
+      - file.name
+      - claim_type
+      - article_count
+      - phenomenon_status
 """
         (ROOT / "Views" / "Claims Dashboard.base").write_text(claims_base, encoding="utf-8")
 
@@ -577,15 +615,21 @@ views:
 
         # 5. Export Index README.md
         total_claims = len(claims)
-        verified_claims = sum(1 for c in claims.values() if c["verification_status"] == "verified")
+        thesis_claims = [c for c in claims.values() if c.get("claim_tier", "thesis") == "thesis"]
+        bg_claims = [c for c in claims.values() if c.get("claim_tier", "thesis") == "background_trivia"]
+        verified_theses = sum(1 for c in thesis_claims if c["verification_status"] == "verified")
         total_sources = len(sources)
         audited_sources = sum(1 for s in sources.values() if s["retrieval_status"] != "pending")
         total_occs = conn.execute("SELECT COUNT(*) FROM claim_occurrences").fetchone()[0]
         total_links = conn.execute("SELECT COUNT(*) FROM claim_source_links").fetchone()[0]
+        try:
+            dropped_cnt = conn.execute("SELECT COUNT(*) FROM dropped_claims").fetchone()[0]
+        except Exception:
+            dropped_cnt = 0
         contra_claims_ver = sum(
-            1 for c in claims.values() if c["verification_status"] == "verified" and c["own_source_contradiction_count"] > 0
+            1 for c in thesis_claims if c["verification_status"] == "verified" and c["own_source_contradiction_count"] > 0
         )
-        contra_claims_all = sum(1 for c in claims.values() if c["own_source_contradiction_count"] > 0)
+        contra_claims_all = sum(1 for c in thesis_claims if c["own_source_contradiction_count"] > 0)
         contra_links = conn.execute("SELECT COUNT(*) FROM claim_source_links WHERE citation_fidelity = 'contradicts'").fetchone()[0]
 
         readme = f"""---
@@ -598,9 +642,10 @@ tags:
 
 ## Status Snapshot
 - **Articles Ingested:** `{len(articles)}`
-- **Canonical Claims:** `{total_claims}` (collapsed from `{total_occs}` article occurrences; `{verified_claims}` verified)
+- **Canonical Theses:** `{len(thesis_claims)}` (`{verified_theses}` verified; backed by `{total_occs}` occurrences incl. adduced single-study evidence)
+- **Background Trivia (tagged separately):** `{len(bg_claims)}` | **Dropped Rhetoric (archived):** `{dropped_cnt}`
 - **Canonical Peat-Cited Sources:** `{total_sources}` (`{audited_sources}` audited; `{total_links}` claim→source citation edges)
-- **Own-Source Contradictions:** `{contra_claims_ver}` verified claim(s) (`{contra_claims_all}` total incl. pre-audited Wave 2+ links; `{contra_links}` contradicting `claim → source` links)
+- **Own-Source Contradictions:** `{contra_claims_ver}` verified thesis(es) (`{contra_claims_all}` total incl. pre-audited links; `{contra_links}` contradicting `claim → source` links)
 
 ## Dashboards (Obsidian Bases)
 - [[Views/Claims Dashboard.base|Claims Dashboard]] — Dual verdicts (Phenomenon vs. Mechanism), Timing vs. Field, Bare vs. Cited

@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0083
+claim_tier: background_trivia
 claim_type: physiological
 biological_context: human_clinical
 verification_status: unverified
@@ -38,8 +39,9 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[serotonin-depression-aggression]] (¶19, `asserted_bare`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-depression-aggression]] (¶19, `asserted_bare`)
 > which is known to be deficient in some disorders of mood and movement.
 - *Attribution note:* Asserted bare without citation.
 

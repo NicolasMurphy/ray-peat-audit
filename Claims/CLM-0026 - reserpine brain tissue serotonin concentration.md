@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0026
+claim_tier: background_trivia
 claim_type: pharmacological
 biological_context: mammalian_general
 verification_status: unverified
@@ -38,10 +39,11 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[serotonin-depression-aggression]] (¶6, `asserted_bare`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-depression-aggression]] (¶6, `asserted_bare`)
 > It lowers the concentration of serotonin in the brain and other tissues.
 - *Attribution note:* Asserted bare without inline citation or matching reference.
 
 ## Related Claims
-- `related_to` → [[CLM-0025 - reserpine antidepressant action]] (Reserpine both lowers tissue/brain serotonin and acts as an antidepressant, used by Peat against the serotonin-deficiency hypothesis.)
+- `related_to` → [[CLM-0044 - ssri serotonin elevation does not explain antidepressant effect]] (Reserpine both lowers tissue/brain serotonin and acts as an antidepressant, used by Peat against the serotonin-deficiency hypothesis.)

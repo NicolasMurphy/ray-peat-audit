@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0157
+claim_tier: background_trivia
 claim_type: physiological
 biological_context: mammalian_general
 verification_status: unverified
@@ -40,8 +41,9 @@ tags:
 - [[SRC-0052 - GADDUM (1953)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[serotonin-disease-aging-inflammation]]) — Only MEDLINE bibliographic metadata/MeSH (PMID 13085323) could be retrieved after checking PubMed, PMC (J Physiol 1953 vol 121), OpenAlex (W2416727632), Wiley, and Internet Archive; verbatim full text of page 15P was not directly accessible for primary fidelity verification.
 - [[SRC-0051 - GADDUM (1954)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[serotonin-disease-aging-inflammation]]) — Direct primary PDF text of PMC1509436 could not be read due to missing XML OCR and a proof-of-work gate on the PMC PDF endpoint (not bypassed) and absent PubMed abstract; secondary peer-reviewed documentation in the same journal (Green 2008, PMC2518468) corroborates that Gaddum & Hameed (1954) demonstrated 5-HT contractions of rat/rabbit/guinea-pig intestine and uterus and vasoconstriction of the perfused rabbit ear.
 
-## Wording Variants & Article Occurrences
-### [[serotonin-disease-aging-inflammation]] (¶5, `explicitly_cited`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-disease-aging-inflammation]] (¶5, `explicitly_cited`)
 > In the 1930s Vittorio Erspamer identified an amine in the intestine, that caused the intestine to contract. Then a group in England extracted an amine from serum that caused blood vessels to contract
 - *Attribution note:* Attributed inline to Erspamer and Gaddum's tissue assays (blood vessels, rat uteri); Gaddum (1953) [24] and Gaddum & Hameed (1954) [23] in the bibliography concern serotonin smooth-muscle pharmacology.
 

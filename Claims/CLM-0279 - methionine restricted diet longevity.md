@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0279
+claim_tier: thesis
 claim_type: dietary
 biological_context: rodent_experimental
 verification_status: unverified
@@ -38,7 +39,8 @@ tags:
 ## Peat's Cited Sources
 - [[SRC-0146 - Richie (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
 
-## Wording Variants & Article Occurrences
-### [[tryptophan-serotonin-aging]] (¶14, `bibliography_inferred`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[tryptophan-serotonin-aging]] (¶14, `bibliography_inferred`)
 > (A methionine-poor diet also has dramatic longevity-increasing effects.)
 - *Attribution note:* No inline citation, but Richie et al. (1994, ref 51) directly reports that methionine restriction increased mean lifespan by 42% and maximum lifespan by 44% in F344 rats.

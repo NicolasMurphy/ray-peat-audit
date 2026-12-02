@@ -33,6 +33,6 @@ tags:
 - **Citation Graph Centrality:** `1` dependent claims (`0` sole-source), listed in `0` article(s)
 
 ## Dependent Claims
-- [[CLM-0150 - molecular electronic properties determine biological function]] (`explicitly_cited`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
+- [[CLM-0047 - receptor theory invalid due to membrane theory]] (`explicitly_cited`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
 
 ## Raw Citations in Peat's Articles

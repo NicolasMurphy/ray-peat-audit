@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0165
+claim_tier: background_trivia
 claim_type: physiological
 biological_context: human_clinical
 verification_status: unverified
@@ -38,8 +39,9 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[serotonin-disease-aging-inflammation]] (¶7, `asserted_bare`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-disease-aging-inflammation]] (¶7, `asserted_bare`)
 > and in the normal person only about 1% of the dietary tryptophan is converted to serotonin. But in an advanced case of carcinoid, 60% of the tryptophan can be turned into serotonin.
 - *Attribution note:* Asserted bare without inline or bibliography citation.
 

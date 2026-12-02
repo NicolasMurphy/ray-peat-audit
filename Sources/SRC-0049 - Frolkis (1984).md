@@ -34,7 +34,7 @@ tags:
 - **Citation Graph Centrality:** `1` dependent claims (`0` sole-source), listed in `1` article(s)
 
 ## Dependent Claims
-- [[CLM-0236 - intermittent activated charcoal extends old rat lifespan]] (`explicitly_cited`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
+- [[CLM-0234 - activated charcoal adsorbs endotoxin reduces serotonin absorption]] (`explicitly_cited`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
 
 ## Raw Citations in Peat's Articles
 - [[serotonin-disease-aging-inflammation]] (ref #21): Exp Gerontol. 1984;19(4):217-25. Enterosorption in prolonging old animal lifespan. Frolkis VV, Nikolaev VG, Bogatskaya LN, Stupina AS, Shcherbitskaya EV, Kovtun AI, Paramonova GI, Sabko VE, Shaposhnikov VM, Rushkevich YuE , et al.

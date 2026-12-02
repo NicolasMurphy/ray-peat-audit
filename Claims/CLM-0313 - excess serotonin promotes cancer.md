@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0313
+claim_tier: thesis
 claim_type: physiological
 biological_context: mammalian_general
 verification_status: unverified
@@ -38,11 +39,12 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[tryptophan-serotonin-aging]] (¶29, `asserted_bare`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[tryptophan-serotonin-aging]] (¶29, `asserted_bare`)
 > Serotonin excess produces a broad range of harmful effects: Cancer, inflammation, fibrosis, neurological damage, shock, bronchoconstriction, and hypertension, for example.
 - *Attribution note:* Asserted without inline citation or matching serotonin-carcinogenesis reference in the bibliography.
 
 ## Related Claims
 - ← `related_to` [[CLM-0013 - tryptophan sole carcinogenic amino acid]] (Connects tryptophan's proposed carcinogenicity with excess serotonin promoting cancer.)
-- ← `related_to` [[CLM-0317 - glycine protects against carcinogenesis]] (Glycine protects against carcinogenesis, mirroring and opposing serotonin's promotion of cancer.)
+- ← `related_to` [[CLM-0328 - glycine protective anti inflammatory effects act as antiserotonin]] (Glycine protects against carcinogenesis, mirroring and opposing serotonin's promotion of cancer.)

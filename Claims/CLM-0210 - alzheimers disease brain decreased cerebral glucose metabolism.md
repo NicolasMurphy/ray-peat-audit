@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0210
+claim_tier: background_trivia
 claim_type: clinical_outcome
 biological_context: human_clinical
 verification_status: unverified
@@ -38,11 +39,12 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[serotonin-disease-aging-inflammation]] (¶25, `asserted_bare`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-disease-aging-inflammation]] (¶25, `asserted_bare`)
 > The brains of people with Alzheimer's disease have a decreased ability to metabolize glucose
 - *Attribution note:* Asserted bare in P25 (Mamelak 1997 [51] and Heininger 2000 [38] cited later in P27 address cerebral energy metabolism and Alzheimer's broadly, but neither title specifies glucose hypometabolism).
 
 ## Related Claims
 - ← `related_to` [[CLM-0006 - serotonin impairs glucose utilization oxidation]] (Serotonin's interference with glucose utilization parallels cerebral glucose hypometabolism in Alzheimer's disease.)
-- ← `upstream_of` [[CLM-0211 - elevated cortisol altered brain glucose metabolism neuronal destruction]] (High cortisol contributes to impaired brain glucose metabolism in Alzheimer's disease.)
+- ← `upstream_of` [[CLM-0065 - serotonin alzheimers disease nerve damage]] (High cortisol contributes to impaired brain glucose metabolism in Alzheimer's disease.)

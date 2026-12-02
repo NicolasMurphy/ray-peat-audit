@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0058
+claim_tier: thesis
 claim_type: mechanistic
 biological_context: human_clinical
 verification_status: unverified
@@ -38,8 +39,9 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[serotonin-depression-aggression]] (¶15, `asserted_bare`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-depression-aggression]] (¶15, `asserted_bare`)
 > Serotonin is closely involved in mood disorders, but also in a great variety of other problems that affect women much more frequently than men. These are probably primarily energy disorders, relating to cellular respiration and thyroid function.
 - *Local mechanism phrasing:* Impaired cellular respiration and low thyroid function drive energy failure underlying mood disorders and related female-predominant conditions.
 - *Attribution note:* Asserted bare without citation.

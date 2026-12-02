@@ -34,7 +34,7 @@ tags:
 - **Citation Graph Centrality:** `1` dependent claims (`1` sole-source), listed in `1` article(s)
 
 ## Dependent Claims
-- [[CLM-0025 - reserpine antidepressant action]] (`explicitly_cited`, fidelity: `pending`, in [[serotonin-depression-aggression]])
+- [[CLM-0044 - ssri serotonin elevation does not explain antidepressant effect]] (`explicitly_cited`, fidelity: `pending`, in [[serotonin-depression-aggression]])
 
 ## Raw Citations in Peat's Articles
 - [[serotonin-depression-aggression]] (ref #3): The Lancet 269 (1955): 117-20. "Reserpine in the Treatment of Anxious and Depressed Patients," Davies DL and Shepherd M.

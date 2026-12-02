@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0327
+claim_tier: background_trivia
 claim_type: dietary
 biological_context: mammalian_general
 verification_status: unverified
@@ -38,10 +39,11 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[tryptophan-serotonin-aging]] (¶30, `asserted_bare`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[tryptophan-serotonin-aging]] (¶30, `asserted_bare`)
 > Collagen, besides being free of tryptophan, contains a large amount of glycine--32% of its amino acid units, 22% of its weight.
 - *Attribution note:* Biochemical composition claim asserted without inline citation or matching bibliography entry.
 
 ## Related Claims
-- `upstream_of` → [[CLM-0333 - traditional gelatin rich diets dietary glycine tryptophan intake]] (High glycine content of collagen explains why traditional gelatin-rich diets supplied large amounts of glycine.)
+- `upstream_of` → [[CLM-0302 - traditional whole animal diets dietary tryptophan proportion]] (High glycine content of collagen explains why traditional gelatin-rich diets supplied large amounts of glycine.)

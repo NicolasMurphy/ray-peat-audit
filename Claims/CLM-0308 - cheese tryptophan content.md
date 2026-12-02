@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0308
+claim_tier: background_trivia
 claim_type: dietary
 biological_context: unspecified
 verification_status: unverified
@@ -38,8 +39,9 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[tryptophan-serotonin-aging]] (¶27, `asserted_bare`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[tryptophan-serotonin-aging]] (¶27, `asserted_bare`)
 > Cheese (milk with the whey removed) contains less tryptophan.
 - *Attribution note:* Food composition claim asserted without inline citation or matching reference.
 

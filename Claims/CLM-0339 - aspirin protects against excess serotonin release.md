@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0339
+claim_tier: thesis
 claim_type: pharmacological
 biological_context: mammalian_general
 verification_status: unverified
@@ -38,7 +39,8 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[tryptophan-serotonin-aging]] (¶34, `asserted_bare`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[tryptophan-serotonin-aging]] (¶34, `asserted_bare`)
 > Carbon dioxide, high altitude, thyroid, progesterone, caffeine, aspirin, and decreased tryptophan consumption protect against excessive serotonin release.
 - *Attribution note:* Asserted without inline citation or matching aspirin-serotonin reference in the bibliography.

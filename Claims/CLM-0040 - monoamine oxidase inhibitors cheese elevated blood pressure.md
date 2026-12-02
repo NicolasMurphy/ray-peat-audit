@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0040
+claim_tier: background_trivia
 claim_type: pharmacological
 biological_context: human_clinical
 verification_status: unverified
@@ -38,7 +39,8 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[serotonin-depression-aggression]] (¶10, `asserted_bare`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-depression-aggression]] (¶10, `asserted_bare`)
 > the old MAO-inhibitors are dangerous because they can raise blood pressure if you eat certain kinds of cheese while taking them.
 - *Attribution note:* Well-known pharmacological interaction stated without citation.

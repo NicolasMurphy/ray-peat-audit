@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0114
+claim_tier: thesis
 claim_type: physiological
 biological_context: rodent_experimental
 verification_status: verified
@@ -15,23 +16,24 @@ first_asserted_date: 2000–2012
 date_precision: date_range
 field_first_primary_year: 1995
 field_consensus_year: 2005
-citation_rollup: always_cited
-article_count: 1
-cited_source_count: 2
+citation_rollup: mixed
+article_count: 2
+cited_source_count: 3
 articles:
   - "[[serotonin-depression-aggression]]"
+  - "[[serotonin-disease-aging-inflammation]]"
 tags:
   - ray-peat-audit
   - claim
   - physiological
 ---
 
-# CLM-0114: Increased serotonin is associated with certain types of increased aggressiveness in animals.
+# CLM-0114: Increased serotonin (promoted by estrogen or carcinoid excess) is associated with aggressive behavior and psychosis, whereas antiserotonin agents decrease aggressiveness.
 
 ## Summary
-- **Proposed Mechanism:** _None proposed_
-- **First Asserted:** `2000–2012` (date_range) — Cites Boston Globe May 2000 & FDA Sarafem approval Jul 2000 (hard floor, likely ~2000 newsletter); posted ©2012, Wayback first capture 2012-06-13 (hard web ceiling).
-- **Citation Status:** `always_cited` (2 Peat-cited source(s) across 1 article(s))
+- **Proposed Mechanism:** Elevated serotonergic signaling promotes certain forms of aggression, opposed by serotonin antagonists.
+- **First Asserted:** `2000–2012` (date_range) — Earliest in serotonin-depression-aggression (floor Jul 2000, Wayback 2012-06-13); repeated in serotonin-disease-aging-inflammation.
+- **Citation Status:** `mixed` (3 Peat-cited source(s) across 2 article(s))
 - **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `none_proposed` | **Timing vs. Field:** `concurrent`
 - **Own Cited Source Contradicts Claim:** `contradicts_phenomenon` (`1` contradicting source(s)) — Ieni & Thurmond (1985), explicitly cited by Peat for elevated serotonin increasing aggressiveness, actually found that elevating serotonin with 5-HTP (100 mg/kg) INHIBITED maternal fighting (increasing attack latency and reducing attack frequency).
 
@@ -61,17 +63,36 @@ Although Peat misrepresented Ieni & Thurmond (1985) and extrapolated from McMill
 - [Duke et al. (2013), Psychol Bull](https://pubmed.ncbi.nlm.nih.gov/23379963/) (PMID:23379963, DOI:10.1037/a0031544) — `systematic_review_or_meta` / `qualifies_phenomenon`: Meta-analysis of 175 human samples (n>6,500) finding a small overall inverse serotonin–aggression correlation (r = -0.12) with major heterogeneity, calling for revision of simplistic deficiency models.
 
 ## Peat's Cited Sources
-- [[SRC-0025 - Ieni (1985)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `contradicts/phenomenon`, in [[serotonin-depression-aggression]]) — Peat explicitly cited Ieni & Thurmond (1985) to support 'increased serotonin is associated with certain types of increased aggressiveness,' whereas the paper actually found the opposite when raising serotonin: administering the 5-HT precursor 5-HTP (100 mg/kg) INHIBITED maternal fighting (increased attack latency and decreased attack frequency). Both raising (5-HTP) and lowering/blocking (PCPA, antagonists) serotonin suppressed maternal aggression.
-- [[SRC-0026 - McMillen (1987)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[serotonin-depression-aggression]]) — McMillen et al. (1987) did not measure elevated serotonin in aggressive mice or show that raising serotonin increased aggressiveness; they showed that inhibiting dorsal raphe 5-HT firing with gepirone (a 5-HT1A partial agonist) reduced isolation-induced aggression, from which Peat infers that increased serotonin drives aggression.
+- [[SRC-0025 - Ieni (1985)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `contradicts/phenomenon`, in [[serotonin-depression-aggression]]) — Peat explicitly cited Ieni & Thurmond (1985) to support 'increased serotonin is associated with certain types of increased aggressiveness,' whereas the paper actually found the opposite when raising serotonin: administering the 5-HT precursor 5-HTP (100 mg/kg) INHIBITED maternal fighting (increased attack latency and decreased attack frequency). Both raising (5-HTP) and lowering/blocking (PCPA, antagonists) serotonin suppressed maternal aggression. | Directly supports the claim in mouse maternal aggression: the serotonin receptor antagonists mianserin, methysergide, and methiothepin (as well as PCPA) significantly decreased attack frequency against male intruders (though notably 5-HTP also inhibited aggression and these antagonists have substantial off-target alpha-adrenergic, histaminergic, and dopaminergic activity).
+- [[SRC-0026 - McMillen (1987)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[serotonin-depression-aggression]]) — McMillen et al. (1987) did not measure elevated serotonin in aggressive mice or show that raising serotonin increased aggressiveness; they showed that inhibiting dorsal raphe 5-HT firing with gepirone (a 5-HT1A partial agonist) reduced isolation-induced aggression, from which Peat infers that increased serotonin drives aggression. | Directly supports the claim in mouse isolation-induced aggression: gepirone reduced 5-HT neurotransmission and potently inhibited aggressive attacks, and co-administration of the 5-HT receptor antagonists methiothepin or methysergide potentiated this anti-aggressive effect (note: gepirone is pharmacologically a 5-HT1A partial agonist reducing 5-HT firing via somatodendritic autoreceptors rather than a classical receptor antagonist, and the abstract reports methiothepin/methysergide as potentiators of gepirone).
+- [[SRC-0177 - Russo (2004)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
 
-## Wording Variants & Article Occurrences
-### [[serotonin-depression-aggression]] (¶28, `explicitly_cited`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-depression-aggression]] (¶28, `explicitly_cited`)
 > Some research shows that increased serotonin is associated with certain types of increased aggressiveness, and antiserotonin agents decrease aggresiveness (Ieni, et al., 1985; McMillen, et al., 1987)
 - *Attribution note:* Explicitly cites Ieni, et al. (1985) [ref 25] and McMillen, et al. (1987) [ref 26].
 
+#### [[serotonin-depression-aggression]] (¶28, `explicitly_cited`, from `CLM-0115`)
+> and antiserotonin agents decrease aggresiveness (Ieni, et al., 1985; McMillen, et al., 1987)
+- *Attribution note:* Explicitly cites Ieni, et al. (1985) [ref 25] (mianserin, methysergide, methiothepin reducing maternal aggression in mice) and McMillen, et al. (1987) [ref 26] (gepirone potentiated by methiothepin/methysergide inhibiting isolation-induced aggression in mice).
+- *Canonicalization note:* Re-grained from CLM-0115: Direct directional corollary from the exact same sentence and two citations (Ieni 1985, McMillen 1987) as CLM-0114.
+
+### Adduced Evidence & Single-Study Citations Collapsed Under This Thesis
+#### [[serotonin-depression-aggression]] (¶28, `vague_attribution`, collapsed from `CLM-0113`)
+> Many experiments have shown that estrogen is very important for aggressive behavior in animals, and estrogen promotes serotonin's actions.
+- *Local mechanism phrasing:* Estrogen promotes serotonin's actions.
+- *Attribution note:* Vaguely cites 'Many experiments have shown' with no estrogen/aggression reference in the bibliography.
+- *Collapse note:* Re-grained from CLM-0113: Hormonal correlate (estrogen promoting aggressive behavior via serotonin) adduced for serotonin-aggression thesis CLM-0114.
+
+#### [[serotonin-disease-aging-inflammation]] (¶7, `explicitly_cited`, collapsed from `CLM-0170`)
+> and aggressive behavior (Russo, et al., 2004) and psychosis.
+- *Attribution note:* Explicitly cites Russo et al. (2004) inline for aggressive behavior (absent from bottom bibliography); psychosis is appended without a separate citation.
+- *Collapse note:* Re-grained from CLM-0170: Clinical evidence (Russo 2004: aggressive behavior and psychosis in late-stage carcinoid) supporting serotonin-aggression thesis CLM-0114.
+
 ## Related Claims
-- `related_to` → [[CLM-0170 - late stage carcinoid syndrome aggressive behavior psychosis]] (Connects serotonin-associated aggression in animal studies with aggressive behavior and psychosis in late-stage human carcinoid syndrome.)
-- `related_to` → [[CLM-0187 - early social isolation serotonin anxiety aggression disease]] (Connects serotonin-associated animal aggression with altered serotonergic activity and aggression following early-life social isolation.)
+- `related_to` → [[CLM-0019 - early life stress malnutrition tryptophan adult serotonin dominance]] (Connects serotonin-associated animal aggression with altered serotonergic activity and aggression following early-life social isolation.)
+- ← `upstream_of` [[CLM-0166 - carcinoid hepatic invasion impairs liver serotonin clearance]] (High circulating serotonin in late-stage carcinoid contributes to aggressive behavior and psychosis.)
 
 ## Verification Search Log
 - `NCBI PubMed (pubmed_search.py)`: `de Boer SF[Author] Koolhaas JM[Author] 5-HT1A aggression 2005` → Retrieved de Boer & Koolhaas (2005), Eur J Pharmacol (PMID 16310183).
@@ -80,3 +101,6 @@ Although Peat misrepresented Ieni & Thurmond (1985) and extrapolated from McMill
 - `NCBI PubMed (pubmed_search.py)`: `Mosienko V[Author] Bert B[Author] Tph2 aggression 2012` → Retrieved Mosienko et al. (2012), Transl Psychiatry (PMID 22832966).
 - `NCBI PubMed (pubmed_search.py)`: `Duke AA[Author] Begue L[Author] serotonin aggression meta-analysis 2013` → Retrieved Duke et al. (2013), Psychol Bull (PMID 23379963).
 - `NCBI PubMed (pubmed_search.py)`: `Sakaue M[Author] Ago Y[Author] 5-HT2A aggression 2002` → Retrieved Sakaue et al. (2002), Jpn J Pharmacol (PMID 12083749).
+- `NCBI PubMed (pubmed_search.py)`: `p-chlorophenylalanine aggression rats serotonin` → Retrieved Valzelli et al. (1981, PMID 6171754) and Keele (2001, PMID 11338174) showing PCPA increases rat aggression.
+- `NCBI PubMed (pubmed_search.py)`: `Sakaue M[Author] Ago Y[Author] 5-HT2A aggression 2002` → Retrieved Sakaue et al. (2002, PMID 12083749) showing 5-HT2A antagonist ritanserin reduces isolation-induced aggression.
+- `NCBI PubMed (pubmed_search.py)`: `de Boer SF[Author] Koolhaas JM[Author] 5-HT1A aggression 2005` → Retrieved de Boer & Koolhaas (2005, PMID 16310183) demonstrating WAY-100635 and GR-127935 are inactive alone and prevent 5-HT1A/1B-agonist anti-aggression.

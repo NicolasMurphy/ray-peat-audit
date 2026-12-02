@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0370
+claim_tier: thesis
 claim_type: physiological
 biological_context: mammalian_general
 verification_status: unverified
@@ -38,8 +39,9 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[tryptophan-serotonin-aging]] (¶40, `vague_attribution`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[tryptophan-serotonin-aging]] (¶40, `vague_attribution`)
 > and several antiestrogenic interventions (removal of the pituitary, or supplementing with progesterone) can slow age-related changes and delay degenerative diseases.
 - *Local mechanism phrasing:* Antiestrogenic action resulting from removal of the pituitary.
 - *Attribution note:* Prose says 'Experiments have separately shown', with no hypophysectomy aging study in the bibliography.

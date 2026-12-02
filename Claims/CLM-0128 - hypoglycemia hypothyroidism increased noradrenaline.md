@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0128
+claim_tier: background_trivia
 claim_type: physiological
 biological_context: mammalian_general
 verification_status: unverified
@@ -38,11 +39,12 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[serotonin-depression-aggression]] (¶33, `asserted_bare`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-depression-aggression]] (¶33, `asserted_bare`)
 > Hypoglycemia and hypothyroidism increase noradrenaline
 - *Attribution note:* Asserted bare without citation.
 
 ## Related Claims
-- `upstream_of` → [[CLM-0129 - autism elevated noradrenaline]] (Hypoglycemia and hypothyroidism raising noradrenaline is offered to explain elevated noradrenaline in autism.)
+- `upstream_of` → [[CLM-0123 - autism familial hyperserotonemia diet prenatal hypothyroid estrogen]] (Hypoglycemia and hypothyroidism raising noradrenaline is offered to explain elevated noradrenaline in autism.)
 - ← `upstream_of` [[CLM-0127 - hypoglycemia inhibition t4 t3 conversion]] (Hypoglycemia and resulting hypothyroidism increase noradrenaline.)

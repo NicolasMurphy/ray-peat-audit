@@ -34,8 +34,8 @@ tags:
 - **Citation Graph Centrality:** `2` dependent claims (`0` sole-source), listed in `1` article(s)
 
 ## Dependent Claims
+- [[CLM-0002 - free fatty acids pufas increase brain tryptophan serotonin]] (`bibliography_inferred`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
 - [[CLM-0261 - tryptophan serotonin overload over training fatigue]] (`bibliography_inferred`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
-- [[CLM-0351 - exercise ffa release promotes tryptophan liberation serotonin]] (`bibliography_inferred`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
 
 ## Raw Citations in Peat's Articles
 - [[tryptophan-serotonin-aging]] (ref #4): J Appl Physiol 1993 Jun;74(6):3006-12. Neuroendocrine and substrate responses to altered brain 5-HT activity during prolonged exercise to fatigue. Bailey SP, Davis JM, Ahlborn EN. "Pharmacological manipulation of brain serotonergic [5-hydroxytryptamine (5-HT)] activity affects run time to exhaustion in the rat. These effects may be mediated by neurochemical, hormonal, or substrate mechanisms. Groups of rats were decapitated during rest, after 1 h of treadmill running (20 m/min, 5% grade), and at exhaustion. Immediately before exercise rats were injected intraperitoneally with 1 mg/kg of quipazine dimaleate (QD; a 5-HT agonist), 1.5 mg/kg of LY 53857 (LY; a 5-HT antagonist), or the vehicle (V; 0.9% saline). LY increased and QD decreased time to exhaustion (approximately 28 and 32%, respectively; P < 0.05)." "Brain 5-HT and 5-hydroxyindole-3-acetic acid concentrations were higher at 1 h of exercise than at rest (P < 0.05), and the latter increased even further at fatigue in the midbrain and striatum (P < 0.05)."

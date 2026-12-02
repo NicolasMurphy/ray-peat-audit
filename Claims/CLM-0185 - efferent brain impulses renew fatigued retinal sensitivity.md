@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0185
+claim_tier: thesis
 claim_type: physiological
 biological_context: unspecified
 verification_status: unverified
@@ -38,11 +39,12 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[serotonin-disease-aging-inflammation]] (¶14, `vague_attribution`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-disease-aging-inflammation]] (¶14, `vague_attribution`)
 > Around the same time, other experimenters showed that retinal fatigue quickly desensitized the retina, preventing the transmission of impulses to the brain, except when the light pattern corresponded to something familiar, showing that impulses from the brain are always involved in renewing, in patterned ways, the sensitivity of the retina.
 - *Local mechanism phrasing:* Outward-directed patterned impulses from the brain renew the responsiveness of fatigued retinal cells.
 - *Attribution note:* Attributed vaguely to 'Around the same time, other experimenters' with no matching reference in the bibliography.
 
 ## Related Claims
-- `related_to` → [[CLM-0184 - lsd chickens patterned optic nerve activity without light]] (Both experiments illustrate outward-directed (efferent) brain activity into the visual pathway, amplified by LSD.)
+- `related_to` → [[CLM-0030 - lysergic acid diethylamide serotonin antagonism]] (Both experiments illustrate outward-directed (efferent) brain activity into the visual pathway, amplified by LSD.)

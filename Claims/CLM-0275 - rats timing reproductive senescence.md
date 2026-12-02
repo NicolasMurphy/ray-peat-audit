@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0275
+claim_tier: background_trivia
 claim_type: physiological
 biological_context: rodent_experimental
 verification_status: verified
@@ -63,8 +64,9 @@ Quantitative documentation of reproductive decline and oocyte loss in aging labo
 - [[SRC-0151 - Segall (1976)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `supports`, in [[tryptophan-serotonin-aging]]) — Directly reports that no control female Long-Evans rats over 17 months of age produced offspring, corresponding to infertility roughly halfway through typical rat lifespan.
 - [[SRC-0150 - Segall (1977)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `supports`, in [[tryptophan-serotonin-aging]]) — Documents a mean control lifespan of 30.5 ± 1.90 months (max 41.75 mo), which together with the 17-month fertility cutoff in Segall & Timiras (1976) matches infertility occurring around midlife.
 
-## Wording Variants & Article Occurrences
-### [[tryptophan-serotonin-aging]] (¶13, `bibliography_inferred`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[tryptophan-serotonin-aging]] (¶13, `bibliography_inferred`)
 > They usually become infertile about half-way through their lifespan.
 - *Attribution note:* Segall and Timiras (1976, ref 56) reports no control rats over 17 months produced offspring, and Segall (1977, ref 55) reports control mean lifespan of 30.5 months.
 

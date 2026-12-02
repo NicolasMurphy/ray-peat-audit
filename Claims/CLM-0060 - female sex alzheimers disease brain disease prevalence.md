@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0060
+claim_tier: background_trivia
 claim_type: clinical_outcome
 biological_context: human_clinical
 verification_status: unverified
@@ -38,10 +39,11 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[serotonin-depression-aggression]] (¶15, `asserted_bare`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-depression-aggression]] (¶15, `asserted_bare`)
 > Liver disease and brain disease, e.g., Alzheimer's disease, are both much more common in women than in men
 - *Attribution note:* Epidemiological claim asserted bare (split from liver disease for atomic verification).
 
 ## Related Claims
-- ← `upstream_of` [[CLM-0061 - serotonin estrogen liver brain energy metabolism]] (Serotonin and estrogen impairing brain energetics is linked to female predominance of Alzheimer's disease.)
+- ← `upstream_of` [[CLM-0001 - serotonin inhibits mitochondrial respiration atp]] (Serotonin and estrogen impairing brain energetics is linked to female predominance of Alzheimer's disease.)

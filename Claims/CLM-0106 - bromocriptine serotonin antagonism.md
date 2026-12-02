@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0106
+claim_tier: thesis
 claim_type: pharmacological
 biological_context: mammalian_general
 verification_status: verified
@@ -15,7 +16,7 @@ first_asserted_date: 2000–2012
 date_precision: date_range
 field_first_primary_year: 1982
 field_consensus_year: 2008
-citation_rollup: inferred_only
+citation_rollup: mixed
 article_count: 1
 cited_source_count: 1
 articles:
@@ -26,12 +27,12 @@ tags:
   - pharmacological
 ---
 
-# CLM-0106: Although usually classified as a dopamine agonist, bromocriptine has clear serotonin-antagonist effects.
+# CLM-0106: Although usually classified as a dopamine agonist, bromocriptine exerts clear serotonin-antagonist as well as antihistamine and antiestrogen effects.
 
 ## Summary
 - **Proposed Mechanism:** _None proposed_
 - **First Asserted:** `2000–2012` (date_range) — Cites Boston Globe May 2000 & FDA Sarafem approval Jul 2000 (hard floor, likely ~2000 newsletter); posted ©2012, Wayback first capture 2012-06-13 (hard web ceiling).
-- **Citation Status:** `inferred_only` (1 Peat-cited source(s) across 1 article(s))
+- **Citation Status:** `mixed` (1 Peat-cited source(s) across 1 article(s))
 - **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `none_proposed` | **Timing vs. Field:** `behind_or_outdated`
 - **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
 
@@ -59,13 +60,20 @@ Peat's 2000–2012 framing relied on [Brazenor & Angus (1982, Eur J Pharmacol)](
 ## Peat's Cited Sources
 - [[SRC-0024 - Brazenor (1982)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `supports`, in [[serotonin-depression-aggression]]) — Directly shows bromocriptine produced non-competitive antagonism of serotonin concentration-response curves in dog coronary artery rings in vitro, although Peat omits that bromocriptine simultaneously exhibited intrinsic coronary vasoconstrictor (partial agonist) activity and inhibited noradrenaline responses.
 
-## Wording Variants & Article Occurrences
-### [[serotonin-depression-aggression]] (¶27, `bibliography_inferred`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-depression-aggression]] (¶27, `bibliography_inferred`)
 > Some of bromocriptine's effects are clearly antagonistic to serotonin, though bromocriptine is usually called a "dopamine agonist"
 - *Attribution note:* Ref 24 (Brazenor & Angus, 1982) demonstrates that bromocriptine causes non-competitive antagonism of serotonin in dog coronary artery.
 
+### Adduced Evidence & Single-Study Citations Collapsed Under This Thesis
+#### [[serotonin-depression-aggression]] (¶27, `asserted_bare`, collapsed from `CLM-0105`)
+> Research on LSD and its derivatives led to drugs such as bromocriptine, which oppose the effects of histamine and estrogen.
+- *Attribution note:* Asserted bare; ref 24 addresses bromocriptine's serotonin and noradrenaline antagonism, not histamine or estrogen.
+- *Collapse note:* Re-grained from CLM-0105: Pharmacological breadth detail (LSD-derived bromocriptine also opposes histamine and estrogen) supporting CLM-0106.
+
 ## Related Claims
-- `upstream_of` → [[CLM-0137 - bromocriptine obesity insulin free fatty acids glucose tolerance]] (Bromocriptine shifting balance away from serotonin is proposed to underlie its anti-obesity and metabolic benefits in hamsters.)
+- `upstream_of` → [[CLM-0292 - antiserotonin drugs diabetes hypertension obesity diabetic foot ulcers]] (Bromocriptine shifting balance away from serotonin is proposed to underlie its anti-obesity and metabolic benefits in hamsters.)
 - ← `upstream_of` [[CLM-0107 - dopamine serotonin antagonism]] (Dopamine's general antagonism to serotonin aligns with bromocriptine's serotonin-antagonist effects.)
 
 ## Verification Search Log

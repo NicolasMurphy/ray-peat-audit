@@ -13,7 +13,7 @@ language: eng
 region_note: null
 resolution_method: pubmed
 retrieval_status: pending
-dependent_claim_count: 2
+dependent_claim_count: 1
 sole_source_claim_count: 0
 listed_in_article_count: 1
 tags:
@@ -31,11 +31,10 @@ tags:
 - **URL:** https://pubmed.ncbi.nlm.nih.gov/9124453/
 - **Retrieval Status:** `pending` (resolved via `pubmed`)
 - **Language / Region:** eng / Standard
-- **Citation Graph Centrality:** `2` dependent claims (`0` sole-source), listed in `1` article(s)
+- **Citation Graph Centrality:** `1` dependent claims (`0` sole-source), listed in `1` article(s)
 
 ## Dependent Claims
 - [[CLM-0007 - hypothyroidism increases serotonin synthesis activity]] (`explicitly_cited`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
-- [[CLM-0008 - thyroid hormone reduces excess serotonin]] (`bibliography_inferred`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
 
 ## Raw Citations in Peat's Articles
 - [[tryptophan-serotonin-aging]] (ref #26): Am J Physiol 1997 Feb;272(2 Pt 2):H894-903. Hypothyroid-induced changes in autonomic control have a central serotonergic component. Henley WN, Vladic F. Three experiments were conducted in unanesthetized rats made hypothyroid (Hypo) or maintained as euthyroid controls (Eu) to examine general cardiovascular responsiveness [experiment I (Exp I)]; responsiveness to a serotonin (5-HT2) agonist, dl-2,5-dimethoxy-4-iodoamphetamine [DOI intracerebroventricularly; experiment II (Exp II)]; or responsiveness to a 5-HT(1A) agonist dl-8-hydroxydipropyl-aminotetralin hydrobromide [8-OH-DPAT intracerebroventricularly; experiment III (Exp III)]. In Exp I, intravenous infusions of phenylephrine and nitroprusside provided little evidence that findings in Exp II and III were caused by generalized impairment in cardiovascular responsiveness in Hypo. In Exp II and III, Eu and Hypo were given either intra-arterial atropine or vehicle. Atropine significantly elevated heart rate (Exp II and III) and mean arterial pressure (Exp II) in Eu only. When compared with Eu, Hypo had a reduced pressor response (5.2 vs. 20.1%), an attenuated pulse pressure response (19.3 vs. 35.4%), and a more robust bradycardia (-17.7 vs. -7.0%) in response to DOI. These differences were atropine sensitive. In Exp III, Hypo had larger decrements in mean arterial pressure (-9.0 vs. -5.1%), heart rate ( -13.9 vs. - 7.7%), and body temperature (-4.5 vs. -2.7%) in response to 8-OH-DPAT in comparison to Eu. Parasympathetic involvement in the differential responses to 8-OH-DPAT was less clear than with DOI. Deranged autonomic control in hypothyroidism may be caused, in part, by changes in central serotonergic activity.

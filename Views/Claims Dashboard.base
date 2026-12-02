@@ -5,6 +5,8 @@ filters:
 properties:
   claim_id:
     displayName: "ID"
+  claim_tier:
+    displayName: "Tier"
   claim_type:
     displayName: "Type"
   phenomenon_status:
@@ -30,7 +32,10 @@ properties:
 
 views:
   - type: table
-    name: "All Canonical Claims"
+    name: "All Canonical Theses"
+    filters:
+      and:
+        - 'claim_tier == "thesis"'
     order:
       - file.name
       - phenomenon_status
@@ -46,6 +51,7 @@ views:
     name: "Own Source Contradicts Claim"
     filters:
       and:
+        - 'claim_tier == "thesis"'
         - 'own_source_contradiction_count > 0'
     order:
       - file.name
@@ -58,6 +64,7 @@ views:
     name: "Phenomenon Real, Mechanism Diverges"
     filters:
       and:
+        - 'claim_tier == "thesis"'
         - or:
             - 'phenomenon_status == "confirmed"'
             - 'phenomenon_status == "partially_confirmed"'
@@ -75,6 +82,7 @@ views:
     name: "Ahead of Field"
     filters:
       and:
+        - 'claim_tier == "thesis"'
         - 'timing_vs_field == "ahead_of_field"'
     order:
       - file.name
@@ -83,9 +91,10 @@ views:
       - first_asserted_date
       - field_consensus_year
   - type: table
-    name: "Asserted Bare"
+    name: "Asserted Bare (Theses)"
     filters:
       and:
+        - 'claim_tier == "thesis"'
         - or:
             - 'citation_rollup == "always_bare"'
             - 'citation_rollup == "vague_only"'
@@ -95,3 +104,13 @@ views:
       - article_count
       - phenomenon_status
       - mechanism_status
+  - type: table
+    name: "Background Trivia"
+    filters:
+      and:
+        - 'claim_tier == "background_trivia"'
+    order:
+      - file.name
+      - claim_type
+      - article_count
+      - phenomenon_status

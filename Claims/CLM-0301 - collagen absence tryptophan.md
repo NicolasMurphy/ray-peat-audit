@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0301
+claim_tier: background_trivia
 claim_type: dietary
 biological_context: mammalian_general
 verification_status: unverified
@@ -38,11 +39,12 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[tryptophan-serotonin-aging]] (¶22, `asserted_bare`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[tryptophan-serotonin-aging]] (¶22, `asserted_bare`)
 > Since collagen makes up about 50% of the protein in an animal, and is free of tryptophan
 - *Attribution note:* Biochemical composition claim asserted without inline citation or matching bibliography entry.
 
 ## Related Claims
+- `related_to` → [[CLM-0302 - traditional whole animal diets dietary tryptophan proportion]] (Gelatin (derived from collagen) lacks tryptophan and cysteine compared to tender muscle cuts.)
 - `upstream_of` → [[CLM-0302 - traditional whole animal diets dietary tryptophan proportion]] (Collagen lacking tryptophan lowers dietary tryptophan proportion when whole animal parts are consumed.)
-- `related_to` → [[CLM-0310 - tender muscle meats high cysteine tryptophan vs gelatin broth]] (Gelatin (derived from collagen) lacks tryptophan and cysteine compared to tender muscle cuts.)

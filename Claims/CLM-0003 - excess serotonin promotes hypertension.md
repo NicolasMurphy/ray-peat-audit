@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0003
+claim_tier: thesis
 claim_type: physiological
 biological_context: mammalian_general
 verification_status: verified
@@ -65,27 +66,28 @@ Serotonin was originally isolated as a serum vasoconstrictor ([Rapport et al., 1
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[serotonin-depression-aggression]] (¶31, `asserted_bare`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-depression-aggression]] (¶31, `asserted_bare`)
 > Heart failure, hypertension, muscle hyperalgesia (Babenko, et al., 2000), some panic reactions, and other maladaptive biological events associated with problems of energy metabolism, are promoted by excessive serotonin.
 - *Local mechanism phrasing:* Associated with energy metabolism disruption and vasoconstriction promoted by excess serotonin.
 - *Attribution note:* Asserted bare with no hypertension study in the bibliography.
 - *Canonicalization note:* SDA-107 (excessive serotonin promotes hypertension), TSA-065 (serotonin contributes to high blood pressure), and TSA-090 (excess serotonin promotes hypertension) state the exact same clinical-physiological proposition across two articles and as a within-article summary restatement in TSA.
 
-### [[tryptophan-serotonin-aging]] (¶21, `asserted_bare`)
+#### [[tryptophan-serotonin-aging]] (¶21, `asserted_bare`)
 > Serotonin's contribution to high blood pressure is well established.
 - *Local mechanism phrasing:* Serotonin stimulates cortisol and aldosterone secretion via direct adrenal activation, pituitary activation, and the renin-angiotensin system.
 - *Attribution note:* Asserted as 'well established' without inline citation or matching hypertension study in the bibliography.
 - *Canonicalization note:* SDA-107 (excessive serotonin promotes hypertension), TSA-065 (serotonin contributes to high blood pressure), and TSA-090 (excess serotonin promotes hypertension) state the exact same clinical-physiological proposition across two articles and as a within-article summary restatement in TSA.
 
-### [[tryptophan-serotonin-aging]] (¶29, `asserted_bare`)
+#### [[tryptophan-serotonin-aging]] (¶29, `asserted_bare`)
 > Serotonin excess produces a broad range of harmful effects: Cancer, inflammation, fibrosis, neurological damage, shock, bronchoconstriction, and hypertension, for example.
 - *Attribution note:* Reiterates paragraph 21 without inline citation or matching serotonin-hypertension study in the bibliography.
 - *Canonicalization note:* SDA-107 (excessive serotonin promotes hypertension), TSA-065 (serotonin contributes to high blood pressure), and TSA-090 (excess serotonin promotes hypertension) state the exact same clinical-physiological proposition across two articles and as a within-article summary restatement in TSA.
 
 ## Related Claims
-- ← `upstream_of` [[CLM-0296 - serotonin cortisol aldosterone production]] (Serotonin-stimulated cortisol and aldosterone secretion contributes to hypertension.)
-- ← `related_to` [[CLM-0323 - glycine protects against hypertension]] (Glycine protects against hypertension, opposing serotonin-promoted hypertension.)
+- ← `upstream_of` [[CLM-0012 - serotonin stimulates acth cortisol secretion]] (Serotonin-stimulated cortisol and aldosterone secretion contributes to hypertension.)
+- ← `related_to` [[CLM-0328 - glycine protective anti inflammatory effects act as antiserotonin]] (Glycine protects against hypertension, opposing serotonin-promoted hypertension.)
 
 ## Verification Search Log
 - `pubmed_eutils`: `(Watts[au] AND 2012[dp] AND "Pharmacol Rev"[ta] AND serotonin) OR (Eddahibi[au] AND 2001[dp] AND serotonin AND pulmonary)` → Retrieved Watts 2012 (PMID 22407614), Eddahibi 2001 (PMID 11602621), and Eddahibi & Adnot 2002 (PMID 11806844).

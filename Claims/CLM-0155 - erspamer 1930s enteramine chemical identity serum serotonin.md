@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0155
+claim_tier: background_trivia
 claim_type: historical_institutional
 biological_context: institutional_historical
 verification_status: unverified
@@ -38,8 +39,9 @@ tags:
 ## Peat's Cited Sources
 - [[SRC-0180 - Erspamer (1937)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
 
-## Wording Variants & Article Occurrences
-### [[serotonin-disease-aging-inflammation]] (¶5, `explicitly_cited`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-disease-aging-inflammation]] (¶5, `explicitly_cited`)
 > In the 1930s Vittorio Erspamer identified an amine in the intestine, that caused the intestine to contract. Then a group in England extracted an amine from serum that caused blood vessels to contract, and identified its chemical nature. Later, Erspamer showed that the intestinal amine and the vascular amine were chemically the same.
 - *Attribution note:* Names Vittorio Erspamer inline; ref_index 17 (Erspamer & Sala, 1954) concerns the stable antidiuretic substance rather than the 1930s intestinal amine discovery or enteramine-serotonin identity paper.
 

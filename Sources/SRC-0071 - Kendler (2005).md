@@ -14,7 +14,7 @@ region_note: null
 resolution_method: unresolved
 retrieval_status: pending
 dependent_claim_count: 1
-sole_source_claim_count: 1
+sole_source_claim_count: 0
 listed_in_article_count: 1
 tags:
   - ray-peat-audit
@@ -30,7 +30,7 @@ tags:
 - **Identifiers:** PMID `none` | DOI `none` | PMCID `none`
 - **URL:** _Unresolved_
 - **Retrieval Status:** `pending` (resolved via `unresolved`)
-- **Citation Graph Centrality:** `1` dependent claims (`1` sole-source), listed in `1` article(s)
+- **Citation Graph Centrality:** `1` dependent claims (`0` sole-source), listed in `1` article(s)
 
 ## Dependent Claims
 - [[CLM-0202 - reduced serotonin uptake sert polymorphism stress depression]] (`explicitly_cited`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])

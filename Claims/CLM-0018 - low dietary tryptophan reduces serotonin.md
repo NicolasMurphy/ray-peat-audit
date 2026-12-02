@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0018
+claim_tier: thesis
 claim_type: dietary
 biological_context: mammalian_general
 verification_status: verified
@@ -15,10 +16,11 @@ first_asserted_date: 2001–2006
 date_precision: date_range
 field_first_primary_year: 1971
 field_consensus_year: 1975
-citation_rollup: inferred_only
-article_count: 1
+citation_rollup: mixed
+article_count: 2
 cited_source_count: 4
 articles:
+  - "[[serotonin-disease-aging-inflammation]]"
   - "[[tryptophan-serotonin-aging]]"
 tags:
   - ray-peat-audit
@@ -26,12 +28,12 @@ tags:
   - dietary
 ---
 
-# CLM-0018: Reducing dietary tryptophan consumption lowers brain serotonin concentrations and protects against excessive serotonin release.
+# CLM-0018: Dietary tryptophan intake directly governs serotonin load: reducing dietary tryptophan lowers brain serotonin and protects against excess release, whereas excess dietary tryptophan (especially with nutrient deficiencies or inflammation) elevates serotonin production.
 
 ## Summary
-- **Proposed Mechanism:** _None proposed_
-- **First Asserted:** `2001–2006` (date_range) — Latest cited ref Oct 2001 (hard floor); Wayback first capture 2006-07-16 & ©2006 (hard ceiling).
-- **Citation Status:** `inferred_only` (4 Peat-cited source(s) across 1 article(s))
+- **Proposed Mechanism:** Dietary tryptophan availability controls substrate supply for central and peripheral serotonin synthesis.
+- **First Asserted:** `2001–2006` (date_range) — Earliest verified in tryptophan-serotonin-aging (floor Oct 2001, Wayback 2006-07-16); repeated in serotonin-disease-aging-inflammation.
+- **Citation Status:** `mixed` (4 Peat-cited source(s) across 2 article(s))
 - **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `none_proposed` | **Timing vs. Field:** `citing_established`
 - **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
 
@@ -69,20 +71,26 @@ Precursor control of brain serotonin by plasma tryptophan and the tryptophan-to-
 - [[SRC-0160 - Timiras (1984)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `supports`, in [[tryptophan-serotonin-aging]]) — Directly confirms marked reductions in brain serotonin across all regions during 2 years of tryptophan restriction (with persistently lower levels even after refeeding), though measuring tissue concentrations rather than acute release protection and noting concurrent cerebral norepinephrine lowering and permanently stunted growth.
 - [[SRC-0142 - Ooka (1988)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `supports`, in [[tryptophan-serotonin-aging]]) — Directly demonstrates dose-dependent reductions in brain serotonin concentrations proportional to dietary tryptophan restriction (measuring tissue levels rather than acute release protection).
 
-## Wording Variants & Article Occurrences
-### [[tryptophan-serotonin-aging]] (¶15, `bibliography_inferred`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-disease-aging-inflammation]] (¶31, `asserted_bare`, from `CLM-0230`)
+> An excess of tryptophan in the diet, especially with deficiencies of other nutrients, can combine with inflammation to increase serotonin.
+- *Attribution note:* Asserted bare without inline or bibliography citation.
+- *Canonicalization note:* Re-grained from CLM-0230: Cross-article directional inverse of CLM-0018 (excess dietary tryptophan elevating serotonin, especially with nutrient deficiencies and inflammation).
+
+#### [[tryptophan-serotonin-aging]] (¶15, `bibliography_inferred`)
 > On the tryptophan-poor diet, the amount of serotonin in the brain decreased.
 - *Attribution note:* Ooka et al. (1988, ref 47), Segall et al. (1978, ref 54), Segall and Timiras (1976, ref 56), and Timiras, Hudson, and Segall (1984, ref 65) directly document decreased brain serotonin on tryptophan-deficient diets.
 - *Canonicalization note:* TSA-044 (a tryptophan-poor diet decreases brain serotonin concentrations) and TSA-118 (decreased dietary tryptophan consumption protects against excessive serotonin release) are within-article variants of the same dietary-serotonin relationship supported by the exact same four references.
 
-### [[tryptophan-serotonin-aging]] (¶34, `bibliography_inferred`)
+#### [[tryptophan-serotonin-aging]] (¶34, `bibliography_inferred`)
 > Carbon dioxide, high altitude, thyroid, progesterone, caffeine, aspirin, and decreased tryptophan consumption protect against excessive serotonin release.
 - *Attribution note:* Directly supported by Ooka et al. (1988, ref 47), Segall et al. (1978, ref 54), Segall and Timiras (1976, ref 56), and Timiras, Hudson, and Segall (1984, ref 65) showing lower brain serotonin under tryptophan restriction.
 - *Canonicalization note:* TSA-044 (a tryptophan-poor diet decreases brain serotonin concentrations) and TSA-118 (decreased dietary tryptophan consumption protects against excessive serotonin release) are within-article variants of the same dietary-serotonin relationship supported by the exact same four references.
 
 ## Related Claims
+- `related_to` → [[CLM-0023 - tryptophan serotonin melatonin synthesis]] (Excess dietary tryptophan raising serotonin production under deficiencies/inflammation builds on endogenous tryptophan-to-serotonin conversion.)
 - `upstream_of` → [[CLM-0280 - decreased brain serotonin male testosterone levels]] (Tryptophan-poor diet lowers brain serotonin, which increases testosterone in male animals.)
-- ← `related_to` [[CLM-0230 - excess dietary tryptophan deficiencies inflammation raise serotonin]] (Directional pair: excess dietary tryptophan elevates serotonin whereas reducing dietary tryptophan lowers brain serotonin.)
 
 ## Verification Search Log
 - `pubmed`: `(Fernstrom[Author] AND Wurtman[Author] AND tryptophan AND serotonin) OR (Nishizawa[Author] AND tryptophan AND "serotonin synthesis") OR (Ruhe[Author] AND "tryptophan depletion")` → Retrieved Fernstrom & Wurtman (1971, 1972, 1975), Nishizawa et al. (1997) human PET, and Ruhé et al. (2007) 45-trial meta-analysis.

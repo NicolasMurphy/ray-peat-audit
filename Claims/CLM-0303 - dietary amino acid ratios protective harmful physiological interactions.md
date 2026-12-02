@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0303
+claim_tier: background_trivia
 claim_type: dietary
 biological_context: mammalian_general
 verification_status: unverified
@@ -38,7 +39,8 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[tryptophan-serotonin-aging]] (¶23, `vague_attribution`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[tryptophan-serotonin-aging]] (¶23, `vague_attribution`)
 > While some of the toxic effects of an excess of individual amino acids have been investigated, and some of the protective or harmful interactions resulting from changing the ratios of the amino acids have been observed, the fact that there are about 20 amino acids in our normal diet means that there is an enormous number of possibilities for harmful or beneficial interactions.
 - *Attribution note:* Refers vaguely to effects that 'have been investigated' and 'have been observed' with no matching general amino-acid-ratio study in the bibliography.

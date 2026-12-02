@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0136
+claim_tier: thesis
 claim_type: dietary
 biological_context: mammalian_general
 verification_status: unverified
@@ -38,8 +39,9 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[serotonin-depression-aggression]] (¶37, `vague_attribution`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-depression-aggression]] (¶37, `vague_attribution`)
 > A large carbohydrate meal increases the ratio of tryptophan to the competing amino acids, and it has been proposed that this can shift the body's balance toward increased serotonin.
 - *Local mechanism phrasing:* Raising the ratio of tryptophan to competing large neutral amino acids facilitates tryptophan uptake and conversion to serotonin.
 - *Attribution note:* Vaguely states 'it has been proposed' with no matching carbohydrate/tryptophan meal study in the bibliography.

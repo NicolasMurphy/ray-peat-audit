@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0054
+claim_tier: background_trivia
 claim_type: historical_institutional
 biological_context: human_clinical
 verification_status: unverified
@@ -38,7 +39,8 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[serotonin-depression-aggression]] (¶13, `asserted_bare`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-depression-aggression]] (¶13, `asserted_bare`)
 > The serotonin situation reminds me of the history of DES: For almost twenty years, this synthetic estrogen was marketed for the prevention of abortions; then it came out as the "morning after" contraception/abortion pill.
 - *Attribution note:* Historical pharmaceutical claim asserted without citation.

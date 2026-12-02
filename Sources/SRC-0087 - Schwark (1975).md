@@ -13,7 +13,7 @@ language: eng
 region_note: null
 resolution_method: pubmed
 retrieval_status: pending
-dependent_claim_count: 2
+dependent_claim_count: 1
 sole_source_claim_count: 0
 listed_in_article_count: 1
 tags:
@@ -31,11 +31,10 @@ tags:
 - **URL:** https://pubmed.ncbi.nlm.nih.gov/1124320/
 - **Retrieval Status:** `pending` (resolved via `pubmed`)
 - **Language / Region:** eng / Standard
-- **Citation Graph Centrality:** `2` dependent claims (`0` sole-source), listed in `1` article(s)
+- **Citation Graph Centrality:** `1` dependent claims (`0` sole-source), listed in `1` article(s)
 
 ## Dependent Claims
 - [[CLM-0007 - hypothyroidism increases serotonin synthesis activity]] (`explicitly_cited`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
-- [[CLM-0008 - thyroid hormone reduces excess serotonin]] (`bibliography_inferred`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
 
 ## Raw Citations in Peat's Articles
 - [[serotonin-disease-aging-inflammation]] (ref #61): Res Commun Chem Pathol Pharmacol 1975 Jan;10(1):37-50. Thyroid hormone control of serotonin in developing rat brain.Schwark WS, Keesey RR. "Experimental cretinism, induced by daily propylthiouracil treatment starting at birth, caused increased serotonin levels in all brain regions studied."

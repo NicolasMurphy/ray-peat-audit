@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0039
+claim_tier: background_trivia
 claim_type: historical_institutional
 biological_context: institutional_historical
 verification_status: unverified
@@ -38,7 +39,8 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[serotonin-depression-aggression]] (¶10, `asserted_bare`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-depression-aggression]] (¶10, `asserted_bare`)
 > The "serotonin reuptake inhibitors" are called the "third generation" of antidepressants. The monoamine oxidase (MAO) inhibitors, that came into use in the 1950s, are called the "first generation."
 - *Attribution note:* Historical/terminological claim asserted bare.

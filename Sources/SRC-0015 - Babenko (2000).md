@@ -34,7 +34,7 @@ tags:
 - **Citation Graph Centrality:** `1` dependent claims (`1` sole-source), listed in `1` article(s)
 
 ## Dependent Claims
-- [[CLM-0121 - excessive serotonin muscle hyperalgesia]] (`explicitly_cited`, fidelity: `pending`, in [[serotonin-depression-aggression]])
+- [[CLM-0257 - serotonin fibromyalgia syndrome]] (`explicitly_cited`, fidelity: `pending`, in [[serotonin-depression-aggression]])
 
 ## Raw Citations in Peat's Articles
 - [[serotonin-depression-aggression]] (ref #15): Brain Res 2000 Jan 24;853(2):275-81. Duration and distribution of experimental muscle hyperalgesia in humans following combined infusions of serotonin and bradykinin. Babenko V, Svensson P, Graven-Nielsen T, Drewes AM, Jensen TS, Arendt-Nielsen L.

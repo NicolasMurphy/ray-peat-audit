@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0270
+claim_tier: background_trivia
 claim_type: dietary
 biological_context: mammalian_general
 verification_status: unverified
@@ -38,7 +39,8 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[tryptophan-serotonin-aging]] (¶12, `asserted_bare`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[tryptophan-serotonin-aging]] (¶12, `asserted_bare`)
 > Tryptophan is an essential amino acid for reproduction and growth of the young animal.
 - *Attribution note:* Textbook nutritional assertion made without inline or bibliographic citation.

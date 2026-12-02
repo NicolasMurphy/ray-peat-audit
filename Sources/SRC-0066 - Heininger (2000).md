@@ -34,7 +34,7 @@ tags:
 - **Citation Graph Centrality:** `1` dependent claims (`0` sole-source), listed in `1` article(s)
 
 ## Dependent Claims
-- [[CLM-0218 - serotonin defensive cerebral energy shutdown hibernation alzheimers]] (`explicitly_cited`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
+- [[CLM-0065 - serotonin alzheimers disease nerve damage]] (`explicitly_cited`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
 
 ## Raw Citations in Peat's Articles
 - [[serotonin-disease-aging-inflammation]] (ref #38): Rev Neurosci. 2000;11 Spec No:213-328. A unifying hypothesis of Alzheimer's disease. IV. Causation and sequence of events. Heininger K.

@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0132
+claim_tier: background_trivia
 claim_type: pharmacological
 biological_context: human_clinical
 verification_status: unverified
@@ -38,8 +39,9 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[serotonin-depression-aggression]] (¶34, `asserted_bare`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-depression-aggression]] (¶34, `asserted_bare`)
 > Treatment with anti-serotonin drugs can alleviate the symptoms and usually can prevent death.
 - *Attribution note:* Asserted bare without citation.
 

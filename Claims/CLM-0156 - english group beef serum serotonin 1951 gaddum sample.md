@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0156
+claim_tier: background_trivia
 claim_type: historical_institutional
 biological_context: institutional_historical
 verification_status: unverified
@@ -38,8 +39,9 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[serotonin-disease-aging-inflammation]] (¶5, `asserted_bare`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-disease-aging-inflammation]] (¶5, `asserted_bare`)
 > Then a group in England extracted an amine from serum that caused blood vessels to contract, and identified its chemical nature. Later, Erspamer showed that the intestinal amine and the vascular amine were chemically the same. The English group who had identified the substance by extracting tons of beef blood, wanted to find sensitive ways to assay it for further studies, and in 1951 they gave a sample to a pharmacologist, John Gaddum, who tested its effects on tissues including blood vessels and rat uteruses.
 - *Attribution note:* Historical narrative asserted without citation; no source in the bibliography addresses who extracted serum serotonin from beef blood or supplied Gaddum in 1951.
 

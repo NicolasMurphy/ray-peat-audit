@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0133
+claim_tier: thesis
 claim_type: dietary
 biological_context: mammalian_general
 verification_status: unverified
@@ -38,12 +39,13 @@ tags:
 ## Peat's Cited Sources
 - [[SRC-0005 - Herneth (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[serotonin-depression-aggression]])
 
-## Wording Variants & Article Occurrences
-### [[serotonin-depression-aggression]] (¶35, `bibliography_inferred`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-depression-aggression]] (¶35, `bibliography_inferred`)
 > Since the other large neutral amino acids compete with tryptophan for entry into cells, the branched chain amino acids have some anti-serotonin activity
 - *Local mechanism phrasing:* Large neutral amino acids compete with tryptophan for cellular transport, decreasing tryptophan availability for serotonin synthesis.
 - *Attribution note:* Ref 5 (Herneth et al., 1998) directly shows BCAA infusions raise the BCAA/aromatic amino acid ratio, lower plasma and brain tryptophan, and normalize elevated brain serotonin metabolism in rats with acute liver failure.
 
 ## Related Claims
 - `related_to` → [[CLM-0002 - free fatty acids pufas increase brain tryptophan serotonin]] (Contrasts BCAAs competing with tryptophan for cellular entry against free fatty acids/PUFAs promoting brain tryptophan uptake and serotonin synthesis.)
-- `related_to` → [[CLM-0134 - tryptophan serotonin glycogen depletion reduced endurance]] (BCAA anti-serotonin competition with tryptophan explains their use by athletes to counter tryptophan/serotonin glycogen depletion and endurance loss.)
+- `related_to` → [[CLM-0261 - tryptophan serotonin overload over training fatigue]] (BCAA anti-serotonin competition with tryptophan explains their use by athletes to counter tryptophan/serotonin glycogen depletion and endurance loss.)

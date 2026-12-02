@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0118
+claim_tier: thesis
 claim_type: mechanistic
 biological_context: rodent_experimental
 verification_status: verified
@@ -15,7 +16,7 @@ first_asserted_date: 2000–2012
 date_precision: date_range
 field_first_primary_year: 1959
 field_consensus_year: 2012
-citation_rollup: inferred_only
+citation_rollup: mixed
 article_count: 1
 cited_source_count: 1
 articles:
@@ -26,12 +27,12 @@ tags:
   - mechanistic
 ---
 
-# CLM-0118: Serotonin activates glycolysis, increasing lactic acid formation.
+# CLM-0118: Serotonin activates glycolysis, increasing lactic acid formation, and excess lactic acid impairs efficient cellular energy production by interfering with mitochondrial respiration.
 
 ## Summary
-- **Proposed Mechanism:** _None proposed_
+- **Proposed Mechanism:** Serotonin shifts glucose catabolism toward anaerobic glycolysis and lactate accumulation, which in turn inhibits mitochondrial oxidative phosphorylation.
 - **First Asserted:** `2000–2012` (date_range) — Cites Boston Globe May 2000 & FDA Sarafem approval Jul 2000 (hard floor, likely ~2000 newsletter); posted ©2012, Wayback first capture 2012-06-13 (hard web ceiling).
-- **Citation Status:** `inferred_only` (1 Peat-cited source(s) across 1 article(s))
+- **Citation Status:** `mixed` (1 Peat-cited source(s) across 1 article(s))
 - **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `none_proposed` | **Timing vs. Field:** `citing_established`
 - **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
 
@@ -62,14 +63,21 @@ Serotonin-stimulated glycolysis and PFK activation were discovered four decades 
 ## Peat's Cited Sources
 - [[SRC-0004 - Koren-Schwartzer (1994)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `supports`, in [[serotonin-depression-aggression]]) — Directly demonstrates that serotonin injection in rats significantly enhanced brain cytosolic phosphofructokinase (PFK) activity and markedly increased brain lactate content (stimulating anaerobic glycolysis), although in the context of systemic vasoconstriction/cerebral ischemia-like brain ATP depletion.
 
-## Wording Variants & Article Occurrences
-### [[serotonin-depression-aggression]] (¶30, `bibliography_inferred`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-depression-aggression]] (¶30, `bibliography_inferred`)
 > Serotonin activates glycolysis, forming lactic acid.
 - *Attribution note:* Directly matched to ref 4 (Koren-Schwartzer et al., 1994), showing serotonin injection in rats stimulates brain phosphofructokinase/anaerobic glycolysis and markedly increases brain lactate.
 
+### Adduced Evidence & Single-Study Citations Collapsed Under This Thesis
+#### [[serotonin-depression-aggression]] (¶30, `asserted_bare`, collapsed from `CLM-0119`)
+> Excess lactic acid tends to decrease efficient energy production by interfering with mitochondrial respiration.
+- *Local mechanism phrasing:* Lactic acid interferes with mitochondrial oxidative respiration.
+- *Attribution note:* Asserted bare without citation.
+- *Collapse note:* Re-grained from CLM-0119: Adjacent mechanistic sub-step explaining how serotonin-induced lactic acid reduces efficient mitochondrial energy production (CLM-0118).
+
 ## Related Claims
-- `upstream_of` → [[CLM-0119 - excess lactic acid impaired mitochondrial respiration energy efficiency]] (Serotonin-activated glycolysis generates excess lactic acid, which then interferes with mitochondrial respiration.)
-- `upstream_of` → [[CLM-0134 - tryptophan serotonin glycogen depletion reduced endurance]] (Serotonin activation of glycolysis is consistent with glycogen depletion and reduced endurance.)
+- `upstream_of` → [[CLM-0261 - tryptophan serotonin overload over training fatigue]] (Serotonin activation of glycolysis is consistent with glycogen depletion and reduced endurance.)
 
 ## Verification Search Log
 - `pubmed_search.py`: `serotonin AND (6-phosphofructo-1-kinase OR phosphofructokinase) AND (glycolysis OR lactate)` → Retrieved Coelho 2007, Coelho 2012, Assouline-Cohen 1998, Ashkenazy-Shahar 1997, Koren-Schwartzer 1994, Mansour 1972/1984.

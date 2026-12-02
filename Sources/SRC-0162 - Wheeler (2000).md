@@ -34,7 +34,7 @@ tags:
 - **Citation Graph Centrality:** `1` dependent claims (`0` sole-source), listed in `1` article(s)
 
 ## Dependent Claims
-- [[CLM-0318 - glycine protects against inflammation]] (`bibliography_inferred`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
+- [[CLM-0328 - glycine protective anti inflammatory effects act as antiserotonin]] (`bibliography_inferred`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
 
 ## Raw Citations in Peat's Articles
 - [[tryptophan-serotonin-aging]] (ref #67): Am J Physiol Lung Cell Mol Physiol 2000 Aug;279(2):L390-8. Dietary glycine blunts lung inflammatory cell influx following acute endotoxin. Wheeler MD, Rose ML, Yamashima S, Enomoto N, Seabra V, Madren J, Thurman RG.

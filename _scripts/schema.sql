@@ -62,6 +62,8 @@ CREATE TABLE IF NOT EXISTS claims (
     claim_id TEXT PRIMARY KEY,
     slug TEXT NOT NULL UNIQUE,
     canonical_statement TEXT NOT NULL,
+    claim_tier TEXT NOT NULL DEFAULT 'thesis'
+        CHECK(claim_tier IN ('thesis', 'background_trivia')),
     claim_type TEXT NOT NULL
         CHECK(claim_type IN ('physiological', 'mechanistic', 'clinical_outcome', 'pharmacological', 'dietary', 'historical_institutional')),
     subject_entity TEXT,
@@ -110,7 +112,20 @@ CREATE TABLE IF NOT EXISTS claim_occurrences (
         CHECK(attribution_status IN ('explicitly_cited', 'bibliography_inferred', 'vague_attribution', 'asserted_bare')),
     attribution_note TEXT,
     wayback_earliest_seen TEXT,
+    occurrence_role TEXT NOT NULL DEFAULT 'thesis_assertion'
+        CHECK(occurrence_role IN ('thesis_assertion', 'adduced_evidence', 'background_setup')),
+    origin_claim_id TEXT,
     merge_rationale TEXT
+);
+
+CREATE TABLE IF NOT EXISTS dropped_claims (
+    original_claim_id TEXT PRIMARY KEY,
+    canonical_statement TEXT NOT NULL,
+    claim_type TEXT,
+    articles_json TEXT,
+    verbatim_quotes_json TEXT,
+    drop_rationale TEXT NOT NULL,
+    dropped_at TEXT NOT NULL
 );
 
 CREATE TABLE IF NOT EXISTS claim_source_links (

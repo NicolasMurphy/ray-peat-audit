@@ -33,7 +33,7 @@ tags:
 - **Citation Graph Centrality:** `2` dependent claims (`0` sole-source), listed in `0` article(s)
 
 ## Dependent Claims
+- [[CLM-0088 - serotonin neuronal excitotoxic death]] (`explicitly_cited`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
 - [[CLM-0259 - serotonin muscular dystrophy muscle degeneration]] (`explicitly_cited`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
-- [[CLM-0260 - serotonin nervous dystrophy neurological degeneration]] (`explicitly_cited`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
 
 ## Raw Citations in Peat's Articles

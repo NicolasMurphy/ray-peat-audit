@@ -33,6 +33,6 @@ tags:
 - **Citation Graph Centrality:** `1` dependent claims (`1` sole-source), listed in `0` article(s)
 
 ## Dependent Claims
-- [[CLM-0239 - ketones usable metabolic energy over stressed brain heart]] (`explicitly_cited`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
+- [[CLM-0219 - ketones stress hormone reduction prevent reverse alzheimers]] (`explicitly_cited`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
 
 ## Raw Citations in Peat's Articles

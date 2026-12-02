@@ -14,7 +14,7 @@ region_note: null
 resolution_method: pubmed
 retrieval_status: pending
 dependent_claim_count: 2
-sole_source_claim_count: 1
+sole_source_claim_count: 0
 listed_in_article_count: 1
 tags:
   - ray-peat-audit
@@ -31,11 +31,11 @@ tags:
 - **URL:** https://pubmed.ncbi.nlm.nih.gov/13888007/
 - **Retrieval Status:** `pending` (resolved via `pubmed`)
 - **Language / Region:** eng / Standard
-- **Citation Graph Centrality:** `2` dependent claims (`1` sole-source), listed in `1` article(s)
+- **Citation Graph Centrality:** `2` dependent claims (`0` sole-source), listed in `1` article(s)
 
 ## Dependent Claims
+- [[CLM-0108 - methysergide serotonin antagonism]] (`explicitly_cited`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
 - [[CLM-0168 - carcinoid excess serotonin flushing sweating diarrhea nausea pain]] (`bibliography_inferred`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
-- [[CLM-0172 - other ergot derivatives block serotonin more effectively than lsd]] (`explicitly_cited`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
 
 ## Raw Citations in Peat's Articles
 - [[serotonin-disease-aging-inflammation]] (ref #16): Br Med J. 1962 May 19;1(5289):1390-1. Carcinoid syndrome: alleviation of diarrhoea and flushing with "Deseril" and Ro 5-1025. Dubach UC, Gsell OR.

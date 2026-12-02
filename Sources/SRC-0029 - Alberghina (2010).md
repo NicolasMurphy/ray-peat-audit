@@ -14,7 +14,7 @@ region_note: null
 resolution_method: pubmed
 retrieval_status: pending
 dependent_claim_count: 1
-sole_source_claim_count: 1
+sole_source_claim_count: 0
 listed_in_article_count: 1
 tags:
   - ray-peat-audit
@@ -31,10 +31,10 @@ tags:
 - **URL:** https://pubmed.ncbi.nlm.nih.gov/20118469/
 - **Retrieval Status:** `pending` (resolved via `pubmed`)
 - **Language / Region:** eng / Standard
-- **Citation Graph Centrality:** `1` dependent claims (`1` sole-source), listed in `1` article(s)
+- **Citation Graph Centrality:** `1` dependent claims (`0` sole-source), listed in `1` article(s)
 
 ## Dependent Claims
-- [[CLM-0224 - dietary fiber horses increased circulating blood serotonin]] (`bibliography_inferred`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
+- [[CLM-0222 - fermentable fibers intestinal bacterial toxin formation]] (`bibliography_inferred`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
 
 ## Raw Citations in Peat's Articles
 - [[serotonin-disease-aging-inflammation]] (ref #1): Vet Rec. 2010 Jan 30;166(5):133-6. Effect of diet on plasma tryptophan and serotonin in trained mares and geldings. Alberghina D, Giannetto C, Visser EK, Ellis AD.

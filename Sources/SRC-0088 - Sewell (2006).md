@@ -14,7 +14,7 @@ region_note: null
 resolution_method: pubmed
 retrieval_status: pending
 dependent_claim_count: 1
-sole_source_claim_count: 1
+sole_source_claim_count: 0
 listed_in_article_count: 1
 tags:
   - ray-peat-audit
@@ -31,10 +31,10 @@ tags:
 - **URL:** https://pubmed.ncbi.nlm.nih.gov/16801660/
 - **Retrieval Status:** `pending` (resolved via `pubmed`)
 - **Language / Region:** eng / Standard
-- **Citation Graph Centrality:** `1` dependent claims (`1` sole-source), listed in `1` article(s)
+- **Citation Graph Centrality:** `1` dependent claims (`0` sole-source), listed in `1` article(s)
 
 ## Dependent Claims
-- [[CLM-0194 - cluster headaches respond favorably lsd ergot drugs]] (`explicitly_cited`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
+- [[CLM-0192 - migraine caused by excess serotonin treated by antiserotonin drugs]] (`explicitly_cited`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
 
 ## Raw Citations in Peat's Articles
 - [[serotonin-disease-aging-inflammation]] (ref #62): Neurology. 2006 Jun 27;66(12):1920-2. Cluster headache research, Sewell RA, Halpern JH, Pope HG.

@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0138
+claim_tier: thesis
 claim_type: mechanistic
 biological_context: cellular_in_vitro
 verification_status: unverified
@@ -38,8 +39,9 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[serotonin-depression-aggression]] (¶38, `asserted_bare`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-depression-aggression]] (¶38, `asserted_bare`)
 > Serotonin, like estrogen, lowers cellular ATP and interferes with oxidative metabolism.
 - *Attribution note:* Asserted bare; none of the bibliography entries study estrogen's effects on ATP or oxidative metabolism.
 

@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0262
+claim_tier: background_trivia
 claim_type: physiological
 biological_context: mammalian_general
 verification_status: unverified
@@ -38,8 +39,9 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[tryptophan-serotonin-aging]] (¶9, `asserted_bare`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[tryptophan-serotonin-aging]] (¶9, `asserted_bare`)
 > Muscle catabolism also releases a large amount of cysteine
 - *Attribution note:* Asserted without inline citation or matching reference in the bibliography.
 

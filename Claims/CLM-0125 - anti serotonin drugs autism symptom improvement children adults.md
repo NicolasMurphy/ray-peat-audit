@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0125
+claim_tier: thesis
 claim_type: pharmacological
 biological_context: human_clinical
 verification_status: unverified
@@ -38,7 +39,8 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[serotonin-depression-aggression]] (¶32, `vague_attribution`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-depression-aggression]] (¶32, `vague_attribution`)
 > and anti-serotonin drugs have caused improvement in both children and adults.
 - *Attribution note:* Part of the 'Some studies have reported' sentence with no matching autism reference in the bibliography.

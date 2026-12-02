@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0272
+claim_tier: background_trivia
 claim_type: dietary
 biological_context: mammalian_general
 verification_status: unverified
@@ -38,7 +39,8 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[tryptophan-serotonin-aging]] (¶12, `vague_attribution`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[tryptophan-serotonin-aging]] (¶12, `vague_attribution`)
 > Some research has been done on the amino acid requirements of rats over a significant part of their short lifespans. In rats and farm animals, the amount of tryptophan required decreases with time as the rate of growth slows.
 - *Attribution note:* Attributes to unnamed 'Some research' with no matching reference on age-dependent tryptophan requirements in rats or farm animals.

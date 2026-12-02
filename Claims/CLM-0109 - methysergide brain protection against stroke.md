@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0109
+claim_tier: thesis
 claim_type: clinical_outcome
 biological_context: mammalian_general
 verification_status: unverified
@@ -38,8 +39,9 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[serotonin-depression-aggression]] (¶27, `asserted_bare`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-depression-aggression]] (¶27, `asserted_bare`)
 > Methysergide, a related drug with antiserotonin activity, is effective in protecting the brain from the effects of strokes.
 - *Local mechanism phrasing:* Antiserotonin activity protects neurons from stroke-associated serotonin injury.
 - *Attribution note:* Asserted bare; ref 21 discusses platelet serotonin neurotoxicity in stroke but does not test methysergide.

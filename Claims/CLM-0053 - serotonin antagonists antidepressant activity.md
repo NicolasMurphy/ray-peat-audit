@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0053
+claim_tier: thesis
 claim_type: pharmacological
 biological_context: rodent_experimental
 verification_status: verified
@@ -63,13 +64,14 @@ Peat explicitly cited [Martin et al., 1992, Eur J Pharmacol](https://pubmed.ncbi
 ## Peat's Cited Sources
 - [[SRC-0016 - Martin (1992)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[serotonin-depression-aggression]]) — Martin et al. (1992) showed only that three selective 5-HT3 receptor antagonists reduced escape failures in a rat learned-helplessness model at low-to-moderate doses (failing at high doses) and cautiously stated they 'may have effects like those of conventional antidepressants in rats.' Peat generalizes this rodent subtype-specific screen to broad 'chemicals that antagonize serotonin' functioning as antidepressants.
 
-## Wording Variants & Article Occurrences
-### [[serotonin-depression-aggression]] (¶13, `explicitly_cited`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-depression-aggression]] (¶13, `explicitly_cited`)
 > And chemicals that antagonize serotonin do seem to function as antidepressants (Martin, et al., 1992).
 - *Attribution note:* Explicitly cites Martin, et al. (1992), matched to ref 16 (Eur J Pharmacol 212: 73-8, showing 5-HT3 receptor antagonists reverse learned helplessness in rats).
 
 ## Related Claims
-- `specializes` → [[CLM-0045 - antidepressant drugs direction serotonin modulation]] (Serotonin antagonists acting as antidepressants (Martin et al. 1992) exemplify antidepressants that oppose serotonin.)
+- `specializes` → [[CLM-0044 - ssri serotonin elevation does not explain antidepressant effect]] (Serotonin antagonists acting as antidepressants (Martin et al. 1992) exemplify antidepressants that oppose serotonin.)
 
 ## Verification Search Log
 - `NCBI PubMed (pubmed_search.py)`: `5-HT3 receptor antagonists depression review antidepressant` → Retrieved Bhatt et al. (2021), Sanchez et al. (2015), and Gorman (1999).

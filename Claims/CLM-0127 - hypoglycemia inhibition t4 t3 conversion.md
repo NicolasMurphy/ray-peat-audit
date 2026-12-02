@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0127
+claim_tier: background_trivia
 claim_type: mechanistic
 biological_context: mammalian_general
 verification_status: unverified
@@ -38,12 +39,13 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[serotonin-depression-aggression]] (¶33, `asserted_bare`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-depression-aggression]] (¶33, `asserted_bare`)
 > and hypoglycemia inhibits the conversion of thyroxine into the active T3 hormone.
 - *Attribution note:* Asserted bare without citation.
 
 ## Related Claims
+- `upstream_of` → [[CLM-0124 - thyroid hormone supplementation autism symptom improvement children]] (Serotonin-driven impaired T4-to-T3 conversion and hypometabolism justify thyroid supplementation in autism and serotonin-excess syndromes.)
 - `upstream_of` → [[CLM-0128 - hypoglycemia hypothyroidism increased noradrenaline]] (Hypoglycemia and resulting hypothyroidism increase noradrenaline.)
-- `upstream_of` → [[CLM-0130 - thyroid supplementation justified autism serotonin excess]] (Serotonin-driven impaired T4-to-T3 conversion and hypometabolism justify thyroid supplementation in autism and serotonin-excess syndromes.)
 - ← `upstream_of` [[CLM-0126 - serotonin hypoglycemia]] (Serotonin-induced hypoglycemia inhibits conversion of T4 into active T3.)

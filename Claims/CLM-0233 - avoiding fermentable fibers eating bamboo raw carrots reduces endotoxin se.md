@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0233
+claim_tier: thesis
 claim_type: dietary
 biological_context: human_clinical
 verification_status: unverified
@@ -38,8 +39,9 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[serotonin-disease-aging-inflammation]] (¶33, `asserted_bare`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-disease-aging-inflammation]] (¶33, `asserted_bare`)
 > Besides avoiding foods containing fermentable fibers and starches that resist quick digestion, eating fibrous foods that contain antibacterial chemicals, such as bamboo shoots or raw carrots, helps to reduce endotoxin and serotonin.
 - *Local mechanism phrasing:* Antibacterial chemicals in bamboo shoots and raw carrots suppress gut bacteria that generate endotoxin and stimulate intestinal serotonin release.
 - *Attribution note:* Asserted bare without inline or bibliography citation.

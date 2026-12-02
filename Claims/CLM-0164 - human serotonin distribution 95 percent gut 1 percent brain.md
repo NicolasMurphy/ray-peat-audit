@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0164
+claim_tier: background_trivia
 claim_type: physiological
 biological_context: human_clinical
 verification_status: unverified
@@ -38,7 +39,8 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[serotonin-disease-aging-inflammation]] (¶7, `asserted_bare`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-disease-aging-inflammation]] (¶7, `asserted_bare`)
 > The normal intestine contains about 95% of the serotonin in the body (and the brain normally contains only about 1%)
 - *Attribution note:* Asserted bare without inline or bibliography citation.

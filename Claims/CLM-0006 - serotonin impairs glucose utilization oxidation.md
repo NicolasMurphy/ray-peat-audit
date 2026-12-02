@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0006
+claim_tier: thesis
 claim_type: mechanistic
 biological_context: mammalian_general
 verification_status: unverified
@@ -40,13 +41,14 @@ tags:
 - [[SRC-0191 - McCullough (1965)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
 - [[SRC-0081 - Moore (2004)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
 
-## Wording Variants & Article Occurrences
-### [[serotonin-disease-aging-inflammation]] (¶24, `explicitly_cited`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-disease-aging-inflammation]] (¶24, `explicitly_cited`)
 > It also appears to interfere with the use of glucose (de Leiva, et al., 1978, Moore, et al., 2004).
 - *Attribution note:* Explicitly cites de Leiva et al. (1978) [47] (note: ref_index 47 also has McCullough & Myers 1965 appended) and Moore et al. (2004) [54] inline.
 - *Canonicalization note:* SDAI-067 (serotonin interferes with the metabolic utilization of glucose) and TSA-060 (serotonin impairs the cellular ability to oxidize glucose) are wording variants of the same metabolic claim across two articles.
 
-### [[tryptophan-serotonin-aging]] (¶19, `asserted_bare`)
+#### [[tryptophan-serotonin-aging]] (¶19, `asserted_bare`)
 > The ability to oxidize sugar is impaired by serotonin
 - *Attribution note:* Asserted without inline citation or matching reference in the bibliography.
 - *Canonicalization note:* SDAI-067 (serotonin interferes with the metabolic utilization of glucose) and TSA-060 (serotonin impairs the cellular ability to oxidize glucose) are wording variants of the same metabolic claim across two articles.

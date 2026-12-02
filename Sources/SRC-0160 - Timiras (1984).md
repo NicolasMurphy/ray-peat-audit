@@ -14,7 +14,7 @@ region_note: null
 resolution_method: pubmed
 retrieval_status: abstract_only
 dependent_claim_count: 2
-sole_source_claim_count: 1
+sole_source_claim_count: 0
 listed_in_article_count: 1
 tags:
   - ray-peat-audit
@@ -31,7 +31,7 @@ tags:
 - **URL:** https://pubmed.ncbi.nlm.nih.gov/6514109/
 - **Retrieval Status:** `abstract_only` (resolved via `pubmed`)
 - **Language / Region:** eng / Standard
-- **Citation Graph Centrality:** `2` dependent claims (`1` sole-source), listed in `1` article(s)
+- **Citation Graph Centrality:** `2` dependent claims (`0` sole-source), listed in `1` article(s)
 
 ## Verified Source Findings
 Timiras, Hudson & Segall (1984, Neurobiol Aging) measured regional brain monoamines and metabolizing enzymes across the lifespan of female rats. Regional brain serotonin remained unchanged from 2 to 30 months and increased at 36 months, whereas catecholamines progressively decreased. Tryptophan restriction from weaning to 2 years markedly reduced serotonin in all brain regions and lowered norepinephrine in cerebral hemispheres; refeeding produced partial serotonin recovery (remaining below controls at 36 months), a norepinephrine rebound, and incomplete growth compensation.

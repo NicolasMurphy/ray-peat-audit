@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0159
+claim_tier: background_trivia
 claim_type: historical_institutional
 biological_context: institutional_historical
 verification_status: unverified
@@ -38,7 +39,8 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[serotonin-disease-aging-inflammation]] (¶6, `asserted_bare`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-disease-aging-inflammation]] (¶6, `asserted_bare`)
 > Since he knew that LSD produced mental effects (Sandoz had distributed samples of it to researchers in 1947), he reasoned that the brain might also contain serotonin, and by 1952 was able to demonstrate that it does contain small amounts of it.
 - *Attribution note:* Historical priority and dating claims (1947 Sandoz distribution, 1952 Gaddum demonstration of brain serotonin) are asserted without matching bibliography entries (refs 23 and 24 are 1953-1954 antagonism papers).

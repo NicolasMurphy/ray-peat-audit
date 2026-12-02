@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0354
+claim_tier: background_trivia
 claim_type: dietary
 biological_context: unspecified
 verification_status: unverified
@@ -38,10 +39,11 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[tryptophan-serotonin-aging]] (¶36, `asserted_bare`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[tryptophan-serotonin-aging]] (¶36, `asserted_bare`)
 > Coconut oil, because of its saturated fatty acids of varied chain length, and its low linoleic acid content, should be considered as part of a protective diet.
 - *Attribution note:* Dietary fat composition claim asserted without inline citation or matching reference.
 
 ## Related Claims
-- `upstream_of` → [[CLM-0355 - dietary coconut oil protective dietary effect]] (Coconut oil's varied saturated fatty acids and low linoleic acid content explain its proposed role in a protective diet.)
+- `upstream_of` → [[CLM-0343 - short medium chain saturated fatty acids antiserotonin activity]] (Coconut oil's varied saturated fatty acids and low linoleic acid content explain its proposed role in a protective diet.)

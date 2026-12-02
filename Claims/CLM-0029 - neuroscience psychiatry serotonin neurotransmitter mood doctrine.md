@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0029
+claim_tier: background_trivia
 claim_type: historical_institutional
 biological_context: institutional_historical
 verification_status: unverified
@@ -38,7 +39,8 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[serotonin-depression-aggression]] (¶6, `asserted_bare`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-depression-aggression]] (¶6, `asserted_bare`)
 > When those drugs were popular, serotonin wasn't recognized as a "neurotransmitter." It wasn't until the 1960s that our present set of doctrines regarding serotonin's effects on mood and behavior came into being.
 - *Attribution note:* Historical assertion made without citation.

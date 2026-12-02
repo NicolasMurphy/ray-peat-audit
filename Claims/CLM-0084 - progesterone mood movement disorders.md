@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0084
+claim_tier: thesis
 claim_type: clinical_outcome
 biological_context: human_clinical
 verification_status: unverified
@@ -38,13 +39,14 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[serotonin-depression-aggression]] (¶19, `asserted_bare`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-depression-aggression]] (¶19, `asserted_bare`)
 > This suggests that progesterone will be therapeutic in the movement disorders, as it is in various mood problems.
 - *Local mechanism phrasing:* Progesterone acts as precursor to GABA-facilitating allopregnanolone and exerts specific antiserotonin actions.
 - *Attribution note:* Asserted bare without citation.
 
 ## Related Claims
-- ← `upstream_of` [[CLM-0005 - progesterone direct antiserotonin actions vessels nerves]] (Progesterone's specific antiserotonin actions further support its therapeutic effect in mood and movement disorders.)
 - ← `upstream_of` [[CLM-0082 - progesterone allopregnanolone gabaergic inhibition]] (Progesterone's conversion to GABA-facilitating allopregnanolone underlies its expected therapeutic role in mood and movement disorders.)
 - ← `upstream_of` [[CLM-0083 - mood movement disorders gaba deficiency]] (GABA deficiency in mood and movement disorders motivates progesterone therapy.)
+- ← `upstream_of` [[CLM-0004 - progesterone reduces excess serotonin formation release]] (Progesterone's specific antiserotonin actions further support its therapeutic effect in mood and movement disorders.)

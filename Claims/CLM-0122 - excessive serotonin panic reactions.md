@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0122
+claim_tier: thesis
 claim_type: mechanistic
 biological_context: human_clinical
 verification_status: unverified
@@ -38,8 +39,9 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[serotonin-depression-aggression]] (¶31, `asserted_bare`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-depression-aggression]] (¶31, `asserted_bare`)
 > some panic reactions, and other maladaptive biological events associated with problems of energy metabolism, are promoted by excessive serotonin.
 - *Local mechanism phrasing:* Associated with problems of energy metabolism promoted by excess serotonin.
 - *Attribution note:* Asserted bare with no panic-disorder reference in the bibliography.

@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0023
+claim_tier: background_trivia
 claim_type: physiological
 biological_context: mammalian_general
 verification_status: unverified
@@ -38,11 +39,12 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[serotonin-depression-aggression]] (¶5, `asserted_bare`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-depression-aggression]] (¶5, `asserted_bare`)
 > Tryptophan is easily converted to serotonin and melatonin in the body.
 - *Attribution note:* Asserted as standard biochemistry without inline citation; ref 5 addresses tryptophan conversion to serotonin in liver failure but not melatonin.
 
 ## Related Claims
 - ← `related_to` [[CLM-0165 - tryptophan serotonin conversion 1 percent normal 60 percent carcinoid]] (Quantifies dietary tryptophan conversion to serotonin (1% normally vs. up to 60% in carcinoid), qualifying the general claim that tryptophan readily converts to serotonin.)
-- ← `related_to` [[CLM-0230 - excess dietary tryptophan deficiencies inflammation raise serotonin]] (Excess dietary tryptophan raising serotonin production under deficiencies/inflammation builds on endogenous tryptophan-to-serotonin conversion.)
+- ← `related_to` [[CLM-0018 - low dietary tryptophan reduces serotonin]] (Excess dietary tryptophan raising serotonin production under deficiencies/inflammation builds on endogenous tryptophan-to-serotonin conversion.)

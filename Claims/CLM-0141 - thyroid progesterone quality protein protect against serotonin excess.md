@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0141
+claim_tier: thesis
 claim_type: dietary
 biological_context: human_clinical
 verification_status: unverified
@@ -38,12 +39,13 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[serotonin-depression-aggression]] (¶40, `asserted_bare`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-depression-aggression]] (¶40, `asserted_bare`)
 > Thyroid, progesterone, and high quality protein nutrition are central to protection against the serotonin syndromes.
 - *Local mechanism phrasing:* Supports high-energy respiratory metabolism, directly opposes serotonergic signaling, and supplies competing amino acids.
 - *Attribution note:* Asserted bare as a composite clinical/dietary recommendation (indirectly supported by ref 5 on BCAAs and ref 28 on T3 in rat learned helplessness, neither directly testing this triad in human serotonin syndromes).
 
 ## Related Claims
 - ← `related_to` [[CLM-0004 - progesterone reduces excess serotonin formation release]] (Progesterone's counteraction of excess serotonin underpins its inclusion in the protective triad against serotonin-excess syndromes.)
-- ← `related_to` [[CLM-0008 - thyroid hormone reduces excess serotonin]] (Thyroid hormone's serotonin-lowering effect underpins its inclusion in the protective triad against serotonin-excess syndromes.)
+- ← `related_to` [[CLM-0007 - hypothyroidism increases serotonin synthesis activity]] (Thyroid hormone's serotonin-lowering effect underpins its inclusion in the protective triad against serotonin-excess syndromes.)

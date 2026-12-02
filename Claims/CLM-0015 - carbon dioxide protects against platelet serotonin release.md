@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0015
+claim_tier: thesis
 claim_type: physiological
 biological_context: mammalian_general
 verification_status: verified
@@ -27,10 +28,10 @@ tags:
   - physiological
 ---
 
-# CLM-0015: Carbon dioxide protects against excessive serotonin release, whereas carbon dioxide deficiency (hypocapnia) causes platelets to release their stored serotonin.
+# CLM-0015: Carbon dioxide protects against excessive serotonin release and supports pulmonary endothelial serotonin clearance, whereas hypocapnia triggers platelet serotonin release and impairs lung serotonin degradation.
 
 ## Summary
-- **Proposed Mechanism:** _None proposed_
+- **Proposed Mechanism:** Adequate CO2 stabilizes platelet serotonin storage and pulmonary endothelial serotonin binding (proposed by Peat to enable indoleamine 2,3-dioxygenase clearance), whereas hypocapnia causes release and impaired clearance.
 - **First Asserted:** `2001–2006` (date_range) — Earliest verified in tryptophan-serotonin-aging (floor Oct 2001, Wayback 2006-07-16); repeated in serotonin-disease-aging-inflammation.
 - **Citation Status:** `always_bare` (0 Peat-cited source(s) across 2 article(s))
 - **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `none_proposed` | **Timing vs. Field:** `divergent_no_consensus`
@@ -66,19 +67,30 @@ The in vitro dependence of platelet aggregation and 14C-serotonin release on CO2
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[serotonin-disease-aging-inflammation]] (¶30, `asserted_bare`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-disease-aging-inflammation]] (¶30, `asserted_bare`)
 > A lack of carbon dioxide makes platelets release their stored serotonin
 - *Attribution note:* Asserted bare without inline or bibliography citation.
 - *Canonicalization note:* SDAI-087 (carbon dioxide deficiency causes platelets to release their stored serotonin) and TSA-112 (carbon dioxide protects against excessive serotonin release) state complementary negative and positive formulations of the same CO2-dependent serotonin-release relationship across two articles.
 
-### [[tryptophan-serotonin-aging]] (¶34, `asserted_bare`)
+#### [[tryptophan-serotonin-aging]] (¶34, `asserted_bare`)
 > Carbon dioxide, high altitude, thyroid, progesterone, caffeine, aspirin, and decreased tryptophan consumption protect against excessive serotonin release.
 - *Attribution note:* Asserted without inline citation or matching CO2-serotonin reference in the bibliography.
 - *Canonicalization note:* SDAI-087 (carbon dioxide deficiency causes platelets to release their stored serotonin) and TSA-112 (carbon dioxide protects against excessive serotonin release) state complementary negative and positive formulations of the same CO2-dependent serotonin-release relationship across two articles.
 
-## Related Claims
-- `related_to` → [[CLM-0229 - hypocapnia impairs pulmonary endothelial serotonin binding ido]] (Hypocapnia-induced serotonin release from platelets parallels proposed failure of pulmonary endothelial serotonin binding.)
+### Adduced Evidence & Single-Study Citations Collapsed Under This Thesis
+#### [[serotonin-disease-aging-inflammation]] (¶30, `asserted_bare`, collapsed from `CLM-0228`)
+> The lung can bind and destroy any excess serotonin that reaches it.
+- *Local mechanism phrasing:* Pulmonary endothelial cells bind circulating serotonin, enabling indoleamine 2,3-dioxygenase to destroy it.
+- *Attribution note:* Asserted bare; ref_index 4 (Bazarevich et al., 1976) concerns serotonin producing 'shock lung' syndrome rather than physiological pulmonary binding and IDO degradation of serotonin.
+- *Collapse note:* Re-grained from CLM-0228: Pulmonary endothelial clearance premise (attributed by Peat to indoleamine 2,3-dioxygenase) directly paired with hypocapnia in CLM-0015.
+
+#### [[serotonin-disease-aging-inflammation]] (¶30, `asserted_bare`, collapsed from `CLM-0229`)
+> and it probably has the same effect in the lung endothelial cells. Without being able to bind the serotonin, the enzyme (indoleamine 2,3-dioxygenase) would be unable to destroy it.
+- *Local mechanism phrasing:* Without carbon dioxide, lung endothelial cells release or fail to bind serotonin, depriving indoleamine 2,3-dioxygenase of bound substrate.
+- *Attribution note:* Asserted bare without inline or bibliography citation.
+- *Collapse note:* Re-grained from CLM-0229: Second clause of the CO2-deficiency sentence extending hypocapnic platelet serotonin release to impaired lung endothelial binding/degradation (CLM-0015).
 
 ## Verification Search Log
 - `pubmed`: `(platelets OR platelet) AND ("carbon dioxide" OR hypocapnia OR hypercapnia OR hyperventilation OR alkalosis) AND (serotonin OR "5-hydroxytryptamine" OR "5-HT")` → Retrieved Rickaby, Dawson & Linehan (1984, PMID 6420799) proving pulmonary endothelial 5-HT uptake is CO2/pH-independent.

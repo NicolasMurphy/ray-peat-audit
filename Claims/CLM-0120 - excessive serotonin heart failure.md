@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0120
+claim_tier: thesis
 claim_type: mechanistic
 biological_context: mammalian_general
 verification_status: unverified
@@ -38,8 +39,9 @@ tags:
 ## Peat's Cited Sources
 - [[SRC-0014 - Sole (1985)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[serotonin-depression-aggression]])
 
-## Wording Variants & Article Occurrences
-### [[serotonin-depression-aggression]] (¶31, `bibliography_inferred`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-depression-aggression]] (¶31, `bibliography_inferred`)
 > Heart failure, hypertension, muscle hyperalgesia (Babenko, et al., 2000), some panic reactions, and other maladaptive biological events associated with problems of energy metabolism, are promoted by excessive serotonin.
 - *Local mechanism phrasing:* Associated with problems of energy metabolism promoted by excess serotonin.
 - *Attribution note:* Ref 14 (Sole et al., 1985) reports increased serotonergic activity in specific brain nuclei in congestive heart failure in cardiomyopathic hamsters, partially normalized by digitoxin.

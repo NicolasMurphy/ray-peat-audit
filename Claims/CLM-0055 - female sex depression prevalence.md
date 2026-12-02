@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0055
+claim_tier: background_trivia
 claim_type: clinical_outcome
 biological_context: human_clinical
 verification_status: unverified
@@ -38,11 +39,12 @@ tags:
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
 
-## Wording Variants & Article Occurrences
-### [[serotonin-depression-aggression]] (¶15, `asserted_bare`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[serotonin-depression-aggression]] (¶15, `asserted_bare`)
 > Serotonin and estrogen have many systematically interrelated functions, and women are much more likely to suffer from depression than men are.
 - *Local mechanism phrasing:* Interrelated functions of estrogen and serotonin contribute to higher depression rates in women.
 - *Attribution note:* Epidemiological claim asserted bare.
 
 ## Related Claims
-- ← `upstream_of` [[CLM-0056 - estrogen serotonin histamine]] (Estrogen elevating serotonin and histamine is linked to women's higher depression rates.)
+- ← `upstream_of` [[CLM-0174 - estrogen increased serotonin synthesis activity]] (Estrogen elevating serotonin and histamine is linked to women's higher depression rates.)

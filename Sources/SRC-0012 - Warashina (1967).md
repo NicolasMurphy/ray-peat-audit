@@ -13,7 +13,7 @@ language: ger
 region_note: null
 resolution_method: pubmed
 retrieval_status: metadata_only
-dependent_claim_count: 2
+dependent_claim_count: 1
 sole_source_claim_count: 0
 listed_in_article_count: 1
 tags:
@@ -31,14 +31,13 @@ tags:
 - **URL:** https://pubmed.ncbi.nlm.nih.gov/4226745/
 - **Retrieval Status:** `metadata_only` (resolved via `pubmed`)
 - **Language / Region:** ger / Standard
-- **Citation Graph Centrality:** `2` dependent claims (`0` sole-source), listed in `1` article(s)
+- **Citation Graph Centrality:** `1` dependent claims (`0` sole-source), listed in `1` article(s)
 
 ## Verified Source Findings
 Bibliographic indexing confirmed in MEDLINE/PubMed (PMID 4226745) and OpenAlex, which resolves DOI 10.1515/bchm2.1967.348.1.139 for Warashina Y (1967), 'Serotoninwirkung auf die oxydative Phosphorylierung: Uber die Wirkung von Serotonin auf die Phosphorylierung bei Rattenlebermitochondrien', Hoppe-Seyler's Zeitschrift fur physiologische Chemie 348(2):139-148 (MeSH: Adenosine Triphosphatases, Glutarates, Liver, Mitochondria, Oxidative Phosphorylation, Oxygen Consumption, Rats, Serotonin). Neither PubMed nor OpenAlex contains an abstract (is_oa=false, has_abs=false), and the De Gruyter publisher archive is paywalled without an accessible abstract. Although a secondary ResearchGate web-search snippet suggested 0.1-1 mM serotonin inhibited alpha-oxoglutarate phosphorylation/oxidation (~25% P/O reduction) in isolated rat liver mitochondria, neither the complete verified publisher abstract nor full text could be directly retrieved; therefore retrieval_status is strictly metadata_only.
 
 ## Dependent Claims
-- [[CLM-0001 - serotonin inhibits mitochondrial respiration atp]] (`bibliography_inferred`, fidelity: `unretrievable`, in [[serotonin-depression-aggression]]) — Verified metadata, MeSH terms (PMID 4226745), and DOI (10.1515/bchm2.1967.348.1.139) exist, but neither the complete publisher abstract nor full text of this paywalled 1967 German paper could be directly retrieved from PubMed, OpenAlex, or De Gruyter.
-- [[CLM-0061 - serotonin estrogen liver brain energy metabolism]] (`bibliography_inferred`, fidelity: `unretrievable`, in [[serotonin-depression-aggression]]) — Full text and complete verified abstract of Warashina (1967) could not be directly retrieved; title/MeSH indicate only isolated rat liver mitochondria with serotonin (no brain or estrogen data).
+- [[CLM-0001 - serotonin inhibits mitochondrial respiration atp]] (`bibliography_inferred`, fidelity: `unretrievable`, in [[serotonin-depression-aggression]]) — Verified metadata, MeSH terms (PMID 4226745), and DOI (10.1515/bchm2.1967.348.1.139) exist, but neither the complete publisher abstract nor full text of this paywalled 1967 German paper could be directly retrieved from PubMed, OpenAlex, or De Gruyter. | Full text and complete verified abstract of Warashina (1967) could not be directly retrieved; title/MeSH indicate only isolated rat liver mitochondria with serotonin (no brain or estrogen data).
 
 ## Raw Citations in Peat's Articles
 - [[serotonin-depression-aggression]] (ref #12): Warashina Y. [On the effect of serotonin on phosphorylation of rat liver mitochondria]. Hoppe-Seylers Zeitschrift fur Physiologische Chemie, 1967 Feb, 348(2):139-48.

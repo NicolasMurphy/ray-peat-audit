@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0345
+claim_tier: thesis
 claim_type: mechanistic
 biological_context: mammalian_general
 verification_status: unverified
@@ -41,8 +42,9 @@ tags:
 - [[SRC-0133 - Mart (1984)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
 - [[SRC-0113 - Garcia (1997)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
 
-## Wording Variants & Article Occurrences
-### [[tryptophan-serotonin-aging]] (¶35, `bibliography_inferred`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[tryptophan-serotonin-aging]] (¶35, `bibliography_inferred`)
 > Serotonin liberates free fatty acids from the tissues, especially the polyunsaturated fats
 - *Attribution note:* Directly supported by Garcia and Kim (1997, ref 17: 5-HT2A stimulation mobilizes arachidonate and DHA as free fatty acids in rat glioma cells), Martinez-Conde et al. (1984, ref 38: lipolytic effect of serotonin in rat adipocytes including linoleic acid), Rath and Kujalova (1975, ref 49: serotonin releases FFAs from human and rat adipose tissue), and Yoshimura et al. (1969, ref 73: lipolytic action of serotonin in brown adipose tissue).
 

@@ -13,8 +13,8 @@ language: eng
 region_note: null
 resolution_method: pubmed
 retrieval_status: pending
-dependent_claim_count: 2
-sole_source_claim_count: 1
+dependent_claim_count: 1
+sole_source_claim_count: 0
 listed_in_article_count: 1
 tags:
   - ray-peat-audit
@@ -31,11 +31,10 @@ tags:
 - **URL:** https://pubmed.ncbi.nlm.nih.gov/10564180/
 - **Retrieval Status:** `pending` (resolved via `pubmed`)
 - **Language / Region:** eng / Standard
-- **Citation Graph Centrality:** `2` dependent claims (`1` sole-source), listed in `1` article(s)
+- **Citation Graph Centrality:** `1` dependent claims (`0` sole-source), listed in `1` article(s)
 
 ## Dependent Claims
-- [[CLM-0318 - glycine protects against inflammation]] (`bibliography_inferred`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
-- [[CLM-0330 - glycine inhibits tnf production]] (`bibliography_inferred`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
+- [[CLM-0328 - glycine protective anti inflammatory effects act as antiserotonin]] (`bibliography_inferred`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
 
 ## Raw Citations in Peat's Articles
 - [[tryptophan-serotonin-aging]] (ref #68): Am J Physiol 1999 Nov;277(5 Pt 1):L952-9. Production of superoxide and TNF-alpha from alveolar macrophages is blunted by glycine. Wheeler MD, Thurman RG.

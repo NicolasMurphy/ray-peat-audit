@@ -1,6 +1,7 @@
 ---
 type: claim
 claim_id: CLM-0264
+claim_tier: background_trivia
 claim_type: physiological
 biological_context: mammalian_general
 verification_status: verified
@@ -59,14 +60,14 @@ Stress-induced mobilization of plasma free fatty acids from adipose tissue was e
 ## Peat's Cited Sources
 - [[SRC-0072 - Knott (1977)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `supports`, in [[tryptophan-serotonin-aging]]) — Directly demonstrates that brief environmental disturbance stress rapidly elevates plasma unesterified fatty acids (alongside corticosterone), peaking at 12 min in fasted rats.
 
-## Wording Variants & Article Occurrences
-### [[tryptophan-serotonin-aging]] (¶9, `bibliography_inferred`)
+## Wording Variants & Adduced Evidence Occurrences
+### Thesis Assertions
+#### [[tryptophan-serotonin-aging]] (¶9, `bibliography_inferred`)
 > Stress also liberates free fatty acids from storage
 - *Attribution note:* No inline citation, but Knott, Hutson, and Curzon (1977, ref 30) directly shows that disturbing/stressing rats rapidly increases plasma unesterified fatty acids.
 
 ## Related Claims
 - `upstream_of` → [[CLM-0002 - free fatty acids pufas increase brain tryptophan serotonin]] (Stress-liberated free fatty acids drive increased brain tryptophan uptake and serotonin formation.)
-- `upstream_of` → [[CLM-0350 - stress ffa release promotes tryptophan liberation serotonin]] (Stress-induced free fatty acid release from storage is the upstream lipolytic step driving tryptophan liberation and serotonin formation.)
 
 ## Verification Search Log
 - `pubmed`: `(Cardon[Author] AND Gordon[Author] AND 1959[dp]) OR (Bogdonoff[Author] AND 1959[dp] AND fatty) OR (Djurhuus[Author] AND cortisol AND lipolysis AND 2002[dp]) OR (Havel[Author] AND Goldfien[Author] AND 1959[dp])` → Retrieved Cardon & Gordon (1959, PMID 13807664), Bogdonoff et al. (1959, PMID 13634187), and Djurhuus et al. (2002, PMID 12067858).

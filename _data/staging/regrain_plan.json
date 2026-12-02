@@ -1,0 +1,2988 @@
+{
+  "summary": {
+    "input_claims": 372,
+    "keep_thesis": 114,
+    "merge_as_variant": 24,
+    "collapse_as_evidence": 163,
+    "tag_background": 54,
+    "drop": 17
+  },
+  "decisions": [
+    {
+      "claim_id": "CLM-0001",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Serotonin inhibits mitochondrial respiration and oxidative energy metabolism across tissues (including brain, liver, and skeletal muscle), reducing cellular ATP production.",
+      "updated_proposed_mechanism": "Serotonin directly inhibits mitochondrial respiratory enzymes, impairs oxidative phosphorylation, and reduces tissue oxygen delivery via vasoconstriction.",
+      "rationale": "Core verified Peat bioenergetics thesis spanning all three articles once tissue-specific and vasoconstrictive-hypoxia sub-claims are absorbed [needs_verdict_resynthesis]."
+    },
+    {
+      "claim_id": "CLM-0002",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Circulating free fatty acids\u2014particularly polyunsaturated fatty acids (PUFAs), mobilized by stress, exercise, or darkness\u2014increase brain tryptophan uptake and elevate brain serotonin synthesis.",
+      "updated_proposed_mechanism": "Free fatty acids (especially PUFAs) displace albumin-bound tryptophan, increasing free plasma tryptophan transport across the blood-brain barrier and upregulating tryptophan hydroxylase-mediated serotonin synthesis.",
+      "rationale": "Core verified Peat fatty-acid/serotonin thesis absorbing stress/exercise/darkness FFA triggers and omega-3 TPH-2 deficiency evidence [needs_verdict_resynthesis]."
+    },
+    {
+      "claim_id": "CLM-0003",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Distinct verified cardiovascular thesis that excess serotonin promotes hypertension across two articles."
+    },
+    {
+      "claim_id": "CLM-0004",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Progesterone counteracts serotonin excess through direct antiserotonin actions on nerves and blood vessels, reduced serotonin synthesis/release, and accelerated serotonin degradation.",
+      "updated_proposed_mechanism": "Progesterone activates MAO-A to accelerate serotonin catabolism, inhibits firing of serotonergic neurons, and exerts direct antiserotonin effects on vascular and neural tissues.",
+      "rationale": "Core Peat endocrine thesis uniting progesterone antiserotonin protection across all three articles."
+    },
+    {
+      "claim_id": "CLM-0005",
+      "action": "MERGE_AS_VARIANT",
+      "target_claim_id": "CLM-0004",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Overlapping restatement of progesterone antiserotonin action focusing on direct vascular and neural effects."
+    },
+    {
+      "claim_id": "CLM-0006",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Distinct testable metabolic thesis spanning two articles that serotonin impairs cellular utilization and oxidation of glucose."
+    },
+    {
+      "claim_id": "CLM-0007",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Hypothyroidism elevates serotonin synthesis, levels, and serotonergic activity, whereas adequate thyroid hormone lowers and normalizes excess serotonin (accounting for overlapping clinical symptoms).",
+      "updated_proposed_mechanism": "Thyroid deficiency increases serotonin synthesis and reduces clearance, while thyroid hormone suppresses serotonin formation/release and accelerates its elimination.",
+      "rationale": "Core Peat thyroid-serotonin thesis unifying directional inverses and clinical symptom overlap across all three articles."
+    },
+    {
+      "claim_id": "CLM-0008",
+      "action": "MERGE_AS_VARIANT",
+      "target_claim_id": "CLM-0007",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Direct directional inverse of CLM-0007 (thyroid hormone reducing/eliminating excess serotonin)."
+    },
+    {
+      "claim_id": "CLM-0009",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Increased serotonin impairs learning and memory consolidation, whereas lowering tryptophan/serotonin or administering serotonin antagonists (including LSD) improves learning, alertness, and playfulness.",
+      "updated_proposed_mechanism": "Elevated central serotonergic signaling inhibits memory consolidation, whereas tryptophan depletion or serotonin receptor antagonism disinhibits learning and alertness.",
+      "rationale": "Core Peat cognitive thesis uniting serotonin learning impairment with tryptophan-lowering and antiserotonin enhancement across A1 and A2."
+    },
+    {
+      "claim_id": "CLM-0010",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0009",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Pharmacological animal evidence (LSD and serotonin antagonists improving learning) supporting the serotonin-learning thesis CLM-0009."
+    },
+    {
+      "claim_id": "CLM-0011",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Serotonin functions alongside histamine as a pro-inflammatory stress mediator (released from mast cells and platelets) that drives inflammation, edema, bronchoconstriction/asthma, urticaria, immunosuppression, alcohol-induced GI injury, and shock.",
+      "updated_proposed_mechanism": "Mast-cell and platelet release of serotonin (alongside histamine) stimulates TNF production and inflammatory vascular/airway signaling that must be balanced by high-energy oxidative metabolism.",
+      "rationale": "Core verified inflammatory thesis absorbing platelet/histamine organ pathologies, shock, bronchoconstriction, and TNF sub-mechanisms [needs_verdict_resynthesis]."
+    },
+    {
+      "claim_id": "CLM-0012",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Increased or prolonged serotonergic signaling stimulates HPA-axis and adrenal steroid secretion\u2014raising ACTH, cortisol, and aldosterone\u2014and makes stress-induced catabolism self-perpetuating.",
+      "updated_proposed_mechanism": "Serotonin activates the adrenal cortex directly, via pituitary ACTH release, and via the renin-angiotensin system to drive cortisol and aldosterone secretion.",
+      "rationale": "Core Peat neuroendocrine stress-axis thesis combining ACTH/cortisol/aldosterone stimulation and adrenal/RAS sub-mechanisms across A1 and A3."
+    },
+    {
+      "claim_id": "CLM-0013",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Distinct verified Peat toxicology thesis across A1 and A2 that tryptophan is the only carcinogenic amino acid."
+    },
+    {
+      "claim_id": "CLM-0014",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Distinct verified human clinical thesis across A1 and A2 that St. John's wort can cause serotonin syndrome."
+    },
+    {
+      "claim_id": "CLM-0015",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Carbon dioxide protects against excessive serotonin release and supports pulmonary endothelial serotonin clearance, whereas hypocapnia triggers platelet serotonin release and impairs lung serotonin degradation.",
+      "updated_proposed_mechanism": "Adequate CO2 stabilizes platelet serotonin storage and pulmonary endothelial serotonin binding (proposed by Peat to enable indoleamine 2,3-dioxygenase clearance), whereas hypocapnia causes release and impaired clearance.",
+      "rationale": "Core verified CO2-serotonin thesis across A1 and A3 absorbing pulmonary endothelial binding/IDO clearance sub-claims [needs_verdict_resynthesis]."
+    },
+    {
+      "claim_id": "CLM-0016",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Excess serotonin promotes organ-impairing tissue fibrosis, including vascular thickening, diabetic basement-membrane thickening, and right-sided cardiac valvular fibrosis in carcinoid syndrome.",
+      "updated_proposed_mechanism": "Serotonin stimulates cell proliferation and connective-tissue/collagen deposition across vascular, capillary, cardiac, and parenchymal tissues.",
+      "rationale": "Core verified fibrosis thesis uniting A1 and A3 by absorbing cell-division/connective-tissue sub-steps, diabetic microangiopathy, and carcinoid valve fibrosis [needs_verdict_resynthesis]."
+    },
+    {
+      "claim_id": "CLM-0017",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Dietary tryptophan restriction significantly extends average, maximum, and healthy lifespan in experimental rodents while preserving youthfulness, fertility, metabolic rate, and thermoregulation.",
+      "updated_proposed_mechanism": "Reducing dietary tryptophan lowers brain serotonin, delaying neuroendocrine aging and maintaining youthful metabolism and reproductive capacity.",
+      "rationale": "Core verified longevity thesis absorbing rodent fertility-to-36-months, youthful appearance, metabolic-rate, and thermoregulation experimental endpoints [needs_verdict_resynthesis]."
+    },
+    {
+      "claim_id": "CLM-0018",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Dietary tryptophan intake directly governs serotonin load: reducing dietary tryptophan lowers brain serotonin and protects against excess release, whereas excess dietary tryptophan (especially with nutrient deficiencies or inflammation) elevates serotonin production.",
+      "updated_proposed_mechanism": "Dietary tryptophan availability controls substrate supply for central and peripheral serotonin synthesis.",
+      "rationale": "Core verified dietary-substrate thesis uniting A1 and A3 directional claims on dietary tryptophan and serotonin levels."
+    },
+    {
+      "claim_id": "CLM-0019",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Prenatal or early-life stress, social isolation, malnutrition, or excess tryptophan persistently activates serotonin signaling into adulthood, increasing anxiety, stress susceptibility, altered pituitary function, and adult cancer incidence.",
+      "updated_proposed_mechanism": "Early-life adversity or tryptophan excess durably upregulates tryptophan-to-serotonin conversion and modifies neuroendocrine pituitary regulation.",
+      "rationale": "Core developmental-programming thesis uniting A1 prenatal/infantile imprinting with A3 early-life social isolation and adult pituitary/cancer sequelae."
+    },
+    {
+      "claim_id": "CLM-0020",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0021",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Regulatory history evidence (German BGA refusal vs. 1987 FDA approval) from the same Boston Globe quote adduced for Prozac suicidality thesis CLM-0021."
+    },
+    {
+      "claim_id": "CLM-0021",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Fluoxetine (Prozac) substantially increases rates of suicide and suicide attempts compared with placebo and older antidepressants (prompting German BGA safety rejection despite U.S. FDA approval and tens of thousands of estimated excess suicides).",
+      "updated_proposed_mechanism": null,
+      "rationale": "Core verified SSRI-suicidality clinical thesis uniting all three verified sub-claims from the opening Boston Globe quotation [needs_verdict_resynthesis]."
+    },
+    {
+      "claim_id": "CLM-0022",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0021",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Specific quantitative extrapolation (Healy's 50,000 excess suicides estimate) from the same Boston Globe quotation adduced for CLM-0021."
+    },
+    {
+      "claim_id": "CLM-0023",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Uncontroversial textbook biochemistry: tryptophan is the metabolic precursor of serotonin and melatonin."
+    },
+    {
+      "claim_id": "CLM-0024",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Routine pharmacological history: reserpine is a traditional Indian plant alkaloid used as a tranquilizer and antihypertensive."
+    },
+    {
+      "claim_id": "CLM-0025",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0044",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Single clinical study (Davies & Shepherd 1955) of reserpine as an antidepressant adduced to refute the serotonin-elevation mechanism of antidepressants (CLM-0044)."
+    },
+    {
+      "claim_id": "CLM-0026",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Uncontroversial textbook pharmacology: reserpine depletes serotonin (and other monoamines) in brain and peripheral tissues."
+    },
+    {
+      "claim_id": "CLM-0027",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0044",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Single-drug clinical example (isoniazid) adduced to show effective antidepressants need not elevate serotonin (CLM-0044)."
+    },
+    {
+      "claim_id": "CLM-0028",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0044",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Mechanistic detail on isoniazid's lack of serotonin effect adduced to support CLM-0044."
+    },
+    {
+      "claim_id": "CLM-0029",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Routine history of neuroscience: serotonin's neurotransmitter status and monoamine mood hypotheses emerged in the 1950s\u20131960s."
+    },
+    {
+      "claim_id": "CLM-0030",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "LSD acts functionally as a powerful peripheral and central serotonin antagonist, and its psychological and arousal effects arise from suppressing central raphe serotonergic firing and weakening serotonergic sensory filtering.",
+      "updated_proposed_mechanism": "LSD blocks peripheral serotonin actions (smooth muscle contraction, antidiuresis), depresses raphe serotonergic neuron firing, facilitates reticular-formation-like arousal, and weakens inhibitory serotonergic sensory filtering.",
+      "rationale": "Core LSD-serotonin pharmacology thesis spanning A2 and A3, absorbing Gaddum, Erspamer, Montanari, Spigset, Trulson/Jacobs, and chicken optic-nerve assays."
+    },
+    {
+      "claim_id": "CLM-0031",
+      "action": "DROP",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Editorial motive attribution alleging U.S. government anti-LSD propaganda intentionally distorted serotonin physiology."
+    },
+    {
+      "claim_id": "CLM-0032",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Claims that LSD causes genetic (chromosomal) damage were disproved in the 1960s and never publicly retracted by NIMH or U.S. government agencies.",
+      "updated_proposed_mechanism": null,
+      "rationale": "Empirically verifiable toxicology and institutional-record thesis regarding LSD chromosomal damage."
+    },
+    {
+      "claim_id": "CLM-0033",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0032",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Institutional follow-up clause from the same sentence as CLM-0032 regarding lack of NIMH public acknowledgement."
+    },
+    {
+      "claim_id": "CLM-0034",
+      "action": "DROP",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Sociological polemic asserting the public dismissed tryptophan warnings because the government frequently lies."
+    },
+    {
+      "claim_id": "CLM-0035",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0009",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Animal behavioral detail (increased playfulness) from the same sentence as CLM-0010 supporting cognitive/behavioral benefits of serotonin antagonism (CLM-0009)."
+    },
+    {
+      "claim_id": "CLM-0036",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0009",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Dose-threshold qualification from the same sentence as CLM-0010 supporting animal antiserotonin behavioral findings (CLM-0009)."
+    },
+    {
+      "claim_id": "CLM-0037",
+      "action": "DROP",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Editorial historical contrast framing why LSD side-effect research was halted compared with reserpine."
+    },
+    {
+      "claim_id": "CLM-0038",
+      "action": "DROP",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Pharma-motive polemic asserting the drug industry exploited anti-LSD stereotypes to market serotonergic drugs."
+    },
+    {
+      "claim_id": "CLM-0039",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Routine pharmacology taxonomy: 1950s MAOIs as first-generation and SSRIs as third-generation antidepressants."
+    },
+    {
+      "claim_id": "CLM-0040",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Uncontroversial textbook pharmacology: MAOIs combined with tyramine-rich cheese can provoke hypertensive reactions."
+    },
+    {
+      "claim_id": "CLM-0041",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Distinct testable comparative clinical-safety thesis that first-generation MAOIs are statistically safer overall than SSRIs."
+    },
+    {
+      "claim_id": "CLM-0042",
+      "action": "DROP",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "General cynical editorial polemic attributing drug-company claims of superiority to patent expiration."
+    },
+    {
+      "claim_id": "CLM-0043",
+      "action": "DROP",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Pure institutional-conspiracy polemic alleging medical licensing boards are indoctrinated by drug companies."
+    },
+    {
+      "claim_id": "CLM-0044",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Increasing serotonin activity does not explain the antidepressant efficacy of SSRIs; effective antidepressants variously increase, decrease, or ignore serotonin, and SSRI mood changes are better explained by non-serotonergic actions such as catecholamine elevation.",
+      "updated_proposed_mechanism": "Because pure serotonergic activation causes sedation/helplessness rather than depression relief, SSRI antidepressant effects stem from non-serotonergic actions (e.g., increasing adrenaline and dopamine activity).",
+      "rationale": "Core Peat psychopharmacology thesis refuting the serotonergic mechanism of SSRIs, absorbing drug-class contrasts and catecholamine evidence."
+    },
+    {
+      "claim_id": "CLM-0045",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0044",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Drug-class premise (effective antidepressants increase, decrease, or ignore serotonin) adduced directly to support CLM-0044."
+    },
+    {
+      "claim_id": "CLM-0046",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0047",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Operational critique of serotonin receptor subtype definitions via competing ligands adduced to support Peat's rejection of receptor theory (CLM-0047)."
+    },
+    {
+      "claim_id": "CLM-0047",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Conventional specific receptor-ligand theory of cell signaling is scientifically invalid (tied to membrane theory and operationally defining receptor subtypes via competing exogenous ligands), whereas submolecular electronic properties and non-exclusive binding sites govern molecular actions.",
+      "updated_proposed_mechanism": "Submolecular bioelectronic qualities and cellular energetic/structural state\u2014not mechanical lock-and-key membrane receptors\u2014govern how hormones and drugs act on cells.",
+      "rationale": "Core theoretical cell-biology thesis spanning A2 and A3, absorbing ligand-competition critique, Szent-Gy\u00f6rgyi/Pullman bioelectronics, and shared acetylcholine/adrenaline binding."
+    },
+    {
+      "claim_id": "CLM-0048",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0044",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Pharmacological observation (injecting serotonin never relieves depression) adduced to argue serotonin elevation is not antidepressant (CLM-0044)."
+    },
+    {
+      "claim_id": "CLM-0049",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0044",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Premise (adrenaline or dopamine sometimes relieves depression) adduced for the catecholamine explanation of SSRIs in CLM-0044."
+    },
+    {
+      "claim_id": "CLM-0050",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0044",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Proposed non-serotonergic catecholamine mechanism for SSRI mood changes supporting CLM-0044."
+    },
+    {
+      "claim_id": "CLM-0051",
+      "action": "MERGE_AS_VARIANT",
+      "target_claim_id": "CLM-0117",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Overlapping restatement citing the same learned-helplessness studies (Edwards 1992, Petty 1994) that elevating serotonin induces helplessness/sedation/apathy."
+    },
+    {
+      "claim_id": "CLM-0052",
+      "action": "MERGE_AS_VARIANT",
+      "target_claim_id": "CLM-0044",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Restatement of CLM-0044 arguing that truly serotonin-selective drugs would produce sedation/apathy rather than act as antidepressants."
+    },
+    {
+      "claim_id": "CLM-0053",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Distinct verified pharmacological thesis (citing Martin 1992) that serotonin antagonists function as antidepressants."
+    },
+    {
+      "claim_id": "CLM-0054",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Routine pharmaceutical history (DES marketed for miscarriage prevention and later as a post-coital pill) used as a rhetorical analogy."
+    },
+    {
+      "claim_id": "CLM-0055",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Uncontroversial epidemiological fact that women experience higher rates of depression than men."
+    },
+    {
+      "claim_id": "CLM-0056",
+      "action": "MERGE_AS_VARIANT",
+      "target_claim_id": "CLM-0174",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Cross-article variant of CLM-0174 stating that estrogen increases serotonin (alongside histamine) levels and activity."
+    },
+    {
+      "claim_id": "CLM-0057",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Distinct testable endocrine thesis that activating serotonin and histamine mimics the physiological effects of estrogen."
+    },
+    {
+      "claim_id": "CLM-0058",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Core Peat bioenergetic psychiatric thesis that mood disorders and female-predominant serotonin-linked conditions are primarily disorders of cellular respiration and thyroid function."
+    },
+    {
+      "claim_id": "CLM-0059",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Falsifiable (and empirically contested) epidemiological claim explicitly invoked by Peat to tie liver pathology to female estrogen/serotonin excess."
+    },
+    {
+      "claim_id": "CLM-0060",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Uncontroversial epidemiology: Alzheimer's disease has higher prevalence in women than in men."
+    },
+    {
+      "claim_id": "CLM-0061",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0001",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Verified organ-specific bioenergetic claim (liver and brain) citing the same mitochondrial studies as CLM-0001."
+    },
+    {
+      "claim_id": "CLM-0062",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0227",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Organ-disease instantiation (liver disease raising brain exposure to serotonin, ammonia, and histamine) supporting hepatic detoxification failure thesis CLM-0227."
+    },
+    {
+      "claim_id": "CLM-0063",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0088",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Verified characterization of serotonin, ammonia, and histamine as neurotoxic stress amines (citing Joseph 1991) supporting serotonin neurotoxicity thesis CLM-0088."
+    },
+    {
+      "claim_id": "CLM-0064",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Serotonin contributes to demyelination and nerve damage in multiple sclerosis.",
+      "updated_proposed_mechanism": "Elevated estrogen-to-progesterone ratios activate mast cells to release histamine and serotonin (causing brain edema and demyelination), while platelets in lesion-associated blood clots release neurotoxic serotonin.",
+      "rationale": "Distinct verified neurodegenerative thesis on multiple sclerosis absorbing estrogen/progesterone ratio, mast-cell edema/demyelination, and clot/platelet evidence [needs_verdict_resynthesis]."
+    },
+    {
+      "claim_id": "CLM-0065",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Serotonin contributes to cerebral hypometabolism, defensive energy shutdown, and nerve damage in Alzheimer's disease and dementia.",
+      "updated_proposed_mechanism": "Elevated serotonergic activity (reflected in harm-avoidance traits) suppresses cerebral energy expenditure as a hibernation-like defensive shutdown and elevates cortisol, impairing brain glucose metabolism and destroying neurons.",
+      "rationale": "Distinct verified neurodegenerative thesis uniting A2 and A3 by absorbing cortisol neurotoxicity, Cl\u00e9ment 2010 harm-avoidance dementia, and defensive-shutdown evidence [needs_verdict_resynthesis]."
+    },
+    {
+      "claim_id": "CLM-0066",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Uncontroversial clinical epidemiology: multiple sclerosis predominantly affects women with onset in reproductive years."
+    },
+    {
+      "claim_id": "CLM-0067",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0064",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Hormonal-correlate clinical evidence (MS lesion count linked to estrogen/progesterone ratio) adduced for CLM-0064."
+    },
+    {
+      "claim_id": "CLM-0068",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0174",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Cellular mechanism (estrogen activating mast cells to release histamine and serotonin) supporting CLM-0174."
+    },
+    {
+      "claim_id": "CLM-0069",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0064",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Mechanistic sub-step (activated mast cells producing brain edema and demyelination) adduced for MS thesis CLM-0064."
+    },
+    {
+      "claim_id": "CLM-0070",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0064",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Microscopic histopathology observation (blood clots associated with MS-like lesions) adduced for CLM-0064."
+    },
+    {
+      "claim_id": "CLM-0071",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0064",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Verified mechanistic sub-step (clot platelets releasing neurotoxic serotonin, Joseph 1991) adduced directly to explain MS lesions in CLM-0064."
+    },
+    {
+      "claim_id": "CLM-0072",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Excess serotonin contributes to Parkinson's disease symptoms (worsened by 5-HTP and alleviated by antiserotonin drugs), and the therapeutic benefit of increasing dopamine may stem from dopamine antagonizing serotonin.",
+      "updated_proposed_mechanism": "Dopamine antagonizes pathological serotonergic signaling in Parkinson's disease.",
+      "rationale": "Distinct neurodegenerative/movement thesis absorbing Chase 1976 antiserotonin improvement and 5-HTP worsening clinical evidence."
+    },
+    {
+      "claim_id": "CLM-0073",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0072",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Single clinical reference (Chase et al. 1976: anti-serotonin drugs alleviate Parkinson's symptoms) adduced for CLM-0072."
+    },
+    {
+      "claim_id": "CLM-0074",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0072",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Single clinical reference (Chase et al. 1976: 5-HTP worsens Parkinson's symptoms) adduced for CLM-0072."
+    },
+    {
+      "claim_id": "CLM-0075",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Excess serotonin (and estrogenic oral contraceptives) can produce movement disorders including akathisia, chorea, and Huntington's chorea (which responds to antiserotonin/dopaminergic agents like bromocriptine).",
+      "updated_proposed_mechanism": "Estrogen-elevated or excess central serotonin drives involuntary hyperkinetic movement disorders, opposed by dopaminergic/antiserotonin agents.",
+      "rationale": "Distinct clinical movement-disorder thesis absorbing oral-contraceptive chorea and Huntington's chorea (Kish 1987, Agnoli 1977) evidence."
+    },
+    {
+      "claim_id": "CLM-0076",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0123",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Clinical biomarker observation (elevated blood/platelet serotonin in autistic children and relatives) adduced for Peat's autism etiology thesis CLM-0123."
+    },
+    {
+      "claim_id": "CLM-0077",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Irritable bowel syndrome (IBS) is driven by estrogen/serotonin excess and can be effectively treated with anti-serotonin agents.",
+      "updated_proposed_mechanism": "Elevated estrogen and gut serotonergic activity drive IBS bowel motility symptoms, which respond to serotonin antagonism.",
+      "rationale": "Distinct clinical gastroenterology thesis absorbing female/premenstrual exacerbation evidence."
+    },
+    {
+      "claim_id": "CLM-0078",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0077",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Clinical pattern (female predominance and premenstrual flare attributed to peak estrogen) adduced to link IBS to estrogen/serotonin in CLM-0077."
+    },
+    {
+      "claim_id": "CLM-0079",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0075",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Specific drug-side-effect observation (oral contraceptives causing chorea) adduced to support estrogen/serotonin movement-disorder thesis CLM-0075."
+    },
+    {
+      "claim_id": "CLM-0080",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0075",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Single-study clinical finding (Kish 1987: increased serotonin in Huntington's chorea) adduced for CLM-0075."
+    },
+    {
+      "claim_id": "CLM-0081",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0075",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Single-study clinical finding (Agnoli 1977: bromocriptine benefit in Huntington's chorea) adduced for CLM-0075."
+    },
+    {
+      "claim_id": "CLM-0082",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Uncontroversial textbook neuroendocrinology: progesterone is metabolized to allopregnanolone, a positive modulator of GABA_A signaling."
+    },
+    {
+      "claim_id": "CLM-0083",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Routine neuropsychiatric background setup noting GABA deficiency in some mood and movement disorders."
+    },
+    {
+      "claim_id": "CLM-0084",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Distinct clinical therapeutic thesis that progesterone treats mood disorders and is expected to be therapeutic in movement disorders."
+    },
+    {
+      "claim_id": "CLM-0085",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "SSRIs inhibit platelet serotonin uptake\u2014leaving serotonin free in plasma and reproducing the platelet serotonin defect seen in multiple sclerosis and Alzheimer's disease\u2014while central brain reuptake inhibition is merely presumed.",
+      "updated_proposed_mechanism": "Blocking platelet serotonin retention raises free plasma serotonin, replicating platelet abnormalities observed in MS and Alzheimer's disease.",
+      "rationale": "Distinct pharmacological critique of SSRI platelet effects and central presumption, absorbing the MS/Alzheimer's platelet-model sub-claim."
+    },
+    {
+      "claim_id": "CLM-0086",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0085",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Pathological analogy from the adjacent sentence characterizing SSRI platelet uptake inhibition as a model of MS and Alzheimer's platelets (CLM-0085)."
+    },
+    {
+      "claim_id": "CLM-0087",
+      "action": "MERGE_AS_VARIANT",
+      "target_claim_id": "CLM-0203",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Cross-article variant stating serotonin and melatonin participate in torpor and hibernation (uniting A2 with A3 thesis CLM-0203)."
+    },
+    {
+      "claim_id": "CLM-0088",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Excess serotonin causes neurological damage, nervous dystrophy, and excitotoxic neuronal death by simultaneously limiting cellular energy production and increasing cellular activation (synergizing with ammonia).",
+      "updated_proposed_mechanism": "Serotonin simultaneously restricts mitochondrial/ATP energy production and increases excitatory activation\u2014synergizing with neurotoxic stress amines like ammonia and histamine\u2014to produce excitotoxic nerve injury.",
+      "rationale": "Core verified neurotoxicity thesis uniting A1 and A2 by absorbing general neurodamage, stress-amine triad, ammonia synergy, and reflex sympathetic dystrophy [needs_verdict_resynthesis]."
+    },
+    {
+      "claim_id": "CLM-0089",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0203",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Specific trigger in hibernators (declining food supply elevating serotonin) adduced for hibernation-serotonin thesis CLM-0203."
+    },
+    {
+      "claim_id": "CLM-0090",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0203",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Seasonal parallel (winter stress inducing hibernation-like serotonin shifts in humans/non-hibernators) adduced for CLM-0203."
+    },
+    {
+      "claim_id": "CLM-0091",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Serotonin (along with tryptophan and melatonin) lowers metabolic rate and body temperature in cool or ambient environments via reduced heat production and cutaneous vasodilation, while potentially raising body temperature in hot environments.",
+      "updated_proposed_mechanism": "Serotonin suppresses oxidative metabolic heat generation and dilates cutaneous blood vessels ('flushing'), causing ambient-temperature-dependent hypothermia in cool environments and hyperthermia in hot environments.",
+      "rationale": "Core thermoregulation thesis uniting A2 and A3 claims on serotonin, tryptophan, melatonin, and cool-vs-hot ambient temperature effects."
+    },
+    {
+      "claim_id": "CLM-0092",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0091",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Related-compound extension (tryptophan and melatonin are also hypothermic) supporting thermoregulation thesis CLM-0091."
+    },
+    {
+      "claim_id": "CLM-0093",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Established textbook cold-adaptation endocrinology: winter/cold exposure increases thyroid hormone demand to maintain metabolic rate."
+    },
+    {
+      "claim_id": "CLM-0094",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Established textbook neurobiology (hypothermia-induced retrograde amnesia / impaired learning consolidation) used as scaffolding for CLM-0096."
+    },
+    {
+      "claim_id": "CLM-0095",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0096",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Mechanistic premise clause (estrogen raises serotonergic activity and lowers body temperature) from the exact same sentence as CLM-0096."
+    },
+    {
+      "claim_id": "CLM-0096",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Estrogen interferes with learning by increasing serotonergic activity and decreasing body temperature.",
+      "updated_proposed_mechanism": "Estrogen elevates serotonergic signaling and lowers body temperature, both of which impair learning consolidation.",
+      "rationale": "Distinct hormonal-cognition thesis absorbing its mechanistic premise clause CLM-0095."
+    },
+    {
+      "claim_id": "CLM-0097",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Uncontroversial textbook neuropathology/hepatology: hyperammonemia causes both lethargy/torpor and convulsions."
+    },
+    {
+      "claim_id": "CLM-0098",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0088",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Mechanistic synergy detail (ammonia synergizes with serotonin in excitotoxicity) supporting neurotoxicity thesis CLM-0088."
+    },
+    {
+      "claim_id": "CLM-0099",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Routine historical nomenclature trivia (thrombotonin, thrombocytin, enteramine unified in 1951)."
+    },
+    {
+      "claim_id": "CLM-0100",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0101",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Clinical-trial observation (increased cardiovascular events in estrogen-treated women) parenthetically adduced for platelet-serotonin vasospasm/clotting thesis CLM-0101."
+    },
+    {
+      "claim_id": "CLM-0101",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Serotonin released from platelets causes vasoconstriction, vasospasm, and blood clotting, contributing to estrogen-associated cardiovascular events.",
+      "updated_proposed_mechanism": "Platelet-derived serotonin induces vascular smooth-muscle spasm and pro-thrombotic clotting.",
+      "rationale": "Distinct cardiovascular/thrombotic thesis absorbing clinical estrogen cardiovascular-event evidence."
+    },
+    {
+      "claim_id": "CLM-0102",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0011",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "List of peripheral inflammatory sequelae from platelet/cell serotonin release supporting CLM-0011."
+    },
+    {
+      "claim_id": "CLM-0103",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0011",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Verified disease-instantiation list (asthma, hives, alcohol GI injury, edema, shock) of serotonin/histamine inflammatory mediation supporting CLM-0011."
+    },
+    {
+      "claim_id": "CLM-0104",
+      "action": "DROP",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Editorial rhetorical contrast questioning why pharma commercialized antihistamines rather than antiserotonin drugs."
+    },
+    {
+      "claim_id": "CLM-0105",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0106",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Pharmacological breadth detail (LSD-derived bromocriptine also opposes histamine and estrogen) supporting CLM-0106."
+    },
+    {
+      "claim_id": "CLM-0106",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Although usually classified as a dopamine agonist, bromocriptine exerts clear serotonin-antagonist as well as antihistamine and antiestrogen effects.",
+      "updated_proposed_mechanism": null,
+      "rationale": "Distinct verified ergot pharmacology thesis (citing Brazenor 1982) absorbing bromocriptine's anti-histamine and anti-estrogen actions."
+    },
+    {
+      "claim_id": "CLM-0107",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Foundational Peat neurochemical thesis that dopamine generally acts as a functional antagonist of serotonin."
+    },
+    {
+      "claim_id": "CLM-0108",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Methysergide and related non-LSD ergot derivatives are potent serotonin antagonists that block peripheral serotonin effects even more effectively than LSD.",
+      "updated_proposed_mechanism": null,
+      "rationale": "Verified ergot pharmacology thesis uniting A2 and A3 by absorbing Dubach & Gsell 1962 comparative potency evidence [needs_verdict_resynthesis]."
+    },
+    {
+      "claim_id": "CLM-0109",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Distinct testable neuroprotective/clinical thesis that methysergide protects the brain from strokes."
+    },
+    {
+      "claim_id": "CLM-0110",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Routine patent-archive fact (Eli Lilly U.S. Patent 2,736,728 from 1956 on lysergic acid amides having expired)."
+    },
+    {
+      "claim_id": "CLM-0111",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Routine commercial-history trivia noting Eli Lilly's >$2 billion annual revenue from Prozac."
+    },
+    {
+      "claim_id": "CLM-0112",
+      "action": "DROP",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Pure ad hominem editorial polemic regarding Eli Lilly's alleged financial support for universal capital punishment."
+    },
+    {
+      "claim_id": "CLM-0113",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0114",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Hormonal correlate (estrogen promoting aggressive behavior via serotonin) adduced for serotonin-aggression thesis CLM-0114."
+    },
+    {
+      "claim_id": "CLM-0114",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Increased serotonin (promoted by estrogen or carcinoid excess) is associated with aggressive behavior and psychosis, whereas antiserotonin agents decrease aggressiveness.",
+      "updated_proposed_mechanism": "Elevated serotonergic signaling promotes certain forms of aggression, opposed by serotonin antagonists.",
+      "rationale": "Core verified behavioral thesis uniting A2 and A3 by absorbing antiserotonin aggression reduction, estrogen aggression, and carcinoid aggression/psychosis [needs_verdict_resynthesis]."
+    },
+    {
+      "claim_id": "CLM-0115",
+      "action": "MERGE_AS_VARIANT",
+      "target_claim_id": "CLM-0114",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Direct directional corollary from the exact same sentence and two citations (Ieni 1985, McMillen 1987) as CLM-0114."
+    },
+    {
+      "claim_id": "CLM-0116",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0117",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Verified behavioral paradigm description (forced-swim exhaustion after inescapable stress) setting up the learned-helplessness thesis CLM-0117."
+    },
+    {
+      "claim_id": "CLM-0117",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Elevated or exogenous serotonin causes sedation, apathy, and behavioral depression/learned helplessness.",
+      "updated_proposed_mechanism": "Stress-induced or exogenous excess serotonin depletes adaptive energy and induces behavioral helplessness and sedation.",
+      "rationale": "Core verified behavioral-depression thesis absorbing CLM-0051 variant and CLM-0116 forced-swim paradigm description [needs_verdict_resynthesis]."
+    },
+    {
+      "claim_id": "CLM-0118",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Serotonin activates glycolysis, increasing lactic acid formation, and excess lactic acid impairs efficient cellular energy production by interfering with mitochondrial respiration.",
+      "updated_proposed_mechanism": "Serotonin shifts glucose catabolism toward anaerobic glycolysis and lactate accumulation, which in turn inhibits mitochondrial oxidative phosphorylation.",
+      "rationale": "Core verified metabolic thesis absorbing the adjacent lactic-acid mitochondrial interference sub-step (CLM-0119) [needs_verdict_resynthesis]."
+    },
+    {
+      "claim_id": "CLM-0119",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0118",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Adjacent mechanistic sub-step explaining how serotonin-induced lactic acid reduces efficient mitochondrial energy production (CLM-0118)."
+    },
+    {
+      "claim_id": "CLM-0120",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Distinct testable cardiovascular disease thesis (citing Sole 1985) that excessive serotonin promotes heart failure."
+    },
+    {
+      "claim_id": "CLM-0121",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0257",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Specific pain-syndrome finding (Babenko 2000: serotonin promotes muscle hyperalgesia) supporting the serotonin-fibromyalgia/muscle-pain thesis CLM-0257."
+    },
+    {
+      "claim_id": "CLM-0122",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Distinct psychiatric/autonomic thesis that excessive serotonin promotes panic reactions."
+    },
+    {
+      "claim_id": "CLM-0123",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Autism is a serotonin-excess condition marked by familial blood/platelet hyperserotonemia and elevated noradrenaline driven by shared diet/environment, prenatal hypothyroidism, and hyperestrogenic imprinting.",
+      "updated_proposed_mechanism": "Shared family diet/environment, prenatal hypothyroidism, and hyperestrogenic imprinting elevate serotonin, which induces hypoglycemia, impairs T4-to-T3 conversion, and raises noradrenaline.",
+      "rationale": "Core Peat autism etiology thesis absorbing familial platelet hyperserotonemia and elevated noradrenaline biomarker findings."
+    },
+    {
+      "claim_id": "CLM-0124",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Thyroid hormone supplementation improves symptoms in autistic children and is physiologically justified for treating autism and other serotonin-excess syndromes.",
+      "updated_proposed_mechanism": "Thyroid supplementation corrects excess-serotonin hypometabolism, hypoglycemia, impaired T4-to-T3 conversion, and secondary noradrenaline elevation.",
+      "rationale": "Distinct clinical therapeutic thesis for thyroid hormone in autism, merging its physiological-justification restatement CLM-0130."
+    },
+    {
+      "claim_id": "CLM-0125",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Distinct clinical pharmacological thesis that anti-serotonin drugs improve symptoms in autistic children and adults."
+    },
+    {
+      "claim_id": "CLM-0126",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Distinct testable metabolic thesis that serotonin tends to cause hypoglycemia."
+    },
+    {
+      "claim_id": "CLM-0127",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Established textbook thyroid physiology: low glucose/energy deprivation inhibits peripheral conversion of T4 to active T3."
+    },
+    {
+      "claim_id": "CLM-0128",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Uncontroversial textbook endocrine physiology: hypoglycemia and hypothyroidism increase sympathetic noradrenaline release."
+    },
+    {
+      "claim_id": "CLM-0129",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0123",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Biomarker finding (higher noradrenaline in autistic individuals) adduced to support Peat's metabolic-serotonin autism model CLM-0123."
+    },
+    {
+      "claim_id": "CLM-0130",
+      "action": "MERGE_AS_VARIANT",
+      "target_claim_id": "CLM-0124",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Concluding restatement justifying thyroid hormone supplementation in autism and serotonin-excess syndromes (CLM-0124)."
+    },
+    {
+      "claim_id": "CLM-0131",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Uncontroversial clinical toxicology: overdose with SSRIs or 5-HTP can cause potentially fatal serotonin syndrome."
+    },
+    {
+      "claim_id": "CLM-0132",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Standard clinical toxicology: serotonin antagonists (e.g., cyproheptadine) alleviate serotonin syndrome and prevent mortality."
+    },
+    {
+      "claim_id": "CLM-0133",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Distinct dietary-neurochemical thesis (citing Herneth 1998) that branched-chain amino acids exert anti-serotonin effects by competing with tryptophan uptake."
+    },
+    {
+      "claim_id": "CLM-0134",
+      "action": "MERGE_AS_VARIANT",
+      "target_claim_id": "CLM-0261",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Cross-article counterpart to CLM-0261 stating that tryptophan and serotonin deplete glycogen stores and reduce athletic endurance."
+    },
+    {
+      "claim_id": "CLM-0135",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0013",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Proposed estrogen/prolactin-mimicking mechanism adduced directly in the next sentence to explain tryptophan carcinogenicity (CLM-0013)."
+    },
+    {
+      "claim_id": "CLM-0136",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Distinct testable nutritional-neurochemistry thesis that a large carbohydrate meal raises the tryptophan-to-LNAA ratio and shifts balance toward serotonin."
+    },
+    {
+      "claim_id": "CLM-0137",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0292",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Single-species animal finding (Luo 2000: bromocriptine reducing obesity, insulin, and FFAs in Syrian hamsters) adduced for antiserotonin metabolic/diabetes therapy (CLM-0292)."
+    },
+    {
+      "claim_id": "CLM-0138",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Distinct core Peat bioenergetic thesis that estrogen lowers cellular ATP and interferes with oxidative metabolism."
+    },
+    {
+      "claim_id": "CLM-0139",
+      "action": "MERGE_AS_VARIANT",
+      "target_claim_id": "CLM-0011",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "General restatement characterizing serotonin (like histamine) as a stress mediator requiring balance by high-energy respiratory metabolism (CLM-0011)."
+    },
+    {
+      "claim_id": "CLM-0140",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0007",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Clinical symptomatology overlap between excess serotonin and hypothyroidism adduced to support the hypothyroidism-serotonin thesis CLM-0007."
+    },
+    {
+      "claim_id": "CLM-0141",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Distinct Peat clinical synthesis thesis proposing thyroid hormone, progesterone, and high-quality protein as the core protective triad against serotonin-excess syndromes."
+    },
+    {
+      "claim_id": "CLM-0142",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0004",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Specific neural mechanism (progesterone inhibiting serotonergic neuron firing) supporting progesterone antiserotonin thesis CLM-0004."
+    },
+    {
+      "claim_id": "CLM-0143",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Uncontroversial pharmacological contrast noting that progesterone overdose never causes hallucinations unlike LSD."
+    },
+    {
+      "claim_id": "CLM-0144",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "SSRIs such as fluoxetine increase brain allopregnanolone independently of serotonin\u2014mimicking progesterone\u2014a mechanism dependent on cholesterol and pregnenolone availability that makes fluoxetine inappropriate for PMS in low-cholesterol individuals.",
+      "updated_proposed_mechanism": "Fluoxetine stimulates non-serotonergic brain allopregnanolone synthesis from cholesterol and pregnenolone precursors.",
+      "rationale": "Distinct neurosteroid pharmacology thesis absorbing Lilly's PMS approval follow-up and cholesterol-precursor limitation."
+    },
+    {
+      "claim_id": "CLM-0145",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0144",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Historical-regulatory follow-up claiming Eli Lilly obtained PMS approval for Prozac following discovery of its allopregnanolone effect (CLM-0144)."
+    },
+    {
+      "claim_id": "CLM-0146",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0144",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Clinical-biochemical caveat (cholesterol/pregnenolone dependence rendering fluoxetine inappropriate for low-cholesterol PMS) attached to CLM-0144."
+    },
+    {
+      "claim_id": "CLM-0147",
+      "action": "DROP",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Unfalsifiable speculative closing musing that an infinite number of irritating substances may functionally act as SSRIs."
+    },
+    {
+      "claim_id": "CLM-0148",
+      "action": "DROP",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Sociological pharma-PR polemic about industry conceptual framing prior to direct-to-consumer drug advertising."
+    },
+    {
+      "claim_id": "CLM-0149",
+      "action": "DROP",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Editorial media critique attributing Wikipedia's 'happiness hormone' serotonin wording to corporate pharmaceutical advertising."
+    },
+    {
+      "claim_id": "CLM-0150",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0047",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Bioelectronic literature evidence (Szent-Gy\u00f6rgyi 1960, Pullman 1963) adduced against mechanical receptor theory (CLM-0047)."
+    },
+    {
+      "claim_id": "CLM-0151",
+      "action": "MERGE_AS_VARIANT",
+      "target_claim_id": "CLM-0154",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Near-identical wording variant two paragraphs earlier stating that cellular/tissue/organism state governs hormone and drug effects (CLM-0154)."
+    },
+    {
+      "claim_id": "CLM-0152",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0047",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Specific 1960s binding observation (acetylcholine and adrenaline binding the same cellular site) adduced against specific receptor doctrine (CLM-0047)."
+    },
+    {
+      "claim_id": "CLM-0153",
+      "action": "DROP",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Pure pharma-conspiracy motive attribution claiming the drug industry invented receptor doctrine for sixth-grade-level advertising."
+    },
+    {
+      "claim_id": "CLM-0154",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "The energetic and physiological state of the cell, tissue, and whole organism determines the biological response to regulatory substances such as hormones, drugs, and neurotransmitters.",
+      "updated_proposed_mechanism": null,
+      "rationale": "Core Peat bioenergetic systems-biology thesis (citing Szent-Gy\u00f6rgyi 1960) merging its near-duplicate CLM-0151."
+    },
+    {
+      "claim_id": "CLM-0155",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Routine historical milestone: Vittorio Erspamer identified intestinal enteramine in the 1930s and proved its identity with serum serotonin."
+    },
+    {
+      "claim_id": "CLM-0156",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Routine historical narrative setup regarding isolation of serum serotonin and provision of a sample to John Gaddum in 1951."
+    },
+    {
+      "claim_id": "CLM-0157",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Uncontroversial textbook physiology: serotonin contracts intestinal smooth muscle and vascular smooth muscle."
+    },
+    {
+      "claim_id": "CLM-0158",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0030",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Specific peripheral assay (Gaddum 1953/1954: LSD blocking serotonin smooth-muscle contraction) supporting LSD serotonin antagonism (CLM-0030)."
+    },
+    {
+      "claim_id": "CLM-0159",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Routine historical dates: Sandoz distributed LSD samples in 1947 and Gaddum detected brain serotonin by 1952."
+    },
+    {
+      "claim_id": "CLM-0160",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0030",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Gaddum and Woolley & Shaw central-antagonism hypothesis explaining LSD's mental effects via brain serotonin interference (CLM-0030)."
+    },
+    {
+      "claim_id": "CLM-0161",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0168",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Specific renal effect (Erspamer 1954: serotonin causes antidiuresis) supporting systemic excess-serotonin/carcinoid symptom thesis CLM-0168."
+    },
+    {
+      "claim_id": "CLM-0162",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0030",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Specific renal assay (Erspamer 1954: LSD blocks serotonin antidiuresis) supporting LSD serotonin antagonism thesis CLM-0030."
+    },
+    {
+      "claim_id": "CLM-0163",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0168",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Clinical-model parallel (exogenous serotonin reproducing carcinoid symptoms) supporting CLM-0168."
+    },
+    {
+      "claim_id": "CLM-0164",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Uncontroversial textbook anatomy/biochemistry: ~95% of human body serotonin resides in the intestine and ~1% in the brain."
+    },
+    {
+      "claim_id": "CLM-0165",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Uncontroversial clinical biochemistry: ~1% of dietary tryptophan normally converts to serotonin versus up to 60% in advanced carcinoid."
+    },
+    {
+      "claim_id": "CLM-0166",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Standard medical pathophysiology: liver normally clears portal serotonin until carcinoid hepatic metastasis allows systemic spillover."
+    },
+    {
+      "claim_id": "CLM-0167",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0168",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Tissue-level smooth-muscle assay (Bennett & Whitney 1966) adduced to explain serotonin-driven diarrhea in CLM-0168."
+    },
+    {
+      "claim_id": "CLM-0168",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Excess circulating or exogenous serotonin produces carcinoid-like systemic symptoms\u2014flushing, sweating, diarrhea, nausea, anxiety, antidiuresis, muscle/joint pains, and clotting\u2014which are prevented by pharmacological serotonin synthesis blockers.",
+      "updated_proposed_mechanism": "High systemic serotonin directly drives vascular flushing, clotting, renal antidiuresis, neural anxiety, and small-versus-large intestinal smooth-muscle dysregulation.",
+      "rationale": "Core A3 clinical-model thesis using carcinoid and exogenous serotonin/blocker experiments to characterize systemic serotonin toxicity."
+    },
+    {
+      "claim_id": "CLM-0169",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0016",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Organ-specific carcinoid clinical instantiation (right-sided cardiac valve inflammation, fibroma, calcification) supporting serotonin fibrosis thesis CLM-0016."
+    },
+    {
+      "claim_id": "CLM-0170",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0114",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Clinical evidence (Russo 2004: aggressive behavior and psychosis in late-stage carcinoid) supporting serotonin-aggression thesis CLM-0114."
+    },
+    {
+      "claim_id": "CLM-0171",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0030",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Single human experiment (Montanari & Tonini 1955: IM serotonin antagonizing LSD) adduced for LSD-serotonin antagonism thesis CLM-0030."
+    },
+    {
+      "claim_id": "CLM-0172",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0108",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Comparative ergot study (Dubach & Gsell 1962: methysergide/ergots block serotonin better than LSD) supporting CLM-0108."
+    },
+    {
+      "claim_id": "CLM-0173",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0004",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Preliminary clinical hint (McCullough & Myers 1965: pregnancy hormones controlling serotonin) adduced to deduce progesterone protection in CLM-0004."
+    },
+    {
+      "claim_id": "CLM-0174",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Estrogen increases serotonin (and histamine) synthesis, release, and physiological activity.",
+      "updated_proposed_mechanism": "Estrogen upregulates rate-limiting serotonin synthesis enzymes (tryptophan hydroxylase), inhibits serotonin degradation by MAO-A, and activates mast cells to release serotonin and histamine.",
+      "rationale": "Core Peat estrogen-serotonin thesis spanning A2 and A3, absorbing verified TPH upregulation, MAO-A inhibition, and mast-cell release [needs_verdict_resynthesis]."
+    },
+    {
+      "claim_id": "CLM-0175",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0030",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Single platelet-binding study (Spigset 2004: reduced LSD binding in carcinoid) adduced to support serotonin-LSD antagonism (CLM-0030)."
+    },
+    {
+      "claim_id": "CLM-0176",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0168",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Animal/human experimental evidence (serotonin administration vs. synthesis blockers on clotting, flushing, diarrhea) supporting CLM-0168."
+    },
+    {
+      "claim_id": "CLM-0177",
+      "action": "DROP",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Literary/philosophical citation (Aldous Huxley drawing on Henri Bergson and William Blake) rather than a testable biomedical thesis."
+    },
+    {
+      "claim_id": "CLM-0178",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "The central serotonergic system functions primarily as a diffuse inhibitory, protective sensory-filtering and fear/avoidance neuroregulatory system (facilitating conditioned fear and anticipatory anxiety while inhibiting fight-or-flight).",
+      "updated_proposed_mechanism": "Central serotonergic pathways dampen sensory input and fight-or-flight reactivity while promoting anticipatory anxiety and conditioned avoidance.",
+      "rationale": "Core A3 neurobehavioral thesis absorbing Frederickson/Goodman sensory-filtering, Graeff 1996 conditioned fear, and Deakin 1991 anticipatory avoidance."
+    },
+    {
+      "claim_id": "CLM-0179",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0030",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Neurophysiological mechanism (LSD weakening serotonergic sensory filtering, Goodman/Jacobs) supporting LSD thesis CLM-0030."
+    },
+    {
+      "claim_id": "CLM-0180",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0030",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Electrophysiological mechanism (Trulson & Jacobs 1979: LSD depressing raphe neuron firing) supporting CLM-0030."
+    },
+    {
+      "claim_id": "CLM-0181",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0030",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Downstream arousal mechanism (reticular-formation-like arousal from raphe suppression, Rand 1980) supporting CLM-0030."
+    },
+    {
+      "claim_id": "CLM-0182",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "High serotonergic function drives behavioral inhibition and Cloninger's 'harm avoidance' (associated with authoritarian personality), whereas high dopaminergic and low serotonergic function drives 'novelty seeking' (anti-authoritarian) personality traits.",
+      "updated_proposed_mechanism": "Antagonism between serotonergic inhibition and dopaminergic activation structures temperament along the harm-avoidance versus novelty-seeking axis.",
+      "rationale": "Distinct personality-neurochemistry thesis (Cloninger/Netter/Ruegg/Gerra/Hansenne) uniting both poles and the repeated harm-avoidance link."
+    },
+    {
+      "claim_id": "CLM-0183",
+      "action": "MERGE_AS_VARIANT",
+      "target_claim_id": "CLM-0182",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Complementary pole (novelty seeking = high dopamine / low serotonin) from the exact same sentence and four citations as CLM-0182."
+    },
+    {
+      "claim_id": "CLM-0184",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0030",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Single 1960s avian electrophysiology study (LSD inducing patterned chicken optic-nerve activity in darkness) adduced for LSD sensory/efferent action (CLM-0030)."
+    },
+    {
+      "claim_id": "CLM-0185",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Distinct testable visual-neurophysiology thesis asserting that outward-directed efferent brain impulses continuously renew fatigued retinal sensitivity for familiar patterns."
+    },
+    {
+      "claim_id": "CLM-0186",
+      "action": "DROP",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Vague transitional framing filler stating that harm-avoidance and novelty-seeking systems are constantly influenced by many factors."
+    },
+    {
+      "claim_id": "CLM-0187",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0019",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Animal early-life-adversity studies (Malick 1976/1979, Knott 1977, dos Santos 2010: isolation altering serotonin, anxiety, aggression) supporting CLM-0019."
+    },
+    {
+      "claim_id": "CLM-0188",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Increased serotonin (induced by darkness or visual blurring) drives axial elongation of the eyeball and myopia, whereas serotonin antagonists protect against myopia.",
+      "updated_proposed_mechanism": "Visual deprivation or blurring elevates ocular serotonin, promoting axial eyeball growth that is blocked by serotonin antagonists.",
+      "rationale": "Distinct ophthalmology thesis (George 2005) absorbing antagonist protection and rising/female-predominant myopia epidemiology."
+    },
+    {
+      "claim_id": "CLM-0189",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0188",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Antagonist-protection clause from the same George 2005 study and sentence supporting myopia thesis CLM-0188."
+    },
+    {
+      "claim_id": "CLM-0190",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0188",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Epidemiological observation (rising industrialized myopia, female predominance) adduced to link myopia to modern/estrogenic serotonin excess (CLM-0188)."
+    },
+    {
+      "claim_id": "CLM-0191",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0192",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Epidemiological trend (rising migraine incidence) adduced alongside female predominance for the serotonin-migraine thesis CLM-0192."
+    },
+    {
+      "claim_id": "CLM-0192",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Migraine and cluster headaches (and associated nausea and visual disturbances) are caused by excess serotonin and respond favorably to antiserotonin, ergot, and LSD-related drugs.",
+      "updated_proposed_mechanism": "Excess serotonin (elevated by estrogen around ovulation/menstruation) constricts cerebral arterioles to cause visual aura while engorging pial veins and depressing overall brain circulation to cause headache pain.",
+      "rationale": "Core A3 headache thesis absorbing LSD/cluster-headache clinical evidence, verified female/menstrual migraine pattern, and pial microvascular mechanism [needs_verdict_resynthesis]."
+    },
+    {
+      "claim_id": "CLM-0193",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0192",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Early clinical observation (chronic headaches stopping in LSD psychotherapy patients) adduced for CLM-0192."
+    },
+    {
+      "claim_id": "CLM-0194",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0192",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Single clinical study (Sewell 2006: cluster headaches responding to LSD/similar drugs) adduced for serotonin-headache thesis CLM-0192."
+    },
+    {
+      "claim_id": "CLM-0195",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0192",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Verified clinical epidemiology (Berman 2006: female predominance and ovulatory/menstrual migraine timing) adduced for estrogen/serotonin migraine etiology (CLM-0192)."
+    },
+    {
+      "claim_id": "CLM-0196",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0174",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Enzymatic sub-mechanism (estrogen inhibiting serotonin-degrading MAO-A) supporting estrogen-serotonin thesis CLM-0174."
+    },
+    {
+      "claim_id": "CLM-0197",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0174",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Verified enzymatic sub-mechanism (estrogen upregulating rate-limiting TPH serotonin-synthesis enzymes) supporting CLM-0174."
+    },
+    {
+      "claim_id": "CLM-0198",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0192",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Cerebrovascular sub-mechanism (Aleksandrin 2005: pial venous engorgement with depressed brain perfusion during serotonin excess) supporting CLM-0192."
+    },
+    {
+      "claim_id": "CLM-0199",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0192",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Migraine symptom-localization mechanism (arteriole constriction -> visual aura; venous engorgement -> pain) supporting CLM-0192."
+    },
+    {
+      "claim_id": "CLM-0200",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0004",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Enzymatic sub-mechanism (progesterone activating MAO-A) supporting progesterone antiserotonin thesis CLM-0004."
+    },
+    {
+      "claim_id": "CLM-0201",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0202",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Sex-difference evidence (Shansky 2010, Figueiredo 2007: females showing reduced 5-HT uptake and stress susceptibility) supporting CLM-0202."
+    },
+    {
+      "claim_id": "CLM-0202",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Reduced cellular serotonin uptake (including via serotonin transporter genetic variation or female physiology) prolongs extracellular serotonergic signaling and increases susceptibility to stress and stress-induced depression.",
+      "updated_proposed_mechanism": "Impaired serotonin clearance/uptake prolongs extracellular serotonergic action, heightening stress-axis activation and vulnerability to depression.",
+      "rationale": "Distinct stress-depression vulnerability thesis (Kendler 2005) absorbing female reduced-uptake evidence."
+    },
+    {
+      "claim_id": "CLM-0203",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Increased inhibitory serotonergic (and melatonin) activity plays a central physiological role in torpor and hibernation\u2014biologically analogous to winter stress and depression in humans and non-hibernating animals.",
+      "updated_proposed_mechanism": "Declining food supply, cold exposure, and high dietary PUFA increase brain tryptophan/serotonin while lowering serotonin-degrading MAO (decreasing 5-HIAA) and raising norepinephrine-degrading MAO to induce hypometabolic withdrawal.",
+      "rationale": "Core hibernation/winter-stress thesis uniting A2 and A3 by absorbing torpor, food-decline, winter-stress, high-PUFA hibernation, and verified Popova 1981 MAO/5-HIAA sub-steps [needs_verdict_resynthesis]."
+    },
+    {
+      "claim_id": "CLM-0204",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0203",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Dietary trigger (high-PUFA diet increasing hibernation tendency via brain tryptophan uptake) supporting hibernation thesis CLM-0203."
+    },
+    {
+      "claim_id": "CLM-0205",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0203",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Verified mechanistic sub-step (Popova 1981: reciprocal shift in 5-HT vs. NE MAO isoforms during cold transition into hibernation) supporting CLM-0203."
+    },
+    {
+      "claim_id": "CLM-0206",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0203",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Verified biochemical sub-step (Popova 1981: declining 5-HIAA alongside heightened serotonin action entering hibernation) supporting CLM-0203."
+    },
+    {
+      "claim_id": "CLM-0207",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0091",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Ambient-temperature experimental detail (injected serotonin causing hypothermia via reduced thermogenesis and flushing in cool environments) supporting CLM-0091."
+    },
+    {
+      "claim_id": "CLM-0208",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0091",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Hot-environment experimental qualification from the same hibernation-thermoregulation experiments supporting CLM-0091."
+    },
+    {
+      "claim_id": "CLM-0209",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0001",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Secondary vascular mechanism (vasoconstriction reducing tissue oxygen delivery) supporting serotonin energy-suppression thesis CLM-0001."
+    },
+    {
+      "claim_id": "CLM-0210",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Uncontroversial clinical neuroimaging textbook fact: Alzheimer's disease brains exhibit reduced glucose metabolism."
+    },
+    {
+      "claim_id": "CLM-0211",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0065",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Cortisol-mediated neurotoxicity sub-mechanism adduced to link serotonin/stress to impaired brain glucose metabolism and nerve loss in Alzheimer's (CLM-0065)."
+    },
+    {
+      "claim_id": "CLM-0212",
+      "action": "MERGE_AS_VARIANT",
+      "target_claim_id": "CLM-0182",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Restatement (citing Hansenne 1999) linking Cloninger's harm-avoidance trait to serotonergic activity (CLM-0182)."
+    },
+    {
+      "claim_id": "CLM-0213",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0065",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Single-study clinical epidemiology (Cl\u00e9ment 2010: harm-avoidance trait predicting dementia risk) adduced for Alzheimer's/serotonin thesis CLM-0065."
+    },
+    {
+      "claim_id": "CLM-0214",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0178",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Specific behavioral-neuroscience review evidence (Graeff 1996: conditioned fear vs. fight-or-flight inhibition) supporting CLM-0178."
+    },
+    {
+      "claim_id": "CLM-0215",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0178",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Specific behavioral-neuroscience review evidence (Deakin 1991: anticipatory anxiety and avoidance) supporting CLM-0178."
+    },
+    {
+      "claim_id": "CLM-0216",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0217",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Context-dependent protective half of the two-sentence serotonin-ulcer contrast combined into CLM-0217."
+    },
+    {
+      "claim_id": "CLM-0217",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Serotonin exerts context-dependent effects on gastrointestinal ulcers\u2014causing ulcers in some physiological contexts while serotonergic nerves protect against ulcer formation under acute stress.",
+      "updated_proposed_mechanism": null,
+      "rationale": "Distinct gastroenterological thesis capturing Peat's bidirectional claim on serotonin and GI ulcers."
+    },
+    {
+      "claim_id": "CLM-0218",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0065",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Conceptual/review evidence (Mamelak 1997, Heininger 2000, Perry 2002) framing Alzheimer's as serotonin-mediated defensive cerebral shutdown supporting CLM-0065."
+    },
+    {
+      "claim_id": "CLM-0219",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Improving cerebral energy production (for example by supplying ketones as an alternative fuel for the over-stressed brain and heart) while reducing stress hormones may prevent or reverse Alzheimer's disease.",
+      "updated_proposed_mechanism": "Supplying ketones restores neuronal ATP production and replaces serotonin-mediated defensive shutdown with restorative adaptive brain processes.",
+      "rationale": "Distinct therapeutic/clinical thesis for ketone energy support and stress-hormone reduction in Alzheimer's disease, absorbing Veech's ketone rationale."
+    },
+    {
+      "claim_id": "CLM-0220",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Intestinal irritation causes systemic absorption of bacterial endotoxin and serotonin, which drives excess cortisol production.",
+      "updated_proposed_mechanism": "Gut-derived bacterial endotoxin and absorbed intestinal serotonin stimulate HPA-axis cortisol secretion.",
+      "rationale": "Core Peat gut-endotoxin-serotonin-cortisol axis thesis uniting the two clauses of the same sentence."
+    },
+    {
+      "claim_id": "CLM-0221",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0220",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Downstream clause from the exact same sentence stating that absorbed gut endotoxin and serotonin promote excess cortisol (CLM-0220)."
+    },
+    {
+      "claim_id": "CLM-0222",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Fermentable dietary fibers and resistant starches (including pectins, fructooligosaccharides, grains, beans, and seeds) promote intestinal bacterial toxin formation, gut irritation, elevated blood serotonin, and anxiety/aggression.",
+      "updated_proposed_mechanism": "Colonic fermentation of poorly digested fibers/starches increases bacterial endotoxin and gut irritation, elevating systemic serotonin and behavioral stress.",
+      "rationale": "Core Peat dietary-fiber thesis absorbing Hanstock 2004 rodent behavior, Alberghina 2010 equine blood serotonin, and grains/beans/seeds sources."
+    },
+    {
+      "claim_id": "CLM-0223",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0222",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Single-study rodent evidence (Hanstock 2004: fermentable fibers inducing anxiety and aggression) supporting CLM-0222."
+    },
+    {
+      "claim_id": "CLM-0224",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0222",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Single-species animal evidence (Alberghina 2010: dietary fiber raising blood serotonin in horses) supporting CLM-0222."
+    },
+    {
+      "claim_id": "CLM-0225",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0222",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Specific food-group instantiation (grains, beans, and seeds as fermentable fiber sources causing gut irritation) supporting CLM-0222."
+    },
+    {
+      "claim_id": "CLM-0226",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Uncontroversial hepatic physiology: the liver possesses multiple pathways to detoxify portal bacterial endotoxin and serotonin."
+    },
+    {
+      "claim_id": "CLM-0227",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Poor nutrition, hypothyroidism, and liver disease impair hepatic detoxification of bacterial endotoxin and serotonin, increasing systemic and brain exposure to neurotoxic serotonin, ammonia, and histamine.",
+      "updated_proposed_mechanism": "Metabolic/nutritional liver impairment disables normal hepatic clearance of gut-derived endotoxin and amines, allowing systemic and cerebral spillover.",
+      "rationale": "Core hepatic-clearance thesis uniting A3 nutritional/hypothyroid liver failure with A2 liver-disease brain amine exposure."
+    },
+    {
+      "claim_id": "CLM-0228",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0015",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Pulmonary endothelial clearance premise (attributed by Peat to indoleamine 2,3-dioxygenase) directly paired with hypocapnia in CLM-0015."
+    },
+    {
+      "claim_id": "CLM-0229",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0015",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Second clause of the CO2-deficiency sentence extending hypocapnic platelet serotonin release to impaired lung endothelial binding/degradation (CLM-0015)."
+    },
+    {
+      "claim_id": "CLM-0230",
+      "action": "MERGE_AS_VARIANT",
+      "target_claim_id": "CLM-0018",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Cross-article directional inverse of CLM-0018 (excess dietary tryptophan elevating serotonin, especially with nutrient deficiencies and inflammation)."
+    },
+    {
+      "claim_id": "CLM-0231",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0002",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Single rodent study (McNamara 2009: omega-3 PUFA deficiency reducing TPH-2 expression) adduced reciprocally for PUFA elevation of serotonin (CLM-0002)."
+    },
+    {
+      "claim_id": "CLM-0232",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Distinct testable dietary thesis that serotonin-containing fruits (bananas, pineapples, tomatoes) deliver enough serotonin to produce physiological effects in susceptible humans."
+    },
+    {
+      "claim_id": "CLM-0233",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Signature testable Peat dietary thesis that avoiding fermentable fibers/starches while eating antibacterial fibrous foods (raw carrots, bamboo shoots) lowers gut endotoxin and serotonin."
+    },
+    {
+      "claim_id": "CLM-0234",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Intermittent oral activated charcoal adsorbs intestinal bacterial endotoxin, reduces gut serotonin absorption, and extends lifespan in aged animals (requiring intermittent dosing to avoid vitamin depletion).",
+      "updated_proposed_mechanism": "Luminal enterosorption binds bacterial endotoxin and toxins, preventing gut irritation and serotonin absorption while avoiding continuous vitamin binding.",
+      "rationale": "Distinct Peat enterosorption intervention thesis absorbing the vitamin-depletion dosing caveat and Frolkis 1984/1989 aged-rat lifespan study."
+    },
+    {
+      "claim_id": "CLM-0235",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0234",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Practical dosing caveat (vitamin binding requiring intermittent use) directly attached to activated charcoal thesis CLM-0234."
+    },
+    {
+      "claim_id": "CLM-0236",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0234",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Single-lab rodent longevity study (Frolkis 1984, 1989: intermittent charcoal extending aged rat lifespan 34\u201343%) adduced for CLM-0234."
+    },
+    {
+      "claim_id": "CLM-0237",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Distinct testable dietary-pharmacology thesis (citing Yokogoshi 1995/1998) that L-theanine from tea decreases brain serotonin."
+    },
+    {
+      "claim_id": "CLM-0238",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Distinct testable micronutrient thesis that niacinamide (specifically over nicotinic acid or inositol hexanicotinate) lowers serotonin via increased uptake/elimination."
+    },
+    {
+      "claim_id": "CLM-0239",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0219",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Supporting biochemical rationale (Veech's advocacy of ketones as energy for stressed brain and heart) adduced for Alzheimer's ketone thesis CLM-0219."
+    },
+    {
+      "claim_id": "CLM-0240",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Centrifugally extracted raw potato juice (which can be cooked like scrambled eggs and is well tolerated even by severely debilitated people) is an inexpensive dietary source of ketoacids/ketone substrates convertible to amino acids and protein.",
+      "updated_proposed_mechanism": "Ketoacids in raw potato juice provide alternative energy substrates or undergo transamination into amino acids when not oxidized for energy.",
+      "rationale": "Distinct signature Peat dietary thesis absorbing the culinary preparation/tolerability detail CLM-0241."
+    },
+    {
+      "claim_id": "CLM-0241",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0240",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Preparation and clinical tolerability detail directly attached to raw potato juice thesis CLM-0240."
+    },
+    {
+      "claim_id": "CLM-0242",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0007",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Clinical-practice corollary (symptom-guided thyroid supplementation normalizing serotonin) supporting thyroid-serotonin thesis CLM-0007."
+    },
+    {
+      "claim_id": "CLM-0243",
+      "action": "DROP",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Institutional-conspiracy polemic alleging industry and the FDA systematically misled the public since MSG about free amino acids."
+    },
+    {
+      "claim_id": "CLM-0244",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Adult humans assimilate intact whole proteins more effectively than free or hydrolyzed amino acids, making industrially manufactured free amino acids nutritionally unsuitable (and prone to toxic contaminants and impaired protein synthesis even in infant formulas).",
+      "updated_proposed_mechanism": "Intact proteins support superior assimilation and endogenous protein synthesis compared with free/hydrolyzed amino acids, which also carry industrial contaminants.",
+      "rationale": "Core Peat protein-nutrition thesis absorbing nutritional unsuitability, infant assimilation/albumin findings, and synthetic-contaminant claims."
+    },
+    {
+      "claim_id": "CLM-0245",
+      "action": "MERGE_AS_VARIANT",
+      "target_claim_id": "CLM-0244",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Direct nutritional-policy corollary stating manufactured free amino acids are unsuitable even without toxins or allergens (CLM-0244)."
+    },
+    {
+      "claim_id": "CLM-0246",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0244",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Age-specific qualification (infants up to 18 months assimilating free amino acids) paired with CLM-0247 under CLM-0244."
+    },
+    {
+      "claim_id": "CLM-0247",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0244",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Single clinical finding (hydrolyzed-protein infant formula associated with decreased serum albumin) adduced for CLM-0244."
+    },
+    {
+      "claim_id": "CLM-0248",
+      "action": "DROP",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Commercial-motive editorial rhetoric listing products promoted using the 'natural free amino acid' myth."
+    },
+    {
+      "claim_id": "CLM-0249",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Uncontroversial nutritional toxicology: excessive intake of several individual amino acids can produce acute or chronic toxicity."
+    },
+    {
+      "claim_id": "CLM-0250",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Tryptophan metabolism generates multiple toxic metabolites, and tryptophan itself is highly susceptible to chemical damage from radiation.",
+      "updated_proposed_mechanism": null,
+      "rationale": "Distinct biochemical-toxicology thesis (citing Gross 1999, Lapin 1981) uniting both clauses of the same parenthetical sentence."
+    },
+    {
+      "claim_id": "CLM-0251",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0250",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Second clause of the exact same sentence noting tryptophan's high susceptibility to radiation damage (CLM-0250)."
+    },
+    {
+      "claim_id": "CLM-0252",
+      "action": "MERGE_AS_VARIANT",
+      "target_claim_id": "CLM-0017",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Broad introductory statement (citing the same Segall/Ooka/De Marte longevity papers) that dietary tryptophan governs stress, development, and aging (CLM-0017)."
+    },
+    {
+      "claim_id": "CLM-0253",
+      "action": "DROP",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Motive-attribution polemic asserting an intense campaign sought to exonerate tryptophan after the 1989\u20131990 EMS outbreak."
+    },
+    {
+      "claim_id": "CLM-0254",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Eosinophilia-myalgia syndrome (EMS) was not caused solely by a single manufacturer's contaminant: cases occurred without that product, and high dietary tryptophan itself induces EMS-like inflammatory and connective-tissue pathology.",
+      "updated_proposed_mechanism": "Excess tryptophan and its metabolites directly trigger inflammatory and connective-tissue injury resembling EMS.",
+      "rationale": "Distinct empirical-clinical toxicology thesis absorbing Gross 1999 high-tryptophan animal evidence."
+    },
+    {
+      "claim_id": "CLM-0255",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0254",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Single experimental rodent study (Gross 1999: high-tryptophan diet producing EMS-like changes) adduced for CLM-0254."
+    },
+    {
+      "claim_id": "CLM-0256",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0001",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Tissue-specific instantiation (serotonin interfering with skeletal muscle mitochondria) supporting mitochondrial-inhibition thesis CLM-0001."
+    },
+    {
+      "claim_id": "CLM-0257",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Excessive serotonin is a major causal factor in fibromyalgia syndrome and muscle hyperalgesia.",
+      "updated_proposed_mechanism": "Excessive serotonin interferes with skeletal muscle mitochondrial energy metabolism and sensitizes muscular pain signaling.",
+      "rationale": "Distinct clinical myalgia/fibromyalgia thesis uniting A1 fibromyalgia and A2 muscle hyperalgesia (Babenko 2000)."
+    },
+    {
+      "claim_id": "CLM-0258",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0259",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Single historical animal experiment (Selye 1965: serotonin injection inducing muscular dystrophy) adduced for CLM-0259."
+    },
+    {
+      "claim_id": "CLM-0259",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Distinct neuromuscular pathology thesis (citing O'Steen 1967, Meltzer 1976, Mothersill 1976, Narukami 1991) that excess serotonin drives muscular dystrophy and skeletal muscle degeneration."
+    },
+    {
+      "claim_id": "CLM-0260",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0088",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Specific neurological syndrome instantiation (reflex sympathetic / nervous dystrophy, Hanna & Peat 1989) supporting serotonin neurotoxicity thesis CLM-0088."
+    },
+    {
+      "claim_id": "CLM-0261",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Tryptophan and serotonin overload\u2014driven by muscle protein catabolism and exercise stress\u2014depletes glycogen stores, reduces athletic endurance, and causes over-training fatigue.",
+      "updated_proposed_mechanism": "Exercise stress and muscle proteolysis release tryptophan and free fatty acids, elevating brain serotonin, depleting glycogen, and triggering central/metabolic fatigue.",
+      "rationale": "Core exercise-fatigue thesis uniting A1 over-training fatigue and A2 glycogen/endurance reduction."
+    },
+    {
+      "claim_id": "CLM-0262",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Uncontroversial biochemistry: catabolism of skeletal muscle protein liberates its constituent amino acids including cysteine."
+    },
+    {
+      "claim_id": "CLM-0263",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Distinct testable endocrine thesis (citing Carvalho 2000) that cysteine, methionine, and tryptophan suppress thyroid function."
+    },
+    {
+      "claim_id": "CLM-0264",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Uncontroversial textbook stress physiology (verified): stress stimulates lipolysis and liberates free fatty acids from adipose storage."
+    },
+    {
+      "claim_id": "CLM-0265",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0012",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Feedback-loop corollary (serotonin-driven ACTH/cortisol making stress catabolism self-perpetuating) supporting CLM-0012."
+    },
+    {
+      "claim_id": "CLM-0266",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0368",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Stress-catabolic aging pathway (tryptophan/serotonin elevation accelerating aging and depression) supporting Peat's aging synthesis CLM-0368."
+    },
+    {
+      "claim_id": "CLM-0267",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Malnutrition\u2014specifically protein deficiency\u2014produces an inflammatory state of extreme serotonin dominance that diverts tryptophan away from its non-serotonergic physiological functions.",
+      "updated_proposed_mechanism": "Protein deficiency shifts tryptophan metabolism heavily toward serotonin synthesis, depleting non-serotonergic tryptophan pathways.",
+      "rationale": "Distinct nutritional-immunology thesis (Miller 1977) absorbing verified tryptophan-diversion mechanistic sub-step CLM-0268 [needs_verdict_resynthesis]."
+    },
+    {
+      "claim_id": "CLM-0268",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0267",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Verified mechanistic sub-step (Miller 1977: diversion of tryptophan into serotonin reducing non-serotonergic functions) supporting CLM-0267."
+    },
+    {
+      "claim_id": "CLM-0269",
+      "action": "MERGE_AS_VARIANT",
+      "target_claim_id": "CLM-0009",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Direct directional inverse of CLM-0009 stating that decreasing tryptophan or serotonin improves learning and alertness."
+    },
+    {
+      "claim_id": "CLM-0270",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Uncontroversial textbook nutrition: tryptophan is an essential amino acid needed for growth and reproduction in young animals."
+    },
+    {
+      "claim_id": "CLM-0271",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0276",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Historical-context detail (livestock growth research driven by feed economics) supporting amino-acid-standards critique CLM-0276."
+    },
+    {
+      "claim_id": "CLM-0272",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Uncontroversial animal nutrition: dietary essential amino acid requirements decline as juvenile growth rate slows."
+    },
+    {
+      "claim_id": "CLM-0273",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Routine laboratory-rodent biology setup noting rats grow continuously throughout most of their 2\u20133 year lifespan."
+    },
+    {
+      "claim_id": "CLM-0274",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Parenthetical comparative-biology setup regarding aged rat cellular hydration used to illustrate rodent immaturity."
+    },
+    {
+      "claim_id": "CLM-0275",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Uncontroversial verified rodent baseline setup: rats on standard diets become infertile roughly halfway through lifespan."
+    },
+    {
+      "claim_id": "CLM-0276",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Published dietary amino acid requirements and 'ideal protein' standards (including synthetic amino acid formulations) were derived from juvenile maximal-growth criteria in farm and laboratory animals rather than adult health or longevity.",
+      "updated_proposed_mechanism": null,
+      "rationale": "Empirically verifiable history-of-nutrition thesis consolidating four overlapping A1 claims on agricultural growth-based protein standards."
+    },
+    {
+      "claim_id": "CLM-0277",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0017",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Specific rodent endpoint (Segall 1976/1977/1983: low-Trp rats remaining fertile to 36 vs. 17 months) adduced for tryptophan-restriction longevity thesis CLM-0017."
+    },
+    {
+      "claim_id": "CLM-0278",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0017",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Verified phenotypic endpoint (Ooka 1988, Segall 1976: youthful appearance and behavior in aged low-Trp rats) adduced for CLM-0017."
+    },
+    {
+      "claim_id": "CLM-0279",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Distinct testable nutritional-longevity thesis (citing Richie 1994) that dietary methionine restriction dramatically extends lifespan."
+    },
+    {
+      "claim_id": "CLM-0280",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Decreasing brain serotonin (via tryptophan restriction or serotonin synthesis inhibition such as PCPA) increases testosterone in males and dramatically increases libido.",
+      "updated_proposed_mechanism": "Lowering central serotonergic inhibition disinhibits gonadal testosterone secretion and sexual drive.",
+      "rationale": "Distinct reproductive-endocrinology thesis (Sicuteri 1976) absorbing the PCPA pharmacological instantiation CLM-0281."
+    },
+    {
+      "claim_id": "CLM-0281",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0280",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Single pharmacological instantiation (Sicuteri 1976: PCPA increasing libido) supporting serotonin-testosterone/libido thesis CLM-0280."
+    },
+    {
+      "claim_id": "CLM-0282",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Brain serotonin levels increase in old age, closely associated with the age-related inability to shut off cortisol production.",
+      "updated_proposed_mechanism": "Impaired glucocorticoid negative feedback in aging interacts with rising brain serotonin synthesis.",
+      "rationale": "Distinct aging-neurochemistry thesis (Timiras 1984) absorbing Sapolsky & Donnelly 1985 cortisol-shutoff correlate."
+    },
+    {
+      "claim_id": "CLM-0283",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0282",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Correlated aging-endocrine finding (Sapolsky & Donnelly 1985: impaired old-age cortisol shutoff) adduced directly to explain CLM-0282."
+    },
+    {
+      "claim_id": "CLM-0284",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Distinct testable biochemical thesis (Neckers & Sze 1975/1976) that cortisol increases serotonin formation in the brain."
+    },
+    {
+      "claim_id": "CLM-0285",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0368",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Narrow tissue-composition observation (higher tryptophan in white hair) adduced as a sign of tryptophan accumulation in aging decline (CLM-0368)."
+    },
+    {
+      "claim_id": "CLM-0286",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0368",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "General aging observation (tryptophan/serotonin in senile tissues associated with decline) supporting Peat's aging synthesis CLM-0368."
+    },
+    {
+      "claim_id": "CLM-0287",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Distinct testable clinical dermatology thesis attributing hair loss in hypothyroidism, postpartum syndrome, and St. John's wort use to excess serotonin."
+    },
+    {
+      "claim_id": "CLM-0288",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0016",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Mechanistic sub-step (serotonin stimulating cell division) from the exact same sentence supporting fibrosis thesis CLM-0016."
+    },
+    {
+      "claim_id": "CLM-0289",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0016",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Verified mechanistic sub-step (serotonin increasing connective tissue formation, Kasho 1998) supporting fibrosis thesis CLM-0016."
+    },
+    {
+      "claim_id": "CLM-0290",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0017",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Specific rodent physiological endpoint (Ashley & Curzon 1981, Segall & Timiras 1975: higher metabolic rate after early Trp deprivation) supporting CLM-0017."
+    },
+    {
+      "claim_id": "CLM-0291",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0017",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Specific rodent physiological endpoint (Segall 1977: improved thermoregulation after early Trp deprivation) supporting CLM-0017."
+    },
+    {
+      "claim_id": "CLM-0292",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Drugs with antiserotonin actions (including bromocriptine) are effective in treating diabetes, obesity, insulin resistance, and diabetic complications such as hypertension and foot ulcers.",
+      "updated_proposed_mechanism": "Antagonizing serotonin or shifting monoamine balance away from serotonin improves glucose tolerance, lowers insulin and free fatty acids, and relieves diabetic vascular/metabolic complications.",
+      "rationale": "Core metabolic-pharmacology thesis uniting A1 clinical antiserotonin diabetes claims with A2 Syrian hamster bromocriptine obesity/glucose evidence."
+    },
+    {
+      "claim_id": "CLM-0293",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0019",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Downstream neuroendocrine consequence (modified adult pituitary function) from the same sentence as CLM-0019."
+    },
+    {
+      "claim_id": "CLM-0294",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0019",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Downstream oncogenic consequence (increased adult pituitary and other cancers) from the same sentence as CLM-0019."
+    },
+    {
+      "claim_id": "CLM-0295",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0012",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Mechanistic sub-step (direct adrenal cortex and indirect pituitary activation) supporting serotonin HPA/steroid thesis CLM-0012."
+    },
+    {
+      "claim_id": "CLM-0296",
+      "action": "MERGE_AS_VARIANT",
+      "target_claim_id": "CLM-0012",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Overlapping restatement of serotonin stimulation of cortisol and aldosterone merged into CLM-0012."
+    },
+    {
+      "claim_id": "CLM-0297",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0012",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Mechanistic sub-step (serotonin activating aldosterone via the renin-angiotensin system) supporting CLM-0012."
+    },
+    {
+      "claim_id": "CLM-0298",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Uncontroversial textbook cardiovascular physiology: angiotensin II promotes vascular inflammation and age/stress-related blood vessel remodeling."
+    },
+    {
+      "claim_id": "CLM-0299",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Distinct non-textbook endocrine thesis that angiotensin promotes estrogen production."
+    },
+    {
+      "claim_id": "CLM-0300",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0302",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Checkable quantitative premise (collagen ~50% of animal protein) adduced directly to calculate the lower tryptophan ratio of whole-animal diets in CLM-0302."
+    },
+    {
+      "claim_id": "CLM-0301",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Uncontroversial textbook protein biochemistry: collagen contains no tryptophan."
+    },
+    {
+      "claim_id": "CLM-0302",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Traditional whole-animal/gelatin-rich diets\u2014or pairing gelatin/bone broth (e.g., \u226520 g gelatin per half-pound of muscle meat) with tender cuts\u2014supply far higher glycine and roughly half the tryptophan/cysteine proportion of modern muscle-meat diets, providing a preferable amino acid balance.",
+      "updated_proposed_mechanism": "Gelatin/collagen lacks tryptophan and cysteine while being rich in glycine, offsetting the high tryptophan and cysteine content of muscle meats.",
+      "rationale": "Signature Peat collagen-vs-muscle-meat dietary thesis absorbing collagen fraction, meat-cut comparisons, traditional glycine intake, and the 20 g gelatin/steak ratio."
+    },
+    {
+      "claim_id": "CLM-0303",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Uncontroversial nutritional biochemistry: changing ratios among dietary amino acids produces metabolic interactions."
+    },
+    {
+      "claim_id": "CLM-0304",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0276",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Institutional-influence corollary of growth-based agricultural nutrition research supporting CLM-0276."
+    },
+    {
+      "claim_id": "CLM-0305",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0276",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Application detail (synthetic amino acid supplements chosen by 'ideal protein' growth models) supporting CLM-0276."
+    },
+    {
+      "claim_id": "CLM-0306",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0244",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Manufacturing-purity critique (synthetic free amino acids invariably contain toxic contaminants) supporting CLM-0244."
+    },
+    {
+      "claim_id": "CLM-0307",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Routine food-composition fact: whey protein contains a higher proportion of tryptophan than whole milk."
+    },
+    {
+      "claim_id": "CLM-0308",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Routine food-composition fact: cheese (casein with whey removed) contains proportionally less tryptophan than milk or whey."
+    },
+    {
+      "claim_id": "CLM-0309",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Routine food-composition fact: egg white (albumin) is rich in tryptophan."
+    },
+    {
+      "claim_id": "CLM-0310",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0302",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Food-cut composition comparison (tender muscle meats high in Cys/Trp vs. bone broth/tough cuts rich in gelatin) supporting CLM-0302."
+    },
+    {
+      "claim_id": "CLM-0311",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0312",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Adjacent fruit-composition premise (low tryptophan with other amino acids) supporting fruit keto-acid/protein thesis CLM-0312."
+    },
+    {
+      "claim_id": "CLM-0312",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Many fruits are low in tryptophan while supplying significant other amino acids and alpha-keto acid ('carbon skeleton') equivalents of essential amino acids convertible into body protein.",
+      "updated_proposed_mechanism": "Dietary alpha-keto acids from fruit undergo transamination into essential amino acids for endogenous protein synthesis.",
+      "rationale": "Distinct Peat dietary-protein thesis on fruit amino acid profiles and keto-acid carbon skeletons."
+    },
+    {
+      "claim_id": "CLM-0313",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Distinct testable oncology thesis that excess serotonin promotes cancer (independent of tryptophan-only carcinogenicity CLM-0013)."
+    },
+    {
+      "claim_id": "CLM-0314",
+      "action": "MERGE_AS_VARIANT",
+      "target_claim_id": "CLM-0088",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "General list-item restatement ('excess serotonin causes neurological damage') merged into verified neurotoxicity thesis CLM-0088."
+    },
+    {
+      "claim_id": "CLM-0315",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0011",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "List-item inflammatory sequela (physiological shock) supporting serotonin inflammatory-mediator thesis CLM-0011."
+    },
+    {
+      "claim_id": "CLM-0316",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0011",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "List-item inflammatory sequela (bronchoconstriction) supporting serotonin inflammatory-mediator thesis CLM-0011."
+    },
+    {
+      "claim_id": "CLM-0317",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0328",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "List-item animal finding (Rose 1999: glycine against carcinogenesis) adduced for glycine's broad antiserotonin/cytoprotective thesis CLM-0328."
+    },
+    {
+      "claim_id": "CLM-0318",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0328",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "List-item finding (Li 2001, Wheeler 1999/2000: glycine against inflammation) supporting CLM-0328."
+    },
+    {
+      "claim_id": "CLM-0319",
+      "action": "MERGE_AS_VARIANT",
+      "target_claim_id": "CLM-0365",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "General antifibrotic claim paired with cirrhosis reversal in CLM-0365."
+    },
+    {
+      "claim_id": "CLM-0320",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0328",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "List-item finding (Abdo 1998, Gusev 1999, Lapin 1981: glycine against neurological damage) supporting CLM-0328."
+    },
+    {
+      "claim_id": "CLM-0321",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0328",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "List-item finding (glycine against physiological shock) supporting CLM-0328."
+    },
+    {
+      "claim_id": "CLM-0322",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0328",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "List-item finding (glycine against asthma) supporting CLM-0328."
+    },
+    {
+      "claim_id": "CLM-0323",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0328",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "List-item finding (glycine against hypertension) supporting CLM-0328."
+    },
+    {
+      "claim_id": "CLM-0324",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Increasing glycine improves learning and memory, whereas glycine antagonists usually impair learning.",
+      "updated_proposed_mechanism": null,
+      "rationale": "Distinct cognitive-pharmacology thesis (Handelmann 1989, File 1999, Kim 2000) merging its antagonist inverse CLM-0325."
+    },
+    {
+      "claim_id": "CLM-0325",
+      "action": "MERGE_AS_VARIANT",
+      "target_claim_id": "CLM-0324",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Direct directional inverse (glycine antagonists impair learning) from the exact same sentence as CLM-0324."
+    },
+    {
+      "claim_id": "CLM-0326",
+      "action": "MERGE_AS_VARIANT",
+      "target_claim_id": "CLM-0328",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "General cytoprotective/antitoxic summary (citing cadmium/toxin studies) merged into Peat's core glycine antiserotonin-protection thesis CLM-0328."
+    },
+    {
+      "claim_id": "CLM-0327",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Uncontroversial textbook biochemistry: collagen is ~32% glycine by amino acid residues (~22% by weight)."
+    },
+    {
+      "claim_id": "CLM-0328",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Glycine exerts broad antiserotonin, anti-inflammatory, antitoxic, and cytoprotective actions\u2014protecting against inflammation, shock, asthma, hypertension, neurological damage, toxin injury, and carcinogenesis.",
+      "updated_proposed_mechanism": "Glycine inhibits serotonin-stimulated TNF production, suppresses serotonin synthesis in some contexts, and is potentiated by serotonin receptor antagonists.",
+      "rationale": "Core Peat glycine thesis consolidating the seven-item protective list, cytoprotective toxin studies, and TNF/5-HT mechanistic sub-steps."
+    },
+    {
+      "claim_id": "CLM-0329",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0011",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Cytokine mechanistic sub-step (serotonin increasing TNF/cachectin) supporting serotonin inflammatory thesis CLM-0011."
+    },
+    {
+      "claim_id": "CLM-0330",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0328",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Cytokine mechanistic sub-step (Wheeler 1999: glycine inhibiting TNF) supporting glycine antiserotonin thesis CLM-0328."
+    },
+    {
+      "claim_id": "CLM-0331",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0328",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Mechanistic study (Becquet 1993: glycine suppressing serotonin formation in some contexts) supporting CLM-0328."
+    },
+    {
+      "claim_id": "CLM-0332",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0328",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "In vitro receptor study (Chesnoy-Marchais 2000: serotonin antagonists potentiating glycine) supporting CLM-0328."
+    },
+    {
+      "claim_id": "CLM-0333",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0302",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Dietary corollary noting traditional gelatin-rich diets also supplied large glycine alongside lower tryptophan (CLM-0302)."
+    },
+    {
+      "claim_id": "CLM-0334",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Uncontroversial textbook protein composition: gelatin contains abundant proline in addition to glycine."
+    },
+    {
+      "claim_id": "CLM-0335",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Distinct testable neurochemical thesis that proline possesses glycine-like anti-excitatory physiological properties."
+    },
+    {
+      "claim_id": "CLM-0336",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0302",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Practical dietary-ratio recommendation (\u226520 g gelatin with half-pound steak) instantiating CLM-0302."
+    },
+    {
+      "claim_id": "CLM-0337",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Distinct environmental-physiology thesis (citing Vaccari 1978) that high altitude protects against excessive serotonin release."
+    },
+    {
+      "claim_id": "CLM-0338",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Distinct pharmacological thesis that caffeine protects against excessive serotonin release."
+    },
+    {
+      "claim_id": "CLM-0339",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Distinct pharmacological thesis that aspirin protects against excessive serotonin release."
+    },
+    {
+      "claim_id": "CLM-0340",
+      "action": "MERGE_AS_VARIANT",
+      "target_claim_id": "CLM-0341",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Direct directional inverse of CLM-0341 stating that dietary sodium restriction sharply increases serotonin secretion."
+    },
+    {
+      "claim_id": "CLM-0341",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Dietary sodium inversely regulates serotonin and adrenaline: restricting sodium sharply increases serotonin secretion, whereas increasing sodium intake lowers serotonin and adrenaline, producing anti-inflammatory and diuretic effects.",
+      "updated_proposed_mechanism": "Adequate/higher dietary sodium suppresses serotonin and adrenaline secretion, explaining sodium's anti-inflammatory and diuretic effects.",
+      "rationale": "Signature Peat dietary-sodium thesis consolidating restriction, supplementation, and anti-inflammatory/diuretic consequences."
+    },
+    {
+      "claim_id": "CLM-0342",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0341",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Physiological outcome clause (anti-inflammatory and diuretic effects) from the exact same sentence as CLM-0341."
+    },
+    {
+      "claim_id": "CLM-0343",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Short- and medium-chain saturated fatty acids (such as capric acid in coconut oil) exert antiserotonin, antihistamine, and vasodilatory actions, making coconut oil protective relative to linoleic-acid-rich oils.",
+      "updated_proposed_mechanism": "Short- and medium-chain saturated fats antagonize serotonin and histamine signaling and relax blood vessels while minimizing dietary linoleic acid.",
+      "rationale": "Core Peat saturated-fat/coconut-oil thesis absorbing antihistamine action, capric-acid vasorelaxation (White 1991), and coconut-oil dietary protection."
+    },
+    {
+      "claim_id": "CLM-0344",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0343",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Paired mechanistic clause (antihistamine actions) from the exact same sentence as CLM-0343."
+    },
+    {
+      "claim_id": "CLM-0345",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Distinct reciprocal lipid-metabolism thesis (Garcia 1997, Rath 1975, Yoshimura 1969) that serotonin liberates free fatty acids\u2014especially PUFAs\u2014from tissues."
+    },
+    {
+      "claim_id": "CLM-0346",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Polyunsaturated fatty acids (such as linoleic acid)\u2014unlike saturated fatty acids\u2014liberate serotonin from cells such as platelets, linking elevated serum linoleic acid to serotonin-dependent disorders like migraine.",
+      "updated_proposed_mechanism": "Unsaturated fatty acids trigger platelet serotonin release, whereas saturated fatty acids do not.",
+      "rationale": "Distinct platelet-lipid thesis (Anthony 1978, Yoshida 1992) absorbing the saturated-fat contrast and clinical serum linoleic-acid migraine evidence."
+    },
+    {
+      "claim_id": "CLM-0347",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0346",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Control-arm contrast (Yoshida 1992: saturated fatty acids do not liberate platelet serotonin) supporting CLM-0346."
+    },
+    {
+      "claim_id": "CLM-0348",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0343",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Single-compound vascular study (White 1991: capric acid in coconut oil relaxing blood vessels) supporting CLM-0343."
+    },
+    {
+      "claim_id": "CLM-0349",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Distinct vascular thesis (citing Grekin 1997) that linoleic acid constricts blood vessels and promotes hypertension."
+    },
+    {
+      "claim_id": "CLM-0350",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0002",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Verified trigger instantiation (Knott 1977: stress raising FFAs -> tryptophan liberation and serotonin synthesis) supporting CLM-0002."
+    },
+    {
+      "claim_id": "CLM-0351",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0002",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Trigger instantiation (Chaouloff 1997, Bailey 1993: exercise raising FFAs -> tryptophan liberation and serotonin synthesis) supporting CLM-0002."
+    },
+    {
+      "claim_id": "CLM-0352",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0002",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Trigger instantiation (Hery 1977, Levine 1998: darkness raising FFAs -> tryptophan liberation and serotonin synthesis) supporting CLM-0002."
+    },
+    {
+      "claim_id": "CLM-0353",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0346",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Clinical evidence (Anthony 1978a/b: elevated serum linoleic acid in migraine via platelet serotonin release) supporting CLM-0346."
+    },
+    {
+      "claim_id": "CLM-0354",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Uncontroversial food-lipid composition fact: coconut oil consists primarily of varied-length saturated fatty acids with low linoleic acid."
+    },
+    {
+      "claim_id": "CLM-0355",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0343",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Dietary recommendation corollary applying short/medium-chain saturated-fat benefits to coconut oil (CLM-0343)."
+    },
+    {
+      "claim_id": "CLM-0356",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Historical/textbook summary of the 'collagen theory of aging' cited as conceptual scaffolding."
+    },
+    {
+      "claim_id": "CLM-0357",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Uncontroversial diabetic histopathology: basement membrane thickening and capillary rarefaction occur in diabetes."
+    },
+    {
+      "claim_id": "CLM-0358",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0016",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Verified disease-specific instantiation (Kasho 1998: serotonin in diabetic basement membrane thickening) supporting fibrosis thesis CLM-0016."
+    },
+    {
+      "claim_id": "CLM-0359",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Routine aging-biology observation: older animals contain a higher proportion of tissue collagen."
+    },
+    {
+      "claim_id": "CLM-0360",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Estrogen stimulates collagen formation and increases connective-tissue and tendon rigidity resembling aged or partially heat-denatured tissue.",
+      "updated_proposed_mechanism": "Excess estrogen accelerates collagen deposition and structural stiffening.",
+      "rationale": "Distinct connective-tissue endocrinology thesis absorbing the tendon-rigidity observation CLM-0361."
+    },
+    {
+      "claim_id": "CLM-0361",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0360",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Specific tissue observation (aged or estrogen-exposed tendons becoming rigid like partially cooked tendons) supporting CLM-0360."
+    },
+    {
+      "claim_id": "CLM-0362",
+      "action": "COLLAPSE_AS_EVIDENCE",
+      "target_claim_id": "CLM-0016",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Extreme clinical instantiation (fatal systemic fibrosis in carcinoid syndrome) supporting serotonin fibrosis thesis CLM-0016."
+    },
+    {
+      "claim_id": "CLM-0363",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Uncontroversial textbook pathology: ionizing radiation induces tissue fibrosis."
+    },
+    {
+      "claim_id": "CLM-0364",
+      "action": "TAG_BACKGROUND",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Uncontroversial textbook pathology: chronic hypoxia promotes tissue fibrosis."
+    },
+    {
+      "claim_id": "CLM-0365",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Glycine protects against tissue fibrosis and can reverse established fibrosis in conditions such as liver cirrhosis.",
+      "updated_proposed_mechanism": null,
+      "rationale": "Distinct testable clinical/antifibrotic thesis merging general antifibrotic protection CLM-0319."
+    },
+    {
+      "claim_id": "CLM-0366",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Distinct testable dietary-hepatology thesis that saturated fats can reverse established liver cirrhosis/fibrosis."
+    },
+    {
+      "claim_id": "CLM-0367",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Distinct testable cardiac-endocrinology thesis that thyroid hormone can sometimes reverse cardiac fibrosis."
+    },
+    {
+      "claim_id": "CLM-0368",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": "Excessive tryptophan/serotonin, estrogen, and polyunsaturated fatty acids mutually reinforce one another\u2014interacting with stress, toxins, and excess iron\u2014to drive aging degeneration, so addressing multiple factors together yields greater anti-aging effects.",
+      "updated_proposed_mechanism": "Tryptophan/serotonin, estrogen, and PUFAs form a self-reinforcing pro-aging positive feedback network compounded by iron, toxins, and stress.",
+      "rationale": "Concluding multi-factor aging synthesis thesis absorbing synergy corollary CLM-0372, stress-catabolic aging, senile-tissue decline, and white-hair tryptophan."
+    },
+    {
+      "claim_id": "CLM-0369",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Distinct testable nutritional-longevity thesis that reducing dietary polyunsaturated fatty acids extends healthy lifespan in experimental animals."
+    },
+    {
+      "claim_id": "CLM-0370",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Distinct testable experimental-gerontology thesis that hypophysectomy slows aging and delays degenerative diseases via antiestrogenic action."
+    },
+    {
+      "claim_id": "CLM-0371",
+      "action": "KEEP_THESIS",
+      "target_claim_id": null,
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Distinct testable endocrine-gerontology thesis that progesterone supplementation slows age-related changes and delays degenerative diseases."
+    },
+    {
+      "claim_id": "CLM-0372",
+      "action": "MERGE_AS_VARIANT",
+      "target_claim_id": "CLM-0368",
+      "updated_canonical_statement": null,
+      "updated_proposed_mechanism": null,
+      "rationale": "Multi-factor synergy corollary two sentences later expanding CLM-0368."
+    }
+  ]
+}
