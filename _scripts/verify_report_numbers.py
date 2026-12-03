@@ -525,6 +525,24 @@ def main() -> int:
         check(flagged_id in report_text, f"FINDINGS_REPORT.md missing DEC-015 flagged claim {flagged_id}")
         check(flagged_id in decisions_text, f"DECISIONS.md missing DEC-015 flagged claim {flagged_id}")
 
+    # 14. DEC-016 human-flagged verdict review parity (CLM-0850 & Fable 5.2 30-claim external blind re-score)
+    c850 = conn.execute("SELECT phenomenon_status, mechanism_status, timing_vs_field, confidence FROM claims WHERE claim_id='CLM-0850'").fetchone()
+    check(
+        c850["phenomenon_status"] == "mixed_or_contested"
+        and c850["mechanism_status"] == "wrong_mechanism"
+        and c850["timing_vs_field"] == "divergent_no_consensus"
+        and c850["confidence"] == "medium",
+        f"DEC-016 CLM-0850 DB state mismatch: {dict(c850)}",
+    )
+    pmids_850 = {r[0] for r in conn.execute("SELECT pmid FROM verification_evidence WHERE claim_id='CLM-0850' AND pmid IS NOT NULL")}
+    for req_pmid in ("11867076", "21551173", "28784596", "24806746", "31684770", "38682222", "40155688", "40149599"):
+        check(req_pmid in pmids_850, f"DEC-016 CLM-0850 missing ALS-testosterone PMID {req_pmid}")
+    for fname, txt in [("DECISIONS.md", decisions_text), ("FINDINGS_REPORT.md", report_text), ("README.md", readme_text)]:
+        check("DEC-016" in txt, f"{fname} missing DEC-016 reference")
+        check("CLM-0850" in txt, f"{fname} missing CLM-0850 reference")
+    for fname, txt in [("DECISIONS.md", decisions_text), ("FINDINGS_REPORT.md", report_text), ("README.md", readme_text)]:
+        check("26 / 30" in txt and "21 / 24" in txt, f"{fname} missing Fable 5.2 30-claim external blind re-score counts (26 / 30, 21 / 24)")
+
     # Also assert the obsolete "~1–2%" drift wording is completely gone
     check("1–2%" not in report_text and "1-2%" not in report_text, "FINDINGS_REPORT.md still contains obsolete 1-2% drift wording")
 

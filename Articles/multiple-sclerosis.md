@@ -49,7 +49,7 @@ tags:
 - [[CLM-0847 - oligodendrocyte thyroid pregnenolone failure and respirato]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
 - [[CLM-0848 - myelin functions as neurosteroid metabolic support not sal]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
 - [[CLM-0849 - degenerating oligodendrocytes and brain pregnenolone vitam]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
-- [[CLM-0850 - als involves defective testosterone regulation and testost]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
+- [[CLM-0850 - als involves defective testosterone regulation and testost]] (`phenomenon: mixed_or_contested`, `mechanism: wrong_mechanism`)
 
 ## Bibliography
 1. [[SRC-2590 - Hu (1987)]] — Hu (1987). 1) Z. Y. Hu, et al., P.N.A.S. (USA) 84, 8215-9, 1987.
