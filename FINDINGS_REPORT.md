@@ -166,6 +166,8 @@ When Peat asserts a thesis with **zero linked sources**, it is **refuted nearly 
 
 ### Performance Across Ray Peat's 14 Thematic Domains
 
+*Classification caveat:* Each thesis is assigned to a single domain via the first-match regex priority list (`classify_topic`) in [`_scripts/build_clustered_wave.py`](_scripts/build_clustered_wave.py) (ordered `eyes_light` → `thyroid` → `pufa_fats` → `estrogen_repro` → `progesterone_steroids` → `cancer_radiation` → `calcium_bone_salt` → `sugar_metabolism` → `brain_neuro` → `water_membranes_cellbio` → `serotonin_stress_autonomic` → `diet_pharma` → `history_institutions` → `general_physiology`, with `claim_type = historical_institutional` routed to `history_institutions` first). Multi-domain theses (e.g., linking serotonin and thyroid) land in whichever rule matches first, so cross-domain contrasts such as Thyroid (`37.5%` refuted) vs. Serotonin (`12.5%` refuted) depend partly on that rule order.
+
 | Thematic Pillar | Theses (`n`) | Confirmed | Partially Confirmed | **Refuted (%)** | **Wrong Mechanism** | **Own-Source Contradiction (of Cited)** |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Thyroid** | 104 | 1 | 62 | **39 (`37.5%`)** | **62** (`59.6%` of all) | `27 / 83` (**`32.5%`**) |
