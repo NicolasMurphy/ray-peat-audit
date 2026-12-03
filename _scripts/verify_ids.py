@@ -13,14 +13,33 @@ from typing import Any
 
 USER_AGENT = "RayPeatAuditBot/1.0 (mailto:local-research@example.org)"
 
+# Generic words in author prefixes / labels that must never count as a standalone match
+GENERIC_TOKENS = {
+    "et", "al", "and", "the", "for", "with", "from", "study", "group", "trial",
+    "investigators", "collaborators", "collaboration", "consortium", "panel",
+    "committee", "working", "research", "project", "network", "writing", "task",
+    "force", "authors", "society", "association", "academy", "college", "center",
+    "centre", "institute", "national", "international", "american", "european",
+    "world", "health", "organization", "food", "drug", "administration", "cancer",
+    "heart", "lung", "blood", "clinical", "medical", "journal", "review", "report",
+    "panel", "board", "agency", "department", "office", "service", "services",
+}
+
 
 def _norm(s: str) -> str:
     s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode("ascii")
     return re.sub(r"[^a-z0-9]+", " ", s.lower()).strip()
 
 
+def _extract_author_prefix(label: str) -> str:
+    """Take ONLY the author/group portion before the publication year, excluding the journal name."""
+    parts = re.split(r"\b(?:18|19|20)\d\d\b", label, maxsplit=1)
+    prefix = parts[0] if len(parts) > 1 else label.split(",")[0]
+    return prefix.strip(" ,;()-:")
+
+
 def check_pmids(pmids: set[str]) -> tuple[dict[str, dict[str, Any]], set[str]]:
-    """Verify PMIDs via PubMed esummary, returning metadata (title, authors, year) and canonical DOIs."""
+    """Verify PMIDs via PubMed esummary, returning metadata (title, authors, collective names, year) and DOIs."""
     if not pmids:
         return {}, set()
     meta: dict[str, dict[str, Any]] = {}
@@ -45,13 +64,25 @@ def check_pmids(pmids: set[str]) -> tuple[dict[str, dict[str, Any]], set[str]]:
                 pubdate = str(rec.get("pubdate") or rec.get("epubdate") or "")
                 yr_m = re.search(r"(18|19|20)\d\d", pubdate)
                 pub_year = int(yr_m.group(0)) if yr_m else None
-                auth_names = [a.get("name", "") for a in (rec.get("authors") or []) if isinstance(a, dict)]
+                auth_names: list[str] = []
+                collective_names: list[str] = []
+                for a in rec.get("authors") or []:
+                    if not isinstance(a, dict):
+                        continue
+                    nm = str(a.get("name") or "").strip()
+                    if not nm:
+                        continue
+                    if a.get("authtype") == "CollectiveName":
+                        collective_names.append(nm)
+                    else:
+                        auth_names.append(nm)
                 sfa = str(rec.get("sortfirstauthor") or "")
                 meta[p] = {
                     "title": rec.get("title", ""),
                     "pub_year": pub_year,
                     "sortfirstauthor": sfa,
                     "authors": auth_names,
+                    "collective_names": collective_names,
                     "source": rec.get("source", ""),
                 }
                 for aid in rec.get("articleids") or []:
@@ -61,36 +92,75 @@ def check_pmids(pmids: set[str]) -> tuple[dict[str, dict[str, Any]], set[str]]:
 
 
 def check_label_concordance(label: str, rec: dict[str, Any]) -> tuple[bool, str]:
-    """Check that citation_label's year (±1 yr epub tolerance) and first-author/group token match PubMed esummary."""
+    """Strictly verify year (±1 yr epub tolerance) and pre-year author/group prefix against PubMed esummary."""
     if not label:
         return True, ""
-    norm_lbl = _norm(label)
     issues: list[str] = []
 
-    # Year check (±1 yr tolerance for epub vs print date)
+    # 1. Year check (±1 yr tolerance for epub vs print date)
     lbl_years = [int(y) for y in re.findall(r"\b((?:18|19|20)\d\d)\b", label)]
     pub_yr = rec.get("pub_year")
     if pub_yr and lbl_years:
         if not any(abs(y - pub_yr) <= 1 for y in lbl_years):
             issues.append(f"year mismatch (label={lbl_years}, pubmed={pub_yr})")
 
-    # Author/group check: match any author surname (incl. 2-letter surnames like Li/Wu/Ma/Gu/Xu/He) or title token
-    auth_tokens: set[str] = set()
+    # 2. Strict pre-year author prefix check (never matches against the journal name!)
+    prefix = _extract_author_prefix(label)
+    prefix_tokens = [t for t in _norm(prefix).split() if len(t) >= 2 and t not in GENERIC_TOKENS]
+    prefix_set = set(prefix_tokens)
+
+    # Build authoritative surname tokens from PubMed personal authors
+    surname_tokens: set[str] = set()
     for a in ([rec.get("sortfirstauthor", "")] + list(rec.get("authors") or [])):
         toks = _norm(a).split()
         if not toks:
             continue
-        # First token (surname) may be 2+ chars (e.g. Li, Ma, Gu, Xu, He, Wu); additional tokens 3+ chars
-        if len(toks[0]) >= 2:
-            auth_tokens.add(toks[0])
-        auth_tokens.update(t for t in toks[1:] if len(t) >= 3)
-    title_tokens = {t for t in _norm(rec.get("title", "")).split() if len(t) >= 4}
-    lbl_tokens = set(norm_lbl.split())
+        # PubMed personal author format: "Surname AB" or "van der Surname AB" -> all tokens except trailing initials
+        if len(toks) >= 2 and len(toks[-1]) <= 3 and re.fullmatch(r"[a-z]{1,3}", toks[-1]):
+            name_parts = toks[:-1]
+        else:
+            name_parts = toks
+        for part in name_parts:
+            if len(part) >= 2 and part not in GENERIC_TOKENS:
+                surname_tokens.add(part)
+        # Also add concatenated compound surname (e.g., "delahunt", "vanderploeg", "schmid schonbein")
+        if len(name_parts) >= 2:
+            surname_tokens.add("".join(name_parts))
 
-    if auth_tokens and not (auth_tokens & lbl_tokens):
-        # Allow group/consortium/trial acronyms that appear in title or author strings
-        if not (title_tokens & lbl_tokens):
-            issues.append(f"author mismatch (label='{label[:60]}', pubmed_first='{rec.get('sortfirstauthor')}')")
+    # Collective/group author tokens from PubMed CollectiveName
+    collective_tokens: set[str] = set()
+    for cn in rec.get("collective_names") or []:
+        for t in _norm(cn).split():
+            if len(t) >= 2 and t not in GENERIC_TOKENS:
+                collective_tokens.add(t)
+
+    matched = bool(prefix_set & surname_tokens) or bool(prefix_set & collective_tokens)
+
+    # Also allow concatenated prefix match (e.g., "VanderPloeg" vs "Vander Ploeg" or hyphenated names)
+    if not matched and prefix_tokens:
+        joined_prefix = "".join(prefix_tokens)
+        if any(len(st) >= 4 and st in joined_prefix for st in surname_tokens):
+            matched = True
+
+    # Only if PubMed lists NO personal authors OR has a CollectiveName / trial-acronym prefix (all-caps token in prefix),
+    # allow matching a distinctive non-generic token from the pre-year prefix against the paper title (never journal name).
+    if not matched and prefix_set:
+        has_group_marker = bool(
+            rec.get("collective_names")
+            or not rec.get("authors")
+            or re.search(r"\b[A-Z]{2,}\b", prefix)
+            or re.search(r"\b(Group|Trial|Study|Collaboration|Consortium|Committee|Panel|Task Force|Investigators|Declaration|Statement|Guidelines?|FDA|WHO|IARC|EFSA|NIH|USPSTF|NTP|EPA)\b", prefix, re.I)
+        )
+        if has_group_marker:
+            title_tokens = {t for t in _norm(rec.get("title", "")).split() if len(t) >= 3 and t not in GENERIC_TOKENS}
+            if prefix_set & title_tokens:
+                matched = True
+
+    if prefix_set and not matched:
+        issues.append(
+            f"author mismatch (prefix='{prefix[:55]}', pubmed_first='{rec.get('sortfirstauthor')}', "
+            f"collective={rec.get('collective_names')[:1]})"
+        )
 
     return (len(issues) == 0), "; ".join(issues)
 
@@ -188,7 +258,7 @@ def validate_file(path: pathlib.Path, strict_concordance: bool = True) -> int:
                 ev["doi_pmid_validated"] = True
     path.write_text(json.dumps(data, indent=2, ensure_ascii=False), encoding="utf-8")
     print(
-        f"ID VALIDATION PASSED for {path.name}: {len(pmid_meta)} PMIDs (existence + author/year concordant), "
+        f"ID VALIDATION PASSED for {path.name}: {len(pmid_meta)} PMIDs (existence + strict author-prefix/year concordant), "
         f"{len(dois)} DOIs verified live."
     )
     return 0
@@ -217,7 +287,7 @@ def validate_database(db_path: pathlib.Path, sample: int = 0) -> int:
                     mismatches.append((r["claim_id"], p, msg))
         print(
             f"Checked {len(rows)} DB evidence rows ({len(pmids)} unique PMIDs): "
-            f"{len(bad_pmids)} missing PMIDs, {len(mismatches)} author/year concordance flags."
+            f"{len(bad_pmids)} missing PMIDs, {len(mismatches)} strict author-prefix/year concordance flags."
         )
         for cid, p, msg in mismatches[:40]:
             print(f"  FLAG {cid} PMID:{p}: {msg}")
@@ -228,7 +298,7 @@ def validate_database(db_path: pathlib.Path, sample: int = 0) -> int:
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(
-        description="Verify PMIDs/DOIs (existence AND PubMed author/year label concordance) in staged JSON or audit.sqlite"
+        description="Verify PMIDs/DOIs (existence AND strict pre-year author/year label concordance) in staged JSON or audit.sqlite"
     )
     ap.add_argument("--file", help="Staged verdicts JSON file to validate")
     ap.add_argument("--check-db", action="store_true", help="Validate verification_evidence PMIDs & labels directly in _data/audit.sqlite")
