@@ -6,7 +6,7 @@ tags:
 
 # Ray Peat Audit — Complete 94-Article Corpus Index
 
-> **Important Disclosure (Autonomous LLM Audit):** This entire audit—thesis extraction, canonicalization, source auditing, verdict adjudication, all 5 blind calibration drift checks, and report drafting—was executed autonomously by **Gemini 4 Neon** (in Antigravity) against live PubMed, OpenAlex, openFDA, and web primary/regulatory literature. Initial scoping/steering prompts were drafted with **Claude Opus 5**, and independent post-run repository reviews were conducted by **Claude Opus 5.5**. **No human domain expert has yet graded any sample of verdicts.** The 50-claim blind drift audits measure *inter-run model consistency*, not independent human-verified accuracy. See [FINDINGS_REPORT.md](FINDINGS_REPORT.md) for the complete empirical analysis and caveats, and [DECISIONS.md](DECISIONS.md) for all judgment calls (`DEC-001`–`DEC-013`) and drift tables.
+> **Important Disclosure (Autonomous LLM Audit):** This entire audit—thesis extraction, canonicalization, source auditing, verdict adjudication, all 5 blind calibration drift checks, and report drafting—was executed autonomously by **Gemini 4 Neon** (in Antigravity) against live PubMed, OpenAlex, openFDA, and web primary/regulatory literature. Initial scoping/steering prompts were drafted with **Claude Opus 5**, and independent post-run repository reviews were conducted by **Claude Opus 5.5** (`DEC-013`) and **Fable 5.2** (`DEC-014`). **No human domain expert has yet graded any sample of verdicts.** The 50-claim blind drift audits measure *inter-run model consistency*, not independent human-verified accuracy. See [FINDINGS_REPORT.md](FINDINGS_REPORT.md) for the complete empirical analysis and caveats, and [DECISIONS.md](DECISIONS.md) for all judgment calls (`DEC-001`–`DEC-014`) and drift tables.
 
 ## Headline Corpus Stats
 - **Coverage:** **`94 / 94` unique English Ray Peat articles** (`94/94` Wayback-dated) → **`823 / 823` canonical theses verified (`100.0%`)**, backed by **`7,101` unique live-verified PMIDs** and **`262` regulator documents** (`0` schema/format errors on `qa_linter.py`).
@@ -30,15 +30,15 @@ tags:
   ```
 - **Automated Verification Gates (format, ID/label concordance, and report-to-DB parity):**
   ```bash
-  python3 _scripts/qa_linter.py                       # Format/schema/banned-domain/link-integrity check (does NOT grade scientific truth)
-  python3 _scripts/verify_ids.py --check-db --sample 400  # Live PubMed esummary check of PMID existence + author/year concordance
-  python3 _scripts/verify_report_numbers.py           # Cross-checks every quantitative figure & link in FINDINGS_REPORT.md against audit.sqlite
-  python3 _scripts/export_obsidian.py                 # Re-exports Articles/, Claims/, Sources/, Views/*.base, and README.md
+  python3 _scripts/qa_linter.py                                   # Format/schema/banned-domain/link-integrity check (does NOT grade scientific truth)
+  python3 _scripts/verify_ids.py --check-db --sample 400 --seed 42  # Live PubMed esummary check of PMID existence + strict pre-year author/year concordance
+  python3 _scripts/verify_report_numbers.py                       # Cross-checks all report tables, counts, sensitivity bounds, CIs & links against audit.sqlite
+  python3 _scripts/export_obsidian.py                             # Re-exports Articles/, Claims/, Sources/, Views/*.base, and README.md
   ```
 
 ## Reports & Dashboards
 - [FINDINGS_REPORT.md](FINDINGS_REPORT.md) — Complete empirical synthesis, timing sensitivity analysis, self-audit, and Peat's best & worst calls
-- [DECISIONS.md](DECISIONS.md) — Autonomous judgment calls (`DEC-001`–`DEC-013`) and all 5 blind calibration drift audits
+- [DECISIONS.md](DECISIONS.md) — Autonomous judgment calls (`DEC-001`–`DEC-014`) and all 5 blind calibration drift audits
 - [Views/Claims Dashboard.base](Views/Claims%20Dashboard.base) · [Views/Source Priority.base](Views/Source%20Priority.base) · [Views/Unverifiable Queue.base](Views/Unverifiable%20Queue.base)
 
 ## Articles Audited (94)

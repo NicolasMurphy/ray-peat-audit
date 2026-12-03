@@ -264,7 +264,7 @@ def validate_file(path: pathlib.Path, strict_concordance: bool = True) -> int:
     return 0
 
 
-def validate_database(db_path: pathlib.Path, sample: int = 0) -> int:
+def validate_database(db_path: pathlib.Path, sample: int = 0, seed: int = 42) -> int:
     conn = sqlite3.connect(db_path)
     conn.row_factory = sqlite3.Row
     try:
@@ -273,7 +273,7 @@ def validate_database(db_path: pathlib.Path, sample: int = 0) -> int:
         ).fetchall()
         if sample > 0 and sample < len(rows):
             import random
-            rng = random.Random(42)
+            rng = random.Random(seed)
             rows = rng.sample(rows, sample)
         pmids = {str(r["pmid"]).strip() for r in rows}
         pmid_meta, _ = check_pmids(pmids)
@@ -285,8 +285,9 @@ def validate_database(db_path: pathlib.Path, sample: int = 0) -> int:
                 ok, msg = check_label_concordance(r["citation_label"] or "", pmid_meta[p])
                 if not ok:
                     mismatches.append((r["claim_id"], p, msg))
+        seed_note = f", seed={seed}" if sample > 0 else ""
         print(
-            f"Checked {len(rows)} DB evidence rows ({len(pmids)} unique PMIDs): "
+            f"Checked {len(rows)} DB evidence rows ({len(pmids)} unique PMIDs{seed_note}): "
             f"{len(bad_pmids)} missing PMIDs, {len(mismatches)} strict author-prefix/year concordance flags."
         )
         for cid, p, msg in mismatches[:40]:
@@ -303,10 +304,11 @@ if __name__ == "__main__":
     ap.add_argument("--file", help="Staged verdicts JSON file to validate")
     ap.add_argument("--check-db", action="store_true", help="Validate verification_evidence PMIDs & labels directly in _data/audit.sqlite")
     ap.add_argument("--sample", type=int, default=0, help="Optional random sample size for --check-db (0 = all rows)")
+    ap.add_argument("--seed", type=int, default=42, help="Random seed used with --sample (default: 42)")
     args = ap.parse_args()
     if args.check_db:
         db = pathlib.Path(__file__).resolve().parent.parent / "_data" / "audit.sqlite"
-        sys.exit(validate_database(db, sample=args.sample))
+        sys.exit(validate_database(db, sample=args.sample, seed=args.seed))
     if not args.file:
         ap.error("Provide --file or --check-db")
     sys.exit(validate_file(pathlib.Path(args.file)))

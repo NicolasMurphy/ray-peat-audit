@@ -170,7 +170,7 @@ def main() -> int:
         (f"`{lax['mechanism']}` `mechanism` (`{lax['mechanism']/lf['contradicts']*100:.1f}%`), `{lax['both']}` `both` (`{lax['both']/lf['contradicts']*100:.1f}%`), `{lax['phenomenon']}` `phenomenon` (`{lax['phenomenon']/lf['contradicts']*100:.1f}%`)", "link contradiction axis split"),
         (f"`{lf['contradicts']} / {n_audited_links:,}`", "all audited link contradictions"),
         (f"`{lf['supports']}` `supports` (`{lf['supports']/n_audited_links*100:.1f}%`), `{lf['extrapolates']:,}` `extrapolates` (`{lf['extrapolates']/n_audited_links*100:.1f}%`)", "link fidelity breakdown"),
-        (f"`{lf['NULL']:,}` unaudited overflow links", "overflow links"),
+        (f"`{lf['NULL']:,}` unaudited overflow link rows", "overflow links"),
         (f"`{n_pending_src:,}` `pending`", "pending sources"),
         (f"`{n_unk_src} / {n_sources:,}`", "unknown sources"),
         (f"`{bundling['confirmed'][0]}` chars (`{bundling['confirmed'][1]}` occurrences)", "confirmed bundling"),
@@ -402,6 +402,112 @@ def main() -> int:
         cum_n = int(re.sub(r"[*]", "", row[2]).split()[0])
         if art_n in sat_db and art_n != 3 and art_n != 94:
             check(cum_n == sat_db[art_n], f"Saturation Art {art_n}: report={cum_n}, db={sat_db[art_n]}")
+
+    # 12. DEC-014 disclosures: drift tilt, high-confidence drift diffs, Wilson 95% CIs,
+    #     abstract_only/full_text basis, behind_or_outdated retention, distinct pairs, 6 count-mismatch claims,
+    #     shared PMIDs, and concatenated references.
+    import json as _json
+    import math as _math
+
+    def wilson(k: int, n: int, z: float = 1.959963984540054) -> tuple[float, float]:
+        p = k / n
+        den = 1 + z * z / n
+        ctr = (p + z * z / (2 * n)) / den
+        hw = z * _math.sqrt((p * (1 - p) + z * z / (4 * n)) / n) / den
+        return (ctr - hw) * 100.0, (ctr + hw) * 100.0
+
+    conf_map = dict(conn.execute("SELECT claim_id, confidence FROM claims").fetchall())
+    a25_lenient = 0
+    a25_old_conf = 0
+    a25_new_conf = 0
+    non_timing_total = 0
+    non_timing_high = 0
+    behind_sampled = 0
+    behind_kept = 0
+    for d in da_db:
+        det = _json.loads(d["details_json"])
+        comps = det if isinstance(det, list) else det.get("comparisons", [])
+        for c in comps:
+            cid = c["claim_id"]
+            cconf = conf_map.get(cid)
+            if d["checkpoint_label"] != "art20":
+                if c["old_phenom"] == "confirmed":
+                    a25_old_conf += 1
+                if c["new_phenom"] == "confirmed":
+                    a25_new_conf += 1
+                if c["old_phenom"] != c["new_phenom"] or c["old_mech"] != c["new_mech"]:
+                    a25_lenient += 1
+            for k1, k2 in (("old_phenom", "new_phenom"), ("old_mech", "new_mech"), ("old_contra", "new_contra")):
+                if c[k1] != c[k2]:
+                    non_timing_total += 1
+                    if cconf == "high":
+                        non_timing_high += 1
+            if c["old_timing"] == "behind_or_outdated":
+                behind_sampled += 1
+                if c["new_timing"] == "behind_or_outdated":
+                    behind_kept += 1
+
+    ci_ph = wilson(tot_ph, tot_n)
+    ci_me = wilson(tot_me, tot_n - 3)
+    ci_co = wilson(tot_co, tot_n)
+    ci_ti = wilson(tot_ti, tot_n)
+
+    ret_contra = dict(conn.execute("""
+        SELECT s.retrieval_status, COUNT(*)
+        FROM claim_source_links l JOIN claims c ON c.claim_id=l.claim_id JOIN sources s ON s.source_id=l.source_id
+        WHERE c.claim_tier='thesis' AND l.citation_fidelity='contradicts'
+        GROUP BY s.retrieval_status
+    """).fetchall())
+    n_full_text_src = conn.execute("SELECT COUNT(*) FROM sources WHERE retrieval_status='full_text'").fetchone()[0]
+    dist_pairs = conn.execute("""
+        WITH p AS (
+          SELECT l.claim_id, l.source_id,
+                 MAX(CASE WHEN l.citation_fidelity IS NOT NULL AND l.citation_fidelity != 'unretrievable' THEN 1 ELSE 0 END) AS is_ret,
+                 MAX(CASE WHEN l.citation_fidelity = 'contradicts' THEN 1 ELSE 0 END) AS is_con
+          FROM claim_source_links l JOIN claims c ON c.claim_id=l.claim_id WHERE c.claim_tier='thesis'
+          GROUP BY l.claim_id, l.source_id
+        )
+        SELECT COUNT(*) AS tot, SUM(is_ret) AS ret, SUM(is_con) AS con FROM p
+    """).fetchone()
+    n_six_mismatch = conn.execute("""
+        SELECT COUNT(*) FROM (
+          SELECT c.claim_id FROM claims c JOIN claim_source_links l ON l.claim_id=c.claim_id
+          WHERE c.claim_tier='thesis' AND l.citation_fidelity='contradicts'
+          GROUP BY c.claim_id HAVING c.own_source_contradiction_count != COUNT(*)
+        )
+    """).fetchone()[0]
+    dup_pmids = conn.execute("""
+        SELECT COUNT(*) AS n_pmids, SUM(cnt) AS n_rows FROM (
+          SELECT pmid, COUNT(*) AS cnt FROM sources WHERE pmid IS NOT NULL AND TRIM(pmid) != '' GROUP BY pmid HAVING COUNT(*) > 1
+        )
+    """).fetchone()
+    n_concat_links = conn.execute("""
+        SELECT COUNT(*) FROM claim_source_links l JOIN claims c ON c.claim_id=l.claim_id
+        WHERE c.claim_tier='thesis' AND l.citation_fidelity IS NOT NULL
+          AND LOWER(COALESCE(l.fidelity_note, '')) LIKE '%concatenat%'
+    """).fetchone()[0]
+
+    dec014_snippets = [
+        (f"`{a25_lenient} / 40` claims (`{a25_lenient/40*100:.1f}%`) moved one step more lenient", "DEC-014 7/40 lenient"),
+        (f"`{a25_new_conf} / 40` (`{a25_new_conf/40*100:.1f}%`) `confirmed` vs. `{a25_old_conf} / 40` (`{a25_old_conf/40*100:.1f}%`) originally", "DEC-014 4/40 vs 2/40 confirmed"),
+        (f"`{non_timing_high} / {non_timing_total}` (`{non_timing_high/non_timing_total*100:.1f}%`)", "DEC-014 18/19 high-conf drift diffs"),
+        (f"`{ci_ph[0]:.1f}%–{ci_ph[1]:.1f}%`", "DEC-014 phenomenon Wilson 95% CI"),
+        (f"`{ci_me[0]:.1f}%–{ci_me[1]:.1f}%`", "DEC-014 mechanism Wilson 95% CI"),
+        (f"`{ci_co[0]:.1f}%–{ci_co[1]:.1f}%`", "DEC-014 own-source Wilson 95% CI"),
+        (f"`{ci_ti[0]:.1f}%–{ci_ti[1]:.1f}%`", "DEC-014 timing Wilson 95% CI"),
+        (f"`{ret_contra['abstract_only']} / {lf['contradicts']}` (`{ret_contra['abstract_only']/lf['contradicts']*100:.1f}%`)", "DEC-014 243/256 abstract_only"),
+        (f"`{n_full_text_src} / {n_sources:,}` (`{n_full_text_src/n_sources*100:.1f}%`)", "DEC-014 40/4248 full_text"),
+        (f"`{behind_kept} / {behind_sampled}` (`{behind_kept/behind_sampled*100:.1f}%`)", "DEC-014 10/18 behind kept"),
+        (f"`{dist_pairs['con']} / {dist_pairs['ret']:,}`", "DEC-014 251/2108 distinct pairs"),
+        (f"`{n_six_mismatch}` claims", "DEC-014 6 count-mismatch claims"),
+        (f"`{dup_pmids['n_pmids']}` PMIDs are shared across `{dup_pmids['n_rows']}` source rows", "DEC-014 55 shared PMIDs / 113 rows"),
+        (f"`{n_concat_links}` audited thesis links", "DEC-014 56 concatenated-ref links"),
+    ]
+    for snippet, label in dec014_snippets:
+        check(snippet in report_text, f"FINDINGS_REPORT.md missing verified {label}: {snippet}")
+
+    # Also assert the obsolete "~1–2%" drift wording is completely gone
+    check("1–2%" not in report_text and "1-2%" not in report_text, "FINDINGS_REPORT.md still contains obsolete 1-2% drift wording")
 
     conn.close()
     if errors:
