@@ -43,45 +43,45 @@ tags:
 - [[CLM-0855 - corticosteroids mineralocorticoids and glucocorticoids pro]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
 
 ## Bibliography
-1. [[SRC-2635 - Unknown (1993)]] — Unknown (1993). E. Tauboll, et al., "The progesterone metabolite 5-alpha-pregnan-3-alpha-ol-20-one reduces K+-induced GABA and glutamate release from identi.
-2. [[SRC-2636 - Unknown (1993)]] — Unknown (1993). E. Tauboll and S. Lindstrom, similar article in Epilepsy Research 14(1), 17-30, 1993.
-3. [[SRC-2611 - Unknown (1993)]] — Unknown (1993). G. K. Herkes, et al., "Patterns of seizure occurrence in catamenial epilepsy," Epilepsy Research 15(1), 47-52, 1993. (Seizures are more freq.
-4. [[SRC-2641 - Unknown (1993)]] — Unknown (1993). M. S. Myslobodsky, "Proconvulsant and anticonvulsant effects of stress--the role of neuroactive steroids," Neuroscience & Biobehavioral Revi.
-5. [[SRC-2649 - Unknown (1993)]] — Unknown (1993). P. Berbel, et al., "Organization of auditory callosal connections in hypothyroid adult rats," European J. of Neuroscience 5(11), 1465-1478,.
-6. [[SRC-2612 - Unknown (1993)]] — Unknown (1993). D. A. Marks and B. L. Ehrenberg, "Migraine-related seizures in adults with epilepsy, with EEG correlation," Neurology 43(12), 2475-2483, 199.
-7. [[SRC-2646 - Unknown (1994)]] — Unknown (1994). R. D. Brinton, "The neurosteroid 3-alpha-hydroxy-5-alpha-pregnan-20-one induces cytoarchitectural regression in cultured fetal hippocampal n.
-8. [[SRC-2613 - Unknown (1979)]] — Unknown (1979). J. O. McNamara, "Human hypoxia and seizures: Effects and interactions," Advances in Neurology 26, S. Fahn, et al., eds., Raven Press, N.Y.,.
-9. [[SRC-2614 - Unknown (1985)]] — Unknown (1985). M. R. Liebowitz, et al., "Lactate provocation of panic attacks: 2. Biochemical and physiological findings." Arch. Gen. Psychiatry 42(7), 709.
-10. [[SRC-2647 - Unknown (1966)]] — Unknown (1966). J. W. Phillis and M. H. O'Regan, "Effects of estradiol on cerebral cortex neurons and their responses to adenosine," Br. Res. Bull. 20(2), 1.
-11. [[SRC-2643 - Unknown (1993)]] — Unknown (1993). J. W. Phillis, et al., "Acetylcholine output from the ischemic rat cerebral cortex: Effects of adenosine agonists," Br. Res. 613(2), 337-340.
-12. [[SRC-2615 - Unknown (1976)]] — Unknown (1976). T. Backstrom, "Epileptic seizures in women related to plasma estrogen and progesterone during the menstrual cycle," Acta Neurol. Scand. 54,.
-13. [[SRC-2637 - Unknown (1985)]] — Unknown (1985). A. W. Zimmerman, "Hormones and epilepsy," Neurol. Clin. 4(4), 853-861, 1985. "Progesterone appears to be especially effective in treating se.
-14. [[SRC-2616 - Unknown (1995)]] — Unknown (1995). G. K. Herkes, "Drug treatment of catamenial epilepsy," CNS Drugs 3(4), 260-266, 1995. (Mentions use of diuretics, progesterone, and the very.
-15. [[SRC-2638 - Unknown (1947)]] — Unknown (1947). E. Spiegel and H. Wycis, "Anticonvulsant effects of steroids," J. Lab. Clin. Med. 33, 945-957, 1947.
-16. [[SRC-2639 - Unknown (1984)]] — Unknown (1984). G. Holmes, "Anticonvulsant effect of hormones on seizures in animals," 265-268, in: R. Porter, R. H. Mattson, A. Ward, and M. Dam, eds., Adv.
-17. [[SRC-2617 - Unknown (1973)]] — Unknown (1973). H. W. Zimmerman, et al., "Medroxyprogesterone acetate in the treatment of seizures associated with menstruation," J. Pediatr. 83, 959-963, 1.
-18. [[SRC-2618 - Unknown (1980)]] — Unknown (1980). P. S. Timiras and H. F. Hill, "Antiepileptic drugs," Chapter 43; E. Roberts, "Epilepsy and antiepileptic drugs: A speculative synthesis," Ch.
-19. [[SRC-2619 - Unknown (1976)]] — Unknown (1976). M. M. Singh, "Carbohydrate metabolism in pre-eclampsia," Br. J. Obstet. Gynaecol. 83, 124-131, 1976.
-20. [[SRC-2652 - Unknown (1974)]] — Unknown (1974). N. A. Ziboh, et al., Prostaglandins 5, 233, 1974. (Eicosatrienoic (20:3 n-9) acid is a potent inhibitor of prostaglandin synthetase.) C. Gal.
-21. [[SRC-2644 - Unknown (1985)]] — Unknown (1985). B. Meldrum, "Excitatory amino acids and anoxic-ischemic brain damage," Trends Neurosci. 8, 47-48, 1985.
-22. [[SRC-2629 - Unknown (1987)]] — Unknown (1987). B. Halliwell, "Oxidants and human disease: Some new concepts," FASEB J. 1, 358-364, 1987. "...injury to the brain causes release of metal io.
-23. [[SRC-2640 - Unknown (1996)]] — Unknown (1996). T. O. Kokate, et al., "Neuroactive steroids protect against pilocarpine- and kainic acid-induced limbic seizures and status epilepticus in m.
-24. [[SRC-2643 - Unknown (1993)]] — Unknown (1993). J. W. Phillis, et al., "Acetylcholine output from the ischemic rat cerebral cortex: Effects of adenosine agonists," Br. Res. 613(2), 337-340.
-25. [[SRC-2650 - Unknown (1988)]] — Unknown (1988). R. L. Grief, "Thyroid status influences calcium ion accumulation and retention by rat liver mitochondria," Proc. Soc. Exp. Biol. & Med. 189(.
-26. [[SRC-2642 - Unknown (1996)]] — Unknown (1996). L. G. Cleland, et al., "Effects of dietary n-9 eicosatrienoic acid on the fatty acid composition of plasma lipid fractions and tissue plasma.
-27. [[SRC-2648 - Unknown (1994)]] — Unknown (1994). B. K. Shakenova, "A new treatment of epilepsy resistant to traditional antiseizure pharmacotherapy," Bull. Exp. Biol. & Medicine 117(2), 227.
-30. [[SRC-2445 - Unknown (1994)]] — Unknown (1994). H. J. Sipe, et al., "The metabolism of 17 beta-estradiol by lactoperoxidase: A possible source of oxidative stress in breast cancer," Carcin.
-31. [[SRC-2447 - Unknown (1990)]] — Unknown (1990). J. G. Liehr and D. Roy, "Free radical generation by redox cycling of estrogens," Free Rad. Biol. Med. 8, 415-423, 1990.
-33. [[SRC-2651 - Unknown (1995)]] — Unknown (1995). C. A. Kristensen, et al., "Effect of estrogen withdrawal on energy-rich phosphates and prediction of estrogen-dependence monitored by in viv.
-34. [[SRC-2620 - Unknown (1995)]] — Unknown (1995). A. J. Roberts and L. D. Keith, "Corticosteroids enhance convulsion susceptibility via central mineralocorticoid receptors," Psychoneuroendoc.
+1. [[SRC-2635 - Taubøll (1993)]] — Taubøll (1993). E. Tauboll, et al., "The progesterone metabolite 5-alpha-pregnan-3-alpha-ol-20-one reduces K+-induced GABA and glutamate release from identi.
+2. [[SRC-2636 - Tauboll (1993)]] — Tauboll (1993). E. Tauboll and S. Lindstrom, similar article in Epilepsy Research 14(1), 17-30, 1993.
+3. [[SRC-2611 - Herkes (1993)]] — Herkes (1993). G. K. Herkes, et al., "Patterns of seizure occurrence in catamenial epilepsy," Epilepsy Research 15(1), 47-52, 1993. (Seizures are more freq.
+4. [[SRC-2641 - Myslobodsky (1993)]] — Myslobodsky (1993). M. S. Myslobodsky, "Proconvulsant and anticonvulsant effects of stress--the role of neuroactive steroids," Neuroscience & Biobehavioral Revi.
+5. [[SRC-2649 - Berbel (1993)]] — Berbel (1993). P. Berbel, et al., "Organization of auditory callosal connections in hypothyroid adult rats," European J. of Neuroscience 5(11), 1465-1478,.
+6. [[SRC-2612 - Marks (1993)]] — Marks (1993). D. A. Marks and B. L. Ehrenberg, "Migraine-related seizures in adults with epilepsy, with EEG correlation," Neurology 43(12), 2475-2483, 199.
+7. [[SRC-2646 - Phillis (1994)]] — Phillis (1994). R. D. Brinton, "The neurosteroid 3-alpha-hydroxy-5-alpha-pregnan-20-one induces cytoarchitectural regression in cultured fetal hippocampal n.
+8. [[SRC-2613 - McNamara (1979)]] — McNamara (1979). J. O. McNamara, "Human hypoxia and seizures: Effects and interactions," Advances in Neurology 26, S. Fahn, et al., eds., Raven Press, N.Y.,.
+9. [[SRC-2614 - Liebowitz (1985)]] — Liebowitz (1985). M. R. Liebowitz, et al., "Lactate provocation of panic attacks: 2. Biochemical and physiological findings." Arch. Gen. Psychiatry 42(7), 709.
+10. [[SRC-2647 - Phillis (1966)]] — Phillis (1966). J. W. Phillis and M. H. O'Regan, "Effects of estradiol on cerebral cortex neurons and their responses to adenosine," Br. Res. Bull. 20(2), 1.
+11. [[SRC-2643 - Phillis (1993)]] — Phillis (1993). J. W. Phillis, et al., "Acetylcholine output from the ischemic rat cerebral cortex: Effects of adenosine agonists," Br. Res. 613(2), 337-340.
+12. [[SRC-2615 - Bäckström (1976)]] — Bäckström (1976). T. Backstrom, "Epileptic seizures in women related to plasma estrogen and progesterone during the menstrual cycle," Acta Neurol. Scand. 54,.
+13. [[SRC-2637 - Zimmerman (1985)]] — Zimmerman (1985). A. W. Zimmerman, "Hormones and epilepsy," Neurol. Clin. 4(4), 853-861, 1985. "Progesterone appears to be especially effective in treating se.
+14. [[SRC-2616 - Herkes (1995)]] — Herkes (1995). G. K. Herkes, "Drug treatment of catamenial epilepsy," CNS Drugs 3(4), 260-266, 1995. (Mentions use of diuretics, progesterone, and the very.
+15. [[SRC-2638 - Spiegel (1947)]] — Spiegel (1947). E. Spiegel and H. Wycis, "Anticonvulsant effects of steroids," J. Lab. Clin. Med. 33, 945-957, 1947.
+16. [[SRC-2639 - Holmes (1984)]] — Holmes (1984). G. Holmes, "Anticonvulsant effect of hormones on seizures in animals," 265-268, in: R. Porter, R. H. Mattson, A. Ward, and M. Dam, eds., Adv.
+17. [[SRC-2617 - Simonato (1973)]] — Simonato (1973). H. W. Zimmerman, et al., "Medroxyprogesterone acetate in the treatment of seizures associated with menstruation," J. Pediatr. 83, 959-963, 1.
+18. [[SRC-2618 - Timiras (1980)]] — Timiras (1980). P. S. Timiras and H. F. Hill, "Antiepileptic drugs," Chapter 43; E. Roberts, "Epilepsy and antiepileptic drugs: A speculative synthesis," Ch.
+19. [[SRC-2619 - Singh (1976)]] — Singh (1976). M. M. Singh, "Carbohydrate metabolism in pre-eclampsia," Br. J. Obstet. Gynaecol. 83, 124-131, 1976.
+20. [[SRC-2652 - Ziboh (1974)]] — Ziboh (1974). N. A. Ziboh, et al., Prostaglandins 5, 233, 1974. (Eicosatrienoic (20:3 n-9) acid is a potent inhibitor of prostaglandin synthetase.) C. Gal.
+21. [[SRC-2644 - Meldrum (1985)]] — Meldrum (1985). B. Meldrum, "Excitatory amino acids and anoxic-ischemic brain damage," Trends Neurosci. 8, 47-48, 1985.
+22. [[SRC-2629 - Halliwell (1987)]] — Halliwell (1987). B. Halliwell, "Oxidants and human disease: Some new concepts," FASEB J. 1, 358-364, 1987. "...injury to the brain causes release of metal io.
+23. [[SRC-2640 - Phillis (1996)]] — Phillis (1996). T. O. Kokate, et al., "Neuroactive steroids protect against pilocarpine- and kainic acid-induced limbic seizures and status epilepticus in m.
+24. [[SRC-2643 - Phillis (1993)]] — Phillis (1993). J. W. Phillis, et al., "Acetylcholine output from the ischemic rat cerebral cortex: Effects of adenosine agonists," Br. Res. 613(2), 337-340.
+25. [[SRC-2650 - Greif (1988)]] — Greif (1988). R. L. Grief, "Thyroid status influences calcium ion accumulation and retention by rat liver mitochondria," Proc. Soc. Exp. Biol. & Med. 189(.
+26. [[SRC-2642 - Cleland (1996)]] — Cleland (1996). L. G. Cleland, et al., "Effects of dietary n-9 eicosatrienoic acid on the fatty acid composition of plasma lipid fractions and tissue plasma.
+27. [[SRC-2648 - Shakenova (1994)]] — Shakenova (1994). B. K. Shakenova, "A new treatment of epilepsy resistant to traditional antiseizure pharmacotherapy," Bull. Exp. Biol. & Medicine 117(2), 227.
+30. [[SRC-2445 - Sipe (1994)]] — Sipe (1994). H. J. Sipe, et al., "The metabolism of 17 beta-estradiol by lactoperoxidase: A possible source of oxidative stress in breast cancer," Carcin.
+31. [[SRC-2447 - Liehr (1990)]] — Liehr (1990). J. G. Liehr and D. Roy, "Free radical generation by redox cycling of estrogens," Free Rad. Biol. Med. 8, 415-423, 1990.
+33. [[SRC-2651 - Kristensen (1995)]] — Kristensen (1995). C. A. Kristensen, et al., "Effect of estrogen withdrawal on energy-rich phosphates and prediction of estrogen-dependence monitored by in viv.
+34. [[SRC-2620 - Roberts (1995)]] — Roberts (1995). A. J. Roberts and L. D. Keith, "Corticosteroids enhance convulsion susceptibility via central mineralocorticoid receptors," Psychoneuroendoc.
 35. [[SRC-2621 - Unknown (1994)]] — Unknown (1994). "Patients with increased seizure frequency had significantly higher oestrogen levels, lower level of progesterone...." "...abortions and sta.
-36. [[SRC-2622 - Unknown (1989)]] — Unknown (1989). U. Bonuccelli, et al., "Unbalanced progesterone and estradiol secretion in catamenial epilepsy," Epilepsy Res. 3(2), 100-106, 1989. (Luteal.
-37. [[SRC-2623 - Unknown (1976)]] — Unknown (1976). T. Backstrom, "Epilepsy in women," Experientia 32(2), 248-249, 1976. "...a significant positive correlation between estrogen/progesterone ra.
-38. [[SRC-2624 - Unknown (1995)]] — Unknown (1995). A. G. Herzog, "Hormonal changes in epilepsy," Epilepsia 36(4), 323-326, 1995. A. G. Herzog, "Progesterone therapy in women with partial and.
-39. [[SRC-2625 - Unknown (1985)]] — Unknown (1985). R.H. Mattson and J. A. Cramer, "Epilepsy, sex hormones, and antiepileptic drugs," Epilepsia 26(Suppl. 1), S40-51, 1985. There were fewer sei.
-40. [[SRC-2626 - Unknown (1987)]] — Unknown (1987). J.J. Jacono and J. M. Robertson, "The effects of estrogen, progesterone, and ionized calcium on seizures during the menstrual cycle of epile.
+36. [[SRC-2622 - Bonuccelli (1989)]] — Bonuccelli (1989). U. Bonuccelli, et al., "Unbalanced progesterone and estradiol secretion in catamenial epilepsy," Epilepsy Res. 3(2), 100-106, 1989. (Luteal.
+37. [[SRC-2623 - Backstrom (1976)]] — Backstrom (1976). T. Backstrom, "Epilepsy in women," Experientia 32(2), 248-249, 1976. "...a significant positive correlation between estrogen/progesterone ra.
+38. [[SRC-2624 - Herzog (1995)]] — Herzog (1995). A. G. Herzog, "Hormonal changes in epilepsy," Epilepsia 36(4), 323-326, 1995. A. G. Herzog, "Progesterone therapy in women with partial and.
+39. [[SRC-2625 - Mattson (1985)]] — Mattson (1985). R.H. Mattson and J. A. Cramer, "Epilepsy, sex hormones, and antiepileptic drugs," Epilepsia 26(Suppl. 1), S40-51, 1985. There were fewer sei.
+40. [[SRC-2626 - Jacono (1987)]] — Jacono (1987). J.J. Jacono and J. M. Robertson, "The effects of estrogen, progesterone, and ionized calcium on seizures during the menstrual cycle of epile.
 41. [[SRC-2627 - Unknown (1975)]] — Unknown (1975). Some clinical laboratory findings in epilepsy: Folic acid, serum decrease, R. E. Davis, et al., "Serum pyridoxal, folate, and vitamin B12 le.
-42. [[SRC-2630 - Unknown (1973)]] — Unknown (1973). Serum GGT, constantly elevated. Ewen and Griffiths, "Gamma-glutamyl transpeptidase: Elevated activities in certain neurologic diseases," Am.
-43. [[SRC-2631 - Unknown (nd)]] — Unknown (n.d.). IgA, CSF decreased, F. Mora, et al.
-44. [[SRC-2632 - Unknown (nd)]] — Unknown (n.d.). Iron-binding capacity, total, serum decrease. F. Mora, et al. Magnesium, serum, decreased; between seizures. C S Babel, et al Prealbumin, CS.
+42. [[SRC-2630 - Ewen (1973)]] — Ewen (1973). Serum GGT, constantly elevated. Ewen and Griffiths, "Gamma-glutamyl transpeptidase: Elevated activities in certain neurologic diseases," Am.
+43. [[SRC-2631 - Mora (nd)]] — Mora (n.d.). IgA, CSF decreased, F. Mora, et al.
+44. [[SRC-2632 - Babel (nd)]] — Babel (n.d.). Iron-binding capacity, total, serum decrease. F. Mora, et al. Magnesium, serum, decreased; between seizures. C S Babel, et al Prealbumin, CS.
 45. [[SRC-2628 - Unknown (1969)]] — Unknown (1969). Pyridoxine, serum, sometimes decreased. R. L. Searcy, Diagnostic Biochemistry, McGraw-Hill, 1969.

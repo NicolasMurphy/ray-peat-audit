@@ -61,7 +61,7 @@ Prior to Peat's 2005–2007 essay, quantitative epidemiology had already establi
 
 ## Peat's Cited Sources
 - [[SRC-2185 - John (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[cholesterol-longevity]]) — Peat gives only an unspecific inline attribution to 'John Gofman' with no bibliography entry; neither Gofman's 1996 FASEB J essay (PMID 8621066) nor his self-published 1999 CNR monograph has a retrievable peer-reviewed abstract or open full text, so direct primary-text fidelity is scored unretrievable per Rule 1.
-- [[SRC-2186 - J (1950)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[cholesterol-longevity]]) — No specific Gofman publication was cited in Peat's bibliography, and the primary text/abstract of Gofman's 1999 medical-radiation monograph (and his 2001 Health Phys letter PMID 11204123) is not openly retrievable; scored unretrievable per Rule 1 (noting that Gofman's retrievable 1956 clinical study PMID 13316532 actually endorsed low-fat, low-cholesterol diets for lowering atherogenic lipoproteins and coronary mortality).
+- [[SRC-2186 - Gofman (1950)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[cholesterol-longevity]]) — No specific Gofman publication was cited in Peat's bibliography, and the primary text/abstract of Gofman's 1999 medical-radiation monograph (and his 2001 Health Phys letter PMID 11204123) is not openly retrievable; scored unretrievable per Rule 1 (noting that Gofman's retrievable 1956 clinical study PMID 13316532 actually endorsed low-fat, low-cholesterol diets for lowering atherogenic lipoproteins and coronary mortality).
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions

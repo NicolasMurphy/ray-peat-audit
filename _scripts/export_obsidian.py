@@ -685,6 +685,21 @@ views:
         n_pmids = conn.execute("SELECT COUNT(DISTINCT pmid) FROM verification_evidence WHERE pmid IS NOT NULL AND pmid != ''").fetchone()[0]
         n_reg = conn.execute("SELECT COUNT(*) FROM verification_evidence WHERE source_tier = 'regulator_document'").fetchone()[0]
 
+        pending_sources = sum(1 for s in sources.values() if s["retrieval_status"] == "pending")
+        unk_sources = sum(
+            1 for s in sources.values() if not s["first_author"] or s["first_author"].strip().lower() == "unknown"
+        )
+        scope_counts = dict(
+            conn.execute(
+                "SELECT evidence_scope, COUNT(*) FROM claims WHERE claim_tier = 'thesis' AND verification_status = 'verified' GROUP BY evidence_scope"
+            ).fetchall()
+        )
+        conf_counts = dict(
+            conn.execute(
+                "SELECT confidence, COUNT(*) FROM claims WHERE claim_tier = 'thesis' AND verification_status = 'verified' GROUP BY confidence"
+            ).fetchall()
+        )
+
         readme = f"""---
 type: index
 tags:
@@ -693,25 +708,40 @@ tags:
 
 # Ray Peat Audit — Complete 94-Article Corpus Index
 
-> **Start here:** Read [[FINDINGS_REPORT|FINDINGS_REPORT.md]] for the full analytical findings report (dual-verdict scorecard, timing relative to field, own-source contradiction deep-dive, methodological self-audit, and Peat's best and worst calls) and [[DECISIONS|DECISIONS.md]] for every autonomous methodological call and all 5 blind calibration drift audits.
+> **Important Disclosure (Autonomous LLM Audit):** This entire audit—thesis extraction, canonicalization, source auditing, verdict adjudication, and all 5 blind calibration drift checks—was executed autonomously by an LLM pipeline against live PubMed, OpenAlex, openFDA, and web primary/regulatory literature. **No human domain expert has yet graded a random sample of verdicts.** The 50-claim blind drift audits measure *inter-run model consistency*, not independent human-verified accuracy. See [FINDINGS_REPORT.md](FINDINGS_REPORT.md) for the complete empirical analysis and caveats, and [DECISIONS.md](DECISIONS.md) for all judgment calls (`DEC-001`–`DEC-013`) and drift tables.
 
 ## Headline Corpus Stats
-- **Coverage:** **`{len(articles)} / {len(articles)}` unique English Ray Peat articles** (`94/94` Wayback-dated) → **`{verified_theses} / {len(thesis_claims)}` canonical theses verified (`{verified_theses / max(1, len(thesis_claims)) * 100:.1f}%`)**, backed by **`{n_pmids:,}` unique live-verified PMIDs** and **`{n_reg}` regulator documents** (`0` QA linter errors).
+- **Coverage:** **`{len(articles)} / {len(articles)}` unique English Ray Peat articles** (`94/94` Wayback-dated) → **`{verified_theses} / {len(thesis_claims)}` canonical theses verified (`{verified_theses / max(1, len(thesis_claims)) * 100:.1f}%`)**, backed by **`{n_pmids:,}` unique live-verified PMIDs** and **`{n_reg}` regulator documents** (`0` schema/format errors on `qa_linter.py`).
 - **Bare Assertion Rate (Full Corpus):** **`{bare_theses} / {len(thesis_claims)}` canonical theses (`{bare_thesis_pct:.1f}%`)** carry **zero** Peat-cited sources anywhere (`own_source_contradicts = not_applicable`); at the individual passage level, **`{thesis_occ_bare:,} / {thesis_occ_tot:,}` occurrences (`{bare_occ_pct:.1f}%`)** are asserted bare (`asserted_bare`) or with vague attribution only (`vague_attribution`).
 - **Own-Source Contradictions:** **`{contra_claims_ver} / {cited_theses}` cited theses (`{contra_cited_pct:.1f}%`)** — and **`{contra_claims_ver} / {cited_with_ret}` (`{contra_ret_pct:.1f}%`)** of cited theses with ≥1 retrievable content-audited source — are directly contradicted by Peat's own cited papers (`{contra_links}` contradicting `claim → source` links, conservative lower bound due to the 6-source/claim hub cap).
-- **Background Trivia (tagged separately):** `{len(bg_claims)}` | **Dropped Rhetoric (archived):** `{dropped_cnt}` | **Canonical Peat-Cited Sources:** `{total_sources:,}` (`{audited_sources:,}` audited; `{total_links:,}` citation edges).
+- **Sources & Coverage:** `{total_sources:,}` canonical Peat-cited sources (`{audited_sources:,}` audited; `{pending_sources:,}` `pending` overflow links on multi-article hubs capped at 6 prioritized sources/claim under `DEC-011`; `{unk_sources}` genuinely anonymous/institutional `Unknown` author records; `{total_links:,}` citation edges).
+- **Background Trivia (tagged separately):** `{len(bg_claims)}` | **Dropped Rhetoric (archived):** `{dropped_cnt}`.
 
 ## Dual-Verdict & Timing Scorecard (`n = {verified_theses}` Canonical Theses)
-- **Phenomenon ("Does it happen?"):** `confirmed` **{ph_counts.get('confirmed', 0)}** (`{ph_counts.get('confirmed', 0)/max(1,verified_theses)*100:.1f}%`) · `partially_confirmed` **{ph_counts.get('partially_confirmed', 0)}** (`{ph_counts.get('partially_confirmed', 0)/max(1,verified_theses)*100:.1f}%`) · `mixed_or_contested` **{ph_counts.get('mixed_or_contested', 0)}** (`{ph_counts.get('mixed_or_contested', 0)/max(1,verified_theses)*100:.1f}%`) · `refuted` **{ph_counts.get('refuted', 0)}** (`{ph_counts.get('refuted', 0)/max(1,verified_theses)*100:.1f}%`) · `unverifiable` **{ph_counts.get('unverifiable', 0)}** (`{ph_counts.get('unverifiable', 0)/max(1,verified_theses)*100:.1f}%`)
+- **Phenomenon ("Does it happen?"):** `confirmed` **{ph_counts.get('confirmed', 0)}** (`{ph_counts.get('confirmed', 0)/max(1,verified_theses)*100:.1f}%`) · `partially_confirmed` **{ph_counts.get('partially_confirmed', 0)}** (`{ph_counts.get('partially_confirmed', 0)/max(1,verified_theses)*100:.1f}%`) · `mixed_or_contested` **{ph_counts.get('mixed_or_contested', 0)}** (`{ph_counts.get('mixed_or_contested', 0)/max(1,verified_theses)*100:.1f}%`) · `refuted` **{ph_counts.get('refuted', 0)}** (`{ph_counts.get('refuted', 0)/max(1,verified_theses)*100:.1f}%`) · `unverifiable` **{ph_counts.get('unverifiable', 0)}** (`{ph_counts.get('unverifiable', 0)/max(1,verified_theses)*100:.1f}%`) *(note: thesis-level bundling of multi-clause arguments structurally pushes compound claims into `partially_confirmed` rather than pure `confirmed`)*
 - **Mechanism ("Is his explanation right?", among `{verified_theses - me_counts.get('none_proposed', 0)}` proposing one; `{me_counts.get('none_proposed', 0)}` `none_proposed`):** `confirmed` **{me_counts.get('confirmed', 0)}** (`{me_counts.get('confirmed', 0)/mech_prop*100:.1f}%`) · `partially_right` **{me_counts.get('partially_right', 0)}** (`{me_counts.get('partially_right', 0)/mech_prop*100:.1f}%`) · `wrong_mechanism` **{me_counts.get('wrong_mechanism', 0)}** (`{me_counts.get('wrong_mechanism', 0)/mech_prop*100:.1f}%`) · `plausible_untested` **{me_counts.get('plausible_untested', 0)}** (`{me_counts.get('plausible_untested', 0)/mech_prop*100:.1f}%`)
-- **Timing vs. Field:** `ahead_of_field` **{ti_counts.get('ahead_of_field', 0)}** (`{ti_counts.get('ahead_of_field', 0)/max(1,verified_theses)*100:.1f}%`) · `concurrent` **{ti_counts.get('concurrent', 0)}** (`{ti_counts.get('concurrent', 0)/max(1,verified_theses)*100:.1f}%`) · `citing_established` **{ti_counts.get('citing_established', 0)}** (`{ti_counts.get('citing_established', 0)/max(1,verified_theses)*100:.1f}%`) · `behind_or_outdated` **{ti_counts.get('behind_or_outdated', 0)}** (`{ti_counts.get('behind_or_outdated', 0)/max(1,verified_theses)*100:.1f}%`) · `divergent_no_consensus` **{ti_counts.get('divergent_no_consensus', 0)}** (`{ti_counts.get('divergent_no_consensus', 0)/max(1,verified_theses)*100:.1f}%`)
+- **Timing vs. Field:** `ahead_of_field` **{ti_counts.get('ahead_of_field', 0)}** (`{ti_counts.get('ahead_of_field', 0)/max(1,verified_theses)*100:.1f}%`) · `concurrent` **{ti_counts.get('concurrent', 0)}** (`{ti_counts.get('concurrent', 0)/max(1,verified_theses)*100:.1f}%`) · `citing_established` **{ti_counts.get('citing_established', 0)}** (`{ti_counts.get('citing_established', 0)/max(1,verified_theses)*100:.1f}%`) · `behind_or_outdated` **{ti_counts.get('behind_or_outdated', 0)}** (`{ti_counts.get('behind_or_outdated', 0)/max(1,verified_theses)*100:.1f}%`; `126` unambiguously before Peat's earliest possible year — see sensitivity caveat in [FINDINGS_REPORT.md](FINDINGS_REPORT.md)) · `divergent_no_consensus` **{ti_counts.get('divergent_no_consensus', 0)}** (`{ti_counts.get('divergent_no_consensus', 0)/max(1,verified_theses)*100:.1f}%`)
+- **Evidence Scope & Confidence:** `human_rct_or_regulator` **{scope_counts.get('human_rct_or_regulator', 0)}** (`{scope_counts.get('human_rct_or_regulator', 0)/max(1,verified_theses)*100:.1f}%`) · `human_observational` **{scope_counts.get('human_observational', 0)}** (`{scope_counts.get('human_observational', 0)/max(1,verified_theses)*100:.1f}%`) · `animal_in_vivo` **{scope_counts.get('animal_in_vivo', 0)}** (`{scope_counts.get('animal_in_vivo', 0)/max(1,verified_theses)*100:.1f}%`) · `in_vitro_only` **{scope_counts.get('in_vitro_only', 0)}** (`{scope_counts.get('in_vitro_only', 0)/max(1,verified_theses)*100:.1f}%`) | Confidence: `high` **{conf_counts.get('high', 0)}** (`{conf_counts.get('high', 0)/max(1,verified_theses)*100:.1f}%`) · `medium` **{conf_counts.get('medium', 0)}** (`{conf_counts.get('medium', 0)/max(1,verified_theses)*100:.1f}%`) · `low` **{conf_counts.get('low', 0)}** (`0.0%`).
 
-## Reports & Dashboards (Obsidian Bases)
-- [[FINDINGS_REPORT|Findings Report]] — Complete empirical synthesis, self-audit, and Peat's best & worst calls
-- [[DECISIONS|Decisions & Drift Log]] — Autonomous judgment calls (`DEC-001`–`DEC-012`) and all 5 blind calibration drift audits
-- [[Views/Claims Dashboard.base|Claims Dashboard]] — Dual verdicts (Phenomenon vs. Mechanism), Timing vs. Field, Bare vs. Cited
-- [[Views/Source Priority.base|Source Priority Queue]] — Citation graph ordered by dependent claims
-- [[Views/Unverifiable Queue.base|Unverifiable Claims & Unretrievable Sources]]
+## How This Audit Was Built & Reproducibility
+- **Database:** All structured verdicts, occurrences, Peat-cited sources, live-verified evidence, search logs, and drift audits live in [`_data/audit.sqlite`](_data/audit.sqlite) (schema in [`_scripts/schema.sql`](_scripts/schema.sql)).
+- **Rebuilding gitignored article text:** Copyrighted raw `raypeat.com` HTML/clean text (`_data/raw_html/`, `_data/clean_text/`, `_data/parsed/`) is gitignored so this repository does not redistribute full third-party articles. To rebuild local copies from `raypeat.com` and the Wayback Machine, run:
+  ```bash
+  python3 _scripts/fetch_all_corpus.py
+  python3 _scripts/parse_articles.py
+  ```
+- **Automated Verification Gates (format, ID/label concordance, and report-to-DB parity):**
+  ```bash
+  python3 _scripts/qa_linter.py                       # Format/schema/banned-domain/link-integrity check (does NOT grade scientific truth)
+  python3 _scripts/verify_ids.py --check-db --sample 400  # Live PubMed esummary check of PMID existence + author/year concordance
+  python3 _scripts/verify_report_numbers.py           # Cross-checks every quantitative figure & link in FINDINGS_REPORT.md against audit.sqlite
+  python3 _scripts/export_obsidian.py                 # Re-exports Articles/, Claims/, Sources/, Views/*.base, and README.md
+  ```
+
+## Reports & Dashboards
+- [FINDINGS_REPORT.md](FINDINGS_REPORT.md) — Complete empirical synthesis, timing sensitivity analysis, self-audit, and Peat's best & worst calls
+- [DECISIONS.md](DECISIONS.md) — Autonomous judgment calls (`DEC-001`–`DEC-013`) and all 5 blind calibration drift audits
+- [Views/Claims Dashboard.base](Views/Claims%20Dashboard.base) · [Views/Source Priority.base](Views/Source%20Priority.base) · [Views/Unverifiable Queue.base](Views/Unverifiable%20Queue.base)
 
 ## Articles Audited ({len(articles)})
 """

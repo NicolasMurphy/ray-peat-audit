@@ -61,7 +61,7 @@ By 1998—seven years before Peat's earliest verified Wayback date (2005-12-16; 
 
 ## Peat's Cited Sources
 - [[SRC-0979 - Alexis (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[lactate]]) — Only PubMed/PMC bibliographic metadata (no abstract or OCR full text) could be retrieved for Hartmann & Senn (1932); while the title confirms racemic sodium r-lactate was administered, primary experimental text was not directly read (and secondary clinical reviews note Hartmann & Senn established safe clinical metabolism of r-lactate rather than dietary fermented-food toxicity).
-- [[SRC-3801 - Unknown (1964)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[carrageenan]]) — Only PubMed metadata/title could be retrieved without abstract or open full text; note also that Stevens (1964) is an SLE bacterial-antigen hypothesis paper (cited by Peat in carrageenan p24 for bacterial antigens), not a study of D-lactate or mitochondrial stress in fermented foods.
+- [[SRC-3801 - STEVENS (1964)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[carrageenan]]) — Only PubMed metadata/title could be retrieved without abstract or open full text; note also that Stevens (1964) is an SLE bacterial-antigen hypothesis paper (cited by Peat in carrageenan p24 for bacterial antigens), not a study of D-lactate or mitochondrial stress in fermented foods.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions

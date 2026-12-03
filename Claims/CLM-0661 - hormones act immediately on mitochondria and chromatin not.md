@@ -65,9 +65,9 @@ For the confirmed phenomenon (rapid non-genomic actions of steroids and thyroid 
 
 ## Peat's Cited Sources
 - [[SRC-1246 - Unknown (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[thyroid]])
-- [[SRC-2928 - Unknown (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[prostate-cancer]])
-- [[SRC-2929 - Unknown (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[prostate-cancer]])
-- [[SRC-1268 - Unknown (nd)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[thyroid]]) — Supports mitochondrial localization of TBPA-immunoreactive thyroid-hormone-binding proteins in rat liver, but did not demonstrate immediate mitochondrial respiratory activation, generalized nuclear chromatin remodeling, secondary transcriptional recruitment, or non-genomic actions of estrogen and progesterone.
+- [[SRC-2928 - Audy (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[prostate-cancer]])
+- [[SRC-2929 - Wehling (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[prostate-cancer]])
+- [[SRC-1268 - Azimova (nd)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[thyroid]]) — Supports mitochondrial localization of TBPA-immunoreactive thyroid-hormone-binding proteins in rat liver, but did not demonstrate immediate mitochondrial respiratory activation, generalized nuclear chromatin remodeling, secondary transcriptional recruitment, or non-genomic actions of estrogen and progesterone.
 - [[SRC-3259 - Ichida (1983)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[Estrogen-Receptors-what-do-they-explain]])
 - [[SRC-1266 - Azimova (1984)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[thyroid]]) — Supports intracellular and mitochondrial localization of translocated TBPA in rat target cells, but did not test immediate mitochondrial respiration activation, nuclear histone H1 chromatin remodeling (reported separately in Azimova et al. 1985, PMID 2415173), or non-genomic actions of progesterone and estrogen.
 - [[SRC-3251 - Nabekura (1986)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[Estrogen-Receptors-what-do-they-explain]])

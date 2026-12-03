@@ -63,7 +63,7 @@ Peat synthesized this thesis in meat-physiology-stress (2005–2014, Wayback 201
 
 ## Peat's Cited Sources
 - [[SRC-0433 - Vladimir (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[meat-physiology-stress]]) — Peat cites Vladimir Filatov only by name inline without referencing a specific publication, and Filatov's 1940s-1950s Soviet tissue-therapy papers indexed on PubMed lack abstracts or open full text; fidelity to a specific primary paper cannot be audited (and Filatov's historical 'biogenic stimulators' hypothesis never chemically identified those factors as polyamines).
-- [[SRC-0434 - L (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[meat-physiology-stress]]) — Peat names L. V. Polezhaev inline without citing a specific study, chapter, or bibliography entry, precluding paper-level fidelity verification (Polezhaev's indexed regeneration-by-induction reviews did not attribute regenerative induction or stem-cell activation to polyamines or energy-dependent bystander carcinogenesis).
+- [[SRC-0434 - Polezhaev (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[meat-physiology-stress]]) — Peat names L. V. Polezhaev inline without citing a specific study, chapter, or bibliography entry, precluding paper-level fidelity verification (Polezhaev's indexed regeneration-by-induction reviews did not attribute regenerative induction or stem-cell activation to polyamines or energy-dependent bystander carcinogenesis).
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions

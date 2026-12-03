@@ -61,5 +61,5 @@ tags:
 15. [[SRC-1625 - Simon (1977)]] — Simon (1977). Breast cancer induced by radiation. Relation to mammography and treatment of acne. JAMA.
 16. [[SRC-1626 - Simon (1977)]] — Simon (1977). Cancer of the breast--induction by radiation and role of mammography. Revista interamericana de radiologia.
 17. [[SRC-1634 - Stoll (1999)]] — Stoll (1999). Western nutrition and the insulin resistance syndrome: a link to breast cancer. European journal of clinical nutrition.
-18. [[SRC-1621 - Unknown (1968)]] — Unknown (1968). Strong, Leonell C, Biological Aspects of Cancer and Aging, Oxford, Pergamon Press, 1968.
+18. [[SRC-1621 - Strong (1968)]] — Strong (1968). Strong, Leonell C, Biological Aspects of Cancer and Aging, Oxford, Pergamon Press, 1968.
 19. [[SRC-1636 - Wattigney (1999)]] — Wattigney (1999). Secular trend of earlier onset of menarche with increasing obesity in black and white girls: the Bogalusa Heart Study. Ethnicity & disease.

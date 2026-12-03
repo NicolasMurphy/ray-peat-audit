@@ -63,12 +63,12 @@ tags:
 7. [[SRC-1517 - Chinn (1997)]] — Chinn (1997). Modulation of adjuvant-induced arthritis by dietary arachidonic acid in essential fatty acid-deficient rats. Lipids.
 8. [[SRC-1195 - Cleland (1996)]] — Cleland (1996). Dietary (n-9) eicosatrienoic acid from a cultured fungus inhibits leukotriene B4 synthesis in rats and the effect is modified by dietary linoleic acid. The Journal of nutrition.
 9. [[SRC-1527 - Dewille (1981)]] — Dewille (1981). Effects of dietary fatty acids on delayed-type hypersensitivity in mice. The Journal of nutrition.
-10. [[SRC-1493 - Unknown (1917)]] — Unknown (1917). Biochem. J., 1917, xi, 325. A comparative study of tumour and normal tissue growth. Drummond, JC.
+10. [[SRC-1493 - Drummond (1917)]] — Drummond (1917). Biochem. J., 1917, xi, 325. A comparative study of tumour and normal tissue growth. Drummond, JC.
 11. [[SRC-1483 - Drummond (1920)]] — Drummond (1920). , p. xxx, Proc. Physiol. Soc. Nutrition on diets practically devoid of fats. J. Physiol.
 12. [[SRC-1505 - Unknown (1975)]] — Unknown (1975). J. Gerontol. 30(6), 647-54, 1975, "Rat brain fatty acid composition: effect of dietary fat and age," Eddy, D. E., and D. Harman.
 13. [[SRC-1372 - Fu (1996)]] — Fu (1996). The advanced glycation end product, Nepsilon-(carboxymethyl)lysine, is a product of both lipid peroxidation and glycoxidation reactions. The Journal of biological chemistry.
-14. [[SRC-1479 - Unknown (1963)]] — Unknown (1963). Pediatrics 31:171-192, 1963. Hansen AE, Wiese HF, Boelsche AN, Haggard ME, Adam DJD, Davis H.
-15. [[SRC-1480 - Unknown (1982)]] — Unknown (1982). Am J Clin Nutr 49:290-300, 1982. Holman RT, Johnson SB, Hatch TF.
+14. [[SRC-1479 - Hansen (1963)]] — Hansen (1963). Pediatrics 31:171-192, 1963. Hansen AE, Wiese HF, Boelsche AN, Haggard ME, Adam DJD, Davis H.
+15. [[SRC-1480 - Holman (1982)]] — Holman (1982). Am J Clin Nutr 49:290-300, 1982. Holman RT, Johnson SB, Hatch TF.
 16. [[SRC-1490 - Unknown (1997)]] — Unknown (1997). Cancer Res. 45(5), 1997-2001, 1985. "Requirement of essential fatty acids for mammary tumor," Ip, C., et al.
 17. [[SRC-1481 - Unknown (1989)]] — Unknown (1989). Food and Nutrition Board. 1989. Recommended Dietary Allowances 10th ed. Washington, DC: National Academy of Sciences. p 48.
 18. [[SRC-0502 - Giltay (2004)]] — Giltay (2004). Docosahexaenoic acid concentrations are higher in women than in men because of estrogenic effects. The American journal of clinical nutrition.
@@ -80,14 +80,14 @@ tags:
 24. [[SRC-1524 - Unknown (1987)]] — Unknown (1987). Lipids 22(3), 133-6, 1987.. "Effects of parenteral nutrition with high doses of linoleate on the developing human liver and brain," Martinez.
 25. [[SRC-1502 - Unknown (1935)]] — Unknown (1935). J Nutrit 10:63(1935). "The effect of retarded growth upon length of the life span and upon the ultimate body size." McCay, CM., Crowell, MF.
 26. [[SRC-1476 - Unknown (1957)]] — Unknown (1957). McCollum EV. 1957. A History of Nutrition. Boston: Houghton Mifflin. p 374.
-27. [[SRC-1525 - Unknown (1984)]] — Unknown (1984). J Clin Invest 73:272-276,1984. Neuringer M, Connor WE, Van Petten C, Barstad L.
+27. [[SRC-1525 - Neuringer (1984)]] — Neuringer (1984). J Clin Invest 73:272-276,1984. Neuringer M, Connor WE, Van Petten C, Barstad L.
 28. [[SRC-1484 - Unknown (1912)]] — Unknown (1912). J. Biol. Chem., 1912, xii, 81. Feeding experiments with fat-free food mixtures. Osborne, TB., Mendel, LB.
-29. [[SRC-1496 - Unknown (1917)]] — Unknown (1917). Science 45:294-295. (1917). "The effect of retardation of growth upon the breeding period and duration of life in rats." Osborne, TB., Mende.
+29. [[SRC-1496 - Osborne (1917)]] — Osborne (1917). Science 45:294-295. (1917). "The effect of retardation of growth upon the breeding period and duration of life in rats." Osborne, TB., Mende.
 30. [[SRC-0488 - Laganiere (1993)]] — Laganiere (1993). Modulation of membrane phospholipid fatty acid composition by age and food restriction. Gerontology.
 31. [[SRC-0489 - Lee (1999)]] — Lee (1999). Modulation of cardiac mitochondrial membrane fluidity by age and calorie intake. Free radical biology & medicine.
 32. [[SRC-1507 - Jeon (2001)]] — Jeon (2001). Effect of dietary restriction on age-related increase of liver susceptibility to peroxidation in rats. Lipids.
 33. [[SRC-1508 - Noda (1982)]] — Noda (1982). Lipid peroxides in brain during aging and vitamin E deficiency: possible relations to changes in neurotransmitter indices. Neurobiology of aging.
-34. [[SRC-1514 - Unknown (1989)]] — Unknown (1989). J Immunol, 1989 Nov 15, 143:10, 3192-9. The antiinflammatory effects of essential fatty acid deficiency in experimental glomerulonephritis.
+34. [[SRC-1514 - Schreiner (1989)]] — Schreiner (1989). J Immunol, 1989 Nov 15, 143:10, 3192-9. The antiinflammatory effects of essential fatty acid deficiency in experimental glomerulonephritis.
 35. [[SRC-1533 - Sekine (2003)]] — Sekine (2003). Dietary docosahexaenoic acid-induced production of tissue lipid peroxides is not suppressed by higher intake of ascorbic acid in genetically scorbutic Osteogenic Disorder Shionogi/Shi-od/od rats. The British journal of nutrition.
 36. [[SRC-1513 - Seo (2004)]] — Seo (2004). Estrogen enhances angiogenesis through a pathway involving platelet-activating factor-mediated nuclear factor-kappaB activation. Cancer research.
 37. [[SRC-1530 - Stoney (2004)]] — Stoney (2004). Maternal breast milk long-chain n-3 fatty acids are associated with increased risk of atopy in breastfed infants. Clinical and experimental allergy : journal of the British Society for Allergy and Clinical Immunology.

@@ -58,7 +58,7 @@ Peat asserted this claim in alzheimers2 (1995-2006, Wayback 2006-10-31). By 2001
 - [Stott et al., 2017, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/28402245/) (PMID:28402245, DOI:10.1056/NEJMoa1603825) — `primary_literature` / `refutes_phenomenon`: TRUST double-blind RCT (n=737 older adults) showing levothyroxine provided zero clinical benefit over placebo in subclinical hypothyroidism.
 
 ## Peat's Cited Sources
-- [[SRC-2403 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[alzheimers2]]) — Massé (1995, PMID 7661130) is a paywalled Comment/Letter with no PubMed abstract or open full text (metadata_only), so its exact contents cannot be audited directly. Its bibliographic target (Nogués et al. 1995, PMID 7872226) examined nutrition, non-thyroidal illness (low T3/high rT3), hypothermia, and acute in-hospital mortality in elderly patients—not cognitive dementia or rapid reversal of epileptic/senile dementia with progesterone, pregnenolone, and thyroid hormone.
+- [[SRC-2403 - Massé (1995)]] (`bibliography_inferred`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[alzheimers2]]) — Massé (1995, PMID 7661130) is a paywalled Comment/Letter with no PubMed abstract or open full text (metadata_only), so its exact contents cannot be audited directly. Its bibliographic target (Nogués et al. 1995, PMID 7872226) examined nutrition, non-thyroidal illness (low T3/high rT3), hypothermia, and acute in-hospital mortality in elderly patients—not cognitive dementia or rapid reversal of epileptic/senile dementia with progesterone, pregnenolone, and thyroid hormone.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions

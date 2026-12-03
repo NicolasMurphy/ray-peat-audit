@@ -56,7 +56,7 @@ tags:
 6. [[SRC-0952 - Boutilier (1979)]] — Boutilier (1979). Acid-base relationships in the blood of the toad, Bufo marinus. III. The effects of burrowing. The Journal of experimental biology.
 7. [[SRC-0913 - Brzecka (2007)]] — Brzecka (2007). Role of hypercapnia in brain oxygenation in sleep-disordered breathing. Acta neurobiologiae experimentalis.
 8. [[SRC-0940 - Calvanese (2009)]] — Calvanese (2009). The role of epigenetics in aging and age-related diseases. Ageing research reviews.
-9. [[SRC-0950 - Unknown (2009)]] — Unknown (2009). Epub 2009 Jul 3. [Effect of restricting amino acids except methionine on mitochondrial oxidative stress.] [Article in Spanish] Caro P, G'mez J, S'nchez I, L'pez-Torres M, Barja G. Rev Esp Geriatr Gerontol.
+9. [[SRC-0950 - Caro (2009)]] — Caro (2009). Epub 2009 Jul 3. [Effect of restricting amino acids except methionine on mitochondrial oxidative stress.] [Article in Spanish] Caro P, G'mez J, S'nchez I, L'pez-Torres M, Barja G. Rev Esp Geriatr Gerontol.
 11. [[SRC-0917 - Daniliak (1995)]] — Daniliak (1995). [Changes in the sensitivity of leukocytes to the inhibiting effect of CO2 on their generation of active forms of oxygen in bronchial asthma patients]. Ter Arkh.
 12. [[SRC-0954 - Gates (2007)]] — Gates (2007). Respiratory uncoupling in skeletal muscle delays death and diminishes age-related disease. Cell metabolism.
 14. [[SRC-0951 - Gomez (2009)]] — Gomez (2009). Epub 2009 Jul 25. Effect of methionine dietary supplementation on mitochondrial oxygen radical generation and oxidative DNA damage in rat liver and heart. J Bioenerg Biomembr.
@@ -74,15 +74,15 @@ tags:
 26. [[SRC-0915 - Malyshev (1995)]] — Malyshev (1995). [Adaptation to high altitude hypoxia facilitates a limitation of lipid peroxidation activation in inflammation and stress]. Biulleten' eksperimental'noi biologii i meditsiny.
 27. [[SRC-0933 - Muller (2007)]] — Muller (2007). Epub 2007 Jun 20. Denervation-induced skeletal muscle atrophy is associated with increased mitochondrial ROS production. Am J Physiol Regul Integr Comp Physiol.
 28. [[SRC-0934 - Pikulev (1984)]] — Pikulev (1984). [Enzyme activity of glutamic acid metabolism and the Krebs cycle in the brain of rats laser-irradiated against a background of altered adrenoreceptor function]. Radiobiologiia.
-29. [[SRC-0955 - Unknown (2007)]] — Unknown (2007). Rejuvenation Res.2007 Dec12; :18072884, Exploring Overlooked Natural Mitochondria-Rejuvenative Intervention: The Puzzle of Bowhead Whales an.
+29. [[SRC-0955 - Prokopov (2007)]] — Prokopov (2007). Rejuvenation Res.2007 Dec12; :18072884, Exploring Overlooked Natural Mitochondria-Rejuvenative Intervention: The Puzzle of Bowhead Whales an.
 30. [[SRC-0941 - Unknown (2002)]] — Unknown (2002). Proceedings of the Japan Academy. Ser. B: Physical and Biological Sciences Vol.78, No.10(2002)pp.293-298. DNA methylation and Lamarckian inh.
 31. [[SRC-0942 - Sananbenesi (2009)]] — Sananbenesi (2009). The epigenetic bottleneck of neurodegenerative and psychiatric diseases. Biological chemistry.
 32. [[SRC-0924 - Shugale (1994)]] — Shugale (1994). [Protective effect of sodium bicarbonate in nitrite ion poisoning]. Ukrainskii biokhimicheskii zhurnal (1978).
-34. [[SRC-0946 - Unknown (nd)]] — Unknown (n.d.). Ecology: Vol. 50, No. 3, pp. 492-494. Carbon Dioxide Retention: A Mechanism of Ammonia Tolerance in Mammals. Studier EM and Fresquez AA.
+34. [[SRC-0946 - Studier (nd)]] — Studier (n.d.). Ecology: Vol. 50, No. 3, pp. 492-494. Carbon Dioxide Retention: A Mechanism of Ammonia Tolerance in Mammals. Studier EM and Fresquez AA.
 35. [[SRC-0944 - Wu (2009)]] — Wu (2009). Reversing DNA methylation: new insights from neuronal activity-induced Gadd45b in adult neurogenesis. Science signaling.
 36. [[SRC-0925 - Tarakanov (2005)]] — Tarakanov (2005). [The effect of the NMDA-receptor blocker MK-801 on sensitivity of the respiratory system to carbon dioxide]. Patologicheskaia fiziologiia i eksperimental'naia terapiia.
 37. [[SRC-0926 - Urenjak (1997)]] — Urenjak (1997). Effect of acidotic challenges on local depolarizations evoked by N-methyl-D-aspartate in the rat striatum. Life sciences.
 38. [[SRC-0927 - Van (1977)]] — Van (1977). Glutamate and glutamine in the brain of the neonatal rat during hypercapnia. Archives internationales de physiologie et de biochimie.
 39. [[SRC-0928 - Vannucci (1995)]] — Vannucci (1995). Carbon dioxide protects the perinatal brain from hypoxic-ischemic damage: an experimental study in the immature rat. Pediatrics.
 40. [[SRC-0929 - Vannucci (1997)]] — Vannucci (1997). Effect of carbon dioxide on cerebral metabolism during hypoxia-ischemia in the immature rat. Pediatric research.
-41. [[SRC-0945 - Unknown (2009)]] — Unknown (2009). Sci. Signal., 31 March 2009 Vol. 2, Issue 64, p. pe17, Reversing DNA Methylation: New Insights from Neuronal Activity-Induced Gadd45b in Adu.
+41. [[SRC-0945 - Wu (2009)]] — Wu (2009). Sci. Signal., 31 March 2009 Vol. 2, Issue 64, p. pe17, Reversing DNA Methylation: New Insights from Neuronal Activity-Induced Gadd45b in Adu.

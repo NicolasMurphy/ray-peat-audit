@@ -69,13 +69,13 @@ Estrogen deficiency as a central driver of postmenopausal osteoporosis was estab
 - [FDA Premarin Label, NDA004782](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=004782) — `regulator_document` / `refutes_phenomenon`: FDA-approved indication explicitly includes prevention of postmenopausal osteoporosis.
 
 ## Peat's Cited Sources
-- [[SRC-2063 - Unknown (1979)]] (`bibliography_inferred`, retrieval: `metadata_only`, fidelity: `pending`, in [[osteoporosis]])
-- [[SRC-2059 - Unknown (1983)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[osteoporosis]])
+- [[SRC-2063 - Johnston (1979)]] (`bibliography_inferred`, retrieval: `metadata_only`, fidelity: `pending`, in [[osteoporosis]])
+- [[SRC-2059 - Schlechte (1983)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[osteoporosis]])
 - [[SRC-2025 - Kassem (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-osteoporosis]])
-- [[SRC-2049 - Unknown (1996)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[osteoporosis]])
-- [[SRC-3586 - G (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[tissue-destruction]])
-- [[SRC-3587 - G (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[tissue-destruction]])
-- [[SRC-1054 - Unknown (1952)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[osteoporosis-aging]]) — Only PubMed bibliographic metadata (PMID 13022836, no abstract; paywalled full text) were retrieved; actual results on ovariectomy and dental caries in immature rats could not be independently audited.
+- [[SRC-2049 - Danielsen (1996)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[osteoporosis]])
+- [[SRC-3586 - Bourne (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[tissue-destruction]])
+- [[SRC-3587 - Bourne (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[tissue-destruction]])
+- [[SRC-1054 - MUHLER (1952)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[osteoporosis-aging]]) — Only PubMed bibliographic metadata (PMID 13022836, no abstract; paywalled full text) were retrieved; actual results on ovariectomy and dental caries in immature rats could not be independently audited.
 - [[SRC-1053 - ELZAY (1964)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[osteoporosis-aging]]) — PubMed indexes only bibliographic metadata for Elzay (1964, PMID 14159036) with no abstract and paywalled SAGE full text; Peat's isolated osteoclast quote cannot be verified in experimental context (specifically whether it reflected estrogen alone vs co-administered parathyroid extract or endosteal hyperostosis in mice).
 - [[SRC-1057 - Boyce (1990)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[osteoporosis-aging]]) — Accurately supports the narrow canine observation that OVH beagle dogs had no significant iliac cancellous bone-volume loss at 10 months, but extrapolates a species-specific animal-model limitation into refutation of human estrogen-deficiency osteoporosis—contrary to the authors' explicit premise of modeling 'the bone loss associated with ovarian insufficiency.'
 - [[SRC-1773 - Yeh (1996)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[aging-estrogen-progesterone]])

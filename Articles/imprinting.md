@@ -38,8 +38,8 @@ tags:
 - [[CLM-1045 - progesterone thyroid co2 universal structural energetic pr]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
 
 ## Bibliography
-1. [[SRC-4142 - Unknown (1998)]] — Unknown (1998). Taruscio D, et al., Human endogenous retroviruses and environmental endocrine disrupters: a connection worth exploring? Teratology. 1998 Aug.
-2. [[SRC-4143 - Unknown (nd)]] — Unknown (n.d.). Taruscio D, et al., Human endogenous retroviral sequences: possible roles in reproductive physiopathology.
+1. [[SRC-4142 - Taruscio (1998)]] — Taruscio (1998). Taruscio D, et al., Human endogenous retroviruses and environmental endocrine disrupters: a connection worth exploring? Teratology. 1998 Aug.
+2. [[SRC-4143 - Taruscio (nd)]] — Taruscio (n.d.). Taruscio D, et al., Human endogenous retroviral sequences: possible roles in reproductive physiopathology.
 3. [[SRC-4144 - Unknown (1998)]] — Unknown (1998). 4. Biol Reprod.
 4. [[SRC-3052 - Deb (1998)]] — Deb (1998). A single-primer PCR-based retroviral-related DNA polymorphism shared by two distinct human populations. Genome.
 5. [[SRC-4136 - Taruscio (1991)]] — Taruscio (1991). Integration site preferences of endogenous retroviruses. Chromosoma.

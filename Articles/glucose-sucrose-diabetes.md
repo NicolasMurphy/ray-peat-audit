@@ -56,15 +56,15 @@ tags:
 
 ## Bibliography
 1. [[SRC-1107 - Artus (1975)]] — Artus (1975). [Effects of administering diets with starch or sucrose basis on certain parameters of calcium metabolism in the young, growing rat]. Annales de la nutrition et de l'alimentation.
-2. [[SRC-1308 - Unknown (2008)]] — Unknown (2008). Diabetes Metab. 2008 Oct 24. The growing incidence of type 1 diabetes in children: The 17-year French experience in Aquitaine. Barat P, Vala.
+2. [[SRC-1308 - Barat (2008)]] — Barat (2008). Diabetes Metab. 2008 Oct 24. The growing incidence of type 1 diabetes in children: The 17-year French experience in Aquitaine. Barat P, Vala.
 3. [[SRC-1326 - Benhamou (1995)]] — Benhamou (1995). Essential fatty acid deficiency prevents autoimmune diabetes in nonobese diabetic mice through a positive impact on antigen-presenting cells and Th2 lymphocytes. Pancreas.
 4. [[SRC-1309 - Unknown (1858)]] — Unknown (1858). The Retrospect of Medicine, XXXVII January-June, 1858 Edited by W. Braithwaite, p. 122: SUGAR AND DIABETES: A CASE. By Dr. William Budd, Sen.
 5. [[SRC-1348 - Bukowiecki (1983)]] — Bukowiecki (1983). Effects of sucrose, caffeine, and cola beverages on obesity, cold resistance, and adipose tissue cellularity. Am J Physiol.
 6. [[SRC-1335 - Chandler (2003)]] — Chandler (2003). Partial inhibition of fatty acid oxidation increases regional contractile power and efficiency during demand-induced ischemia. Cardiovascular research.
 7. [[SRC-1318 - Girard (2003)]] — Girard (2003). [Contribution of free fatty acids to impairment of insulin secretion and action: mechanism of beta-cell lipotoxicity]. Medecine sciences : M/S.
-8. [[SRC-1319 - Unknown (1995)]] — Unknown (1995). Diabetes Metab. 21(2), 79-88, 1995. Role of free fatty acids in insulin resistance of subjects with non-insulin-dependent diabetes, Girard J.
+8. [[SRC-1319 - Girard (1995)]] — Girard (1995). Diabetes Metab. 21(2), 79-88, 1995. Role of free fatty acids in insulin resistance of subjects with non-insulin-dependent diabetes, Girard J.
 9. [[SRC-1320 - Girard (2005)]] — Girard (2005). [Contribution of free fatty acids to impairment of insulin secretion and action. mechanism of beta-cell lipotoxicity]. Medecine sciences : M/S.
-10. [[SRC-1329 - Unknown (1995)]] — Unknown (1995). Acta Diabetologica 32(1), 44-48, 1995.Effect of lipid oxidation on the regulation of glucose utilization in obese patients, Golay A., et al.
+10. [[SRC-1329 - Golay (1995)]] — Golay (1995). Acta Diabetologica 32(1), 44-48, 1995.Effect of lipid oxidation on the regulation of glucose utilization in obese patients, Golay A., et al.
 11. [[SRC-1341 - Gu (1993)]] — Gu (1993). Suppressive effect of GABA on insulin secretion from the pancreatic beta-cells in the rat. Life sciences.
 12. [[SRC-1316 - Hartmann (1989)]] — Hartmann (1989). Spontaneous recovery of streptozotocin diabetes in mice. Experimental and clinical endocrinology.
 13. [[SRC-1321 - Unknown (1995)]] — Unknown (1995). Proc. Nat. Acad. Sci. USA 92(8), 3096-3099, 1995. High fat diet-induced hyperglycemia: Prevention by low level expression of a glucose trans.
@@ -74,7 +74,7 @@ tags:
 17. [[SRC-1336 - K (2001)]] — K (2001). Effect of sucrose on collagen metabolism in keloid, hypertrophic scar, and granulation tissue fibroblast cultures. World journal of surgery.
 18. [[SRC-1343 - Kumar (1994)]] — Kumar (1994). Impaired glucose tolerance and insulin insensitivity in primary hyperparathyroidism. Clinical endocrinology.
 19. [[SRC-1331 - Unknown (1995)]] — Unknown (1995). Diabetes 44(6), 718-720, 1995. Amelioration of high fat feeding-induced insulin resistance in skeletal muscle with the antiglucocorticoid RU.
-20. [[SRC-1344 - Unknown (2008)]] — Unknown (2008). Osteoporos Int. 2008 Sep 30. High prevalence of vitamin K and D deficiency and decreased BMD in inflammatory bowel disease. Kuwabara A, Tana.
+20. [[SRC-1344 - Kuwabara (2008)]] — Kuwabara (2008). Osteoporos Int. 2008 Sep 30. High prevalence of vitamin K and D deficiency and decreased BMD in inflammatory bowel disease. Kuwabara A, Tana.
 21. [[SRC-1332 - Lee (2008)]] — Lee (2008). Octylphenol stimulates resistin gene expression in 3T3-L1 adipocytes via the estrogen receptor and extracellular signal-regulated kinase pathways. American journal of physiology. Cell physiology.
 22. [[SRC-1325 - Lefkowith (1990)]] — Lefkowith (1990). Manipulation of the acute inflammatory response by dietary polyunsaturated fatty acid modulation. Journal of immunology (Baltimore, Md. : 1950).
 23. [[SRC-1347 - Lezcano (2006)]] — Lezcano (2006). Effect of glycine on the immune response of the experimentally diabetic rats. Revista alergia Mexico (Tecamachalco, Puebla, Mexico : 1993).

@@ -62,7 +62,7 @@ Nutritional immunity and the iron-repletion/malaria hazard were established in p
 
 ## Peat's Cited Sources
 - [[SRC-1033 - World (nd)]] (`explicitly_cited`, retrieval: `unretrievable`, fidelity: `unretrievable`, in [[iron-dangers]]) — No specific 1960s WHO document is cited or retrievable after PubMed and web searches; Peat appears to conflate later independent African iron-repletion/malaria studies (e.g., Masawe et al. 1974; Murray et al. 1978) with a '1960s WHO' study.
-- [[SRC-1028 - Unknown (1985)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[iron-dangers]]) — Bibliographic record and DOI (10.1016/0968-0004(85)90159-8) verified via OpenAlex and scholarly web indices, but the 1985 Trends in Biochemical Sciences review is not indexed on PubMed and neither its abstract nor full text is openly retrievable; primary-text citation fidelity is therefore scored unretrievable under strict Rule 1.
+- [[SRC-1028 - Letendre (1985)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[iron-dangers]]) — Bibliographic record and DOI (10.1016/0968-0004(85)90159-8) verified via OpenAlex and scholarly web indices, but the 1985 Trends in Biochemical Sciences review is not indexed on PubMed and neither its abstract nor full text is openly retrievable; primary-text citation fidelity is therefore scored unretrievable under strict Rule 1.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions

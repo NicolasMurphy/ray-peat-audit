@@ -67,8 +67,8 @@ By Peat's earliest verified Wayback captures (`coronaryprogesterone` June 2006; 
 - [Piette, 2020, Best Pract Res Clin Obstet Gynaecol](https://pubmed.ncbi.nlm.nih.gov/32739288/) (PMID:32739288, DOI:10.1016/j.bpobgyn.2020.06.002) — `primary_literature` / `supports_phenomenon`: Review confirming no homogeneous class effect exists between natural progesterone and synthetic progestins.
 
 ## Peat's Cited Sources
-- [[SRC-0701 - Unknown (1979)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
-- [[SRC-0702 - Unknown (1980)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
+- [[SRC-0701 - Frank (1979)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
+- [[SRC-0702 - Kwapien (1980)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
 - [[SRC-2107 - Hulley (1998)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[coronaryprogesterone]])
 - [[SRC-0691 - Unknown (2002)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
 - [[SRC-0659 - Campagnoli (2005)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[estrogen-progesterone-cancer]]) — Non-adversarial bibliography citation in estrogen-progesterone-cancer (ref 21, abstract partially quoted verbatim). Accurately supports the distinction in combined-HRT breast cancer risk between synthetic progestins and cyclic natural progesterone, but Peat extrapolates far beyond Campagnoli et al.'s review—which attributes synthetic progestin risk to continuous regimen effects and hepatocellular metabolic potentiation (insulin resistance, IGF-I, lower SHBG)—to claim synthetic progestins are anti-progesterone, chromosome-damaging, or teratogenic.

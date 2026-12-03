@@ -36,7 +36,7 @@ tags:
 
 ## Bibliography
 1. [[SRC-4203 - Unknown (2007)]] — Unknown (2007). New Yorker, April 16, 2007, "The Interpreter: Has a remote Amazonian tribe upended our understanding of language?" by John Colapinto. "Dan E.
-2. [[SRC-4205 - Unknown (2003)]] — Unknown (2003). Language & Communication Volume 23, Issue 1, January 2003, Pages 1-43. "Remarks on the origins of morphophonemics in American structuralist.
+2. [[SRC-4205 - Koerner (2003)]] — Koerner (2003). Language & Communication Volume 23, Issue 1, January 2003, Pages 1-43. "Remarks on the origins of morphophonemics in American structuralist.
 9. [[SRC-4200 - Horner (2005)]] — Horner (2005). Causal knowledge and imitation/emulation switching in chimpanzees (Pan troglodytes) and children (Homo sapiens). Animal cognition.
 10. [[SRC-4201 - Whiten (2004)]] — Whiten (2004). How do apes ape?. Learning & behavior.
 11. [[SRC-4204 - Unknown (nd)]] — Unknown (n.d.). http://www.ucc.vt.edu/stdysk/vocabula.html.

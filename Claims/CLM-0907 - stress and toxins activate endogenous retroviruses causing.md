@@ -64,7 +64,7 @@ Exogenous HIV-1 was isolated in 1983 ([Barré-Sinoussi et al., 1983, Science](ht
 - [Grandi & Tramontano, 2018, Front Immunol](https://pubmed.ncbi.nlm.nih.gov/30250470/) (PMID:30250470, DOI:10.3389/fimmu.2018.02039) — `primary_literature` / `refutes_mechanism`: Reviews HERVs (~8% of human genome) as ancient germline elements shaping innate immunity, distinct from exogenous HIV-1.
 
 ## Peat's Cited Sources
-- [[SRC-4143 - Unknown (nd)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[imprinting]])
+- [[SRC-4143 - Taruscio (nd)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[imprinting]])
 - [[SRC-4141 - Korokhov (1986)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[imprinting]])
 - [[SRC-4136 - Taruscio (1991)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[imprinting]])
 - [[SRC-4124 - Avedisov (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[imprinting]])
@@ -74,7 +74,7 @@ Exogenous HIV-1 was isolated in 1983 ([Barré-Sinoussi et al., 1983, Science](ht
 - [[SRC-4145 - Reznik (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[imprinting]])
 - [[SRC-4137 - Kulski (1997)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[imprinting]])
 - [[SRC-4138 - Britten (1997)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[imprinting]])
-- [[SRC-4142 - Unknown (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[imprinting]])
+- [[SRC-4142 - Taruscio (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[imprinting]])
 - [[SRC-4144 - Unknown (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[imprinting]])
 - [[SRC-4135 - Peter (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[imprinting]])
 - [[SRC-2541 - Talal (1986)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[immunodeficiency]]) — Only PubMed bibliographic metadata and title are retrievable (no abstract or open full text); cannot verify exact data or conclusions beyond its general topic of hormonal immunotherapy in autoimmune disease.

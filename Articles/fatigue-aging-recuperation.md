@@ -61,7 +61,7 @@ tags:
 8. [[SRC-3955 - Connett (1986)]] — Connett (1986). Lactate efflux is unrelated to intracellular PO2 in a working red muscle in situ. Journal of applied physiology (Bethesda, Md. : 1985).
 9. [[SRC-4002 - Dambros (2004)]] — Dambros (2004). Relaxant effects of estradiol through non-genomic pathways in male and female pig bladder smooth muscle. Pharmacology.
 10. [[SRC-4015 - De (1999)]] — De (1999). [Hyperammonemia during hypothyroidism: an unusual biohumoral finding normalized by hormonal replacement treatment]. Annali italiani di medicina interna : organo ufficiale della Societa italiana di medicina interna.
-11. [[SRC-3956 - Unknown (nd)]] — Unknown (n.d.). PhysRevLett.93.228104 Dielectric Modulation of Biological Water, Despa F, Fernández A, Berry RS. "We show that water constrained by vicinal.
+11. [[SRC-3956 - Berry (nd)]] — Berry (n.d.). PhysRevLett.93.228104 Dielectric Modulation of Biological Water, Despa F, Fernández A, Berry RS. "We show that water constrained by vicinal.
 12. [[SRC-4004 - Diaz-Infante (1975)]] — Diaz-Infante (1975). Influence of estrogen and progesterone treatment on ovarian contractility in the monkey. Fertility and sterility.
 13. [[SRC-3957 - Dill (2005)]] — Dill (2005). Modeling water, the hydrophobic effect, and ion solvation. Annual review of biophysics and biomolecular structure.
 14. [[SRC-4013 - Dousset (2001)]] — Dousset (2001). Effects of chronic hypoxemia on the afferent nerve activities from skeletal muscle. American journal of respiratory and critical care medicine.
@@ -70,7 +70,7 @@ tags:
 17. [[SRC-3960 - Unknown (2001)]] — Unknown (2001). Cell. Mol. Biol. 47 (2001) 865-883. Temperature effects on cell-functioning - A critical role for vicinal water, Drost-Hansen W.
 18. [[SRC-3997 - Elgjo (1998)]] — Elgjo (1998). Resuscitation with hypertonic saline dextran improves cardiac function in vivo and ex vivo after burn injury in sheep. Shock (Augusta, Ga.).
 19. [[SRC-4016 - Eriksson (1985)]] — Eriksson (1985). Ammonia metabolism during exercise in man. Clinical physiology (Oxford, England).
-20. [[SRC-3961 - Unknown (1983)]] — Unknown (1983). Croatica Chemica Acta, 56 (1983) 563-592. Recent thermodynamic data on vicinal water and a model for their interpretation, Etzler FM and Dro.
+20. [[SRC-3961 - Etzler (1983)]] — Etzler (1983). Croatica Chemica Acta, 56 (1983) 563-592. Recent thermodynamic data on vicinal water and a model for their interpretation, Etzler FM and Dro.
 21. [[SRC-4029 - Fallowfield (1993)]] — Fallowfield (1993). Carbohydrate intake and recovery from prolonged exercise. International journal of sport nutrition.
 22. [[SRC-3976 - Hazlewood (1988)]] — Hazlewood (1988). Ion and water retention by permeabilized cells. Scanning microscopy.
 23. [[SRC-4009 - Ihemelandu (1984)]] — Ihemelandu (1984). Genesis of oestrogenic inhibition of soleus muscle development in female mice. Research in veterinary science.
@@ -115,6 +115,6 @@ tags:
 62. [[SRC-4022 - Thobe (2000)]] — Thobe (2000). Primary hypothyroidism masquerading as hepatic encephalopathy: case report and review of the literature. Postgraduate medical journal.
 63. [[SRC-0883 - Tokyay (1992)]] — Tokyay (1992). ; discussion 712-3. Effects of hypertonic saline dextran resuscitation on oxygen delivery, oxygen consumption, and lipid peroxidation after burn injury. J Trauma.
 64. [[SRC-4001 - Tabrizchi (1999)]] — Tabrizchi (1999). Influence of increase in osmotic pressure with sucrose on relaxation and cyclonucleotides levels in isolated rat aorta. European journal of pharmacology.
-65. [[SRC-3969 - Unknown (2002)]] — Unknown (2002). J. Chem. Phys. 117 (2002) 5101-5104. Predicting water's phase diagram and liquid-state anomalies, Truskett TM and K. A. Dill KA.
+65. [[SRC-3969 - Truskett (2002)]] — Truskett (2002). J. Chem. Phys. 117 (2002) 5101-5104. Predicting water's phase diagram and liquid-state anomalies, Truskett TM and K. A. Dill KA.
 66. [[SRC-4026 - Weyne (1978)]] — Weyne (1978). Selected brain amino acids and ammonium during chronic hypercapnia in conscious rats. Journal of applied physiology: respiratory, environmental and exercise physiology.
 67. [[SRC-4032 - Yeo (2005)]] — Yeo (2005). Caffeine increases exogenous carbohydrate oxidation during exercise. Journal of applied physiology (Bethesda, Md. : 1985).

@@ -59,7 +59,7 @@ By Peat's 2010–2011 essay (Wayback 2011-02-25), the concrete autonomic, barore
 
 ## Peat's Cited Sources
 - [[SRC-4198 - Jensen-Urstad (1999)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[howdoyouknow]]) — Supports the concrete physiological association between carotid arterial wall stiffness, baroreceptor/autonomic function, and decreased HRV in type 1 diabetes. However, the study never mentions, tests, or refutes chaos theory or nonlinear HRV analysis, nor claims chaos theory distracted biological research.
-- [[SRC-4199 - Unknown (2010)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[howdoyouknow]]) — Supports that forced ventilatory pressure oscillations powerfully modulate autonomic cardiac-cycle spectral power. However, Quint & Vaughn (2010) never test, refute, or criticize chaos theory or nonlinear dynamics.
+- [[SRC-4199 - Quint (2010)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[howdoyouknow]]) — Supports that forced ventilatory pressure oscillations powerfully modulate autonomic cardiac-cycle spectral power. However, Quint & Vaughn (2010) never test, refute, or criticize chaos theory or nonlinear dynamics.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions

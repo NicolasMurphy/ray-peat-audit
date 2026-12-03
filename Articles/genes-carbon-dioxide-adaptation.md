@@ -35,5 +35,5 @@ tags:
 - [[CLM-1040 - carbon dioxide therapy safety clinical efficacy and medica]] (`phenomenon: refuted`, `mechanism: partially_right`)
 
 ## Bibliography
-2. [[SRC-4077 - Unknown (1940)]] — Unknown (1940). Y. Henderson, "Carbon Dioxide," Cyclopedia of Medicine, 1940. "Before considering these matters, it will be best that the mind be cleared of.
+2. [[SRC-4077 - Henderson (1940)]] — Henderson (1940). Y. Henderson, "Carbon Dioxide," Cyclopedia of Medicine, 1940. "Before considering these matters, it will be best that the mind be cleared of.
 4. [[SRC-0918 - Kogan (1997)]] — Kogan (1997). [Carbon dioxide--a universal inhibitor of the generation of active oxygen forms by cells (deciphering one enigma of evolution)]. Izvestiia Akademii nauk. Seriia biologicheskaia.

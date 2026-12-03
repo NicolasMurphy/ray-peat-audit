@@ -6,25 +6,40 @@ tags:
 
 # Ray Peat Audit — Complete 94-Article Corpus Index
 
-> **Start here:** Read [[FINDINGS_REPORT|FINDINGS_REPORT.md]] for the full analytical findings report (dual-verdict scorecard, timing relative to field, own-source contradiction deep-dive, methodological self-audit, and Peat's best and worst calls) and [[DECISIONS|DECISIONS.md]] for every autonomous methodological call and all 5 blind calibration drift audits.
+> **Important Disclosure (Autonomous LLM Audit):** This entire audit—thesis extraction, canonicalization, source auditing, verdict adjudication, and all 5 blind calibration drift checks—was executed autonomously by an LLM pipeline against live PubMed, OpenAlex, openFDA, and web primary/regulatory literature. **No human domain expert has yet graded a random sample of verdicts.** The 50-claim blind drift audits measure *inter-run model consistency*, not independent human-verified accuracy. See [FINDINGS_REPORT.md](FINDINGS_REPORT.md) for the complete empirical analysis and caveats, and [DECISIONS.md](DECISIONS.md) for all judgment calls (`DEC-001`–`DEC-013`) and drift tables.
 
 ## Headline Corpus Stats
-- **Coverage:** **`94 / 94` unique English Ray Peat articles** (`94/94` Wayback-dated) → **`823 / 823` canonical theses verified (`100.0%`)**, backed by **`7,101` unique live-verified PMIDs** and **`262` regulator documents** (`0` QA linter errors).
+- **Coverage:** **`94 / 94` unique English Ray Peat articles** (`94/94` Wayback-dated) → **`823 / 823` canonical theses verified (`100.0%`)**, backed by **`7,101` unique live-verified PMIDs** and **`262` regulator documents** (`0` schema/format errors on `qa_linter.py`).
 - **Bare Assertion Rate (Full Corpus):** **`149 / 823` canonical theses (`18.1%`)** carry **zero** Peat-cited sources anywhere (`own_source_contradicts = not_applicable`); at the individual passage level, **`1,954 / 4,397` occurrences (`44.4%`)** are asserted bare (`asserted_bare`) or with vague attribution only (`vague_attribution`).
 - **Own-Source Contradictions:** **`190 / 674` cited theses (`28.2%`)** — and **`190 / 592` (`32.1%`)** of cited theses with ≥1 retrievable content-audited source — are directly contradicted by Peat's own cited papers (`256` contradicting `claim → source` links, conservative lower bound due to the 6-source/claim hub cap).
-- **Background Trivia (tagged separately):** `54` | **Dropped Rhetoric (archived):** `17` | **Canonical Peat-Cited Sources:** `4,248` (`2,412` audited; `5,045` citation edges).
+- **Sources & Coverage:** `4,248` canonical Peat-cited sources (`2,412` audited; `1,836` `pending` overflow links on multi-article hubs capped at 6 prioritized sources/claim under `DEC-011`; `162` genuinely anonymous/institutional `Unknown` author records; `5,045` citation edges).
+- **Background Trivia (tagged separately):** `54` | **Dropped Rhetoric (archived):** `17`.
 
 ## Dual-Verdict & Timing Scorecard (`n = 823` Canonical Theses)
-- **Phenomenon ("Does it happen?"):** `confirmed` **23** (`2.8%`) · `partially_confirmed` **548** (`66.6%`) · `mixed_or_contested` **47** (`5.7%`) · `refuted` **204** (`24.8%`) · `unverifiable` **1** (`0.1%`)
+- **Phenomenon ("Does it happen?"):** `confirmed` **23** (`2.8%`) · `partially_confirmed` **548** (`66.6%`) · `mixed_or_contested` **47** (`5.7%`) · `refuted` **204** (`24.8%`) · `unverifiable` **1** (`0.1%`) *(note: thesis-level bundling of multi-clause arguments structurally pushes compound claims into `partially_confirmed` rather than pure `confirmed`)*
 - **Mechanism ("Is his explanation right?", among `695` proposing one; `128` `none_proposed`):** `confirmed` **8** (`1.2%`) · `partially_right` **352** (`50.6%`) · `wrong_mechanism` **334** (`48.1%`) · `plausible_untested` **1** (`0.1%`)
-- **Timing vs. Field:** `ahead_of_field` **1** (`0.1%`) · `concurrent` **16** (`1.9%`) · `citing_established` **264** (`32.1%`) · `behind_or_outdated` **245** (`29.8%`) · `divergent_no_consensus` **297** (`36.1%`)
+- **Timing vs. Field:** `ahead_of_field` **1** (`0.1%`) · `concurrent` **16** (`1.9%`) · `citing_established` **264** (`32.1%`) · `behind_or_outdated` **245** (`29.8%`; `126` unambiguously before Peat's earliest possible year — see sensitivity caveat in [FINDINGS_REPORT.md](FINDINGS_REPORT.md)) · `divergent_no_consensus` **297** (`36.1%`)
+- **Evidence Scope & Confidence:** `human_rct_or_regulator` **486** (`59.1%`) · `human_observational` **191** (`23.2%`) · `animal_in_vivo` **124** (`15.1%`) · `in_vitro_only` **22** (`2.7%`) | Confidence: `high` **802** (`97.4%`) · `medium` **21** (`2.6%`) · `low` **0** (`0.0%`).
 
-## Reports & Dashboards (Obsidian Bases)
-- [[FINDINGS_REPORT|Findings Report]] — Complete empirical synthesis, self-audit, and Peat's best & worst calls
-- [[DECISIONS|Decisions & Drift Log]] — Autonomous judgment calls (`DEC-001`–`DEC-012`) and all 5 blind calibration drift audits
-- [[Views/Claims Dashboard.base|Claims Dashboard]] — Dual verdicts (Phenomenon vs. Mechanism), Timing vs. Field, Bare vs. Cited
-- [[Views/Source Priority.base|Source Priority Queue]] — Citation graph ordered by dependent claims
-- [[Views/Unverifiable Queue.base|Unverifiable Claims & Unretrievable Sources]]
+## How This Audit Was Built & Reproducibility
+- **Database:** All structured verdicts, occurrences, Peat-cited sources, live-verified evidence, search logs, and drift audits live in [`_data/audit.sqlite`](_data/audit.sqlite) (schema in [`_scripts/schema.sql`](_scripts/schema.sql)).
+- **Rebuilding gitignored article text:** Copyrighted raw `raypeat.com` HTML/clean text (`_data/raw_html/`, `_data/clean_text/`, `_data/parsed/`) is gitignored so this repository does not redistribute full third-party articles. To rebuild local copies from `raypeat.com` and the Wayback Machine, run:
+  ```bash
+  python3 _scripts/fetch_all_corpus.py
+  python3 _scripts/parse_articles.py
+  ```
+- **Automated Verification Gates (format, ID/label concordance, and report-to-DB parity):**
+  ```bash
+  python3 _scripts/qa_linter.py                       # Format/schema/banned-domain/link-integrity check (does NOT grade scientific truth)
+  python3 _scripts/verify_ids.py --check-db --sample 400  # Live PubMed esummary check of PMID existence + author/year concordance
+  python3 _scripts/verify_report_numbers.py           # Cross-checks every quantitative figure & link in FINDINGS_REPORT.md against audit.sqlite
+  python3 _scripts/export_obsidian.py                 # Re-exports Articles/, Claims/, Sources/, Views/*.base, and README.md
+  ```
+
+## Reports & Dashboards
+- [FINDINGS_REPORT.md](FINDINGS_REPORT.md) — Complete empirical synthesis, timing sensitivity analysis, self-audit, and Peat's best & worst calls
+- [DECISIONS.md](DECISIONS.md) — Autonomous judgment calls (`DEC-001`–`DEC-013`) and all 5 blind calibration drift audits
+- [Views/Claims Dashboard.base](Views/Claims%20Dashboard.base) · [Views/Source Priority.base](Views/Source%20Priority.base) · [Views/Unverifiable Queue.base](Views/Unverifiable%20Queue.base)
 
 ## Articles Audited (94)
 - [[Articles/Estrogen-Receptors-what-do-they-explain|Estrogen Receptors - what do they explain?]] (latest cited: `1998`, Wayback first seen: `2014-06-26`)

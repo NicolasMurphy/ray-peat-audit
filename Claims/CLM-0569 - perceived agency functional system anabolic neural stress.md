@@ -61,16 +61,16 @@ The confirmed behavioral-coping protection against stress ulcers was established
 
 ## Peat's Cited Sources
 - [[SRC-1039 - Hans (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[aging-estrogen-progesterone]]) — Author-only inline mention ('Hans Selye') without a specific publication; cannot audit citation fidelity against a specific source text.
-- [[SRC-1793 - P (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[aging-estrogen-progesterone]]) — Author/concept-only inline mention ('P. K. Anokhin') without a specific cited article or page; fidelity cannot be audited against a specific text.
-- [[SRC-2885 - F (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[adaptive-substance]]) — Author-only inline mention ('F.Z. Meerson') without a specific bibliographic reference; fidelity cannot be audited against a specific source text.
-- [[SRC-3651 - M (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[autonomic-systems]])
-- [[SRC-3652 - P (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[autonomic-systems]])
+- [[SRC-1793 - Anokhin (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[aging-estrogen-progesterone]]) — Author/concept-only inline mention ('P. K. Anokhin') without a specific cited article or page; fidelity cannot be audited against a specific text.
+- [[SRC-2885 - Meerson (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[adaptive-substance]]) — Author-only inline mention ('F.Z. Meerson') without a specific bibliographic reference; fidelity cannot be audited against a specific source text.
+- [[SRC-3651 - Merleau- (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[autonomic-systems]])
+- [[SRC-3652 - Anokhin (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[autonomic-systems]])
 - [[SRC-3653 - Ray (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[autonomic-systems]])
 - [[SRC-2884 - Ukhtomsky (1950)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[adaptive-substance]]) — 1950 Russian Collected Works volume confirmed bibliographically (metadata_only) without retrievable full text; cannot verify passage-level fidelity.
 - [[SRC-4189 - Unknown (1975)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[howdoyouknow]])
 - [[SRC-4190 - Unknown (1978)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[howdoyouknow]])
-- [[SRC-2882 - Unknown (1979)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[adaptive-substance]]) — Russian-language monograph confirmed bibliographically (metadata_only) without retrievable full text; cannot verify whether Anokhin's 1979 volume claimed cortical functional systems directly improve peripheral oxidative efficiency or shuttle amino acids from idle to active tissues.
-- [[SRC-2883 - Unknown (1989)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[adaptive-substance]]) — Proceedings book chapter confirmed bibliographically (metadata_only) without retrievable full text; fidelity cannot be directly verified.
+- [[SRC-2882 - Anokhin (1979)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[adaptive-substance]]) — Russian-language monograph confirmed bibliographically (metadata_only) without retrievable full text; cannot verify whether Anokhin's 1979 volume claimed cortical functional systems directly improve peripheral oxidative efficiency or shuttle amino acids from idle to active tissues.
+- [[SRC-2883 - Kryukov (1989)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[adaptive-substance]]) — Proceedings book chapter confirmed bibliographically (metadata_only) without retrievable full text; fidelity cannot be directly verified.
 - [[SRC-4191 - Unknown (1998)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[howdoyouknow]])
 
 ## Wording Variants & Adduced Evidence Occurrences

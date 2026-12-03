@@ -77,29 +77,29 @@ The confirmed physiological core—magnesium's role as an MgATP cofactor, natura
 - [Dominguez et al., 2023, Nutrients](https://pubmed.ncbi.nlm.nih.gov/36986033/) (PMID:36986033, DOI:10.3390/nu15061304) — `systematic_review_or_meta` / `supports_phenomenon`: Observational meta-analysis (n=119,755): lower serum Mg significantly associated with higher incident fracture risk (RR 1.58).
 
 ## Peat's Cited Sources
-- [[SRC-2788 - Unknown (1982)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[transparency-cataracts]])
-- [[SRC-2057 - Unknown (1985)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[osteoporosis]])
+- [[SRC-2788 - Hightower (1982)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[transparency-cataracts]])
+- [[SRC-2057 - Bottje (1985)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[osteoporosis]])
 - [[SRC-2787 - Avarachan (1987)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[transparency-cataracts]])
 - [[SRC-2795 - Walsh (1992)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[transparency-cataracts]])
 - [[SRC-0778 - Vachvanichsanong (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[calcium]])
-- [[SRC-2380 - Unknown (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers]])
+- [[SRC-2380 - Gunther (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers]])
 - [[SRC-2778 - Walsh (1994)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[transparency-cataracts]])
-- [[SRC-1458 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
-- [[SRC-1459 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
+- [[SRC-1458 - Alzaid (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
+- [[SRC-1459 - Bardicef (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
 - [[SRC-1460 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
-- [[SRC-2091 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[osteoporosis]])
+- [[SRC-2091 - Sojka (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[osteoporosis]])
 - [[SRC-0776 - Navarro (1997)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[calcium]])
 - [[SRC-0779 - Zofkov (1997)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[calcium]])
 - [[SRC-0777 - Rude (1999)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[calcium]])
 - [[SRC-2586 - Shechter (2000)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[ms]])
 - [[SRC-0781 - DiPolo (2002)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[calcium]])
-- [[SRC-0780 - G (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[calcium]]) — Unreferenced inline attribution to G. Jasmin; the matching 1963 Rev Can Biol record (PMID 14139803) lacks a PubMed abstract and primary full text was not retrieved, so fidelity cannot be scored directly.
-- [[SRC-2632 - Unknown (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `pending`, in [[epilepsy-progesterone]])
-- [[SRC-2617 - Unknown (1973)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[epilepsy-progesterone]])
+- [[SRC-0780 - Jasmin (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[calcium]]) — Unreferenced inline attribution to G. Jasmin; the matching 1963 Rev Can Biol record (PMID 14139803) lacks a PubMed abstract and primary full text was not retrieved, so fidelity cannot be scored directly.
+- [[SRC-2632 - Babel (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `pending`, in [[epilepsy-progesterone]])
+- [[SRC-2617 - Simonato (1973)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[epilepsy-progesterone]])
 - [[SRC-1880 - McIntosh (1989)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[estrogen-age-stress]]) — Supports neuroprotective efficacy of exogenous MgCl2 following brain-injury-induced intracellular Mg2+ decline in rats (notably ATP-MgCl2 failed), but does not test Ca-ADP complexes, hypothyroidism, aldosterone, cramping, or bone loss.
 - [[SRC-1876 - Vink (1990)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[estrogen-age-stress]]) — Supports the coupling between cellular bioenergetic state/ADP and intracellular free Mg2+ loss in rat TBI, but the intervention was an opiate antagonist (nalmefene) rather than magnesium/thyroid, and the study does not test Ca-ADP complexing, hypothyroidism, aldosterone, cramping, or bone loss.
 - [[SRC-2026 - Abraham (1990)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[estrogen-osteoporosis]]) — Provides weak non-randomized observational support for a magnesium-emphasizing multi-nutrient regimen plus HRT increasing calcaneal BMD, but did not isolate magnesium from other dietary changes and did not test Mg-ATP/Ca-ADP kinetics, hypothyroidism, or aldosterone (ironically its anti-calcium-megadosing premise also conflicts with Peat's CLM-0537).
-- [[SRC-1461 - Unknown (1995)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `tangential`, in [[diabetes]]) — Documents impaired femoral artery vasodilation (with normal arterial wall distensibility) in Type 1 diabetes; never measures or mentions magnesium, calcium antagonism, ATP/ADP complexes, calcification, or thyroid hormone.
+- [[SRC-1461 - Zenere (1995)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `tangential`, in [[diabetes]]) — Documents impaired femoral artery vasodilation (with normal arterial wall distensibility) in Type 1 diabetes; never measures or mentions magnesium, calcium antagonism, ATP/ADP complexes, calcification, or thyroid hormone.
 - [[SRC-2027 - Han (1995)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[estrogen-osteoporosis]])
 - [[SRC-1882 - Matthews (1998)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `tangential`, in [[estrogen-age-stress]]) — Supports bioenergetic neuroprotection via creatine/phosphocreatine in animal Huntington-toxin models, but never investigates magnesium, calcium antagonism, Mg-ATP/Ca-ADP complexes, hypothyroidism, aldosterone, cramps, or bone.
 

@@ -62,8 +62,8 @@ Peat's 1996–2007 assertions coincided directly with the active preclinical neu
 - [Nasre-Nasser et al., 2022, Mol Neurobiol](https://pubmed.ncbi.nlm.nih.gov/35922729/) (PMID:35922729, DOI:10.1007/s12035-022-02970-9) — `systematic_review_or_meta` / `supports_phenomenon`: Meta-analysis of 48 preclinical animal TBI studies confirming progesterone reduces brain edema (ES -1.73) and lesion size.
 
 ## Peat's Cited Sources
-- [[SRC-2651 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[epilepsy-progesterone]])
-- [[SRC-2642 - Unknown (1996)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[epilepsy-progesterone]])
+- [[SRC-2651 - Kristensen (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[epilepsy-progesterone]])
+- [[SRC-2642 - Cleland (1996)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[epilepsy-progesterone]])
 - [[SRC-0376 - Waters (1997)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[mitochondria-mortality]])
 - [[SRC-1863 - Roof (1994)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[estrogen-age-stress]]) — Supports progesterone reducing cerebral edema, secondary neuronal loss, and cognitive deficits after rat traumatic brain injury, but did not test mitochondrial function or blocking estrogen's mitochondrial effects (tested in male rats).
 - [[SRC-1868 - Roof (1994)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[estrogen-age-stress]]) — Supports preclinical neuroprotection by progesterone against rat TBI edema, lipid peroxidation, and secondary neuronal loss, but extrapolates to mitochondrial restoration and blocking estrogen's mitochondrial disruption, which Roof & Stein (1994-1997) did not test.

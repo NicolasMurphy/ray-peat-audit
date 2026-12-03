@@ -81,7 +81,7 @@ tags:
 31. [[SRC-0558 - McFate (2008)]] — McFate (2008). Pyruvate dehydrogenase complex activity controls metabolic and malignant phenotype in cancer cells. The Journal of biological chemistry.
 32. [[SRC-0590 - Mayahara (2010)]] — Mayahara (2010). Effect of Ga-Al-As laser irradiation on COX-2 and cPLA2-alpha expression in compressed human periodontal ligament cells. Lasers in surgery and medicine.
 33. [[SRC-0555 - Mazzoni (1990)]] — Mazzoni (1990). Capillary narrowing in hemorrhagic shock is rectified by hyperosmotic saline-dextran reinfusion. Circulatory shock.
-34. [[SRC-0566 - Unknown (2001)]] — Unknown (2001). Glutamine and Cancer, Medina MÃ. Journal of Nutrition.
+34. [[SRC-0566 - Medina (2001)]] — Medina (2001). Glutamine and Cancer, Medina MÃ. Journal of Nutrition.
 35. [[SRC-0561 - Meroni (2003)]] — Meroni (2003). Possible role of arachidonic acid in the regulation of lactate production in rat Sertoli cells. International journal of andrology.
 36. [[SRC-0587 - Ne (1967)]] — Ne (1967). [Increase in unsaturated fatty acids during tumor growth]. Biofizika.
 37. [[SRC-0563 - Neumann (1993)]] — Neumann (1993). Cardiac release of chemoattractants after ischaemia induced by coronary balloon angioplasty. British heart journal.
@@ -103,7 +103,7 @@ tags:
 54. [[SRC-0585 - Spector (1969)]] — Spector (1969). Influence of pH of the medium on free fatty acid utilization by isolated mammalian cells. Journal of lipid research.
 55. [[SRC-0583 - Stasinopoulos (2009)]] — Stasinopoulos (2009). Inflammation, but not hypoxia, mediated HIF-1alpha activation depends on COX-2. Cancer biology & therapy.
 58. [[SRC-0593 - Strider (2011)]] — Strider (2011). Treatment of mast cells with carbon dioxide suppresses degranulation via a novel mechanism involving repression of increased intracellular calcium levels. Allergy.
-59. [[SRC-0564 - Unknown (1962)]] — Unknown (1962). The influence of linoleum acid upon the growth of transplanted sarcoma, Sueyoshi Y and Nagao Y. Keio J Med.
+59. [[SRC-0564 - SUEYOSHI (1962)]] — SUEYOSHI (1962). The influence of linoleum acid upon the growth of transplanted sarcoma, Sueyoshi Y and Nagao Y. Keio J Med.
 60. [[SRC-0586 - Suzuki (1962)]] — Suzuki (1962). Studies on the linoleum acid contents in the phospholipids of the sarcoma, Sueyoshi Y and Nagao Y. Comp Biochem Physiol C Pharmacol Toxicol Endocrinol. 1996 Jun;114(2): 105-12. Effect of testosterone on carbonic anhydrase and MG(2+)-dependent HCO3-stimulated ATPase activities in rat kidney: comparison with estradiol effect. Med.
 61. [[SRC-0603 - Takeuchi (1991)]] — Takeuchi (1991). A possible mechanism of mitochondrial dysfunction during cerebral ischemia: inhibition of mitochondrial respiration activity by arachidonic acid. Archives of biochemistry and biophysics.
 62. [[SRC-0570 - Tasevska (2012)]] — Tasevska (2012). Sugars in diet and risk of cancer in the NIH-AARP Diet and Health Study. International journal of cancer.

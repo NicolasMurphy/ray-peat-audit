@@ -70,7 +70,7 @@ Peat advanced this composite CO2–platelet–pulmonary-IDO thesis in 2000–200
 
 ## Peat's Cited Sources
 - [[SRC-0267 - Kelly (1995)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `tangential`, in [[thyroid-insanities]]) — Shows that lesioning central serotonergic terminals augments hypercapnic cerebral vasodilation in rats (implying central 5-HT restrains CO2-driven vasodilation), but never tests whether CO2 inhibits serotonin release, whether hypocapnia triggers platelet serotonin release, or whether CO2 supports pulmonary endothelial IDO serotonin clearance.
-- [[SRC-2585 - Unknown (1996)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `tangential`, in [[ms]]) — Documents hyperventilation-induced hemoconcentration and enhanced transcapillary fluorescein diffusion in healthy men while explicitly stating the mechanism is unknown; never measures serotonin, histamine, platelet degranulation, or pulmonary endothelial serotonin clearance.
+- [[SRC-2585 - Steurer (1996)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `tangential`, in [[ms]]) — Documents hyperventilation-induced hemoconcentration and enhanced transcapillary fluorescein diffusion in healthy men while explicitly stating the mechanism is unknown; never measures serotonin, histamine, platelet degranulation, or pulmonary endothelial serotonin clearance.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions

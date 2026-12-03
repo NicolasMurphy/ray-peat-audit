@@ -64,7 +64,7 @@ Peat's 1999–2007 essays drew directly on 1992–1996 rodent and male-human HPA
 - [Speiser et al., 2018, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/30272171/) (PMID:30272171, DOI:10.1210/jc.2018-01865) — `regulator_document` / `refutes_phenomenon`: Endocrine Society Clinical Practice Guideline on congenital adrenal hyperplasia caused by inherited CYP21A2 21-hydroxylase deficiency.
 
 ## Peat's Cited Sources
-- [[SRC-3057 - A (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[immunodeficiency]])
+- [[SRC-3057 - Soderwall (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[immunodeficiency]])
 - [[SRC-1834 - Viau (1991)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-age-stress]])
 - [[SRC-1824 - Burgess (1992)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `supports`, in [[estrogen-age-stress]]) — Directly supports chronic estradiol amplifying stress-induced corticosterone/ACTH and impairing glucocorticoid-receptor slow negative feedback in ovariectomized rats (does not test human brain aging, free fatty acids, PCOS, CAH, or Cushing's disease).
 - [[SRC-1830 - Spinedi (1992)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-age-stress]])

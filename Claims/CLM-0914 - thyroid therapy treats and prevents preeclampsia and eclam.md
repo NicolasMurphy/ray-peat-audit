@@ -60,7 +60,7 @@ Although modern cohort meta-analyses confirmed a modest observational link betwe
 
 ## Peat's Cited Sources
 - [[SRC-3109 - Broda (nd)]] (`explicitly_cited`, retrieval: `unretrievable`, fidelity: `unretrievable`, in [[eclampsia]]) — No verifiable primary clinical dataset or peer-reviewed publication by Broda Barnes documenting >2,000 deliveries with zero preeclampsia exists in PubMed or indexed clinical literature.
-- [[SRC-3107 - H (1904)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[eclampsia]]) — PubMed confirms metadata for Nicholson's 1904 single-case report ('A Case of Puerperal Eclampsia, Treated by Large Doses of Thyroid Extract', PMID 29612017), but neither abstract nor full text could be retrieved.
+- [[SRC-3107 - Nicholson (1904)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[eclampsia]]) — PubMed confirms metadata for Nicholson's 1904 single-case report ('A Case of Puerperal Eclampsia, Treated by Large Doses of Thyroid Extract', PMID 29612017), but neither abstract nor full text could be retrieved.
 - [[SRC-3108 - Barczi (1929)]] (`explicitly_cited`, retrieval: `unretrievable`, fidelity: `unretrievable`, in [[eclampsia]]) — No primary 1929 Budapest publication by Barczi on thyroid therapy in eclampsia could be located in PubMed or web archives.
 
 ## Wording Variants & Adduced Evidence Occurrences

@@ -64,31 +64,31 @@ tags:
 7. [[SRC-1383 - Chan (1978)]] — Chan (1978). Uncoupling activity of endogenous free fatty acids in rat liver mitochondria. Canadian journal of biochemistry.
 8. [[SRC-1178 - Chan (1980)]] — Chan (1980). Transient formation of superoxide radicals in polyunsaturated fatty acid-induced brain swelling. Journal of neurochemistry.
 9. [[SRC-1378 - Clejan (1986)]] — Clejan (1986). Effect of growth hormone on fatty acid oxidation: growth hormone increases the activity of 2,4-dienoyl-CoA reductase in mitochondria. Archives of biochemistry and biophysics.
-10. [[SRC-1355 - Unknown (1995)]] — Unknown (1995). V. Coiro, et al., "Low-dose ovine corticotropin-releasing hormone stimulation test in diabetes mellitus with or without neuropathy," Metabol.
+10. [[SRC-1355 - Coiro (1995)]] — Coiro (1995). V. Coiro, et al., "Low-dose ovine corticotropin-releasing hormone stimulation test in diabetes mellitus with or without neuropathy," Metabol.
 11. [[SRC-1409 - De (2002)]] — De (2002). Inhibition of glutamate release via recovery of ATP levels accounts for a neuroprotective effect of aspirin in rat cortical neurons exposed to oxygen-glucose deprivation. Stroke.
 12. [[SRC-1397 - Dobbins (2002)]] — Dobbins (2002). The composition of dietary fat directly influences glucose-stimulated insulin secretion in rats. Diabetes.
-13. [[SRC-1376 - Unknown (1995)]] — Unknown (1995). C. Douillet and M. Ciavatti, "Effect of vitamin E treatment on tissue fatty acids and cholesterol content in experimental diabetes," J. Nutr.
+13. [[SRC-1376 - Douillet (1995)]] — Douillet (1995). C. Douillet and M. Ciavatti, "Effect of vitamin E treatment on tissue fatty acids and cholesterol content in experimental diabetes," J. Nutr.
 14. [[SRC-1399 - Dullaart (1992)]] — Dullaart (1992). Long-term effects of linoleic-acid-enriched diet on albuminuria and lipid levels in type 1 (insulin-dependent) diabetic patients with elevated urinary albumin excretion. Diabetologia.
 15. [[SRC-1372 - Fu (1996)]] — Fu (1996). The advanced glycation end product, Nepsilon-(carboxymethyl)lysine, is a product of both lipid peroxidation and glycoxidation reactions. The Journal of biological chemistry.
 16. [[SRC-1364 - Georgopoulos (2000)]] — Georgopoulos (2000). A high carbohydrate versus a high monounsaturated fatty acid diet lowers the atherogenic potential of big VLDL particles in patients with type 1 diabetes. The Journal of nutrition.
-17. [[SRC-1395 - Unknown (1995)]] — Unknown (1995). J. Girard, "Role of free fatty acids in insulin resistance of subjects with non-insulin-dependent diabetes," Diabetes Metab. 21(2), 79-88, 1.
+17. [[SRC-1395 - Girard (1995)]] — Girard (1995). J. Girard, "Role of free fatty acids in insulin resistance of subjects with non-insulin-dependent diabetes," Diabetes Metab. 21(2), 79-88, 1.
 18. [[SRC-1384 - Glauber (1988)]] — Glauber (1988). Adverse metabolic effect of omega-3 fatty acids in non-insulin-dependent diabetes mellitus. Annals of internal medicine.
-19. [[SRC-1368 - Unknown (1995)]] — Unknown (1995). A. Golay, et al., "Effect of lipid oxidation on the regulation of glucose utilization in obese patients," Acta Diabetologica 32(1), 44-48, 1.
+19. [[SRC-1368 - Golay (1995)]] — Golay (1995). A. Golay, et al., "Effect of lipid oxidation on the regulation of glucose utilization in obese patients," Acta Diabetologica 32(1), 44-48, 1.
 22. [[SRC-1398 - Gravena (2002)]] — Gravena (2002). Acute effects of fatty acids on insulin secretion from rat and human islets of Langerhans. The Journal of endocrinology.
 23. [[SRC-1377 - Grynberg (2001)]] — Grynberg (2001). [Modifications in myocardial energy metabolism in diabetic patients]]. Diabetes & metabolism.
 24. [[SRC-1393 - Hammes (1996)]] — Hammes (1996). Acceleration of experimental diabetic retinopathy in the rat by omega-3 fatty acids. Diabetologia.
 26. [[SRC-1396 - Hazinski (1975)]] — Hazinski (1975). Adipose tissue metabolism in essential fatty acid deficienty. Effects of prostaglandin e1, epinephrine, and ACTH. Nutrition and metabolism.
 27. [[SRC-1179 - Hillered (1989)]] — Hillered (1989). Brain mitochondrial swelling induced by arachidonic acid and other long chain free fatty acids. Journal of neuroscience research.
 28. [[SRC-1173 - Hillered (1988)]] — Hillered (1988). Role of arachidonic acid and other free fatty acids in mitochondrial dysfunction in brain ischemia. Journal of neuroscience research.
-29. [[SRC-1361 - Unknown (1947)]] — Unknown (1947). B. A. Houssay and C. Martinez, "Experimental diabetes and diet," Science 105, 548-549, 1947. [Mortality was zero on the high coconut oil die.
-30. [[SRC-1362 - Unknown (1947)]] — Unknown (1947). B. A. Houssay, et al., "Accion de la administracion prolongada de glucosa sobre la diabetes de la rata," Rev. Soc. argent. de biol. 23, 288-.
-31. [[SRC-1385 - Unknown (1995)]] — Unknown (1995). S. Ikemoto, et al., "High fat diet-induced hyperglycemia: Prevention by low level expression of a glucose transporter (GLUT4) minigene in tr.
-33. [[SRC-1400 - Unknown (1995)]] — Unknown (1995). J. S. Jensen, et al., "Microalbuminuria reflects a generalized transvascular albumin leakiness in clinically healthy subjects," Clin. Sci. 8.
+29. [[SRC-1361 - Houssay (1947)]] — Houssay (1947). B. A. Houssay and C. Martinez, "Experimental diabetes and diet," Science 105, 548-549, 1947. [Mortality was zero on the high coconut oil die.
+30. [[SRC-1362 - Houssay (1947)]] — Houssay (1947). B. A. Houssay, et al., "Accion de la administracion prolongada de glucosa sobre la diabetes de la rata," Rev. Soc. argent. de biol. 23, 288-.
+31. [[SRC-1385 - Ikemoto (1995)]] — Ikemoto (1995). S. Ikemoto, et al., "High fat diet-induced hyperglycemia: Prevention by low level expression of a glucose transporter (GLUT4) minigene in tr.
+33. [[SRC-1400 - Jensen (1995)]] — Jensen (1995). J. S. Jensen, et al., "Microalbuminuria reflects a generalized transvascular albumin leakiness in clinically healthy subjects," Clin. Sci. 8.
 34. [[SRC-1404 - Kabadi (1984)]] — Kabadi (1984). Low triiodothyronine and raised reverse triiodothyronine levels in patients over fifty years of age who have type II diabetes mellitus: influence of metabolic control, not age. Journal of the American Geriatrics Society.
 35. [[SRC-1155 - Klein (1989)]] — Klein (1989). The effect of fatty acids on the vulnerability of lymphocytes to cortisol. Metabolism: clinical and experimental.
 36. [[SRC-1386 - Kuwashima (1978)]] — Kuwashima (1978). Relationship between cerebral energy failure and free fatty acid accumulation following prolonged brain ischemia. Japanese journal of pharmacology.
 37. [[SRC-1406 - Kodentsova (1992)]] — Kodentsova (1992). [Effect of protein content in rat diet on water-soluble vitamin metabolism in streptozotocin-induced diabetes]. Problemy endokrinologii.
-38. [[SRC-1356 - Unknown (1995)]] — Unknown (1995). M. Kusunoki, et al., "Amelioration of high fat feeding-induced insulin resistance in skeletal muscle with the antiglucocorticoid RU486," Dia.
+38. [[SRC-1356 - Kusunoki (1995)]] — Kusunoki (1995). M. Kusunoki, et al., "Amelioration of high fat feeding-induced insulin resistance in skeletal muscle with the antiglucocorticoid RU486," Dia.
 39. [[SRC-1379 - Laugero (2001)]] — Laugero (2001). A new perspective on glucocorticoid feedback: relation to stress, carbohydrate feeding and feeling better. Journal of neuroendocrinology.
 40. [[SRC-1380 - Laugero (2001)]] — Laugero (2001). Sucrose ingestion normalizes central expression of corticotropin-releasing-factor messenger ribonucleic acid and energy balance in adrenalectomized rats: a glucocorticoid-metabolic-brain axis?. Endocrinology.
 43. [[SRC-0641 - Macor (1990)]] — Macor (1990). [Postprandial thermogenesis and obesity: effects of glucose and fructose]. Minerva endocrinologica.

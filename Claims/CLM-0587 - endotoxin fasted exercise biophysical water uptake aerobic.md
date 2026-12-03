@@ -74,8 +74,8 @@ Peat's 1995–2005 assertions directly drew on published primary studies from 19
 - [[SRC-3769 - Kujawa (1989)]] (`bibliography_inferred`, retrieval: `metadata_only`, fidelity: `pending`, in [[carrageenan]])
 - [[SRC-3768 - Ogata (1991)]] (`bibliography_inferred`, retrieval: `full_text`, fidelity: `pending`, in [[carrageenan]])
 - [[SRC-3772 - Stadler (1991)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[carrageenan]])
-- [[SRC-2393 - Unknown (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers]])
-- [[SRC-2127 - Unknown (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[coronaryprogesterone]])
+- [[SRC-2393 - Autore (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers]])
+- [[SRC-2127 - Boczkowski (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[coronaryprogesterone]])
 - [[SRC-3891 - Tiihonen (2008)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cascara-energy-cancer-fda-laxative-abuse]])
 - [[SRC-1018 - B (1995)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[lactate]]) — Supports high-dose LPS inhibition of hepatic glucuronidation of p-nitrophenol via eicosanoid intercellular signaling in perfused mouse liver (with sulfation preserved), but did not measure estrogen glucuronidation or circulating estrogen accumulation, nor biophysical excitation or mitochondrial poisoning.
 - [[SRC-0901 - Simon (1998)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `tangential`, in [[rosacea-inflammation-aging]]) — Tested direct glucocorticoid effects on isolated rat kidney mitochondrial Complex IV—not bacterial endotoxin, gut absorption, cellular water uptake, NO, glycolysis, or hepatic estrogen glucuronidation—and actually ruled out direct glucocorticoid effects on mitochondrial swelling or Ca2+ fluxes.
@@ -84,7 +84,7 @@ Peat's 1995–2005 assertions directly drew on published primary studies from 19
 - [[SRC-1019 - Bundgaard (2003)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `contradicts/mechanism`, in [[lactate]]) — Directly supports the phenomenon that IV endotoxin elicits an epinephrine surge and raises aerobic blood lactate in healthy humans without hypoxia, but contradicts CLM-0587's mitochondrial-poisoning mechanism: Bundgaard et al. specifically attributed the aerobic glycolysis/lactate surge to catecholamine-driven acceleration of skeletal muscle Na+-K+-ATPase ATP turnover rather than mitochondrial respiratory poisoning.
 - [[SRC-3560 - Kendall (2004)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[rosacea-inflammation-aging]])
 - [[SRC-3561 - Levy (2007)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[rosacea-inflammation-aging]])
-- [[SRC-1016 - Unknown (2008)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[lactate]]) — PAPER SUBSEQUENTLY RETRACTED (Eur J Pharmacol 2025, PMID 39676001). Even prior to retraction, it tested high-dose i.p. LPS shock (20 mg/kg) causing canonical TLR-4/NF-kappaB/iNOS organ edema—not fasting/exercise gut translocation, estrogen-like biophysical excitation, or hepatic glucuronidation blockade—and found sucrose ineffective.
+- [[SRC-1016 - Minutoli (2008)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[lactate]]) — PAPER SUBSEQUENTLY RETRACTED (Eur J Pharmacol 2025, PMID 39676001). Even prior to retraction, it tested high-dose i.p. LPS shock (20 mg/kg) causing canonical TLR-4/NF-kappaB/iNOS organ edema—not fasting/exercise gut translocation, estrogen-like biophysical excitation, or hepatic glucuronidation blockade—and found sucrose ineffective.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions

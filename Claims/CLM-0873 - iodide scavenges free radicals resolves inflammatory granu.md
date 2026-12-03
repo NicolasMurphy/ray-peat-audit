@@ -57,7 +57,7 @@ Peat wrote this in transparency-cataracts (1997-2007, Wayback 2007-12-29), citin
 - [Liu et al., 2017, Lancet](https://pubmed.ncbi.nlm.nih.gov/28242111/) (PMID:28242111, DOI:10.1016/S0140-6736(17)30544-5) — `systematic_review_or_meta` / `refutes_phenomenon`: Confirms surgery remains the sole proven treatment for human cataracts, with no established clinical role for systemic or topical iodide.
 
 ## Peat's Cited Sources
-- [[SRC-2785 - Unknown (1991)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `supports`, in [[transparency-cataracts]]) — Directly supports Peat's specific adduced statement that oral iodide delayed cataract progression in experimental Emory mice and the authors' discussion of OH-radical scavenging. Scope note: provides zero evidence for human cataract prevention/reversal or for Peat's broad systemic claims regarding cancer, arteriosclerosis, tuberculosis, or endotoxin.
+- [[SRC-2785 - Buchberger (1991)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `supports`, in [[transparency-cataracts]]) — Directly supports Peat's specific adduced statement that oral iodide delayed cataract progression in experimental Emory mice and the authors' discussion of OH-radical scavenging. Scope note: provides zero evidence for human cataract prevention/reversal or for Peat's broad systemic claims regarding cancer, arteriosclerosis, tuberculosis, or endotoxin.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions

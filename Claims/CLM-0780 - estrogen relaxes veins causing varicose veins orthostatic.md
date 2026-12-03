@@ -67,7 +67,7 @@ Before Peat's June 2006 Wayback-verified essay, clinical vascular research had a
 
 ## Peat's Cited Sources
 - [[SRC-3569 - Lanari (1985)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[rosacea-inflammation-aging]])
-- [[SRC-2101 - Unknown (1997)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[coronaryprogesterone]])
+- [[SRC-2101 - Ferrara (1997)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[coronaryprogesterone]])
 - [[SRC-2107 - Hulley (1998)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[coronaryprogesterone]])
 - [[SRC-2174 - Schuller-Petrovic (1997)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[heart-hormones]])
 - [[SRC-2168 - Abd-El-Aleem (2000)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[heart-hormones]]) — Documents upregulated NOS/iNOS and arginase in chronic venous leg ulcer biopsies; contains zero data on estrogen, progesterone, venous smooth-muscle tone, orthostatic hypotension/POTS, or venous thrombosis.

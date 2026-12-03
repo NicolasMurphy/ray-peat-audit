@@ -80,4 +80,4 @@ tags:
 33. [[SRC-2299 - Wey (1993)]] — Wey (1993). Essential fatty acid deficiency in cultured human keratinocytes attenuates toxicity due to lipid peroxidation. Toxicology and applied pharmacology.
 34. [[SRC-3866 - Yam (1997)]] — Yam (1997). Subcutaneous, omentum and tumor fatty acid composition, and serum insulin status in patients with benign or cancerous ovarian or endometrial tumors. Do tumors preferentially utilize polyunsaturated fatty acids?. Cancer letters.
 35. [[SRC-3851 - Unknown (1998)]] — Unknown (1998). AC Chan, J. of Nutrition, 1998 "The response-to-injury hypothesis explains atherosclerosis as a chronic inflammatory response to injury of t.
-36. [[SRC-3883 - Unknown (1994)]] — Unknown (1994). 6: Early Hum Dev 1994 Nov 18;39(3):177-88 Vitamin A and related essential nutrients in cord blood: relationships with anthropometric measure.
+36. [[SRC-3883 - Ghebremeskel (1994)]] — Ghebremeskel (1994). 6: Early Hum Dev 1994 Nov 18;39(3):177-88 Vitamin A and related essential nutrients in cord blood: relationships with anthropometric measure.

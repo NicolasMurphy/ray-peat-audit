@@ -42,18 +42,18 @@ tags:
 - [[CLM-0818 - noble gases camphor adamantane amantadine structure water]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
 
 ## Bibliography
-5. [[SRC-2372 - Unknown (1970)]] — Unknown (1970). A. I. Zotin, "Aging and rejuvenation from the standpoint of the thermodynamics of irreversible processes," Priroda 9, 49-55, 1970. [The proc.
-9. [[SRC-2387 - Unknown (1994)]] — Unknown (1994). J. W. Olney, "Excitotoxins in foods," Neurotoxicology 15(3), 535-544, 1994. "The most frequently encountered food excitotoxin is glutamate w.
-10. [[SRC-2389 - Unknown (1994)]] — Unknown (1994). K. Savolainen, et al., "Phosphoinositide second messengers in cholinergic excitotoxicity," Neurotoxicology 15(3), 493-502, 1994. "Acetylchol.
+5. [[SRC-2372 - Zotin (1970)]] — Zotin (1970). A. I. Zotin, "Aging and rejuvenation from the standpoint of the thermodynamics of irreversible processes," Priroda 9, 49-55, 1970. [The proc.
+9. [[SRC-2387 - Olney (1994)]] — Olney (1994). J. W. Olney, "Excitotoxins in foods," Neurotoxicology 15(3), 535-544, 1994. "The most frequently encountered food excitotoxin is glutamate w.
+10. [[SRC-2389 - Savolainen (1994)]] — Savolainen (1994). K. Savolainen, et al., "Phosphoinositide second messengers in cholinergic excitotoxicity," Neurotoxicology 15(3), 493-502, 1994. "Acetylchol.
 12. [[SRC-2386 - Unknown (1970)]] — Unknown (1970). Ye. Sadovskiy, "For the prolongation of human life," Sovetskaya Belorussiya 23, page 4, Dec. 1970. "...the accumulation of metals in the org.
-13. [[SRC-2390 - Unknown (1981)]] — Unknown (1981). Cerebral ischemia (and several other imbalances, relating to steroid regulation, shock) might be relieved by naloxone: D. S. Baskin and Y. H.
-15. [[SRC-2365 - Unknown (1995)]] — Unknown (1995). M. Martinez, et al., "Glucose deprivation increases aspartic acid release from synaptosomes of aged mice," Brain Res. 673(1), 149-152, 1995.
-23. [[SRC-2394 - Unknown (1994)]] — Unknown (1994). S. Miller and J. M. Wehner, "Cholesterol treatment facilitates spatial learning performance in DBA/2Ibg mice," Pharmacology Biochemistry and.
-25. [[SRC-2380 - Unknown (1994)]] — Unknown (1994). T. Gunther and V. Hollriegl, "Increased protein oxidation by magnesium deficiency and vitamin E depletion," Magnesium-Bull. 16(3), 101-103,.
-29. [[SRC-2366 - Unknown (1978)]] — Unknown (1978). P. H. Chan and R. A. Fishman, "Brain edema: Induction in cortical slices by polyunsaturated fatty acids," Science 201, 358-369, 1978. "This.
-30. [[SRC-2367 - Unknown (1995)]] — Unknown (1995). R. C. Vannucci, et al., "Carbon dioxide protects the perinatal brain from hypoxic-ischemic damage: An experimental study in the immature rat.
-35. [[SRC-2388 - Unknown (1995)]] — Unknown (1995). M. Warner and J. A. Gustafsson, "Cytochrome P450 in the brain: Neuroendocrine functions," Front Neuroendocrinol 16(3), 224-236, 1995. [Discu.
-36. [[SRC-2396 - Unknown (1995)]] — Unknown (1995). P. Robel, et al., "Biosynthesis and assay of neurosteroids in rats and mice: Functional correlates," J. Steroid Biochem. Mol. Biol. 53(1-6),.
-38. [[SRC-2395 - Unknown (1995)]] — Unknown (1995). G. S. Roth, et al., "Membrane alterations as causes of impaired signal transduction in Alzheimer's disease and aging," Trends Neurosci. 18,.
-40. [[SRC-2364 - Unknown (1994)]] — Unknown (1994). S.Y. Tan and M. B. Pepys, "Amyloidosis," Histopathology 25(5), 403-414, 1994. "...abnormal protein fibrils which are derived from different.
-42. [[SRC-2393 - Unknown (1994)]] — Unknown (1994). G. Autore, et al., "Essential fatty acid-deficient diet modifies PAF levels in stomach and duodenum of endotoxin-treated rats," J. Lipid Med.
+13. [[SRC-2390 - Baskin (1981)]] — Baskin (1981). Cerebral ischemia (and several other imbalances, relating to steroid regulation, shock) might be relieved by naloxone: D. S. Baskin and Y. H.
+15. [[SRC-2365 - Martínez (1995)]] — Martínez (1995). M. Martinez, et al., "Glucose deprivation increases aspartic acid release from synaptosomes of aged mice," Brain Res. 673(1), 149-152, 1995.
+23. [[SRC-2394 - Miller (1994)]] — Miller (1994). S. Miller and J. M. Wehner, "Cholesterol treatment facilitates spatial learning performance in DBA/2Ibg mice," Pharmacology Biochemistry and.
+25. [[SRC-2380 - Gunther (1994)]] — Gunther (1994). T. Gunther and V. Hollriegl, "Increased protein oxidation by magnesium deficiency and vitamin E depletion," Magnesium-Bull. 16(3), 101-103,.
+29. [[SRC-2366 - Chan (1978)]] — Chan (1978). P. H. Chan and R. A. Fishman, "Brain edema: Induction in cortical slices by polyunsaturated fatty acids," Science 201, 358-369, 1978. "This.
+30. [[SRC-2367 - Vannucci (1995)]] — Vannucci (1995). R. C. Vannucci, et al., "Carbon dioxide protects the perinatal brain from hypoxic-ischemic damage: An experimental study in the immature rat.
+35. [[SRC-2388 - Warner (1995)]] — Warner (1995). M. Warner and J. A. Gustafsson, "Cytochrome P450 in the brain: Neuroendocrine functions," Front Neuroendocrinol 16(3), 224-236, 1995. [Discu.
+36. [[SRC-2396 - Robel (1995)]] — Robel (1995). P. Robel, et al., "Biosynthesis and assay of neurosteroids in rats and mice: Functional correlates," J. Steroid Biochem. Mol. Biol. 53(1-6),.
+38. [[SRC-2395 - Roth (1995)]] — Roth (1995). G. S. Roth, et al., "Membrane alterations as causes of impaired signal transduction in Alzheimer's disease and aging," Trends Neurosci. 18,.
+40. [[SRC-2364 - Tan (1994)]] — Tan (1994). S.Y. Tan and M. B. Pepys, "Amyloidosis," Histopathology 25(5), 403-414, 1994. "...abnormal protein fibrils which are derived from different.
+42. [[SRC-2393 - Autore (1994)]] — Autore (1994). G. Autore, et al., "Essential fatty acid-deficient diet modifies PAF levels in stomach and duodenum of endotoxin-treated rats," J. Lipid Med.

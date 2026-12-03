@@ -71,16 +71,16 @@ Catalytic low-dose fructose enhancement of human OGTT glucose tolerance was publ
 - [[SRC-1367 - Tappy (1993)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
 - [[SRC-1364 - Georgopoulos (2000)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
 - [[SRC-1365 - Moore (2000)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
-- [[SRC-1310 - M (1857)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[glucose-sucrose-diabetes]])
+- [[SRC-1310 - Piorry (1857)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[glucose-sucrose-diabetes]])
 - [[SRC-1311 - Thomas (1857)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[glucose-sucrose-diabetes]])
 - [[SRC-1309 - Unknown (1858)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[glucose-sucrose-diabetes]])
-- [[SRC-0619 - P (1864)]] (`explicitly_cited`, retrieval: `unretrievable`, fidelity: `unretrievable`, in [[sugar-issues]]) — Peat supplies no journal, title, or primary citation for 'P. A. Piorry (1864)' and no primary digitized text or PubMed record could be retrieved.
+- [[SRC-0619 - Piorry (1864)]] (`explicitly_cited`, retrieval: `unretrievable`, fidelity: `unretrievable`, in [[sugar-issues]]) — Peat supplies no journal, title, or primary citation for 'P. A. Piorry (1864)' and no primary digitized text or PubMed record could be retrieved.
 - [[SRC-0620 - Dr (1867)]] (`explicitly_cited`, retrieval: `unretrievable`, fidelity: `unretrievable`, in [[sugar-issues]]) — Peat cites 'Dr. William Budd (1867)' without bibliographic details (likely a date typo for his 1857/1858 Braithwaite Retrospect case); no primary text or PubMed/PMC record was retrievable.
-- [[SRC-0621 - E (1874)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[sugar-issues]]) — Only historical catalog metadata for Kulz's 1874 Marburg monograph could be confirmed; no primary abstract or verifiable clinical text was retrieved.
-- [[SRC-1361 - Unknown (1947)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[glycemia]])
-- [[SRC-1361 - Unknown (1947)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[diabetes]])
-- [[SRC-1362 - Unknown (1947)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
-- [[SRC-1362 - Unknown (1947)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
+- [[SRC-0621 - Kulz (1874)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[sugar-issues]]) — Only historical catalog metadata for Kulz's 1874 Marburg monograph could be confirmed; no primary abstract or verifiable clinical text was retrieved.
+- [[SRC-1361 - Houssay (1947)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[glycemia]])
+- [[SRC-1361 - Houssay (1947)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[diabetes]])
+- [[SRC-1362 - Houssay (1947)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
+- [[SRC-1362 - Houssay (1947)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
 - [[SRC-0622 - Shibata (1987)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `tangential`, in [[sugar-issues]]) — Linked to CLM-0486 because Peat's sugar-issues bibliography ref 18 concatenated Shibata & Bukowiecki (1987) with Shiota et al. (2005, which Peat cited inline for intraportal fructose increasing net hepatic glucose uptake in dogs). Shibata (1987) examined acute sucrose-overfeeding thermogenesis in healthy rats and did not evaluate diabetes or glucose tolerance.
 - [[SRC-2163 - Rupp (1988)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[heart-hormones]])
 - [[SRC-2162 - Rupp (1989)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[heart-hormones]])

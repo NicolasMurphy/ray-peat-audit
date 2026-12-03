@@ -61,9 +61,9 @@ Well before Peat's 2010–2011 essay (Wayback 2011-02-25), peer-reviewed history
 - [Berestova et al., 2024, Arkh Patol](https://pubmed.ncbi.nlm.nih.gov/38881009/) (PMID:38881009, DOI:10.17116/patol20248603174) — `primary_literature` / `supports_phenomenon`: Confirms I. M. Sechenov's 1863 classic Reflexes of the Brain as the foundational text of the Russian physiological reflex school.
 
 ## Peat's Cited Sources
-- [[SRC-4186 - J (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[howdoyouknow]]) — Adversarial bare-author reference to J. B. Watson with no specific work cited and metadata-only retrieval (DOI 10.1037/h0074428); primary texts not extracted directly.
+- [[SRC-4186 - Watson (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[howdoyouknow]]) — Adversarial bare-author reference to J. B. Watson with no specific work cited and metadata-only retrieval (DOI 10.1037/h0074428); primary texts not extracted directly.
 - [[SRC-4187 - Ivan (nd)]] (`explicitly_cited`, retrieval: `unretrievable`, fidelity: `unretrievable`, in [[howdoyouknow]]) — Peat cites only the name 'Pavlov' with no specific lecture, book, year, or passage, preventing direct primary-source fidelity verification.
-- [[SRC-4188 - I (1863)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[howdoyouknow]]) — Bibliographic identity of Sechenov's 1863 Reflexes of the Brain is confirmed via secondary PubMed scholarship, but the primary 1863 text was not retrieved verbatim to audit Peat's specific attribution of the orienting reflex.
+- [[SRC-4188 - Sechenov (1863)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[howdoyouknow]]) — Bibliographic identity of Sechenov's 1863 Reflexes of the Brain is confirmed via secondary PubMed scholarship, but the primary 1863 text was not retrieved verbatim to audit Peat's specific attribution of the orienting reflex.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions

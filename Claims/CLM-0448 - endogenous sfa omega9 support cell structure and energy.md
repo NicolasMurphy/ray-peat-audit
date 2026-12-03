@@ -73,23 +73,23 @@ The strict mammalian requirement for dietary polyunsaturated essential fatty aci
 ## Peat's Cited Sources
 - [[SRC-1559 - Unknown (1984)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsuitablefats]])
 - [[SRC-1524 - Unknown (1987)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsuitablefats]])
-- [[SRC-1376 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
+- [[SRC-1376 - Douillet (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
 - [[SRC-1195 - Cleland (1996)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[unsaturatedfats]])
 - [[SRC-1488 - Yoshida (2003)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
 - [[SRC-1487 - McAmis (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
 - [[SRC-1474 - Unknown (1929)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `pending`, in [[unsaturatedfats]])
 - [[SRC-1475 - Unknown (1930)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `pending`, in [[unsaturatedfats]])
-- [[SRC-1581 - M (1948)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturated-oils]])
+- [[SRC-1581 - Hanke (1948)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturated-oils]])
 - [[SRC-0459 - Awad (1976)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[fats-functions-malfunctions]]) — Partially supports Peat's narrow adduced detail that nuclear saturated fatty acids and chromatin phospholipids resisted dietary coconut-vs-sunflower shifts in murine tumor cells (while omitting that chromatin-associated triglycerides and cholesterol esters WERE altered by diet), and provides no evidence that normal mammalian cells do not require dietary PUFAs.
 - [[SRC-0456 - B (1978)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[fats-functions-malfunctions]]) — Supports Peat's adduced background detail that tumor cell nuclei and chromatin contain neutral lipids (especially cholesterol esters), but provides no evidence on endogenous fatty acid synthesis, dietary PUFA dispensability, gene regulation, or mitochondrial bioenergetics.
 - [[SRC-0461 - Masuzawa (1984)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[fats-functions-malfunctions]]) — Supports Peat's narrow adduced detail of a ~5-hour turnover time for rat brain ethanolamine plasmalogens, while omitting Masuzawa's major biochemical finding that >65% of these brain lipids consist of tetraene, pentaene, and hexaene PUFAs (arachidonic acid/DHA) with the highest synthesis rate constants for hexaene and tetraene species—undercutting Peat's broader thesis that dietary PUFAs are unnecessary.
-- [[SRC-2267 - Unknown (1986)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[oils-in-context]])
+- [[SRC-2267 - Black (1986)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[oils-in-context]])
 - [[SRC-0462 - Vance (1990)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[fats-functions-malfunctions]]) — Supports Peat's parenthetical adduced detail that liver-secreted lipoproteins contain ethanolamine plasmalogen, but provides no evidence regarding endogenous fatty acid synthesis without dietary PUFAs, nuclear lipids, or mitochondrial energy.
 - [[SRC-2809 - Al (1990)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[regeneration-degeneration]])
 - [[SRC-0458 - Shogomori (1993)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `misrepresents`, in [[fats-functions-malfunctions]]) — Peat cites Shogomori et al. (1993) to claim phospholipids associate with the cytoskeleton 'rather than in membranes'; in reality, the study examined M5 ganglioside (a glycosphingolipid, not a phospholipid) in sea urchin eggs and explicitly localized it to intracellular endoplasmic reticulum membranes and vesicles around the mitotic spindle, with zero evidence on mammalian PUFA dispensability.
 - [[SRC-2299 - Wey (1993)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[fats-degeneration3]])
 - [[SRC-0457 - Irvine (2002)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[fats-functions-malfunctions]]) — Supports Peat's adduced detail that intranuclear phospholipids participate in cell-cycle and nuclear signaling, but provides no support for Peat's core thesis that mammalian cells synthesize all required lipids without needing dietary PUFAs.
-- [[SRC-0460 - Unknown (2004)]] (`explicitly_cited`, retrieval: `unretrievable`, fidelity: `unretrievable`, in [[fats-functions-malfunctions]]) — Unpublished SfN 2004 conference poster abstract could not be retrieved in PubMed, OpenAlex, or web archives outside Peat's own article.
+- [[SRC-0460 - Simkins (2004)]] (`explicitly_cited`, retrieval: `unretrievable`, fidelity: `unretrievable`, in [[fats-functions-malfunctions]]) — Unpublished SfN 2004 conference poster abstract could not be retrieved in PubMed, OpenAlex, or web archives outside Peat's own article.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions

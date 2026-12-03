@@ -64,7 +64,7 @@ By 1995–2001—more than a decade before Peat's 2011–2013 assertion—pulmon
 - [Collada et al., 2025, Chem Phys Lipids](https://pubmed.ncbi.nlm.nih.gov/39581437/) (PMID:39581437, DOI:10.1016/j.chemphyslip.2024.105459) — `primary_literature` / `refutes_mechanism`: Updated biophysical review showing alveolar surfactant films are dynamic multi-lipid reservoirs orchestrated by hydrophobic proteins SP-B and SP-C.
 
 ## Peat's Cited Sources
-- [[SRC-2267 - Unknown (1986)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[oils-in-context]])
+- [[SRC-2267 - Black (1986)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[oils-in-context]])
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions

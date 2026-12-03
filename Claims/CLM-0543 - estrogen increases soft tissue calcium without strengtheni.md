@@ -63,7 +63,7 @@ Randomized controlled proof that estrogen prevents postmenopausal bone loss date
 
 ## Peat's Cited Sources
 - [[SRC-0807 - Constance (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[calcium]]) — Book/author-level citation to Constance Martin (1970s) without page reference; primary text of the 1976 Textbook of Endocrine Physiology passage could not be directly retrieved (metadata_only).
-- [[SRC-2788 - Unknown (1982)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `tangential`, in [[transparency-cataracts]]) — Supports only the narrow ophthalmic finding that elevated internal lens Ca2+ induces cataracts in vitro; does not address estrogen, soft-tissue hormonal calcification, or skeletal bone density.
+- [[SRC-2788 - Hightower (1982)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `tangential`, in [[transparency-cataracts]]) — Supports only the narrow ophthalmic finding that elevated internal lens Ca2+ induces cataracts in vitro; does not address estrogen, soft-tissue hormonal calcification, or skeletal bone density.
 - [[SRC-2787 - Avarachan (1987)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `tangential`, in [[transparency-cataracts]]) — Supports only Peat's incidental clause that selenite-induced cataracts accumulate high lens calcium; completely silent on estrogen, hormonal soft-tissue calcification, or bone strength.
 
 ## Wording Variants & Adduced Evidence Occurrences

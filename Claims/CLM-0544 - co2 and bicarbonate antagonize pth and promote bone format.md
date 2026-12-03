@@ -69,7 +69,7 @@ Although metabolic-acidosis bone loss and potassium-alkali skeletal protection w
 
 ## Peat's Cited Sources
 - [[SRC-2012 - Unknown (1979)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[bonedensity]])
-- [[SRC-2010 - Unknown (1992)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[bonedensity]])
+- [[SRC-2010 - Krapf (1992)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[bonedensity]])
 - [[SRC-1063 - Khan (1996)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `contradicts/mechanism`, in [[milk]]) — Linked to Peat's claim that 'Increased carbon dioxide, for example when adapted to high altitude, can greatly decrease PTH'; Khan et al. actually documented a significant fall in plasma HCO3- (21.06 to 18.55 mmol/L, classic compensation for high-altitude hypocapnic respiratory alkalosis—low CO2, not high CO2), falling ionized calcium, and an initial 2.5-fold surge in PTH at 48 h before declining at 96 h.
 - [[SRC-2014 - Unknown (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[bonedensity]])
 - [[SRC-2015 - Unknown (1997)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[bonedensity]])

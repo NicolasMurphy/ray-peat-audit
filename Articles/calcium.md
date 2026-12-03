@@ -88,7 +88,7 @@ tags:
 43. [[SRC-0816 - M (1995)]] — M (1995). The diurnal rhythm of bone resorption in the rat. Effect of feeding habits and pharmacological inhibitors. The Journal of clinical investigation.
 45. [[SRC-0776 - Navarro (1997)]] — Navarro (1997). Serum magnesium concentration and PTH levels. Is long-term chronic hypermagnesemia a risk factor for adynamic bone disease?. Scandinavian journal of urology and nephrology.
 46. [[SRC-0802 - Nishio (2001)]] — Nishio (2001). Effects of hypercapnia and hypocapnia on [Ca2+]i mobilization in human pulmonary artery endothelial cells. J Appl Physiol.
-47. [[SRC-0786 - Unknown (2002)]] — Unknown (2002). Bone involvement in idiopathic hypercalciuria. Misael da Silva AM, dos Reis LM, Pereira RC, Futata E, Branco-Martins CT, Noronha IL, Wajchemberg BL, Jorgetti V. A negative correlation was observed between IL-6 levels and Z score of the fe. Clin Nephrol.
+47. [[SRC-0786 - Jorgetti (2002)]] — Jorgetti (2002). Bone involvement in idiopathic hypercalciuria. Misael da Silva AM, dos Reis LM, Pereira RC, Futata E, Branco-Martins CT, Noronha IL, Wajchemberg BL, Jorgetti V. A negative correlation was observed between IL-6 levels and Z score of the fe. Clin Nephrol.
 49. [[SRC-0793 - Olukoga (1998)]] — Olukoga (1998). Lessons to be learned: a case study approach. Primary hyperparathyroidism simulating an acute severe polyneuritis. J R Soc Health.
 50. [[SRC-0757 - Ouchi (1989)]] — Ouchi (1989). [Calcium and magnesium metabolism in the aged]. Nihon Ronen Igakkai zasshi. Japanese journal of geriatrics.
 51. [[SRC-0789 - Pitkin (1978)]] — Pitkin (1978). Calcium-regulating hormones during the menstrual cycle. The Journal of clinical endocrinology and metabolism.

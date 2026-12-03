@@ -47,11 +47,11 @@ tags:
 - [[CLM-0766 - prolonged daylight increases progesterone and delays aging]] (`phenomenon: partially_confirmed`, `mechanism: none_proposed`)
 
 ## Bibliography
-1. [[SRC-1984 - Unknown (1968)]] — Unknown (1968). 1. L. C. Strong, Biological Aspects of Cancer and Aging, Pergamon Press, 1968.
-2. [[SRC-1985 - Unknown (1989)]] — Unknown (1989). 2. D. A. Snowdon, et al., "Is early natural menopause a biologic marker of health and aging? Am. J. Public Health 79, 709-714, 1989.
-3. [[SRC-1987 - Unknown (1985)]] — Unknown (1985). 3. P. W. F. Wilson, et al. [The Framingham Study], N. E. J. M. 313(17), 1038-1043, 1985.
-4. [[SRC-1982 - Unknown (1989)]] — Unknown (1989). 4. P. M. Wise, "Influence of estrogen on aging of the central nervous system: Its role in declining female reproductive function," in Menopa.
-5. [[SRC-1988 - Unknown (1985)]] — Unknown (1985). 5. Nencioni, T., and F. Polvani, Calcitonin, p. 297-305, A. Pecile, editor, Elsevier, N.Y., 1985.
-6. [[SRC-1989 - Unknown (1989)]] — Unknown (1989). 6. T. I. Belova, "Structural damage to the mesencephalic reticular formation induced by immobilization stress," Bull. Exp. Biol. & Med. 108(.
-7. [[SRC-1990 - Unknown (1994)]] — Unknown (1994). 7. F. Fourrier, et al., "Sex steroid hormones in circulatory shock, sepsis syndrome, and septic shock," Circ. Shock 43(4), 171-178, 1994.
-8. [[SRC-1991 - Unknown (1995)]] — Unknown (1995). 8. E. C. Ditkoff, et al., "The impact of estrogen on adrenal androgen sensitivity and secretion in polycystic ovary syndrome," J. Clin. Endo.
+1. [[SRC-1984 - Strong (1968)]] — Strong (1968). 1. L. C. Strong, Biological Aspects of Cancer and Aging, Pergamon Press, 1968.
+2. [[SRC-1985 - Snowdon (1989)]] — Snowdon (1989). 2. D. A. Snowdon, et al., "Is early natural menopause a biologic marker of health and aging? Am. J. Public Health 79, 709-714, 1989.
+3. [[SRC-1987 - Wilson (1985)]] — Wilson (1985). 3. P. W. F. Wilson, et al. [The Framingham Study], N. E. J. M. 313(17), 1038-1043, 1985.
+4. [[SRC-1982 - Wise (1989)]] — Wise (1989). 4. P. M. Wise, "Influence of estrogen on aging of the central nervous system: Its role in declining female reproductive function," in Menopa.
+5. [[SRC-1988 - Nencioni (1985)]] — Nencioni (1985). 5. Nencioni, T., and F. Polvani, Calcitonin, p. 297-305, A. Pecile, editor, Elsevier, N.Y., 1985.
+6. [[SRC-1989 - Belova (1989)]] — Belova (1989). 6. T. I. Belova, "Structural damage to the mesencephalic reticular formation induced by immobilization stress," Bull. Exp. Biol. & Med. 108(.
+7. [[SRC-1990 - Fourrier (1994)]] — Fourrier (1994). 7. F. Fourrier, et al., "Sex steroid hormones in circulatory shock, sepsis syndrome, and septic shock," Circ. Shock 43(4), 171-178, 1994.
+8. [[SRC-1991 - Ditkoff (1995)]] — Ditkoff (1995). 8. E. C. Ditkoff, et al., "The impact of estrogen on adrenal androgen sensitivity and secretion in polycystic ovary syndrome," J. Clin. Endo.

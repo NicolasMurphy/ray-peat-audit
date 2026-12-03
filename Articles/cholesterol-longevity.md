@@ -48,7 +48,7 @@ tags:
 2. [[SRC-2220 - Albi (2003)]] — Albi (2003). A possible role of cholesterol-sphingomyelin/phosphatidylcholine in nuclear matrix during rat liver regeneration. Journal of hepatology.
 3. [[SRC-2253 - Alexandersen (1997)]] — Alexandersen (1997). Impact of combined hormone replacement therapy on serum lipid metabolism: new aspects. Gynecological endocrinology : the official journal of the International Society of Gynecological Endocrinology.
 4. [[SRC-2215 - Allen (1988)]] — Allen (1988). The effect of cigarette smoke, nicotine, and carbon monoxide on the permeability of the arterial wall. Journal of vascular surgery.
-5. [[SRC-2178 - Unknown (1913)]] — Unknown (1913). Ziegler's Beitrage, 1913, lvi, 379; 1914, lvii, 201. Anitschkow, N.N.
+5. [[SRC-2178 - Anitschkow (1913)]] — Anitschkow (1913). Ziegler's Beitrage, 1913, lvi, 379; 1914, lvii, 201. Anitschkow, N.N.
 6. [[SRC-2257 - Arad (1989)]] — Arad (1989). Dehydroepiandrosterone feeding prevents aortic fatty streak formation and cholesterol accumulation in cholesterol-fed rabbit. Arteriosclerosis (Dallas, Tex.).
 7. [[SRC-0911 - Baev (1995)]] — Baev (1995). [The unknown physiological role of carbon dioxide]. Fiziol Zh Im I M Sechenova.
 8. [[SRC-2251 - Ballesteros (2004)]] — Ballesteros (2004). Dietary cholesterol does not increase biomarkers for chronic disease in a pediatric population from northern Mexico. The American journal of clinical nutrition.
@@ -105,7 +105,7 @@ tags:
 62. [[SRC-2223 - Struchkov (1988)]] — Struchkov (1988). [Composition of DNA-bound lipids in the regenerating rat liver]. Biokhimiia (Moscow, Russia).
 63. [[SRC-2229 - Tomiki (2004)]] — Tomiki (2004). Reduced low-density-lipoprotein cholesterol causing low serum cholesterol levels in gastrointestinal cancer: a case control study. Journal of experimental & clinical cancer research : CR.
 64. [[SRC-2219 - Tsutsui (2000)]] — Tsutsui (2000). Novel brain function: biosynthesis and actions of neurosteroids in neurons. Neuroscience research.
-65. [[SRC-2179 - Unknown (1938)]] — Unknown (1938). J. Experimental Medicine 67:111, 1938. The role of the thyroid in the regulation of the cholesterol of rabbits. Turner KB, Present CH, Didwe.
+65. [[SRC-2179 - Turner (1938)]] — Turner (1938). J. Experimental Medicine 67:111, 1938. The role of the thyroid in the regulation of the cholesterol of rabbits. Turner KB, Present CH, Didwe.
 66. [[SRC-2262 - Tuzcu (2005)]] — Tuzcu (2005). Subclinical hypothyroidism may be associated with elevated high-sensitive c-reactive protein (low grade inflammation) and fasting hyperinsulinemia. Endocrine journal.
 67. [[SRC-2192 - Tverdokhlib (1988)]] — Tverdokhlib (1988). [Effect of emotional-pain stress on the level of lipids and esterification of cholesterol in the blood of rats]. Patologicheskaia fiziologiia i eksperimental'naia terapiia.
 68. [[SRC-2181 - van (1998)]] — van (1998). The decrease of liver LDL receptor mRNA during fasting is related to the decrease in serum T3. The international journal of biochemistry & cell biology.

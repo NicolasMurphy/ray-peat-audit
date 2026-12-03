@@ -65,7 +65,7 @@ The confirmed core of CLM-0534—that synthetic MPA exhibits distinct receptor p
 - [Miyamoto et al., 2025, Drug Test Anal](https://pubmed.ncbi.nlm.nih.gov/38520227/) (PMID:38520227, DOI:10.1002/dta.3681) — `primary_literature` / `refutes_phenomenon`: Confirms commercial steroid esters are rapidly hydrolyzed in vivo by blood esterases into endogenous-identical parent steroids.
 
 ## Peat's Cited Sources
-- [[SRC-0751 - Unknown (1984)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[progesterone-deceptions]]) — Metadata/intro-snippet only: PubMed, OpenAlex, and Oxford Academic were searched, confirming bibliographic existence (Endocr Rev 5:128-148, 1984, PMID 6368213) and an opening snippet about cholesterol sulfate and enzyme-bound intermediates, but the paywalled 21-page full text could not be retrieved to verify Peat's specific claim that pregnenolone acetate blocks pregnenolone-metabolizing enzymes.
+- [[SRC-0751 - Lieberman (1984)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[progesterone-deceptions]]) — Metadata/intro-snippet only: PubMed, OpenAlex, and Oxford Academic were searched, confirming bibliographic existence (Endocr Rev 5:128-148, 1984, PMID 6368213) and an opening snippet about cholesterol sulfate and enzyme-bound intermediates, but the paywalled 21-page full text could not be retrieved to verify Peat's specific claim that pregnenolone acetate blocks pregnenolone-metabolizing enzymes.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions

@@ -71,9 +71,9 @@ By 1999–2003—concurrent with or preceding Peat's 1999–2006 essays—vascul
 
 ## Peat's Cited Sources
 - [[SRC-2094 - Miller (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[coronaryprogesterone]])
-- [[SRC-2120 - Unknown (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[coronaryprogesterone]])
-- [[SRC-2121 - Unknown (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[coronaryprogesterone]])
-- [[SRC-2101 - Unknown (1997)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[coronaryprogesterone]])
+- [[SRC-2120 - Sudhir (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[coronaryprogesterone]])
+- [[SRC-2121 - Jilma (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[coronaryprogesterone]])
+- [[SRC-2101 - Ferrara (1997)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[coronaryprogesterone]])
 - [[SRC-3945 - Maurya (2009)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cascara-energy-cancer-fda-laxative-abuse]])
 - [[SRC-0021 - Joseph (1991)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[ms]]) — Supports only the serotonin neurotoxicity half of Peat's sentence in ms p.14—and only at supraphysiological platelet-thrombus concentrations in vitro in spinal cord cultures—providing zero evidence for nitric oxide neurotoxicity, mitochondrial respiration suppression, estrogen vs. progesterone NOS regulation, or peroxynitrite/CO2 chemistry.
 - [[SRC-2569 - Skaper (1996)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[ms]]) — Supports that 17-beta-estradiol synergized with myelin basic protein in vitro to promote mast-cell-driven astroglial iNOS/NO neurotoxicity in rat hippocampal cultures, but Peat extrapolates this specific in vitro coculture model to generalized estrogenic NO vascular/cardiac/brain damage, serotonin mitochondrial suppression, progesterone/thyroid NOS inhibition, and CO2 inhibition of peroxynitrite.

@@ -45,7 +45,7 @@ tags:
 
 ## Bibliography
 1. [[SRC-2879 - Al-Naimi (2004)]] — Al-Naimi (2004). Postprandial metabolic profiles following meals and snacks eaten during simulated night and day shift work. Chronobiology international.
-2. [[SRC-2882 - Unknown (1979)]] — Unknown (1979). Anokhin P.K. System mechanisms of higher nervous activity. Moscow, Nauka, 1979. (In Russian).
+2. [[SRC-2882 - Anokhin (1979)]] — Anokhin (1979). Anokhin P.K. System mechanisms of higher nervous activity. Moscow, Nauka, 1979. (In Russian).
 3. [[SRC-2873 - Cailleux (1989)]] — Cailleux (1989). Isoprene and sleep. Life sciences.
 4. [[SRC-2847 - Cone (1978)]] — Cone (1978). Evidence of normal mitosis with complete cytokinesis in central nervous system neurons during sustained depolarization with ouabain. Experimental neurology.
 5. [[SRC-2848 - Stillwell (1973)]] — Stillwell (1973). Stimulation of DNA synthesis in CNS neurones by sustained depolarisation. Nature: New biology.
@@ -64,7 +64,7 @@ tags:
 18. [[SRC-2877 - Cutolo (2005)]] — Cutolo (2005). Circadian rhythms and arthritis. Rheumatic diseases clinics of North America.
 19. [[SRC-2872 - D (1985)]] — D (1985). Day-night cycle of lipid peroxidation in rat cerebral cortex and their relationship to the glutathione cycle and superoxide dismutase activity. Neuroscience.
 20. [[SRC-0124 - Hery (1977)]] — Hery (1977). Daily variations of various parameters of serotonin metabolism in the rat brain. II. Circadian variations in serum and cerebral tryptophan levels: lack of correlation with 5-HT turnover. Brain research.
-21. [[SRC-2883 - Unknown (1989)]] — Unknown (1989). Kryukov V.I. An attention model based on the principle of dominanta // Proceedings in Nonlinear Science. Neurocomputers and Attention. I: Ne.
+21. [[SRC-2883 - Kryukov (1989)]] — Kryukov (1989). Kryukov V.I. An attention model based on the principle of dominanta // Proceedings in Nonlinear Science. Neurocomputers and Attention. I: Ne.
 22. [[SRC-2669 - John (1976)]] — John (1976). Diurnal variation in the effect of melatonin on plasma and muscle free fatty acid levels in the pigeon. Endocrinologia experimentalis.
 23. [[SRC-2844 - Kee (2001)]] — Kee (2001). Enhanced neurogenesis after transient global ischemia in the dentate gyrus of the rat. Experimental brain research.
 24. [[SRC-2880 - Knopp (1998)]] — Knopp (1998). Clinical profiles of plain versus sustained-release niacin (Niaspan) and the physiologic rationale for nighttime dosing. The American journal of cardiology.

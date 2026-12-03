@@ -39,7 +39,7 @@ tags:
 1. [[SRC-4189 - Unknown (1975)]] — Unknown (1975). essays on physiology of functional systems. P.K. Anokhin:.
 2. [[SRC-4190 - Unknown (1978)]] — Unknown (1978). 1978, Philosophical aspects of the theory of functional systems.
 3. [[SRC-4191 - Unknown (1998)]] — Unknown (1998). 1998, Cybernetics of functional systems: Selected works, Moscow, Medicine, 400 p., (in Russian).
-6. [[SRC-4192 - Unknown (1976)]] — Unknown (1976). Crystals, Fabrics, and Fields : Metaphors of Organicism in Twentieth-Century Developmental Biology, Donna Jeanne Haraway, 1976.
+6. [[SRC-4192 - Haraway (1976)]] — Haraway (1976). Crystals, Fabrics, and Fields : Metaphors of Organicism in Twentieth-Century Developmental Biology, Donna Jeanne Haraway, 1976.
 11. [[SRC-4193 - Unknown (1942)]] — Unknown (1942). Biochemistry and Morphogenesis, by Joseph Needham. Cambridge University Press, 1942.
 17. [[SRC-4198 - Jensen-Urstad (1999)]] — Jensen-Urstad (1999). Decreased heart rate variability in patients with type 1 diabetes mellitus is related to arterial wall stiffness. Journal of internal medicine.
-18. [[SRC-4199 - Unknown (2010)]] — Unknown (2010). Eur J Appl Physiol. 2010 Apr 23. Heart period sensitivity to forced oscillations in ventilatory pressure. Quint SR, Vaughn BV.
+18. [[SRC-4199 - Quint (2010)]] — Quint (2010). Eur J Appl Physiol. 2010 Apr 23. Heart period sensitivity to forced oscillations in ventilatory pressure. Quint SR, Vaughn BV.

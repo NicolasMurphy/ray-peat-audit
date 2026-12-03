@@ -46,7 +46,7 @@ tags:
 - [[CLM-0963 - topical mitochondrial protective agents improve rosacea su]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
 
 ## Bibliography
-1. [[SRC-1922 - Unknown (1981)]] — Unknown (1981). Probl Endokrinol (Mosk), 1981 Mar-Apr, 27:2, 48-52. [Blood estradiol level and G2-chalone content in the vaginal mucosa in rats of different.
+1. [[SRC-1922 - Anisimov (1981)]] — Anisimov (1981). Probl Endokrinol (Mosk), 1981 Mar-Apr, 27:2, 48-52. [Blood estradiol level and G2-chalone content in the vaginal mucosa in rats of different.
 2. [[SRC-3530 - Batey (1991)]] — Batey (1991). Analysis of flavins in ocular tissues of the rabbit. Investigative ophthalmology & visual science.
 3. [[SRC-3533 - BELLOMIO (1955)]] — BELLOMIO (1955). [Clinical contribution on riboflavin deficiency of the eye]. Bollettino d'oculistica.
 4. [[SRC-3531 - Bertollo (2006)]] — Bertollo (2006). Characterization of the antinociceptive and anti-inflammatory activities of riboflavin in different experimental models. European journal of pharmacology.

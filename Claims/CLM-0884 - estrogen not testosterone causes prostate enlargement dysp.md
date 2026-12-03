@@ -59,23 +59,23 @@ Peat's 1998–2013 essay (Wayback 2013-07-11) synthesized 1972–1996 rodent T+E
 - [Bhasin & Thompson, 2024, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/38753865/) (PMID:38753865, DOI:10.1210/clinem/dgae334) — `primary_literature` / `qualifies_phenomenon`: Reviews 4 large TRT RCTs showing neutral prostate cancer/BPH risk in screened hypogonadal men while noting hypogonadal men have lower baseline prostate cancer mortality.
 
 ## Peat's Cited Sources
-- [[SRC-2888 - Unknown (1937)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[prostate-cancer]])
+- [[SRC-2888 - Zuckerman (1937)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[prostate-cancer]])
 - [[SRC-2889 - Unknown (1972)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[prostate-cancer]])
-- [[SRC-2890 - Unknown (1978)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[prostate-cancer]])
-- [[SRC-2891 - Unknown (1986)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[prostate-cancer]])
-- [[SRC-2892 - Unknown (1991)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[prostate-cancer]])
-- [[SRC-2894 - Unknown (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[prostate-cancer]]) — 1979 UICC workshop monograph chapter verified bibliographically only; full text and abstract are not retrievable online.
+- [[SRC-2890 - Leav (1978)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[prostate-cancer]])
+- [[SRC-2891 - Merk (1986)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[prostate-cancer]])
+- [[SRC-2892 - Levine (1991)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[prostate-cancer]])
+- [[SRC-2894 - Vermeulen (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[prostate-cancer]]) — 1979 UICC workshop monograph chapter verified bibliographically only; full text and abstract are not retrievable online.
 - [[SRC-2895 - Brown-Sequard (nd)]] (`explicitly_cited`, retrieval: `unretrievable`, fidelity: `unretrievable`, in [[prostate-cancer]]) — Bare author-name-only mention without a specific verifiable reference.
 - [[SRC-2896 - Eugen (nd)]] (`explicitly_cited`, retrieval: `unretrievable`, fidelity: `unretrievable`, in [[prostate-cancer]]) — Bare author-name-only mention without a specific verifiable reference.
-- [[SRC-2893 - Unknown (1972)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[prostate-cancer]]) — Bibliographic record confirmed (PMID 5012774), but PubMed contains no abstract and the 1972 JCEM full text is paywalled; scored unretrievable per strict source-audit rules.
-- [[SRC-2900 - Unknown (1981)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[prostate-cancer]])
-- [[SRC-2898 - Unknown (1982)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[prostate-cancer]])
-- [[SRC-2887 - Unknown (1984)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[prostate-cancer]]) — Induces Nb rat prostate adenocarcinoma using COMBINED testosterone and estrogen silastic implants rather than estrogen alone; extrapolated by Peat to claim estrogen rather than testosterone causes human prostate cancer and that higher testosterone is protective.
-- [[SRC-2897 - Unknown (1984)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[prostate-cancer]])
-- [[SRC-2899 - Unknown (1984)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[prostate-cancer]])
+- [[SRC-2893 - Vermeulen (1972)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[prostate-cancer]]) — Bibliographic record confirmed (PMID 5012774), but PubMed contains no abstract and the 1972 JCEM full text is paywalled; scored unretrievable per strict source-audit rules.
+- [[SRC-2900 - Rannikko (1981)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[prostate-cancer]])
+- [[SRC-2898 - Zumoff (1982)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[prostate-cancer]])
+- [[SRC-2887 - Drago (1984)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[prostate-cancer]]) — Induces Nb rat prostate adenocarcinoma using COMBINED testosterone and estrogen silastic implants rather than estrogen alone; extrapolated by Peat to claim estrogen rather than testosterone causes human prostate cancer and that higher testosterone is protective.
+- [[SRC-2897 - Rose (1984)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[prostate-cancer]])
+- [[SRC-2899 - Harper (1984)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[prostate-cancer]])
 - [[SRC-2901 - Wilson (1985)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[prostate-cancer]])
-- [[SRC-2886 - Unknown (1993)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[prostate-cancer]]) — Quoted verbatim by Peat and supports a co-carcinogenic role of estradiol in Noble rat DLP dysplasia, but required SIMULTANEOUS testosterone plus estradiol-17beta (not estrogen alone) and does not show that estrogen rather than testosterone causes human prostate cancer or that testosterone suppresses prostate tumors.
-- [[SRC-2903 - Unknown (1996)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[prostate-cancer]])
+- [[SRC-2886 - Ho (1993)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[prostate-cancer]]) — Quoted verbatim by Peat and supports a co-carcinogenic role of estradiol in Noble rat DLP dysplasia, but required SIMULTANEOUS testosterone plus estradiol-17beta (not estrogen alone) and does not show that estrogen rather than testosterone causes human prostate cancer or that testosterone suppresses prostate tumors.
+- [[SRC-2903 - Umekita (1996)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[prostate-cancer]])
 - [[SRC-2902 - Unknown (1998)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[prostate-cancer]])
 
 ## Wording Variants & Adduced Evidence Occurrences

@@ -71,16 +71,16 @@ High-dose rat DHA peroxidation ([Mehta et al., 1994, Clin Exp Pharmacol Physiol]
 - [Fogacci et al., 2020, Mar Drugs](https://pubmed.ncbi.nlm.nih.gov/32492789/) (PMID:32492789, DOI:10.3390/md18060292) — `systematic_review_or_meta` / `refutes_phenomenon`: Meta-analysis of 9 RCTs (n=578) confirming omega-3 safety and lipid improvements in HIV patients.
 
 ## Peat's Cited Sources
-- [[SRC-1151 - Unknown (nd)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[fishoil]])
+- [[SRC-1151 - Parola (nd)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[fishoil]])
 - [[SRC-1532 - Unknown (1976)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
-- [[SRC-1575 - Unknown (1976)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsaturated-oils]])
+- [[SRC-1575 - Harman (1976)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsaturated-oils]])
 - [[SRC-1394 - Malis (1990)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
-- [[SRC-1576 - Unknown (1993)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsaturated-oils]])
-- [[SRC-1573 - Unknown (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsaturated-oils]])
-- [[SRC-1574 - Unknown (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsaturated-oils]])
-- [[SRC-1577 - Unknown (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsaturated-oils]])
-- [[SRC-1579 - Unknown (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsaturated-oils]])
-- [[SRC-1572 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsaturated-oils]])
+- [[SRC-1576 - Helbock (1993)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsaturated-oils]])
+- [[SRC-1573 - Grisham (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsaturated-oils]])
+- [[SRC-1574 - Gutteridge (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsaturated-oils]])
+- [[SRC-1577 - Imre (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsaturated-oils]])
+- [[SRC-1579 - Pryor (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsaturated-oils]])
+- [[SRC-1572 - Gaziano (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsaturated-oils]])
 - [[SRC-1393 - Hammes (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
 - [[SRC-1150 - Unknown (1999)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[fishoil]])
 - [[SRC-1154 - Song (2000)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[unsuitablefats]]) — Directly supports that high dietary DHA incorporates into rat plasma/liver/kidney lipids, increases phospholipid hydroperoxides and TBARS, and lowers alpha-tocopherol (without vitamin E repletion testing), but does not test reactive aldehydes like acrolein/HNE, DNA damage, neuroprostanes, or degenerative diseases, and also reported beneficial triglyceride reductions.
@@ -90,11 +90,11 @@ High-dose rat DHA peroxidation ([Mehta et al., 1994, Clin Exp Pharmacol Physiol]
 - [[SRC-1533 - Sekine (2003)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
 - [[SRC-1543 - Dav (2005)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[unsuitablefats]])
 - [[SRC-2317 - Chan (1980)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
-- [[SRC-2267 - Unknown (1986)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `unretrievable`, in [[oils-in-context]]) — Head source Sinclair (1986, Prog Lipid Res 25:667-672) is paywalled without a PubMed abstract (and SRC-2267 parses the entire oils-in-context reference list as one concatenated entry); primary text of Sinclair 1986 could not be retrieved to verify MDA/sperm-count details.
-- [[SRC-1580 - H (1989)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[unsaturated-oils]]) — Bibliographic metadata verified (Prog Lipid Res 1986;25:667-672, misdated 1989 by Peat), but neither abstract nor full text could be retrieved to verify the claimed 50-fold MDA increase during Sinclair's marine-fat self-experiment.
+- [[SRC-2267 - Black (1986)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `unretrievable`, in [[oils-in-context]]) — Head source Sinclair (1986, Prog Lipid Res 25:667-672) is paywalled without a PubMed abstract (and SRC-2267 parses the entire oils-in-context reference list as one concatenated entry); primary text of Sinclair 1986 could not be retrieved to verify MDA/sperm-count details.
+- [[SRC-1580 - Sinclair (1989)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[unsaturated-oils]]) — Bibliographic metadata verified (Prog Lipid Res 1986;25:667-672, misdated 1989 by Peat), but neither abstract nor full text could be retrieved to verify the claimed 50-fold MDA increase during Sinclair's marine-fat self-experiment.
 - [[SRC-2312 - Malis (1990)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
 - [[SRC-2279 - Takeuchi (1991)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[fats-degeneration3]]) — Demonstrates direct in vitro inhibition of NAD-linked mitochondrial respiration by free arachidonic and C18-C20 unsaturated fatty acids (including monounsaturated C18:1/C20:1), NOT lipid peroxidation, reactive aldehydes, vitamin E depletion, neuroprostanes, or dietary fish-oil toxicity.
-- [[SRC-1578 - Unknown (1994)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[unsaturated-oils]]) — Supports that a very high (19%) fish oil diet markedly increases ex vivo oxidative susceptibility of rat mammary homogenates compared with corn oil, but did not test vitamin E repletion, reactive aldehydes, DNA damage, neuroprostanes, or human degenerative disease (and found zero DMBA tumors in any diet group).
+- [[SRC-1578 - Mehta (1994)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[unsaturated-oils]]) — Supports that a very high (19%) fish oil diet markedly increases ex vivo oxidative susceptibility of rat mammary homogenates compared with corn oil, but did not test vitamin E repletion, reactive aldehydes, DNA damage, neuroprostanes, or human degenerative disease (and found zero DMBA tumors in any diet group).
 - [[SRC-2309 - de (1994)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
 - [[SRC-2313 - Mlakar (1994)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
 - [[SRC-2316 - Roberts (1998)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])

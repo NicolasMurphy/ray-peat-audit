@@ -71,7 +71,7 @@ Human biochemical essentiality of linoleic acid ([Collins et al., 1971, Nutr Met
 
 ## Peat's Cited Sources
 - [[SRC-1474 - Unknown (1929)]] (`bibliography_inferred`, retrieval: `metadata_only`, fidelity: `pending`, in [[unsaturatedfats]])
-- [[SRC-1480 - Unknown (1982)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
+- [[SRC-1480 - Holman (1982)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
 - [[SRC-2107 - Hulley (1998)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[coronaryprogesterone]])
 - [[SRC-1497 - John (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[unsaturatedfats]]) — Bare inline surname reference ('Northrup') with no publication title, year, or bibliography record; exact cited work cannot be audited.
 - [[SRC-2118 - Mark (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[coronaryprogesterone]])
@@ -79,13 +79,13 @@ Human biochemical essentiality of linoleic acid ([Collins et al., 1971, Nutr Met
 - [[SRC-2183 - Rudolph (1847)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cholesterol-longevity]])
 - [[SRC-1536 - Mark (1883)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsuitablefats]])
 - [[SRC-1484 - Unknown (1912)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[unsaturatedfats]]) — Pre-MEDLINE 1912 JBC paper verified at metadata/secondary-review level only (metadata_only); primary text not directly retrieved.
-- [[SRC-2178 - Unknown (1913)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `pending`, in [[cholesterol-longevity]])
-- [[SRC-1493 - Unknown (1917)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[unsaturatedfats]]) — PubMed contains metadata only (no abstract) and PMC1263868 lacks machine-readable XML text (metadata_only); exact findings cannot be verified without full-text PDF OCR.
-- [[SRC-1496 - Unknown (1917)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[unsaturatedfats]]) — PubMed has metadata only and Science 1917 full text is paywalled (metadata_only); exact text could not be audited directly.
+- [[SRC-2178 - Anitschkow (1913)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `pending`, in [[cholesterol-longevity]])
+- [[SRC-1493 - Drummond (1917)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[unsaturatedfats]]) — PubMed contains metadata only (no abstract) and PMC1263868 lacks machine-readable XML text (metadata_only); exact findings cannot be verified without full-text PDF OCR.
+- [[SRC-1496 - Osborne (1917)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[unsaturatedfats]]) — PubMed has metadata only and Science 1917 full text is paywalled (metadata_only); exact text could not be audited directly.
 - [[SRC-1483 - Drummond (1920)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[unsaturatedfats]]) — Pre-MEDLINE 1920 Proceedings communication verified bibliographically only (metadata_only); neither abstract nor full text was retrieved to audit exact experimental findings.
 - [[SRC-1492 - Unknown (1927)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[unsaturatedfats]]) — Pre-MEDLINE 1927 German journal article confirmed via bibliographic metadata only (metadata_only); neither abstract nor full text could be retrieved.
-- [[SRC-1537 - G (1929)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsuitablefats]])
-- [[SRC-1601 - Unknown (1971)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `pending`, in [[unsaturated-oils]])
+- [[SRC-1537 - Burr (1929)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsuitablefats]])
+- [[SRC-1601 - Pearce (1971)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `pending`, in [[unsaturated-oils]])
 - [[SRC-2184 - Unknown (2002)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cholesterol-longevity]])
 
 ## Wording Variants & Adduced Evidence Occurrences

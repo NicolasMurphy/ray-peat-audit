@@ -65,7 +65,7 @@ Peat published this claim in 2001–2006, years AFTER CDC/NCHS had formally reti
 - [Siegel et al., 2024, CA Cancer J Clin](https://pubmed.ncbi.nlm.nih.gov/38230766/) (PMID:38230766, DOI:10.3322/caac.21820) — `primary_literature` / `refutes_phenomenon`: NCHS/ACS national cancer statistics confirming continuous U.S. cancer mortality decline from 1991 through 2021, averting over 4 million cancer deaths.
 
 ## Peat's Cited Sources
-- [[SRC-2921 - Unknown (1977)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[prostate-cancer]])
+- [[SRC-2921 - Schuman (1977)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[prostate-cancer]])
 - [[SRC-1617 - Liff (1991)]] (`bibliography_inferred`, retrieval: `full_text`, fidelity: `extrapolates`, in [[breastcancer]]) — Supports that mammographic screening contributed substantially (25% in Black women, 40% in White women) to rising breast cancer diagnoses and earlier detection in 1979-1986, but does not report a >1000% DCIS surge, does not analyze mortality trends or age-restandardization, and shows most of the invasive incidence rise was NOT attributable to asymptomatic detection.
 - [[SRC-1619 - Professor (nd)]] (`explicitly_cited`, retrieval: `unretrievable`, fidelity: `unretrievable`, in [[breastcancer]]) — Unpublished oral lecture with no retrievable transcript, slides, or independent bibliographic record; citation fidelity cannot be evaluated.
 - [[SRC-1751 - Dean (nd)]] (`explicitly_cited`, retrieval: `unretrievable`, fidelity: `unretrievable`, in [[the-cancer-matrix]]) — Unreferenced secondary quotation with no retrievable primary transcript, publication, or archival source; citation fidelity cannot be evaluated.

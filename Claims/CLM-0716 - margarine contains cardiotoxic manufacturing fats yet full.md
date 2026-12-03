@@ -58,7 +58,7 @@ Peat asserted this claim in unsaturated-oils (1997-2007, Wayback 2007-02-20). Fo
 - [Hanson et al., 2020, Br J Cancer](https://pubmed.ncbi.nlm.nih.gov/32114592/) (PMID:32114592, DOI:10.1038/s41416-020-0761-6) — `systematic_review_or_meta` / `refutes_phenomenon`: Systematic review and meta-analysis of 47 RCTs (n=108,194) finding no established clinical carcinogenic risk from omega-6 PUFA intake and only a slight, uncertain total-PUFA signal at very high doses offset by CVD benefits.
 
 ## Peat's Cited Sources
-- [[SRC-1614 - Sci (1974)]] (`explicitly_cited`, retrieval: `unretrievable`, fidelity: `unretrievable`, in [[unsaturated-oils]]) — Bare year-only citations to a popular-science magazine ('Sci. News, 1974; 1991') without titles, authors, issue numbers, or pages cannot be uniquely retrieved or verified against Peat's claim.
+- [[SRC-1614 - Unknown (1974)]] (`explicitly_cited`, retrieval: `unretrievable`, fidelity: `unretrievable`, in [[unsaturated-oils]]) — Bare year-only citations to a popular-science magazine ('Sci. News, 1974; 1991') without titles, authors, issue numbers, or pages cannot be uniquely retrieved or verified against Peat's claim.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions

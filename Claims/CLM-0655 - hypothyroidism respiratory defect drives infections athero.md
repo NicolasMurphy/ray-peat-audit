@@ -70,7 +70,7 @@ The classical multisystem syndrome of overt hypothyroidism and thyroid hormone's
 - [Gatta et al., 2026, Endocrine](https://pubmed.ncbi.nlm.nih.gov/42603211/) (PMID:42603211, DOI:10.1007/s12020-026-04745-x) — `systematic_review_or_meta` / `qualifies_phenomenon`: Meta-analysis finding hypothyroidism associated with higher CV mortality in clinical/high-risk cohorts (OR 2.73) without significant excess incident CV events (OR 0.92).
 
 ## Peat's Cited Sources
-- [[SRC-2179 - Unknown (1938)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[cholesterol-longevity]])
+- [[SRC-2179 - Turner (1938)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[cholesterol-longevity]])
 - [[SRC-3532 - Rivlin (1969)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[rosacea-inflammation-aging]])
 - [[SRC-1246 - Unknown (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[thyroid]])
 - [[SRC-1247 - Novitzky (1996)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[thyroid]])

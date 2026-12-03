@@ -50,7 +50,7 @@ tags:
 3. [[SRC-1739 - Datta (2010)]] — Datta (2010). CXCR3-B can mediate growth-inhibitory signals in human renal cancer cells by down-regulating the expression of heme oxygenase-1. The Journal of biological chemistry.
 4. [[SRC-1710 - Falconer (1982)]] — Falconer (1982). Non-random X-chromosome inactivation in the mouse: difference of reaction to imprinting. Genetical research.
 5. [[SRC-1752 - Frick (1997)]] — Frick (1997). Acute metabolic acidosis inhibits the induction of osteoblastic egr-1 and type 1 collagen. Am J Physiol.
-6. [[SRC-1746 - Unknown (2011)]] — Unknown (2011). QJM (2011) 104 (9): 811-815. Surgery and cancer promotion: are we trading beauty for cancer? Goldstein MR and Mascitelli L.
+6. [[SRC-1746 - Goldstein (2011)]] — Goldstein (2011). QJM (2011) 104 (9): 811-815. Surgery and cancer promotion: are we trading beauty for cancer? Goldstein MR and Mascitelli L.
 7. [[SRC-1753 - Harguindey (2005)]] — Harguindey (2005). The role of pH dynamics and the Na+/H+ antiporter in the etiopathogenesis and treatment of cancer. Two faces of the same coin--one single nature. Biochimica et biophysica acta.
 8. [[SRC-1711 - Heard (2004)]] — Heard (2004). Recent advances in X-chromosome inactivation. Current opinion in cell biology.
 9. [[SRC-1744 - Hill (2012)]] — Hill (2012). Intranuclear matrix metalloproteinases promote DNA damage and apoptosis induced by oxygen-glucose deprivation in neurons. Neuroscience.
@@ -61,10 +61,10 @@ tags:
 14. [[SRC-1718 - Klopp (2007)]] — Klopp (2007). Tumor irradiation increases the recruitment of circulating mesenchymal stem cells into the tumor microenvironment. Cancer research.
 15. [[SRC-1727 - Kraning-Rush (2012)]] — Kraning-Rush (2012). Cellular traction stresses increase with increasing metastatic potential. PloS one.
 16. [[SRC-1730 - Lee (2011)]] — Lee (2011). Lysyl oxidase-like-1 enhances lung metastasis when lactate accumulation and monocarboxylate transporter expression are involved. Oncology letters.
-17. [[SRC-1713 - Unknown (2008)]] — Unknown (2008). REJUVENATION RESEARCH 11(2), 2008. Do Mitochondrial DNA and Metabolic Rate Complement Each Other in Determination of the Mammalian Maximum L.
+17. [[SRC-1713 - Lehmann (2008)]] — Lehmann (2008). REJUVENATION RESEARCH 11(2), 2008. Do Mitochondrial DNA and Metabolic Rate Complement Each Other in Determination of the Mammalian Maximum L.
 18. [[SRC-1742 - Liang (1999)]] — Liang (1999). Suppression of inducible cyclooxygenase and inducible nitric oxide synthase by apigenin and related flavonoids in mouse macrophages. Carcinogenesis.
-19. [[SRC-1712 - Unknown (2005)]] — Unknown (2005). European Journal of Human Genetics (2005) 13, 796–797. X Chromosome Inactivation: No longer 'all-or-none'. Lyon MF.
-20. [[SRC-1747 - Unknown (2004)]] — Unknown (2004). Clin Cancer Res Dec, 2004 10; 8152. Circulating Tumor Cells in Patients with Breast Cancer Dormancy. Meng S, Tripathy D, Frenkel EP, Shete S.
+19. [[SRC-1712 - Lyon (2005)]] — Lyon (2005). European Journal of Human Genetics (2005) 13, 796–797. X Chromosome Inactivation: No longer 'all-or-none'. Lyon MF.
+20. [[SRC-1747 - Meng (2004)]] — Meng (2004). Clin Cancer Res Dec, 2004 10; 8152. Circulating Tumor Cells in Patients with Breast Cancer Dormancy. Meng S, Tripathy D, Frenkel EP, Shete S.
 21. [[SRC-1728 - Miyaji (1997)]] — Miyaji (1997). The stiffness of lymph nodes containing lung carcinoma metastases: a new diagnostic parameter measured by a tactile sensor. Cancer.
 22. [[SRC-1719 - Mothersill (2009)]] — Mothersill (2009). Implications for environmental health of multiple stressors. Journal of radiological protection : official journal of the Society for Radiological Protection.
 23. [[SRC-1754 - Parks (2011)]] — Parks (2011). pH control mechanisms of tumor survival and growth. J Cell Physiol.
@@ -75,7 +75,7 @@ tags:
 28. [[SRC-1738 - Sundholm (1978)]] — Sundholm (1978). Cross linking of collagen in the presence of oxidizing lipid. Lipids.
 29. [[SRC-1731 - Tan (2010)]] — Tan (2010). Versatile label free biochip for the detection of circulating tumor cells from peripheral blood in cancer patients. Biosensors & bioelectronics.
 30. [[SRC-1740 - Tanaka (2003)]] — Tanaka (2003). Antiapoptotic effect of haem oxygenase-1 induced by nitric oxide in experimental solid tumour. British journal of cancer.
-31. [[SRC-1720 - Unknown (1999)]] — Unknown (1999). Vakkala M., Lähteenmäki K., Raunio H., Pääkkö P., Soini Y. Apoptosis during breast carcinoma progression. Clin. Cancer Res., 5: 319-324, 199.
+31. [[SRC-1720 - Vakkala (1999)]] — Vakkala (1999). Vakkala M., Lähteenmäki K., Raunio H., Pääkkö P., Soini Y. Apoptosis during breast carcinoma progression. Clin. Cancer Res., 5: 319-324, 199.
 32. [[SRC-1729 - Vincent (2013)]] — Vincent (2013). Mesenchymal stem cell durotaxis depends on substrate stiffness gradient strength. Biotechnology journal.
 33. [[SRC-1741 - Was (2010)]] — Was (2010). Heme oxygenase-1 in tumor biology and therapy. Current drug targets.
 34. [[SRC-1733 - Wu (2012)]] — Wu (2012). Protective effects of aspirin from cardiac hypertrophy and oxidative stress in cardiomyopathic hamsters. Oxidative medicine and cellular longevity.

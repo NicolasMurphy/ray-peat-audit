@@ -60,22 +60,22 @@ Long before Peat's 1996-2007 essay (Wayback 2007-12-29), obstetrics had abandone
 - [ACOG Practice Bulletin No. 222, 2020, Obstet Gynecol](https://pubmed.ncbi.nlm.nih.gov/32443079/) (PMID:32443079, DOI:10.1097/AOG.0000000000003891) — `regulator_document` / `refutes_phenomenon`: ACOG clinical practice guideline establishing placental-endothelial pathophysiology, risk factors, and management of preeclampsia/eclampsia.
 
 ## Peat's Cited Sources
-- [[SRC-3089 - Unknown (1978)]] (`bibliography_inferred`, retrieval: `metadata_only`, fidelity: `pending`, in [[eclampsia]])
+- [[SRC-3089 - Shanklin (1978)]] (`bibliography_inferred`, retrieval: `metadata_only`, fidelity: `pending`, in [[eclampsia]])
 - [[SRC-3095 - John (1843)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[eclampsia]])
-- [[SRC-3096 - S (1874)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[eclampsia]])
-- [[SRC-3097 - L (1887)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[eclampsia]])
+- [[SRC-3096 - Rosenstein (1874)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[eclampsia]])
+- [[SRC-3097 - Charpentier (1887)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[eclampsia]])
 - [[SRC-3092 - Sigmund (1897)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[eclampsia]]) — 1897 German monograph confirmed bibliographically, but original monograph text was not directly retrieved for verbatim entailment audit (note historically Freud actually emphasized intrauterine fetal maldevelopment as a common antecedent of difficult/premature birth and CP, rather than maternal malnutrition causing eclampsia).
 - [[SRC-3098 - Robert (1935)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[eclampsia]])
-- [[SRC-3103 - G (1940)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[eclampsia]])
-- [[SRC-3093 - A (1951)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[eclampsia]]) — Bibliographic record verified (PMID 14829440, DOI 10.1093/oxfordjournals.aje.a119453), but no verbatim abstract or open full text could be retrieved; Peat cites it adversarially.
-- [[SRC-3090 - Unknown (1962)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[eclampsia]]) — Bibliographic metadata confirmed (PMID 14015361, DOI 10.1016/0002-9378(62)90518-5), but neither abstract nor open full text could be retrieved.
-- [[SRC-3091 - J (1962)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[eclampsia]]) — Bibliographic record verified (PMID 13888974; author is N. J. Eastman, not J. F. Eastman), but no abstract or open full text could be retrieved to verify Peat's specific summary.
-- [[SRC-3094 - L (1968)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[eclampsia]]) — Bibliographic metadata verified (PMID 5742111), but no abstract or open full text was retrievable; Peat cites Chesley's familial-recurrence finding adversarially to reject genetic interpretations.
-- [[SRC-3101 - R (1969)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[eclampsia]])
+- [[SRC-3103 - Smith (1940)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[eclampsia]])
+- [[SRC-3093 - Lilienfield (1951)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[eclampsia]]) — Bibliographic record verified (PMID 14829440, DOI 10.1093/oxfordjournals.aje.a119453), but no verbatim abstract or open full text could be retrieved; Peat cites it adversarially.
+- [[SRC-3090 - BREWER (1962)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[eclampsia]]) — Bibliographic metadata confirmed (PMID 14015361, DOI 10.1016/0002-9378(62)90518-5), but neither abstract nor open full text could be retrieved.
+- [[SRC-3091 - Eastman (1962)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[eclampsia]]) — Bibliographic record verified (PMID 13888974; author is N. J. Eastman, not J. F. Eastman), but no abstract or open full text could be retrieved to verify Peat's specific summary.
+- [[SRC-3094 - Chesley (1968)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[eclampsia]]) — Bibliographic metadata verified (PMID 5742111), but no abstract or open full text was retrievable; Peat cites Chesley's familial-recurrence finding adversarially to reject genetic interpretations.
+- [[SRC-3101 - Searcy (1969)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[eclampsia]])
 - [[SRC-3099 - Unknown (1975)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[eclampsia]])
-- [[SRC-2619 - Unknown (1976)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `contradicts/mechanism`, in [[eclampsia]]) — Directly contradicts Peat's hepatic-malnutrition/failed-insulin-inactivation mechanism: Singh (1976) found LOWER (not elevated/un-inactivated) fasting and post-load plasma insulin with diabetic-like glucose intolerance in severe preeclampsia, and explicitly attributed these metabolic changes downstream to maternal pancreatic beta-cell anoxia caused by preeclamptic vascular pathology rather than malnutrition causing preeclampsia.
-- [[SRC-3102 - L (1978)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[eclampsia]])
-- [[SRC-3100 - G (1994)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `pending`, in [[eclampsia]])
+- [[SRC-2619 - Singh (1976)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `contradicts/mechanism`, in [[eclampsia]]) — Directly contradicts Peat's hepatic-malnutrition/failed-insulin-inactivation mechanism: Singh (1976) found LOWER (not elevated/un-inactivated) fasting and post-load plasma insulin with diabetic-like glucose intolerance in severe preeclampsia, and explicitly attributed these metabolic changes downstream to maternal pancreatic beta-cell anoxia caused by preeclamptic vascular pathology rather than malnutrition causing preeclampsia.
+- [[SRC-3102 - Chesley (1978)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[eclampsia]])
+- [[SRC-3100 - Belasco (1994)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `pending`, in [[eclampsia]])
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions

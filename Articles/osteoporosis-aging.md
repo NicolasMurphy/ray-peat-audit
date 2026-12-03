@@ -54,7 +54,7 @@ tags:
 2. [[SRC-1070 - Ashizawa (1997)]] — Ashizawa (1997). A bout of resistance exercise increases urinary calcium independently of osteoclastic activation in men. Journal of applied physiology (Bethesda, Md. : 1985).
 3. [[SRC-1074 - Balnave (1997)]] — Balnave (1997). Improving eggshell quality at high temperatures with dietary sodium bicarbonate. Poultry science.
 4. [[SRC-1058 - Berezovs'kyi (2000)]] — Berezovs'kyi (2000). [The effect of measured hypoxia on the development of situational osteopenia]. Fiziol Zh.
-5. [[SRC-1059 - Unknown (2002)]] — Unknown (2002). Plast Reconstr Surg 109(7):2384-97, 2002. Hypoxia and VEGF up-regulate BMP-2 mRNA and protein expression in microvascular endothelial cells:.
+5. [[SRC-1059 - Bouletreau (2002)]] — Bouletreau (2002). Plast Reconstr Surg 109(7):2384-97, 2002. Hypoxia and VEGF up-regulate BMP-2 mRNA and protein expression in microvascular endothelial cells:.
 6. [[SRC-1078 - Bunyaratavej (2009)]] — Bunyaratavej (2009). The role of vitamin K2 on osteoblastic functions by using stem cell model. Journal of the Medical Association of Thailand = Chotmaihet thangphaet.
 7. [[SRC-1079 - Bunyaratavej (2009)]] — Bunyaratavej (2009). Highly recommended dose of MK4 for osteoporosis. Journal of the Medical Association of Thailand = Chotmaihet thangphaet.
 8. [[SRC-1066 - Bushinsky (1993)]] — Bushinsky (1993). Effects of metabolic and respiratory acidosis on bone. Current opinion in nephrology and hypertension.
@@ -62,7 +62,7 @@ tags:
 10. [[SRC-1067 - Bushinsky (1993)]] — Bushinsky (1993). Physicochemical effects of acidosis on bone calcium flux and surface ion composition. Journal of bone and mineral research : the official journal of the American Society for Bone and Mineral Research.
 11. [[SRC-1068 - Bushinsky (2003)]] — Bushinsky (2003). Chronic acidosis-induced alteration in bone bicarbonate and phosphate. American journal of physiology. Renal physiology.
 12. [[SRC-1052 - Bergstrom (2009)]] — Bergstrom (2009). The hip fracture incidence curve is shifting to the right. Acta Orthop.
-13. [[SRC-1065 - Unknown (1957)]] — Unknown (1957). , The relationship between the histology of the thyroid and the salivary glands and the incidence of dental caries in the rat, Bixler D, Muhler JC, Shafer WB. J Dent Res.
+13. [[SRC-1065 - BIXLER (1957)]] — BIXLER (1957). , The relationship between the histology of the thyroid and the salivary glands and the incidence of dental caries in the rat, Bixler D, Muhler JC, Shafer WB. J Dent Res.
 14. [[SRC-1057 - Boyce (1990)]] — Boyce (1990). Sequential histomorphometric changes in cancellous bone from ovariohysterectomized dogs. J Bone Miner Res.
 15. [[SRC-1108 - Blumsohn (1994)]] — Blumsohn (1994). The effect of calcium supplementation on the circadian rhythm of bone resorption. The Journal of clinical endocrinology and metabolism.
 16. [[SRC-1115 - Branca (2002)]] — Branca (2002). Urinary collagen cross-links as biochemical markers of growth: an evaluation of biological variables. Annals of nutrition & metabolism.
@@ -70,16 +70,16 @@ tags:
 18. [[SRC-1062 - Chen (2010)]] — Chen (2010). Obesity reduces bone density associated with activation of PPARγ and suppression of Wnt/β-catenin in rapidly growing male rats. PloS one.
 19. [[SRC-1082 - Chen (2011)]] — Chen (2011). [Effect of aspirin administration for the treatment of osteoporosis in ovariectomized rat model]. Zhonghua Yi Xue Za Zhi.
 20. [[SRC-1116 - Colle (1987)]] — Colle (1987). [Osteocalcin in children of short stature and its nocturnal variations]. Archives francaises de pediatrie.
-21. [[SRC-1094 - Unknown (2011)]] — Unknown (2011). Amino Acids. 2011 Aug 2. Characterization of the transglutaminase gene family in zebrafish and in vivo analysis of transglutaminase-dependen.
+21. [[SRC-1094 - Deasey (2011)]] — Deasey (2011). Amino Acids. 2011 Aug 2. Characterization of the transglutaminase gene family in zebrafish and in vivo analysis of transglutaminase-dependen.
 22. [[SRC-1109 - DeSanto (1988)]] — DeSanto (1988). Circadian rhythm with acrophase at night for urinary excretion of calcium and magnesium in childhood: population-based data of the cimitile study in southern Italy. Mineral and electrolyte metabolism.
-23. [[SRC-1118 - Unknown (2011)]] — Unknown (2011). QJM. 2011 Jul 18. Non-psychiatric comorbidity associated with Alzheimer's disease. Duthie A, Chew D, Soiza RL.
+23. [[SRC-1118 - Duthie (2011)]] — Duthie (2011). QJM. 2011 Jul 18. Non-psychiatric comorbidity associated with Alzheimer's disease. Duthie A, Chew D, Soiza RL.
 24. [[SRC-1110 - Eastell (1992)]] — Eastell (1992). Nyctohemeral changes in bone turnover assessed by serum bone Gla-protein concentration and urinary deoxypyridinoline excretion: effects of growth and ageing. Clin Sci (Lond).
 25. [[SRC-1053 - ELZAY (1964)]] — ELZAY (1964). EFFECTS OF SIMULTANEOUS ADMINISTRATION OF ESTROGEN AND PARATHYROID EXTRACT UPON TEETH, PERIODONTIUM, AND LONG BONES OF GROWING ALBINO MICE. Journal of dental research.
 26. [[SRC-1085 - Glynn (2000)]] — Glynn (2000). Organochlorines and bone mineral density in Swedish men from the general population. Osteoporosis international : a journal established as result of cooperation between the European Foundation for Osteoporosis and the National Osteoporosis Foundation of the USA.
 28. [[SRC-1069 - Hall (1987)]] — Hall (1987). Role of carbonic anhydrase in bone resorption: effect of acetazolamide on basal and parathyroid hormone-induced bone metabolism. Calcified tissue international.
 29. [[SRC-1086 - Holm (2006)]] — Holm (2006). Embryonic exposure to o,p'-DDT causes eggshell thinning and altered shell gland carbonic anhydrase expression in the domestic hen. Environ Toxicol Chem.
 30. [[SRC-1099 - Horner (2009)]] — Horner (2009). The effect of sex hormones on bone metabolism of the otic capsule--an overview. Hearing research.
-31. [[SRC-1104 - Unknown (2011)]] — Unknown (2011). J Bone Miner Res. May 23, 2011:439. Efficacy of serotonin inhibition in mouse models of bone loss. Inose H, Zhou B, Yadav VK, Guo XE, Karsen.
+31. [[SRC-1104 - Inose (2011)]] — Inose (2011). J Bone Miner Res. May 23, 2011:439. Efficacy of serotonin inhibition in mouse models of bone loss. Inose H, Zhou B, Yadav VK, Guo XE, Karsen.
 33. [[SRC-1063 - Khan (1996)]] — Khan (1996). Changes in plasma electrolytes during acclimatization at high altitude. JPMA. The Journal of the Pakistan Medical Association.
 34. [[SRC-1106 - Kaji (2010)]] — Kaji (2010). Low density lipoprotein-cholesterol levels affect vertebral fracture risk in female patients with primary hyperparathyroidism. Experimental and clinical endocrinology & diabetes : official journal, German Society of Endocrinology [and] German Diabetes Association.
 36. [[SRC-1105 - Karsenty (2011)]] — Karsenty (2011). The importance of the gastrointestinal tract in the control of bone mass accrual. Gastroenterology.
@@ -97,21 +97,21 @@ tags:
 50. [[SRC-1092 - Mbuyi-Muamba (1987)]] — Mbuyi-Muamba (1987). Studies on EDTA extracts and collagenase digests from osteoporotic cancellous bone of the femoral head. Clinical biochemistry.
 51. [[SRC-1091 - Miller (1990)]] — Miller (1990). Intramuscular collagen and serum hydroxyproline as related to implanted testosterone, dihydrotestosterone and estradiol-17 beta in growing wethers. Journal of animal science.
 52. [[SRC-1119 - Morton (2007)]] — Morton (2007). Premature graying, balding, and low bone mineral density in older women and men: the Rancho Bernardo study. Journal of aging and health.
-53. [[SRC-1054 - Unknown (1952)]] — Unknown (1952). J. Dental Res 31: 798, 1952, The effects of orchiectomy and ovariectomy on dental caries in immature rats, Muhler JC and Shafer WG.
+53. [[SRC-1054 - MUHLER (1952)]] — MUHLER (1952). J. Dental Res 31: 798, 1952, The effects of orchiectomy and ovariectomy on dental caries in immature rats, Muhler JC and Shafer WG.
 54. [[SRC-1072 - Nijweide (1981)]] — Nijweide (1981). Biochemical and histological studies on various bone cell preparations. Calcified tissue international.
 56. [[SRC-1087 - Oestreicher (1971)]] — Oestreicher (1971). DDE reduces medullary bone formation in birds. Nature.
 57. [[SRC-1112 - Ohgitani (1997)]] — Ohgitani (1997). [Effects of calcium supplementation using AAACa or milk on nocturnal bone resorption in young women]. Nihon Ronen Igakkai zasshi. Japanese journal of geriatrics.
 58. [[SRC-1080 - Otsuka (2005)]] — Otsuka (2005). Vitamin K2 binds 17beta-hydroxysteroid dehydrogenase 4 and modulates estrogen metabolism. Life Sci.
 59. [[SRC-1113 - Pedersen (1995)]] — Pedersen (1995). Circadian rhythm in type I collagen formation in postmenopausal women with and without osteopenia. Osteoporosis international : a journal established as result of cooperation between the European Foundation for Osteoporosis and the National Osteoporosis Foundation of the USA.
 61. [[SRC-1064 - Richalet (2010)]] — Richalet (2010). Effects of high-altitude hypoxia on the hormonal response to hypothalamic factors. American journal of physiology. Regulatory, integrative and comparative physiology.
-62. [[SRC-1093 - Unknown (1952)]] — Unknown (1952). Biochem. J. vol. 50:537-542, 1952, Studies on the skeletal tissues. 2. The collagen content of bones from rabbits, oxen and humans. Rogers H.
+62. [[SRC-1093 - ROGERS (1952)]] — ROGERS (1952). Biochem. J. vol. 50:537-542, 1952, Studies on the skeletal tissues. 2. The collagen content of bones from rabbits, oxen and humans. Rogers H.
 63. [[SRC-1125 - Rovensk (2003)]] — Rovensk (2003). Eggshell calcium in the prevention and treatment of osteoporosis. International journal of clinical pharmacology research.
 64. [[SRC-1126 - Schaafsma (2002)]] — Schaafsma (2002). Positive effects of a chicken eggshell powder-enriched vitamin-mineral supplement on femoral neck bone mineral density in healthy late post-menopausal Dutch women. The British journal of nutrition.
 66. [[SRC-0258 - Semenov (1990)]] — Semenov (1990). [Effect of inflammatory mediators on respiration in rat liver mitochondria]. Ukrainskii biokhimicheskii zhurnal (1978).
 67. [[SRC-1083 - Shen (2011)]] — Shen (2011). Aspirin attenuates pulmonary arterial hypertension in rats by reducing plasma 5-hydroxytryptamine levels. Cell biochemistry and biophysics.
 68. [[SRC-1100 - Spatling (1982)]] — Spatling (1982). Influence of prolactin on metabolism and energy production in perfused corpus luteum bearing bovine ovaries. Arch Gynecol.
 69. [[SRC-1101 - Strizhkov (1991)]] — Strizhkov (1991). [Metabolism of thyroid gland cells as affected by prolactin and emotional-physical stress]. Problemy endokrinologii.
-70. [[SRC-1061 - Unknown (2007)]] — Unknown (2007). J Biol Chem 282(35):25406-15, 2007. Ultrasound induces hypoxia-inducible factor-1 activation and inducible nitric-oxide synthase expression.
+70. [[SRC-1061 - Tang (2007)]] — Tang (2007). J Biol Chem 282(35):25406-15, 2007. Ultrasound induces hypoxia-inducible factor-1 activation and inducible nitric-oxide synthase expression.
 71. [[SRC-1095 - Turecek (2008)]] — Turecek (2008). Collagen cross-linking influences osteoblastic differentiation. Calcif Tissue Int.
 72. [[SRC-1084 - Vasudev (2000)]] — Vasudev (2000). Synergistic effect of released aspirin/heparin for preventing bovine pericardial calcification. Artificial organs.
 73. [[SRC-1102 - Wade (1986)]] — Wade (1986). Energy balance and brown adipose tissue thermogenesis during pregnancy in Syrian hamsters. Am J Physiol.

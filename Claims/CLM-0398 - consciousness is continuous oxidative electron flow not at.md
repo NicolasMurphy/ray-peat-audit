@@ -59,7 +59,7 @@ While the ~4–7 second syncope blackout timeline had been established in human 
 
 ## Peat's Cited Sources
 - [[SRC-2654 - Valley (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[epilepsy-progesterone]]) — 1927 J Bacteriol article lacks a PubMed abstract and PMC XML full-text body (metadata_only); secondary mention via Rahn (1941) in Peat's notes concerns bacterial CO2 growth requirement rather than human consciousness.
-- [[SRC-2653 - O (1941)]] (`explicitly_cited`, retrieval: `unretrievable`, fidelity: `unretrievable`, in [[epilepsy-progesterone]]) — 1941 Growth article is not indexed in PubMed and primary full text was not retrievable; note that microbial CO2 requirement for growth reflects anaplerotic carboxylation biochemistry rather than a physical mechanism for human consciousness.
+- [[SRC-2653 - Rahn (1941)]] (`explicitly_cited`, retrieval: `unretrievable`, fidelity: `unretrievable`, in [[epilepsy-progesterone]]) — 1941 Growth article is not indexed in PubMed and primary full text was not retrievable; note that microbial CO2 requirement for growth reflects anaplerotic carboxylation biochemistry rather than a physical mechanism for human consciousness.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions

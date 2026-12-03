@@ -69,7 +69,7 @@ Every confirmed pillar Peat drew upon was already established well before his 19
 
 ## Peat's Cited Sources
 - [[SRC-1908 - Smith (1992)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[natural-estrogens]])
-- [[SRC-1897 - Unknown (1993)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[natural-estrogens]])
+- [[SRC-1897 - Rodriguez (1993)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[natural-estrogens]])
 - [[SRC-1907 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[natural-estrogens]])
 - [[SRC-1632 - Hilakivi-Clarke (1997)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[breastcancer]])
 - [[SRC-1623 - Benjamin (1998)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[breastcancer]]) — Supports that perinatal ionizing radiation increases lifetime cancer risk and non-fatal (though not fatal) mammary carcinomas in beagles, but does not support Peat's endocrine 'hormonal imprinting' (hypothyroidism/hyperestrogenism) mechanism or his dietary PUFA/phytoestrogen/autoimmunity/puberty claims.
@@ -83,7 +83,7 @@ Every confirmed pillar Peat drew upon was already established well before his 19
 - [[SRC-1630 - Hilakivi-Clarke (1999)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[breastcancer]])
 - [[SRC-1636 - Wattigney (1999)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[breastcancer]])
 - [[SRC-3765 - North (2000)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[vegetables]])
-- [[SRC-3037 - L (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[immunodeficiency]]) — Bare inline attribution ('L. C. Strong') without title, year, or specific retrievable study on prenatal imprinting of puberty and reproductive senescence.
+- [[SRC-3037 - Strong (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[immunodeficiency]]) — Bare inline attribution ('L. C. Strong') without title, year, or specific retrievable study on prenatal imprinting of puberty and reproductive senescence.
 - [[SRC-3036 - Talal (1987)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[immunodeficiency]]) — Supports that late-gestation pharmacological estrogen in pregnant mice induces lasting autoimmune-like immune alterations in offspring, but does not address phytoestrogens, PUFAs, radiation, protein deficiency, thyroid status, obesity, puberty timing, or cancer.
 - [[SRC-2518 - Ahmed (1989)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[immunodeficiency]]) — Supports prenatal estrogen immunological imprinting of autoimmune infiltrates in preliminary mouse experiments, but does not address phytoestrogens, dietary PUFAs, radiation, protein deficiency, hypothyroidism, obesity, puberty timing, or adult breast/prostate cancer.
 - [[SRC-3035 - Csaba (1998)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[immunodeficiency]]) — Supports perinatal synthetic-steroid receptor imprinting in rats (allylestrenol altering adult thymic GR and uterine ER density), but does not test dietary PUFAs, soy phytoestrogens, radiation, protein deficiency, hypothyroidism, obesity, puberty timing, or cancer.

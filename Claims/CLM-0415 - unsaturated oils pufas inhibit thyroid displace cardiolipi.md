@@ -100,15 +100,15 @@ Peat advanced this sweeping anti-PUFA disease thesis in 1993-2005 (Wayback upper
 - [[SRC-1390 - Vessby (1990)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
 - [[SRC-1304 - Suzuki (1992)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[natural-estrogens]])
 - [[SRC-1391 - Vessby (1992)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
-- [[SRC-2414 - Unknown (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers2]])
-- [[SRC-2416 - Unknown (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers2]])
-- [[SRC-2417 - Unknown (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers2]])
-- [[SRC-2419 - Unknown (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers2]])
-- [[SRC-1376 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
-- [[SRC-1385 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[glycemia]]) — Supports only that a high-fat diet using safflower oil induced obesity and hyperglycemia in C57BL/6 mice; did not compare unsaturated vs saturated fat (high-fat diets generally induce mouse obesity/hyperglycemia) and did not test thyroid inhibition, cardiolipin remodeling, cytochrome oxidase copper loss, or human diabetes.
-- [[SRC-2412 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers2]])
-- [[SRC-2413 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers2]])
-- [[SRC-2415 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers2]])
+- [[SRC-2414 - Mutisya (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers2]])
+- [[SRC-2416 - Balazs (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers2]])
+- [[SRC-2417 - Simonian (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers2]])
+- [[SRC-2419 - Bhatnagar (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers2]])
+- [[SRC-1376 - Douillet (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
+- [[SRC-1385 - Ikemoto (1995)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[glycemia]]) — Supports only that a high-fat diet using safflower oil induced obesity and hyperglycemia in C57BL/6 mice; did not compare unsaturated vs saturated fat (high-fat diets generally induce mouse obesity/hyperglycemia) and did not test thyroid inhibition, cardiolipin remodeling, cytochrome oxidase copper loss, or human diabetes.
+- [[SRC-2412 - Sohal (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers2]])
+- [[SRC-2413 - Paradies (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers2]])
+- [[SRC-2415 - Bowling (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers2]])
 - [[SRC-2418 - Liu (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers2]])
 - [[SRC-1903 - Dugrillon (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[natural-estrogens]])
 - [[SRC-2576 - Hardwick (1997)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[ms]])
@@ -120,10 +120,10 @@ Peat advanced this sweeping anti-PUFA disease thesis in 1993-2005 (Wayback upper
 - [[SRC-1389 - Pelik (2001)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
 - [[SRC-1392 - Xu (2001)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
 - [[SRC-1412 - Ephraim (nd)]] (`explicitly_cited`, retrieval: `unretrievable`, fidelity: `unretrievable`, in [[diabetes]]) — No specific publication was cited by Peat (author name only), and neither a matching primary PubMed abstract nor digitized full text of Racker's monograph passage could be retrieved.
-- [[SRC-1592 - B (1976)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[unsaturated-oils]]) — Only book metadata and secondary summaries were retrieved for Barnes & Galton (1976), and Peat's inline '1994 references' are unnamed and unretrievable; moreover, the 1976 book is a popular clinical monograph rather than primary experimental literature on PUFA inhibition of thyroid transport/cardiolipin.
+- [[SRC-1592 - Barnes (1976)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[unsaturated-oils]]) — Only book metadata and secondary summaries were retrieved for Barnes & Galton (1976), and Peat's inline '1994 references' are unnamed and unretrievable; moreover, the 1976 book is a popular clinical monograph rather than primary experimental literature on PUFA inhibition of thyroid transport/cardiolipin.
 - [[SRC-2278 - Boeynaems (1981)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[fats-degeneration3]]) — Shows only that rat thyroid tissue and lactoperoxidase can iodinate DHA into an iodolactone in vitro; does not demonstrate in vivo hypothyroidism, mitochondrial respiratory suppression, cardiolipin remodeling, or chronic disease causation by dietary PUFAs.
 - [[SRC-2279 - Takeuchi (1991)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[fats-degeneration3]]) — Supports in vitro inhibition/uncoupling of isolated rat brain mitochondrial NAD-linked respiration by free unsaturated fatty acids (modeling acute cerebral ischemia), but explicitly found cytochrome c oxidase was scarcely inhibited (cutting against CLM-0415's cytochrome-oxidase mechanism) and did not test dietary oils, thyroid function, cardiolipin, or chronic diseases.
-- [[SRC-1385 - Unknown (1995)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[diabetes]]) — Supports only that a high-fat diet using safflower oil induced obesity and hyperglycemia in C57BL/6 mice; did not compare unsaturated vs saturated fat (high-fat diets generally induce mouse obesity/hyperglycemia) and did not test thyroid inhibition, cardiolipin remodeling, cytochrome oxidase copper loss, or human diabetes.
+- [[SRC-1385 - Ikemoto (1995)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[diabetes]]) — Supports only that a high-fat diet using safflower oil induced obesity and hyperglycemia in C57BL/6 mice; did not compare unsaturated vs saturated fat (high-fat diets generally induce mouse obesity/hyperglycemia) and did not test thyroid inhibition, cardiolipin remodeling, cytochrome oxidase copper loss, or human diabetes.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions

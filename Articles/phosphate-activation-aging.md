@@ -58,7 +58,7 @@ tags:
 14. [[SRC-3477 - Davis (1995)]] — Davis (1995). Indirect coupling of phosphate release to de novo tension generation during muscle contraction. Proceedings of the National Academy of Sciences of the United States of America.
 15. [[SRC-3470 - D (2011)]] — D (2011). Downregulation of NaPi-IIa and NaPi-IIb Na-coupled phosphate transporters by coexpression of Klotho. Cellular physiology and biochemistry : international journal of experimental cellular physiology, biochemistry, and pharmacology.
 16. [[SRC-3457 - Duan (1989)]] — Duan (1989). A rapid phosphate-induced depression of heart subsarcolemmal mitochondrial oxidative phosphorylation. Research communications in chemical pathology and pharmacology.
-17. [[SRC-3511 - Unknown (2011)]] — Unknown (2011). Med Princ Pract. 2011 Dec 16. Inflammatory Biomarkers in Patients with Asymptomatic Primary Hyperparathyroidism. Emam AA, Mousa SG, Ahmed KY.
+17. [[SRC-3511 - Emam (2011)]] — Emam (2011). Med Princ Pract. 2011 Dec 16. Inflammatory Biomarkers in Patients with Asymptomatic Primary Hyperparathyroidism. Emam AA, Mousa SG, Ahmed KY.
 18. [[SRC-3460 - Unknown (2009)]] — Unknown (2009). J of Dental Res. JDR January 2009 vol. 88 no. 1 39-44. Phosphate Regulates Osteopontin Gene Transcription. Fatherazi S, Matsa-Dunn D, Foster.
 19. [[SRC-3497 - Fulop (1968)]] — Fulop (1968). The phosphaturic effect of sodium bicarbonate and acetazolamide in dogs. The Journal of clinical investigation.
 20. [[SRC-3487 - Gouvea (2006)]] — Gouvea (2006). Kosmotropic salt activation and substrate specificity of poliovirus protease 3C. Biochemistry.
@@ -99,7 +99,7 @@ tags:
 55. [[SRC-3509 - Xu (2003)]] — Xu (2003). Regulation of intestinal NaPi-IIb cotransporter gene expression by estrogen. American journal of physiology. Gastrointestinal and liver physiology.
 56. [[SRC-3510 - Unknown (nd)]] — Unknown (n.d.). "These studies demonstrate for the first time that estrogen stimulates intestinal sodium-dependent phosphate absorption in female rats. This.
 57. [[SRC-3516 - Yamada (1986)]] — Yamada (1986). [Effect of sodium salicylate on renal handling of calcium, phosphate and magnesium]. Nihon yakurigaku zasshi. Folia pharmacologica Japonica.
-58. [[SRC-3517 - Unknown (nd)]] — Unknown (n.d.). reabsorption of Pi and Mg, respectively.".
+58. [[SRC-3517 - Yamada (nd)]] — Yamada (n.d.). reabsorption of Pi and Mg, respectively.".
 59. [[SRC-3488 - Yamanaka (1995)]] — Yamanaka (1995). Stimulation of the herpes simplex virus type I protease by antichaeotrophic salts. The Journal of biological chemistry.
 60. [[SRC-3463 - Yu (1998)]] — Yu (1998). A functional role for osteopontin in experimental crescentic glomerulonephritis in the rat. Proceedings of the Association of American Physicians.
 61. [[SRC-3512 - Yuan (2012)]] — Yuan (2012). Deletion of PTH rescues skeletal abnormalities and high osteopontin levels in Klotho-/- mice. PLoS genetics.

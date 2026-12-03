@@ -84,7 +84,7 @@ tags:
 26. [[SRC-0663 - Gizard (2006)]] — Gizard (2006). TReP-132 Is a Novel Progesterone Receptor Coactivator Required for the Inhibition of Breast Cancer Cell Growth and Enhancement of Differentiation by Progesterone. Mol Cell Biol.
 27. [[SRC-1702 - Gyulai (1982)]] — Gyulai (1982). NAD/NADH: redox state changes on cat brain cortex during stimulation and hypercapnia. The American journal of physiology.
 28. [[SRC-1688 - Inoue (1995)]] — Inoue (1995). Induction of catechol-O-methyltransferase in the luminal epithelium of rat uterus by progesterone: inhibition by RU-486. Drug metabolism and disposition: the biological fate of chemicals.
-29. [[SRC-1653 - Unknown (nd)]] — Unknown (n.d.). Hertz R, Cromer J.K., Young J.P. and Westfall B.B., pages 366-374, in Symposium on Steroids in Experimental and Clinical Practice, Abraham W.
+29. [[SRC-1653 - HERTZ (nd)]] — HERTZ (n.d.). Hertz R, Cromer J.K., Young J.P. and Westfall B.B., pages 366-374, in Symposium on Steroids in Experimental and Clinical Practice, Abraham W.
 30. [[SRC-1649 - Ishibashi (2005)]] — Ishibashi (2005). Progesterone receptor in non-small cell lung cancer--a potent prognostic factor and possible target for endocrine therapy. Cancer research.
 31. [[SRC-1689 - Kennedy (1986)]] — Kennedy (1986). Effect of progesterone on the metabolism of noradrenaline in rabbit uterine endometrium and myometrium. Naunyn Schmiedebergs Arch Pharmacol.
 32. [[SRC-1701 - Laborit (1971)]] — Laborit (1971). [The inhibiting effect of atmospheres oxygenated without CO2 on the respiration of rat tissue slices (brain, liver). Physiopathological implications]. Agressologie: revue internationale de physio-biologie et de pharmacologie appliquees aux effets de l'agression.
@@ -116,7 +116,7 @@ tags:
 58. [[SRC-0472 - Persad (1990)]] — Persad (1990). Erythrocyte stearic to oleic acid ratio in prostatic carcinoma. British journal of urology.
 59. [[SRC-1666 - Prueitt (2006)]] — Prueitt (2006). and IGF-I activate the Akt pathway in breast cancer. Int J Cancer.
 60. [[SRC-1679 - Unknown (1976)]] — Unknown (1976). Biology of reproduction 15, 153-157, 1976, Sex steroids in reproductive tract tissues: Regulation of estradiol concentrations by progesteron.
-61. [[SRC-1709 - Unknown (2005)]] — Unknown (2005). Carla Rothenberg, History of hormone therapy, http:leda.law.harvard.edu/leda/data/711/Rothenberg05. pdf. 2005.
+61. [[SRC-1709 - Rothenberg (2005)]] — Rothenberg (2005). Carla Rothenberg, History of hormone therapy, http:leda.law.harvard.edu/leda/data/711/Rothenberg05. pdf. 2005.
 62. [[SRC-1641 - Santoro (1996)]] — Santoro (1996). Characterization of reproductive hormonal dynamics in the perimenopause. The Journal of clinical endocrinology and metabolism.
 63. [[SRC-0671 - Secreto (1984)]] — Secreto (1984). High testosterone and low progesterone circulating levels in premenopausal patients with hyperplasia and cancer of the breast. Cancer research.
 64. [[SRC-1680 - Selcer (1988)]] — Selcer (1988). Progesterone down-regulation of nuclear estrogen receptor: a fundamental mechanism in birds and mammals. General and comparative endocrinology.
@@ -131,7 +131,7 @@ tags:
 74. [[SRC-1643 - Thijssen (1986)]] — Thijssen (1986). Uptake and concentration of steroid hormones in mammary tissues. Annals of the New York Academy of Sciences.
 76. [[SRC-1705 - Torbati (2003)]] — Torbati (2003). Carbon dioxide: a "waste product" with potential therapeutic utilities in critical care. Critical care medicine.
 77. [[SRC-1686 - Utsumi (2000)]] — Utsumi (2000). Elevated steroid sulfatase expression in breast cancers. The Journal of steroid biochemistry and molecular biology.
-78. [[SRC-1694 - Unknown (1980)]] — Unknown (1980). Influence of endogenous opiates on anterior pituitary function. Van Vugt DA, Meites J. Fed Proc.
+78. [[SRC-1694 - Van Vugt (1980)]] — Van Vugt (1980). Influence of endogenous opiates on anterior pituitary function. Van Vugt DA, Meites J. Fed Proc.
 79. [[SRC-1644 - Vermeulen (1978)]] — Vermeulen (1978). Sex hormone concentrations in post-menopausal women. Clinical endocrinology.
 80. [[SRC-1645 - Vermeulen-Meiners (1984)]] — Vermeulen-Meiners (1984). The endogenous concentration of estradiol and estrone in normal human postmenopausal endometrium. Journal of steroid biochemistry.
 81. [[SRC-1646 - Yager (2000)]] — Yager (2000). Endogenous estrogens as carcinogens through metabolic activation. Journal of the National Cancer Institute. Monographs.

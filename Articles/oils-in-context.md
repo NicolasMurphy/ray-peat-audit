@@ -50,4 +50,4 @@ tags:
 - [[CLM-0807 - pufa disrupt vitamin e ubiquinone charge transfer complex]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
 
 ## Bibliography
-1. [[SRC-2267 - Unknown (1986)]] — Unknown (1986). Sinclair, H., Prog. Lipid Res. 25: 667-72, "History of EFA & their prostanoids: some personal reminiscences." E. Barrett-Connor, N. Engl. J.
+1. [[SRC-2267 - Black (1986)]] — Black (1986). Sinclair, H., Prog. Lipid Res. 25: 667-72, "History of EFA & their prostanoids: some personal reminiscences." E. Barrett-Connor, N. Engl. J.

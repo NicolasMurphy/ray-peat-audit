@@ -59,23 +59,23 @@ By Peat's 2006–2012 essays (Wayback 2012-06-08), quantitative biophysical cons
 ## Peat's Cited Sources
 - [[SRC-4214 - Unknown (nd)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[pathological-science-general-electric]]) — Supports altered density (-3%) and heat capacity (+25%) of water nanoconfined in 14 nm silica pores, which Peat extrapolates to tens-to-hundreds of molecular layers governing cellular physiology and MRI contrast in living cells (and mistypes '3% greater density' in his bibliography note).
 - [[SRC-4217 - Walter (nd)]] (`explicitly_cited`, retrieval: `unretrievable`, fidelity: `unretrievable`, in [[pathological-science-general-electric]]) — Bare author-name-only attribution without a specific cited work.
-- [[SRC-4218 - Unknown (nd)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[pathological-science-general-electric]]) — Discusses thin interfacial water films on silicate/clay mineral surfaces for prebiotic dehydration synthesis, which Peat extrapolates to tens-to-hundreds of structured water layers governing modern eukaryotic cellular physiology and MRI contrast.
+- [[SRC-4218 - Anderson (nd)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[pathological-science-general-electric]]) — Discusses thin interfacial water films on silicate/clay mineral surfaces for prebiotic dehydration synthesis, which Peat extrapolates to tens-to-hundreds of structured water layers governing modern eukaryotic cellular physiology and MRI contrast.
 - [[SRC-4227 - Raymond (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[pathological-science-general-electric]])
 - [[SRC-4220 - Unknown (1933)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[pathological-science-general-electric]])
 - [[SRC-4222 - Unknown (1946)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[pathological-science-general-electric]])
-- [[SRC-4232 - Unknown (1955)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `pending`, in [[pathological-science-general-electric]])
+- [[SRC-4232 - Derjaguin (1955)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `pending`, in [[pathological-science-general-electric]])
 - [[SRC-4225 - Unknown (1957)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[pathological-science-general-electric]])
-- [[SRC-4228 - Unknown (1964)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[pathological-science-general-electric]])
+- [[SRC-4228 - Derjaguin (1964)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[pathological-science-general-electric]])
 - [[SRC-4229 - Unknown (1964)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[pathological-science-general-electric]])
 - [[SRC-4230 - Unknown (1966)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[pathological-science-general-electric]])
-- [[SRC-4223 - Unknown (1969)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[pathological-science-general-electric]])
-- [[SRC-4224 - Unknown (1969)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[pathological-science-general-electric]])
+- [[SRC-4223 - Cope (1969)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[pathological-science-general-electric]])
+- [[SRC-4224 - Chamberlain (1969)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[pathological-science-general-electric]])
 - [[SRC-4219 - Unknown (1970)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[pathological-science-general-electric]]) — Demonstrates sub-zero (-35 to -60 C) phase behavior of tightly bound unfrozen water on clay minerals; Peat extrapolates cryogenic mineral-surface freezing behavior to body-temperature long-range multilayer water governing living-cell biochemistry and MRI contrast.
-- [[SRC-4231 - Unknown (1987)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[pathological-science-general-electric]])
-- [[SRC-4226 - Unknown (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[pathological-science-general-electric]])
+- [[SRC-4231 - Churaev (1987)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[pathological-science-general-electric]])
+- [[SRC-4226 - Wiggins (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[pathological-science-general-electric]])
 - [[SRC-4221 - Unknown (2005)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[pathological-science-general-electric]])
-- [[SRC-4215 - Unknown (2006)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[pathological-science-general-electric]]) — Purely speculative Medical Hypotheses essay about bulk cell water content/hydration in cancer (even positing accelerated respiration in hydrated cancer cells), providing no experimental proof of ordered multilayer vicinal water governing enzyme kinetics or MRI contrast.
-- [[SRC-4216 - Unknown (2007)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[pathological-science-general-electric]]) — Non-experimental speculative Medical Hypotheses article on bulk cellular hydration and metastasis; does not experimentally demonstrate long-range multilayer interfacial water structure.
+- [[SRC-4215 - McIntyre (2006)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[pathological-science-general-electric]]) — Purely speculative Medical Hypotheses essay about bulk cell water content/hydration in cancer (even positing accelerated respiration in hydrated cancer cells), providing no experimental proof of ordered multilayer vicinal water governing enzyme kinetics or MRI contrast.
+- [[SRC-4216 - McIntyre (2007)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[pathological-science-general-electric]]) — Non-experimental speculative Medical Hypotheses article on bulk cellular hydration and metastasis; does not experimentally demonstrate long-range multilayer interfacial water structure.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions

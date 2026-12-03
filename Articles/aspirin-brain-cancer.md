@@ -72,7 +72,7 @@ tags:
 28. [[SRC-2955 - Kuga (1995)]] — Kuga (1995). Inhibitory effects of aspirin on coronary hyperreactivity to autacoids after arterial balloon injury in miniature pigs. Journal of cardiovascular pharmacology.
 29. [[SRC-2936 - Lerner (1975)]] — Lerner (1975). Correlation of anti-inflammatory activity with inhibition of prostaglandin synthesis activity of nonsteroidal anti-estrogens and estrogens (38532). Proceedings of the Society for Experimental Biology and Medicine. Society for Experimental Biology and Medicine (New York, N.Y.).
 30. [[SRC-2931 - Ligumsky (1985)]] — Ligumsky (1985). Salicylic acid blocks indomethacin-induced cyclooxygenase inhibition and lesion formation in rat gastric mucosa. Proceedings of the Society for Experimental Biology and Medicine. Society for Experimental Biology and Medicine (New York, N.Y.).
-31. [[SRC-2937 - Unknown (2001)]] — Unknown (2001). Z Naturforsch [C] 2001 May-Jun; 56(5-6):455-63. Constant expression of cyclooxygenase-2 gene in prostate and the lower urinary tract of estr.
+31. [[SRC-2937 - Luo (2001)]] — Luo (2001). Z Naturforsch [C] 2001 May-Jun; 56(5-6):455-63. Constant expression of cyclooxygenase-2 gene in prostate and the lower urinary tract of estr.
 32. [[SRC-2969 - Moro (2000)]] — Moro (2000). Mechanisms of the neuroprotective effect of aspirin after oxygen and glucose deprivation in rat forebrain slices. Neuropharmacology.
 33. [[SRC-2930 - Orlowski (1987)]] — Orlowski (1987). A catch in the Reye. Pediatrics.
 34. [[SRC-2956 - Rao (1982)]] — Rao (1982). Effect of acetaminophen and salicylate on aspirin-induced inhibition of human platelet cyclo-oxygenase. Prostaglandins, leukotrienes, and medicine.

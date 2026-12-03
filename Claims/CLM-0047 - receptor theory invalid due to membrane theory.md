@@ -72,14 +72,14 @@ Targeted estrogen-receptor gene knockout ([Lubahn et al., 1993, Proc Natl Acad S
 - [[SRC-0972 - Albert (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[gelatin]]) — Author-only inline mention ('Albert Szent-Gyorgyi') with no specific work cited; fidelity cannot be verified against a specific source.
 - [[SRC-1039 - Hans (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[gelatin]]) — Bare author name ('Hans Selye') without specific title, year, or page reference; cannot verify what specific Selye passage Peat invokes against conventional receptor-ligand theory.
 - [[SRC-1201 - Albert (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[gelatin]]) — Unspecified inline mention of Szent-Gyorgyi's cardiac steroid studies without bibliographic reference; fidelity cannot be audited against a specific text.
-- [[SRC-1202 - I (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[gelatin]]) — Author-only inline mention ('I. P. Pavlov') without a specific bibliographic citation; cannot audit citation fidelity.
+- [[SRC-1202 - Pavlov (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[gelatin]]) — Author-only inline mention ('I. P. Pavlov') without a specific bibliographic citation; cannot audit citation fidelity.
 - [[SRC-1931 - Gilbert (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[cascara-energy-cancer-fda-laxative-abuse]]) — Author-only inline mention ('Gilbert Ling') without a specific journal article or book citation; cannot verify passage-level fidelity.
 - [[SRC-3309 - Unknown (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cascara-energy-cancer-fda-laxative-abuse]])
 - [[SRC-3941 - Albert (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cascara-energy-cancer-fda-laxative-abuse]])
 - [[SRC-3942 - William (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cascara-energy-cancer-fda-laxative-abuse]])
 - [[SRC-3943 - Albert (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cascara-energy-cancer-fda-laxative-abuse]])
 - [[SRC-3980 - Gilbert (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fatigue-aging-recuperation]])
-- [[SRC-3983 - W (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fatigue-aging-recuperation]])
+- [[SRC-3983 - Koch (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fatigue-aging-recuperation]])
 - [[SRC-3984 - Albert (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fatigue-aging-recuperation]])
 - [[SRC-3981 - Albert (1941)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fatigue-aging-recuperation]])
 - [[SRC-3982 - Albert (1941)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fatigue-aging-recuperation]])

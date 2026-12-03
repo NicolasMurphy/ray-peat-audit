@@ -65,13 +65,13 @@ Autoimmune T-cell-mediated pathogenesis of Type 1 diabetes was established decad
 - [Šrámek et al., 2021, Int J Mol Sci](https://pubmed.ncbi.nlm.nih.gov/33924206/) (PMID:33924206, DOI:10.3390/ijms22084285) — `systematic_review_or_meta` / `refutes_mechanism`: Molecular review showing saturated FAs induce ER-stress/CHOP/mitochondrial beta-cell apoptosis whereas unsaturated FAs are well tolerated and inhibit saturated-FA apoptosis.
 
 ## Peat's Cited Sources
-- [[SRC-1469 - Unknown (1878)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
+- [[SRC-1469 - Weir (1878)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
 - [[SRC-1396 - Hazinski (1975)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
 - [[SRC-0455 - Li (1990)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[glucose-sucrose-diabetes]])
-- [[SRC-1319 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glucose-sucrose-diabetes]])
+- [[SRC-1319 - Girard (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glucose-sucrose-diabetes]])
 - [[SRC-1321 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glucose-sucrose-diabetes]])
-- [[SRC-1395 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
-- [[SRC-1468 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
+- [[SRC-1395 - Girard (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
+- [[SRC-1468 - Berdanier (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
 - [[SRC-0377 - Bolon (1997)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `tangential`, in [[glycemia]]) — Studied cultured renal proximal tubular cells exposed to 0.4 mM palmitate, not pancreatic beta-cells, insulin secretion, polyunsaturated fatty acids, coconut oil, or diabetes.
 - [[SRC-1397 - Dobbins (2002)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
 - [[SRC-1398 - Gravena (2002)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
@@ -80,14 +80,14 @@ Autoimmune T-cell-mediated pathogenesis of Type 1 diabetes was established decad
 - [[SRC-3427 - Mao (2009)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
 - [[SRC-3426 - Boden (2012)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
 - [[SRC-1322 - Bernardo (nd)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `contradicts/both`, in [[glucose-sucrose-diabetes]]) — Although Houssay & Martinez (1947) did report complete alloxan protection by coconut oil vs severe toxicity on lard, their own dietary comparisons directly CONTRADICT Peat's claim that unsaturation drove lard's diabetogenicity and saturation conferred protection: highly saturated ox fat (beef tallow) worsened alloxan diabetes just as badly as lard, saturated butter offered zero protection, and high-PUFA corn oil slightly DIMINISHED alloxan action.
-- [[SRC-1361 - Unknown (1947)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[diabetes]])
+- [[SRC-1361 - Houssay (1947)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[diabetes]])
 - [[SRC-1324 - Wright (1988)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `contradicts/mechanism`, in [[glucose-sucrose-diabetes]]) — While confirming that EFAD prevents multiple low-dose STZ diabetes in CD-1 mice (1/13 vs 19/19), Wright et al.'s post-STZ linoleate repletion experiment directly CONTRADICTS Peat's proposed mechanism: EFAD did not prevent direct beta-cell chemical injury or non-autoimmune metabolic toxicity, but prevented macrophage- and eicosanoid-mediated autoimmune insulitis targeting STZ-injured islets.
 - [[SRC-1325 - Lefkowith (1990)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[glucose-sucrose-diabetes]]) — Supports Peat's narrow inline statement that EFAD increases resistance to acute inflammation (via macrophage depletion and LTB4 blockade in mouse peritonitis), but extrapolates to pancreatic beta-cell protection and diabetes (neither studied), and notably found dietary n-3 PUFAs also attenuated LTB4 and acute inflammation.
 - [[SRC-1326 - Benhamou (1995)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `contradicts/mechanism`, in [[glucose-sucrose-diabetes]]) — Peat overstates the outcome ('NOD mice didn't develop diabetes', whereas 20% still developed diabetes and insulitis persisted) and directly contradicts the paper's mechanism: Benhamou et al. showed EFAD lowered diabetes incidence via Th2/IL-4 and APC/eicosanoid immunoregulation in a genetically autoimmune model—NOT because unsaturated fats alone directly poison beta-cells with antibodies merely clearing damaged cells.
-- [[SRC-1356 - Unknown (1995)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[diabetes]]) — Supports that high-fat feeding causes skeletal muscle insulin resistance partially mediated by glucocorticoids (reversed ~65% by RU486), but extrapolates far beyond the paper to claim PUFAs selectively kill beta-cells, cause type 1 diabetes, or are opposed by coconut oil.
-- [[SRC-1368 - Unknown (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
-- [[SRC-1395 - Unknown (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
-- [[SRC-1467 - Unknown (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
+- [[SRC-1356 - Kusunoki (1995)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[diabetes]]) — Supports that high-fat feeding causes skeletal muscle insulin resistance partially mediated by glucocorticoids (reversed ~65% by RU486), but extrapolates far beyond the paper to claim PUFAs selectively kill beta-cells, cause type 1 diabetes, or are opposed by coconut oil.
+- [[SRC-1368 - Golay (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
+- [[SRC-1395 - Girard (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
+- [[SRC-1467 - Benhamou (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
 - [[SRC-1323 - Reyes (2008)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[glucose-sucrose-diabetes]]) — Auditing the actual verbatim-quoted paper Li, Frigerio & Maechler (2008, PMID 18793163; DB had mis-resolved to Reyes 2008 influenza PMID 18802987): the review supports that lipotoxicity and mitochondrial ROS contribute to beta-cell dysfunction in obesity-associated Type 2 diabetes, but Peat extrapolates from general fatty-acid lipotoxicity in T2D to claim PUFAs specifically kill beta-cells in T1D/T2D while saturated fats protect.
 
 ## Wording Variants & Adduced Evidence Occurrences

@@ -62,7 +62,7 @@ Although 300 mg oral micronized progesterone RCTs for postmenopausal hot flashes
 
 ## Peat's Cited Sources
 - [[SRC-3212 - Leonetti (1999)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[hot-flashes-energy-aging]]) — Accurately supports Peat's inline reference in hot-flashes-energy-aging#p0 that 20 mg/day transdermal progesterone reduced hot flashes in this 1999 RCT (note subsequent RCTs failed to replicate transdermal cream efficacy), but does not test or support Peat's broader thesis that progesterone stimulates intact ovaries to synthesize estrogen/progesterone, restores thyroid function, or acts by stabilizing blood sugar.
-- [[SRC-3213 - Unknown (2012)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[hot-flashes-energy-aging]]) — Accurately supports Peat's inline summary in hot-flashes-energy-aging#p0 that 300 mg oral micronized progesterone reduced severe hot flashes without 1-month withdrawal rebound, but does not support his wider claims that progesterone stimulates intact ovaries to produce estrogen/progesterone, activates thyroid function, or prevents hot flashes by stabilizing blood sugar.
+- [[SRC-3213 - Prior (2012)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[hot-flashes-energy-aging]]) — Accurately supports Peat's inline summary in hot-flashes-energy-aging#p0 that 300 mg oral micronized progesterone reduced severe hot flashes without 1-month withdrawal rebound, but does not support his wider claims that progesterone stimulates intact ovaries to produce estrogen/progesterone, activates thyroid function, or prevents hot flashes by stabilizing blood sugar.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions

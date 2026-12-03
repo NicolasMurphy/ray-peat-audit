@@ -70,14 +70,14 @@ The importance of youth peak bone mass ([Bonjour et al., 1994, Osteoporos Int](h
 - [Luo et al., 2025, Front Immunol](https://pubmed.ncbi.nlm.nih.gov/40873591/) (PMID:40873591, DOI:10.3389/fimmu.2025.1611932) — `primary_literature` / `supports_mechanism`: Reviews roles of oxidative stress, inflammation, and cellular senescence alongside estrogen deficiency in osteoporosis.
 
 ## Peat's Cited Sources
-- [[SRC-2063 - Unknown (1979)]] (`bibliography_inferred`, retrieval: `metadata_only`, fidelity: `pending`, in [[osteoporosis]])
-- [[SRC-2049 - Unknown (1996)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[osteoporosis]])
+- [[SRC-2063 - Johnston (1979)]] (`bibliography_inferred`, retrieval: `metadata_only`, fidelity: `pending`, in [[osteoporosis]])
+- [[SRC-2049 - Danielsen (1996)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[osteoporosis]])
 - [[SRC-3382 - Alexandersen (2006)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
 - [[SRC-2028 - Meerson (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[estrogen-osteoporosis]]) — Bare author mention ('Meerson') with no specific work cited; exact passage cannot be verified against a primary source.
 - [[SRC-1794 - Walker (1988)]] (`explicitly_cited`, retrieval: `unretrievable`, fidelity: `unretrievable`, in [[estrogen-age-stress]]) — Inline-only 'Walker, et al., 1988' is absent from the bibliography and could not be matched to a specific study in PubMed or web searches.
 - [[SRC-1795 - Smith (1992)]] (`explicitly_cited`, retrieval: `unretrievable`, fidelity: `unretrievable`, in [[estrogen-age-stress]]) — Inline-only 'Smith, et al., 1992' is absent from the bibliography and could not be resolved to an identifiable primary paper.
 - [[SRC-1119 - Morton (2007)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[osteoporosis-aging]]) — Supports the modest cross-sectional finding that balding men averaged 5% lower total body BMD, but Peat omits the striking opposite sex finding in the same study—balding women had ~24% higher hip BMD, attributed by the authors to higher estrogen use—and extrapolates this correlation into lifelong systemic mitochondrial tissue-renewal failure.
-- [[SRC-1118 - Unknown (2011)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[osteoporosis-aging]]) — Supports the epidemiological comorbidity between osteoporosis and Alzheimer's disease, but does not claim osteoporosis is a lifelong mitochondrial respiratory-energy failure or deny menopausal/calcification-related bone loss.
+- [[SRC-1118 - Duthie (2011)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[osteoporosis-aging]]) — Supports the epidemiological comorbidity between osteoporosis and Alzheimer's disease, but does not claim osteoporosis is a lifelong mitochondrial respiratory-energy failure or deny menopausal/calcification-related bone loss.
 - [[SRC-1120 - Yu (2011)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[osteoporosis-aging]]) — Supports a prospective epidemiological association between low BMD / faster bone loss and incident Alzheimer's disease in both sexes, but Zhou et al. highlight low plasma leptin, smoking, and alcohol rather than lifelong mitochondrial respiratory inhibition or low bone collagen content.
 
 ## Wording Variants & Adduced Evidence Occurrences

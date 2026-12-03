@@ -69,7 +69,7 @@ tags:
 26. [[SRC-3737 - Kris-Etherton (2009)]] — Kris-Etherton (2009). Milk products, dietary patterns and blood pressure management. Journal of the American College of Nutrition.
 27. [[SRC-3741 - Kurebayashi (1996)]] — Kurebayashi (1996). A new human breast cancer cell line, KPL-3C, secretes parathyroid hormone-related protein and produces tumours associated with microcalcifications in nude mice. Br J Cancer.
 28. [[SRC-3723 - Lauritano (2007)]] — Lauritano (2007). Association between hypothyroidism and small intestinal bacterial overgrowth. The Journal of clinical endocrinology and metabolism.
-29. [[SRC-3712 - Unknown (2009)]] — Unknown (2009). Bone. 2009 Oct 6. Bone involvement in clusters of autoimmune diseases: Just a complication? Lombardi F, Franzese A, Iafusco D, Del Puente A,.
+29. [[SRC-3712 - Lombardi (2009)]] — Lombardi (2009). Bone. 2009 Oct 6. Bone involvement in clusters of autoimmune diseases: Just a complication? Lombardi F, Franzese A, Iafusco D, Del Puente A,.
 30. [[SRC-0772 - McCarron (1980)]] — McCarron (1980). Enhanced parathyroid function in essential hypertension: a homeostatic response to a urinary calcium leak. Hypertension (Dallas, Tex. : 1979).
 31. [[SRC-0773 - McCarron (1987)]] — McCarron (1987). The calcium paradox of essential hypertension. Am J Med.
 32. [[SRC-3735 - Sabbatini (2002)]] — Sabbatini (2002). Insomnia in maintenance haemodialysis patients. Nephrology, dialysis, transplantation : official publication of the European Dialysis and Transplant Association - European Renal Association.

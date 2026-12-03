@@ -59,7 +59,7 @@ Experimental transmission of kuru to primates ([Gajdusek et al., 1966, Nature](h
 - [Mead et al., 2009, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/19923577/) (PMID:19923577, DOI:10.1056/NEJMoa0809716) — `primary_literature` / `refutes_phenomenon`: Genetic study of >3,000 Eastern Highlanders proving positive evolutionary selection for the protective prion mutation PRNP G127V colocalized specifically with kuru exposure.
 
 ## Peat's Cited Sources
-- [[SRC-2488 - Unknown (1977)]] (`bibliography_inferred`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[madcow]]) — Adversarial citation: Peat cites Gajdusek's 1977 Nobel lecture review solely to attack the transmissible/endocannibalism theory of kuru as 'scientific junk'. Because PubMed has metadata only and Science 1977 is paywalled (metadata_only), citation_fidelity is scored unretrievable.
+- [[SRC-2488 - Gajdusek (1977)]] (`bibliography_inferred`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[madcow]]) — Adversarial citation: Peat cites Gajdusek's 1977 Nobel lecture review solely to attack the transmissible/endocannibalism theory of kuru as 'scientific junk'. Because PubMed has metadata only and Science 1977 is paywalled (metadata_only), citation_fidelity is scored unretrievable.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions

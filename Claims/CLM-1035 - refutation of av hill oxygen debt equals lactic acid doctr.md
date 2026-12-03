@@ -55,7 +55,7 @@ Brooks and colleagues demonstrated the independent role of mitochondrial tempera
 - [Børsheim & Bahr, 2003, Sports Med](https://pubmed.ncbi.nlm.nih.gov/14599232/) (PMID:14599232, DOI:10.2165/00007256-200333140-00002) — `primary_literature` / `qualifies_phenomenon`: Modern EPOC review confirming temperature contributes to rapid EPOC while qualifying that triglyceride/fatty-acid cycling and fat oxidation dominate prolonged EPOC.
 
 ## Peat's Cited Sources
-- [[SRC-4052 - A (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[altitude-mortality]]) — Adversarial citation: Peat invokes A. V. Hill's 1920s oxygen-debt hypothesis solely to critique its strict equation of post-exercise O2 consumption with lactic acid disposal. Original 1923–1924 primary full texts were not directly retrieved (metadata_only), though Gaesser & Brooks (1984, PMID 6369064) independently confirms Peat's summary of Hill's classical lactic-acid oxygen-debt model.
+- [[SRC-4052 - Hill (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[altitude-mortality]]) — Adversarial citation: Peat invokes A. V. Hill's 1920s oxygen-debt hypothesis solely to critique its strict equation of post-exercise O2 consumption with lactic acid disposal. Original 1923–1924 primary full texts were not directly retrieved (metadata_only), though Gaesser & Brooks (1984, PMID 6369064) independently confirms Peat's summary of Hill's classical lactic-acid oxygen-debt model.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions

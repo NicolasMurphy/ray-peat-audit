@@ -49,26 +49,26 @@ tags:
 2. [[SRC-2102 - Klaiber (1982)]] — Klaiber (1982). Serum estrogen levels in men with acute myocardial infarction. The American journal of medicine.
 3. [[SRC-2108 - Jick (1978)]] — Jick (1978). Noncontraceptive estrogens and nonfatal myocardial infarction. JAMA.
 4. [[SRC-2109 - Jick (1978)]] — Jick (1978). Oral contraceptives and nonfatal myocardial infarction. JAMA.
-5. [[SRC-2092 - Unknown (1991)]] — Unknown (1991). M. Karmazyn, et al., "Changes in coronary vascular resistance associated with prolonged hypoxia in isolated rat hearts: A possible role of p.
+5. [[SRC-2092 - Karmazyn (1991)]] — Karmazyn (1991). M. Karmazyn, et al., "Changes in coronary vascular resistance associated with prolonged hypoxia in isolated rat hearts: A possible role of p.
 6. [[SRC-2119 - Matthews (1996)]] — Matthews (1996). Prior to use of estrogen replacement therapy, are users healthier than nonusers?. American journal of epidemiology.
 7. [[SRC-2103 - Unknown (1996)]] — Unknown (1996). "Effects of androgens on haemostasis," Winkler UH, Maturitas, 1996 Jul, 24:3, 147-55. "Androgen deficiency is associated with an increased i.
 8. [[SRC-2110 - Unknown (1995)]] — Unknown (1995). M. Mabry White, et al., “Estrogen, progesterone, and vascular reactivity: Potential cellular mechanisms," Endocrine Reviews 16(6), 739, 1995.
-9. [[SRC-2127 - Unknown (1996)]] — Unknown (1996). J. Boczkowski, et al., "Induction of diaphragmatic nitric oxide synthase after endotoxin administration in rats; role on diaphragmatic contr.
+9. [[SRC-2127 - Boczkowski (1996)]] — Boczkowski (1996). J. Boczkowski, et al., "Induction of diaphragmatic nitric oxide synthase after endotoxin administration in rats; role on diaphragmatic contr.
 10. [[SRC-2097 - Raddino (1986)]] — Raddino (1986). Effects of 17 beta-estradiol on the isolated rabbit heart. Archives internationales de pharmacodynamie et de therapie.
 11. [[SRC-2093 - Kanda (1997)]] — Kanda (1997). Coronary artery spasm: a hypothesis on prevention by progesterone. Medical hypotheses.
-12. [[SRC-2122 - Unknown (1994)]] — Unknown (1994). J. Bolanos, et al., "Nitric oxide-mediated inhibition of the mitochondrial respiratory chain in cultured astrocytes," J. Neurochem. 63, 910-.
-13. [[SRC-2123 - Unknown (1994)]] — Unknown (1994). M. Cleeter, et al., "Reversible inhibition of cytochrome C oxidase, the terminal enzyme of the mitochondrial respiratory chain, by nitric ox.
+12. [[SRC-2122 - Bolanos (1994)]] — Bolanos (1994). J. Bolanos, et al., "Nitric oxide-mediated inhibition of the mitochondrial respiratory chain in cultured astrocytes," J. Neurochem. 63, 910-.
+13. [[SRC-2123 - Cleeter (1994)]] — Cleeter (1994). M. Cleeter, et al., "Reversible inhibition of cytochrome C oxidase, the terminal enzyme of the mitochondrial respiratory chain, by nitric ox.
 14. [[SRC-2124 - Starr (1999)]] — Starr (1999). Coronary perfusate composition influences diastolic properties, myocardial water content, and histologic characteristics of the rat left ventricle. The Annals of thoracic surgery.
 15. [[SRC-2094 - Miller (1996)]] — Miller (1996). Progesterone inhibits inducible nitric oxide synthase gene expression and nitric oxide production in murine macrophages. Journal of leukocyte biology.
 16. [[SRC-2104 - Yue (1995)]] — Yue (1995). Testosterone relaxes rabbit coronary arteries and aorta. Circulation.
-17. [[SRC-2098 - Unknown (1996)]] — Unknown (1996). J. Nakamura, et al., "Estrogen regulates vascular endothelial growth permeability factor expression in 7,12-dimethyl- benz(a)anthracene-indu.
-18. [[SRC-2111 - Unknown (1996)]] — Unknown (1996). D. A. Barber, et al., "Endothelin receptors are modulated in association with endogenous fluctuations in estrogen," Amer. J. of Physiology--.
-19. [[SRC-2105 - Unknown (1996)]] — Unknown (1996). T. M. Chou, et al, "Testosterone induces dilation of canine coronary conductance and resistance arteries in vivo," Circulation 94(10), 2614-.
-20. [[SRC-2120 - Unknown (1996)]] — Unknown (1996). K. Sudhir, et al., "Estrogen enhances basal nitric oxide release in the forearm vasculature in perimenopausal women," Hypertension 28(3), 33.
-21. [[SRC-2099 - Unknown (1996)]] — Unknown (1996). G. Sitzler, et al., "Investigation of the negative inotropic effects of 17-beta-oestradiol in human isolated myocardial tissues," British J.
-22. [[SRC-2100 - Unknown (1996)]] — Unknown (1996). S. M. Hyder, et al., "Uterine expression of vascular endothelial growth factor is increased by estradiol and tamoxifen," Cancer Research 56(.
-23. [[SRC-2101 - Unknown (1997)]] — Unknown (1997). N. Ferrara and T. Davis-Smyth, "The biology of vascular endothelial growth factor," Endocrine Reviews 18(1), 4-19,? 1997. "...induces vasodi.
-24. [[SRC-2121 - Unknown (1996)]] — Unknown (1996). B. Jilma, et al, "Sex differences in concentrtions of exhaled nitric oxide and plasma nitrate," Life Sciences 58*6), 469-476, 1996. ("Nitric.
+17. [[SRC-2098 - Nakamura (1996)]] — Nakamura (1996). J. Nakamura, et al., "Estrogen regulates vascular endothelial growth permeability factor expression in 7,12-dimethyl- benz(a)anthracene-indu.
+18. [[SRC-2111 - Barber (1996)]] — Barber (1996). D. A. Barber, et al., "Endothelin receptors are modulated in association with endogenous fluctuations in estrogen," Amer. J. of Physiology--.
+19. [[SRC-2105 - Chou (1996)]] — Chou (1996). T. M. Chou, et al, "Testosterone induces dilation of canine coronary conductance and resistance arteries in vivo," Circulation 94(10), 2614-.
+20. [[SRC-2120 - Sudhir (1996)]] — Sudhir (1996). K. Sudhir, et al., "Estrogen enhances basal nitric oxide release in the forearm vasculature in perimenopausal women," Hypertension 28(3), 33.
+21. [[SRC-2099 - Sitzler (1996)]] — Sitzler (1996). G. Sitzler, et al., "Investigation of the negative inotropic effects of 17-beta-oestradiol in human isolated myocardial tissues," British J.
+22. [[SRC-2100 - Hyder (1996)]] — Hyder (1996). S. M. Hyder, et al., "Uterine expression of vascular endothelial growth factor is increased by estradiol and tamoxifen," Cancer Research 56(.
+23. [[SRC-2101 - Ferrara (1997)]] — Ferrara (1997). N. Ferrara and T. Davis-Smyth, "The biology of vascular endothelial growth factor," Endocrine Reviews 18(1), 4-19,? 1997. "...induces vasodi.
+24. [[SRC-2121 - Jilma (1996)]] — Jilma (1996). B. Jilma, et al, "Sex differences in concentrtions of exhaled nitric oxide and plasma nitrate," Life Sciences 58*6), 469-476, 1996. ("Nitric.
 25. [[SRC-2094 - Miller (1996)]] — Miller (1996). Progesterone inhibits inducible nitric oxide synthase gene expression and nitric oxide production in murine macrophages. Journal of leukocyte biology.
 26. [[SRC-2095 - Wu (1990)]] — Wu (1990). Relationship of menopausal status and sex hormones to serum lipids and blood pressure. International journal of epidemiology.
 27. [[SRC-2112 - Lundberg (1990)]] — Lundberg (1990). Steroid sex hormones and cardiovascular function in healthy males and females: a correlational study. Pharmacol Biochem Behav.

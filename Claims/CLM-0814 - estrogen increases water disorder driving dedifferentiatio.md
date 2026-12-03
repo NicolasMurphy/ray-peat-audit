@@ -77,7 +77,7 @@ Peat's 1971–2007 water-melting dedifferentiation model synthesized minority mi
 - [[SRC-3282 - Ling (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[Estrogen-Receptors-what-do-they-explain]])
 - [[SRC-3620 - Hans (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[stemcells]])
 - [[SRC-3621 - Hans (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[stemcells]])
-- [[SRC-2372 - Unknown (1970)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[alzheimers]]) — 1970 Russian Priroda article verified bibliographically only (metadata_only); original Russian full text was not directly retrieved to audit Peat's translation or linkage to estrogen.
+- [[SRC-2372 - Zotin (1970)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[alzheimers]]) — 1970 Russian Priroda article verified bibliographically only (metadata_only); original Russian full text was not directly retrieved to audit Peat's translation or linkage to estrogen.
 - [[SRC-3268 - Ray (1971)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[Estrogen-Receptors-what-do-they-explain]]) — Self-citation to Peat's 1971-1972 work (PMID 4376841 lacks PubMed abstract; 1972 dissertation full text not directly retrieved, metadata_only).
 - [[SRC-4007 - Ray (1971)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fatigue-aging-recuperation]])
 - [[SRC-4004 - Diaz-Infante (1975)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fatigue-aging-recuperation]])

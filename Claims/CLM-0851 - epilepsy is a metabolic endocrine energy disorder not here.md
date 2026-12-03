@@ -59,35 +59,35 @@ Both structural/lesional and genetic etiologies of chronic epilepsy—alongside 
 
 ## Peat's Cited Sources
 - [[SRC-2628 - Unknown (1969)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[epilepsy-progesterone]])
-- [[SRC-2617 - Unknown (1973)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[epilepsy-progesterone]])
+- [[SRC-2617 - Simonato (1973)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[epilepsy-progesterone]])
 - [[SRC-2627 - Unknown (1975)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[epilepsy-progesterone]])
-- [[SRC-2615 - Unknown (1976)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[epilepsy-progesterone]])
-- [[SRC-2615 - Unknown (1976)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[eclampsia]])
-- [[SRC-2619 - Unknown (1976)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[epilepsy-progesterone]])
-- [[SRC-2623 - Unknown (1976)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[epilepsy-progesterone]])
-- [[SRC-2613 - Unknown (1979)]] (`bibliography_inferred`, retrieval: `metadata_only`, fidelity: `pending`, in [[epilepsy-progesterone]])
-- [[SRC-2618 - Unknown (1980)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[epilepsy-progesterone]])
-- [[SRC-2614 - Unknown (1985)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[epilepsy-progesterone]])
-- [[SRC-2625 - Unknown (1985)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[epilepsy-progesterone]])
+- [[SRC-2615 - Bäckström (1976)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[epilepsy-progesterone]])
+- [[SRC-2615 - Bäckström (1976)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[eclampsia]])
+- [[SRC-2619 - Singh (1976)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[epilepsy-progesterone]])
+- [[SRC-2623 - Backstrom (1976)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[epilepsy-progesterone]])
+- [[SRC-2613 - McNamara (1979)]] (`bibliography_inferred`, retrieval: `metadata_only`, fidelity: `pending`, in [[epilepsy-progesterone]])
+- [[SRC-2618 - Timiras (1980)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[epilepsy-progesterone]])
+- [[SRC-2614 - Liebowitz (1985)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[epilepsy-progesterone]])
+- [[SRC-2625 - Mattson (1985)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[epilepsy-progesterone]])
 - [[SRC-3335 - Lux (1986)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[water]])
-- [[SRC-2626 - Unknown (1987)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[epilepsy-progesterone]])
+- [[SRC-2626 - Jacono (1987)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[epilepsy-progesterone]])
 - [[SRC-1281 - Mills (1988)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[water]])
-- [[SRC-2622 - Unknown (1989)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[epilepsy-progesterone]])
+- [[SRC-2622 - Bonuccelli (1989)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[epilepsy-progesterone]])
 - [[SRC-3338 - Traynelis (1989)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[water]])
-- [[SRC-2611 - Unknown (1993)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[epilepsy-progesterone]])
-- [[SRC-2612 - Unknown (1993)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[epilepsy-progesterone]])
+- [[SRC-2611 - Herkes (1993)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[epilepsy-progesterone]])
+- [[SRC-2612 - Marks (1993)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[epilepsy-progesterone]])
 - [[SRC-2621 - Unknown (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[epilepsy-progesterone]])
 - [[SRC-3334 - Andrew (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[water]])
-- [[SRC-2616 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `metadata_only`, fidelity: `pending`, in [[epilepsy-progesterone]])
-- [[SRC-2620 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[epilepsy-progesterone]])
-- [[SRC-2624 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[epilepsy-progesterone]])
+- [[SRC-2616 - Herkes (1995)]] (`bibliography_inferred`, retrieval: `metadata_only`, fidelity: `pending`, in [[epilepsy-progesterone]])
+- [[SRC-2620 - Roberts (1995)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[epilepsy-progesterone]])
+- [[SRC-2624 - Herzog (1995)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[epilepsy-progesterone]])
 - [[SRC-3337 - Schwartzkroin (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[water]])
-- [[SRC-2631 - Unknown (nd)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[epilepsy-progesterone]]) — Reports elevated CSF prealbumin and lowered CSF IgA/albumin in grand mal epilepsy patients; Peat extrapolates these nonspecific CSF protein shifts as evidence of hypothyroidism and reversible oxidative-metabolic epilepsy, which the authors never tested or claimed.
-- [[SRC-2632 - Unknown (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[epilepsy-progesterone]]) — Babel et al. (1973) JAPI article lacks a PubMed abstract and open full text (metadata_only); cannot verify the claimed interictal serum magnesium decrease (Mora et al. 1977 CSF prealbumin is separately audited under SRC-2631).
-- [[SRC-2633 - R (nd)]] (`explicitly_cited`, retrieval: `unretrievable`, fidelity: `unretrievable`, in [[epilepsy-progesterone]]) — Bare author mention ('R. Grinker') without specific publication, year, or retrievable primary text.
+- [[SRC-2631 - Mora (nd)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[epilepsy-progesterone]]) — Reports elevated CSF prealbumin and lowered CSF IgA/albumin in grand mal epilepsy patients; Peat extrapolates these nonspecific CSF protein shifts as evidence of hypothyroidism and reversible oxidative-metabolic epilepsy, which the authors never tested or claimed.
+- [[SRC-2632 - Babel (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[epilepsy-progesterone]]) — Babel et al. (1973) JAPI article lacks a PubMed abstract and open full text (metadata_only); cannot verify the claimed interictal serum magnesium decrease (Mora et al. 1977 CSF prealbumin is separately audited under SRC-2631).
+- [[SRC-2633 - Grinker (nd)]] (`explicitly_cited`, retrieval: `unretrievable`, fidelity: `unretrievable`, in [[epilepsy-progesterone]]) — Bare author mention ('R. Grinker') without specific publication, year, or retrievable primary text.
 - [[SRC-2634 - Kempski (nd)]] (`explicitly_cited`, retrieval: `unretrievable`, fidelity: `unretrievable`, in [[epilepsy-progesterone]]) — Bare surname citation ('Kempski') does not specify which paper is cited; cannot verify citation fidelity without an identifiable reference.
-- [[SRC-2630 - Unknown (1973)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[epilepsy-progesterone]]) — 1973 Am J Clin Pathol paper lacks a PubMed abstract and open full text (metadata_only); cannot verify whether elevated serum GGT reflected hepatic enzyme induction by anticonvulsants or a primary metabolic defect.
-- [[SRC-2629 - Unknown (1987)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[epilepsy-progesterone]]) — General review of oxidants in cerebral trauma/ischemia and systemic inflammatory diseases (warning against overemphasis on lipid peroxidation); does not study epilepsy, deny genetic/structural etiologies, or test hypothyroid/estrogen-induced brain edema.
+- [[SRC-2630 - Ewen (1973)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[epilepsy-progesterone]]) — 1973 Am J Clin Pathol paper lacks a PubMed abstract and open full text (metadata_only); cannot verify whether elevated serum GGT reflected hepatic enzyme induction by anticonvulsants or a primary metabolic defect.
+- [[SRC-2629 - Halliwell (1987)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[epilepsy-progesterone]]) — General review of oxidants in cerebral trauma/ischemia and systemic inflammatory diseases (warning against overemphasis on lipid peroxidation); does not study epilepsy, deny genetic/structural etiologies, or test hypothyroid/estrogen-induced brain edema.
 - [[SRC-3336 - Giorgi (2004)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[water]])
 
 ## Wording Variants & Adduced Evidence Occurrences

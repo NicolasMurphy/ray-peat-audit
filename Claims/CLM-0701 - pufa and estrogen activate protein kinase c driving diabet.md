@@ -63,8 +63,8 @@ Cis-unsaturated fatty acid co-activation of PKC ([Ando et al., 1990, Pigment Cel
 - [Xiao et al., 2023, J Diabetes Complications](https://pubmed.ncbi.nlm.nih.gov/37540984/) (PMID:37540984, DOI:10.1016/j.jdiacomp.2023.108565) — `primary_literature` / `refutes_mechanism`: Confirms high-glucose-induced DAG elevation mediates diabetic endothelial PKC overactivation, oxidative stress, and vascular dysfunction.
 
 ## Peat's Cited Sources
-- [[SRC-1418 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[diabetes]]) — Supports enhanced phorbol-ester/PKC-mediated Ca2+-dependent aortic contraction in STZ-diabetic rats, but provides zero evidence regarding estrogen, free linoleic/linolenic acids activating PKC, or mitochondrial energy blockade.
-- [[SRC-2645 - J (1996)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[epilepsy-progesterone]]) — Directly supports PKC activation enhancing ischemic cortical glutamate/aspartate release in rats, but contains zero evidence regarding estrogen or free linoleic/linolenic acids activating PKC, mitochondrial energy blockade, or diabetes.
+- [[SRC-1418 - Hattori (1995)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[diabetes]]) — Supports enhanced phorbol-ester/PKC-mediated Ca2+-dependent aortic contraction in STZ-diabetic rats, but provides zero evidence regarding estrogen, free linoleic/linolenic acids activating PKC, or mitochondrial energy blockade.
+- [[SRC-2645 - Phillis (1996)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[epilepsy-progesterone]]) — Directly supports PKC activation enhancing ischemic cortical glutamate/aspartate release in rats, but contains zero evidence regarding estrogen or free linoleic/linolenic acids activating PKC, mitochondrial energy blockade, or diabetes.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions

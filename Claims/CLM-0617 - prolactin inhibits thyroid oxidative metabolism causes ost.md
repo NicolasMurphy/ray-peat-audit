@@ -71,7 +71,7 @@ While hyperprolactinemic osteoporosis was already established clinical endocrino
 
 ## Peat's Cited Sources
 - [[SRC-2073 - Unknown (1982)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[osteoporosis]])
-- [[SRC-2059 - Unknown (1983)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[osteoporosis]])
+- [[SRC-2059 - Schlechte (1983)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[osteoporosis]])
 - [[SRC-2023 - former (nd)]] (`explicitly_cited`, retrieval: `unretrievable`, fidelity: `unretrievable`, in [[estrogen-osteoporosis]]) — Anonymous, undated attribution ('former editor of Yearbook of Endocrinology') with no bibliographic details; specific passage cannot be located or verified.
 - [[SRC-1100 - Spatling (1982)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[osteoporosis-aging]]) — Supports that ex vivo perfusion of bovine corpus-luteum ovaries with ovine prolactin (up to 470 ng/mL) stimulated anaerobic glycolysis (+40.5%) and inhibited oxidative phosphorylation, but extrapolates from isolated bovine ovarian tissue to systemic peripheral tissues, thyroid suppression, and human osteoporosis/otosclerosis.
 - [[SRC-1103 - Kolesnick (1984)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[osteoporosis-aging]]) — Directly supports the narrow in vitro trigger that free arachidonic acid (>=3 uM) stimulates prolactin secretion from rat GH3 pituitary tumor cells, but does not test in vivo dietary intake, thyroid suppression, tissue lactate/glycolysis, or bone loss.

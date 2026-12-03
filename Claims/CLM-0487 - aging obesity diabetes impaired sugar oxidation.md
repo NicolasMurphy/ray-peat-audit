@@ -66,28 +66,28 @@ Randle's glucose-fatty acid cycle was established in 1963 ([Randle et al., 1963,
 - [Pontzer et al., 2021, Science](https://pubmed.ncbi.nlm.nih.gov/34385400/) (PMID:34385400, DOI:10.1126/science.abe5017) — `primary_literature` / `refutes_phenomenon`: Doubly labeled water analysis across ages 8 days to 95 years proving fat-free-mass-adjusted energy expenditure stays stable from age 20 to 60 rather than declining steadily from puberty.
 
 ## Peat's Cited Sources
-- [[SRC-1431 - Unknown (1948)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
-- [[SRC-1400 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
-- [[SRC-1423 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
-- [[SRC-1424 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
-- [[SRC-1425 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
-- [[SRC-1426 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
-- [[SRC-1427 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
-- [[SRC-1428 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
-- [[SRC-1429 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
-- [[SRC-1430 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
-- [[SRC-1432 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
-- [[SRC-1433 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
-- [[SRC-1434 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
+- [[SRC-1431 - Zilvermit (1948)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
+- [[SRC-1400 - Jensen (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
+- [[SRC-1423 - Akella (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
+- [[SRC-1424 - Bjorntorp (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
+- [[SRC-1425 - Gerbitz (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
+- [[SRC-1426 - Jorneskog (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
+- [[SRC-1427 - Matsumoto (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
+- [[SRC-1428 - Regensteiner (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
+- [[SRC-1429 - Warley (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
+- [[SRC-1430 - Yamakawa (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
+- [[SRC-1432 - Oztas (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
+- [[SRC-1433 - Pouliot (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
+- [[SRC-1434 - Yamashita (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
 - [[SRC-3085 - Malpuech-Brug (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[immunodeficiency]])
 - [[SRC-3086 - Malpuech-Brug (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[immunodeficiency]])
-- [[SRC-3083 - F (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[immunodeficiency]])
+- [[SRC-3083 - Meerson (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[immunodeficiency]])
 - [[SRC-3084 - Hans (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[immunodeficiency]])
-- [[SRC-1421 - Unknown (1899)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[diabetes]]) — Supports the observation that normal aging exhibits resistance to insulin-mediated glucose uptake, but Meneilly et al. attribute this to impaired insulin-mediated vasodilation/blood flow and never measure fatty acid oxidation, circulating FFAs, metabolic rate, or respiratory quotient.
+- [[SRC-1421 - Meneilly (1899)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[diabetes]]) — Supports the observation that normal aging exhibits resistance to insulin-mediated glucose uptake, but Meneilly et al. attribute this to impaired insulin-mediated vasodilation/blood flow and never measure fatty acid oxidation, circulating FFAs, metabolic rate, or respiratory quotient.
 - [[SRC-1378 - Clejan (1986)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `tangential`, in [[glycemia]]) — Biochemical enzyme study showing growth hormone induces mitochondrial 2,4-dienoyl-CoA reductase for PUFA oxidation in hypophysectomized rats; does not assess glucose oxidation, metabolic rate, RQ, aging, obesity, or diabetes.
 - [[SRC-2158 - Burton (1986)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[heart-hormones]])
 - [[SRC-2157 - Jeremy (1992)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[heart-hormones]])
-- [[SRC-1422 - Unknown (1995)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[diabetes]]) — Supports an aging-diabetes analogy centered on protein glycation (AGEs) and oxidative stress in Alzheimer's disease, but does not address free fatty acids, selective loss of glucose oxidation, fat-oxidation shift, or lowered metabolic rate/RQ.
+- [[SRC-1422 - Smith (1995)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[diabetes]]) — Supports an aging-diabetes analogy centered on protein glycation (AGEs) and oxidative stress in Alzheimer's disease, but does not address free fatty acids, selective loss of glucose oxidation, fat-oxidation shift, or lowered metabolic rate/RQ.
 - [[SRC-2153 - Sidossis (1996)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[heart-hormones]])
 - [[SRC-2159 - Zarain-Herzberg (1999)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[heart-hormones]])
 - [[SRC-2160 - McKnight (1999)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[heart-hormones]])

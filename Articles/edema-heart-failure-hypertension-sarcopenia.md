@@ -53,7 +53,7 @@ tags:
 7. [[SRC-3421 - Chung (2010)]] — Chung (2010). Pancreatic β-cell neogenesis by direct conversion from mature α-cells. Stem cells (Dayton, Ohio).
 9. [[SRC-3422 - Desgraz (2011)]] — Desgraz (2011). β-cell regeneration: the pancreatic intrinsic faculty. Trends in endocrinology and metabolism: TEM.
 10. [[SRC-3441 - Donovan (1993)]] — Donovan (1993). Effect of sodium intake on insulin sensitivity. The American journal of physiology.
-11. [[SRC-3412 - Unknown (1998)]] — Unknown (1998). Nat Med. Novemeber 4, 1998. Neurogenesis in the adult human hippocampus. Eriksson, PS., et.al.
+11. [[SRC-3412 - Eriksson (1998)]] — Eriksson (1998). Nat Med. Novemeber 4, 1998. Neurogenesis in the adult human hippocampus. Eriksson, PS., et.al.
 12. [[SRC-3381 - Feng (1996)]] — Feng (1996). Vesiculo-vacuolar organelles and the regulation of venule permeability to macromolecules by vascular permeability factor, histamine, and serotonin. The Journal of experimental medicine.
 13. [[SRC-3442 - Garg (2011)]] — Garg (2011). Epub 2010 Oct 30. Low-salt diet increases insulin resistance in healthy subjects. Metabolism.
 14. [[SRC-3443 - Garg (2012)]] — Garg (2012). Role of mineralocorticoid receptor in insulin resistance. Current opinion in endocrinology, diabetes, and obesity.
@@ -72,11 +72,11 @@ tags:
 28. [[SRC-3405 - Ljungqvist (1975)]] — Ljungqvist (1975). The effect of angiotensin infusion, sodium loading and sodium restriction on the renal and cardiac adrenergic nerves. Acta pathologica et microbiologica Scandinavica. Section A, Pathology.
 29. [[SRC-3444 - Lopes (2002)]] — Lopes (2002). Moderate sodium restriction enhances the pressor response to hyperlipidemia in obese, hypertensive patients. Journal of clinical hypertension (Greenwich, Conn.).
 30. [[SRC-3384 - Unknown (1998)]] — Unknown (1998). J Am Coll Nutr 17(1): 97-98, 1998. Importance of dietary calcium in hypertension. McCarron, DA.
-31. [[SRC-3385 - Unknown (1982)]] — Unknown (1982). Science 217:267-269, 1982. Dietary calcium in human hypertension. McCarron DA, Morris C, Cole C.
+31. [[SRC-3385 - Cole (1982)]] — Cole (1982). Science 217:267-269, 1982. Dietary calcium in human hypertension. McCarron DA, Morris C, Cole C.
 33. [[SRC-3427 - Mao (2009)]] — Mao (2009). Roles of inhibitors of poly(ADP-ribose) polymerase in protecting rat RINm5F cell line against free fatty acid-induced apoptosis. Experimental and clinical endocrinology & diabetes : official journal, German Society of Endocrinology [and] German Diabetes Association.
 34. [[SRC-3445 - Masugi (1988)]] — Masugi (1988). Changes in plasma lipids and uric acid with sodium loading and sodium depletion in patients with essential hypertension. Journal of human hypertension.
 35. [[SRC-3406 - Miyahara (1977)]] — Miyahara (1977). Studies on the role of sympathetic nervous system in the mechanism of essential hypertension. Japanese circulation journal.
-36. [[SRC-3386 - Unknown (1992)]] — Unknown (1992). Am J Hypertens 5: 1S-42S, 1992. A comprehensive review of the salt and blood pressure relationship. Muntzel, Drueke T.
+36. [[SRC-3386 - Drueke (1992)]] — Drueke (1992). Am J Hypertens 5: 1S-42S, 1992. A comprehensive review of the salt and blood pressure relationship. Muntzel, Drueke T.
 37. [[SRC-3446 - Nakandakare (2008)]] — Nakandakare (2008). Dietary salt restriction increases plasma lipoprotein and inflammatory marker concentrations in hypertensive patients. Atherosclerosis.
 38. [[SRC-3423 - Noguchi (2010)]] — Noguchi (2010). Production of pancreatic beta-cells from stem cells. Current diabetes reviews.
 39. [[SRC-3399 - Palmer (2001)]] — Palmer (2001). Intracellular pH as a regulator of Na + transport. The Journal of membrane biology.
@@ -103,10 +103,10 @@ tags:
 61. [[SRC-3409 - Waser (1988)]] — Waser (1988). Mechanism of action of ketanserin: studies on cardiovascular reactivity in essential and diabetes-associated hypertension. Journal of hypertension.
 62. [[SRC-3390 - Whipp (1976)]] — Whipp (1976). Regulation of aldosterone in the guinea-pig--effect of oestrus cycle, pregnancy and sodium status. The Australian journal of experimental biology and medical science.
 63. [[SRC-3391 - Williams (1972)]] — Williams (1972). Studies of the control of plasma aldosterone concentration in normal man. 3. Response to sodium chloride infusion. The Journal of clinical investigation.
-64. [[SRC-3415 - Unknown (1990)]] — Unknown (1990). Diabet. Research. 13:121-125, 1990. Streaming Pancreas : Islet cell kinetics. Zajicek G, Arber N. Schwartz-Arad D, Ariel I.
-65. [[SRC-3416 - Unknown (1992)]] — Unknown (1992). Path. Res. Pract. 188:410-412,1992. Time dimension in histopathology, Zajicek G.
+64. [[SRC-3415 - Zajicek (1990)]] — Zajicek (1990). Diabet. Research. 13:121-125, 1990. Streaming Pancreas : Islet cell kinetics. Zajicek G, Arber N. Schwartz-Arad D, Ariel I.
+65. [[SRC-3416 - Zajicek (1992)]] — Zajicek (1992). Path. Res. Pract. 188:410-412,1992. Time dimension in histopathology, Zajicek G.
 66. [[SRC-3417 - Zajicek (1994)]] — Zajicek (1994). [The normal and the pathological]. Harefuah.
 67. [[SRC-3418 - Unknown (1987)]] — Unknown (1987). Methods of Inform. Med. 26:1-2,1987. The time dimension in histology. Zajicek G.
 68. [[SRC-3419 - Unknown (1985)]] — Unknown (1985). Liver 5:293-300,1985. The streaming liver. Zajicek,G.;Oren,R.;Weinreb,Jr.
-69. [[SRC-3420 - Unknown (1986)]] — Unknown (1986). J. Endocr. 111: 447-482,1986. The streaming adrenal cortex: direct evidence of centripetal migration of adrenocytes by estimation of cell tu.
+69. [[SRC-3420 - Zajicek (1986)]] — Zajicek (1986). J. Endocr. 111: 447-482,1986. The streaming adrenal cortex: direct evidence of centripetal migration of adrenocytes by estimation of cell tu.
 70. [[SRC-3439 - de (2002)]] — de (2002). Non-steroidal anti-inflammatory drugs inhibit epinephrine- and cAMP-mediated lipolysis in isolated rat adipocytes. The Journal of pharmacy and pharmacology.

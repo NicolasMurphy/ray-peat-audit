@@ -70,7 +70,7 @@ Peat advanced this idiosyncratic synthesis in co2 (Wayback 2011-02-25), building
 - [Lin et al., 2024, Nat Commun](https://pubmed.ncbi.nlm.nih.gov/38605005/) (PMID:38605005, DOI:10.1038/s41467-024-47264-x) — `primary_literature` / `refutes_mechanism`: Single-cell transcriptomics revealing expanded circulating cytotoxic gamma-delta T cells contributing to naked mole-rat cancer surveillance.
 
 ## Peat's Cited Sources
-- [[SRC-0955 - Unknown (2007)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[co2]]) — Supports only the background premise that naked mole-rats combine subterranean low-oxygen adaptation with extreme longevity and cancer resistance. However, Prokopov (2007) is a speculative theoretical review attributing those traits to intermittent oxygen restriction (IOR), intermittent caloric restriction (ICR), and ROS-induced mitoptosis—not to chronic 0.2-6% CO2 compensating for darkness, elevated warm-burrow BMR, high-altitude CO2 retention, low CRP, queen-bee ovaries, or amphibian estivation.
+- [[SRC-0955 - Prokopov (2007)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[co2]]) — Supports only the background premise that naked mole-rats combine subterranean low-oxygen adaptation with extreme longevity and cancer resistance. However, Prokopov (2007) is a speculative theoretical review attributing those traits to intermittent oxygen restriction (IOR), intermittent caloric restriction (ICR), and ROS-induced mitoptosis—not to chronic 0.2-6% CO2 compensating for darkness, elevated warm-burrow BMR, high-altitude CO2 retention, low CRP, queen-bee ovaries, or amphibian estivation.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions

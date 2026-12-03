@@ -64,7 +64,7 @@ tags:
 21. [[SRC-3064 - Lee (1997)]] — Lee (1997). Interaction of pregnancy steroid hormones and zidovudine in inhibition of HIV type 1 replication in monocytoid and placental Hofbauer cells: implications for the prevention of maternal-fetal transmission of HIV. AIDS research and human retroviruses.
 22. [[SRC-3067 - Krzanowska (1996)]] — Krzanowska (1996). Preovulatory dynamics of ovarian steroid hormones in two mouse strains differing in the rate of meiotic maturation. Folia biologica.
 23. [[SRC-3068 - De (1997)]] — De (1997). Human chorionic gonadotropin hormone prevents wasting syndrome and death in HIV-1 transgenic mice. The Journal of clinical investigation.
-24. [[SRC-3058 - Unknown (nd)]] — Unknown (n.d.). Indices of function and weight loss in human immunodeficiency virus infection and the acquired immunodeficiency syndrome. Grunfeld C, Pang M.
+24. [[SRC-3058 - Grunfeld (nd)]] — Grunfeld (n.d.). Indices of function and weight loss in human immunodeficiency virus infection and the acquired immunodeficiency syndrome. Grunfeld C, Pang M.
 25. [[SRC-3087 - Gould (1994)]] — Gould (1994). Nuclear fallout, low birthweight, and immune deficiency. International journal of health services : planning, administration, evaluation.
 26. [[SRC-1821 - Chekulaev (1987)]] — Chekulaev (1987). [Activation of lipolysis and ketogenesis in tumor-bearing animals as a reflection of chronic stress states]. Biokhimiia (Moscow, Russia).
 27. [[SRC-3059 - Potapova (1987)]] — Potapova (1987). [Combination of immunodepression and disorders in nucleic acid metabolism of lymphoid tissue as a manifestation of a paraneoplastic syndrome]. Arkhiv patologii.

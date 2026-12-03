@@ -60,12 +60,12 @@ Peat asserted this lens-vitality thesis in transparency-cataracts (1997-2007, Wa
 - [Stewart et al., 2013, Mol Vis](https://pubmed.ncbi.nlm.nih.gov/23441119/) (PMID:23441119) — `primary_literature` / `qualifies_phenomenon`: Confirmed younger carbon specifically in water-soluble adult human nuclear proteins, while water-insoluble crystallins showed zero turnover and human nuclei did not behave as a syncytium.
 
 ## Peat's Cited Sources
-- [[SRC-2720 - Unknown (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[cataracts-water-energy-light-aging]]) — Duplicate parsed reference fragment (author line of SRC-2719 / PMID 4085582); primary abstract and full text are unavailable in public repositories.
-- [[SRC-2723 - Unknown (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
+- [[SRC-2720 - Ozaki (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[cataracts-water-energy-light-aging]]) — Duplicate parsed reference fragment (author line of SRC-2719 / PMID 4085582); primary abstract and full text are unavailable in public repositories.
+- [[SRC-2723 - Stewart (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
 - [[SRC-2736 - Allvar (1911)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
 - [[SRC-2732 - Tasaki (1980)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
 - [[SRC-2733 - Unknown (1980)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
-- [[SRC-2731 - Unknown (1981)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
+- [[SRC-2731 - Tasaki (1981)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
 - [[SRC-2734 - Tasaki (1982)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
 - [[SRC-2719 - Ozaki (1985)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[cataracts-water-energy-light-aging]]) — Only bibliographic metadata and MeSH indexing were retrievable from PubMed, OpenAlex, and web search (no abstract; paywalled Elsevier article); direct fidelity cannot be scored.
 - [[SRC-2729 - Pasquale (1990)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
@@ -75,7 +75,7 @@ Peat asserted this lens-vitality thesis in transparency-cataracts (1997-2007, Wa
 - [[SRC-2730 - Unknown (2002)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
 - [[SRC-2728 - Oppitz (2003)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
 - [[SRC-2718 - Mathias (2004)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[cataracts-water-energy-light-aging]]) — Supports Peat's point that the lens is a dynamic living organ with active internal ion and fluid transport rather than an inert sack. However, Peat cites Mathias & Rae (2004) in support of retained core nuclei, actin-myosin electroosmosis, and the claim that prominent researchers still treat the lens as inert—even though Mathias & Rae explicitly state the field already recognized the lens as a living dynamic organ and attribute fluid circulation to membrane ion transport rather than actin-myosin electroosmosis.
-- [[SRC-2724 - Unknown (2008)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
+- [[SRC-2724 - Stewart (2008)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
 - [[SRC-2735 - Zamudio (2008)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
 - [[SRC-2726 - Al-Ghoul (2010)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
 - [[SRC-2727 - Andjeli (2011)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])

@@ -65,8 +65,8 @@ Reversible inhibition of cytochrome c oxidase by nitric oxide and peroxynitrite-
 - [Jehle et al., 2025, Am J Med](https://pubmed.ncbi.nlm.nih.gov/39532245/) (PMID:39532245, DOI:10.1016/j.amjmed.2024.10.039) — `primary_literature` / `refutes_phenomenon`: TriNetX propensity-matched cohort (n=509,788 ED men) linking sildenafil and tadalafil to reduced 3-year dementia (RR 0.75/0.68) and mortality.
 
 ## Peat's Cited Sources
-- [[SRC-2122 - Unknown (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[coronaryprogesterone]])
-- [[SRC-2123 - Unknown (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[coronaryprogesterone]])
+- [[SRC-2122 - Bolanos (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[coronaryprogesterone]])
+- [[SRC-2123 - Cleeter (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[coronaryprogesterone]])
 - [[SRC-1775 - Carrizo (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[aging-estrogen-progesterone]])
 - [[SRC-1776 - Geary (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[aging-estrogen-progesterone]])
 - [[SRC-2754 - Nagai (2007)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])

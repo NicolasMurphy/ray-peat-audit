@@ -61,7 +61,7 @@ Spontaneous ultraweak chemiluminescence ([Sul'tsman et al., 1976, Biofizika](htt
 
 ## Peat's Cited Sources
 - [[SRC-2869 - Alexander (nd)]] (`explicitly_cited`, retrieval: `unretrievable`, fidelity: `unretrievable`, in [[adaptive-substance]]) — Bare name-only attribution to Alexander Gurwitsch without a specific paper or monograph citation; single-source fidelity cannot be scored.
-- [[SRC-2870 - F (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[adaptive-substance]])
+- [[SRC-2870 - Popp (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[adaptive-substance]])
 - [[SRC-2871 - Guenter (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[adaptive-substance]])
 - [[SRC-2865 - TARUSOV (1961)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[adaptive-substance]]) — Metadata-only 1961 Soviet Biofizika record (PMID 13775382) with no retrievable abstract or open-access full text.
 - [[SRC-2866 - TARUSOV (1961)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[adaptive-substance]]) — Metadata-only 1961 Biofizika record (PMID 14039661) with no retrievable abstract or full text.

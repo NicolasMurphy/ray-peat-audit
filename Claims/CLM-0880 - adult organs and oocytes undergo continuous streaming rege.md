@@ -70,18 +70,18 @@ While Peat's 1998–2007 essays echoed genuine contemporary breakthroughs challe
 
 ## Peat's Cited Sources
 - [[SRC-0433 - Vladimir (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[adaptive-substance]]) — Author-only inline mention ('Filatov') without a specific paper, book, or page citation; cannot audit citation fidelity against a specific source text.
-- [[SRC-0434 - L (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[adaptive-substance]]) — Author-only inline mention ('Polezhaev') without a specific bibliographic citation; full source text not retrievable for fidelity audit.
-- [[SRC-2846 - G (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[adaptive-substance]]) — Author-only inline mention ('G. Zajicek') without a specific bibliographic citation; cannot verify passage-level fidelity against a single paper.
+- [[SRC-0434 - Polezhaev (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[adaptive-substance]]) — Author-only inline mention ('Polezhaev') without a specific bibliographic citation; full source text not retrievable for fidelity audit.
+- [[SRC-2846 - Zajicek (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[adaptive-substance]]) — Author-only inline mention ('G. Zajicek') without a specific bibliographic citation; cannot verify passage-level fidelity against a single paper.
 - [[SRC-2845 - Potten (1977)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[adaptive-substance]]) — Documents canonical circadian stem-cell turnover strictly in three rapidly renewing mouse epithelia (tongue, skin, intestinal crypts); extrapolates far beyond its scope to claim ubiquitous streaming regeneration in adult brain, heart, and ovarian oocytes.
 - [[SRC-3599 - Zajicek (1981)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[stemcells]])
 - [[SRC-3419 - Unknown (1985)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
-- [[SRC-3420 - Unknown (1986)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
+- [[SRC-3420 - Zajicek (1986)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
 - [[SRC-3418 - Unknown (1987)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
-- [[SRC-3415 - Unknown (1990)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
-- [[SRC-3416 - Unknown (1992)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
+- [[SRC-3415 - Zajicek (1990)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
+- [[SRC-3416 - Zajicek (1992)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
 - [[SRC-3417 - Zajicek (1994)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
 - [[SRC-4117 - Labosky (1994)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[imprinting]])
-- [[SRC-3412 - Unknown (1998)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[edema-heart-failure-hypertension-sarcopenia]]) — Directly supports adult neurogenesis within the restricted niche of the human hippocampal dentate gyrus, but extrapolates far beyond its scope to claim ubiquitous somatic stem-cell potential, heart and oocyte regeneration, and whole-organ 'streaming regeneration' stimulated by cell-disintegration products.
+- [[SRC-3412 - Eriksson (1998)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[edema-heart-failure-hypertension-sarcopenia]]) — Directly supports adult neurogenesis within the restricted niche of the human hippocampal dentate gyrus, but extrapolates far beyond its scope to claim ubiquitous somatic stem-cell potential, heart and oocyte regeneration, and whole-organ 'streaming regeneration' stimulated by cell-disintegration products.
 - [[SRC-4116 - Donovan (1998)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[imprinting]])
 - [[SRC-3413 - Unknown (1999)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
 - [[SRC-3414 - Unknown (1999)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])

@@ -73,7 +73,7 @@ Before Peat's 2006 Wayback-verified essay, cardiovascular endocrinology had alre
 - [[SRC-2097 - Raddino (1986)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[coronaryprogesterone]])
 - [[SRC-2095 - Wu (1990)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[coronaryprogesterone]])
 - [[SRC-2112 - Lundberg (1990)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[coronaryprogesterone]])
-- [[SRC-2092 - Unknown (1991)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[coronaryprogesterone]])
+- [[SRC-2092 - Karmazyn (1991)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[coronaryprogesterone]])
 - [[SRC-2106 - Spratt (1993)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[coronaryprogesterone]])
 - [[SRC-2113 - Tollan (1993)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[coronaryprogesterone]])
 - [[SRC-2104 - Yue (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[coronaryprogesterone]])
@@ -81,24 +81,24 @@ Before Peat's 2006 Wayback-verified essay, cardiovascular endocrinology had alre
 - [[SRC-2115 - Narkiewicz (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[coronaryprogesterone]])
 - [[SRC-2116 - Deana (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[coronaryprogesterone]])
 - [[SRC-2094 - Miller (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[coronaryprogesterone]])
-- [[SRC-2098 - Unknown (1996)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[coronaryprogesterone]])
-- [[SRC-2099 - Unknown (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[coronaryprogesterone]])
-- [[SRC-2100 - Unknown (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[coronaryprogesterone]])
+- [[SRC-2098 - Nakamura (1996)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[coronaryprogesterone]])
+- [[SRC-2099 - Sitzler (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[coronaryprogesterone]])
+- [[SRC-2100 - Hyder (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[coronaryprogesterone]])
 - [[SRC-2103 - Unknown (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[coronaryprogesterone]])
-- [[SRC-2105 - Unknown (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[coronaryprogesterone]])
-- [[SRC-2111 - Unknown (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[coronaryprogesterone]])
+- [[SRC-2105 - Chou (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[coronaryprogesterone]])
+- [[SRC-2111 - Barber (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[coronaryprogesterone]])
 - [[SRC-2093 - Kanda (1997)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[coronaryprogesterone]])
-- [[SRC-2101 - Unknown (1997)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[coronaryprogesterone]])
+- [[SRC-2101 - Ferrara (1997)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[coronaryprogesterone]])
 - [[SRC-2107 - Hulley (1998)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[coronaryprogesterone]])
 - [[SRC-0972 - Albert (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[coronaryprogesterone]]) — Author-level citation without specific paper or page; related 1952-1953 primary texts (Hajdu & Szent-Gyorgyi; Csapo & Corner) lack PubMed abstracts and open full text (metadata_only), though bibliographic titles suggest Peat may have conflated frog-heart staircase studies with Csapo & Corner's rabbit-uterus estrogen/progesterone staircase experiment.
 - [[SRC-0972 - Albert (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[heart-hormones]]) — Author-level citation without specific paper or page; related 1952-1953 primary texts (Hajdu & Szent-Gyorgyi; Csapo & Corner) lack PubMed abstracts and open full text (metadata_only), though bibliographic titles suggest Peat may have conflated frog-heart staircase studies with Csapo & Corner's rabbit-uterus estrogen/progesterone staircase experiment.
 - [[SRC-1039 - Hans (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[coronaryprogesterone]]) — Author-level reference to Hans Selye's 1940s work without specific citation; primary 1940s papers lack PubMed abstracts and were not directly retrieved (metadata_only).
 - [[SRC-1039 - Hans (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[heart-hormones]]) — Author-level reference to Hans Selye's 1940s work without specific citation; primary 1940s papers lack PubMed abstracts and were not directly retrieved (metadata_only).
 - [[SRC-2096 - Ashley (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[coronaryprogesterone]]) — Popular anthropological monograph cited only as background historical context for female longevity; full text not retrieved (metadata_only).
-- [[SRC-2607 - Unknown (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[multiple-sclerosis]])
-- [[SRC-3129 - F (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[eclampsia]])
-- [[SRC-2606 - Unknown (1975)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[multiple-sclerosis]])
-- [[SRC-2605 - Unknown (1976)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[multiple-sclerosis]])
+- [[SRC-2607 - Gisclard (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[multiple-sclerosis]])
+- [[SRC-3129 - Meerson (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[eclampsia]])
+- [[SRC-2606 - Mann (1975)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[multiple-sclerosis]])
+- [[SRC-2605 - Phillips (1976)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[multiple-sclerosis]])
 - [[SRC-2134 - Cheng (1992)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[heart-hormones]])
 - [[SRC-2130 - Sitzler (1996)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[heart-hormones]]) — Supports negative inotropy of 17beta-estradiol in human isolated myocardium, but only at extreme pharmacologic concentrations (IC50 4.6-10.8 uM, >10,000x physiological E2) via calcium-channel antagonism—whereas progesterone (30 uM) showed no Bay K 8644 Ca2+-channel modulation in human myocardium and no positive inotropy was demonstrated.
 - [[SRC-2135 - Moura (2001)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[heart-hormones]])

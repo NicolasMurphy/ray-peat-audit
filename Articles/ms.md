@@ -106,7 +106,7 @@ tags:
 54. [[SRC-2556 - Shaw (1987)]] — Shaw (1987). Chronic periphlebitis retinae in multiple sclerosis. A histopathological study. Journal of the neurological sciences.
 55. [[SRC-2586 - Shechter (2000)]] — Shechter (2000). Low intracellular magnesium levels promote platelet-dependent thrombosis in patients with coronary artery disease. American heart journal.
 56. [[SRC-2569 - Skaper (1996)]] — Skaper (1996). Mast cell activation causes delayed neurodegeneration in mixed hippocampal cultures via the nitric oxide pathway. Journal of neurochemistry.
-57. [[SRC-2585 - Unknown (1996)]] — Unknown (1996). International Journal of Microcirculation--Clinical and Experimental, 1996, Vol 16, Iss 5, pp 266-270. Hyperventilation enhances transcapill.
+57. [[SRC-2585 - Steurer (1996)]] — Steurer (1996). International Journal of Microcirculation--Clinical and Experimental, 1996, Vol 16, Iss 5, pp 266-270. Hyperventilation enhances transcapill.
 58. [[SRC-2582 - Takahashi (1992)]] — Takahashi (1992). Essential fatty acid deficiency normalizes function and histology in rat nephrotoxic nephritis. Kidney international.
 59. [[SRC-2539 - Talal (1981)]] — Talal (1981). Sex steroid hormones and systemic lupus erythematosus. Arthritis and rheumatism.
 60. [[SRC-2540 - Talal (1982)]] — Talal (1982). Sex hormones and modulation of immune response in SLE. Clinics in rheumatic diseases.

@@ -46,8 +46,8 @@ tags:
 
 ## Bibliography
 1. [[SRC-0842 - Abrah (2002)]] — Abrah (2002). Salt supresses baseline muscle sympathetic nerve activity in salt-sensitive and salt-resistant hypertensives. Journal of human hypertension.
-3. [[SRC-0823 - Unknown (1995)]] — Unknown (1995). Hypertension 25: 1144-1152, 1995: Low urinary sodium is associated with greater risk of myocardial infarction among treated hypertensive men.
-4. [[SRC-0824 - Unknown (1998)]] — Unknown (1998). The National Health and Nutrition Examination Survey (NHANES I). Lancet 351: 781-785, 1998: Dietary sodium intake and mortality, Alderman MH.
+3. [[SRC-0823 - Alderman (1995)]] — Alderman (1995). Hypertension 25: 1144-1152, 1995: Low urinary sodium is associated with greater risk of myocardial infarction among treated hypertensive men.
+4. [[SRC-0824 - Alderman (1998)]] — Alderman (1998). The National Health and Nutrition Examination Survey (NHANES I). Lancet 351: 781-785, 1998: Dietary sodium intake and mortality, Alderman MH.
 5. [[SRC-0849 - Alicandri (1982)]] — Alicandri (1982). Aortic rigidity and plasma catecholamines in essential hypertensive patients. Clinical and experimental hypertension. Part A, Theory and practice.
 6. [[SRC-0874 - Armistead (1989)]] — Armistead (1989). Hypertonic saline solution-hetastarch for fluid resuscitation in experimental septic shock. Anesthesia and analgesia.
 7. [[SRC-0854 - Asano (1976)]] — Asano (1976). Thyroid thermogenesis. Relationships between Na+-dependent respiration and Na+ + K+-adenosine triphosphatase activity in rat skeletal muscle. The Journal of clinical investigation.
@@ -66,7 +66,7 @@ tags:
 22. [[SRC-0856 - Drago (1984)]] — Drago (1984). Effects of hyperprolactinaemia on core temperature of the rat. Brain research bulletin.
 23. [[SRC-0834 - Engeli (2006)]] — Engeli (2006). Influence of salt intake on renin-angiotensin and natriuretic peptide system genes in human adipose tissue. Hypertension (Dallas, Tex. : 1979).
 25. [[SRC-0890 - Fong (1979)]] — Fong (1979). Preserved foods as possible cancer hazards: WA rats fed salted fish have mutagenic urine. International journal of cancer.
-27. [[SRC-0861 - Unknown (1972)]] — Unknown (1972). 3: J Physiol (Paris). 1972 Oct;65:Suppl:234A. [Brown fat, sodium pump and thermogenesis] [Article in French] Girardier L, Seydoux J.
+27. [[SRC-0861 - Girardier (1972)]] — Girardier (1972). 3: J Physiol (Paris). 1972 Oct;65:Suppl:234A. [Brown fat, sodium pump and thermogenesis] [Article in French] Girardier L, Seydoux J.
 28. [[SRC-0843 - Griffith (1996)]] — Griffith (1996). Reactive astrocyte formation in vivo is regulated by noradrenergic axons. The Journal of comparative neurology.
 29. [[SRC-0891 - Hirono (1990)]] — Hirono (1990). Gastric lesions in rats fed salted food materials commonly eaten by Japanese. Nutrition and cancer.
 30. [[SRC-0908 - Horton (1988)]] — Horton (1988). Opposing effects of activation of central GABAA and GABAB receptors on brown fat thermogenesis in the rat. Neuropharmacology.
@@ -84,7 +84,7 @@ tags:
 45. [[SRC-0867 - Lambert (2004)]] — Lambert (2004). The effect of aging and caloric restriction on mitochondrial protein density and oxygen consumption. Experimental gerontology.
 46. [[SRC-0850 - Lehtovirta (1981)]] — Lehtovirta (1981). Elevated prolactin levels in oral contraceptive pill-related hypertension. Fertility and sterility.
 47. [[SRC-0827 - Levine (1979)]] — Levine (1979). High renin in heart failure: a manifestation of hyponatremia. Transactions of the Association of American Physicians.
-48. [[SRC-0845 - Unknown (1975)]] — Unknown (1975). Acta Pathol Microbiol Scand [A]. 1975 Nov;83(6):661-8. The effect of angiotensin infusion, sodium loading and sodium restriction on the rena.
+48. [[SRC-0845 - Ljungqvist (1975)]] — Ljungqvist (1975). Acta Pathol Microbiol Scand [A]. 1975 Nov;83(6):661-8. The effect of angiotensin infusion, sodium loading and sodium restriction on the rena.
 49. [[SRC-0879 - Luypaert (1986)]] — Luypaert (1986). Fluid resuscitation with hypertonic saline in endotoxic shock. Circulatory shock.
 50. [[SRC-0896 - Markaki (2003)]] — Markaki (2003). The influence of dietary patterns on the development of thyroid cancer. European journal of cancer (Oxford, England : 1990).
 52. [[SRC-0868 - Masoro (1982)]] — Masoro (1982). Action of food restriction in delaying the aging process. Proc Natl Acad Sci U S A.
@@ -96,7 +96,7 @@ tags:
 61. [[SRC-0905 - Myers (1971)]] — Myers (1971). Changes in body temperature of the unanaesthetized monkey produced by sodium and calcium ions perfused through the cerebral ventricles. J Physiol.
 62. [[SRC-0897 - Nagai (1982)]] — Nagai (1982). Relationship of diet to the incidence of esophageal and stomach cancer in Japan. Nutrition and cancer.
 63. [[SRC-0899 - Namba (2002)]] — Namba (2002). Suppression of sodium pump activity and an increase in the intracellular Ca2+ concentration by dexamethasone in acidotic mouse brain. Brain research.
-64. [[SRC-0872 - Unknown (2002)]] — Unknown (2002). Oklejewicz, M. and Daan, S. (2002). Enhanced longevity in tau mutant Syrian hamsters, Mesocricetus auratus. J. Biol. Rhythms 17, 210-216.
+64. [[SRC-0872 - Oklejewicz (2002)]] — Oklejewicz (2002). Oklejewicz, M. and Daan, S. (2002). Enhanced longevity in tau mutant Syrian hamsters, Mesocricetus auratus. J. Biol. Rhythms 17, 210-216.
 66. [[SRC-0898 - Parnaud (1998)]] — Parnaud (1998). Effect of meat (beef, chicken, and bacon) on rat colon carcinogenesis. Nutrition and cancer.
 67. [[SRC-0894 - Phukan (2006)]] — Phukan (2006). Dietary habits and stomach cancer in Mizoram, India. Journal of gastroenterology.
 68. [[SRC-0900 - Podvigina (1980)]] — Podvigina (1980). [Corticosteroid hormone effect on oxygen consumption of rat brain and hippocampus mitochondria and homogenates]. Ukrainskii biokhimicheskii zhurnal (1978).
@@ -106,13 +106,13 @@ tags:
 73. [[SRC-0838 - St-Louis (2006)]] — St-Louis (2006). Remodeling and angiotensin II responses of the uterine arcuate arteries of pregnant rats are altered by low- and high-sodium intake. Reproduction (Cambridge, England).
 74. [[SRC-0882 - Sarnaik (1991)]] — Sarnaik (1991). Management of hyponatremic seizures in children with hypertonic saline: a safe and effective strategy. Critical care medicine.
 76. [[SRC-0858 - Shafrir (2000)]] — Shafrir (2000). Overnutrition in spiny mice (Acomys cahirinus): beta-cell expansion leading to rupture and overt diabetes on fat-rich diet and protective energy-wasting elevation in thyroid hormone on sucrose-rich diet. Diabetes/metabolism research and reviews.
-77. [[SRC-0830 - Unknown (1979)]] — Unknown (1979). D.R. Shanklin, and Jay Hodin. Maternal Nutrition and Child Health, C.C.Thomas, 1979,.
+77. [[SRC-0830 - Shanklin (1979)]] — Shanklin (1979). D.R. Shanklin, and Jay Hodin. Maternal Nutrition and Child Health, C.C.Thomas, 1979,.
 78. [[SRC-0846 - Sharma (1993)]] — Sharma (1993). Effect of dietary salt restriction on urinary serotonin and 5-hydroxyindoleacetic acid excretion in man. Journal of hypertension.
-79. [[SRC-0887 - Unknown (2006)]] — Unknown (2006). The Journal of Membrane Biology, 211(1), 2006, pp. 35-42(8). Hypertonic Saline Attenuates Colonic Tumor Cell Metastatic Potential by Activat.
-80. [[SRC-0888 - Unknown (nd)]] — Unknown (n.d.). Surgery, Volume 136, Issue 1, Pages 76-83. Hypertonic saline impedes tumor cell'endothelial cell interaction by reducing adhesion molecule a.
+79. [[SRC-0887 - Shields (2006)]] — Shields (2006). The Journal of Membrane Biology, 211(1), 2006, pp. 35-42(8). Hypertonic Saline Attenuates Colonic Tumor Cell Metastatic Potential by Activat.
+80. [[SRC-0888 - Shields (nd)]] — Shields (n.d.). Surgery, Volume 136, Issue 1, Pages 76-83. Hypertonic saline impedes tumor cell'endothelial cell interaction by reducing adhesion molecule a.
 81. [[SRC-0901 - Simon (1998)]] — Simon (1998). Glucocorticoids decrease cytochrome c oxidase activity of isolated rat kidney mitochondria. FEBS letters.
 82. [[SRC-0852 - Sowers (1977)]] — Sowers (1977). Osmotic control of the release of prolactin and thyrotropin in euthyroid subjects and patients with pituitary tumors. Metabolism: clinical and experimental.
-83. [[SRC-0869 - Unknown (2005)]] — Unknown (2005). , 1717-1730, Body size, energy metabolism, and lifespan, Speakman, JR. Journal of Experimental Biology.
+83. [[SRC-0869 - Speakman (2005)]] — Speakman (2005). , 1717-1730, Body size, energy metabolism, and lifespan, Speakman, JR. Journal of Experimental Biology.
 84. [[SRC-0870 - Unknown (2000)]] — Unknown (2000). FASEB J. 14, A757 (2000). Living fast and dying old. Speakman, J. R., et al.
 85. [[SRC-0839 - Srikumar (2002)]] — Srikumar (2002). PAI-1 in human hypertension: relation to hypertensive groups. American journal of hypertension.
 86. [[SRC-0832 - Stachenfeld (1999)]] — Stachenfeld (1999). Effects of oral contraceptives on body fluid regulation. Journal of applied physiology (Bethesda, Md. : 1985).

@@ -60,8 +60,8 @@ tags:
 7. [[SRC-1212 - Mauriz (2001)]] — Mauriz (2001). Dietary glycine inhibits activation of nuclear factor kappa B and prevents liver injury in hemorrhagic shock in the rat. Free radical biology & medicine.
 8. [[SRC-1225 - Rincon (1979)]] — Rincon (1979). 'Not Cushing's syndrome'. Am Fam Phys.
 9. [[SRC-0147 - Rose (1999)]] — Rose (1999). Dietary glycine prevents the development of liver tumors caused by the peroxisome proliferator WY-14,643. Carcinogenesis.
-10. [[SRC-1215 - Unknown (1999)]] — Unknown (1999). Carcinogenesis, Vol. 20, No. 5, 793-798, May 1999. Dietary glycine inhibits the growth of B16 melanoma tumors in mice. Rose M.L.,Madren J, B.
-11. [[SRC-1216 - Unknown (1999)]] — Unknown (1999). Carcinogenesis, Vol. 20, No. 11, 2075-2081, November 1999. Dietary glycine prevents the development of liver tumors caused by the peroxisome.
+10. [[SRC-1215 - Rose (1999)]] — Rose (1999). Carcinogenesis, Vol. 20, No. 5, 793-798, May 1999. Dietary glycine inhibits the growth of B16 melanoma tumors in mice. Rose M.L.,Madren J, B.
+11. [[SRC-1216 - Rose (1999)]] — Rose (1999). Carcinogenesis, Vol. 20, No. 11, 2075-2081, November 1999. Dietary glycine prevents the development of liver tumors caused by the peroxisome.
 12. [[SRC-1236 - Unknown (1995)]] — Unknown (1995). Neurochem Res. 1995; 20:1203-1210. Neurochem Res.
 13. [[SRC-1237 - Simpson (1995)]] — Simpson (1995). The influence of glycine and related compounds on spinal cord injury-induced spasticity. Neurochem Res.
 14. [[SRC-1239 - Simpson (1996)]] — Simpson (1996). Reduction in the mechanonociceptive response by intrathecal administration of glycine and related compounds. Neurochem Res.
@@ -69,12 +69,12 @@ tags:
 16. [[SRC-1241 - Huang (2000)]] — Huang (2000). Long-term intrathecal administration of glycine prevents mechanical hyperalgesia in a rat model of neuropathic pain. Neurological research.
 17. [[SRC-1218 - Skeie (1992)]] — Skeie (1992). Branched-chain amino acids increase the seizure threshold to picrotoxin in rats. Pharmacol Biochem Behav.
 18. [[SRC-1226 - Stamm (1968)]] — Stamm (1968). [Purpura of the premenstrum and climacteric]. Thrombosis et diathesis haemorrhagica. Supplementum.
-19. [[SRC-1232 - Unknown (nd)]] — Unknown (n.d.). Toth E, Lajtha A. Glycine potentiates the action of some anticonvulsant drugs in some seizure models.
-20. [[SRC-1233 - Unknown (1984)]] — Unknown (1984). Neurochem Res. 1984; 9:1711-1718. Neurochem Res.
+19. [[SRC-1232 - Toth (nd)]] — Toth (n.d.). Toth E, Lajtha A. Glycine potentiates the action of some anticonvulsant drugs in some seizure models.
+20. [[SRC-1233 - Toth (1984)]] — Toth (1984). Neurochem Res. 1984; 9:1711-1718. Neurochem Res.
 21. [[SRC-1221 - Wang (2000)]] — Wang (2000). [The roles of estrogen and progestin in epileptogenesis and their mechanisms of action]. Sheng Li Ke Xue Jin Zhan.
 22. [[SRC-1205 - Wheeler (2000)]] — Wheeler (2000). Glycine-gated chloride channels in neutrophils attenuate calcium influx and superoxide production. FASEB journal : official publication of the Federation of American Societies for Experimental Biology.
-23. [[SRC-1213 - Unknown (1999)]] — Unknown (1999). Cell Mol Life Sci.1999; 56:843-856. Glycine: a new anti-inflammatory immunonutrient. Wheeler MD, Ikejema K, Mol Life Sci. Enomoto N, et al.
+23. [[SRC-1213 - Wheeler (1999)]] — Wheeler (1999). Cell Mol Life Sci.1999; 56:843-856. Glycine: a new anti-inflammatory immunonutrient. Wheeler MD, Ikejema K, Mol Life Sci. Enomoto N, et al.
 24. [[SRC-1206 - Yamashina (2001)]] — Yamashina (2001). Endothelial cells contain a glycine-gated chloride channel. Nutrition and cancer.
 25. [[SRC-1214 - Za (1981)]] — Za (1981). [Repair processes in wound tissues of experimental animals following administration of glycine]. Biulleten' eksperimental'noi biologii i meditsiny.
-26. [[SRC-1207 - Unknown (nd)]] — Unknown (n.d.). "In recent years, evidence has mounted in favor of the antiinflammatory, immunomodulatory and cytoprotective effects of the simplest amino a.
-27. [[SRC-1208 - Unknown (2003)]] — Unknown (2003). Zhong Z, Wheeler MD, Li X, Froh M, Schemmer P, Yin M, Bunzendaul H, Bradford B, Lemasters JJ., "L-Glycine: a novel antiinflammatory, immunom.
+26. [[SRC-1207 - Zhong (nd)]] — Zhong (n.d.). "In recent years, evidence has mounted in favor of the antiinflammatory, immunomodulatory and cytoprotective effects of the simplest amino a.
+27. [[SRC-1208 - Zhong (2003)]] — Zhong (2003). Zhong Z, Wheeler MD, Li X, Froh M, Schemmer P, Yin M, Bunzendaul H, Bradford B, Lemasters JJ., "L-Glycine: a novel antiinflammatory, immunom.

@@ -62,7 +62,7 @@ Progesterone's extreme water insolubility (~0.007 mg/mL) and cosolvent/vehicle p
 - [Xiong et al., 2024, Pharmaceutics](https://pubmed.ncbi.nlm.nih.gov/38931937/) (PMID:38931937, DOI:10.3390/pharmaceutics16060816) — `primary_literature` / `supports_phenomenon`: Confirms progesterone as a BCS Class II poorly water-soluble, high-permeability steroid.
 
 ## Peat's Cited Sources
-- [[SRC-0705 - Unknown (1973)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[estrogen-progesterone-cancer]]) — Adversarial citation (also misdated as '1962' in body text of estrogen-progesterone-cancer p81 while cited as 1973 in ref 7): Peat invokes Capel-Edwards et al.'s benzyl alcohol/ethanol/ethyl oleate vehicle (>10% progesterone) to argue progesterone precipitated as unabsorbed crystals in tissue water, but neither an abstract nor the 1973 full text was retrievable to verify formulation or tissue-deposit findings.
+- [[SRC-0705 - Capel-Edwards (1973)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[estrogen-progesterone-cancer]]) — Adversarial citation (also misdated as '1962' in body text of estrogen-progesterone-cancer p81 while cited as 1973 in ref 7): Peat invokes Capel-Edwards et al.'s benzyl alcohol/ethanol/ethyl oleate vehicle (>10% progesterone) to argue progesterone precipitated as unabsorbed crystals in tissue water, but neither an abstract nor the 1973 full text was retrievable to verify formulation or tissue-deposit findings.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions

@@ -62,21 +62,21 @@ The confirmed components of Peat's 1997–2007 bone-acidosis essays directly cit
 - [O'Bryan et al., 2022, Sports Med](https://pubmed.ncbi.nlm.nih.gov/35608815/) (PMID:35608815, DOI:10.1007/s40279-022-01675-2) — `systematic_review_or_meta` / `refutes_phenomenon`: Meta-analysis of 14 RCTs in older adults proving progressive resistance training increases femur/hip BMD (+2.77%, P=0.02) rather than causing skeletal calcium loss.
 
 ## Peat's Cited Sources
-- [[SRC-2056 - Unknown (1979)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[osteoporosis]])
-- [[SRC-2055 - Unknown (1980)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[osteoporosis]])
-- [[SRC-2053 - Unknown (1993)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[osteoporosis]])
-- [[SRC-2052 - Unknown (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[osteoporosis]])
-- [[SRC-2054 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[osteoporosis]])
+- [[SRC-2056 - Schaefer (1979)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[osteoporosis]])
+- [[SRC-2055 - Schaefer (1980)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[osteoporosis]])
+- [[SRC-2053 - Bushinsky (1993)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[osteoporosis]])
+- [[SRC-2052 - Bushinsky (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[osteoporosis]])
+- [[SRC-2054 - Barzel (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[osteoporosis]])
 - [[SRC-1072 - Nijweide (1981)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[osteoporosis-aging]])
 - [[SRC-2058 - Science (1982)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[osteoporosis]])
 - [[SRC-1076 - Wideman (1985)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[osteoporosis-aging]])
-- [[SRC-2057 - Unknown (1985)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[osteoporosis]])
+- [[SRC-2057 - Bottje (1985)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[osteoporosis]])
 - [[SRC-1071 - Lafeber (1986)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `supports`, in [[osteoporosis-aging]]) — Directly supports the narrow inline observation Peat cites it for—that PTH stimulates lactate production alongside calcium/phosphate release and osteoclastic resorption in cultured embryonic mouse calvaria.
 - [[SRC-1069 - Hall (1987)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `supports`, in [[osteoporosis-aging]]) — Directly supports Peat's explicit inline statement that acetazolamide inhibits PTH-induced bone resorption, lactic acid release, and beta-glucuronidase release in cultured mouse calvariae; note, however, that Hall & Kenny attribute this to blocking local bone-cell/osteoclast carbonic anhydrase (required for osteoclastic H+ acid secretion), not to tissue CO2 retention promoting calcification.
 - [[SRC-1075 - Makled (1987)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[osteoporosis-aging]])
 - [[SRC-1066 - Bushinsky (1993)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `supports`, in [[osteoporosis-aging]]) — Directly supports Peat's core distinction that low-bicarbonate metabolic acidosis drives acute physicochemical and chronic cell-mediated bone calcium loss whereas elevated-pCO2 respiratory acidosis causes no chronic net calcium efflux in cultured neonatal mouse calvariae (note: models reduced [HCO3-] rather than specifically lactic acid, and does not test osteopetrosis or acetazolamide).
 - [[SRC-1067 - Bushinsky (1993)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `supports`, in [[osteoporosis-aging]]) — Directly supports that low-bicarbonate metabolic acidosis mobilizes bone calcium and surface ions via both osteoclastic and physicochemical dissolution in neonatal mouse calvariae (though it models reduced [HCO3-] rather than lactic acid specifically).
-- [[SRC-2051 - Unknown (1994)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[osteoporosis]])
+- [[SRC-2051 - Sauer (1994)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[osteoporosis]])
 - [[SRC-1073 - Bushinsky (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[osteoporosis-aging]])
 - [[SRC-1070 - Ashizawa (1997)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[osteoporosis-aging]]) — Shows acute transient post-resistance-exercise hypercalciuria driven primarily by reduced renal tubular calcium reabsorption alongside DECREASED PTH and DECREASED osteoclastic resorption (urinary deoxypyridinoline); authors merely speculated physicochemical bone dissolution might be involved without measuring bone mineral loss, whereas Peat asserts definitively that exercise lactic acid 'causes calcium loss from bone' (and ignores that resistance training increases BMD long-term).
 - [[SRC-1074 - Balnave (1997)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[osteoporosis-aging]])

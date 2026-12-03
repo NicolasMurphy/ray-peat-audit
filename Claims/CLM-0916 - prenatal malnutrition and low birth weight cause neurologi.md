@@ -62,15 +62,15 @@ The core confirmed relationships—~8% U.S. LBW prevalence, graded LBW–IQ asso
 - [Connor et al., 2026, J Physiol](https://pubmed.ncbi.nlm.nih.gov/41935021/) (PMID:41935021, DOI:10.1113/JP289627) — `primary_literature` / `supports_mechanism`: Reviews how maternal undernutrition impairs placental exchange surface area, villous vascularity, and developing blood-brain barrier integrity.
 
 ## Peat's Cited Sources
-- [[SRC-3119 - Unknown (1969)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[eclampsia]])
-- [[SRC-3121 - Unknown (1970)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[eclampsia]])
-- [[SRC-3118 - Unknown (1974)]] (`bibliography_inferred`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[eclampsia]]) — 1974 NARC Prevention Handbook text could not be retrieved online; bibliographic context confirmed only.
-- [[SRC-3120 - Unknown (1975)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[eclampsia]])
-- [[SRC-3089 - Unknown (1978)]] (`bibliography_inferred`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[eclampsia]]) — Print monograph (Shanklin & Hodin, C.C. Thomas, 1978/1979) confirmed bibliographically, but full text could not be retrieved to audit fidelity against Peat's specific claims.
-- [[SRC-3124 - Unknown (1968)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[eclampsia]]) — PubMed and OpenAlex confirm bibliographic metadata (PMID 5690662) with no abstract or open full text; Peat's specific statistical claim comparing birth-weight vs. IQ correlations for abstract verbal reasoning and perceptual-motor integration cannot be verified from metadata alone.
-- [[SRC-3125 - Unknown (1971)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[eclampsia]]) — Full text of Roger Williams's 1971 book (Nutrition Against Disease) could not be retrieved to audit fidelity of Peat's attributed U.S. prenatal malnutrition and miscarriage counts.
+- [[SRC-3119 - Winick (1969)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[eclampsia]])
+- [[SRC-3121 - Hurley (1970)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[eclampsia]])
+- [[SRC-3118 - Handbook (1974)]] (`bibliography_inferred`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[eclampsia]]) — 1974 NARC Prevention Handbook text could not be retrieved online; bibliographic context confirmed only.
+- [[SRC-3120 - Schmeck (1975)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[eclampsia]])
+- [[SRC-3089 - Shanklin (1978)]] (`bibliography_inferred`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[eclampsia]]) — Print monograph (Shanklin & Hodin, C.C. Thomas, 1978/1979) confirmed bibliographically, but full text could not be retrieved to audit fidelity against Peat's specific claims.
+- [[SRC-3124 - Wiener (1968)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[eclampsia]]) — PubMed and OpenAlex confirm bibliographic metadata (PMID 5690662) with no abstract or open full text; Peat's specific statistical claim comparing birth-weight vs. IQ correlations for abstract verbal reasoning and perceptual-motor integration cannot be verified from metadata alone.
+- [[SRC-3125 - Williams (1971)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[eclampsia]]) — Full text of Roger Williams's 1971 book (Nutrition Against Disease) could not be retrieved to audit fidelity of Peat's attributed U.S. prenatal malnutrition and miscarriage counts.
 - [[SRC-3123 - Unknown (1972)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[eclampsia]]) — Full text of the 1972 HEW/Saunders Collaborative Perinatal Study monograph (Niswander & Gordon) could not be retrieved to verify Peat's attributed Social Security disability percentages.
-- [[SRC-3122 - Unknown (1975)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[eclampsia]]) — Secondary popular magazine essay (Chase 1975, Psychology Today) could not be retrieved in full text to verify Peat's attributed NINDS IQ<70 statistic.
+- [[SRC-3122 - Chase (1975)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[eclampsia]]) — Secondary popular magazine essay (Chase 1975, Psychology Today) could not be retrieved in full text to verify Peat's attributed NINDS IQ<70 statistic.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions

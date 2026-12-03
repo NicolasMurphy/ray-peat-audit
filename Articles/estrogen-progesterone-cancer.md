@@ -46,16 +46,16 @@ tags:
 3. [[SRC-0699 - Unknown (1979)]] — Unknown (1979). 2. International Agency for Research on Cancer, IARC Monographs on the Evaluation of the Carcinogenic Risk of Chemicals to Humans, Volume 21.
 4. [[SRC-0700 - Unknown (1974)]] — Unknown (1974). 3. International Agency for Research on Cancer, IARC Monographs on the Evaluation of the Carcinogenic Risk of Chemicals to Man, Volume 6, pa.
 5. [[SRC-0722 - Unknown (1982)]] — Unknown (1982). 4. International Agency for Research on Cancer, IARC Monograph on the Evaluation of the Carcinogenic Risk of Chemicals to Humans, Supplement.
-6. [[SRC-0677 - Unknown (1946)]] — Unknown (1946). 5. Burrows, H. and Hoch-Ligeti, C., Effects Of Progesterone On The Development Of Mammary Cancer In C3H Mice. Cancer Research, 6:608-609, 19.
-7. [[SRC-0705 - Unknown (1973)]] — Unknown (1973). 6. Capel-Edwards, K., et al., Long-Term Administration Of Progesterone To The Female Beagle Dog. Toxicology and Applied Pharmacology 24:474-.
-8. [[SRC-0701 - Unknown (1979)]] — Unknown (1979). 7. Frank, DW, et al., Mammary Tumors And Serum Hormones In The Bitch Treated With Medroxyprogesterone Acetate Or Progesterone For Four Years.
-9. [[SRC-0681 - Unknown (1968)]] — Unknown (1968). 8. Glucksmann, A. and Cherry, CP. The effect of oestrogens, testosterone and progesterone on the induction of cervico-vaginal tumours in int.
-10. [[SRC-0680 - Unknown (1973)]] — Unknown (1973). 9. Jabara, AG, et al., Effects Of Time And Duration Of Progesterone Administration On Mammary Tumours Induced By 7, 12-dimethylbenz(A)Anthra.
-11. [[SRC-0679 - Unknown (1977)]] — Unknown (1977). 10. Jones, LA and Bern, HA. Long-Term Effects Of Neonatal Treatment With Progesterone, Alone And In Combination With Estrogen, On The Mammar.
-12. [[SRC-0718 - Unknown (1977)]] — Unknown (1977). 11. Jones, LA, et al., Cervicovaginal And Mammary Gland Abnormalities In Old BALB/cCRGL Mice Treated Neonatally With Progesterone. Journal o.
-13. [[SRC-0702 - Unknown (1980)]] — Unknown (1980). 12. Kwapien, RP, et al., Malignant Mammary Tumors In Beagle Dogs Dosed With Investigational Oral Contraceptive Steroids. Journal of the Nati.
-14. [[SRC-0726 - Unknown (1973)]] — Unknown (1973). 13. Reboud, S. and Pageaut, G., Co-Carcinogenic Effect Of Progesterone On 20-Methylcholanthrene Induced Cervical Carcinoma In Mice. Nature,.
-15. [[SRC-0733 - Unknown (1980)]] — Unknown (1980). 14. Yager, JD and Yager, R., Oral Contraceptive Steroids As Promoters Of Hepatocarcinogenesis In Female Sprague-Dawley Rats. Cancer Research.
+6. [[SRC-0677 - BURROWS (1946)]] — BURROWS (1946). 5. Burrows, H. and Hoch-Ligeti, C., Effects Of Progesterone On The Development Of Mammary Cancer In C3H Mice. Cancer Research, 6:608-609, 19.
+7. [[SRC-0705 - Capel-Edwards (1973)]] — Capel-Edwards (1973). 6. Capel-Edwards, K., et al., Long-Term Administration Of Progesterone To The Female Beagle Dog. Toxicology and Applied Pharmacology 24:474-.
+8. [[SRC-0701 - Frank (1979)]] — Frank (1979). 7. Frank, DW, et al., Mammary Tumors And Serum Hormones In The Bitch Treated With Medroxyprogesterone Acetate Or Progesterone For Four Years.
+9. [[SRC-0681 - Glucksmann (1968)]] — Glucksmann (1968). 8. Glucksmann, A. and Cherry, CP. The effect of oestrogens, testosterone and progesterone on the induction of cervico-vaginal tumours in int.
+10. [[SRC-0680 - Jabara (1973)]] — Jabara (1973). 9. Jabara, AG, et al., Effects Of Time And Duration Of Progesterone Administration On Mammary Tumours Induced By 7, 12-dimethylbenz(A)Anthra.
+11. [[SRC-0679 - Jones (1977)]] — Jones (1977). 10. Jones, LA and Bern, HA. Long-Term Effects Of Neonatal Treatment With Progesterone, Alone And In Combination With Estrogen, On The Mammar.
+12. [[SRC-0718 - Jones (1977)]] — Jones (1977). 11. Jones, LA, et al., Cervicovaginal And Mammary Gland Abnormalities In Old BALB/cCRGL Mice Treated Neonatally With Progesterone. Journal o.
+13. [[SRC-0702 - Kwapien (1980)]] — Kwapien (1980). 12. Kwapien, RP, et al., Malignant Mammary Tumors In Beagle Dogs Dosed With Investigational Oral Contraceptive Steroids. Journal of the Nati.
+14. [[SRC-0726 - Reboud (1973)]] — Reboud (1973). 13. Reboud, S. and Pageaut, G., Co-Carcinogenic Effect Of Progesterone On 20-Methylcholanthrene Induced Cervical Carcinoma In Mice. Nature,.
+15. [[SRC-0733 - Yager (1980)]] — Yager (1980). 14. Yager, JD and Yager, R., Oral Contraceptive Steroids As Promoters Of Hepatocarcinogenesis In Female Sprague-Dawley Rats. Cancer Research.
 18. [[SRC-0688 - Barrat (1990)]] — Barrat (1990). [The in vivo effect of the local administration of progesterone on the mitotic activity of human ductal breast tissue. Results of a pilot study]. Journal de gynecologie, obstetrique et biologie de la reproduction.
 19. [[SRC-0687 - Boyd (2002)]] — Boyd (2002). The association of breast mitogens with mammographic densities. British journal of cancer.
 20. [[SRC-0689 - Brisson (2006)]] — Brisson (2006). [Breast density: a biomarker to better understand and prevent breast cancer]. Bulletin du cancer.

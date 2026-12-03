@@ -40,7 +40,7 @@ tags:
 ## Bibliography
 1. [[SRC-3749 - Meyer (1989)]] — Meyer (1989). Thiaminase activities and thiamine content of Pteridium aquilinum, Equisetum ramosissimum, Malva parviflora, Pennisetum clandestinum and Medicago sativa. The Onderstepoort journal of veterinary research.
 2. [[SRC-3750 - Earl (1994)]] — Earl (1994). Mystery of the poisoned expedition. Nature.
-3. [[SRC-3751 - Unknown (1994)]] — Unknown (1994). Aust Vet J 1992 Jul;69(7):165-7. Mechanisms underlying Phalaris aquatica. Comment in: Nature.
+3. [[SRC-3751 - Bourke (1994)]] — Bourke (1994). Aust Vet J 1992 Jul;69(7):165-7. Mechanisms underlying Phalaris aquatica. Comment in: Nature.
 4. [[SRC-3756 - Balachandran (1991)]] — Balachandran (1991). Genotoxic effects of some foods & food components in Swiss mice. The Indian journal of medical research.
 5. [[SRC-3752 - Zusman (1998)]] — Zusman (1998). Comparative anticancer effects of vaccination and dietary factors on experimentally-induced cancers. In vivo (Athens, Greece).
 6. [[SRC-3753 - Wermam (1991)]] — Wermam (1991). Effect of dietary avocado oils on hepatic collagen metabolism. Annals of nutrition & metabolism.

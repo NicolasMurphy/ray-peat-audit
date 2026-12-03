@@ -43,26 +43,26 @@ tags:
 - [[CLM-0917 - konrad lorenz nazi racial hygiene derived from us genetics]] (`phenomenon: partially_confirmed`, `mechanism: none_proposed`)
 
 ## Bibliography
-1. [[SRC-3124 - Unknown (1968)]] — Unknown (1968). G. Wiener, et al., "Correlates of low birth weight: Psychological status at eight to ten years of age," Pediatr. Res. 2, 110-118, 1968.
-2. [[SRC-3122 - Unknown (1975)]] — Unknown (1975). A. Chase, "The great pellagra cover-up," Psychol. Today, pp. 83-86, Feb., 1975.
-3. [[SRC-3118 - Unknown (1974)]] — Unknown (1974). Prevention Handbook, Natl. Assoc. for Retarded Citizens, 1974.
+1. [[SRC-3124 - Wiener (1968)]] — Wiener (1968). G. Wiener, et al., "Correlates of low birth weight: Psychological status at eight to ten years of age," Pediatr. Res. 2, 110-118, 1968.
+2. [[SRC-3122 - Chase (1975)]] — Chase (1975). A. Chase, "The great pellagra cover-up," Psychol. Today, pp. 83-86, Feb., 1975.
+3. [[SRC-3118 - Handbook (1974)]] — Handbook (1974). Prevention Handbook, Natl. Assoc. for Retarded Citizens, 1974.
 4. [[SRC-3123 - Unknown (1972)]] — Unknown (1972). US HEW, The Women and Their Pregnancies, W.B. Saunders Co., 1972.
-5. [[SRC-3119 - Unknown (1969)]] — Unknown (1969). M. Winick and P. Rosso, "The effect of severe early malnutrition on cellular growth of human brain," Pediatr. Res. 3, 181-184, 1969.
-6. [[SRC-3125 - Unknown (1971)]] — Unknown (1971). Roger Williams, Nutrition Against Disease, Pitman Publ., 1971.
-7. [[SRC-3120 - Unknown (1975)]] — Unknown (1975). H.M. Schmeck, Jr., "Brain harm in US laid to food lack," N.Y. times, Nov. 2, 1975.
-8. [[SRC-3121 - Unknown (1970)]] — Unknown (1970). R. Hurley, Poverty and Mental Retardation: A Causal Relationship, Random House, 1970.
-9. [[SRC-3089 - Unknown (1978)]] — Unknown (1978). D. Shanklin and J. Hodin, Maternal Nutrition and Child Health, C. C. Thomas, 1978.
-11. [[SRC-3104 - Unknown (1935)]] — Unknown (1935). M. B. Strauss, "Observations on the etiology of the toxemias of pregnancy: The relationship of nutritional deficiency, hypoproteinemia, and.
+5. [[SRC-3119 - Winick (1969)]] — Winick (1969). M. Winick and P. Rosso, "The effect of severe early malnutrition on cellular growth of human brain," Pediatr. Res. 3, 181-184, 1969.
+6. [[SRC-3125 - Williams (1971)]] — Williams (1971). Roger Williams, Nutrition Against Disease, Pitman Publ., 1971.
+7. [[SRC-3120 - Schmeck (1975)]] — Schmeck (1975). H.M. Schmeck, Jr., "Brain harm in US laid to food lack," N.Y. times, Nov. 2, 1975.
+8. [[SRC-3121 - Hurley (1970)]] — Hurley (1970). R. Hurley, Poverty and Mental Retardation: A Causal Relationship, Random House, 1970.
+9. [[SRC-3089 - Shanklin (1978)]] — Shanklin (1978). D. Shanklin and J. Hodin, Maternal Nutrition and Child Health, C. C. Thomas, 1978.
+11. [[SRC-3104 - Strauss (1935)]] — Strauss (1935). M. B. Strauss, "Observations on the etiology of the toxemias of pregnancy: The relationship of nutritional deficiency, hypoproteinemia, and.
 12. [[SRC-3105 - Unknown (1974)]] — Unknown (1974). "Albumin concentration can be used for mild preeclampsia," Obstet. Gynecol. News, October 1, 1974.
-13. [[SRC-3106 - Unknown (1972)]] — Unknown (1972). L. Kelman, et al., "Effects of dietary protein restriction on albumin synthesis, albumin catabolism, and the plasma aminogram," Am. J. Clin.
-14. [[SRC-3090 - Unknown (1962)]] — Unknown (1962). T. H. Brewer, "Role of malnutrition, hepatic dysfunction, and gastrointestinal bacteria in the pathogenesis of acute toxemia of pregnancy,".
+13. [[SRC-3106 - Kelman (1972)]] — Kelman (1972). L. Kelman, et al., "Effects of dietary protein restriction on albumin synthesis, albumin catabolism, and the plasma aminogram," Am. J. Clin.
+14. [[SRC-3090 - BREWER (1962)]] — BREWER (1962). T. H. Brewer, "Role of malnutrition, hepatic dysfunction, and gastrointestinal bacteria in the pathogenesis of acute toxemia of pregnancy,".
 15. [[SRC-3099 - Unknown (1975)]] — Unknown (1975). "Plasma volume 'a clue' to hypertension risks," Obstet. Gynecol. Observer, August/September, 1975.
-16. [[SRC-3126 - Unknown (1992)]] — Unknown (1992). C. A. Crenshaw, MD, J. Hansen and J. G. Shaw, JFK: Conspiracy of Silence, Signet, 1992.
-17. [[SRC-2615 - Unknown (1976)]] — Unknown (1976). T. Backstrom, "Epileptic seizures in women related to plasma estrogen and progesterone during the menstrual cycle," Acta Neurol. Scand. 54,.
-18. [[SRC-3110 - Unknown (1996)]] — Unknown (1996). C. Muller, et al., "Reversible bilateral cerebral changes on magnetic resonance imaging during eclampsia," Deutsche Medizinische Wochenschri.
+16. [[SRC-3126 - Crenshaw (1992)]] — Crenshaw (1992). C. A. Crenshaw, MD, J. Hansen and J. G. Shaw, JFK: Conspiracy of Silence, Signet, 1992.
+17. [[SRC-2615 - Bäckström (1976)]] — Bäckström (1976). T. Backstrom, "Epileptic seizures in women related to plasma estrogen and progesterone during the menstrual cycle," Acta Neurol. Scand. 54,.
+18. [[SRC-3110 - Muller (1996)]] — Muller (1996). C. Muller, et al., "Reversible bilateral cerebral changes on magnetic resonance imaging during eclampsia," Deutsche Medizinische Wochenschri.
 19. [[SRC-3130 - Uzan (1996)]] — Uzan (1996). [Aspirin during pregnancy. Indications and modalities of prescription after the publication of the later trials]. Presse medicale (Paris, France : 1983).
-20. [[SRC-3131 - Unknown (1991)]] — Unknown (1991). Randall, C L; Anton, R F; Becker, H C; Hale, R L; Ekblad, U. Aspirin dose-dependently reduces alcohol-induced birth defects and prostaglandi.
+20. [[SRC-3131 - Randall (1991)]] — Randall (1991). Randall, C L; Anton, R F; Becker, H C; Hale, R L; Ekblad, U. Aspirin dose-dependently reduces alcohol-induced birth defects and prostaglandi.
 21. [[SRC-3132 - Uzan (1991)]] — Uzan (1991). Prevention of fetal growth retardation with low-dose aspirin: findings of the EPREDA trial. Lancet (London, England).
 22. [[SRC-3133 - Unknown (1992)]] — Unknown (1992). An aspirin a day to prevent prematurity. Sibai BM. Clin Perinatol, 1992 Jun, 19:2, 305-17. Intrauterine fetal growth retardation and preecla.
-23. [[SRC-3134 - Unknown (1989)]] — Unknown (1989). Rosental, D G; Machiavelli, G A; Chernavsky, A C; Speziale, N S; Burdman, J A. Indomethacin inhibits the effects of estrogen in the anterior.
-24. [[SRC-3135 - Unknown (1996)]] — Unknown (1996). Zanagnolo, V; Dharmarajan, A M; Endo, K; Wallach, E E. Effects of acetylsalicylic acid (aspirin) and naproxen sodium (naproxen) on ovulation.
+23. [[SRC-3134 - Rosental (1989)]] — Rosental (1989). Rosental, D G; Machiavelli, G A; Chernavsky, A C; Speziale, N S; Burdman, J A. Indomethacin inhibits the effects of estrogen in the anterior.
+24. [[SRC-3135 - Zanagnolo (1996)]] — Zanagnolo (1996). Zanagnolo, V; Dharmarajan, A M; Endo, K; Wallach, E E. Effects of acetylsalicylic acid (aspirin) and naproxen sodium (naproxen) on ovulation.

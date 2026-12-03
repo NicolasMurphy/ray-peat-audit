@@ -50,7 +50,7 @@ tags:
 - [[CLM-0466 - minimizing linoleic linolenic key to limit tissue hufa]] (`phenomenon: refuted`, `mechanism: partially_right`)
 
 ## Bibliography
-1. [[SRC-0460 - Unknown (2004)]] — Unknown (2004). for Neuroscience, 2004. Online. Postmortem rat brain analysis of phospholipid composition using P31 NMR spectroscopy, Adineh M, Kent M, Shah S, Polelstra R, White P, Simkins R. Program No. 680.23.
+1. [[SRC-0460 - Simkins (2004)]] — Simkins (2004). for Neuroscience, 2004. Online. Postmortem rat brain analysis of phospholipid composition using P31 NMR spectroscopy, Adineh M, Kent M, Shah S, Polelstra R, White P, Simkins R. Program No. 680.23.
 2. [[SRC-0480 - Alvarez-Guerra (2003)]] — Alvarez-Guerra (2003). Vascular permeabilization by intravenous arachidonate in the rat peritoneal cavity: antagonism by antioxidants. European journal of pharmacology.
 3. [[SRC-0532 - Andziak (2006)]] — Andziak (2006). Disparate patterns of age-related changes in lipid peroxidation in long-lived naked mole-rats and shorter-lived mice. Aging cell.
 4. [[SRC-0453 - Autore (1994)]] — Autore (1994). Essential fatty acid-deficient diet modifies PAF levels in stomach and duodenum of endotoxin-treated rats. Journal of lipid mediators and cell signalling.
@@ -99,7 +99,7 @@ tags:
 51. [[SRC-0529 - Little (2002)]] — Little (2002). Glucuronidation of the dietary fatty acids, phytanic acid and docosahexaenoic acid, by human UDP-glucuronosyltransferases. Drug metabolism and disposition: the biological fate of chemicals.
 52. [[SRC-0476 - Liu (1989)]] — Liu (1989). Immunohistochemical localization of intracellular plasma proteins in the human central nervous system. Acta neuropathologica.
 53. [[SRC-0461 - Masuzawa (1984)]] — Masuzawa (1984). Turnover rates of the molecular species of ethanolamine plasmalogen of rat brain. Journal of neurochemistry.
-54. [[SRC-0503 - Unknown (2008)]] — Unknown (2008). Psychoneuroendocrinology. 2008 Nov 27. Gender differences in rat erythrocyte and brain docosahexaenoic acid composition: Role of ovarian hor.
+54. [[SRC-0503 - McNamara (2008)]] — McNamara (2008). Psychoneuroendocrinology. 2008 Nov 27. Gender differences in rat erythrocyte and brain docosahexaenoic acid composition: Role of ovarian hor.
 55. [[SRC-0512 - Milatovic (2005)]] — Milatovic (2005). Suppression of murine cerebral F2-isoprostanes and F4-neuroprostanes from excitotoxicity and innate immune response in vivo by alpha- or gamma-tocopherol. Journal of chromatography. B, Analytical technologies in the biomedical and life sciences.
 56. [[SRC-0530 - Mitchell (2007)]] — Mitchell (2007). Membrane phospholipid composition may contribute to exceptional longevity of the naked mole-rat (Heterocephalus glaber): a comparative study using shotgun lipidomics. Experimental gerontology.
 57. [[SRC-0537 - Nanji (2001)]] — Nanji (2001). Dietary saturated fatty acids reverse inflammatory and fibrotic changes in rat liver despite continued ethanol administration. The Journal of pharmacology and experimental therapeutics.

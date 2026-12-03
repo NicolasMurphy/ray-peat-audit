@@ -60,7 +60,7 @@ In his 2011 co2 essay (Wayback 2011-02-25), Peat extrapolated speculatively from
 
 ## Peat's Cited Sources
 - [[SRC-0944 - Wu (2009)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `tangential`, in [[co2]]) — Bibliography-inferred commentary establishing only that active DNA demethylation can occur in postmitotic adult neurons via activity-induced Gadd45b; provides zero support for CO2 or hypoxia activating DNA demethylases, erasing parental imprints, or reversing aging.
-- [[SRC-0945 - Unknown (2009)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `tangential`, in [[co2]]) — Duplicate record of SRC-0944 (Wu & Sun 2009, PMID 19336837); provides only general background on activity-induced Gadd45b DNA demethylation in adult neurogenesis, with zero support for CO2 or hypoxia activating demethylases or erasing parental imprints.
+- [[SRC-0945 - Wu (2009)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `tangential`, in [[co2]]) — Duplicate record of SRC-0944 (Wu & Sun 2009, PMID 19336837); provides only general background on activity-induced Gadd45b DNA demethylation in adult neurogenesis, with zero support for CO2 or hypoxia activating demethylases or erasing parental imprints.
 - [[SRC-0943 - Wellman (2008)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[co2]]) — Supports only the narrow point that low oxygen (including fetal tissues) upregulates the HIF-1-regulated histone H3K9 demethylase JMJD1A; Peat extrapolates far beyond Wellmann et al. to posit CO2-driven DNA demethylase activation, erasure of parental genomic imprints, increased fetal head size, and anti-aging reprogramming.
 
 ## Wording Variants & Adduced Evidence Occurrences

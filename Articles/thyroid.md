@@ -59,9 +59,9 @@ tags:
 20. [[SRC-1250 - Unknown (1996)]] — Unknown (1996). N Koibuchi, S Matsuzaki, K Ichimura, H Ohtake, S Yamaoka. Ontogenic changes in the expression of cytochrome c oxidase subunit I gene in the.
 21. [[SRC-1266 - Azimova (1984)]] — Azimova (1984). [The nature of thyroid hormone receptors. Translocation of thyroid hormones through plasma membranes]. Biokhimiia (Moscow, Russia).
 22. [[SRC-1267 - Luxon (1997)]] — Luxon (1997). Cytoplasmic codiffusion of fatty acids is not specific for fatty acid binding protein. The American journal of physiology.
-23. [[SRC-1268 - Unknown (nd)]] — Unknown (n.d.). [The nature of thyroid hormone receptors. Thyroxine- and triiodothyronine-binding proteins of mitochondria] Azimova ShS; Umarova GD; Petrova.
-24. [[SRC-1268 - Unknown (nd)]] — Unknown (n.d.). [The nature of thyroid hormone receptors. Thyroxine- and triiodothyronine-binding proteins of mitochondria] Azimova ShS; Umarova GD; Petrova.
-25. [[SRC-1268 - Unknown (nd)]] — Unknown (n.d.). [The nature of thyroid hormone receptors. Thyroxine- and triiodothyronine-binding proteins of mitochondria] Azimova ShS; Umarova GD; Petrova.
+23. [[SRC-1268 - Azimova (nd)]] — Azimova (n.d.). [The nature of thyroid hormone receptors. Thyroxine- and triiodothyronine-binding proteins of mitochondria] Azimova ShS; Umarova GD; Petrova.
+24. [[SRC-1268 - Azimova (nd)]] — Azimova (n.d.). [The nature of thyroid hormone receptors. Thyroxine- and triiodothyronine-binding proteins of mitochondria] Azimova ShS; Umarova GD; Petrova.
+25. [[SRC-1268 - Azimova (nd)]] — Azimova (n.d.). [The nature of thyroid hormone receptors. Thyroxine- and triiodothyronine-binding proteins of mitochondria] Azimova ShS; Umarova GD; Petrova.
 26. [[SRC-1266 - Azimova (1984)]] — Azimova (1984). [The nature of thyroid hormone receptors. Translocation of thyroid hormones through plasma membranes]. Biokhimiia (Moscow, Russia).
 27. [[SRC-1266 - Azimova (1984)]] — Azimova (1984). [The nature of thyroid hormone receptors. Translocation of thyroid hormones through plasma membranes]. Biokhimiia (Moscow, Russia).
 28. [[SRC-1272 - Goumaz (1987)]] — Goumaz (1987). Brain cortex reverse triiodothyronine (rT3) and triiodothyronine concentrations under steady state infusions of thyroxine and rT3. Endocrinology.

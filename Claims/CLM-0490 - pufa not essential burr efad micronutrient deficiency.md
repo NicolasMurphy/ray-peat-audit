@@ -86,10 +86,10 @@ Essentiality of linoleic acid in rodents (1929–1930; reviewed in [Spector & Ki
 - [[SRC-2275 - Schneider (1940)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
 - [[SRC-1476 - Unknown (1957)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[unsaturatedfats]]) — Monograph bibliographic record confirmed, but page 374 of McCollum (1957) is not openly accessible to verify what McCollum actually wrote regarding Burr's experiments or vitamin B6.
 - [[SRC-1476 - Unknown (1957)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[unsuitablefats]]) — Monograph bibliographic record confirmed, but page 374 of McCollum (1957) is not openly accessible to verify what McCollum actually wrote regarding Burr's experiments or vitamin B6.
-- [[SRC-1479 - Unknown (1963)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
+- [[SRC-1479 - Hansen (1963)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
 - [[SRC-1482 - Ralph (1969)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
-- [[SRC-1480 - Unknown (1982)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
-- [[SRC-2267 - Unknown (1986)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[oils-in-context]])
+- [[SRC-1480 - Holman (1982)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
+- [[SRC-2267 - Black (1986)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[oils-in-context]])
 - [[SRC-1481 - Unknown (1989)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
 - [[SRC-2299 - Wey (1993)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[vitamin-e]])
 

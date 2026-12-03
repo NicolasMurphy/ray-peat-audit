@@ -62,7 +62,7 @@ Human crossover pharmacokinetic trials establishing ~8.6–10% relative oral-vs-
 - [Trevaskis et al., 2015, Nat Rev Drug Discov](https://pubmed.ncbi.nlm.nih.gov/26471369/) (PMID:26471369, DOI:10.1038/nrd4608) — `primary_literature` / `refutes_mechanism`: Authoritative review of intestinal lymphatic drug transport criteria (extreme lipophilicity/triglyceride solubility required for chylomicron hitchhiking).
 
 ## Peat's Cited Sources
-- [[SRC-0748 - Unknown (1951)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[progesterone-deceptions]]) — 1951 print symposium proceedings confirmed bibliographically only; p. 401 full text is not retrievable online (metadata_only), and note that even if Hertz discussed high progesterone doses, Peat's comparative potency claims for tocopherol-dissolved progesterone are entirely his own uncited assertions.
+- [[SRC-0748 - White (1951)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[progesterone-deceptions]]) — 1951 print symposium proceedings confirmed bibliographically only; p. 401 full text is not retrievable online (metadata_only), and note that even if Hertz discussed high progesterone doses, Peat's comparative potency claims for tocopherol-dissolved progesterone are entirely his own uncited assertions.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions

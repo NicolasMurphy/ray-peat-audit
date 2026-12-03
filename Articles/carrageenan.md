@@ -76,9 +76,9 @@ tags:
 33. [[SRC-3781 - Volkheimer (1993)]] — Volkheimer (1993). [Persorption of microparticles]. Der Pathologe.
 34. [[SRC-3782 - Gitzelmann (1993)]] — Gitzelmann (1993). Oral cornstarch therapy: is persorption harmless?. European journal of pediatrics.
 35. [[SRC-3783 - Freedman (1991)]] — Freedman (1991). Persorption of raw starch: a cause of senile dementia?. Medical hypotheses.
-36. [[SRC-3784 - Unknown (1990)]] — Unknown (1990). [The Herbst-Volkheimer effect]. Kitasato Arch Exp Med.
+36. [[SRC-3784 - Prokop (1990)]] — Prokop (1990). [The Herbst-Volkheimer effect]. Kitasato Arch Exp Med.
 37. [[SRC-3785 - Volkheimer (1993)]] — Volkheimer (1993). [The phenomenon of persorption--history and facts]. Zeitschrift fur arztliche Fortbildung.
 38. [[SRC-3800 - Christie (1994)]] — Christie (1994). Clinical and molecular epidemiology of enterococcal bacteremia in a pediatric teaching hospital. The Journal of pediatrics.
-39. [[SRC-3802 - Unknown (1964)]] — Unknown (1964). R.F.V. Pulvertaft, PHA in relation to Burkitt's tumour, Lancet sept 12, pp 552-554, 1964.
-40. [[SRC-3801 - Unknown (1964)]] — Unknown (1964). K.M. Stevens, The aetiology of SLE, Lancet, Sept. 5, 506-508, 1964.
+39. [[SRC-3802 - PULVERTAFT (1964)]] — PULVERTAFT (1964). R.F.V. Pulvertaft, PHA in relation to Burkitt's tumour, Lancet sept 12, pp 552-554, 1964.
+40. [[SRC-3801 - STEVENS (1964)]] — STEVENS (1964). K.M. Stevens, The aetiology of SLE, Lancet, Sept. 5, 506-508, 1964.
 41. [[SRC-3772 - Stadler (1991)]] — Stadler (1991). Effect of exogenous and endogenous nitric oxide on mitochondrial respiration of rat hepatocytes. The American journal of physiology.

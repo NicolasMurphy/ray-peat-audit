@@ -66,7 +66,7 @@ tags:
 21. [[SRC-2742 - Heys (2008)]] — Heys (2008). The stiffness of human cataract lenses is a function of both age and the type of cataract. Experimental eye research.
 22. [[SRC-2755 - Kaufman (1977)]] — Kaufman (1977). Atropine inhibition of echothiophate cataractogenesis in monkeys. Archives of ophthalmology (Chicago, Ill. : 1960).
 23. [[SRC-2763 - Korsakova (2010)]] — Korsakova (2010). [The bioamine profile of the lens during the development of different types of human age-related cataract]. Vestnik oftalmologii.
-24. [[SRC-2714 - Unknown (1953)]] — Unknown (1953). American Journal of Psychiatry, 1953;110(4):281-289. Patterns of behavior disturbance following cataract extraction. Linn L, Kahn RL, Coles.
+24. [[SRC-2714 - LINN (1953)]] — LINN (1953). American Journal of Psychiatry, 1953;110(4):281-289. Patterns of behavior disturbance following cataract extraction. Linn L, Kahn RL, Coles.
 25. [[SRC-2749 - Michon (1967)]] — Michon (1967). Cholinesterase in the lens. Archives of ophthalmology (Chicago, Ill. : 1960).
 26. [[SRC-2751 - Michon (1968)]] — Michon (1968). Experimental miotic cataract. I. Effects of miotics on lens structure, cation content, and hydration. Archives of ophthalmology (Chicago, Ill. : 1960).
 27. [[SRC-2746 - Mishra (1997)]] — Mishra (1997). Possible role of lens collagen in cataractogenesis. Indian journal of ophthalmology.
@@ -77,17 +77,17 @@ tags:
 32. [[SRC-2718 - Mathias (2004)]] — Mathias (2004). The lens: local transport and global transparency. Experimental eye research.
 33. [[SRC-2748 - Moffat (2002)]] — Moffat (2002). Anisotropic water transport in the human eye lens studied by diffusion tensor NMR micro-imaging. Experimental eye research.
 34. [[SRC-2719 - Ozaki (1985)]] — Ozaki (1985). Protein synthesis in bovine and human nuclear fiber cells. Experimental eye research.
-35. [[SRC-2720 - Unknown (nd)]] — Unknown (n.d.). Ozaki L, Jap P, Bloemendal H.
+35. [[SRC-2720 - Ozaki (nd)]] — Ozaki (n.d.). Ozaki L, Jap P, Bloemendal H.
 36. [[SRC-2729 - Pasquale (1990)]] — Pasquale (1990). Electrostatic properties of fiber cell membranes from the frog lens. Biophysical journal.
 37. [[SRC-2743 - R (2000)]] — R (2000). 1H spin-spin relaxation in normal and cataractous human, normal fish and bird eye lenses. Experimental eye research.
 38. [[SRC-2712 - Sasaki (2000)]] — Sasaki (2000). High hurdle of clinical trials to demonstrate efficacy of anticataractogenic drugs. Ophthalmologica. Journal international d'ophtalmologie. International journal of ophthalmology. Zeitschrift fur Augenheilkunde.
 39. [[SRC-2721 - Shestopalov (2000)]] — Shestopalov (2000). Expression of autofluorescent proteins reveals a novel protein permeable pathway between cells in the lens core. Journal of cell science.
-40. [[SRC-2761 - Unknown (2011)]] — Unknown (2011). , 562­565, Breathing Volume into Interfacial Water with Laser Light, Sommer AP, Hodeck KF, Zhu D, Kothe A, Lange KM, Fecht H-J, Aziz EF. J. Phys. Chem. Lett.
+40. [[SRC-2761 - Aziz (2011)]] — Aziz (2011). , 562­565, Breathing Volume into Interfacial Water with Laser Light, Sommer AP, Hodeck KF, Zhu D, Kothe A, Lange KM, Fecht H-J, Aziz EF. J. Phys. Chem. Lett.
 41. [[SRC-2722 - Stewart (2013)]] — Stewart (2013). Carbon turnover in the water-soluble protein of the adult human lens. Molecular vision.
-42. [[SRC-2723 - Unknown (nd)]] — Unknown (n.d.). Stewart DN, Lango J, Nambiar KP, Falso MJ, FitzGerald PG, Rocke DM, Hammock BD, Buchholz BA.
-43. [[SRC-2724 - Unknown (2008)]] — Unknown (2008). D.N.Stewart, 2008 dissertation UC Davis, Existence of protein turnover in adult human nuclear fiber cells.
+42. [[SRC-2723 - Stewart (nd)]] — Stewart (n.d.). Stewart DN, Lango J, Nambiar KP, Falso MJ, FitzGerald PG, Rocke DM, Hammock BD, Buchholz BA.
+43. [[SRC-2724 - Stewart (2008)]] — Stewart (2008). D.N.Stewart, 2008 dissertation UC Davis, Existence of protein turnover in adult human nuclear fiber cells.
 44. [[SRC-2730 - Unknown (2002)]] — Unknown (2002). J Theor Biol 218(4): 497-505, Oct 2002. Spread of discrete structural changes in synthetic polyanionic gel: a model of propagation of a nerv.
-45. [[SRC-2731 - Unknown (1981)]] — Unknown (1981). J Physiol (Paris) 77: 1055-1059, 1981. Rapid mechanical changes in crab nerve and squid axon during action potentials. Tasaki I and Iwasa K.
+45. [[SRC-2731 - Tasaki (1981)]] — Tasaki (1981). J Physiol (Paris) 77: 1055-1059, 1981. Rapid mechanical changes in crab nerve and squid axon during action potentials. Tasaki I and Iwasa K.
 46. [[SRC-2732 - Tasaki (1980)]] — Tasaki (1980). Swelling of nerve fibers during action potentials. Upsala journal of medical sciences.
 47. [[SRC-2733 - Unknown (1980)]] — Unknown (1980). Science 210: 338-339, 1980. Swelling of nerve fibers associated with action potentials. Iwasa K, Tasaki, I, and Gibbons RC.
 48. [[SRC-2735 - Zamudio (2008)]] — Zamudio (2008). Surface change of the mammalian lens during accommodation. American journal of physiology. Cell physiology.

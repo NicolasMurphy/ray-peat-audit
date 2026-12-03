@@ -65,7 +65,7 @@ Although hairless-mouse omega-6 enhancement of UV photocarcinogenesis was shown 
 - [Martens et al., 2021, Genes (Basel)](https://pubmed.ncbi.nlm.nih.gov/34440347/) (PMID:34440347, DOI:10.3390/genes12081173) — `primary_literature` / `refutes_mechanism`: Reviews UV-induced cyclobutane pyrimidine dimers (CPDs) and nucleotide excision repair in skin cancer pathogenesis.
 
 ## Peat's Cited Sources
-- [[SRC-2267 - Unknown (1986)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `supports`, in [[oils-in-context]]) — Black et al. (1985, PMID 4063976; explicitly cited as ref [59] inside the concatenated SRC-2267 block) directly supports unsaturated dietary lipids enhancing epidermal lipid peroxidation and UV photocarcinogenesis in hairless mice; extrapolates only regarding human skin wrinkling/photoaging and complete saturated-fat immunity.
+- [[SRC-2267 - Black (1986)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `supports`, in [[oils-in-context]]) — Black et al. (1985, PMID 4063976; explicitly cited as ref [59] inside the concatenated SRC-2267 block) directly supports unsaturated dietary lipids enhancing epidermal lipid peroxidation and UV photocarcinogenesis in hairless mice; extrapolates only regarding human skin wrinkling/photoaging and complete saturated-fat immunity.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions

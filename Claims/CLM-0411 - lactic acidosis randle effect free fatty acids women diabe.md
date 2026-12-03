@@ -68,20 +68,20 @@ While Peat drew on the established 1963 Randle cycle and human lipid-clamp studi
 - [Lee et al., 2025, Cell Metab](https://pubmed.ncbi.nlm.nih.gov/39889702/) (PMID:39889702, DOI:10.1016/j.cmet.2024.12.009) — `primary_literature` / `refutes_mechanism`: Demonstrates in vivo homeostatic circuit whereby lactate lowers circulating fatty acids via adipocyte HCAR1 to promote its own TCA-cycle oxidation.
 
 ## Peat's Cited Sources
-- [[SRC-1416 - Unknown (1853)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
+- [[SRC-1416 - Colberg (1853)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
 - [[SRC-1370 - Yamazaki (1976)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
-- [[SRC-1329 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glucose-sucrose-diabetes]])
+- [[SRC-1329 - Golay (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glucose-sucrose-diabetes]])
 - [[SRC-1331 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glucose-sucrose-diabetes]])
-- [[SRC-1368 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
-- [[SRC-1368 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
-- [[SRC-1415 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
-- [[SRC-1417 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
+- [[SRC-1368 - Golay (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
+- [[SRC-1368 - Golay (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
+- [[SRC-1415 - Asakuma (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
+- [[SRC-1417 - Trumper (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
 - [[SRC-0374 - Sidossis (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[mitochondria-mortality]])
 - [[SRC-0375 - J (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[mitochondria-mortality]])
 - [[SRC-1369 - Wiernsperger (1999)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
 - [[SRC-1330 - Silveira (2007)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glucose-sucrose-diabetes]])
-- [[SRC-1371 - P (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[glycemia]]) — Metadata-only PubMed entry (PMID 13990765, same 1963 Lancet paper as SRC-1327) with no retrievable abstract or open full text.
-- [[SRC-1327 - P (1963)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[glucose-sucrose-diabetes]]) — PubMed indexes only bibliographic metadata for Randle et al. (1963, PMID 13990765) without an abstract or open full text; although the Randle glucose-fatty acid cycle is established biochemistry (verified independently via modern primary reviews in claim verification), the original 1963 text could not be directly retrieved for line-level fidelity auditing.
+- [[SRC-1371 - Randle (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[glycemia]]) — Metadata-only PubMed entry (PMID 13990765, same 1963 Lancet paper as SRC-1327) with no retrievable abstract or open full text.
+- [[SRC-1327 - Randle (1963)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[glucose-sucrose-diabetes]]) — PubMed indexes only bibliographic metadata for Randle et al. (1963, PMID 13990765) without an abstract or open full text; although the Randle glucose-fatty acid cycle is established biochemistry (verified independently via modern primary reviews in claim verification), the original 1963 text could not be directly retrieved for line-level fidelity auditing.
 - [[SRC-1328 - Kamikawa (1981)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[glucose-sucrose-diabetes]]) — Supports Peat's sub-claim in glucose-sucrose-diabetes that elevated plasma FFAs impair cardiac mitochondrial oxidative phosphorylation in dogs (though notably Kamikawa & Yamazaki observed a DECREASE in state-4 ESR respiratory free-radical signal rather than increased toxic ROS), and provides no evidence that lactic acidosis mobilizes FFAs or that estrogen/GH drive higher diabetes in women.
 - [[SRC-1821 - Chekulaev (1987)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[estrogen-age-stress]])
 - [[SRC-1820 - Felley (1989)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[estrogen-age-stress]]) — Directly supports the Randle-cycle step that elevated plasma FFAs inhibit oxidative and nonoxidative glucose disposal in humans, but does not test lactic acidosis mobilizing FFAs or estrogen/GH explaining female diabetes incidence.

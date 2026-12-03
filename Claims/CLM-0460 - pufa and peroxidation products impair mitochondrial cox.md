@@ -81,7 +81,7 @@ By 2011–2013 when Peat formulated this synthesis, the essential requirement of
 - [Wang et al., 2026, Nutrients](https://pubmed.ncbi.nlm.nih.gov/41901084/) (PMID:41901084, DOI:10.3390/nu18060909) — `systematic_review_or_meta` / `refutes_phenomenon`: Network meta-analysis of 35 RCTs (1,211 trained athletes) showing omega-3 supplementation yielded top recovery benefits (SMD 0.40) without impairing endurance.
 
 ## Peat's Cited Sources
-- [[SRC-1586 - Unknown (1977)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsaturated-oils]])
+- [[SRC-1586 - Rapoport (1977)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsaturated-oils]])
 - [[SRC-1508 - Noda (1982)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
 - [[SRC-1183 - Yu (1986)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[aging-eyes]])
 - [[SRC-1173 - Hillered (1988)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[aging-eyes]])
@@ -89,7 +89,7 @@ By 2011–2013 when Peat formulated this synthesis, the essential requirement of
 - [[SRC-2682 - Hillered (1988)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[aging-eyes]])
 - [[SRC-1179 - Hillered (1989)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[aging-eyes]])
 - [[SRC-0603 - Takeuchi (1991)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[cancer-disorder-energy]]) — Supports in-vitro inhibition of isolated brain mitochondrial NAD-linked respiration and uncoupling by free arachidonic acid during cerebral ischemia, but notes monounsaturated C18:1/C20:1 FFAs acted identically, oxidized hydroperoxide/eicosanoid metabolites had no effect, and cytochrome c oxidase was scarcely inhibited—diverging from Peat's peroxidation-and-COX-inhibition mechanism.
-- [[SRC-1587 - Unknown (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsaturated-oils]])
+- [[SRC-1587 - Takei (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsaturated-oils]])
 - [[SRC-2659 - Organisciak (1996)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[aging-eyes]])
 - [[SRC-0513 - Ayre (1997)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[unsuitablefats]]) — Supports that a high n-3 PUFA diet reduced submaximal endurance in rats relative to a high n-6 PUFA diet (persisting 6 weeks after recovery), but does not support Peat's blanket anti-PUFA/pro-saturated-fat conclusion (since the superior comparator was a high omega-6 PUFA diet) and measured neither mitochondrial COX, cardiolipin, nor lipid peroxidation.
 - [[SRC-1549 - Cocco (1999)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsuitablefats]])
@@ -104,7 +104,7 @@ By 2011–2013 when Peat formulated this synthesis, the essential requirement of
 - [[SRC-3490 - Brown (1938)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `pending`, in [[phosphate-activation-aging]])
 - [[SRC-1859 - Chan (1978)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-age-stress]])
 - [[SRC-0511 - Rafael (1984)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `contradicts/both`, in [[fats-functions-malfunctions]]) — Directly negates both Peat's claimed phenomenon and mechanism ('Eliminating the polyunsaturated fats from the diet increases mitochondrial respiration'): Rafael et al. explicitly demonstrated that EFA deficiency left isolated liver mitochondrial oxidative phosphorylation, heart/skeletal muscle respiratory chain enzyme activities, mitochondrial content, and per-animal basal respiration UNCHANGED, with per-gram metabolic rate rising solely as an artifact of 25% growth retardation.
-- [[SRC-2267 - Unknown (1986)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[oils-in-context]])
+- [[SRC-2267 - Black (1986)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[oils-in-context]])
 - [[SRC-0510 - Paradies (1988)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[fats-functions-malfunctions]]) — Supports that T3 treatment raises rat heart mitochondrial cardiolipin (>50%) and pyruvate-dependent respiration (+35–40%), but used a hyperthyroid rat model that actually increased the 20:4/18:2 arachidonic-to-linoleic PUFA ratio and did not test PUFA toxicity, peroxidation aldehydes, COX inhibition, or dietary interventions.
 - [[SRC-1173 - Hillered (1988)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[fishoil]])
 - [[SRC-0598 - Yazbeck (1989)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `misrepresents`, in [[cancer-disorder-energy]]) — Peat cites Yazbeck et al. as showing PUFA elimination enhances mitochondrial energy production, but Yazbeck actually documented pathological EFA deficiency (21% growth retardation, 40% worse food efficiency, 88% elevated skin water loss, mitochondrial swelling) driving compensatory UNCOUPLED BAT heat dissipation rather than restored coupled ATP production or COX/cardiolipin preservation.

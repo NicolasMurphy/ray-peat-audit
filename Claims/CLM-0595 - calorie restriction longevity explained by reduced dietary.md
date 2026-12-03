@@ -57,7 +57,7 @@ Masoro and colleagues directly tested and refuted mineral restriction as the dri
 - [Green et al., 2022, Nat Rev Mol Cell Biol](https://pubmed.ncbi.nlm.nih.gov/34518687/) (PMID:34518687, DOI:10.1038/s41580-021-00411-4) — `systematic_review_or_meta` / `refutes_mechanism`: Definitive molecular review confirming dietary restriction with adequate micronutrient nutrition extends healthspan/lifespan via AKT, FOXO, mTOR, NAD+, AMPK, and FGF21 signaling.
 
 ## Peat's Cited Sources
-- [[SRC-1045 - Unknown (1994)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[iron-dangers]]) — Bibliographic existence and DOI (10.1007/BF02435012) were verified via OpenAlex (metadata_only), but neither the abstract nor full text of the paywalled 1994 Age paper was retrieved to audit Peat's assertion that it identified dietary iron rather than calories as the major life-shortening factor.
+- [[SRC-1045 - Choi (1994)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[iron-dangers]]) — Bibliographic existence and DOI (10.1007/BF02435012) were verified via OpenAlex (metadata_only), but neither the abstract nor full text of the paywalled 1994 Age paper was retrieved to audit Peat's assertion that it identified dietary iron rather than calories as the major life-shortening factor.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions

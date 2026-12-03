@@ -62,7 +62,7 @@ Natural liver vitamin A toxicity ([Rodahl & Moore, 1943, Biochem J](https://pubm
 - [Lobato et al., 2024, Foods](https://pubmed.ncbi.nlm.nih.gov/38890823/) (PMID:38890823, DOI:10.3390/foods13111595) — `primary_literature` / `context`: Analytical study confirming bovine liver vitamin E concentrations vary substantially with cattle diet and production system.
 
 ## Peat's Cited Sources
-- [[SRC-3883 - Unknown (1994)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[vitamin-e]]) — Supports the narrow point that authors considered liver an inexpensive nutrient-dense source of vitamins A and E and questioned the 1990 UK Department of Health anti-liver pregnancy warning in a low-income London cohort. However, it provides zero support for Peat's claim of a 1970s pharmaceutical magazine conspiracy fabricating natural vitamin A toxicity, does not quantify liver vitamin E storage vs. nutrition charts, and does not address vitamin K synergy.
+- [[SRC-3883 - Ghebremeskel (1994)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[vitamin-e]]) — Supports the narrow point that authors considered liver an inexpensive nutrient-dense source of vitamins A and E and questioned the 1990 UK Department of Health anti-liver pregnancy warning in a low-income London cohort. However, it provides zero support for Peat's claim of a 1970s pharmaceutical magazine conspiracy fabricating natural vitamin A toxicity, does not quantify liver vitamin E storage vs. nutrition charts, and does not address vitamin K synergy.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions

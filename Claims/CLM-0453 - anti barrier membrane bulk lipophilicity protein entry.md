@@ -80,43 +80,43 @@ Peat advanced this anti-membrane-pump bulk-phase critique in 1999-2007—three t
 - [Garcia et al., 2025, Am J Physiol Renal Physiol](https://pubmed.ncbi.nlm.nih.gov/40875392/) (PMID:40875392, DOI:10.1152/ajprenal.00168.2025) — `primary_literature` / `refutes_mechanism`: Microperfusion and knockout experiments proving albumin (megalin/cubilin endocytosis) and fatty acids (FATP2) enter cells via distinct mechanisms after dissociation, refuting intact lipid-loaded albumin bulk uptake.
 
 ## Peat's Cited Sources
-- [[SRC-1268 - Unknown (nd)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[tissue-bound-estrogen]])
+- [[SRC-1268 - Azimova (nd)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[tissue-bound-estrogen]])
 - [[SRC-3309 - Unknown (nd)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[water]])
 - [[SRC-2777 - Palva (1978)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[transparency-cataracts]])
 - [[SRC-1266 - Azimova (1984)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[tissue-bound-estrogen]]) — Supports Peat's narrow report that Azimova et al. (1984) described in vivo plasma-membrane translocation of TBPA-hormone complex into target-cell cytoplasm and mitochondria, but Peat extrapolates far beyond this Soviet study to invalidate semipermeable membranes and ion pumps (Azimova et al. specifically observed selective target-cell uptake vs exclusion in spleen macrophages, indexed under Receptors, Cell Surface, not nonspecific lipophilic bulk absorption).
 - [[SRC-1929 - Azimova (1985)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[tissue-bound-estrogen]])
-- [[SRC-3784 - Unknown (1990)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[carrageenan]])
-- [[SRC-1268 - Unknown (nd)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[thyroid]]) — Supports Peat's narrow report that Azimova et al. (1984) observed in vivo translocation of 125I-TBPA into rat liver cytoplasm and mitochondrial inner membrane/matrix, but Peat extrapolates far beyond this single Soviet autoradiographic study to declare the semipermeable barrier-membrane and active ion-pump model of the cell invalid.
+- [[SRC-3784 - Prokop (1990)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[carrageenan]])
+- [[SRC-1268 - Azimova (nd)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[thyroid]]) — Supports Peat's narrow report that Azimova et al. (1984) observed in vivo translocation of 125I-TBPA into rat liver cytoplasm and mitochondrial inner membrane/matrix, but Peat extrapolates far beyond this single Soviet autoradiographic study to declare the semipermeable barrier-membrane and active ion-pump model of the cell invalid.
 - [[SRC-1931 - Gilbert (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `pending`, in [[tissue-bound-estrogen]])
 - [[SRC-1931 - Gilbert (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `pending`, in [[multiple-sclerosis]])
-- [[SRC-3575 - A (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[leakiness]])
-- [[SRC-3979 - A (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fatigue-aging-recuperation]])
+- [[SRC-3575 - Nasonov (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[leakiness]])
+- [[SRC-3979 - Troshin (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fatigue-aging-recuperation]])
 - [[SRC-4260 - Gilbert (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[physiology-texts-and-the-real-world]])
-- [[SRC-4082 - W (1877)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[membranes]])
-- [[SRC-4083 - E (1895)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[membranes]])
-- [[SRC-4081 - Unknown (1904)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[membranes]])
+- [[SRC-4082 - Pfeffer (1877)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[membranes]])
+- [[SRC-4083 - Overton (1895)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[membranes]])
+- [[SRC-4081 - Nathansohn (1904)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[membranes]])
 - [[SRC-1265 - Avery (1944)]] (`explicitly_cited`, retrieval: `full_text`, fidelity: `extrapolates`, in [[thyroid]]) — Massively extrapolates from Avery et al.'s (1944) landmark demonstration of bacterial DNA transformation in competent pneumococci ('under appropriate cultural conditions'—a specialized, tightly regulated bacterial DNA-uptake system) to argue that eukaryotic cells lack semipermeable barrier membranes and active ion pumps and absorb large macromolecules via bulk lipophilicity.
-- [[SRC-4090 - Unknown (1952)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[membranes]])
-- [[SRC-3576 - A (1956)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[leakiness]])
-- [[SRC-4080 - Unknown (1960)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[membranes]])
-- [[SRC-4091 - Unknown (1964)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[membranes]])
-- [[SRC-4089 - Unknown (1966)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[membranes]])
-- [[SRC-4079 - Unknown (1969)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[membranes]])
-- [[SRC-4094 - Unknown (1970)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[membranes]])
-- [[SRC-4085 - Unknown (1971)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[membranes]])
-- [[SRC-4087 - Unknown (1971)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[membranes]])
+- [[SRC-4090 - Troshin (1952)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[membranes]])
+- [[SRC-3576 - Troshin (1956)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[leakiness]])
+- [[SRC-4080 - Ling (1960)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[membranes]])
+- [[SRC-4091 - Deryaguin (1964)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[membranes]])
+- [[SRC-4089 - Troshin (1966)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[membranes]])
+- [[SRC-4079 - Ling (1969)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[membranes]])
+- [[SRC-4094 - Davis (1970)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[membranes]])
+- [[SRC-4085 - Damadian (1971)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[membranes]])
+- [[SRC-4087 - Wiggins (1971)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[membranes]])
 - [[SRC-4092 - Unknown (1971)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[membranes]])
-- [[SRC-4086 - Unknown (1973)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[membranes]])
-- [[SRC-4088 - Unknown (1973)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[membranes]])
-- [[SRC-4084 - Unknown (1974)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[membranes]])
+- [[SRC-4086 - Damadian (1973)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[membranes]])
+- [[SRC-4088 - Damadian (1973)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[membranes]])
+- [[SRC-4084 - Cope (1974)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[membranes]])
 - [[SRC-3310 - Minkoff (1976)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[water]])
 - [[SRC-4093 - Unknown (1979)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[membranes]])
-- [[SRC-3978 - I (1980)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fatigue-aging-recuperation]])
+- [[SRC-3978 - Tasaki (1980)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fatigue-aging-recuperation]])
 - [[SRC-1266 - Azimova (1984)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[thyroid]]) — Supports Peat's narrow report that Azimova et al. (1984) described in vivo plasma-membrane translocation of TBPA-hormone complex into target-cell cytoplasm and mitochondria, but Peat extrapolates far beyond this Soviet study to invalidate semipermeable membranes and ion pumps (Azimova et al. specifically observed selective target-cell uptake vs exclusion in spleen macrophages, indexed under Receptors, Cell Surface, not nonspecific lipophilic bulk absorption).
 - [[SRC-3976 - Hazlewood (1988)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fatigue-aging-recuperation]])
 - [[SRC-0476 - Liu (1989)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `contradicts/mechanism`, in [[fats-functions-malfunctions]]) — Supports Peat's narrow factual statement that albumin, IgG, transferrin, and haptoglobin immunoreactivity was detected inside selected human CNS neurons, but directly contradicts CLM-0453's anti-barrier bulk-lipophilic-phase mechanism: most cerebral cortical neurons were negative (consistent with an intact blood-brain barrier and selective membrane exclusion), and Liu et al. explicitly attributed brainstem and spinal cord neuronal accumulation to uptake by peripherally projecting nerves followed by retrograde and anterograde transneuronal axonal transport.
 - [[SRC-3977 - Tasaki (1993)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fatigue-aging-recuperation]])
-- [[SRC-4078 - Unknown (1993)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[membranes]])
+- [[SRC-4078 - Gilbert (1993)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[membranes]])
 - [[SRC-1259 - McLeese (1996)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `contradicts/both`, in [[thyroid]]) — Directly contradicts Peat's claim in thyroid para 33 that McLeese & Eales (1996) rejected endocytosis/membrane transporters in favor of simple diffusion/absorption governed by cellular energetic state. McLeese & Eales demonstrated saturable, carrier-mediated transport via two distinct membrane systems (comparing T3 uptake to the T-system aromatic amino acid transporter), showed inhibition by endocytotic blockers (chloroquine, colchicine, monodansylcadaverine) concluding 'participation of receptor-mediated endocytosis cannot be excluded,' and found saturable T3 uptake was unaffected by an 80% drop in cellular nucleotide triphosphates.
 - [[SRC-1267 - Luxon (1997)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `contradicts/both`, in [[thyroid]]) — Directly contradicts Peat's use of Luxon (1997) in thyroid para 33 to deny the barrier membrane and claim proteins enter intact cells by simple diffusion/codiffusion. Luxon & Milliano studied intracellular cytoplasmic codiffusion of a fatty acid and explicitly relied on chemically permeabilizing the HepG2 plasma membrane to wash out endogenous FABP (cutting diffusion to <5% of controls) and allow extracellular BSA/FABP to enter—demonstrating that intact HepG2 plasma membranes act as a barrier retaining intracellular proteins and excluding extracellular albumin.
 

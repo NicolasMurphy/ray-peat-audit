@@ -65,7 +65,7 @@ Peat assembled this thesis in transparency-cataracts (1997-2007, Wayback 2007-12
 
 ## Peat's Cited Sources
 - [[SRC-2792 - Pirie (1971)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[transparency-cataracts]])
-- [[SRC-2788 - Unknown (1982)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[transparency-cataracts]])
+- [[SRC-2788 - Hightower (1982)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[transparency-cataracts]])
 - [[SRC-2764 - Lonchampt (1983)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `supports`, in [[cataracts-water-energy-light-aging]]) — Supports the specific statement that lens epithelial cells possess enzymes converting arachidonic acid into inflammatory eicosanoids (specifically lipoxygenase-derived LTB4 rather than prostaglandins). Notably, LTB4 synthesis in this study was suppressed by dexamethasone and NOT inhibited by aspirin, complicating Peat's broader anti-glucocorticoid/pro-aspirin framing elsewhere in the article.
 - [[SRC-2765 - Beachy (1987)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `supports`, in [[cataracts-water-energy-light-aging]]) — Directly supports photoperoxidation of lens lipids (malonaldehyde formation) in organ-cultured rat lenses under light exposure. Scope note: did not test dietary PUFAs, NO, endotoxin, pro-oxidant metals, or human cataractogenesis.
 - [[SRC-2787 - Avarachan (1987)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[transparency-cataracts]])

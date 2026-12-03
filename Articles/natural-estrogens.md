@@ -51,7 +51,7 @@ tags:
 8. [[SRC-1884 - Roy (1997)]] — Roy (1997). Biochemical and molecular changes at the cellular level in response to exposure to environmental estrogen-like chemicals. Journal of toxicology and environmental health.
 9. [[SRC-1907 - Unknown (1995)]] — Unknown (1995). Potential adverse effects of phytoestrogens. Whitten PL; Lewis C; Russell E; Naftolin F Department of Anthropology, Emory University, Atlant.
 10. [[SRC-1896 - Musey (1987)]] — Musey (1987). Age-related changes in the female hormonal environment during reproductive life. American journal of obstetrics and gynecology.
-11. [[SRC-1897 - Unknown (1993)]] — Unknown (1993). Rodriguez, P; Fernandez-Galaz, C; Tejero, A. Controlled neonatal exposure to estrogens: A suitable tool for reproductive aging studies in th.
+11. [[SRC-1897 - Rodriguez (1993)]] — Rodriguez (1993). Rodriguez, P; Fernandez-Galaz, C; Tejero, A. Controlled neonatal exposure to estrogens: A suitable tool for reproductive aging studies in th.
 12. [[SRC-1908 - Smith (1992)]] — Smith (1992). Evidence of hypothalamic involvement in the mechanism of transplacental carcinogenesis by diethylstilbestrol. Cancer letters.
 13. [[SRC-1904 - Boeryd (1980)]] — Boeryd (1980). The influence of the lipid composition of the feed given to mice on the immunocompetence and tumour resistance of the progeny. International journal of cancer.
 14. [[SRC-1886 - Roebuck (1987)]] — Roebuck (1987). Effects of dietary fats and soybean protein on azaserine-induced pancreatic carcinogenesis and plasma cholecystokinin in the rat. Cancer research.

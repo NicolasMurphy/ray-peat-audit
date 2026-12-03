@@ -61,8 +61,8 @@ Although modern microbiome research in 2018–2025 later demonstrated gut-liver 
 - [Gronke et al., 2025, Sci Transl Med](https://pubmed.ncbi.nlm.nih.gov/39908347/) (PMID:39908347, DOI:10.1126/scitranslmed.adj6294) — `primary_literature` / `supports_mechanism`: Demonstrates TLR8-mediated human monocyte activation, Th17 induction, and IgG3 anti-RNA autoantibody responses triggered by translocating E. gallinarum in SLE.
 
 ## Peat's Cited Sources
-- [[SRC-3801 - Unknown (1964)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[carrageenan]]) — PubMed record (PMID 14172922) is metadata-only without an abstract and the 1964 Lancet full text is paywalled; direct primary-text fidelity is scored unretrievable under strict Rule 1.
-- [[SRC-3802 - Unknown (1964)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[carrageenan]]) — PubMed record (PMID 14172347) is metadata-only without an abstract and the 1964 Lancet full text is paywalled; direct verification of Peat's quotations is scored unretrievable under strict Rule 1.
+- [[SRC-3801 - STEVENS (1964)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[carrageenan]]) — PubMed record (PMID 14172922) is metadata-only without an abstract and the 1964 Lancet full text is paywalled; direct primary-text fidelity is scored unretrievable under strict Rule 1.
+- [[SRC-3802 - PULVERTAFT (1964)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[carrageenan]]) — PubMed record (PMID 14172347) is metadata-only without an abstract and the 1964 Lancet full text is paywalled; direct verification of Peat's quotations is scored unretrievable under strict Rule 1.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions

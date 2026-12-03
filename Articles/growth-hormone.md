@@ -45,12 +45,12 @@ tags:
 ## Bibliography
 1. [[SRC-3285 - Kageyama (1998)]] — Kageyama (1998). A hypopituitary patient who attained tall stature without growth hormone. Internal medicine (Tokyo, Japan).
 2. [[SRC-3296 - Fitzgerald (1998)]] — Fitzgerald (1998). Sleep, respiratory rate, and growth hormone in chronic neonatal lung disease. Pediatric pulmonology.
-3. [[SRC-3289 - Unknown (1991)]] — Unknown (1991). "Insulin resistance in puberty [editorial]," Anonymousm Lancet, 1991 May 25, 337:8752, 1259-60.
-4. [[SRC-3290 - Unknown (1987)]] — Unknown (1987). "The gonadotropic function of insulin," Poretsky L; Kalin MF, Endocr Rev, 1987 May, 8:2, 132-4.1.
+3. [[SRC-3289 - Anonymous (1991)]] — Anonymous (1991). "Insulin resistance in puberty [editorial]," Anonymousm Lancet, 1991 May 25, 337:8752, 1259-60.
+4. [[SRC-3290 - Poretsky (1987)]] — Poretsky (1987). "The gonadotropic function of insulin," Poretsky L; Kalin MF, Endocr Rev, 1987 May, 8:2, 132-4.1.
 5. [[SRC-3299 - M (1991)]] — M (1991). Expansion of extracellular volume and suppression of atrial natriuretic peptide after growth hormone administration in normal man. The Journal of clinical endocrinology and metabolism.
 6. [[SRC-3301 - Anand (1991)]] — Anand (1991). Pathogenesis of edema in constrictive pericarditis. Studies of body water and sodium, renal function, hemodynamics, and plasma hormones before and after pericardiectomy. Circulation.
 7. [[SRC-3299 - M (1991)]] — M (1991). Expansion of extracellular volume and suppression of atrial natriuretic peptide after growth hormone administration in normal man. The Journal of clinical endocrinology and metabolism.
-8. [[SRC-3302 - Unknown (nd)]] — Unknown (n.d.). Edema of cardiac origin. Studies of body water and sodium, renal function, hemodynamic indexes, and plasma hormones in untreated congestive.
+8. [[SRC-3302 - Anand (nd)]] — Anand (n.d.). Edema of cardiac origin. Studies of body water and sodium, renal function, hemodynamic indexes, and plasma hormones in untreated congestive.
 9. [[SRC-3300 - Krogsgaard (1994)]] — Krogsgaard (1994). Studies on the renal kinetics of growth hormone (GH) and on the GH receptor and related effects in animals. The Journal of pediatric endocrinology.
 10. [[SRC-3293 - Everitt (1983)]] — Everitt (1983). The anti-aging action of hypophysectomy in hypothalamic obese rats: effects on collagen aging, age-associated proteinuria development and renal histopathology. Mechanisms of ageing and development.
 11. [[SRC-3294 - Shorey (1992)]] — Shorey (1992). Morphometrical analysis of the short-term effects of hypophysectomy and food restriction on skeletal muscle fibers in relation to growth and aging changes in the rat. Growth, development, and aging : GDA.

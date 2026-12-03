@@ -67,7 +67,7 @@ Although preclinical lens studies of atropine, aspirin, and pyruvate appeared in
 - [Yang et al., 2023, Ophthalmic Epidemiol](https://pubmed.ncbi.nlm.nih.gov/36369827/) (PMID:36369827, DOI:10.1080/09286586.2022.2145612) — `primary_literature` / `qualifies_phenomenon`: Nationwide Korean case-control study (n=60,830) showing calcium channel blockers confer no clinically meaningful cataract reduction (aOR 0.94, 95% CI 0.90–1.00).
 
 ## Peat's Cited Sources
-- [[SRC-2785 - Unknown (1991)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[transparency-cataracts]])
+- [[SRC-2785 - Buchberger (1991)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[transparency-cataracts]])
 - [[SRC-2795 - Walsh (1992)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[transparency-cataracts]])
 - [[SRC-2778 - Walsh (1994)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[transparency-cataracts]]) — Supports calcium channel blockers (D600/verapamil) partially countering H2O2-induced Ca2+-dependent membrane resistance loss in frog lenses (and mentions experimental verapamil cataract prevention), but extrapolates to magnesium, thyroid hormone, and human cataract prevention.
 - [[SRC-2779 - Varma (1995)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `supports`, in [[transparency-cataracts]]) — Directly supports pyruvate preventing H2O2-induced disulfide crystallin insolubilization in vitro and selenite cataracts in rats in vivo; extrapolates to human cataract prevention.

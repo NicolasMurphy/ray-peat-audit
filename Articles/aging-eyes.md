@@ -67,7 +67,7 @@ tags:
 20. [[SRC-2675 - Glass (1990)]] — Glass (1990). Light and the developing retina. Documenta ophthalmologica. Advances in ophthalmology.
 23. [[SRC-2686 - Hakanson (1981)]] — Hakanson (1981). Phototherapy-induced hypocalcemia in newborn rats: prevention by melatonin. Science (New York, N.Y.).
 24. [[SRC-2668 - Hawlina (1992)]] — Hawlina (1992). Diurnal variations in the electroretinographic c-wave and retinal melatonin content in rats with inherited retinal dystrophy. Documenta ophthalmologica. Advances in ophthalmology.
-25. [[SRC-2702 - Unknown (1928)]] — Unknown (1928). J.A.M.A. 90:353 (Feb. 25) 1928. The Prevention and Treatment of Asphyxia in the New-Born, Henderson, Yandell.
+25. [[SRC-2702 - Henderson (1928)]] — Henderson (1928). J.A.M.A. 90:353 (Feb. 25) 1928. The Prevention and Treatment of Asphyxia in the New-Born, Henderson, Yandell.
 26. [[SRC-2693 - Hern (2001)]] — Hern (2001). Estrogen modulates alpha(1)/beta-adrenoceptor- induced signaling and melatonin production in female rat pinealocytes. Neuroendocrinology.
 27. [[SRC-1179 - Hillered (1989)]] — Hillered (1989). Brain mitochondrial swelling induced by arachidonic acid and other long chain free fatty acids. Journal of neuroscience research.
 28. [[SRC-2682 - Hillered (1988)]] — Hillered (1988). Effects of arachidonic acid on respiratory activities in isolated brain mitochondria. Journal of neuroscience research.
@@ -78,7 +78,7 @@ tags:
 33. [[SRC-2669 - John (1976)]] — John (1976). Diurnal variation in the effect of melatonin on plasma and muscle free fatty acid levels in the pigeon. Endocrinologia experimentalis.
 34. [[SRC-2670 - John (1983)]] — John (1983). Diurnal impact of locomotory activity and melatonin and N-acetylserotonin treatment on blood metabolite levels in the rainbow trout. Archives internationales de physiologie et de biochimie.
 35. [[SRC-2678 - Lynch (1977)]] — Lynch (1977). The adrenal medulla may mediate the increase in pineal melatonin synthesis induced by stress, but not that caused by exposure to darkness. Journal of neural transmission.
-36. [[SRC-2704 - Unknown (2000)]] — Unknown (2000). ; discussion 428-30. [Pulmonary toxicity of oxygen] [Article in French] Mantz JM, Stoeckel ME. Bull Acad Natl Med.
+36. [[SRC-2704 - Mantz (2000)]] — Mantz (2000). ; discussion 428-30. [Pulmonary toxicity of oxygen] [Article in French] Mantz JM, Stoeckel ME. Bull Acad Natl Med.
 37. [[SRC-2696 - Messenger (1977)]] — Messenger (1977). The action of melatonin on single amphibian pigment cells in tissue culture. British journal of pharmacology.
 38. [[SRC-2657 - Mironova (1989)]] — Mironova (1989). [The early diagnosis, evaluation of treatment results and modelling of certain aspects of the pathogenesis of retinal dystrophy]. Oftalmologicheskii zhurnal.
 39. [[SRC-2697 - Nordlund (1977)]] — Nordlund (1977). The effects of oral melatonin on skin color and on the release of pituitary hormones. The Journal of clinical endocrinology and metabolism.

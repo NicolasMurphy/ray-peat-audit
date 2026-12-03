@@ -53,7 +53,7 @@ tags:
 3. [[SRC-2790 - Alvarez (1996)]] — Alvarez (1996). Effects of Ca2+ on rabbit translens short-circuit current: evidence for a Ca2+ inhibitable K+ conductance. Current eye research.
 4. [[SRC-2795 - Walsh (1992)]] — Walsh (1992). D600 increases the resistance associated with the equatorial potassium current of the lens. Experimental eye research.
 5. [[SRC-2778 - Walsh (1994)]] — Walsh (1994). Effects of hydrogen peroxide oxidation and calcium channel blockers on the equatorial potassium current of the frog lens. Experimental eye research.
-6. [[SRC-2786 - Unknown (1987)]] — Unknown (1987). Effect of prolactin on galactose cataractogenesis, Ng MC; Tsui JY; Merola LO; Unakar NJ phthalmic Res 19:2, 82-94, 1987. Prolactin has be.
+6. [[SRC-2786 - Ng (1987)]] — Ng (1987). Effect of prolactin on galactose cataractogenesis, Ng MC; Tsui JY; Merola LO; Unakar NJ phthalmic Res 19:2, 82-94, 1987. Prolactin has be.
 7. [[SRC-2794 - Bender (1994)]] — Bender (1994). A hypothetical mechanism for toxic cataract due to oxidative damage to the lens epithelial membrane. Medical hypotheses.
 8. [[SRC-2771 - Unknown (1987)]] — Unknown (1987). Tsubota K; Laing RA; Kenyon KR Invest Ophthalmol Vis Sci, 1987 May, 28:5, 785-9, Abnormalities in glucose metabolism are thought to be among.
 9. [[SRC-2769 - Larionov (1977)]] — Larionov (1977). [Use of pyrimidine bases and ATP for conservative treatment of early cataracts]. Oftalmologicheskii zhurnal.
@@ -61,21 +61,21 @@ tags:
 11. [[SRC-2776 - Unknown (1997)]] — Unknown (1997). Sulochana KN; Ramakrishnan S; Vasanthi SB; Madhavan HN; Arunagiri K; Punitham R, First report of congenital or infantile cataract in derang.
 12. [[SRC-2787 - Avarachan (1987)]] — Avarachan (1987). State of electrolytes, osmotic balance and the activity of ATPase in the lenses of selenite--induced cataracts. Indian journal of ophthalmology.
 13. [[SRC-2773 - Unknown (1986)]] — Unknown (1986). "Glucose metabolism by human cataracts in culture," Wolfe JK; Chylack LT Jr Exp Eye Res 43:2, 243-9, 1986. Metabolism in human senile catar.
-14. [[SRC-2782 - Unknown (1995)]] — Unknown (1995). M. V. Riley, et al., "The roles of bicarbonate and CO2 in transendothelial fluid movement and control of corneal thickness," Invest. Ophthal.
+14. [[SRC-2782 - Riley (1995)]] — Riley (1995). M. V. Riley, et al., "The roles of bicarbonate and CO2 in transendothelial fluid movement and control of corneal thickness," Invest. Ophthal.
 15. [[SRC-2777 - Palva (1978)]] — Palva (1978). The effect of X-irradiation on the sodium-potassium-activated adenosine triphosphatase (Na-K-ATPase) activity in the epithelium of the rat lens. A histochemical and biochemical study. Acta ophthalmologica.
-16. [[SRC-2783 - Unknown (1994)]] — Unknown (1994). McNamara NA; Polse KA; Bonanno JA Stromal acidosis modulates corneal swelling. Invest Ophthalmol Vis Sci, 1994 Mar, 35:3, 846-50 "PURPOSE.
-17. [[SRC-2785 - Unknown (1991)]] — Unknown (1991). Buchberger W; Winkler R; Moser M; Rieger G, "Influence of iodide on cataractogenesis in Emory mice," Ophthalmic Res, 1991, 23:6, 303-8. Cata.
+16. [[SRC-2783 - McNamara (1994)]] — McNamara (1994). McNamara NA; Polse KA; Bonanno JA Stromal acidosis modulates corneal swelling. Invest Ophthalmol Vis Sci, 1994 Mar, 35:3, 846-50 "PURPOSE.
+17. [[SRC-2785 - Buchberger (1991)]] — Buchberger (1991). Buchberger W; Winkler R; Moser M; Rieger G, "Influence of iodide on cataractogenesis in Emory mice," Ophthalmic Res, 1991, 23:6, 303-8. Cata.
 18. [[SRC-2791 - Shvedova (1987)]] — Shvedova (1987). [The chemical nature of the fluorescing products accumulating in the lipids of the crystalline lenses of mice with hereditary cataract]. Biulleten' eksperimental'noi biologii i meditsiny.
 19. [[SRC-2792 - Pirie (1971)]] — Pirie (1971). Formation of N'-formylkynurenine in proteins from lens and other sources by exposure to sunlight. The Biochemical journal.
 20. [[SRC-2793 - Babizhayev (1989)]] — Babizhayev (1989). Lipid fluorophores of the human crystalline lens with cataract. Graefe's archive for clinical and experimental ophthalmology = Albrecht von Graefes Archiv fur klinische und experimentelle Ophthalmologie.
 21. [[SRC-2780 - Brandt (1982)]] — Brandt (1982). Incidence of cataracts in the mobile eye hospitals of Nepal. Graefe's archive for clinical and experimental ophthalmology = Albrecht von Graefes Archiv fur klinische und experimentelle Ophthalmologie.
 22. [[SRC-2767 - Brilliant (1983)]] — Brilliant (1983). Associations among cataract prevalence, sunlight hours, and altitude in the Himalayas. American journal of epidemiology.
-23. [[SRC-2781 - Unknown (1994)]] — Unknown (1994). "The untenability of the sunlight hypothesis of cataractogenesis," Harding JJ Doc Ophthalmol 88:3-4, 345-9, 1994-95. "The excess prevalence.
+23. [[SRC-2781 - Harding (1994)]] — Harding (1994). "The untenability of the sunlight hypothesis of cataractogenesis," Harding JJ Doc Ophthalmol 88:3-4, 345-9, 1994-95. "The excess prevalence.
 24. [[SRC-2796 - Ohta (1996)]] — Ohta (1996). Anticataract action of vitamin E: its estimation using an in vitro steroid cataract model. Ophthalmic research.
 25. [[SRC-2779 - Varma (1995)]] — Varma (1995). Prevention of oxidative damage to rat lens by pyruvate in vitro: possible attenuation in vivo. Current eye research.
 26. [[SRC-2770 - Mizuno (1989)]] — Mizuno (1989). Glucocorticoid-induced cataract in chick embryo monitored by Raman spectroscopy. Investigative ophthalmology & visual science.
 27. [[SRC-2775 - Babizhaev (1985)]] — Babizhaev (1985). [NMR study of the state of water in the human lens during cataract development]. Biofizika.
-28. [[SRC-2788 - Unknown (1982)]] — Unknown (1982). Hightower KR; Reddy VN Ca++-induced cataract. Invest Ophthalmol Vis Sci, 1982 Feb, 22:2, 263-7 Cataracts in cultured rabbit lenses were p.
+28. [[SRC-2788 - Hightower (1982)]] — Hightower (1982). Hightower KR; Reddy VN Ca++-induced cataract. Invest Ophthalmol Vis Sci, 1982 Feb, 22:2, 263-7 Cataracts in cultured rabbit lenses were p.
 29. [[SRC-2769 - Larionov (1977)]] — Larionov (1977). [Use of pyrimidine bases and ATP for conservative treatment of early cataracts]. Oftalmologicheskii zhurnal.
 30. [[SRC-2774 - Tsubota (1987)]] — Tsubota (1987). Noninvasive measurements of pyridine nucleotide and flavoprotein in the lens. Investigative ophthalmology & visual science.
 31. [[SRC-2772 - Laursen (1976)]] — Laursen (1976). Concentrations of some ribonucleotides, L-lactate, and pyruvate in human senile cataractous lenses with special reference to anterior capsular/subcapsular opacity. Acta ophthalmologica.

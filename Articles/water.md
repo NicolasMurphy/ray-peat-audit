@@ -107,7 +107,7 @@ tags:
 59. [[SRC-3308 - Schmitt (2002)]] — Schmitt (2002). [Hypo-osmolar hyponatremia as the chief symptom in hypothyroidism]. Medizinische Klinik (Munich, Germany : 1983).
 60. [[SRC-3374 - Schreiber (1977)]] — Schreiber (1977). Antioestrogenic action of the aldosterone antagonist canrenoate K in the rat (adenohypophysis, ceruloplasmin). Physiologia Bohemoslovaca.
 61. [[SRC-3337 - Schwartzkroin (1998)]] — Schwartzkroin (1998). Osmolarity, ionic flux, and changes in brain excitability. Epilepsy research.
-62. [[SRC-0830 - Unknown (1979)]] — Unknown (1979). D.R. Shanklin, and Jay Hodin. Maternal Nutrition and Child Health, C.C.Thomas, 1979,.
+62. [[SRC-0830 - Shanklin (1979)]] — Shanklin (1979). D.R. Shanklin, and Jay Hodin. Maternal Nutrition and Child Health, C.C.Thomas, 1979,.
 63. [[SRC-3328 - Shmidt (2000)]] — Shmidt (2000). [On myotonia doctrine. Myotonia in myxedema patients. 1903]. Zhurnal nevrologii i psikhiatrii imeni S.S. Korsakova.
 64. [[SRC-3333 - Silberberg (1974)]] — Silberberg (1974). Response of vertebral cartilage and bone to hormonal imbalances produced by anterior hypophyseal hormones and hypothyroidism. Pathologia et microbiologia.
 65. [[SRC-3359 - Snart (1978)]] — Snart (1978). Aldosterone effects on renal metabolism. The Journal of physiology.
@@ -124,6 +124,6 @@ tags:
 76. [[SRC-3350 - Yoshida (2005)]] — Yoshida (2005). Excess aldosterone under normal salt diet induces cardiac hypertrophy and infiltration via oxidative stress. Hypertension research : official journal of the Japanese Society of Hypertension.
 77. [[SRC-3356 - Zahner (1986)]] — Zahner (1986). Regulation of ODC activity in the thymus and liver of rats by adrenal hormones. Cytobios.
 78. [[SRC-0818 - Zaninotto (1998)]] — Zaninotto (1998). A proposal for standardizing urine collections for bone resorption markers measurement. J Clin Lab Anal.
-79. [[SRC-3361 - Unknown (1991)]] — Unknown (1991). 1991 Dec;261(6 Pt 2):R1424-30. Low salt mimics effects of dark pulses on circadian pacemaker in cultured chick pineal cells. Zatz M,.
+79. [[SRC-3361 - Zatz (1991)]] — Zatz (1991). 1991 Dec;261(6 Pt 2):R1424-30. Low salt mimics effects of dark pulses on circadian pacemaker in cultured chick pineal cells. Zatz M,.
 80. [[SRC-3362 - Zatz (1991)]] — Zatz (1991). Low salt mimics effects of dark pulses on circadian pacemaker in cultured chick pineal cells. The American journal of physiology.
 81. [[SRC-3363 - Zatz (1989)]] — Zatz (1989). Ouabain (or salt solution lacking potassium) mimics the effects of dark pulses on the circadian pacemaker in cultured chick pineal cells. Brain research.

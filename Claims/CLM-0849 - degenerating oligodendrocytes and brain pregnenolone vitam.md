@@ -63,8 +63,8 @@ The biochemical identity of Alzheimer's amyloid-beta protein ([Glenner & Wong, 1
 - [Ishii et al., 2024, Mol Neurodegener](https://pubmed.ncbi.nlm.nih.gov/39548583/) (PMID:39548583, DOI:10.1186/s13024-024-00759-z) — `primary_literature` / `supports_phenomenon`: Oligodendrocyte-specific Bace1 deletion reduced hippocampal plaques by ~33% and cortical plaques by ~29% in AD knock-in mice.
 
 ## Peat's Cited Sources
-- [[SRC-2598 - Unknown (1936)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[multiple-sclerosis]]) — Bibliographic existence of Hiroisi & Lee (1936, Arch Neurol Psychiatry 35:827-838) confirmed, but primary abstract/full text was not retrievable.
-- [[SRC-2599 - Unknown (1950)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[multiple-sclerosis]]) — PubMed confirms title and metadata (PMID 15409270, 'Amyloid degeneration of the human brain following X-ray therapy'), but lacks an abstract or retrievable full text.
+- [[SRC-2598 - Hiroisi (1936)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[multiple-sclerosis]]) — Bibliographic existence of Hiroisi & Lee (1936, Arch Neurol Psychiatry 35:827-838) confirmed, but primary abstract/full text was not retrievable.
+- [[SRC-2599 - LOWENBERG-SCHARENBERG (1950)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[multiple-sclerosis]]) — PubMed confirms title and metadata (PMID 15409270, 'Amyloid degeneration of the human brain following X-ray therapy'), but lacks an abstract or retrievable full text.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions

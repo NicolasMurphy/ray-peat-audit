@@ -41,9 +41,9 @@ tags:
 1. [[SRC-1673 - Akerlund (1981)]] — Akerlund (1981). Comparison of plasma and myometrial tissue concentrations of estradiol-17 beta and progesterone in nonpregnant women. Contraception.
 2. [[SRC-1266 - Azimova (1984)]] — Azimova (1984). [The nature of thyroid hormone receptors. Translocation of thyroid hormones through plasma membranes]. Biokhimiia (Moscow, Russia).
 3. [[SRC-1929 - Azimova (1985)]] — Azimova (1985). [The nature of thyroid hormone receptors. Intracellular functions of thyroxine-binding prealbumin]. Biokhimiia (Moscow, Russia).
-4. [[SRC-1268 - Unknown (nd)]] — Unknown (n.d.). [The nature of thyroid hormone receptors. Thyroxine- and triiodothyronine-binding proteins of mitochondria] Azimova ShS; Umarova GD; Petrova.
+4. [[SRC-1268 - Azimova (nd)]] — Azimova (n.d.). [The nature of thyroid hormone receptors. Thyroxine- and triiodothyronine-binding proteins of mitochondria] Azimova ShS; Umarova GD; Petrova.
 5. [[SRC-1266 - Azimova (1984)]] — Azimova (1984). [The nature of thyroid hormone receptors. Translocation of thyroid hormones through plasma membranes]. Biokhimiia (Moscow, Russia).
-6. [[SRC-1922 - Unknown (1981)]] — Unknown (1981). Probl Endokrinol (Mosk), 1981 Mar-Apr, 27:2, 48-52. [Blood estradiol level and G2-chalone content in the vaginal mucosa in rats of different.
+6. [[SRC-1922 - Anisimov (1981)]] — Anisimov (1981). Probl Endokrinol (Mosk), 1981 Mar-Apr, 27:2, 48-52. [Blood estradiol level and G2-chalone content in the vaginal mucosa in rats of different.
 7. [[SRC-1674 - Batra (1979)]] — Batra (1979). Interrelations between plasma and tissue concentrations of 17 beta-oestradiol and progesterone during human pregnancy. Clinical endocrinology.
 8. [[SRC-1675 - Batra (1976)]] — Batra (1976). Unconjugated estradiol in the myometrium of pregnancy. Endocrinology.
 9. [[SRC-1676 - Batra (1989)]] — Batra (1989). Tissue specific effects of progesterone on progesterone and estrogen receptors in the female urogenital tract. Journal of steroid biochemistry.
@@ -52,7 +52,7 @@ tags:
 12. [[SRC-1927 - Balthazart (1997)]] — Balthazart (1997). Steroid control and sexual differentiation of brain aromatase. J Steroid Biochem Mol Biol.
 13. [[SRC-1940 - Unknown (1941)]] — Unknown (1941). Science, Vol. 94, No. 2446 (Nov. 1941), p. 462. Diminution in Ability of the Liver to Inactivate Estrone in Vitamin B Complex Deficiency, Bi.
 14. [[SRC-1941 - Unknown (1946)]] — Unknown (1946). Am. Jour. Clin. Path., Vol. 16 (1946), No. 12, pages 737-45. The Nutritional Aspects of Certain Endocrine Disturbances, Biskind, G. R., and.
-15. [[SRC-1943 - Unknown (1993)]] — Unknown (1993). Biol Reprod, 1993 Oct, 49:4, 647-52. Pathologic effect of estradiol on the hypothalamus. Brawer JR; Beaudet A; Desjardins GC; Schipper HM. E.
+15. [[SRC-1943 - Reprod (1993)]] — Reprod (1993). Biol Reprod, 1993 Oct, 49:4, 647-52. Pathologic effect of estradiol on the hypothalamus. Brawer JR; Beaudet A; Desjardins GC; Schipper HM. E.
 16. [[SRC-1944 - Unknown (1991)]] — Unknown (1991). Mech Ageing Dev, 1991 May, 58:2-3, 207-20. Exposure to estradiol impairs luteinizing hormone function during aging. Collins TJ; Parkening TA.
 17. [[SRC-1928 - Cristofalo (1975)]] — Cristofalo (1975). Lysosomal enzymes and aging in vitro: subcellular enzyme distribution and effect of hydrocortisone on cell life-span. Mechanisms of ageing and development.
 18. [[SRC-1945 - Unknown (1992)]] — Unknown (1992). Endocrinology, 1992 Nov, 131:5, 2482-4. Vitamin E protects hypothalamic beta-endorphin neurons from estradiol neurotoxicity. Desjardins GC;.
@@ -66,7 +66,7 @@ tags:
 26. [[SRC-1678 - Okulicz (1981)]] — Okulicz (1981). Progesterone-induced estrogen receptor-regulatory factor in hamster uterine nuclei: preliminary characterization in a cell-free system. Endocrinology.
 27. [[SRC-1923 - Unknown (1996)]] — Unknown (1996). American Journal of Human Biology, v.8, n.6, (1996): 751-759. Ovarian function in the latter half of the reproductive lifespan. O'Rourke, M.
 28. [[SRC-1924 - Unknown (1978)]] — Unknown (1978). J Gerontol, 1978 Mar, 33:2, 191-6. Circulating plasma levels of pregnenolone, progesterone, estrogen, luteinizing hormone, and follicle stim.
-29. [[SRC-1947 - Unknown (1985)]] — Unknown (1985). Biol Reprod, 1985 Jun, 32:5, 989-97. Orthotopic ovarian transplantations in young and aged C57BL/6J mice. Parkening TA; Collins TJ; Elder FF.
+29. [[SRC-1947 - Reprod (1985)]] — Reprod (1985). Biol Reprod, 1985 Jun, 32:5, 989-97. Orthotopic ovarian transplantations in young and aged C57BL/6J mice. Parkening TA; Collins TJ; Elder FF.
 30. [[SRC-1925 - Unknown (1978)]] — Unknown (1978). J Endocrinol, 1978 Jul, 78:1, 147-8. Postovulatory levels of progestogens, oestrogens, luteinizing hormone and follicle-stimulating hormone.
 31. [[SRC-1948 - Unknown (1993)]] — Unknown (1993). Biology of Reproduction, v.49, n.2, (1993): 387-392. Controlled neonatal exposure to estrogens: A suitable tool for reproductive aging studi.
 32. [[SRC-1641 - Santoro (1996)]] — Santoro (1996). Characterization of reproductive hormonal dynamics in the perimenopause. The Journal of clinical endocrinology and metabolism.

@@ -67,7 +67,7 @@ tags:
 17. [[SRC-1534 - Unknown (1989)]] — Unknown (1989). Adv Exp Med Biol 266:3-15, 1989, "Lipofuscin and ceroid formation: the cellular recycling system," Harman, D.
 18. [[SRC-1550 - Herrero (2001)]] — Herrero (2001). Effect of the degree of fatty acid unsaturation of rat heart mitochondria on their rates of H2O2 production and lipid and protein oxidative damage. Mechanisms of ageing and development.
 19. [[SRC-1552 - Higazi (1994)]] — Higazi (1994). Regulation of fibrinolysis by non-esterified fatty acids. The Biochemical journal.
-20. [[SRC-1361 - Unknown (1947)]] — Unknown (1947). B. A. Houssay and C. Martinez, "Experimental diabetes and diet," Science 105, 548-549, 1947. [Mortality was zero on the high coconut oil die.
+20. [[SRC-1361 - Houssay (1947)]] — Houssay (1947). B. A. Houssay and C. Martinez, "Experimental diabetes and diet," Science 105, 548-549, 1947. [Mortality was zero on the high coconut oil die.
 21. [[SRC-1562 - Hulbert (2005)]] — Hulbert (2005). On the importance of fatty acid composition of membranes for aging. Journal of theoretical biology.
 22. [[SRC-1563 - Hulbert (2006)]] — Hulbert (2006). Extended longevity of wild-derived mice is associated with peroxidation-resistant membranes. Mechanisms of ageing and development.
 23. [[SRC-1554 - Kajihara (1975)]] — Kajihara (1975). [Ultrastructure and morphogenesis of ceroid pigment. II. Late changes of lysosomes in Kupffer cells of rat liver after phagocytosis of unsaturated lipids (author's transl)]. Virchows Archiv. B, Cell pathology.

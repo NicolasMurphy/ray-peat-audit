@@ -58,7 +58,7 @@ Cast-iron cookware iron leaching under acidic conditions was quantified in 1986 
 - [FDA 21 CFR § 137.165](https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-137/subpart-B/section-137.165) — `regulator_document` / `supports_phenomenon`: Federal standard of identity for 'enriched flour' requiring 20 mg iron per pound (plus thiamin, riboflavin, niacin, and folic acid).
 
 ## Peat's Cited Sources
-- [[SRC-1049 - Unknown (1991)]] (`bibliography_inferred`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[iron-dangers]]) — Verified bibliographic indexing (PMID 1663903, DOI 10.1016/0891-5849(91)90142-p; actual pages 609-610), but neither abstract nor primary full text was directly retrieved (metadata_only).
+- [[SRC-1049 - Maskos (1991)]] (`bibliography_inferred`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[iron-dangers]]) — Verified bibliographic indexing (PMID 1663903, DOI 10.1016/0891-5849(91)90142-p; actual pages 609-610), but neither abstract nor primary full text was directly retrieved (metadata_only).
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions

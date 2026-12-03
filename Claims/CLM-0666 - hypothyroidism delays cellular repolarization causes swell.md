@@ -73,8 +73,8 @@ Every confirmed clinical phenomenon Peat describes was firmly established in mai
 - [[SRC-3332 - McLean (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[water]])
 - [[SRC-3307 - Mallie (1997)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[water]])
 - [[SRC-2124 - Starr (1999)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[coronaryprogesterone]])
-- [[SRC-3993 - F (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fatigue-aging-recuperation]])
-- [[SRC-3994 - F (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fatigue-aging-recuperation]])
+- [[SRC-3993 - Meerson (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fatigue-aging-recuperation]])
+- [[SRC-3994 - Meerson (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fatigue-aging-recuperation]])
 - [[SRC-2141 - ISERI (1952)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[heart-hormones]]) — 1952 Am Heart J paper lacks a PubMed/OpenAlex abstract and open full text (metadata_only); cannot verify quantitative water/electrolyte findings or whether it addressed hypothyroidism or diastolic failure.
 - [[SRC-2142 - Lewin (1966)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[heart-hormones]]) — Accurately supports Peat's narrow sub-point in heart-hormones p. 15 that cardiac myoglobin was depleted in a myoglobinuria patient, but extrapolates far beyond the single case report (which attributed primary paroxysmal myoglobinuria to a possible autoimmune process and never studied hypothyroidism, mitochondrial respiratory energy, cellular swelling, or relaxation).
 - [[SRC-3988 - Angelino (1966)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fatigue-aging-recuperation]])

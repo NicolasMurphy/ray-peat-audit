@@ -59,8 +59,8 @@ Peat cited W.J.J. Gordon's 1961 Synectics book 45 years after publication (2006�
 - [Westerberg et al., 2025, J Sleep Res](https://pubmed.ncbi.nlm.nih.gov/39604048/) (PMID:39604048, DOI:10.1111/jsr.14419) — `primary_literature` / `qualifies_phenomenon`: Notes that spontaneous analogical transfer in creative problem solving frequently fails without explicit recognition of structural commonalities.
 
 ## Peat's Cited Sources
-- [[SRC-4206 - W (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[authoritarians]]) — Unspecified inline reference to the 1940s-1950s Synectics research group with no formal paper or retrievable primary text (metadata_only).
-- [[SRC-4265 - W (1961)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[william-blake]]) — 1961 monograph verified bibliographically only (metadata_only); full book text not retrieved to verify whether Gordon reported controlled empirical efficacy data versus qualitative group transcripts.
+- [[SRC-4206 - Gordon (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[authoritarians]]) — Unspecified inline reference to the 1940s-1950s Synectics research group with no formal paper or retrievable primary text (metadata_only).
+- [[SRC-4265 - Gordon (1961)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[william-blake]]) — 1961 monograph verified bibliographically only (metadata_only); full book text not retrieved to verify whether Gordon reported controlled empirical efficacy data versus qualitative group transcripts.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions

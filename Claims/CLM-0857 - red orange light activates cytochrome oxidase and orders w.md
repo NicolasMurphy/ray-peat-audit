@@ -74,7 +74,7 @@ Blue-light inhibition of retinal cytochrome c oxidase was established by [Chen, 
 - [[SRC-2756 - Unknown (1993)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[cataracts-water-energy-light-aging]]) — Verified at bibliographic/teaser metadata level only (metadata_only; full ACS article paywalled). Secondary physics summaries note water's red absorption arises from intramolecular O-H covalent bond vibrational overtones rather than hydrogen-bond ordering or biological photobiomodulation.
 - [[SRC-2760 - Chaudhry (1993)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
 - [[SRC-2759 - Cejkov (2005)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
-- [[SRC-2761 - Unknown (2011)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
+- [[SRC-2761 - Aziz (2011)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
 - [[SRC-2758 - Cejka (2012)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `supports`, in [[cataracts-water-energy-light-aging]]) — Directly supports UVB radiation inducing corneal swelling, eNOS/NO generation, and peroxynitrite oxidative damage in rabbits; does not test red light or lens cataracts.
 
 ## Wording Variants & Adduced Evidence Occurrences

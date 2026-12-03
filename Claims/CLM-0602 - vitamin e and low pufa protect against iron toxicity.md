@@ -60,7 +60,7 @@ Iron-vitamin E antagonism in premature infants was documented in 1971 ([Melhorn 
 - [USPSTF, 2022, JAMA](https://pubmed.ncbi.nlm.nih.gov/35727271/) (PMID:35727271, DOI:10.1001/jama.2022.8970) — `regulator_document` / `refutes_phenomenon`: U.S. Preventive Services Task Force Grade D recommendation against routine vitamin E supplementation for CVD or cancer prevention in adults.
 
 ## Peat's Cited Sources
-- [[SRC-1037 - Unknown (1989)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[iron-dangers]]) — Supports the narrow preclinical finding that alpha-tocopherol pretreatment prevents rat brain lipid peroxidation induced by 4-day high-dose intramuscular iron injections (50 mg/kg/day), but extrapolates far beyond the paper to claim oral/gastric destruction of vitamin E by dietary iron, a human ~100 mg/day dosing protocol separated from iron-rich meals, age-escalating vitamin E requirements, and dietary PUFA restriction.
+- [[SRC-1037 - Kaĭnova (1989)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[iron-dangers]]) — Supports the narrow preclinical finding that alpha-tocopherol pretreatment prevents rat brain lipid peroxidation induced by 4-day high-dose intramuscular iron injections (50 mg/kg/day), but extrapolates far beyond the paper to claim oral/gastric destruction of vitamin E by dietary iron, a human ~100 mg/day dosing protocol separated from iron-rich meals, age-escalating vitamin E requirements, and dietary PUFA restriction.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions

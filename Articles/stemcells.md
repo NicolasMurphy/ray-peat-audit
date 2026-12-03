@@ -50,12 +50,12 @@ tags:
 - [[CLM-0975 - progesterone and allopregnanolone promote adult neurogenes]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
 
 ## Bibliography
-1. [[SRC-3647 - Unknown (1979)]] — Unknown (1979). Growth 43, 58-61, 1979. The effect of progesterone on brain and body growth of chick embryos. G. Ahmad and S. Zamenhof. [This showed that pr.
+1. [[SRC-3647 - Ahmad (1979)]] — Ahmad (1979). Growth 43, 58-61, 1979. The effect of progesterone on brain and body growth of chick embryos. G. Ahmad and S. Zamenhof. [This showed that pr.
 2. [[SRC-3636 - Akamatsu (1990)]] — Akamatsu (1990). Suppressive effects of linoleic acid on neutrophil oxygen metabolism and phagocytosis. The Journal of investigative dermatology.
 3. [[SRC-3648 - Brinton (2006)]] — Brinton (2006). Preclinical analyses of the therapeutic potential of allopregnanolone to promote neurogenesis in vitro and in vivo in transgenic mouse model of Alzheimer's disease. Current Alzheimer research.
 4. [[SRC-1081 - Cai (1996)]] — Cai (1996). Thyromimetic action of the peroxisome proliferators clofibrate, perfluorooctanoic acid, and acetylsalicylic acid includes changes in mRNA levels for certain genes involved in mitochondrial biogenesis. Archives of biochemistry and biophysics.
 5. [[SRC-3637 - Costa (1996)]] — Costa (1996). The effect of N-3 PUFA rich diet upon macrophage and lymphocyte metabolism and function. Biochemistry and molecular biology international.
-6. [[SRC-3606 - Unknown (1926)]] — Unknown (1926). G. R. de Beer, An Introducton to Experimental Embryology, Oxford, 1926.
+6. [[SRC-3606 - de Beer (1926)]] — de Beer (1926). G. R. de Beer, An Introducton to Experimental Embryology, Oxford, 1926.
 7. [[SRC-3607 - Unknown (1927)]] — Unknown (1927). , The mechanics of verterate development. de Beer GR. Biol. Rev.
 8. [[SRC-3629 - Filatov (1937)]] — Filatov (1937). Summary of 20 years' achievements in ophthalmology. Vrach delp.
 9. [[SRC-3630 - Filatov (1938)]] — Filatov (1938). Tissue transplantation in intra-ocular diseases. Vestnik oftal.
@@ -78,20 +78,20 @@ tags:
 26. [[SRC-3635 - Unknown (2005)]] — Unknown (2005). Annals of Ophthalmology No. 1, 2005, p. 54, Life devoted to fight against blindness (on the 130th birthday anniversary of V. P. Filatov) Kno.
 27. [[SRC-3608 - Unknown (1955)]] — Unknown (1955). R. Levi-Montalcini, "Neuronal regeneration in vitro," pages 54-65 in Windle, Regeneration in the Central Nervous System, C. C. Thomas, 1955.
 28. [[SRC-3645 - Li (2006)]] — Li (2006). Epub 2005 Nov 4. Salivary cortisol and memory function in human aging. Neurobiol Aging.
-29. [[SRC-3622 - Unknown (2007)]] — Unknown (2007). Med Hypotheses. 2007 Mar 27; [Epub ahead of print] Effects of hypoxia on proliferation and differentiation of myoblasts. Li X, Zhu L, Chen X.
+29. [[SRC-3622 - Li (2007)]] — Li (2007). Med Hypotheses. 2007 Mar 27; [Epub ahead of print] Effects of hypoxia on proliferation and differentiation of myoblasts. Li X, Zhu L, Chen X.
 30. [[SRC-3646 - Liu (2003)]] — Liu (2003). Suppression of hippocampal neurogenesis is associated with developmental stage, number of perinatal seizure episodes, and glucocorticosteroid level. Experimental neurology.
 31. [[SRC-3640 - Moriguchi (1989)]] — Moriguchi (1989). Effects of dietary restriction on cellular immunity in rats. Journal of nutritional science and vitaminology.
 32. [[SRC-3611 - Nan (1998)]] — Nan (1998). Transcriptional repression by the methyl-CpG-binding protein MeCP2 involves a histone deacetylase complex. Nature.
-33. [[SRC-3624 - Unknown (1962)]] — Unknown (1962). L. V. Polezhaev and E. N. Karnaukhova, "Stimulation of physiologic regeneration of nervous tissue of the cerebral cortex and its significanc.
+33. [[SRC-3624 - Polezhaev (1962)]] — Polezhaev (1962). L. V. Polezhaev and E. N. Karnaukhova, "Stimulation of physiologic regeneration of nervous tissue of the cerebral cortex and its significanc.
 34. [[SRC-3625 - Unknown (1963)]] — Unknown (1963). Doklady AN SSSR 150, 430-433, 1963., "Stimulation of nerve cell reproduction of cerebral cortex in mammals," L. V. Polezhaev and E. N. Karna.
-35. [[SRC-3612 - Unknown (1972)]] — Unknown (1972). L. V. Polezhaev, Loss and Restoration of Regenerative Capacity in Tissues and Organs of Animals, page 219, 1972.
+35. [[SRC-3612 - Polezhaev (1972)]] — Polezhaev (1972). L. V. Polezhaev, Loss and Restoration of Regenerative Capacity in Tissues and Organs of Animals, page 219, 1972.
 36. [[SRC-3626 - Polezhaev (1991)]] — Polezhaev (1991). Normalization of protein synthesis and the structure of brain dystrophic neurons after the action of hypoxia, 10% NaCl and organ-specific RNA. Journal fur Hirnforschung.
 37. [[SRC-3600 - Santarelli (2003)]] — Santarelli (2003). Requirement of hippocampal neurogenesis for the behavioral effects of antidepressants. Science (New York, N.Y.).
 38. [[SRC-3644 - Shu (2002)]] — Shu (2002). Experimental study on He-Ne laser irradiation to inhibit scar fibroblast growth in culture. Chinese journal of traumatology = Zhonghua chuang shang za zhi.
 39. [[SRC-3602 - Vacanti (2001)]] — Vacanti (2001). Identification and initial characterization of spore-like cells in adult mammals. Journal of cellular biochemistry.
-40. [[SRC-3627 - Unknown (1947)]] — Unknown (1947). Biogenic Stimulators. (Editorial) Vail D. Am J Ophthalmol.
+40. [[SRC-3627 - Vail (1947)]] — Vail (1947). Biogenic Stimulators. (Editorial) Vail D. Am J Ophthalmol.
 41. [[SRC-3641 - Virella (1989)]] — Virella (1989). Depression of humoral responses and phagocytic functions in vivo and in vitro by fish oil and eicosapentanoic acid. Clinical immunology and immunopathology.
 42. [[SRC-3595 - Wang (2005)]] — Wang (2005). Gene expression in the preimplantation embryo: in-vitro developmental changes. Reproductive biomedicine online.
-43. [[SRC-3597 - Unknown (2006)]] — Unknown (2006). Tissue Eng. 2006 Oct 1; [Epub ahead of print] Effects of Glutamine, Glucose, and Oxygen Concentration on the Metabolism and Proliferation of.
+43. [[SRC-3597 - Follmar (2006)]] — Follmar (2006). Tissue Eng. 2006 Oct 1; [Epub ahead of print] Effects of Glutamine, Glucose, and Oxygen Concentration on the Metabolism and Proliferation of.
 44. [[SRC-3609 - Woo (2007)]] — Woo (2007). Over expression of stem cell homing cytokines in urogenital organs following vaginal distention. The Journal of urology.
 45. [[SRC-3599 - Zajicek (1981)]] — Zajicek (1981). The histogenesis of glandular neoplasia. Medical hypotheses.

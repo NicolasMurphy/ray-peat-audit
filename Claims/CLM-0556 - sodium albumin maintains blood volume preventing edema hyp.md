@@ -69,7 +69,7 @@ By 1991—well before Peat's 1996–2007 writings—obstetric medicine had alrea
 ## Peat's Cited Sources
 - [[SRC-0827 - Levine (1979)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[salt]])
 - [[SRC-0828 - Tkacs (1990)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[salt]])
-- [[SRC-3386 - Unknown (1992)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
+- [[SRC-3386 - Drueke (1992)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
 - [[SRC-3388 - P (2004)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
 - [[SRC-3387 - Parrinello (2009)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
 - [[SRC-0826 - Tom (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[salt]]) — Bare author attribution ('Tom Brewer') with no specific citation; Brewer's indexed 1962-1977 articles lack PubMed abstracts or open-access full text.
@@ -77,19 +77,19 @@ By 1991—well before Peat's 1996–2007 writings—obstetric medicine had alrea
 - [[SRC-3009 - Tom (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[bleeding-clotting-cancer]]) — Unspecified bare attribution to Tom Brewer and associates with no specific paper cited; indexed Brewer articles lack abstracts or open full text.
 - [[SRC-3010 - Tom (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[bleeding-clotting-cancer]]) — Unspecified bare author reference to Tom Brewer; indexed Brewer articles lack abstracts or open full text.
 - [[SRC-3392 - Douglas (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
-- [[SRC-3104 - Unknown (1935)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[eclampsia]])
+- [[SRC-3104 - Strauss (1935)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[eclampsia]])
 - [[SRC-3394 - Unknown (1952)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
-- [[SRC-3101 - R (1969)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[eclampsia]])
-- [[SRC-3106 - Unknown (1972)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[eclampsia]])
+- [[SRC-3101 - Searcy (1969)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[eclampsia]])
+- [[SRC-3106 - Kelman (1972)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[eclampsia]])
 - [[SRC-3391 - Williams (1972)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
 - [[SRC-3105 - Unknown (1974)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[eclampsia]])
 - [[SRC-3099 - Unknown (1975)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[eclampsia]])
 - [[SRC-0829 - Tarazi (1976)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[salt]]) — Supports Peat's quoted observation that plasma volume and PV/IF ratio are usually lower in essential hypertension. However, Tarazi attributed the PV/IF shift to increased venous resistance rather than sodium deficiency impairing albumin oncotic pressure, documented hypervolemic hypertensives with higher exchangeable sodium responding to diuretics, found higher total peripheral resistance in hypervolemic than hypovolemic hypertensives, and never studied dietary salt lowering blood pressure or pregnancy toxemia.
 - [[SRC-0829 - Tarazi (1976)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[edema-heart-failure-hypertension-sarcopenia]]) — Supports Peat's quoted observation that plasma volume and PV/IF ratio are usually lower in essential hypertension. However, Tarazi attributed the PV/IF shift to increased venous resistance rather than sodium deficiency impairing albumin oncotic pressure, documented hypervolemic hypertensives with higher exchangeable sodium responding to diuretics, found higher total peripheral resistance in hypervolemic than hypovolemic hypertensives, and never studied dietary salt lowering blood pressure or pregnancy toxemia.
 - [[SRC-3390 - Whipp (1976)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
-- [[SRC-0830 - Unknown (1979)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[salt]]) — 1979 monograph lacking retrievable open full text or peer-reviewed abstract; exact clinical data cited by Peat cannot be independently verified.
-- [[SRC-0830 - Unknown (1979)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[water]]) — 1979 monograph lacking retrievable open full text or peer-reviewed abstract; exact clinical data cited by Peat cannot be independently verified.
-- [[SRC-3385 - Unknown (1982)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
+- [[SRC-0830 - Shanklin (1979)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[salt]]) — 1979 monograph lacking retrievable open full text or peer-reviewed abstract; exact clinical data cited by Peat cannot be independently verified.
+- [[SRC-0830 - Shanklin (1979)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[water]]) — 1979 monograph lacking retrievable open full text or peer-reviewed abstract; exact clinical data cited by Peat cannot be independently verified.
+- [[SRC-3385 - Cole (1982)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
 - [[SRC-3344 - Cheek (1989)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[water]])
 - [[SRC-3389 - Sowers (1989)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
 - [[SRC-3383 - Unknown (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])

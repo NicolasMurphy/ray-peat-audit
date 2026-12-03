@@ -75,12 +75,12 @@ tags:
 28. [[SRC-2481 - Field (1973)]] — Field (1973). Scrapie-like antigen(s) in ageing tissues. Nature.
 30. [[SRC-2482 - Field (1973)]] — Field (1973). Thymectomy and immunological ageing in mice: precocious emergence of scrapie-like antigen. Gerontologia.
 31. [[SRC-2483 - Field (1973)]] — Field (1973). Emergence of new antigens in ageing tissues. Gerontologia.
-33. [[SRC-2484 - Unknown (1972)]] — Unknown (1972). An electron-microscopic study of scrapie in the rat: further observations on. J Neurol Sci.
+33. [[SRC-2484 - Field (1972)]] — Field (1972). An electron-microscopic study of scrapie in the rat: further observations on. J Neurol Sci.
 34. [[SRC-2485 - Field (1970)]] — Field (1970). Amyloidosis, Alzheimer's disease, and ageing. Lancet (London, England).
 40. [[SRC-2517 - Field (1969)]] — Field (1969). Neurological illness after inoculation of tissue from tumour bearing animals. Nature.
 44. [[SRC-2520 - Fisher (2001)]] — Fisher (2001). Vaccination for neuroprotection in the mouse optic nerve: implications for optic neuropathies. The Journal of neuroscience : the official journal of the Society for Neuroscience.
 45. [[SRC-2531 - Fraser (2003)]] — Fraser (2003). Neuronal and astrocytic responses involving the serotonergic system in human spongiform encephalopathies. Neuropathology and applied neurobiology.
-47. [[SRC-2488 - Unknown (1977)]] — Unknown (1977). Science 197: 943-960(1977). Unconventional viruses and the origin and disappearance of kuru. Gajdusek, D.C.
+47. [[SRC-2488 - Gajdusek (1977)]] — Gajdusek (1977). Science 197: 943-960(1977). Unconventional viruses and the origin and disappearance of kuru. Gajdusek, D.C.
 48. [[SRC-2521 - Gurwitz (2001)]] — Gurwitz (2001). Beneficial autoimmunity in traumatic brain injury. Trends in molecular medicine.
 49. [[SRC-2501 - Hall (2004)]] — Hall (2004). Effect of low doses of ionising radiation in infancy on cognitive function in adulthood: Swedish population based cohort study. BMJ (Clinical research ed.).
 50. [[SRC-2490 - Harris (1966)]] — Harris (1966). A lipofuscin-like pigment in the kidneys of estrogen-treated rats. Archives of pathology.
@@ -92,7 +92,7 @@ tags:
 58. [[SRC-2495 - Mandybur (1968)]] — Mandybur (1968). Amyloid in late postradiation necrosis of brain. Journal of neuropathology and experimental neurology.
 59. [[SRC-2522 - Marino (1995)]] — Marino (1995). Effect of donor age and sex on the outcome of liver transplantation. Hepatology (Baltimore, Md.).
 61. [[SRC-2491 - Mydlarski (1995)]] — Mydlarski (1995). Estrogen induction of glial heat shock proteins: implications for hypothalamic aging. Neurobiology of aging.
-62. [[SRC-2489 - Unknown (1958)]] — Unknown (1958). Proc. Natl. Acad. Sci. USA, vol. 44, pp. 712-717 (1958): "Epigenetic Control Systems". D. L. Nanney.
+62. [[SRC-2489 - Nanney (1958)]] — Nanney (1958). Proc. Natl. Acad. Sci. USA, vol. 44, pp. 712-717 (1958): "Epigenetic Control Systems". D. L. Nanney.
 63. [[SRC-2496 - Neilson (1995)]] — Neilson (1995). Mortality from motor neuron disease in Japan, 1950-1990: association with radioactive fallout from atmospheric weapons testing. Journal of the neurological sciences.
 64. [[SRC-2533 - Ono (2002)]] — Ono (2002). Nicotine breaks down preformed Alzheimer's beta-amyloid fibrils in vitro. Biological psychiatry.
 65. [[SRC-2527 - Perry (1998)]] — Perry (1998). The contribution of inflammation to acute and chronic neurodegeneration. Research in immunology.
@@ -104,6 +104,6 @@ tags:
 73. [[SRC-2502 - Unknown (1979)]] — Unknown (1979). Annual Meeting of the American Psychological Association, New York, New York, September 3, 1979, "Fallout and the Decline of Scholastic Apti.
 74. [[SRC-2499 - Sugihara (1995)]] — Sugihara (1995). Cerebral beta amyloid deposition in patients with malignant neoplasms: its prevalence with aging and effects of radiation therapy on vascular amyloid. Acta neuropathologica.
 75. [[SRC-2506 - Tripathy (2003)]] — Tripathy (2003). Elevation of free fatty acids induces inflammation and impairs vascular reactivity in healthy subjects. Diabetes.
-76. [[SRC-2507 - Unknown (2003)]] — Unknown (2003). Arterioscler Thromb Vasc Biol. 2003 Dec 29. Effect of Lower Dosage of Oral Conjugated Equine Estrogen on Inflammatory Markers and Endothelia.
+76. [[SRC-2507 - Wakatsuki (2003)]] — Wakatsuki (2003). Arterioscler Thromb Vasc Biol. 2003 Dec 29. Effect of Lower Dosage of Oral Conjugated Equine Estrogen on Inflammatory Markers and Endothelia.
 77. [[SRC-2479 - Wilson (1997)]] — Wilson (1997). Free fatty acids stimulate the polymerization of tau and amyloid beta peptides. In vitro evidence for a common effector of pathogenesis in Alzheimer's disease. The American journal of pathology.
 78. [[SRC-2514 - Xing (2001)]] — Xing (2001). Transmission of mouse senile amyloidosis. Laboratory investigation; a journal of technical methods and pathology.

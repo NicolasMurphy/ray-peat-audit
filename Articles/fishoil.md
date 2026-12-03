@@ -83,7 +83,7 @@ tags:
 37. [[SRC-1133 - Miyazaki (1998)]] — Miyazaki (1998). Free fatty acid fractions from some vegetable oils exhibit reduced survival time-shortening activity in stroke-prone spontaneously hypertensive rats. Lipids.
 38. [[SRC-1180 - Nishikawa (1994)]] — Nishikawa (1994). Facilitatory effect of docosahexaenoic acid on N-methyl-D-aspartate response in pyramidal neurones of rat cerebral cortex. The Journal of physiology.
 39. [[SRC-1150 - Unknown (1999)]] — Unknown (1999). Antioxid Redox Signal. 1999 Fall;1(3):255-84. Antioxid Redox Signal.
-40. [[SRC-1151 - Unknown (nd)]] — Unknown (n.d.). 4-Hydroxynonenal as a biological signal: molecular basis and pathophysiological implications. Parola M, Bellomo G, Robino G, Barrera G, Dian.
+40. [[SRC-1151 - Parola (nd)]] — Parola (n.d.). 4-Hydroxynonenal as a biological signal: molecular basis and pathophysiological implications. Parola M, Bellomo G, Robino G, Barrera G, Dian.
 41. [[SRC-1181 - Pellerin (1991)]] — Pellerin (1991). Release of arachidonic acid by NMDA-receptor activation in the rat hippocampus. Neurochemical research.
 42. [[SRC-1170 - Picklo (2001)]] — Picklo (2001). Acrolein inhibits respiration in isolated brain mitochondria. Biochimica et biophysica acta.
 43. [[SRC-1174 - Ray (1994)]] — Ray (1994). Inhibition of bioenergetics alters intracellular calcium, membrane composition, and fluidity in a neuronal cell line. Neurochem Res.
@@ -91,7 +91,7 @@ tags:
 45. [[SRC-1144 - Ritskes-Hoitinga (1998)]] — Ritskes-Hoitinga (1998). The association of increasing dietary concentrations of fish oil with hepatotoxic effects and a higher degree of aorta atherosclerosis in the ad lib.-fed rabbit. Food Chem Toxicol.
 46. [[SRC-1152 - Song (2001)]] — Song (2001). Enhanced level of n-3 fatty acid in membrane phospholipids induces lipid peroxidation in rats fed dietary docosahexaenoic acid oil. Atherosclerosis.
 47. [[SRC-1175 - Stanimirovic (1995)]] — Stanimirovic (1995). Free radical-induced endothelial membrane dysfunction at the site of blood-brain barrier: relationship between lipid peroxidation, Na,K-ATPase activity, and 51Cr release. Neurochemical research.
-48. [[SRC-1146 - Unknown (1997)]] — Unknown (1997). Atherosclerosis, November 1997, vol. 135, no. 1, pp. 1-7(7) Oxidized Cholesterol in the Diet Accelerates the Development of Atherosclerosis.
+48. [[SRC-1146 - Staprans (1997)]] — Staprans (1997). Atherosclerosis, November 1997, vol. 135, no. 1, pp. 1-7(7) Oxidized Cholesterol in the Diet Accelerates the Development of Atherosclerosis.
 49. [[SRC-1191 - Stewart (2001)]] — Stewart (2001). Involvement of the 5-lipoxygenase pathway in the neurotoxicity of the prion peptide PrP106-126. Journal of neuroscience research.
 50. [[SRC-1161 - Switzer (2003)]] — Switzer (2003). (n-3) Polyunsaturated fatty acids promote activation-induced cell death in murine T lymphocytes. The Journal of nutrition.
 51. [[SRC-1176 - Sweetman (1995)]] — Sweetman (1995). Effect of linoleic acid hydroperoxide on endothelial cell calcium homeostasis and phospholipid hydrolysis. Archives of biochemistry and biophysics.

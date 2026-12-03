@@ -59,7 +59,7 @@ Experience-dependent brain plasticity and rejection of hard-wired synapses were 
 - [Lei & Spradling, 2016, Science](https://pubmed.ncbi.nlm.nih.gov/26917595/) (PMID:26917595, DOI:10.1126/science.aad2156) — `primary_literature` / `supports_mechanism`: Landmark proof that mouse oocytes differentiate by receiving organelles and cytoplasm from sister 'nurselike' germline cyst cells via microtubule transport.
 
 ## Peat's Cited Sources
-- [[SRC-4202 - B (nd)]] (`explicitly_cited`, retrieval: `unretrievable`, fidelity: `unretrievable`, in [[authoritarians]]) — Adversarial citation (unverified quote): Peat attributes this statement to B. F. Skinner solely to attack it as an example of biomedical dogma, and no published Skinner source containing the quote could be located after web search.
+- [[SRC-4202 - Skinner (nd)]] (`explicitly_cited`, retrieval: `unretrievable`, fidelity: `unretrievable`, in [[authoritarians]]) — Adversarial citation (unverified quote): Peat attributes this statement to B. F. Skinner solely to attack it as an example of biomedical dogma, and no published Skinner source containing the quote could be located after web search.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions

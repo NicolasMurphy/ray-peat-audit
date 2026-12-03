@@ -67,10 +67,10 @@ Peat asserted this claim in 2006 (Wayback 2006-07-16), explicitly citing [Nanji 
 - [Hodson et al., 2020, Proc Nutr Soc](https://pubmed.ncbi.nlm.nih.gov/30942685/) (PMID:30942685, DOI:10.1017/S0029665119000569) — `primary_literature` / `refutes_phenomenon`: Human metabolic review confirming diets enriched in saturated fat increase liver fat accumulation more than unsaturated fat-enriched diets.
 
 ## Peat's Cited Sources
-- [[SRC-2267 - Unknown (1986)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[oils-in-context]])
+- [[SRC-2267 - Black (1986)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[oils-in-context]])
 - [[SRC-2359 - Nanji (1986)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
-- [[SRC-1603 - Unknown (1989)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturated-oils]])
-- [[SRC-1602 - Unknown (1994)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturated-oils]])
+- [[SRC-1603 - Nanji (1989)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturated-oils]])
+- [[SRC-1602 - Britton (1994)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturated-oils]])
 - [[SRC-2362 - Nanji (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
 - [[SRC-2360 - Nanji (1996)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
 - [[SRC-2021 - Nanji (1997)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[fats-degeneration3]])

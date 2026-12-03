@@ -47,10 +47,10 @@ tags:
 1. [[SRC-2168 - Abd-El-Aleem (2000)]] — Abd-El-Aleem (2000). Expression of nitric oxide synthase isoforms and arginase in normal human skin and chronic venous leg ulcers. The Journal of pathology.
 2. [[SRC-2175 - An (2013)]] — An (2013). The occurrence of warfarin-related nephropathy and effects on renal and patient outcomes in korean patients. PloS one.
 3. [[SRC-2169 - Asciutto (2010)]] — Asciutto (2010). Oestradiol levels in varicose vein blood of patients with and without pelvic vein incompetence (PVI): diagnostic implications. European journal of vascular and endovascular surgery : the official journal of the European Society for Vascular Surgery.
-4. [[SRC-2144 - Unknown (2003)]] — Unknown (2003). Diabetes Care August 2003 vol. 26 no. 8 2482-2483. Fenofibrate Monotherapy Induced Rhabdomyolysis. Barker BJ, Goodenough RR, Falko JM.
+4. [[SRC-2144 - Barker (2003)]] — Barker (2003). Diabetes Care August 2003 vol. 26 no. 8 2482-2483. Fenofibrate Monotherapy Induced Rhabdomyolysis. Barker BJ, Goodenough RR, Falko JM.
 5. [[SRC-2133 - Bell (2011)]] — Bell (2011). Aromatase deficiency confers paradoxical postischemic cardioprotection. Endocrinology.
 6. [[SRC-2145 - Brunmair (2004)]] — Brunmair (2004). Fenofibrate impairs rat mitochondrial function by inhibition of respiratory complex I. The Journal of pharmacology and experimental therapeutics.
-7. [[SRC-2140 - Unknown (2002)]] — Unknown (2002). Primary Diastolic Heart Failure, Chatterjee K. Am J Geriatr Cardiol.
+7. [[SRC-2140 - Chatterjee (2002)]] — Chatterjee (2002). Primary Diastolic Heart Failure, Chatterjee K. Am J Geriatr Cardiol.
 8. [[SRC-2134 - Cheng (1992)]] — Cheng (1992). Chronic estrogen alters contractile responsiveness to angiotensin II and norepinephrine in female rat aorta. European journal of pharmacology.
 9. [[SRC-2131 - Cheng (2012)]] — Cheng (2012). Frequency-dependent acceleration of cardiac repolarization by progesterone underlying its cardiac protection against drug-induced proarrhythmic effects in female rabbits. European journal of pharmacology.
 10. [[SRC-2170 - Ciardullo (2000)]] — Ciardullo (2000). High endogenous estradiol is associated with increased venous distensibility and clinical evidence of varicose veins in menopausal women. Journal of vascular surgery.
@@ -87,6 +87,6 @@ tags:
 41. [[SRC-2128 - Tsang (2009)]] — Tsang (2009). Testosterone-augmented contractile responses to alpha1- and beta1-adrenoceptor stimulation are associated with increased activities of RyR, SERCA, and NCX in the heart. American journal of physiology. Cell physiology.
 42. [[SRC-2137 - Tsygani (1982)]] — Tsygani (1982). [Effect of digoxin, strophanthin and isolanid on oxygen absorption, oxidative phosphorylation and the amount of cytochromes in the myocardial mitochondria and their ATPase activity]. Farmakologiia i toksikologiia.
 43. [[SRC-2143 - van (1998)]] — van (1998). A non-invasive selective assessment of type I fibre mitochondrial function using 31P NMR spectroscopy. Evidence for impaired oxidative phosphorylation rate in skeletal muscle in patients with chronic heart failure. European heart journal.
-44. [[SRC-2138 - Unknown (1941)]] — Unknown (1941). Withering W. An account of the foxglove and some of its medical uses, with practical remarks on dropsy, and other diseases. In Willins FA, K.
+44. [[SRC-2138 - Withering (1941)]] — Withering (1941). Withering W. An account of the foxglove and some of its medical uses, with practical remarks on dropsy, and other diseases. In Willins FA, K.
 45. [[SRC-2151 - Wu (2009)]] — Wu (2009). Rhabdomyolysis associated with fibrate therapy: review of 76 published cases and a new case report. European journal of clinical pharmacology.
 46. [[SRC-2154 - Unknown (2013)]] — Unknown (2013). Cardiovasc Res (2013) 97 (4): 676-685. Pressure-overload-induced heart failure induces a selective reduction in glucose oxidation at physiol.

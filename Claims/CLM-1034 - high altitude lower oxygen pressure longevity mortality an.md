@@ -62,8 +62,8 @@ Peat's 1999–2007 essay (Wayback 2007-10-18) drew directly on long-established 
 - [Berger et al., 2022, J Appl Physiol](https://pubmed.ncbi.nlm.nih.gov/35511718/) (PMID:35511718, DOI:10.1152/japplphysiol.00806.2021) — `primary_literature` / `qualifies_phenomenon`: Double-blind RCT at 4,559 m: acetazolamide raised PaO2 by 8.5 mmHg and reduced AMS scores, but HAPE incidence reduction (43% vs 67%) was not statistically significant.
 
 ## Peat's Cited Sources
-- [[SRC-4049 - F (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[altitude-mortality]])
-- [[SRC-4050 - F (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[altitude-mortality]])
+- [[SRC-4049 - Meerson (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[altitude-mortality]])
+- [[SRC-4050 - Meerson (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[altitude-mortality]])
 - [[SRC-4038 - Burton (1975)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[altitude-mortality]]) — 1975 paper indexed in PubMed with metadata only and paywalled without abstract; scored unretrievable.
 - [[SRC-4039 - Mortimer (1977)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[altitude-mortality]]) — Supports an ecological decline in male coronary heart disease mortality with altitude in New Mexico, but Peat omits the null finding in women and substitutes a CO2-retention mechanism for the authors' exercise-intensity hypothesis.
 - [[SRC-4044 - Zhaparov (1977)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[altitude-mortality]])

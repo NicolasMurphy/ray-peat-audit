@@ -90,7 +90,7 @@ tags:
 39. [[SRC-1006 - Martin (2002)]] — Martin (2002). A prospective, randomized comparison of thromboelastographic coagulation profile in patients receiving lactated Ringer's solution, 6% hetastarch in a balanced-saline vehicle, or 6% hetastarch in saline during major surgery. Journal of cardiothoracic and vascular anesthesia.
 40. [[SRC-0968 - Unknown (2008)]] — Unknown (2008). J Biol Chem. 2008 Jun 9. [Epub ahead of print] Pyruvate dehydrogenase complex activity controls metabolic and malignant phenotype in cancer.
 41. [[SRC-0987 - Miller (2007)]] — Miller (2007). Lactate treatment causes NF-kappaB activation and CD44 shedding in cultured trabecular meshwork cells. Investigative ophthalmology & visual science.
-42. [[SRC-1016 - Unknown (2008)]] — Unknown (2008). Eur J Pharmacol. 2008 Apr 12. [Epub ahead of print] Trehalose: A biophysics approach to modulate the inflammatory response during endotoxic.
+42. [[SRC-1016 - Minutoli (2008)]] — Minutoli (2008). Eur J Pharmacol. 2008 Apr 12. [Epub ahead of print] Trehalose: A biophysics approach to modulate the inflammatory response during endotoxic.
 43. [[SRC-0982 - Nagy (1985)]] — Nagy (1985). Blood-brain barrier impairment by low pH buffer perfusion via the internal carotid artery in rat. Acta neuropathologica.
 44. [[SRC-0988 - Nareika (2005)]] — Nareika (2005). Sodium lactate increases LPS-stimulated MMP and cytokine expression in U937 histiocytes by enhancing AP-1 and NF-kappaB transcriptional activities. Am J Physiol Endocrinol Metab.
 46. [[SRC-0993 - Norenberg (1987)]] — Norenberg (1987). Effects of lactic acid on astrocytes in primary culture. J Neuropathol Exp Neurol.

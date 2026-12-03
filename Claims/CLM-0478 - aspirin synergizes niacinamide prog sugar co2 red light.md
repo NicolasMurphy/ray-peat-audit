@@ -87,9 +87,9 @@ Peat asserted this claim in 2012–2013 after landmark long-term colorectal canc
 - [[SRC-0591 - Yang (2010)]] (`bibliography_inferred`, retrieval: `full_text`, fidelity: `extrapolates`, in [[cancer-disorder-energy]]) — Supports in vitro inhibition of cPLA2 phosphorylation and inflammatory/oxidative signaling by 632.8 nm red laser in Aβ-treated rat astrocytes, but provides no evidence on cancer therapy, circulating free fatty acids, or synergy with aspirin, niacinamide, progesterone, sugar, or CO2.
 - [[SRC-0589 - Kumar (2012)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[cancer-disorder-energy]]) — Supports a preclinical antineoplastic effect of intratumoral/oral aspirin in a murine T-cell lymphoma model, but does not measure free fatty acids or prostaglandins and provides zero evidence of clinical anticancer efficacy or synergy with niacinamide, progesterone, dietary sugar, CO2, or red light.
 - [[SRC-2289 - Komoriya (1978)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
-- [[SRC-2927 - Unknown (1980)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[prostate-cancer]])
+- [[SRC-2927 - Rolland (1980)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[prostate-cancer]])
 - [[SRC-1011 - Beynen (1982)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[lactate]])
-- [[SRC-2926 - Unknown (1988)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[prostate-cancer]])
+- [[SRC-2926 - Hubbard (1988)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[prostate-cancer]])
 - [[SRC-1732 - Kalkman (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[the-cancer-matrix]])
 - [[SRC-2290 - Massiera (2003)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
 - [[SRC-2291 - Tanaka (2003)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])

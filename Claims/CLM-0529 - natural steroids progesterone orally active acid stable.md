@@ -61,8 +61,8 @@ Poor oral potency of unmicronized progesterone was demonstrated clinically in 19
 
 ## Peat's Cited Sources
 - [[SRC-0740 - Hans (1942)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[progesterone-deceptions]]) — Vague author-year inline citation ('Hans Selye, 1942') with no bibliography entry; 1942 Selye papers lack PubMed abstracts and open full text (metadata_only), so Peat's claim about what Selye demonstrated for oral steroids cannot be directly verified from the cited text.
-- [[SRC-0742 - Unknown (1952)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[progesterone-deceptions]]) — 1952 French print monograph confirmed bibliographically only without digitized full text (metadata_only).
-- [[SRC-0741 - Unknown (1984)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[progesterone-deceptions]]) — 1984 magazine article (Science 84) confirmed bibliographically only (metadata_only); digitized full text unavailable to verify verbatim quotation or broader context.
+- [[SRC-0742 - Kehl (1952)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[progesterone-deceptions]]) — 1952 French print monograph confirmed bibliographically only without digitized full text (metadata_only).
+- [[SRC-0741 - Djerassi (1984)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[progesterone-deceptions]]) — 1984 magazine article (Science 84) confirmed bibliographically only (metadata_only); digitized full text unavailable to verify verbatim quotation or broader context.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions

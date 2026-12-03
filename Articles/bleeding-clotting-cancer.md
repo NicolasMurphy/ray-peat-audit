@@ -47,7 +47,7 @@ tags:
 1. [[SRC-2992 - Allen (1988)]] — Allen (1988). Relationships between the erythrocyte sedimentation rate, plasma proteins and viscosity, and leucocyte counts in thoroughbred racehorses. The Veterinary record.
 2. [[SRC-3032 - Antoniades (1976)]] — Antoniades (1976). Metabolic influences in experimental thrombosis. Annals of the New York Academy of Sciences.
 3. [[SRC-3033 - Assanelli (1997)]] — Assanelli (1997). [Circadian variation of sudden cardiac death in young people with and without coronary disease]. Cardiologia (Rome, Italy).
-4. [[SRC-3005 - Unknown (2002)]] — Unknown (2002). ; discussion 173-4. [HELLP syndrome and hemorrhagic gestosis] Botella Llusia J. In the year 1817, Charlotte daughter of Georges IV and princess of Wales, died on an unknown condition with uteroplacental hemorrhage and fetal death called at. An R Acad Nac Med (Madr).
+4. [[SRC-3005 - Botella Llusiá (2002)]] — Botella Llusiá (2002). ; discussion 173-4. [HELLP syndrome and hemorrhagic gestosis] Botella Llusia J. In the year 1817, Charlotte daughter of Georges IV and princess of Wales, died on an unknown condition with uteroplacental hemorrhage and fetal death called at. An R Acad Nac Med (Madr).
 5. [[SRC-3019 - Buchanan (1987)]] — Buchanan (1987). The basement membrane underlying the vascular endothelium is not thrombogenic: in vivo and in vitro studies with rabbit and human tissue. Thrombosis and haemostasis.
 6. [[SRC-1019 - Bundgaard (2003)]] — Bundgaard (2003). Epub 2002 Nov 21. Endotoxemia stimulates skeletal muscle Na+-K+-ATPase and raises blood lactate under aerobic conditions in humans. Am J Physiol Heart Circ Physiol.
 7. [[SRC-2981 - Chen (2001)]] — Chen (2001). Tissue factor--a receptor involved in the control of cellular properties, including angiogenesis. Thrombosis and haemostasis.
@@ -61,7 +61,7 @@ tags:
 15. [[SRC-2996 - Geor (1994)]] — Geor (1994). Hemorheologic alterations induced by incremental treadmill exercise in thoroughbreds. American journal of veterinary research.
 16. [[SRC-3022 - Gmoshinski (1995)]] — Gmoshinski (1995). [Effects of dietary fat on permeability of the protective intestinal barrier to macromolecules in experimental anaphylaxis]. Voprosy pitaniia.
 17. [[SRC-3023 - Unknown (nd)]] — Unknown (n.d.). macromolecules in experimental anaphylaxis][Article in Russian].
-18. [[SRC-3024 - Unknown (nd)]] — Unknown (n.d.). Gmoshinskii IV, Ermekpaeva RA, Lysikov IuA, Kulakova SN, Mazo VK, Morozov IA.
+18. [[SRC-3024 - Gmoshinskii (nd)]] — Gmoshinskii (n.d.). Gmoshinskii IV, Ermekpaeva RA, Lysikov IuA, Kulakova SN, Mazo VK, Morozov IA.
 19. [[SRC-3020 - Gorodeski (2000)]] — Gorodeski (2000). Calcium regulates estrogen increase in permeability of cultured CaSki epithelium by eNOS-dependent mechanism. American journal of physiology. Cell physiology.
 20. [[SRC-3014 - Hankins (2002)]] — Hankins (2002). Documentation of amniotic fluid embolism via lung histopathology. Fact or fiction?. The Journal of reproductive medicine.
 21. [[SRC-3000 - Heilmann (1990)]] — Heilmann (1990). [Hemodynamic and hemorheologic findings in patients with pregnancy-induced hypertension: comparison of pre-eclampsia and chronic hypertension]. Klinische Wochenschrift.

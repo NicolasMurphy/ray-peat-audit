@@ -39,7 +39,7 @@ tags:
 
 ## Bibliography
 5. [[SRC-4161 - Madsen (1984)]] — Madsen (1984). Rapid communication: whole blood serotonin and the type A behavior pattern. Psychosom Med.
-6. [[SRC-4158 - Unknown (2000)]] — Unknown (2000). Serra M, Pisu MG, Littera M, Papi G, Sanna E, Tuveri F, Usala L, Purdy RH, Biggio G. Social isolation-induced decreases in both the abundance of neuroactive steroids and GABA(A) receptor function in rat brain. J Neurochem.
+6. [[SRC-4158 - Serra (2000)]] — Serra (2000). Serra M, Pisu MG, Littera M, Papi G, Sanna E, Tuveri F, Usala L, Purdy RH, Biggio G. Social isolation-induced decreases in both the abundance of neuroactive steroids and GABA(A) receptor function in rat brain. J Neurochem.
 7. [[SRC-4154 - Buhot (2000)]] — Buhot (2000). Role of serotonin in memory impairment. Annals of medicine.
 15. [[SRC-0016 - Martin (1992)]] — Martin (1992). 5-HT3 receptor antagonists reverse helpless behaviour in rats. European journal of pharmacology.
 16. [[SRC-0017 - Edwards (1992)]] — Edwards (1992). Presynaptic serotonin mechanisms in rats subjected to inescapable shock. Neuropharmacology.

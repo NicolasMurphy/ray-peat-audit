@@ -61,8 +61,8 @@ Peat asserted this synthesis in leakiness (copyright 2006, Wayback 2007-12-29) a
 - [LeFort et al., 2024, Cell Mol Life Sci](https://pubmed.ncbi.nlm.nih.gov/38214802/) (PMID:38214802, DOI:10.1007/s00018-023-05061-7) — `primary_literature` / `supports_phenomenon`: Reviews how ethanol/oxidative stress and n-6-rich diets promote mitochondrial dysfunction, energy depletion, hepatocyte apoptosis, gut barrier dysfunction, and liver fibrosis.
 
 ## Peat's Cited Sources
-- [[SRC-3573 - L (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[leakiness]]) — Unspecified author-only mention of Polezhaev and Filatov with no bibliography entry or retrievable primary text (metadata_only).
-- [[SRC-3944 - D (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[cascara-energy-cancer-fda-laxative-abuse]]) — Author-only inline mention of D. N. Nasonov without citing a specific paper or monograph (metadata_only).
+- [[SRC-3573 - Polezhaev (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[leakiness]]) — Unspecified author-only mention of Polezhaev and Filatov with no bibliography entry or retrievable primary text (metadata_only).
+- [[SRC-3944 - Nasonov (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[cascara-energy-cancer-fda-laxative-abuse]]) — Author-only inline mention of D. N. Nasonov without citing a specific paper or monograph (metadata_only).
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions

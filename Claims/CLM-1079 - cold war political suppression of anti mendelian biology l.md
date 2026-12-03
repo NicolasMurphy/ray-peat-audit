@@ -56,7 +56,7 @@ Mainstream history of science documented Cold War ideological dynamics around Ly
 - [Borinskaya, Ermolaev & Kolchinsky, 2019, Genetics](https://pubmed.ncbi.nlm.nih.gov/31053614/) (PMID:31053614, DOI:10.1534/genetics.118.301413) — `primary_literature` / `context`: Historical review of the August 1948 VASKhNIL session where Stalin's regime politically abolished Mendelian genetics in the USSR.
 
 ## Peat's Cited Sources
-- [[SRC-4264 - C (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[physiology-texts-and-the-real-world]]) — Full text of Lindegren's 1966 book was not retrieved (metadata_only), so fidelity is scored unretrievable per protocol. Secondary academic summaries confirm Lindegren critiqued Western Mendelian dogmatism alongside Soviet Lysenkoism, though primary history-of-science scholarship refutes Peat's further leap that U.S./British political suppression imposed the Central Dogma.
+- [[SRC-4264 - Lindegren (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[physiology-texts-and-the-real-world]]) — Full text of Lindegren's 1966 book was not retrieved (metadata_only), so fidelity is scored unretrievable per protocol. Secondary academic summaries confirm Lindegren critiqued Western Mendelian dogmatism alongside Soviet Lysenkoism, though primary history-of-science scholarship refutes Peat's further leap that U.S./British political suppression imposed the Central Dogma.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions

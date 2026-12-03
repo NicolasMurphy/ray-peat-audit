@@ -60,8 +60,8 @@ Gelatin's triglyceride-lowering effect in rats ([Ratnayake et al., 1997, Br J Nu
 
 ## Peat's Cited Sources
 - [[SRC-1408 - Ratnayake (1997)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[glycemia]]) — Supports that dietary gelatin lowers serum triglycerides and cholesterol relative to casein in healthy rats, but does not measure lipolysis, insulin action, blood sugar, or clinical diabetes.
-- [[SRC-1222 - A (1871)]] (`explicitly_cited`, retrieval: `unretrievable`, fidelity: `unretrievable`, in [[gelatin]]) — 1871 French journal memoir is not indexed in PubMed or OpenAlex and primary text could not be retrieved to verify Peat's claim that Guerard documented successful gelatin treatment of diabetes.
-- [[SRC-1223 - H (1902)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[gelatin]]) — Only bibliographic archive metadata could be confirmed for Brat (1902); no abstract or primary text was retrieved to verify clinical diabetes efficacy.
+- [[SRC-1222 - Guerard (1871)]] (`explicitly_cited`, retrieval: `unretrievable`, fidelity: `unretrievable`, in [[gelatin]]) — 1871 French journal memoir is not indexed in PubMed or OpenAlex and primary text could not be retrieved to verify Peat's claim that Guerard documented successful gelatin treatment of diabetes.
+- [[SRC-1223 - Brat (1902)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[gelatin]]) — Only bibliographic archive metadata could be confirmed for Brat (1902); no abstract or primary text was retrieved to verify clinical diabetes efficacy.
 - [[SRC-1347 - Lezcano (2006)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[glucose-sucrose-diabetes]]) — Supports glycine protecting immune function and noting anti-glycation effects in diabetic rats (Peat slightly conflates glycation/AGEs with 'oxidative damage'), but does not test lipolysis inhibition, insulin sensitization, blood-glucose lowering, or serum triglycerides.
 
 ## Wording Variants & Adduced Evidence Occurrences

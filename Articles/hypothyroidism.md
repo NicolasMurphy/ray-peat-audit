@@ -52,7 +52,7 @@ tags:
 8. [[SRC-1286 - Ericson (1972)]] — Ericson (1972). TSH-induced release of 5-hydroxytryptamine and histamine rat thyroid mast cells. Endocrinology.
 9. [[SRC-1299 - Garc (2002)]] — Garc (2002). [Hypothyroidism concealed by Parkinson's disease]. Revista de neurologia.
 10. [[SRC-1290 - Heiman (2003)]] — Heiman (2003). Body composition of prolactin-, growth hormone, and thyrotropin-deficient Ames dwarf mice. Endocrine.
-11. [[SRC-1297 - Unknown (1975)]] — Unknown (1975). (Lancet. 1975 Nov 1;2(7940):845-8.. Triiodothyronine and thyroid-stimulating hormone in protein-calorie malnutrition in infants. Ingenbleek.
+11. [[SRC-1297 - Ingenbleek (1975)]] — Ingenbleek (1975). (Lancet. 1975 Nov 1;2(7940):845-8.. Triiodothyronine and thyroid-stimulating hormone in protein-calorie malnutrition in infants. Ingenbleek.
 12. [[SRC-1279 - Ishii (1995)]] — Ishii (1995). Case report: thyrotropin-releasing hormone-induced myoclonus and tremor in a patient with Hashimoto's encephalopathy. The American journal of the medical sciences.
 13. [[SRC-1280 - Latinville (1985)]] — Latinville (1985). [Hashimoto's thyroiditis and myoclonic encephalopathy. Pathogenic hypothesis]. Revue neurologique.
 14. [[SRC-1303 - Liewendahl (1992)]] — Liewendahl (1992). Fatty acid-induced increase in serum dialyzable free thyroxine after physical exercise: implication for nonthyroidal illness. The Journal of clinical endocrinology and metabolism.

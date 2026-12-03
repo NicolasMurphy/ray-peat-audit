@@ -65,25 +65,25 @@ Although Peat's 1993–2006 emphasis on cytoskeletal sequestration of glycolytic
 
 ## Peat's Cited Sources
 - [[SRC-4102 - Unknown (1957)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[membranes]])
-- [[SRC-4100 - Unknown (1962)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[membranes]])
-- [[SRC-4101 - Unknown (1968)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[membranes]])
-- [[SRC-4099 - Unknown (1975)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[membranes]])
+- [[SRC-4100 - Nasonov (1962)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[membranes]])
+- [[SRC-4101 - Tasaki (1968)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[membranes]])
+- [[SRC-4099 - Cope (1975)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[membranes]])
 - [[SRC-4103 - Unknown (1978)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[membranes]])
 - [[SRC-4093 - Unknown (1979)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[membranes]])
-- [[SRC-4098 - Unknown (1979)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[membranes]])
-- [[SRC-4095 - Unknown (1982)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[membranes]])
-- [[SRC-4096 - Unknown (1984)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[membranes]])
-- [[SRC-4097 - Unknown (1984)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[membranes]])
+- [[SRC-4098 - Hazlewood (1979)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[membranes]])
+- [[SRC-4095 - Clegg (1982)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[membranes]])
+- [[SRC-4096 - Clegg (1984)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[membranes]])
+- [[SRC-4097 - Clegg (1984)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[membranes]])
 - [[SRC-3473 - Walter (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[phosphate-activation-aging]]) — Author-only inline mention ('Walter Drost-Hansen') without a specific bibliographic citation; passage-level fidelity cannot be audited.
-- [[SRC-3474 - M (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[phosphate-activation-aging]])
+- [[SRC-3474 - Thomson (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[phosphate-activation-aging]])
 - [[SRC-4194 - Sidney (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[howdoyouknow]])
 - [[SRC-4195 - Mae-Wan (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[howdoyouknow]])
 - [[SRC-4196 - Fritz (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[howdoyouknow]])
 - [[SRC-2474 - Oparin (1940)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[alzheimers2]]) — Uncertain inline memory attribution ('Oparin, I think') with no specific ~1940 publication cited; fidelity cannot be verified.
 - [[SRC-3472 - Wiggins (1973)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[phosphate-activation-aging]]) — Supports Peat's specific inline statement that Wiggins (1973) observed preferential K+ over Na+ partitioning in surface water of inorganic silica gel, but extrapolates from a non-living silica-gel physical model to claim living cell water undergoes global phase transitions that desorb glycolytic enzymes and act as an analog epigenetic control system.
-- [[SRC-2472 - Unknown (1994)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[alzheimers2]]) — Edited academic book confirmed bibliographically (metadata_only); full text not retrieved, so specific claims regarding enzyme-RNA binding and cell-water phase transitions cannot be audited directly.
-- [[SRC-2444 - Unknown (1995)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[alzheimers2]]) — Demonstrates post-transcriptional stabilization of liver GAPDH mRNA during iron deficiency—explicitly noting intracellular localization did NOT change—and does not support Peat's thesis that glycolytic enzymes adsorb/desorb globally via cell-water phase transitions to form an analog epigenetic control system.
-- [[SRC-2473 - T (1995)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[alzheimers2]]) — 2-page 1995 commentary indexed on PubMed (PMID 7568417) without an abstract or retrievable full text (metadata_only); cannot verify passage-level fidelity.
+- [[SRC-2472 - Belasco (1994)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[alzheimers2]]) — Edited academic book confirmed bibliographically (metadata_only); full text not retrieved, so specific claims regarding enzyme-RNA binding and cell-water phase transitions cannot be audited directly.
+- [[SRC-2444 - Quail (1995)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[alzheimers2]]) — Demonstrates post-transcriptional stabilization of liver GAPDH mRNA during iron deficiency—explicitly noting intracellular localization did NOT change—and does not support Peat's thesis that glycolytic enzymes adsorb/desorb globally via cell-water phase transitions to form an analog epigenetic control system.
+- [[SRC-2473 - Henics (1995)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[alzheimers2]]) — 2-page 1995 commentary indexed on PubMed (PMID 7568417) without an abstract or retrievable full text (metadata_only); cannot verify passage-level fidelity.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
