@@ -4,17 +4,17 @@ claim_id: CLM-0655
 claim_tier: thesis
 claim_type: clinical_outcome
 biological_context: mammalian_general
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
+verification_status: verified
+phenomenon_status: partially_confirmed
+mechanism_status: partially_right
+own_source_contradicts: "no"
 own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+evidence_scope: human_rct_or_regulator
+confidence: high
+timing_vs_field: divergent_no_consensus
 first_asserted_date: 1999–2006
 date_precision: date_range
-field_first_primary_year: null
+field_first_primary_year: 2001
 field_consensus_year: null
 citation_rollup: mixed
 article_count: 6
@@ -38,24 +38,52 @@ tags:
 - **Proposed Mechanism:** Thyroid hormone deficiency impairs basal oxygen consumption via the same cellular respiratory enzyme system (cytochrome c oxidase) implicated by Warburg in cancer.
 - **First Asserted:** `1999–2006` (date_range) — Earliest Wayback verified in coronaryprogesterone (latest ref: 1999, copyright: 2006, Wayback: 2006-06-07); also asserted in 5 other article(s).
 - **Citation Status:** `mixed` (14 Peat-cited source(s) across 6 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `partially_right` | **Timing vs. Field:** `divergent_no_consensus`
+- **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
+
+## Verdict Analysis
+### Phenomenon
+Clinical endocrinology confirms the broad multisystem manifestations and cardiovascular prognostic impact of overt hypothyroidism, while refuting Broda Barnes's sweeping unification of hypothyroidism as a primary driver of cancer and emphysema. Confirmed clinical elements: untreated overt hypothyroidism produces a well-characterized multisystem syndrome encompassing fatigue, cold intolerance, dry skin/hair abnormalities, weight gain/myxedema, carotenemia, anemia, infertility/miscarriage, neuropsychiatric/cognitive dysfunction, and dyslipidemia ([Chaker et al., 2017, Lancet](https://pubmed.ncbi.nlm.nih.gov/28336049/); [FDA Levothyroxine Label, NDA021116](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=021116)). Meta-analyses associate overt hypothyroidism with modestly higher all-cause mortality in elderly cohorts (RR 1.10; overall hypothyroidism RR 1.26; [Tsai et al., 2020, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/31829418/)), worse all-cause and cardiac mortality in heart failure (RR 1.44 and 1.37; [Ning et al., 2015, Medicine (Baltimore)](https://pubmed.ncbi.nlm.nih.gov/26222845/)), and elevated cardiovascular mortality in high-risk clinical settings (OR 2.73; [Gatta et al., 2026, Endocrine](https://pubmed.ncbi.nlm.nih.gov/42603211/)), though thyroid hormone therapy does not lower mortality in older adults with subclinical hypothyroidism ([Peng et al., 2021, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/33107557/)). An 18-year Taiwanese population cohort also reported a bidirectional observational link between hypothyroidism and incident tuberculosis (aHR 2.91; [Cheng et al., 2022, Front Med (Lausanne)](https://pubmed.ncbi.nlm.nih.gov/35903317/)), though second-line antitubercular drugs also induce hypothyroidism in ~17% of MDR-TB patients ([Quiroz-Aldave et al., 2024, Expert Rev Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/38258451/)). Refuted elements: large systematic reviews disprove hypothyroidism as a general cancer driver—*hyperthyroidism* (not hypothyroidism) associates with higher breast (RR 1.20) and prostate (RR 1.35) cancer risks, while hypothyroidism shows no general excess of solid malignancies ([Tran et al., 2020, Endocr Relat Cancer](https://pubmed.ncbi.nlm.nih.gov/32045361/)) and neutral-to-lower breast cancer risk (OR 0.90 overall; OR 0.93 in Europe; [Wang et al., 2020, BMC Cancer](https://pubmed.ncbi.nlm.nih.gov/32762667/)). Nor is hypothyroidism a recognized cause of emphysema.
+
+### Proposed Mechanism
+Peat's mechanism is partially right regarding thyroid mitochondrial regulation, but wrong in conflating it with Otto Warburg's cancer-origin hypothesis. Triiodothyronine (T3) truly regulates basal oxygen consumption, mitochondrial biogenesis, oxidative phosphorylation coupling, and electron-transport complexes (including cytochrome c oxidase) via coordinated nuclear thyroid-receptor transcription and the mitochondrial matrix T3 receptor p43 ([Wrutniak-Cabello et al., 2001, J Mol Endocrinol](https://pubmed.ncbi.nlm.nih.gov/11174855/); [Yehuda-Shnaidman et al., 2014, Endocr Rev](https://pubmed.ncbi.nlm.nih.gov/23970761/); [Lanni et al., 2016, Compr Physiol](https://pubmed.ncbi.nlm.nih.gov/27783852/)). However, modern cancer metabolism has definitively rejected Warburg's original assumption that aerobic glycolysis proves irreversible damage to mitochondrial respiration or cytochrome c oxidase: most tumors maintain functional mitochondrial oxidative phosphorylation alongside oncogene-driven glycolytic reprogramming ([Koppenol et al., 2011, Nat Rev Cancer](https://pubmed.ncbi.nlm.nih.gov/21508971/)). (Note also that Peat's Barnes/Warburg/McGavack historical citations lacked retrievable abstracts or full texts, so verification rests on modern primary and meta-analytic literature.)
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `2001` | **Mainstream / Regulatory Consensus:** `N/A`
+
+The classical multisystem syndrome of overt hypothyroidism and thyroid hormone's control of basal oxygen consumption were textbook medicine long before Peat's 1999–2006 articles, with molecular nuclear/mitochondrial T3 pathways synthesized by [Wrutniak-Cabello et al., 2001, J Mol Endocrinol](https://pubmed.ncbi.nlm.nih.gov/11174855/). However, Peat's overarching synthesis—adopting Broda Barnes's thesis that hypothyroidism universally drives premature death from tuberculosis, heart attacks, cancer, and emphysema via Warburg's respiratory cancer defect—remains outside modern endocrine and oncology consensus ([Koppenol et al., 2011, Nat Rev Cancer](https://pubmed.ncbi.nlm.nih.gov/21508971/); [Tran et al., 2020, Endocr Relat Cancer](https://pubmed.ncbi.nlm.nih.gov/32045361/)).
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Wrutniak-Cabello et al., 2001, J Mol Endocrinol](https://pubmed.ncbi.nlm.nih.gov/11174855/) (PMID:11174855, DOI:10.1677/jme.0.0260067) — `primary_literature` / `supports_mechanism`: Reviews nuclear and direct mitochondrial (p43) T3 regulation of mitochondrial transcription, biogenesis, and oxygen consumption.
+- [Koppenol et al., 2011, Nat Rev Cancer](https://pubmed.ncbi.nlm.nih.gov/21508971/) (PMID:21508971, DOI:10.1038/nrc3038) — `primary_literature` / `refutes_mechanism`: Demonstrates that the Warburg effect reflects dysregulated glycolysis rather than irreversible damage to mitochondrial respiration or cytochrome c oxidase.
+- [Yehuda-Shnaidman et al., 2014, Endocr Rev](https://pubmed.ncbi.nlm.nih.gov/23970761/) (PMID:23970761, DOI:10.1210/er.2013-1006) — `primary_literature` / `supports_mechanism`: Reviews thyroid hormone modulation of mitochondrial OXPHOS coupling, energy expenditure, and thermogenesis.
+- [Ning et al., 2015, Medicine (Baltimore)](https://pubmed.ncbi.nlm.nih.gov/26222845/) (PMID:26222845, DOI:10.1097/MD.0000000000001159) — `systematic_review_or_meta` / `supports_phenomenon`: Meta-analysis of 13 heart-failure studies showing hypothyroidism associated with higher all-cause mortality (RR 1.44) and cardiac death/hospitalization (RR 1.37).
+- [Lanni et al., 2016, Compr Physiol](https://pubmed.ncbi.nlm.nih.gov/27783852/) (PMID:27783852, DOI:10.1002/cphy.c150019) — `primary_literature` / `supports_mechanism`: Comprehensive physiological synthesis of genomic and nongenomic mitochondrial actions of thyroid hormones.
+- [Chaker et al., 2017, Lancet](https://pubmed.ncbi.nlm.nih.gov/28336049/) (PMID:28336049, DOI:10.1016/S0140-6736(17)30703-1) — `primary_literature` / `supports_phenomenon`: Authoritative Lancet Seminar establishing classic multisystem clinical manifestations and potentially fatal consequences of untreated overt hypothyroidism.
+- [Tsai et al., 2020, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/31829418/) (PMID:31829418, DOI:10.1210/clinem/dgz186) — `systematic_review_or_meta` / `qualifies_phenomenon`: Meta-analysis of 27 cohorts (1.11M older adults): overt hypothyroidism linked to modest all-cause mortality rise (RR 1.10; overall RR 1.26) but no significant CV mortality difference (RR 1.10, 95% CI 0.84-1.43).
+- [Tran et al., 2020, Endocr Relat Cancer](https://pubmed.ncbi.nlm.nih.gov/32045361/) (PMID:32045361, DOI:10.1530/ERC-19-0417) — `systematic_review_or_meta` / `refutes_phenomenon`: Systematic review/meta-analysis of 20 studies: hyperthyroidism—not hypothyroidism—associated with increased breast and prostate cancers; no broad solid-cancer excess in hypothyroidism.
+- [Wang et al., 2020, BMC Cancer](https://pubmed.ncbi.nlm.nih.gov/32762667/) (PMID:32762667, DOI:10.1186/s12885-020-07230-4) — `systematic_review_or_meta` / `refutes_phenomenon`: Meta-analysis of 19 studies showing hypothyroidism does not raise breast cancer risk (OR 0.90) and associates with slightly lower risk in European populations (OR 0.93).
+- [Peng et al., 2021, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/33107557/) (PMID:33107557, DOI:10.1210/clinem/dgaa777) — `systematic_review_or_meta` / `qualifies_phenomenon`: Meta-analysis (21,055 adults): thyroid hormone therapy in subclinical hypothyroidism showed no mortality benefit overall or in adults >=65-70 y, with benefit only in <65-70 y subgroup.
+- [Cheng et al., 2022, Front Med (Lausanne)](https://pubmed.ncbi.nlm.nih.gov/35903317/) (PMID:35903317, DOI:10.3389/fmed.2022.900858) — `primary_literature` / `supports_phenomenon`: 18-year Taiwanese nationwide cohort showing bidirectional association between hypothyroidism and incident TB (aHR 2.91 for TB in hypothyroidism; aHR 2.01 for hypothyroidism in TB).
+- [Quiroz-Aldave et al., 2024, Expert Rev Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/38258451/) (PMID:38258451, DOI:10.1080/17446651.2024.2307525) — `primary_literature` / `qualifies_phenomenon`: Reviews antitubercular drug-induced hypothyroidism occurring in ~17% of MDR-TB patients, highlighting confounding/bidirectionality.
+- [FDA Levothyroxine Label, NDA021116](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=021116) — `regulator_document` / `context`: FDA prescribing information establishing levothyroxine nuclear-receptor mechanism, clinical indications for hypothyroidism, and cardiac/bone overtreatment warnings.
+- [Gatta et al., 2026, Endocrine](https://pubmed.ncbi.nlm.nih.gov/42603211/) (PMID:42603211, DOI:10.1007/s12020-026-04745-x) — `systematic_review_or_meta` / `qualifies_phenomenon`: Meta-analysis finding hypothyroidism associated with higher CV mortality in clinical/high-risk cohorts (OR 2.73) without significant excess incident CV events (OR 0.92).
 
 ## Peat's Cited Sources
-- [[SRC-2179 - Unknown (1938)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cholesterol-longevity]])
+- [[SRC-2179 - Unknown (1938)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[cholesterol-longevity]])
 - [[SRC-3532 - Rivlin (1969)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[rosacea-inflammation-aging]])
 - [[SRC-1246 - Unknown (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[thyroid]])
-- [[SRC-1247 - Novitzky (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[thyroid]])
+- [[SRC-1247 - Novitzky (1996)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[thyroid]])
 - [[SRC-1248 - Novik (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[thyroid]])
 - [[SRC-1249 - Novitzky (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[thyroid]])
 - [[SRC-1250 - Unknown (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[thyroid]])
 - [[SRC-3571 - Gupta (2005)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[rosacea-inflammation-aging]])
-- [[SRC-0625 - Broda (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[coronaryprogesterone]])
-- [[SRC-1242 - Broda (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[thyroid]])
-- [[SRC-1243 - Otto (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[thyroid]])
-- [[SRC-1244 - Broda (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[thyroid]])
-- [[SRC-1245 - Unknown (1951)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[thyroid]])
-- [[SRC-3626 - Polezhaev (1991)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[autonomic-systems]])
+- [[SRC-0625 - Broda (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[coronaryprogesterone]]) — No specific publication cited by Peat, and Broda Barnes's indexed clinical/pathological articles (PMIDs 13796871, 4720848, 4594123) have metadata only on PubMed without retrievable abstracts or open full text.
+- [[SRC-1242 - Broda (nd)]] (`explicitly_cited`, retrieval: `unretrievable`, fidelity: `unretrievable`, in [[thyroid]]) — Uncited 1930s University of Chicago PhD research could not be retrieved in abstract or full-text form from PubMed or open academic archives.
+- [[SRC-1243 - Otto (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[thyroid]]) — No specific Warburg paper was formally cited; Warburg (1956, Science, PMID 13298683) is metadata-only in PubMed without an open abstract/full text (Warburg's respiratory-defect hypothesis vs modern cancer biology and thyroid cytochrome c oxidase regulation are audited independently via modern primary literature in CLM-0655).
+- [[SRC-1244 - Broda (nd)]] (`explicitly_cited`, retrieval: `unretrievable`, fidelity: `unretrievable`, in [[thyroid]]) — No specific citation was given and no retrievable primary paper or abstract documenting rabbit thyroidectomy atherosclerosis experiments by Broda Barnes was found in PubMed or open archives.
+- [[SRC-1245 - Unknown (1951)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[thyroid]]) — 1951 print monograph (McGavack, The Thyroid, Mosby) verified bibliographically only; full text could not be retrieved to audit specific chapter claims.
+- [[SRC-3626 - Polezhaev (1991)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `tangential`, in [[autonomic-systems]]) — Examined neuronal protein-synthesis normalization after hypoxia using hypertonic 10% NaCl and rat brain RNA extracts; entirely unrelated to hypothyroidism, cytochrome c oxidase, atherosclerosis, infectious mortality, or cancer.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
@@ -125,3 +153,11 @@ tags:
 #### [[tissue-destruction]] (¶31, `asserted_bare`)
 > Besides many people whose arthritis improved with only thyroid supplementation, I have seen 30 people use one or more of these other natural hormones for various types of arthritis, usually with a topical application.
 - *Attribution note:* Peat's personal observational report.
+
+## Verification Search Log
+- `pubmed_search.py`: `Chaker[Author] AND hypothyroidism AND Lancet[Journal]` → Retrieved Chaker et al. (2017, Lancet) Seminar on hypothyroidism clinical spectrum.
+- `pubmed_search.py`: `Koppenol[Author] AND Warburg AND "cancer cells" AND 2011[dp]` → Retrieved Koppenol et al. (2011, Nat Rev Cancer) refuting irreversible respiratory-damage interpretation of the Warburg effect.
+- `pubmed_search.py`: `Tran[Author] AND hypothyroidism AND cancer AND meta-analysis` → Retrieved Tran et al. (2020) meta-analysis refuting hypothyroidism as a general solid-cancer driver.
+- `pubmed_search.py`: `Tsai[Author] AND hypothyroidism AND mortality AND meta-analysis` → Retrieved Tsai et al. (2020, JCEM) meta-analysis of 1.11M older adults on hypothyroidism and mortality.
+- `pubmed_search.py`: `hypothyroidism AND "tuberculosis" AND cohort AND risk AND (Taiwan OR population)` → Retrieved Cheng et al. (2022) 18-year nationwide cohort on bidirectional TB-hypothyroidism association.
+- `openfda_search.py`: `openfda.generic_name:"LEVOTHYROXINE SODIUM"` → Retrieved FDA levothyroxine label (NDA021116) on indications, nuclear-receptor mechanism, and toxicity warnings.

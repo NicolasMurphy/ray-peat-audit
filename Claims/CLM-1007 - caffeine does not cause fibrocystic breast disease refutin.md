@@ -4,18 +4,18 @@ claim_id: CLM-1007
 claim_tier: thesis
 claim_type: clinical_outcome
 biological_context: human_clinical
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
-own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+verification_status: verified
+phenomenon_status: partially_confirmed
+mechanism_status: wrong_mechanism
+own_source_contradicts: contradicts_mechanism
+own_source_contradiction_count: 2
+evidence_scope: human_rct_or_regulator
+confidence: high
+timing_vs_field: citing_established
 first_asserted_date: 2000–2006
 date_precision: date_range
-field_first_primary_year: null
-field_consensus_year: null
+field_first_primary_year: 1982
+field_consensus_year: 1986
 citation_rollup: mixed
 article_count: 1
 cited_source_count: 8
@@ -33,18 +33,47 @@ tags:
 - **Proposed Mechanism:** Estrogen lowers cyclic AMP and drives breast cell proliferation, whereas caffeine (like progesterone and other growth-inhibiting agents) elevates cyclic AMP to inhibit cancer cell multiplication and promote normal mammary lobulo-alveolar differentiation.
 - **First Asserted:** `2000–2006` (date_range) — Earliest Wayback verified in caffeine (latest ref: 2000, copyright: 2006, Wayback: 2006-08-10).
 - **Citation Status:** `mixed` (8 Peat-cited source(s) across 1 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `wrong_mechanism` | **Timing vs. Field:** `citing_established`
+- **Own Cited Source Contradicts Claim:** `contradicts_mechanism` (`2` contradicting source(s)) — Two of Peat's own cited mouse mammary studies directly contradict his proposed direct breast-cell cAMP/progesterone-like differentiation mechanism: [SRC-3826] VanderPloeg et al. (1992, PMID 1625188) tested local mammary caffeine implants and 100 uM organ-culture exposure and found zero direct effect, explicitly ruling out a direct action of caffeine on the mammary gland; and [SRC-3827] Welsch & VanderPloeg (1994, PMID 7884647) demonstrated (in the portion of the abstract omitted from Peat's ref 10 quote) that caffeine enhanced murine mammary lobulo-alveolar development via elevated systemic corticosterone (p < 0.001), not direct cAMP elevation. (Note: J. P. Minton [SRC-3828] is an explicit adversarial citation accurately characterized by Peat and is not counted as an own-source contradiction.)
+
+## Verdict Analysis
+### Phenomenon
+Peat is right on the negative clinical claim—caffeine does **not** cause fibrocystic breast disease—and right that oral caffeine reduced benign and malignant mammary tumors in several rodent models, but his positive clinical claim that caffeine protects against human benign and malignant breast disease is overstated. J. P. Minton's widely publicized uncontrolled Ohio State series claimed methylxanthines elevated breast cAMP to cause fibrocystic breast disease and that abstention cured >82% of patients ([Minton et al., 1979, Surgery](https://pubmed.ncbi.nlm.nih.gov/222001/); [Minton et al., 1981, Surgery](https://pubmed.ncbi.nlm.nih.gov/7256542/)). Despite one positive hospital case-control study ([Boyle et al., 1984, J Natl Cancer Inst](https://pubmed.ncbi.nlm.nih.gov/6585579/)), rigorous controlled studies refuted Minton: a randomized trial of caffeine restriction (n=158) found no baseline link between caffeine intake and breast nodularity and no clinically meaningful mammographic or clinical benefit ([Ernster et al., 1982, Surgery](https://pubmed.ncbi.nlm.nih.gov/7058508/)), a large case-control study of 854 histologically confirmed benign breast disease cases and 1,478 matched controls found **no association and no dose-response** ([Lubin et al., 1985, JAMA](https://pubmed.ncbi.nlm.nih.gov/3981766/)), and critical clinical review concluded caffeine avoidance is unwarranted ([Levinson & Dunn, 1986, Arch Intern Med](https://pubmed.ncbi.nlm.nih.gov/3530165/)). However, while oral caffeine inhibited rat mammary cysts, fibroadenomas, and DES-induced cancers ([Petrek et al., 1985, Cancer](https://pubmed.ncbi.nlm.nih.gov/4027928/); [Wolfrom et al., 1991, Breast Cancer Res Treat](https://pubmed.ncbi.nlm.nih.gov/1777646/)), human epidemiology does **not** show caffeine protects against benign breast disease, and large meta-analyses find **null overall protection from caffeine intake** for human breast cancer (RR = 0.99, p = 0.73 across 37 studies, 59,018 cases; [Jiang et al., 2013, Gynecol Oncol](https://pubmed.ncbi.nlm.nih.gov/23535278/)), with only modest (~4–10%) inverse associations for whole *coffee* intake confined mainly to postmenopausal or ER-negative subgroups ([Li et al., 2013, PLoS One](https://pubmed.ncbi.nlm.nih.gov/23308117/); [Lafranconi et al., 2018, Nutrients](https://pubmed.ncbi.nlm.nih.gov/29360766/); [Wang et al., 2021, Public Health Nutr](https://pubmed.ncbi.nlm.nih.gov/34311801/)).
+
+### Proposed Mechanism
+Peat's proposed mechanism—that dietary caffeine acts directly on breast epithelial cells to elevate intracellular cyclic AMP (paralleling progesterone to oppose estrogen) and thereby inhibit cancer multiplication while promoting normal mammary lobulo-alveolar differentiation—is refuted both by modern caffeine pharmacology and **directly by two of Peat's own cited mouse studies**. First, at physiologically achievable human plasma concentrations from dietary intake (10–50 uM), caffeine acts predominantly as a competitive **adenosine A1/A2A receptor antagonist**, whereas phosphodiesterase inhibition capable of raising intracellular cAMP requires toxic millimolar concentrations (~20–100x higher; [Fredholm et al., 1999, Pharmacol Rev](https://pubmed.ncbi.nlm.nih.gov/10049999/)). Second, Peat's own bibliography ref 9 ([VanderPloeg et al., 1992, J Environ Pathol Toxicol Oncol](https://pubmed.ncbi.nlm.nih.gov/1625188/)) directly tested local mammary Elvax-40P caffeine implants and 100 uM caffeine in whole mouse mammary organ cultures and found **zero stimulatory effect**, explicitly ruling out a direct mammary-gland action. Third, Peat's own bibliography ref 10 ([Welsch & VanderPloeg, 1994, J Environ Pathol Toxicol Oncol](https://pubmed.ncbi.nlm.nih.gov/7884647/))—whose abstract Peat truncated before the conclusion—demonstrated that oral caffeine's enhancement of murine mammary lobulo-alveolar differentiation was mediated by **elevated systemic corticosterone** (p < 0.001), a glucocorticoid stress hormone rather than a direct cAMP/progesterone-mimetic effect.
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `1982` | **Mainstream / Regulatory Consensus:** `1986`
+
+The confirmed clinical pillar of CLM-1007—that caffeine does not cause fibrocystic breast disease, refuting Minton's 1979/1981 claims—was already established by randomized trial, large case-control epidemiology, and critical clinical review between 1982 and 1986 ([Ernster et al., 1982, Surgery](https://pubmed.ncbi.nlm.nih.gov/7058508/); [Lubin et al., 1985, JAMA](https://pubmed.ncbi.nlm.nih.gov/3981766/); [Levinson & Dunn, 1986, Arch Intern Med](https://pubmed.ncbi.nlm.nih.gov/3530165/)), 14–20 years before Peat's 2000–2006 essay (Wayback 2006-08-10). Likewise, the rodent mammary studies he cited (1985–1994) and Fredholm's 1999 adenosine-receptor pharmacology contradicting his cAMP mechanism all predated his essay.
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Minton et al., 1979, Surgery](https://pubmed.ncbi.nlm.nih.gov/222001/) (PMID:222001) — `primary_literature` / `context`: Adversarial target cited by Peat: Minton's original uncontrolled claim linking methylxanthines and elevated breast tissue cAMP to fibrocystic breast disease.
+- [Minton et al., 1981, Surgery](https://pubmed.ncbi.nlm.nih.gov/7256542/) (PMID:7256542) — `primary_literature` / `context`: Follow-up Ohio State uncontrolled series claiming 82.5% complete resolution and 15% improvement of fibrocystic disease after methylxanthine abstention.
+- [Ernster et al., 1982, Surgery](https://pubmed.ncbi.nlm.nih.gov/7058508/) (PMID:7058508) — `primary_literature` / `supports_phenomenon`: Randomized controlled trial (n=158) finding no baseline association between caffeine and breast nodularity and clinically negligible/unsupported mammographic effects of abstention.
+- [Boyle et al., 1984, J Natl Cancer Inst](https://pubmed.ncbi.nlm.nih.gov/6585579/) (PMID:6585579) — `primary_literature` / `qualifies_phenomenon`: Hospital case-control study (634 cases) reporting a positive association between caffeine intake and fibrocystic breast disease, illustrating early epidemiologic conflict.
+- [Lubin et al., 1985, JAMA](https://pubmed.ncbi.nlm.nih.gov/3981766/) (PMID:3981766) — `primary_literature` / `supports_phenomenon`: Large histologically verified case-control study (854 BBD cases, 1,478 controls) finding zero association or dose-response between coffee/methylxanthines and benign breast disease.
+- [Petrek et al., 1985, Cancer](https://pubmed.ncbi.nlm.nih.gov/4027928/) (PMID:4027928, DOI:10.1002/1097-0142(19851015)56:8<1977::aid-cncr2820560815>3.0.co;2-7) — `primary_literature` / `supports_phenomenon`: Rat study showing chronic oral caffeine inhibited DES-induced mammary cancer without lowering prolactin or causing weight loss.
+- [Levinson & Dunn, 1986, Arch Intern Med](https://pubmed.ncbi.nlm.nih.gov/3530165/) (PMID:3530165) — `primary_literature` / `supports_phenomenon`: Critical clinical review concluding evidence for caffeine causing fibrocystic breast disease is weak and physicians need not recommend caffeine avoidance.
+- [Wolfrom et al., 1991, Breast Cancer Res Treat](https://pubmed.ncbi.nlm.nih.gov/1777646/) (PMID:1777646, DOI:10.1007/BF01961163) — `primary_literature` / `supports_phenomenon`: Rat DMBA study showing oral caffeine inhibited benign mammary fibroadenomas and estrogen-induced mammary cysts.
+- [VanderPloeg et al., 1992, J Environ Pathol Toxicol Oncol](https://pubmed.ncbi.nlm.nih.gov/1625188/) (PMID:1625188) — `primary_literature` / `refutes_mechanism`: Peat's own cited source (SRC-3826): directly ruled out local/direct mammary gland action of caffeine via Elvax implants and 100 uM organ culture.
+- [Welsch & VanderPloeg, 1994, J Environ Pathol Toxicol Oncol](https://pubmed.ncbi.nlm.nih.gov/7884647/) (PMID:7884647) — `primary_literature` / `refutes_mechanism`: Peat's own cited source (SRC-3827): demonstrated caffeine's enhancement of murine mammary lobulo-alveolar development is mediated by elevated systemic corticosterone (p < 0.001).
+- [Fredholm et al., 1999, Pharmacol Rev](https://pubmed.ncbi.nlm.nih.gov/10049999/) (PMID:10049999) — `primary_literature` / `refutes_mechanism`: Landmark pharmacological review establishing physiological dietary caffeine acts via adenosine A1/A2A receptor antagonism, not cAMP-elevating PDE inhibition.
+- [Jiang et al., 2013, Gynecol Oncol](https://pubmed.ncbi.nlm.nih.gov/23535278/) (PMID:23535278, DOI:10.1016/j.ygyno.2013.03.014) — `systematic_review_or_meta` / `qualifies_phenomenon`: Dose-response meta-analysis of 37 studies (59,018 cases) finding null overall association for caffeine (RR 0.99, p=0.73) and coffee (RR 0.97, p=0.09), with weak postmenopausal protection (RR 0.94).
+- [Li et al., 2013, PLoS One](https://pubmed.ncbi.nlm.nih.gov/23308117/) (PMID:23308117, DOI:10.1371/journal.pone.0052681) — `systematic_review_or_meta` / `qualifies_phenomenon`: Meta-analysis (49,497 cases) finding borderline/null overall breast cancer association for coffee (RR 0.96, 95% CI 0.93-1.00) with inverse association limited to ER-negative subgroup.
+- [Lafranconi et al., 2018, Nutrients](https://pubmed.ncbi.nlm.nih.gov/29360766/) (PMID:29360766, DOI:10.3390/nu10020112) — `systematic_review_or_meta` / `qualifies_phenomenon`: Prospective cohort dose-response meta-analysis showing null overall association but a 10% risk reduction (RR 0.90) in postmenopausal women at 4 cups/day coffee.
+- [Wang et al., 2021, Public Health Nutr](https://pubmed.ncbi.nlm.nih.gov/34311801/) (PMID:34311801, DOI:10.1017/S1368980021000720) — `systematic_review_or_meta` / `qualifies_phenomenon`: Network meta-analysis of 45 studies (>3.3M participants) concluding coffee/tea does not lower overall postmenopausal breast cancer risk, only potentially ER-negative subtype.
 
 ## Peat's Cited Sources
 - [[SRC-3821 - Nagasawa (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[caffeine]])
-- [[SRC-3808 - Nagata (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[caffeine]])
-- [[SRC-3828 - J (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[caffeine]])
-- [[SRC-3820 - Petrek (1985)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[caffeine]])
-- [[SRC-3818 - VanderPloeg (1991)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[caffeine]])
-- [[SRC-3819 - Wolfrom (1991)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[caffeine]])
-- [[SRC-3826 - VanderPloeg (1992)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[caffeine]])
-- [[SRC-3827 - Welsch (1994)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[caffeine]])
+- [[SRC-3808 - Nagata (1998)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[caffeine]])
+- [[SRC-3828 - J (nd)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `supports`, in [[caffeine]]) — Adversarial citation: Peat explicitly cites J. P. Minton's Ohio State University articles in order to critique and refute them, and accurately characterizes Minton's published thesis (PMIDs 222001, 7256542) that methylxanthine/caffeine consumption elevates breast-tissue cAMP and causes fibrocystic breast disease.
+- [[SRC-3820 - Petrek (1985)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `supports`, in [[caffeine]]) — Accurately supports Peat's adduced claim that chronic caffeine ingestion inhibited DES/hormone-induced rat mammary cancer without altering prolactin or causing weight loss, though Petrek et al. did not test cAMP or human breast protection.
+- [[SRC-3818 - VanderPloeg (1991)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[caffeine]]) — Supports that oral caffeine reduced mammary tumor multiplicity and prolonged latency in estradiol-plus-progesterone-treated GR mice, but Peat extrapolates this rodent tumorigenesis model to human breast protection via a direct cAMP/progesterone-like opposition to estrogen (notably, progesterone co-treatment actually helped induce the tumors in this model).
+- [[SRC-3819 - Wolfrom (1991)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `supports`, in [[caffeine]]) — Supports Peat's adduced point that chronic oral caffeine inhibited benign mammary fibroadenomas and estrogen-induced mammary cysts in carcinogen-treated rats, though it does not demonstrate human clinical protection or a direct cAMP mechanism.
+- [[SRC-3826 - VanderPloeg (1992)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `contradicts/mechanism`, in [[caffeine]]) — Directly contradicts Peat's proposed mechanism in CLM-1007 that caffeine promotes normal mammary differentiation and opposes estrogen by directly elevating intracellular cyclic AMP in breast cells (paralleling progesterone): VanderPloeg et al. (1992) explicitly implanted caffeine directly into mouse mammary glands and exposed whole mammary organ cultures to 100 uM caffeine, observing zero direct effect and concluding that caffeine's enhancement of mammary lobulo-alveolar differentiation is NOT manifested via direct action on the mammary gland.
+- [[SRC-3827 - Welsch (1994)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `contradicts/mechanism`, in [[caffeine]]) — Directly contradicts Peat's proposed mechanism in CLM-1007 that caffeine enhances mammary lobulo-alveolar differentiation via direct breast-cell cAMP elevation mimicking progesterone: Welsch & VanderPloeg (1994) explicitly concluded (in both title and abstract, which Peat truncated before the conclusion) that caffeine enhanced murine mammary lobulo-alveolar development via increased systemic secretion of the glucocorticoid stress hormone corticosterone (p < 0.001), not a direct cAMP/progesterone-like action.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
@@ -57,3 +86,8 @@ tags:
 #### [[caffeine]] (¶8, `bibliography_inferred`)
 > Cystic breast disease is not caused by caffeine, in fact caffeines effects are likely to be protective; a variety of studies show that coffee, tea, and caffeine are protective against breast cancer.
 - *Attribution note:* Supported in bottom bibliography by refs 5, 6, 7, 8, and 13 on mammary tumors and breast-cancer-related hormones.
+
+## Verification Search Log
+- `pubmed_search.py`: `(caffeine[ti] OR methylxanthines[ti]) AND ("fibrocystic"[ti] OR "benign breast"[ti]) AND (Lubin[au] OR Boyle[au] OR Ernster[au] OR Allen[au] OR randomized[tiab] OR review[pt])` → Retrieved Ernster et al. 1982 RCT (PMID 7058508), Boyle et al. 1984 (PMID 6585579), Lubin et al. 1985 JAMA (PMID 3981766), and Levinson & Dunn 1986 (PMID 3530165).
+- `pubmed_search.py`: `(coffee[ti] OR caffeine[ti]) AND "breast cancer"[ti] AND ("meta-analysis"[pt] OR "umbrella"[ti])` → Retrieved Jiang et al. 2013 (PMID 23535278), Li et al. 2013 (PMID 23308117), Lafranconi et al. 2018 (PMID 29360766), and Wang et al. 2021 (PMID 34311801).
+- `pubmed_search.py`: `Fredholm[au] AND caffeine[ti] AND "Pharmacol Rev"[ta]` → Retrieved Fredholm et al. 1999 Pharmacol Rev (PMID 10049999) establishing adenosine-receptor vs PDE/cAMP pharmacology; own-source audit retrieved VanderPloeg 1992 (PMID 1625188) and Welsch 1994 (PMID 7884647).

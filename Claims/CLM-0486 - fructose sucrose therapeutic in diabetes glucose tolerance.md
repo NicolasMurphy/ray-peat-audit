@@ -4,17 +4,17 @@ claim_id: CLM-0486
 claim_tier: thesis
 claim_type: clinical_outcome
 biological_context: human_clinical
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
+verification_status: verified
+phenomenon_status: partially_confirmed
+mechanism_status: partially_right
+own_source_contradicts: "no"
 own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+evidence_scope: human_rct_or_regulator
+confidence: high
+timing_vs_field: divergent_no_consensus
 first_asserted_date: 1995–2007
 date_precision: date_range
-field_first_primary_year: null
+field_first_primary_year: 2000
 field_consensus_year: null
 citation_rollup: mixed
 article_count: 5
@@ -37,12 +37,36 @@ tags:
 - **Proposed Mechanism:** Fructose bypasses fatty-acid-inhibited steps in glycolysis and shifts cellular redox balance toward oxidation, catalyzing net hepatic glucose uptake and oxidation even when insulin secretion is compromised.
 - **First Asserted:** `1995–2007` (date_range) — Earliest Wayback verified in diabetes (latest ref: 1995, copyright: 2006, Wayback: 2007-12-29); also asserted in 4 other article(s).
 - **Citation Status:** `mixed` (22 Peat-cited source(s) across 5 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `partially_right` | **Timing vs. Field:** `divergent_no_consensus`
+- **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
+
+## Verdict Analysis
+### Phenomenon
+Modern controlled human trials sharply separate catalytic/isocaloric fructose physiology from Peat's overarching clinical thesis that large sucrose/fructose supplementation treats diabetes. Confirmed at low/isocaloric doses: small 'catalytic' doses of fructose (7.5 g co-ingested with 75 g glucose) reduce postprandial OGTT glucose AUC by 19% in healthy adults and 14% in adults with type 2 diabetes ([Moore et al., 2000, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/11134101/); [Moore et al., 2001, Diabetes Care](https://pubmed.ncbi.nlm.nih.gov/11679451/)); meta-analyses show catalytic doses (<=36 g/d) or energy-matched substitutions of fructose-containing foods (especially whole fruit) for other carbohydrates modestly lower HbA1c (−0.22% to −0.40%) without worsening fasting glucose ([Sievenpiper et al., 2012, Br J Nutr](https://pubmed.ncbi.nlm.nih.gov/22354959/); [Choo et al., 2018, BMJ](https://pubmed.ncbi.nlm.nih.gov/30463844/)). HOWEVER, Peat's clinical extrapolations are refuted: (1) adding excess/high-dose fructose or sucrose to diets worsens fasting insulin ([Choo et al., 2018, BMJ](https://pubmed.ncbi.nlm.nih.gov/30463844/)), drives hepatic de novo lipogenesis, visceral adiposity, dyslipidemia, and hepatic insulin resistance in controlled human trials ([Stanhope et al., 2009, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/19381015/); [Tappy & Le, 2010, Physiol Rev](https://pubmed.ncbi.nlm.nih.gov/20086073/)), and raises T2D risk by 26% in SSB cohort meta-analyses (310,819 participants; [Malik et al., 2010, Diabetes Care](https://pubmed.ncbi.nlm.nih.gov/20693348/)); (2) contrary to Peat's citation of Osuagwu & Madumere (2008), GC-MS quantification proves diabetics have SIGNIFICANTLY ELEVATED (not depleted) serum and urinary fructose (12.0 vs 8.1 umol/L, P<0.001) that falls when glycemia improves ([Kawasaki et al., 2002, Diabetes Care](https://pubmed.ncbi.nlm.nih.gov/11815509/)); and (3) both WHO ([WHO, 2015, Sugars Guideline](https://www.who.int/publications/i/item/9789241549028)) and the ADA ([Evert et al., 2019, Diabetes Care](https://pubmed.ncbi.nlm.nih.gov/31000505/)) recommend restricting free/added sugars and sugar-sweetened beverages rather than supplementing sucrose to treat diabetes.
+
+### Proposed Mechanism
+Peat's mechanism is partially right on the acute catalytic hepatic-uptake step but wrong on redox/oxidative fate and dose scaling. In hepatocytes, small catalytic quantities of fructose bypass insulin-dependent hexokinase and phosphofructokinase-1 via fructokinase to generate fructose-1-phosphate, which dissociates glucokinase from glucokinase regulatory protein (GKRP) and acutely increases net hepatic glucose uptake and glycogen synthesis even without extra insulin secretion ([Moore et al., 2000, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/11134101/); [Moore et al., 2001, Diabetes Care](https://pubmed.ncbi.nlm.nih.gov/11679451/)). However, fructose does NOT shift hepatic metabolism cleanly toward protective oxidative respiration: even catalytic 7.5 g doses in Moore et al. (2000, 2001) increased blood LACTATE responses by ~50% (P<0.05), and high dietary doses overwhelm unregulated hepatic fructolysis, driving de novo lipogenesis, hypertriglyceridemia, hyperuricemia, and hepatic insulin resistance ([Stanhope et al., 2009, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/19381015/); [Tappy & Le, 2010, Physiol Rev](https://pubmed.ncbi.nlm.nih.gov/20086073/)).
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `2000` | **Mainstream / Regulatory Consensus:** `N/A`
+
+Catalytic low-dose fructose enhancement of human OGTT glucose tolerance was published in 2000–2001 ([Moore et al., 2000, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/11134101/); [Moore et al., 2001, Diabetes Care](https://pubmed.ncbi.nlm.nih.gov/11679451/)) before Peat's earliest verified Wayback date (2007-12-29; range 1995–2007), while elevated diabetic serum fructose was already established by GC-MS in 2002 ([Kawasaki et al., 2002, Diabetes Care](https://pubmed.ncbi.nlm.nih.gov/11815509/)). Peat's contrarian clinical doctrine advocating substantial sucrose/fructose supplementation to alleviate diabetes and glycosuria has never been adopted by clinical endocrinology and directly conflicts with WHO (2015) and ADA (2019) dietary guidelines ([WHO, 2015, Sugars Guideline](https://www.who.int/publications/i/item/9789241549028); [Evert et al., 2019, Diabetes Care](https://pubmed.ncbi.nlm.nih.gov/31000505/)).
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Moore et al., 2000, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/11134101/) (PMID:11134101, DOI:10.1210/jcem.85.12.7053) — `primary_literature` / `supports_phenomenon`: 7.5 g catalytic fructose lowered 75-g OGTT glucose AUC by 19% in healthy adults (31% in poorest tolerance) without raising insulin, while raising blood lactate ~50%.
+- [Moore et al., 2001, Diabetes Care](https://pubmed.ncbi.nlm.nih.gov/11679451/) (PMID:11679451, DOI:10.2337/diacare.24.11.1882) — `primary_literature` / `supports_phenomenon`: 7.5 g catalytic fructose reduced OGTT glucose AUC by 14% in adults with type 2 diabetes without increasing insulin, while doubling incremental blood lactate AUC.
+- [Kawasaki et al., 2002, Diabetes Care](https://pubmed.ncbi.nlm.nih.gov/11815509/) (PMID:11815509, DOI:10.2337/diacare.25.2.353) — `primary_literature` / `refutes_phenomenon`: GC-MS isotope-dilution study proving diabetic patients have significantly HIGHER (12.0 vs 8.1 umol/L, P<0.001) serum and urinary fructose than controls, directly refuting depleted diabetic blood fructose.
+- [Stanhope et al., 2009, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/19381015/) (PMID:19381015, DOI:10.1172/JCI37385) — `primary_literature` / `refutes_phenomenon`: 10-week controlled human trial: 25%-energy fructose beverages (unlike glucose) increased visceral adiposity, hepatic DNL, atherogenic lipids, and fasting glycemia while decreasing insulin sensitivity.
+- [Tappy & Le, 2010, Physiol Rev](https://pubmed.ncbi.nlm.nih.gov/20086073/) (PMID:20086073, DOI:10.1152/physrev.00019.2009) — `primary_literature` / `qualifies_phenomenon`: Reviews hepatic fructose metabolism, concluding moderate intakes show no unequivocal harm whereas high fructose intakes induce dyslipidemia and impair hepatic insulin sensitivity via DNL/lipotoxicity.
+- [Malik et al., 2010, Diabetes Care](https://pubmed.ncbi.nlm.nih.gov/20693348/) (PMID:20693348, DOI:10.2337/dc10-1079) — `systematic_review_or_meta` / `refutes_phenomenon`: Meta-analysis of 310,819 participants linking high SSB consumption to 26% higher T2D risk (RR 1.26) and 20% higher metabolic syndrome risk.
+- [Sievenpiper et al., 2012, Br J Nutr](https://pubmed.ncbi.nlm.nih.gov/22354959/) (PMID:22354959, DOI:10.1017/S000711451200013X) — `systematic_review_or_meta` / `supports_phenomenon`: Meta-analysis of 6 short controlled trials (n=118) showing isoenergetic catalytic fructose (<=36 g/d) reduced HbA1c (-0.40%) and fasting glucose (-0.25 mmol/L) without harming lipids or uric acid.
+- [WHO, 2015, Sugars Guideline](https://www.who.int/publications/i/item/9789241549028) — `regulator_document` / `refutes_phenomenon`: World Health Organization Guideline: Sugars Intake for Adults and Children strongly recommending limiting free sugars to <10% of total energy intake.
+- [Choo et al., 2018, BMJ](https://pubmed.ncbi.nlm.nih.gov/30463844/) (PMID:30463844, DOI:10.1136/bmj.k4644) — `systematic_review_or_meta` / `qualifies_phenomenon`: Meta-analysis of 155 intervention comparisons (n=5,086): isocaloric substitution (especially fruit) reduced HbA1c (-0.22%), whereas excess-energy addition and ad libitum SSB/sugar arms worsened fasting insulin.
+- [Evert et al., 2019, Diabetes Care](https://pubmed.ncbi.nlm.nih.gov/31000505/) (PMID:31000505, DOI:10.2337/dci19-0014) — `regulator_document` / `refutes_phenomenon`: American Diabetes Association Nutrition Therapy Consensus Report recommending minimizing added sugars and avoiding sugar-sweetened beverages in diabetes management.
 
 ## Peat's Cited Sources
 - [[SRC-1366 - Simpson (1979)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
-- [[SRC-0641 - Macor (1990)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
+- [[SRC-0641 - Macor (1990)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[glycemia]])
 - [[SRC-1363 - Bantle (1993)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
 - [[SRC-1367 - Tappy (1993)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
 - [[SRC-1364 - Georgopoulos (2000)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
@@ -50,20 +74,20 @@ tags:
 - [[SRC-1310 - M (1857)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[glucose-sucrose-diabetes]])
 - [[SRC-1311 - Thomas (1857)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[glucose-sucrose-diabetes]])
 - [[SRC-1309 - Unknown (1858)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[glucose-sucrose-diabetes]])
-- [[SRC-0619 - P (1864)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[sugar-issues]])
-- [[SRC-0620 - Dr (1867)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[sugar-issues]])
-- [[SRC-0621 - E (1874)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[sugar-issues]])
-- [[SRC-1361 - Unknown (1947)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
-- [[SRC-1361 - Unknown (1947)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
+- [[SRC-0619 - P (1864)]] (`explicitly_cited`, retrieval: `unretrievable`, fidelity: `unretrievable`, in [[sugar-issues]]) — Peat supplies no journal, title, or primary citation for 'P. A. Piorry (1864)' and no primary digitized text or PubMed record could be retrieved.
+- [[SRC-0620 - Dr (1867)]] (`explicitly_cited`, retrieval: `unretrievable`, fidelity: `unretrievable`, in [[sugar-issues]]) — Peat cites 'Dr. William Budd (1867)' without bibliographic details (likely a date typo for his 1857/1858 Braithwaite Retrospect case); no primary text or PubMed/PMC record was retrievable.
+- [[SRC-0621 - E (1874)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[sugar-issues]]) — Only historical catalog metadata for Kulz's 1874 Marburg monograph could be confirmed; no primary abstract or verifiable clinical text was retrieved.
+- [[SRC-1361 - Unknown (1947)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[glycemia]])
+- [[SRC-1361 - Unknown (1947)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[diabetes]])
 - [[SRC-1362 - Unknown (1947)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
 - [[SRC-1362 - Unknown (1947)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
-- [[SRC-0622 - Shibata (1987)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[sugar-issues]])
+- [[SRC-0622 - Shibata (1987)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `tangential`, in [[sugar-issues]]) — Linked to CLM-0486 because Peat's sugar-issues bibliography ref 18 concatenated Shibata & Bukowiecki (1987) with Shiota et al. (2005, which Peat cited inline for intraportal fructose increasing net hepatic glucose uptake in dogs). Shibata (1987) examined acute sucrose-overfeeding thermogenesis in healthy rats and did not evaluate diabetes or glucose tolerance.
 - [[SRC-2163 - Rupp (1988)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[heart-hormones]])
 - [[SRC-2162 - Rupp (1989)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[heart-hormones]])
 - [[SRC-2161 - Rupp (1994)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[heart-hormones]])
-- [[SRC-0623 - Milne (2000)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[sugar-issues]])
+- [[SRC-0623 - Milne (2000)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `misrepresents`, in [[sugar-issues]]) — Adversarial citation in sugar-issues (and also concatenated in ref 13 with Moore et al. 2000 on fructose improving OGTT): Peat mocks Milne & Nielsen's adverse conclusion by mentioning only their increased magnesium balance while omitting their key adverse findings—depressed calcium balance, reduced phosphorus balance (P<0.005), elevated urinary phosphorus loss (P<0.001), and higher serum alkaline phosphatase (P<0.005). Paper does not test diabetes or glucose tolerance.
 - [[SRC-1313 - Spolarics (2000)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[glucose-sucrose-diabetes]])
-- [[SRC-0618 - Moyer (2003)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[sugar-issues]])
+- [[SRC-0618 - Moyer (2003)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `tangential`, in [[sugar-issues]]) — Linked to CLM-0486 solely because Peat's sugar-issues bibliography ref 14 concatenated Moyer & John (2003) without line breaks alongside Niknahad (1995), Okan (2007), Osuagwu & Madumere (2008, which Peat actually cited inline for depleted blood fructose in diabetes), and Othman (2011). Moyer (2003) concerns TPN-induced gout and does not address sugar or diabetes.
 - [[SRC-1312 - Unknown (2008)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[glucose-sucrose-diabetes]])
 
 ## Wording Variants & Adduced Evidence Occurrences
@@ -128,3 +152,10 @@ tags:
 #### [[sugar-issues]] (¶1, `explicitly_cited`)
 > "Fructose appears most effective in those normal individuals who have the poorest glucose tolerance" (Moore, et al., 2000).
 - *Attribution note:* Explicitly cites Moore et al. (2000), contained in concatenated ref_index 13.
+
+## Verification Search Log
+- `pubmed_search.py`: `Sievenpiper[Author] AND "catalytic doses of fructose" AND 2012[dp]` → Retrieved Sievenpiper et al. (2012) meta-analysis of catalytic fructose doses.
+- `pubmed_search.py`: `Choo[Author] AND Sievenpiper[Author] AND fructose AND BMJ[ta] AND 2018[dp]` → Retrieved Choo et al. (2018, BMJ) meta-analysis separating isocaloric substitution from excess-energy addition.
+- `pubmed_search.py`: `Stanhope[Author] AND Havel[Author] AND fructose AND "visceral adiposity" AND 2009[dp]` → Retrieved Stanhope et al. (2009, JCI) human 25%-fructose beverage RCT.
+- `pubmed_search.py`: `Kawasaki[Author] AND "serum fructose" AND diabetes AND 2002[dp]` → Retrieved Kawasaki et al. (2002, Diabetes Care) proving serum fructose is elevated in diabetics by GC-MS.
+- `search_web`: `"WHO" 2015 "Guideline: Sugars intake for adults and children" site:who.int` → Verified canonical WHO 2015 Sugars Guideline URL and <10% / <5% free sugars recommendations.

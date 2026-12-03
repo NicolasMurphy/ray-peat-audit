@@ -4,18 +4,18 @@ claim_id: CLM-0519
 claim_tier: thesis
 claim_type: pharmacological
 biological_context: rodent_experimental
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
-own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+verification_status: verified
+phenomenon_status: partially_confirmed
+mechanism_status: wrong_mechanism
+own_source_contradicts: contradicts_mechanism
+own_source_contradiction_count: 1
+evidence_scope: human_rct_or_regulator
+confidence: high
+timing_vs_field: citing_established
 first_asserted_date: 2006–2007
 date_precision: date_range
-field_first_primary_year: null
-field_consensus_year: null
+field_first_primary_year: 1976
+field_consensus_year: 2005
 citation_rollup: mixed
 article_count: 1
 cited_source_count: 6
@@ -33,16 +33,43 @@ tags:
 - **Proposed Mechanism:** Cyclodextrins injure the kidneys, liver, and lungs, and interfering with hepatic and renal detoxification systems promotes and synergizes with carcinogenesis.
 - **First Asserted:** `2006–2007` (date_range) — Earliest Wayback verified in estrogen-progesterone-cancer (latest ref: 2006, copyright: 2006, Wayback: 2007-12-29).
 - **Citation Status:** `mixed` (6 Peat-cited source(s) across 1 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `wrong_mechanism` | **Timing vs. Field:** `citing_established`
+- **Own Cited Source Contradicts Claim:** `contradicts_mechanism` (`1` contradicting source(s)) — [SRC-0712] Gould & Scott (2005, Food Chem Toxicol 43(10):1451-1459, PMID 16018907) directly contradict Peat's detoxification-failure and general-carcinogenicity mechanism: their review explicitly concludes that IV lung/liver/kidney findings for HP-beta-CD were completely reversible with established NOELs, urinary tract changes were non-carcinogenic and DID NOT IMPAIR RENAL FUNCTION, rat pancreatic/intestinal tumors are rat-specific, and HP-beta-CD causes no documented kidney adverse events in humans.
+
+## Verdict Analysis
+### Phenomenon
+Peat accurately cites real rodent toxicological findings for unmodified parenteral beta-cyclodextrin and high-dose oral HP-beta-CD in rats, but misrepresents the safety profile of modern pharmaceutical cyclodextrins (contradicting his own cited 2005 toxicology review) and invents an unsupported cyclodextrin-vehicle explanation for Upjohn's 1979 beagle mammary-tumor study. On the confirmed rodent side: unmodified parenteral alpha- and beta-cyclodextrins indeed cause proximal convoluted tubule nephrosis with giant crystalline lysosomes in rats ([Frank et al., 1976, Am J Pathol](https://pubmed.ncbi.nlm.nih.gov/1266946/); [Perrin et al., 1978, Res Commun Chem Pathol Pharmacol](https://pubmed.ncbi.nlm.nih.gov/644130/); [Irie & Uekama, 1997, J Pharm Sci](https://pubmed.ncbi.nlm.nih.gov/9040088/)), subcutaneous unmodified beta-CD promoted EHEN-initiated renal tubular tumors in rats ([Hiasa et al., 1982, J Natl Cancer Inst](https://pubmed.ncbi.nlm.nih.gov/6956770/)), HP-beta-CD solubilized lipophilic carcinogens in vitro ([Horský & Pitha, 1996, J Pharm Sci](https://pubmed.ncbi.nlm.nih.gov/8926593/)), and chronic rat bioassays of HP-beta-CD showed reversible IV organ histology and rat pancreatic/intestinal tumors ([Gould & Scott, 2005, Food Chem Toxicol](https://pubmed.ncbi.nlm.nih.gov/16018907/)). However, three major parts of Peat's claim are refuted: (1) modern modified cyclodextrins (HP-beta-CD and SBE-beta-CD) are FDA- and EMA-approved excipients with extensive human safety data showing NO adverse effects on kidney function or human carcinogenesis, including EMA-approved subcutaneous progesterone/HP-beta-CD formulations proven well tolerated across >20 clinical studies ([Gould & Scott, 2005, Food Chem Toxicol](https://pubmed.ncbi.nlm.nih.gov/16018907/); [Stella & He, 2008, Toxicol Pathol](https://pubmed.ncbi.nlm.nih.gov/18337219/); [Scavone et al., 2016, Drugs R D](https://pubmed.ncbi.nlm.nih.gov/26939533/)); (2) the HP-beta-CD pancreatic and intestinal tumors observed in rats are explicitly considered rat-specific and non-genotoxic ([Gould & Scott, 2005, Food Chem Toxicol](https://pubmed.ncbi.nlm.nih.gov/16018907/); [Stella & He, 2008, Toxicol Pathol](https://pubmed.ncbi.nlm.nih.gov/18337219/)); and (3) Peat's speculation that undisclosed cyclodextrins confounded Upjohn's 4-year beagle study ([Frank et al., 1979, Fertil Steril](https://pubmed.ncbi.nlm.nih.gov/437169/)) is contradicted by canine endocrinology proving that progestins and endogenous progesterone directly induce local mammary-gland growth hormone (GH) gene expression and GH excess in dogs ([Mol et al., 1995, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/7738169/); [Mol et al., 2000, Adv Exp Med Biol](https://pubmed.ncbi.nlm.nih.gov/10959411/); [van Garderen & Schalken, 2002, Mol Cell Endocrinol](https://pubmed.ncbi.nlm.nih.gov/12431808/)).
+
+### Proposed Mechanism
+Peat's unified mechanism—that cyclodextrins promote and confound carcinogenesis across mammals by injuring the kidneys, liver, and lungs and crippling hepatic/renal detoxification—is directly contradicted by toxicology and by his own cited review. For HP-beta-CD, [Gould & Scott, 2005, Food Chem Toxicol](https://pubmed.ncbi.nlm.nih.gov/16018907/) explicitly report that intravenous histological findings in lungs, liver, and kidney were fully reversible with clear no-effect levels, that urinary tract changes were non-carcinogenic and did NOT impair renal function, and that rat pancreatic/intestinal tumors are rat-specific adaptive hyperplastic responses—not systemic detoxification failure (reaffirmed by [Stella & He, 2008, Toxicol Pathol](https://pubmed.ncbi.nlm.nih.gov/18337219/)). Unmodified parenteral beta-CD nephrosis reflects physical lysosomal microcrystal accumulation in proximal tubules ([Frank et al., 1976, Am J Pathol](https://pubmed.ncbi.nlm.nih.gov/1266946/)), Horský & Pitha (1996) proposed physical GI solubilization of dietary carcinogens rather than detoxification impairment ([Horský & Pitha, 1996, J Pharm Sci](https://pubmed.ncbi.nlm.nih.gov/8926593/)), and canine mammary nodules in Frank et al. (1979) are mechanistically explained by progestogen-induced local mammary GH synthesis ([Mol et al., 1995, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/7738169/); [Mol et al., 1999, Vet Q](https://pubmed.ncbi.nlm.nih.gov/10567999/)).
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `1976` | **Mainstream / Regulatory Consensus:** `2005`
+
+Every confirmed rodent toxicological finding in CLM-0519 was already established 1976–2005 literature that Peat directly cited in his 2006–2007 estrogen-progesterone-cancer essay (Wayback 2007-12-29) ([Frank et al., 1976, Am J Pathol](https://pubmed.ncbi.nlm.nih.gov/1266946/); [Hiasa et al., 1982, J Natl Cancer Inst](https://pubmed.ncbi.nlm.nih.gov/6956770/); [Irie & Uekama, 1997, J Pharm Sci](https://pubmed.ncbi.nlm.nih.gov/9040088/); [Gould & Scott, 2005, Food Chem Toxicol](https://pubmed.ncbi.nlm.nih.gov/16018907/)). Meanwhile, the canine mammary-GH mechanism explaining Frank et al. (1979) had already been solved a decade earlier ([Mol et al., 1995, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/7738169/)), and regulatory/clinical evaluations subsequently confirmed human safety of modified cyclodextrins including progesterone/HP-beta-CD formulations ([Stella & He, 2008, Toxicol Pathol](https://pubmed.ncbi.nlm.nih.gov/18337219/); [Scavone et al., 2016, Drugs R D](https://pubmed.ncbi.nlm.nih.gov/26939533/)).
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Frank et al., 1976, Am J Pathol](https://pubmed.ncbi.nlm.nih.gov/1266946/) (PMID:1266946) — `primary_literature` / `supports_phenomenon`: Peat's cited pathology study proving unmodified parenteral alpha/beta-cyclodextrin induces proximal convoluted tubule nephrosis with giant microcrystal lysosomes in rats.
+- [Perrin et al., 1978, Res Commun Chem Pathol Pharmacol](https://pubmed.ncbi.nlm.nih.gov/644130/) (PMID:644130) — `primary_literature` / `supports_phenomenon`: Peat's cited study reporting high-dose intraperitoneal beta-cyclodextrin renal toxicity (BUN elevation) in rats.
+- [Frank et al., 1979, Fertil Steril](https://pubmed.ncbi.nlm.nih.gov/437169/) (PMID:437169, DOI:10.1016/s0015-0282(16)43886-0) — `primary_literature` / `context`: Peat's cited 4-year Upjohn beagle study showing dose-related mammary nodules and elevated serum GH/insulin with both progesterone and MPA without mentioning cyclodextrins.
+- [Hiasa et al., 1982, J Natl Cancer Inst](https://pubmed.ncbi.nlm.nih.gov/6956770/) (PMID:6956770) — `primary_literature` / `supports_phenomenon`: Peat's cited bioassay showing subcutaneous unmodified beta-cyclodextrin promoted EHEN-initiated renal tubular cell tumors in rats.
+- [Mol et al., 1995, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/7738169/) (PMID:7738169, DOI:10.1172/JCI117888) — `primary_literature` / `refutes_mechanism`: Proves progestins directly induce GH gene transcription inside canine mammary tissue, explaining beagle mammary tumorigenesis without invoking vehicle nephrotoxicity.
+- [Horský & Pitha, 1996, J Pharm Sci](https://pubmed.ncbi.nlm.nih.gov/8926593/) (PMID:8926593, DOI:10.1021/js9501324) — `primary_literature` / `qualifies_phenomenon`: Peat's cited physicochemical study showing HP-beta-CD solubilizes lipophilic carcinogens in water in vitro without demonstrating in vivo carcinogenesis or detoxification failure.
+- [Irie & Uekama, 1997, J Pharm Sci](https://pubmed.ncbi.nlm.nih.gov/9040088/) (PMID:9040088, DOI:10.1021/js960213f) — `primary_literature` / `establishes_timeline`: Reviews distinct safety profiles of natural nephrotoxic beta-CD versus chemically modified pharmaceutical cyclodextrins across routes of administration.
+- [Mol et al., 1999, Vet Q](https://pubmed.ncbi.nlm.nih.gov/10567999/) (PMID:10567999, DOI:10.1080/01652176.1999.9695004) — `primary_literature` / `refutes_mechanism`: Reviews autocrine/paracrine mammary GH excess as the hallmark driver of progestogen-induced canine mammary tumorigenesis.
+- [Mol et al., 2000, Adv Exp Med Biol](https://pubmed.ncbi.nlm.nih.gov/10959411/) (PMID:10959411, DOI:10.1007/0-306-46832-8_8) — `primary_literature` / `refutes_mechanism`: Explains progestin-induced mammary GH acromegaly and benign mammary hyperplasia observed in beagle toxicity studies.
+- [van Garderen & Schalken, 2002, Mol Cell Endocrinol](https://pubmed.ncbi.nlm.nih.gov/12431808/) (PMID:12431808, DOI:10.1016/s0303-7207(02)00259-9) — `primary_literature` / `refutes_mechanism`: Confirms both endogenous progesterone and synthetic progestins induce local GH synthesis in canine mammary tissue.
+- [Gould & Scott, 2005, Food Chem Toxicol](https://pubmed.ncbi.nlm.nih.gov/16018907/) (PMID:16018907, DOI:10.1016/j.fct.2005.03.007) — `primary_literature` / `refutes_mechanism`: Peat's own cited toxicology review: concludes HP-beta-CD IV organ findings are reversible with NOELs, urinary changes do not impair renal function, rat pancreatic/intestinal tumors are rat-specific, and humans show no renal toxicity.
+- [Stella & He, 2008, Toxicol Pathol](https://pubmed.ncbi.nlm.nih.gov/18337219/) (PMID:18337219, DOI:10.1177/0192623307310945) — `primary_literature` / `refutes_phenomenon`: Regulatory/toxicological synthesis establishing FDA-approved HP-beta-CD and SBE-beta-CD as non-nephrotoxic, well-tolerated human parenteral and oral excipients.
+- [Scavone et al., 2016, Drugs R D](https://pubmed.ncbi.nlm.nih.gov/26939533/) (PMID:26939533, DOI:10.1007/s40268-016-0123-2) — `primary_literature` / `refutes_phenomenon`: Reviews >20 clinical studies showing approved progesterone/HP-beta-CD and diclofenac/HP-beta-CD formulations are safe, well tolerated, and bioequivalent.
 
 ## Peat's Cited Sources
-- [[SRC-0710 - Horsky (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
-- [[SRC-0708 - D (1976)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
-- [[SRC-0709 - Perrin (1978)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
-- [[SRC-0701 - Unknown (1979)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
-- [[SRC-0711 - Hiasa (1982)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
-- [[SRC-0712 - Gould (2005)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
+- [[SRC-0710 - Horsky (nd)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[estrogen-progesterone-cancer]]) — Supports only a theoretical physicochemical mechanism by which oral HP-beta-CD increases aqueous solubility and potential GI uptake of lipophilic carcinogens in vitro; Peat extrapolates this non-biological solubilization study into in vivo carcinogen synergy via impaired hepatic/renal detoxification.
+- [[SRC-0708 - D (1976)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `supports`, in [[estrogen-progesterone-cancer]]) — Directly supports Peat's statement that Frank (1976) reported unmodified alpha- and beta-cyclodextrins produced proximal tubular nephrosis in rats (though this paper did not study modified HP-beta-CD, carcinogenesis, or beagle progesterone vehicles).
+- [[SRC-0709 - Perrin (1978)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `supports`, in [[estrogen-progesterone-cancer]]) — Supports Peat's statement that Perrin et al. (1978) reported renal toxicity of high-concentration unmodified beta-cyclodextrin in rats (specifically in peritoneal dialysis/IP exposure, not modern modified parenteral cyclodextrins or cancer bioassays).
+- [[SRC-0701 - Unknown (1979)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[estrogen-progesterone-cancer]]) — Adversarial re-interpretation / speculative extrapolation: Peat explicitly acknowledges Frank et al. (1979) never mentioned cyclodextrins and speculates solely from Frank's separate 1976 rat paper (SRC-0708) that an undisclosed cyclodextrin wetting agent caused beagle mortality and mammary nodules, whereas Frank et al. (1979) attributed the dose-related canine mammary nodules to marked progesterone/MPA-induced serum growth hormone and insulin elevation (later confirmed as progestogen-induced local canine mammary GH synthesis). Exact mortality counts cited by Peat cannot be verified from the abstract alone.
+- [[SRC-0711 - Hiasa (1982)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `supports`, in [[estrogen-progesterone-cancer]]) — Directly supports Peat's statement that Hiasa et al. (1982) showed unmodified subcutaneous beta-cyclodextrin promoted renal tubular cell tumorigenesis induced by another carcinogen (EHEN) in rats (note: specifically unmodified parenteral beta-CD, not modern HP-beta-CD or SBE-beta-CD).
+- [[SRC-0712 - Gould (2005)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `contradicts/mechanism`, in [[estrogen-progesterone-cancer]]) — Own-source mechanism contradiction: While Gould & Scott (2005) do report reversible IV histological changes in lungs/liver/kidney and increased pancreatic and intestinal tumors in rats, Peat selectively omits their core toxicological conclusions that directly negate his detoxification-failure and general-carcinogenicity mechanism—namely that all IV organ findings were reversible with NOELs, urinary tract changes were non-carcinogenic and DID NOT IMPAIR RENAL FUNCTION, the pancreatic/intestinal tumors are rat-specific, and HP-beta-CD shows no renal toxicity in humans.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
@@ -64,3 +91,9 @@ tags:
 > At the time of the study, it had been known for many years that interference with the organism's detoxifying systems, especially the liver and kidneys, can contribute to the development of cancer.
 - *Local mechanism phrasing:* Impairing hepatic and renal detoxification contributes to cancer development.
 - *Attribution note:* Asserted directly without citation to explain why nephrotoxic/hepatotoxic vehicles confound cancer bioassays.
+
+## Verification Search Log
+- `pubmed_search.py`: `(Stella[au] AND He[au] AND cyclodextrins[ti]) OR (Irie[au] AND Uekama[au] AND cyclodextrins[ti] AND pharmaceutical[ti])` → Retrieved Stella & He 2008 Toxicol Pathol (PMID 18337219) and Irie & Uekama 1997 J Pharm Sci (PMID 9040088).
+- `pubmed_search.py`: `(cyclodextrin*[ti] AND (toxicology[ti] OR safety[ti] OR carcinogenicity[ti] OR nephrotoxicity[ti]) AND review[pt]) OR (Selman[au] AND "growth hormone"[ti] AND canine[tiab] AND progestin*[tiab])` → Retrieved Gould & Scott 2005 (PMID 16018907), Scavone et al. 2016 progesterone/HP-beta-CD review (PMID 26939533), and Mol et al. 1995 JCI (PMID 7738169).
+- `pubmed_search.py`: `("mammary"[ti] AND "growth hormone"[ti] AND (dog[tiab] OR canine[tiab] OR beagle[tiab]) AND progest*[tiab])` → Retrieved Mol et al. 1999 (PMID 10567999), Mol et al. 2000 (PMID 10959411), and van Garderen & Schalken 2002 (PMID 12431808) confirming canine mammary GH induction by progestogens.
+- `search_web`: `site:ema.europa.eu "Background review for cyclodextrins used as excipients" EMA 2017 pancreatic rat renal` → Verified EMA/CHMP cyclodextrin excipient background evaluations confirming reversible rodent renal tubular vacuolation with NOELs and rat-specific chronic oral pancreatic findings.

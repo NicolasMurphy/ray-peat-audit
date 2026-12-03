@@ -4,17 +4,17 @@ claim_id: CLM-0401
 claim_tier: thesis
 claim_type: physiological
 biological_context: human_clinical
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
+verification_status: verified
+phenomenon_status: partially_confirmed
+mechanism_status: partially_right
 own_source_contradicts: not_applicable
 own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+evidence_scope: human_observational
+confidence: medium
+timing_vs_field: divergent_no_consensus
 first_asserted_date: 2000–2007
 date_precision: date_range
-field_first_primary_year: null
+field_first_primary_year: 1977
 field_consensus_year: null
 citation_rollup: always_bare
 article_count: 4
@@ -36,8 +36,32 @@ tags:
 - **Proposed Mechanism:** Low thyroid function reduces basal heat production and depletes sodium/glucose, triggering compensatory sympathetic adrenaline and cortisol secretion that constricts skin vessels (maintaining or elevating morning temperature) until eating carbohydrate/salt lowers adrenaline and cortisol.
 - **First Asserted:** `2000–2007` (date_range) — Earliest Wayback verified in autonomic-systems (latest ref: none, copyright: 2006, Wayback: 2007-12-29); also asserted in 3 other article(s).
 - **Citation Status:** `always_bare` (0 Peat-cited source(s) across 4 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
+- **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `partially_right` | **Timing vs. Field:** `divergent_no_consensus`
 - **Own Cited Source Contradicts Claim:** `not_applicable` (`0` contradicting source(s))
+
+## Verdict Analysis
+### Phenomenon
+One physiological pillar of this bare thesis is well established: overt human hypothyroidism genuinely triggers elevated plasma norepinephrine levels and increased sympathetic norepinephrine secretion rates, which normalize after thyroid hormone replacement ([Coulombe et al., 1977, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/874048/); [Polikar et al., 1990, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/2294136/)). Severe hypothyroidism and myxedema can also present with hyponatremia ([Liamis et al., 2017, Eur J Endocrinol](https://pubmed.ncbi.nlm.nih.gov/27484454/)). However, the remaining clinical claims are unsupported or contradicted by clinical endocrinology: hypothyroidism-associated hyponatremia is rare outside severe myxedema and clinical causality in mild-to-moderate hypothyroidism remains contested ([Chen, 2023, Ther Adv Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/37435527/)); spontaneous non-diabetic hypoglycemia is rare in isolated primary hypothyroidism and typically indicates comorbid adrenal insufficiency or another etiology ([Nguyen et al., 2023, Clin Case Rep](https://pubmed.ncbi.nlm.nih.gov/37143466/)); hypothyroidism characteristically lowers rather than raises core body temperature ([Yau & Yen, 2020, Int J Mol Sci](https://pubmed.ncbi.nlm.nih.gov/32344721/)) and blunts the thermic effect of food ([Iossa et al., 1996, J Endocrinol](https://pubmed.ncbi.nlm.nih.gov/8568464/)). No primary clinical evidence supports Peat's diagnostic assertion that hypothyroid, menopausal, bipolar, or schizophrenic patients exhibit paradoxically elevated early-morning body temperatures that fall after breakfast once carbohydrate and salt suppress adrenaline and cortisol.
+
+### Proposed Mechanism
+Peat's mechanism is partially right in recognizing that reduced thyroid-driven basal thermogenesis provokes compensatory sympathetic outflow with elevated circulating norepinephrine ([Coulombe et al., 1977, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/874048/); [Polikar et al., 1990, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/2294136/); [Silva & Bianco, 2008, Thyroid](https://pubmed.ncbi.nlm.nih.gov/18279016/)). Three key mechanistic links fail, however: (1) hypothyroidism-associated hyponatremia arises primarily from euvolemic impaired renal free-water excretion and elevated antidiuretic hormone secondary to reduced cardiac output—not tissue sodium depletion or natriuresis ([Liamis et al., 2017, Eur J Endocrinol](https://pubmed.ncbi.nlm.nih.gov/27484454/)); (2) hypothyroid patients exhibit *diminished*, not heightened, vascular alpha-adrenergic and cardiac beta-adrenergic responsiveness to catecholamines ([Polikar et al., 1990, J Am Coll Cardiol](https://pubmed.ncbi.nlm.nih.gov/1967261/); [Polikar et al., 1990, J Clin Endocrinol Metab (alpha)](https://pubmed.ncbi.nlm.nih.gov/2347907/)); and (3) no controlled physiological data show nocturnal hepatic glycogen depletion driving hyperthermic morning core temperatures that reverse postprandially, whereas hypothyroidism actually reduces postprandial thermogenesis ([Iossa et al., 1996, J Endocrinol](https://pubmed.ncbi.nlm.nih.gov/8568464/)).
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `1977` | **Mainstream / Regulatory Consensus:** `N/A`
+
+Elevated sympathetic norepinephrine secretion in human hypothyroidism was established decades before Peat's 2000–2007 bare assertions ([Coulombe et al., 1977, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/874048/); [Polikar et al., 1990, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/2294136/)). However, Peat's overarching synthesis—linking hypothyroid sodium/glucose depletion and nocturnal adrenaline/cortisol surges to paradoxically elevated morning temperatures that drop after breakfast across psychiatric and menopausal populations—remains an idiosyncratic hypothesis never adopted by clinical endocrinology.
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Coulombe et al., 1977, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/874048/) (PMID:874048, DOI:10.1210/jcem-44-6-1185) — `primary_literature` / `supports_mechanism`: Demonstrated markedly elevated plasma norepinephrine concentration and secretion rate (4.62 vs 1.46 ug/kg/day) in hypothyroid humans.
+- [Polikar et al., 1990, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/2294136/) (PMID:2294136, DOI:10.1210/jcem-70-1-277) — `primary_literature` / `supports_mechanism`: Confirmed higher plasma norepinephrine in hypothyroid patients due to increased sympathetic release rather than impaired clearance, normalizing after T4 replacement.
+- [Polikar et al., 1990, J Am Coll Cardiol](https://pubmed.ncbi.nlm.nih.gov/1967261/) (PMID:1967261, DOI:10.1016/0735-1097(90)90182-o) — `primary_literature` / `refutes_mechanism`: Demonstrated decreased cardiac beta-adrenergic chronotropic sensitivity and lower basal/maximal heart rates in hypothyroid patients despite elevated plasma norepinephrine.
+- [Polikar et al., 1990, J Clin Endocrinol Metab (alpha)](https://pubmed.ncbi.nlm.nih.gov/2347907/) (PMID:2347907, DOI:10.1210/jcem-70-6-1761) — `primary_literature` / `refutes_mechanism`: Showed hypothyroid patients have diminished pressor sensitivity to alpha-adrenergic phenylephrine stimulation despite elevated plasma norepinephrine.
+- [Iossa et al., 1996, J Endocrinol](https://pubmed.ncbi.nlm.nih.gov/8568464/) (PMID:8568464, DOI:10.1677/joe.0.1480167) — `primary_literature` / `refutes_phenomenon`: Demonstrated decreased obligatory and regulatory thermic effect of food in hypothyroid rats rather than postprandial cooling from elevated morning temperature.
+- [Silva & Bianco, 2008, Thyroid](https://pubmed.ncbi.nlm.nih.gov/18279016/) (PMID:18279016, DOI:10.1089/thy.2007.0252) — `primary_literature` / `qualifies_phenomenon`: Comprehensive review of thyroid-adrenergic synergy showing hypothyroidism narrows adaptive thermogenic, cardiovascular, and lipolytic responses.
+- [Liamis et al., 2017, Eur J Endocrinol](https://pubmed.ncbi.nlm.nih.gov/27484454/) (PMID:27484454, DOI:10.1530/EJE-16-0493) — `primary_literature` / `refutes_mechanism`: Establishes that hypothyroidism-associated hyponatremia is rare outside severe myxedema and results primarily from impaired renal free-water excretion/elevated ADH rather than sodium wasting.
+- [Yau & Yen, 2020, Int J Mol Sci](https://pubmed.ncbi.nlm.nih.gov/32344721/) (PMID:32344721, DOI:10.3390/ijms21083020) — `primary_literature` / `qualifies_phenomenon`: Reviews thyroid-hormone-activated adipose thermogenesis, noting hypothyroidism lowers core body temperature.
+- [Chen, 2023, Ther Adv Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/37435527/) (PMID:37435527, DOI:10.1177/20420188231180983) — `primary_literature` / `qualifies_phenomenon`: Clinical review noting conflicting evidence for causal hyponatremia outside myxedema coma and recommending evaluation for alternative etiologies.
+- [Nguyen et al., 2023, Clin Case Rep](https://pubmed.ncbi.nlm.nih.gov/37143466/) (PMID:37143466, DOI:10.1002/ccr3.7278) — `primary_literature` / `qualifies_phenomenon`: Notes that non-diabetic hypoglycemia in hypothyroidism is rare and generally involves comorbid pathology.
 
 ## Peat's Cited Sources
 - _None (asserted bare or vague attribution only)_
@@ -96,3 +120,10 @@ tags:
 #### [[thyroid-insanities]] (¶66, `asserted_bare`)
 > Hypothyroidism tends to cause the blood and other body fluids to be deficient in both sodium and glucose. Consuming salty carbohydrate foods momentarily makes up to some extent for the thyroid deficiency.
 - *Attribution note:* Hypothyroidism depletes bodily sodium and glucose, temporarily offset by salty carbohydrate foods.
+
+## Verification Search Log
+- `pubmed_search.py`: `hypothyroidism[tiab] AND (norepinephrine OR catecholamines OR sympathetic) AND (vasoconstriction OR thermogenesis OR "body temperature")` → Retrieved Silva & Bianco (2008) on thyroid-adrenergic interactions and Yau & Yen (2020) on thyroid thermogenesis.
+- `pubmed_search.py`: `Polikar[Author] AND hypothyroidism AND norepinephrine` → Retrieved Polikar et al. (1990) kinetics and alpha/beta-adrenergic sensitivity trials in hypothyroid humans.
+- `pubmed_search.py`: `Coulombe[Author] AND Dussault[Author] AND hypothyroidism AND norepinephrine` → Retrieved Coulombe et al. (1977) demonstrating elevated NE secretion in hypothyroidism.
+- `pubmed_search.py`: `hypothyroidism[ti] AND hyponatremia[ti] AND (review[pt] OR mechanism OR "free water")` → Retrieved Liamis et al. (2017) and Chen (2023) establishing ADH/free-water mechanism and rarity outside myxedema.
+- `pubmed_search.py`: `hypothyroidism[tiab] AND ("body temperature" OR hypothermia) AND (postprandial OR breakfast OR circadian OR "morning temperature")` → Retrieved Iossa et al. (1996) on reduced postprandial TEF; no clinical evidence for post-breakfast temperature drop in hypothyroidism.

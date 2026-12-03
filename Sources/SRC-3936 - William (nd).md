@@ -12,7 +12,7 @@ canonical_url: null
 language: null
 region_note: null
 resolution_method: pubmed_checked_miss
-retrieval_status: pending
+retrieval_status: unretrievable
 dependent_claim_count: 1
 sole_source_claim_count: 0
 listed_in_article_count: 0
@@ -29,10 +29,16 @@ tags:
 - **Year:** `n.d.` | **Venue:** Unknown
 - **Identifiers:** PMID `none` | DOI `none` | PMCID `none`
 - **URL:** _Unresolved_
-- **Retrieval Status:** `pending` (resolved via `pubmed_checked_miss`)
+- **Retrieval Status:** `unretrievable` (resolved via `pubmed_checked_miss`)
 - **Citation Graph Centrality:** `1` dependent claims (`0` sole-source), listed in `0` article(s)
 
+## Verified Source Findings
+Duplicate bare inline mention of William F. Koch's quinone free-radical respiratory catalyst experiments without any specific cited publication or PubMed-indexed peer-reviewed study.
+
 ## Dependent Claims
-- [[CLM-1028 - quinone activated carbonyl electron acceptors vs amine don]] (`explicitly_cited`, fidelity: `pending`, in [[cascara-energy-cancer-fda-laxative-abuse]])
+- [[CLM-1028 - quinone activated carbonyl electron acceptors vs amine don]] (`explicitly_cited`, fidelity: `unretrievable`, in [[cascara-energy-cancer-fda-laxative-abuse]]) — Unreferenced inline mention of W. F. Koch's experiments; no specific primary study cited or retrievable.
 
 ## Raw Citations in Peat's Articles
+
+## Retrieval Search Log
+- `search_web`: `"William F. Koch" "glyoxylide" OR "activated carbonyl" OR "mastitis" FDA quinone cancer` → No specific peer-reviewed publication by Koch on quinone free-radical respiratory catalysts cited or retrievable.

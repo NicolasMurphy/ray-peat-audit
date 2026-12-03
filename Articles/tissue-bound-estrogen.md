@@ -26,16 +26,16 @@ tags:
 ## Claims Asserted in This Article
 - [[CLM-0422 - protein deficiency increases estrogen exposure]] (`phenomenon: mixed_or_contested`, `mechanism: none_proposed`)
 - [[CLM-0453 - anti barrier membrane bulk lipophilicity protein entry]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
-- [[CLM-0615 - repeated pregnancies progesterone reverse estrogen collage]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0617 - prolactin inhibits thyroid oxidative metabolism causes ost]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0660 - free hormone hypothesis invalid protein bound and rbc t3 a]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0674 - age decline of youth hormones causes catabolic cortisone d]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0722 - tissue estrogen synthesis and reactivation via aromatase c]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0725 - jensen estrogen receptor isotope experiment false er inact]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0749 - menopause marked by progesterone deficiency and unopposed]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0750 - hypothyroidism impairs hepatic estrogen detoxification and]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0751 - continuous weak estrogen exposure more carcinogenic harmfu]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0752 - menopause caused by cumulative estrogen hypothalamic damag]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0615 - repeated pregnancies progesterone reverse estrogen collage]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
+- [[CLM-0617 - prolactin inhibits thyroid oxidative metabolism causes ost]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
+- [[CLM-0660 - free hormone hypothesis invalid protein bound and rbc t3 a]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
+- [[CLM-0674 - age decline of youth hormones causes catabolic cortisone d]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0722 - tissue estrogen synthesis and reactivation via aromatase c]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0725 - jensen estrogen receptor isotope experiment false er inact]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0749 - menopause marked by progesterone deficiency and unopposed]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
+- [[CLM-0750 - hypothyroidism impairs hepatic estrogen detoxification and]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
+- [[CLM-0751 - continuous weak estrogen exposure more carcinogenic harmfu]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
+- [[CLM-0752 - menopause caused by cumulative estrogen hypothalamic damag]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
 
 ## Bibliography
 1. [[SRC-1673 - Akerlund (1981)]] — Akerlund (1981). Comparison of plasma and myometrial tissue concentrations of estradiol-17 beta and progesterone in nonpregnant women. Contraception.

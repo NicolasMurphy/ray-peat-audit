@@ -4,18 +4,18 @@ claim_id: CLM-0879
 claim_tier: thesis
 claim_type: historical_institutional
 biological_context: institutional_historical
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
+verification_status: verified
+phenomenon_status: partially_confirmed
+mechanism_status: none_proposed
+own_source_contradicts: "no"
 own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+evidence_scope: human_observational
+confidence: high
+timing_vs_field: divergent_no_consensus
 first_asserted_date: 1998–2008
 date_precision: date_range
-field_first_primary_year: null
-field_consensus_year: null
+field_first_primary_year: 1985
+field_consensus_year: 1996
 citation_rollup: mixed
 article_count: 6
 cited_source_count: 7
@@ -38,17 +38,39 @@ tags:
 - **Proposed Mechanism:** _None proposed_
 - **First Asserted:** `1998–2008` (date_range) — Earliest Wayback verified in adaptive-substance (latest ref: 2005, copyright: 2001, Wayback: 2008-01-19); also asserted in 5 other article(s).
 - **Citation Status:** `mixed` (7 Peat-cited source(s) across 6 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `none_proposed` | **Timing vs. Field:** `divergent_no_consensus`
+- **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
+
+## Verdict Analysis
+### Phenomenon
+Historians of biology and evolutionary developmental biologists confirm Peat's descriptive premise that the classical embryological morphogenetic/gradient field concept (pioneered by Gurwitsch, Child, Spemann, Weiss, and Needham) genuinely declined and was marginalized in Anglo-American biology between the late 1930s and 1970s during the rise of transmission genetics, the Modern Synthesis, and molecular biology ([Opitz, 1985, Am J Med Genet](https://pubmed.ncbi.nlm.nih.gov/4003434/); [Gilbert et al., 1996, Dev Biol](https://pubmed.ncbi.nlm.nih.gov/8605997/)). Historians also confirm that August Weismann's 19th-century germ-plasm theory promoted a strict germ-soma barrier and erroneously posited somatic nuclear determinant loss during differentiation, concepts now qualified by modern epigenetic and developmental biology ([Bline et al., 2020, J Dev Biol](https://pubmed.ncbi.nlm.nih.gov/33339122/); [Nilsson et al., 2020, J Dev Biol](https://pubmed.ncbi.nlm.nih.gov/33291540/)). However, Peat's causal conspiracy narrative—that field biology and mammalian regeneration were deliberately 'disappeared in a massive undertaking of social engineering' and that T.H. Morgan waged a 'strictly mechanistic neo-Darwinist campaign' preventing students like C.M. Child from publishing—is directly refuted by history-of-science scholarship. First, T.H. Morgan began his career as a leading experimental embryologist and regeneration specialist who authored Regeneration (1901) ([Sunderland, 2010, J Hist Biol](https://pubmed.ncbi.nlm.nih.gov/20665231/); [Maienschein, 2016, J Hist Biol](https://pubmed.ncbi.nlm.nih.gov/26486645/)). Second, Morgan was famously skeptical of Darwinian natural selection rather than a dogmatic neo-Darwinist crusader—a fact noted in Sturtevant's reminiscences that Peat himself quotes ([Sturtevant, 2001, Genetics](https://pubmed.ncbi.nlm.nih.gov/11560882/)). Third, C.M. Child was never Morgan's student (Child earned his PhD under Rudolf Leuckart in Leipzig, led the Chicago physiological-gradient school, and founded Physiological Zoology in 1928). Finally, genetics eclipsed classical embryology primarily because Drosophila chromosomal genetics offered tractable experimental methods while pre-molecular biochemical organizer assays stalled ([Frezza & Capocci, 2018, Hist Philos Life Sci](https://pubmed.ncbi.nlm.nih.gov/29691669/)), and morphogenetic fields subsequently returned into mainstream evo-devo via molecular morphogens and gene regulatory networks rather than against genetics ([Gilbert et al., 1996, Dev Biol](https://pubmed.ncbi.nlm.nih.gov/8605997/)).
+
+### Proposed Mechanism
+No canonical physiological mechanism was proposed on this historical-institutional claim (mechanism_status='none_proposed'). Modern evolutionary developmental biology explains morphogenetic fields not as non-genetic supracellular forces opposed to molecular biology, but as spatially organized signaling gradients (e.g., Bicoid, BMP, Wnt, Hedgehog) integrated with genetically encoded regulatory networks ([Opitz, 1985, Am J Med Genet](https://pubmed.ncbi.nlm.nih.gov/4003434/); [Gilbert et al., 1996, Dev Biol](https://pubmed.ncbi.nlm.nih.gov/8605997/)).
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `1985` | **Mainstream / Regulatory Consensus:** `1996`
+
+The mid-century marginalization of classical embryological fields by the Modern Synthesis was already articulated in mainstream developmental biology by [Opitz (1985, Am J Med Genet)](https://pubmed.ncbi.nlm.nih.gov/4003434/) and [Gilbert et al. (1996, Dev Biol)](https://pubmed.ncbi.nlm.nih.gov/8605997/) before Peat's 1998–2008 essays. However, Peat's overarching thesis attributing this shift to an ideological social-engineering purge by Morgan, Weismann, and postwar molecular biologists—and claiming Morgan blocked C.M. Child from publishing—is a divergent narrative rejected by historians of biology ([Maienschein, 2016, J Hist Biol](https://pubmed.ncbi.nlm.nih.gov/26486645/); [Frezza & Capocci, 2018, Hist Philos Life Sci](https://pubmed.ncbi.nlm.nih.gov/29691669/)).
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Opitz, 1985, Am J Med Genet](https://pubmed.ncbi.nlm.nih.gov/4003434/) (PMID:4003434, DOI:10.1002/ajmg.1320210102) — `primary_literature` / `supports_phenomenon`: Noted the mid-century disappearance of the classical gradient/epimorphic field concept in Western biology while explicitly integrating fields with genetically coded developmental information.
+- [Gilbert et al., 1996, Dev Biol](https://pubmed.ncbi.nlm.nih.gov/8605997/) (PMID:8605997, DOI:10.1006/dbio.1996.0032) — `primary_literature` / `qualifies_phenomenon`: Landmark evo-devo synthesis showing the Modern Synthesis marginalized embryology and morphogenetic fields, which were reintegrated through developmental genetics.
+- [Sturtevant, 2001, Genetics](https://pubmed.ncbi.nlm.nih.gov/11560882/) (PMID:11560882, DOI:10.1093/genetics/159.1.1) — `primary_literature` / `qualifies_phenomenon`: Historical reminiscences of T. H. Morgan noting both his mechanistic preference and his persistent reservations toward natural selection.
+- [Sunderland, 2010, J Hist Biol](https://pubmed.ncbi.nlm.nih.gov/20665231/) (PMID:20665231, DOI:10.1007/s10739-009-9203-2) — `primary_literature` / `refutes_phenomenon`: Documents that T. H. Morgan was a foremost regeneration researcher who authored Regeneration (1901) rather than a suppressor of regeneration biology.
+- [Maienschein, 2016, J Hist Biol](https://pubmed.ncbi.nlm.nih.gov/26486645/) (PMID:26486645, DOI:10.1007/s10739-015-9426-3) — `primary_literature` / `refutes_phenomenon`: Historiographical review demonstrating Morgan's deep lifelong engagement with experimental development and regeneration alongside genetics.
+- [Frezza & Capocci, 2018, Hist Philos Life Sci](https://pubmed.ncbi.nlm.nih.gov/29691669/) (PMID:29691669, DOI:10.1007/s40656-018-0196-z) — `primary_literature` / `refutes_phenomenon`: Shows Morgan's transition from embryology to transmission genetics reflected methodological tractability ('the right tool for the job') rather than ideological censorship.
+- [Bline et al., 2020, J Dev Biol](https://pubmed.ncbi.nlm.nih.gov/33339122/) (PMID:33339122, DOI:10.3390/jdb8040035) — `primary_literature` / `supports_phenomenon`: Critically re-examines the historical origins and limitations of August Weismann's germ-soma barrier.
+- [Nilsson et al., 2020, J Dev Biol](https://pubmed.ncbi.nlm.nih.gov/33291540/) (PMID:33291540, DOI:10.3390/jdb8040028) — `primary_literature` / `supports_phenomenon`: Reviews how epigenetic transgenerational inheritance qualifies rigid interpretations of the Weismann barrier.
 
 ## Peat's Cited Sources
 - [[SRC-4193 - Unknown (1942)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[howdoyouknow]])
-- [[SRC-4192 - Unknown (1976)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[howdoyouknow]])
-- [[SRC-3380 - A (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
-- [[SRC-4115 - Charles (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[imprinting]])
-- [[SRC-3594 - Carl (1966)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[stemcells]])
-- [[SRC-2842 - J (1985)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[adaptive-substance]])
-- [[SRC-2843 - Sturtevant (2001)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[adaptive-substance]])
+- [[SRC-4192 - Unknown (1976)]] (`bibliography_inferred`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[howdoyouknow]]) — 1976 monograph verified at metadata/summary level only (metadata_only); full text not directly retrieved, though historical summaries indicate Haraway analyzed Kuhnian organicist metaphors rather than alleging an ideological conspiracy that 'disappeared' field biology.
+- [[SRC-3380 - A (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[edema-heart-failure-hypertension-sarcopenia]]) — Unspecified bare inline author reference without title, year, or bibliographic details (metadata_only); no specific source text can be audited.
+- [[SRC-4115 - Charles (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[imprinting]]) — Bare inline author attribution ('Charles Darwin') with no specific work title, edition, or bibliography record (metadata_only).
+- [[SRC-3594 - Carl (1966)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[stemcells]]) — Out-of-print 1966 monograph verified bibliographically only (metadata_only); full text was not retrieved to verify whether Lindegren attributed mid-century biology politics to Manhattan Project/social-engineering suppression of morphogenetic fields.
+- [[SRC-2842 - J (1985)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[adaptive-substance]]) — Accurately quotes Opitz's historical observation that the classical gradient/epimorphic field concept faded from mid-20th-century Western biology. However, Opitz's abstract explicitly integrates developmental fields with chromosomal aneuploidy, gene mutations, and 'genetically coded developmental information'—not Peat's thesis of an ideological neo-Darwinist purge suppressing holistic regeneration research.
+- [[SRC-2843 - Sturtevant (2001)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[adaptive-substance]]) — PubMed has metadata only and PMC1461782 lacks machine-readable XML text (metadata_only), preventing independent full-text audit (though Peat's own inline quote reveals Morgan's skepticism toward natural selection, contradicting Peat's portrayal of Morgan as a dogmatic neo-Darwinist).
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
@@ -148,3 +170,8 @@ tags:
 #### [[stemcells]] (¶28, `asserted_bare`)
 > August Weismann's most influential doctrine said that "somatic cells are mortal, only the germline cells are immortal," but he based the doctrine on his mistaken belief that only the "germline" cells contained all the genes of the organism. In 1885, to "refute" Darwin's belief that acquired traits could be inherited, he promulgated an absolute "barrier" between "germline" and "soma," and invented facts to show that hereditary information can flow only from the germline to the somatic cells, and not the other direction. Shortly after DNA became popular in the 1950s as "the genetic material," Weismann's barrier was restated as the Central Dogma of molecular genetics, that information flows only from DNA to RNA to protein, and never the other direction.
 - *Attribution note:* Historical account of Weismann (1885) and the Central Dogma without bibliographic citation.
+
+## Verification Search Log
+- `pubmed_search.py`: `Gilbert SF[Author] AND Opitz JM[Author] AND Raff RA[Author] AND "Resynthesizing" AND 1996[dp]` → Retrieved Gilbert, Opitz & Raff (1996, Dev Biol, PMID 8605997) documenting marginalization and genetic reintegration of morphogenetic fields.
+- `pubmed_search.py`: `"Thomas Hunt Morgan" AND (regeneration OR embryology) AND (genetics OR Darwin) AND history` → Retrieved Sunderland (2010), Maienschein (2016), and Frezza & Capocci (2018) on Morgan's regeneration career and methodological shift to genetics.
+- `search_web`: `"C. M. Child" "T. H. Morgan" student OR "prevented" publishing Columbia University Chicago` → Confirmed C. M. Child was a University of Chicago embryologist who founded Physiological Zoology (1928) and was not Morgan's student.

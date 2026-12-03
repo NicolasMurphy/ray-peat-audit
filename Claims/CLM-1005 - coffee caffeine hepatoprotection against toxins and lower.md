@@ -4,18 +4,18 @@ claim_id: CLM-1005
 claim_tier: thesis
 claim_type: clinical_outcome
 biological_context: human_clinical
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
-own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+verification_status: verified
+phenomenon_status: partially_confirmed
+mechanism_status: partially_right
+own_source_contradicts: contradicts_mechanism
+own_source_contradiction_count: 2
+evidence_scope: human_observational
+confidence: high
+timing_vs_field: citing_established
 first_asserted_date: 2000–2006
 date_precision: date_range
-field_first_primary_year: null
-field_consensus_year: null
+field_first_primary_year: 1993
+field_consensus_year: 2016
 citation_rollup: inferred_only
 article_count: 1
 cited_source_count: 7
@@ -33,17 +33,44 @@ tags:
 - **Proposed Mechanism:** Caffeine protects hepatocytes in part by inhibiting stress-induced PARP activation (preventing toxin-triggered energy depletion and cell death) and suppressing alcohol-induced GGT elevation, while coffee constituents induce hepatic detoxifying enzymes.
 - **First Asserted:** `2000–2006` (date_range) — Earliest Wayback verified in caffeine (latest ref: 2000, copyright: 2006, Wayback: 2006-08-10).
 - **Citation Status:** `inferred_only` (7 Peat-cited source(s) across 1 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `partially_right` | **Timing vs. Field:** `citing_established`
+- **Own Cited Source Contradicts Claim:** `contradicts_mechanism` (`2` contradicting source(s)) — [SRC-3810] Kröger et al. (1996) directly contradicts Peat's proposed PARP-inhibition mechanism by measuring hepatic nuclear PARP activity in acetaminophen-treated mice and explicitly reporting that PARP activity 'remained essentially unchanged.' [SRC-3813] Sugiyama et al. (1999) directly contradicts Peat's attribution of hepatoprotection to caffeine by fractionating beverage constituents and showing the caffeine-containing fraction had NO significant effect against D-galactosamine liver injury (attributing protection instead to soluble dietary fibers and acetate).
+
+## Verdict Analysis
+### Phenomenon
+The human epidemiological association between habitual **whole coffee** consumption and lower liver enzymes, reduced hepatic fibrosis, and lower cirrhosis risk is strongly and consistently confirmed: a systematic review and meta-analysis of 432,133 participants found each 2-cup/day increase in coffee consumption associated with a 44% lower risk of cirrhosis (RR 0.56, 95% CI 0.44–0.68), 38% lower alcoholic cirrhosis (RR 0.62), and 45% lower cirrhosis mortality (RR 0.55) ([Kennedy et al., 2016, Aliment Pharmacol Ther](https://pubmed.ncbi.nlm.nih.gov/26806124/); [Liu et al., 2015, PLoS One](https://pubmed.ncbi.nlm.nih.gov/26556483/)), and NHANES data (n=27,793) confirmed inverse associations with abnormal ALT, AST, ALP, and GGT ([Xiao et al., 2014, Hepatology](https://pubmed.ncbi.nlm.nih.gov/25124935/)). However, two key components of Peat's claim—attributing hepatoprotection predominantly to **caffeine** and claiming caffeine protects the liver against **acetaminophen (Tylenol)**—are refuted or contradicted: (1) NHANES demonstrated that **decaffeinated coffee** shows nearly identical inverse associations with abnormal ALT (OR 0.62) and GGT (OR 0.70) ([Xiao et al., 2014, Hepatology](https://pubmed.ncbi.nlm.nih.gov/25124935/)), and Peat's own cited D-galactosamine study proved the caffeine fraction had no significant hepatoprotective effect ([Sugiyama et al., 1999, J Nutr](https://pubmed.ncbi.nlm.nih.gov/10395599/)); and (2) caffeine's interaction with acetaminophen hepatotoxicity is sharply schedule- and context-dependent—while acute concomitant dosing in mice can competitively reduce acetaminophen bioactivation ([Gale & Smith, 1988, Res Commun Chem Pathol Pharmacol](https://pubmed.ncbi.nlm.nih.gov/3363219/)), 3-day caffeine pretreatment **markedly enhances** acetaminophen hepatotoxicity in mice ([Gale et al., 1986, Res Commun Chem Pathol Pharmacol](https://pubmed.ncbi.nlm.nih.gov/3704312/)), and caffeine **enhances** acetaminophen toxicity in alcohol-pretreated rat hepatocytes via CYP3A activation ([DiPetrillo et al., 2002, Toxicol Appl Pharmacol](https://pubmed.ncbi.nlm.nih.gov/12490133/)), making caffeine unsuitable as a clinical protectant against acetaminophen.
+
+### Proposed Mechanism
+Peat's mechanistic account is partially right on whole-coffee enzyme modulation but directly refuted—by his own cited sources—on PARP inhibition and caffeine exclusivity. Confirming half of Peat's mechanism, coffee diterpenes (cafestol and kahweol) genuinely induce hepatic Phase II detoxifying glutathione S-transferases (GST Yc2) while downregulating aflatoxin-activating CYPs in rats ([Cavin et al., 1998, Carcinogenesis](https://pubmed.ncbi.nlm.nih.gov/9744531/)), and caffeine itself inhibits experimental hepatic fibrogenesis via a mechanism Peat did not propose here: **antagonism of hepatic stellate cell adenosine A2A receptors**, suppressing fibrogenic collagen synthesis ([Chan et al., 2006, Br J Pharmacol](https://pubmed.ncbi.nlm.nih.gov/16783407/)). Conversely, Peat's PARP-inhibition mechanism for acetaminophen protection is explicitly negated by his own cited source ([Kröger et al., 1996, Gen Pharmacol](https://pubmed.ncbi.nlm.nih.gov/8742516/)), which directly assayed hepatic nuclear PARP activity and reported that 'PARP-activity remained essentially unchanged' (acute mouse APAP antagonism instead reflects competitive CYP mixed-function oxidase inhibition; [Gale & Smith, 1988, Res Commun Chem Pathol Pharmacol](https://pubmed.ncbi.nlm.nih.gov/3363219/)). Likewise, his own cited D-galactosamine study ([Sugiyama et al., 1999, J Nutr](https://pubmed.ncbi.nlm.nih.gov/10395599/)) proved soluble dietary fibers and acetate—not the inactive caffeine fraction—conferred protection, paralleling NHANES decaffeinated-coffee findings ([Xiao et al., 2014, Hepatology](https://pubmed.ncbi.nlm.nih.gov/25124935/)).
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `1993` | **Mainstream / Regulatory Consensus:** `2016`
+
+In his 2000–2006 essay (Wayback 2006-08-10), Peat directly cited 1993–2000 primary epidemiological and toxicological papers already documenting lower GGT/ALT/AST/ALP/bilirubin and reduced incident liver dysfunction in coffee drinkers ([Casiglia et al., 1993, Eur J Epidemiol](https://pubmed.ncbi.nlm.nih.gov/8104822/); [Kono et al., 1994, Am J Epidemiol](https://pubmed.ncbi.nlm.nih.gov/7909403/); [Nakanishi et al., 2000, Ind Health](https://pubmed.ncbi.nlm.nih.gov/10680318/)) alongside cafestol/kahweol GST induction ([Cavin et al., 1998, Carcinogenesis](https://pubmed.ncbi.nlm.nih.gov/9744531/)). While later large meta-analyses ([Kennedy et al., 2016, Aliment Pharmacol Ther](https://pubmed.ncbi.nlm.nih.gov/26806124/)) and mechanistic studies ([Chan et al., 2006, Br J Pharmacol](https://pubmed.ncbi.nlm.nih.gov/16783407/); [Xiao et al., 2014, Hepatology](https://pubmed.ncbi.nlm.nih.gov/25124935/)) solidified hepatology consensus on whole coffee's antifibrotic protection, toxicology had already demonstrated prior to 2006 that caffeine can potentiate acetaminophen hepatotoxicity under pretreatment or ethanol exposure ([Gale et al., 1986, Res Commun Chem Pathol Pharmacol](https://pubmed.ncbi.nlm.nih.gov/3704312/); [DiPetrillo et al., 2002, Toxicol Appl Pharmacol](https://pubmed.ncbi.nlm.nih.gov/12490133/)).
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Gale et al., 1986, Res Commun Chem Pathol Pharmacol](https://pubmed.ncbi.nlm.nih.gov/3704312/) (PMID:3704312) — `primary_literature` / `refutes_phenomenon`: Demonstrated 3-day caffeine pretreatment enhanced acetaminophen hepatotoxicity in mice via microsomal MFO induction, whereas only immediate acute co-injection antagonized toxicity.
+- [Gale & Smith, 1988, Res Commun Chem Pathol Pharmacol](https://pubmed.ncbi.nlm.nih.gov/3363219/) (PMID:3363219) — `primary_literature` / `refutes_mechanism`: Demonstrated acute caffeine antagonism of mouse acetaminophen hepatotoxicity is strictly schedule-dependent and mediated by competitive CYP mixed-function oxidase inhibition, while 3-day pretreatment worsens injury.
+- [Casiglia et al., 1993, Eur J Epidemiol](https://pubmed.ncbi.nlm.nih.gov/8104822/) (PMID:8104822, DOI:10.1007/BF00146266) — `primary_literature` / `establishes_timeline`: Peat's own cited source (SRC-3809) documenting lower GGT, ALT, ALP, and bilirubin in general-population coffee drinkers in 1993.
+- [Kono et al., 1994, Am J Epidemiol](https://pubmed.ncbi.nlm.nih.gov/7909403/) (PMID:7909403, DOI:10.1093/oxfordjournals.aje.a117062) — `primary_literature` / `establishes_timeline`: Peat's own cited source (SRC-3812) documenting lower serum GGT in Japanese male coffee drinkers (strongest among heavy alcohol drinkers).
+- [Kröger et al., 1996, Gen Pharmacol](https://pubmed.ncbi.nlm.nih.gov/8742516/) (PMID:8742516, DOI:10.1016/0306-3623(94)00293-2) — `primary_literature` / `refutes_mechanism`: Peat's own cited source (SRC-3810) proving hepatic nuclear PARP activity remained essentially unchanged despite 90-99% transaminase reduction by co-injected caffeine in mice.
+- [Cavin et al., 1998, Carcinogenesis](https://pubmed.ncbi.nlm.nih.gov/9744531/) (PMID:9744531, DOI:10.1093/carcin/19.8.1369) — `primary_literature` / `supports_mechanism`: Peat's own cited source (SRC-3811) demonstrating coffee diterpenes cafestol and kahweol induce GST Yc2 and suppress activating CYPs to inhibit aflatoxin B1 DNA binding in rats.
+- [Sugiyama et al., 1999, J Nutr](https://pubmed.ncbi.nlm.nih.gov/10395599/) (PMID:10395599, DOI:10.1093/jn/129.7.1361) — `primary_literature` / `refutes_mechanism`: Peat's own cited source (SRC-3813) proving the caffeine-containing fraction had no significant protective effect against D-galactosamine liver injury (soluble fibers and acetate mediated protection).
+- [Nakanishi et al., 2000, Ind Health](https://pubmed.ncbi.nlm.nih.gov/10680318/) (PMID:10680318, DOI:10.2486/indhealth.38.99) — `primary_literature` / `establishes_timeline`: Peat's own cited source (SRC-3814) showing prospective 4-year inverse association between coffee intake and incident elevated AST/ALT.
+- [DiPetrillo et al., 2002, Toxicol Appl Pharmacol](https://pubmed.ncbi.nlm.nih.gov/12490133/) (PMID:12490133, DOI:10.1006/taap.2002.9535) — `primary_literature` / `refutes_phenomenon`: Demonstrated caffeine potentiates acetaminophen hepatotoxicity in ethanol/isopentanol-pretreated rat hepatocytes via CYP3A-mediated formation of toxic APAP metabolite.
+- [Chan et al., 2006, Br J Pharmacol](https://pubmed.ncbi.nlm.nih.gov/16783407/) (PMID:16783407, DOI:10.1038/sj.bjp.0706812) — `primary_literature` / `qualifies_phenomenon`: Demonstrated caffeine and selective A2A antagonists attenuate experimental hepatic fibrosis by blocking adenosine A2A receptors on hepatic stellate cells.
+- [Xiao et al., 2014, Hepatology](https://pubmed.ncbi.nlm.nih.gov/25124935/) (PMID:25124935, DOI:10.1002/hep.27367) — `primary_literature` / `qualifies_phenomenon`: NHANES study (n=27,793) confirming both total AND decaffeinated coffee inversely associate with abnormal ALT, AST, ALP, and GGT, proving non-caffeine coffee constituents contribute substantially.
+- [Liu et al., 2015, PLoS One](https://pubmed.ncbi.nlm.nih.gov/26556483/) (PMID:26556483, DOI:10.1371/journal.pone.0142457) — `systematic_review_or_meta` / `supports_phenomenon`: Meta-analysis confirming inverse dose-response relationship between coffee intake and advanced hepatic fibrosis and cirrhosis.
+- [Kennedy et al., 2016, Aliment Pharmacol Ther](https://pubmed.ncbi.nlm.nih.gov/26806124/) (PMID:26806124, DOI:10.1111/apt.13523) — `systematic_review_or_meta` / `supports_phenomenon`: Systematic review and meta-analysis (432,133 participants) showing +2 cups/day coffee associates with RR 0.56 for cirrhosis, RR 0.62 for alcoholic cirrhosis, and RR 0.55 for cirrhosis mortality.
 
 ## Peat's Cited Sources
-- [[SRC-3809 - Casiglia (1993)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[caffeine]])
-- [[SRC-3812 - Kono (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[caffeine]])
-- [[SRC-3810 - Kr (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[caffeine]])
-- [[SRC-3811 - Cavin (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[caffeine]])
+- [[SRC-3809 - Casiglia (1993)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `supports`, in [[caffeine]]) — Directly supports Peat's observation that regular coffee drinkers exhibit lower serum GGT, ALT, alkaline phosphatase, and bilirubin, and even echoes the authors' speculative hypothesis implicating caffeine (though the study is observational and did not isolate caffeine from non-caffeine coffee components).
+- [[SRC-3812 - Kono (1994)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `supports`, in [[caffeine]]) — Directly supports that coffee intake inversely associates with serum GGT especially among heavier alcohol drinkers; notably, caffeinated green tea showed no inverse association with GGT, suggesting non-caffeine coffee components contribute beyond caffeine alone.
+- [[SRC-3810 - Kr (1996)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `contradicts/mechanism`, in [[caffeine]]) — Although co-injected caffeine markedly suppressed acetaminophen-induced serum transaminase release in male NMRI mice, Kröger et al. directly assayed hepatic nuclear PARP activity and explicitly reported that 'PARP-activity remained essentially unchanged'—directly refuting Peat's proposed mechanism that caffeine protects hepatocytes against acetaminophen by inhibiting stress-induced PARP activation.
+- [[SRC-3811 - Cavin (1998)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `supports`, in [[caffeine]]) — Directly supports the component of Peat's claim that coffee constituents (specifically the diterpenes cafestol and kahweol, not caffeine) protect against aflatoxin B1 genotoxicity in rats by inducing hepatic detoxifying enzymes (GST Yc2) and suppressing activating CYPs, although tested at high dietary ppm doses in rats using ex vivo S9 assays.
 - [[SRC-3815 - Tanaka (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[caffeine]])
-- [[SRC-3813 - Sugiyama (1999)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[caffeine]])
-- [[SRC-3814 - Nakanishi (2000)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[caffeine]])
+- [[SRC-3813 - Sugiyama (1999)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `contradicts/mechanism`, in [[caffeine]]) — While whole powdered coffee modestly attenuated D-galactosamine-induced ALT elevation in rats (weaker than all teas tested), Sugiyama et al. explicitly fractionated the active constituents and demonstrated that the caffeine-containing fraction had NO significant hepatoprotective effect, attributing protection instead to soluble dietary fibers and acetate—directly contradicting Peat's attribution of hepatoprotection to caffeine.
+- [[SRC-3814 - Nakanishi (2000)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `supports`, in [[caffeine]]) — Directly supports lower prospective 4-year incidence of elevated serum AST/ALT among regular coffee drinkers in a prospective cohort (though observational and without isolating caffeine from whole coffee).
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
@@ -51,3 +78,9 @@ tags:
 > Caffeine protects the liver from alcohol and acetaminophen (Tylenol) and other toxins, and coffee drinkers are less likely than people who dont use coffee to have elevated serum enzymes and other indications of liver damage.
 - *Local mechanism phrasing:* Caffeine protects hepatocytes in part by inhibiting stress-induced PARP activation (preventing toxin-triggered energy depletion and cell death) and suppressing alcohol-induced GGT elevation, while coffee constituents induce hepatic detoxifying enzymes.
 - *Attribution note:* Supported in bottom bibliography by Casiglia et al. (1993, ref 12, lower GGT/ALT/ALP/bilirubin), Kroger et al. (1996, ref 23, PARP antagonists against acetaminophen hepatotoxicity), Cavin et al. (1998, ref 26, cafestol/kahweol against aflatoxin B1), Kono et al. (1994, ref 27, lower GGT), Sugiyama et al. (1999, ref 29, teas/beverages suppressing D-galactosamine liver injury), Nakanishi et al. (2000, refs 31 & 32 [duplicate entry], lower liver dysfunction), and Tanaka et al. (1998, ref 34, lower GGT/AST/ALT among male alcohol drinkers).
+
+## Verification Search Log
+- `pubmed_search.py`: `(coffee[ti] AND cirrhosis[ti] AND meta-analysis[pt]) OR (Xiao[au] AND "decaffeinated coffee"[tiab] AND liver[tiab] AND 2014[dp])` → Retrieved Liu et al. 2015 PLoS One cirrhosis meta-analysis (PMID 26556483) and Xiao et al. 2014 Hepatology NHANES decaf study (PMID 25124935).
+- `pubmed_search.py`: `Kennedy[au] AND coffee[ti] AND cirrhosis[ti] AND 2016[dp]` → Retrieved Kennedy et al. 2016 Aliment Pharmacol Ther cirrhosis meta-analysis (PMID 26806124).
+- `pubmed_search.py`: `Chan[au] AND Cronstein[au] AND hepatic[ti] AND 2006[dp]` → Retrieved Chan et al. 2006 Br J Pharmacol adenosine A2A hepatic fibrosis study (PMID 16783407).
+- `pubmed_search.py`: `--pmids 3363219,3704312,12490133` → Retrieved Gale et al. 1986 (PMID 3704312), Gale & Smith 1988 (PMID 3363219), and DiPetrillo et al. 2002 (PMID 12490133) on schedule-dependent and alcohol-potentiated caffeine–acetaminophen hepatotoxicity.

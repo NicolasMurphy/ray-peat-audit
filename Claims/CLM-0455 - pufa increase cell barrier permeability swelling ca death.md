@@ -4,17 +4,17 @@ claim_id: CLM-0455
 claim_tier: thesis
 claim_type: mechanistic
 biological_context: mammalian_general
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
-own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+verification_status: verified
+phenomenon_status: partially_confirmed
+mechanism_status: wrong_mechanism
+own_source_contradicts: contradicts_both
+own_source_contradiction_count: 2
+evidence_scope: animal_in_vivo
+confidence: high
+timing_vs_field: divergent_no_consensus
 first_asserted_date: 1986–2006
 date_precision: date_range
-field_first_primary_year: null
+field_first_primary_year: 1978
 field_consensus_year: null
 citation_rollup: mixed
 article_count: 14
@@ -46,8 +46,33 @@ tags:
 - **Proposed Mechanism:** PUFAs bind structural proteins throughout the cell to raise water affinity, producing cellular and mitochondrial swelling, impaired oxidation, calcium entry, excitation, and a pro-inflammatory redox shift.
 - **First Asserted:** `1986–2006` (date_range) — Earliest Wayback verified in coronaryprogesterone (latest ref: 1999, copyright: 2006, Wayback: 2006-06-07); also asserted in 13 other article(s).
 - **Citation Status:** `mixed` (40 Peat-cited source(s) across 14 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `wrong_mechanism` | **Timing vs. Field:** `divergent_no_consensus`
+- **Own Cited Source Contradicts Claim:** `contradicts_both` (`2` contradicting source(s)) — Two prioritized cited sources directly contradict CLM-0455: (1) [SRC-0485] Prasad et al. (2010, PMID 20589836) directly contradicts Peat's extracellular calcium-entry / whole-cell permeability mechanism, proving that removing extracellular Ca2+ did NOT prevent PUFA-induced [Ca2+]i rise or cell death whereas ER Ca2+ depletion (thapsigargin) blocked both; and (2) [SRC-1173] Hillered & Chan (1988, PMID 3141627) directly contradicts both the phenomenon and mechanism claiming saturated fats like stearic acid do not impair mitochondria, concluding that saturated stearic (18:0) and palmitic (16:0) acids alongside 20:4 caused ischemic mitochondrial uncoupling while BSA reversal had no significant effect on DHA (22:6).
+
+## Verdict Analysis
+### Phenomenon
+In acute pathological and high-concentration unesterified free-fatty-acid models, specific components of this claim are confirmed: post-ischemic intraperitoneal injection of free arachidonic acid or DHA (unlike stearic acid) worsened BBB breakdown, edema, and infarction in ischemic rats ([Yang et al., 2007, Neurotoxicology](https://pubmed.ncbi.nlm.nih.gov/17854901/)), 20 uM unesterified PUFAs elevated [Ca2+]i, ROS, and cell death in isolated mouse thymocytes ([Prasad et al., 2010, J Cell Physiol](https://pubmed.ncbi.nlm.nih.gov/20589836/)), high dietary EPA/DHA augmented rat mesenteric vascular dextran permeability ([Dombrowsky et al., 2011, J Nutr](https://pubmed.ncbi.nlm.nih.gov/21775525/)), and free arachidonic acid inhibits mitochondrial Complex I/III and raises H2O2 in vitro ([Cocco et al., 1999, Free Radic Biol Med](https://pubmed.ncbi.nlm.nih.gov/10443919/)). However, Peat's overarching generalization—that PUFAs universally destabilize barriers and cause inflammation/cell death whereas saturated fats like stearic acid do not—is refuted across two axes: (1) saturated long-chain fatty acids (palmitic and stearic acid) ALSO uncouple mitochondria—as directly shown by Peat's own cited [Hillered & Chan, 1988, J Neurosci Res](https://pubmed.ncbi.nlm.nih.gov/3141627/) and [Cocco et al., 1999, Free Radic Biol Med](https://pubmed.ncbi.nlm.nih.gov/10443919/)—and palmitic acid is a canonical driver of ER stress, mitochondrial dysfunction, inflammation, and lipotoxic cell death in liver, beta-cells, and vasculature, actively counteracted by unsaturated fats ([Marra & Svegliati-Baroni, 2018, J Hepatol](https://pubmed.ncbi.nlm.nih.gov/29154964/); [Palomer et al., 2018, Trends Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/29290500/)); and (2) physiological esterified dietary n-3 PUFAs generally exert anti-inflammatory, inflammation-resolving, and endothelial-protective effects in humans rather than generalized barrier collapse ([Calder, 2017, Biochem Soc Trans](https://pubmed.ncbi.nlm.nih.gov/28900017/); [Sherratt et al., 2024, Cardiovasc Res](https://pubmed.ncbi.nlm.nih.gov/38252923/)).
+
+### Proposed Mechanism
+Peat's proposed mechanism—that PUFAs bind bulk intracellular structural proteins throughout the cell to raise cytoplasmic water affinity, causing generalized swelling and extracellular calcium entry—is unsupported by modern biophysics and directly contradicted by his own cited literature. First, PUFAs exert their physiological and pathophysiological actions primarily by esterifying into phospholipid bilayers (modulating membrane fluidity, lipid-raft organization, and embedded receptors/channels), serving as precursors to eicosanoids/resolvins, or—when unesterified at high concentrations—acting as protonophoric uncouplers and Complex I/III electron-transport modulators ([Gutiérrez et al., 2019, Int J Mol Sci](https://pubmed.ncbi.nlm.nih.gov/31614433/); [Schönfeld & Wojtczak, 2008, Free Radic Biol Med](https://pubmed.ncbi.nlm.nih.gov/18482593/)). Second, Peat's own cited [Prasad et al., 2010, J Cell Physiol](https://pubmed.ncbi.nlm.nih.gov/20589836/) directly refuted plasma-membrane leakiness/extracellular calcium entry by demonstrating that removing extracellular Ca2+ did NOT prevent PUFA-induced [Ca2+]i elevation or thymocyte death, whereas depleting intracellular ER calcium with thapsigargin blocked both. Third, Peat's own cited [Hillered & Chan, 1988, J Neurosci Res](https://pubmed.ncbi.nlm.nih.gov/3141627/) directly refuted PUFA-exclusive mitochondrial injury by showing saturated stearic (18:0) and palmitic (16:0) acids caused ischemic mitochondrial uncoupling alongside 20:4 while BSA reversal left DHA (22:6) unchanged.
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `1978` | **Mainstream / Regulatory Consensus:** `N/A`
+
+While free arachidonic-acid brain edema and ischemic mitochondrial uncoupling were documented in 1978–1988 ([Hillered & Chan, 1988, J Neurosci Res](https://pubmed.ncbi.nlm.nih.gov/3141627/)), Peat's non-membrane structural-protein water-affinity mechanism (rooted in Gilbert Ling's association-induction hypothesis) and his claim that saturated fats spare mitochondria and cells from lipotoxicity were never adopted by cell biology and conflict with modern membrane biophysics and saturated-fat lipotoxicity research ([Schönfeld & Wojtczak, 2008, Free Radic Biol Med](https://pubmed.ncbi.nlm.nih.gov/18482593/); [Marra & Svegliati-Baroni, 2018, J Hepatol](https://pubmed.ncbi.nlm.nih.gov/29154964/)).
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Hillered & Chan, 1988, J Neurosci Res](https://pubmed.ncbi.nlm.nih.gov/3141627/) (PMID:3141627, DOI:10.1002/jnr.490200407) — `primary_literature` / `refutes_phenomenon`: Peat-cited brain-ischemia study proving saturated stearic (18:0) and palmitic (16:0) acids alongside 20:4 caused mitochondrial uncoupling while DHA was unaffected by BSA reversal.
+- [Cocco et al., 1999, Free Radic Biol Med](https://pubmed.ncbi.nlm.nih.gov/10443919/) (PMID:10443919, DOI:10.1016/s0891-5849(99)00034-9) — `primary_literature` / `qualifies_phenomenon`: Shows free AA inhibits mitochondrial Complex I/III and raises H2O2 while state-4 uncoupling occurs independently of fatty acid saturation.
+- [Yang et al., 2007, Neurotoxicology](https://pubmed.ncbi.nlm.nih.gov/17854901/) (PMID:17854901, DOI:10.1016/j.neuro.2007.08.003) — `primary_literature` / `supports_phenomenon`: Peat-cited rat stroke model showing post-ischemic IP AA/DHA (unlike stearic acid) worsened BBB permeability, edema, and infarction.
+- [Schönfeld & Wojtczak, 2008, Free Radic Biol Med](https://pubmed.ncbi.nlm.nih.gov/18482593/) (PMID:18482593, DOI:10.1016/j.freeradbiomed.2008.04.029) — `primary_literature` / `refutes_mechanism`: Reviews free-fatty-acid protonophoric uncoupling and Complex I/III modulation within mitochondrial inner membranes rather than cytoplasmic protein water-affinity.
+- [Prasad et al., 2010, J Cell Physiol](https://pubmed.ncbi.nlm.nih.gov/20589836/) (PMID:20589836, DOI:10.1002/jcp.22290) — `primary_literature` / `refutes_mechanism`: Peat-cited thymocyte study showing 20 uM PUFAs kill cells via intracellular ER Ca2+ release (blocked by thapsigargin) NOT extracellular Ca2+ entry.
+- [Dombrowsky et al., 2011, J Nutr](https://pubmed.ncbi.nlm.nih.gov/21775525/) (PMID:21775525, DOI:10.3945/jn.111.143016) — `primary_literature` / `supports_phenomenon`: Peat-cited rat study showing high EPA/DHA diet increased basal and PAF-induced mesenteric vascular dextran permeability.
+- [Calder, 2017, Biochem Soc Trans](https://pubmed.ncbi.nlm.nih.gov/28900017/) (PMID:28900017, DOI:10.1042/BST20160474) — `primary_literature` / `refutes_phenomenon`: Reviews clinical anti-inflammatory and pro-resolving (resolvins/protectins/maresins) actions of dietary marine omega-3 PUFAs.
+- [Marra & Svegliati-Baroni, 2018, J Hepatol](https://pubmed.ncbi.nlm.nih.gov/29154964/) (PMID:29154964, DOI:10.1016/j.jhep.2017.11.014) — `primary_literature` / `refutes_phenomenon`: Establishes saturated palmitic acid as a major lipotoxic driver of ER stress, mitochondrial dysfunction, oxidative stress, and hepatocellular death.
+- [Palomer et al., 2018, Trends Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/29290500/) (PMID:29290500, DOI:10.1016/j.tem.2017.11.009) — `primary_literature` / `refutes_phenomenon`: Reviews saturated palmitic acid driving ER stress and insulin resistance whereas unsaturated oleic acid exerts protective anti-inflammatory effects.
+- [Gutiérrez et al., 2019, Int J Mol Sci](https://pubmed.ncbi.nlm.nih.gov/31614433/) (PMID:31614433, DOI:10.3390/ijms20205028) — `primary_literature` / `refutes_mechanism`: Reviews PUFA incorporation into phospholipid bilayers, lipid rafts, and receptor signaling rather than bulk structural-protein hydration.
+- [Sherratt et al., 2024, Cardiovasc Res](https://pubmed.ncbi.nlm.nih.gov/38252923/) (PMID:38252923, DOI:10.1093/cvr/cvad188) — `primary_literature` / `refutes_phenomenon`: Reviews endothelial and cardiovascular membrane-stabilizing properties of EPA in clinical trials.
 
 ## Peat's Cited Sources
 - [[SRC-3023 - Unknown (nd)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[bleeding-clotting-cancer]])
@@ -56,7 +81,7 @@ tags:
 - [[SRC-1178 - Chan (1980)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
 - [[SRC-1185 - Chan (1982)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
 - [[SRC-2431 - Unknown (1982)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers2]])
-- [[SRC-1173 - Hillered (1988)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
+- [[SRC-1173 - Hillered (1988)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `contradicts/both`, in [[glycemia]]) — Directly contradicts CLM-0455's claim and mechanism that PUFAs (including DHA) impair mitochondrial oxidation whereas saturated fats like stearic acid do not: Hillered & Chan (1988) explicitly concluded that saturated stearic (18:0) and palmitic (16:0) acids alongside 20:4 caused ischemic mitochondrial state-4 uncoupling, while BSA reversal of uncoupling did NOT significantly reduce DHA (22:6).
 - [[SRC-0482 - Hennig (1989)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[fats-functions-malfunctions]])
 - [[SRC-1179 - Hillered (1989)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
 - [[SRC-1399 - Dullaart (1992)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
@@ -69,32 +94,32 @@ tags:
 - [[SRC-1401 - Plante (1999)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
 - [[SRC-3025 - Usami (2001)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[bleeding-clotting-cancer]])
 - [[SRC-0480 - Alvarez-Guerra (2003)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[fats-functions-malfunctions]])
-- [[SRC-1019 - Bundgaard (2003)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[bleeding-clotting-cancer]])
+- [[SRC-1019 - Bundgaard (2003)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[bleeding-clotting-cancer]])
 - [[SRC-1519 - Linus (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
 - [[SRC-2433 - Unknown (1938)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers2]])
 - [[SRC-2432 - Unknown (1939)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers2]])
 - [[SRC-2435 - L (1948)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers2]])
-- [[SRC-2366 - Unknown (1978)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers2]])
+- [[SRC-2366 - Unknown (1978)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[alzheimers2]])
 - [[SRC-1178 - Chan (1980)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fishoil]])
 - [[SRC-2317 - Chan (1980)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
 - [[SRC-2430 - Unknown (1980)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers2]])
 - [[SRC-2575 - Seidel (1980)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[ms]])
 - [[SRC-1177 - Chan (1983)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fishoil]])
 - [[SRC-1177 - Chan (1983)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[ms]])
-- [[SRC-2267 - Unknown (1986)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[oils-in-context]])
-- [[SRC-1173 - Hillered (1988)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fishoil]])
+- [[SRC-2267 - Unknown (1986)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[oils-in-context]])
+- [[SRC-1173 - Hillered (1988)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `contradicts/both`, in [[fishoil]]) — Directly contradicts CLM-0455's claim and mechanism that PUFAs (including DHA) impair mitochondrial oxidation whereas saturated fats like stearic acid do not: Hillered & Chan (1988) explicitly concluded that saturated stearic (18:0) and palmitic (16:0) acids alongside 20:4 caused ischemic mitochondrial state-4 uncoupling, while BSA reversal of uncoupling did NOT significantly reduce DHA (22:6).
 - [[SRC-1182 - Chan (1988)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[ms]])
 - [[SRC-1179 - Hillered (1989)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fishoil]])
 - [[SRC-2328 - Masini (1990)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
-- [[SRC-1174 - Ray (1994)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fishoil]])
+- [[SRC-1174 - Ray (1994)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[fishoil]]) — Supports Peat's intermediate statement in fishoil that severe ATP depletion impairs Ca2+ homeostasis and triggers Ca2+-dependent AA release, but induced bioenergetic collapse with cyanide/2-DG—not exogenous PUFAs—and provides no evidence for PUFAs binding structural proteins, raising water affinity, or inducing vascular/tissue permeability.
 - [[SRC-2329 - Staub (1994)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
-- [[SRC-1175 - Stanimirovic (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fishoil]])
+- [[SRC-1175 - Stanimirovic (1995)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[fishoil]]) — Supports that oxidant-induced membrane lipid peroxidation inhibits BBB endothelial Na,K-ATPase and increases cellular leakiness in vitro, but applied exogenous ROS generators (H2O2/xanthine oxidase) rather than dietary or free PUFAs, did not test saturated fats, and did not evaluate structural protein binding.
 - [[SRC-1176 - Sweetman (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fishoil]])
 - [[SRC-2434 - L (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers2]])
 - [[SRC-2327 - Easton (1998)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
-- [[SRC-0483 - Yang (2007)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-functions-malfunctions]])
-- [[SRC-0485 - Prasad (2010)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-functions-malfunctions]])
-- [[SRC-0484 - Dombrowsky (2011)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-functions-malfunctions]])
+- [[SRC-0483 - Yang (2007)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[fats-functions-malfunctions]]) — Supports that post-stroke intraperitoneal bolus AA and DHA (unlike stearic acid) worsened BBB permeability, edema, MDA, and inflammation in ischemic rats, but used exogenous post-ischemic free fatty acid injection rather than dietary PUFAs, noted AA/DHA alone had little effect on glial ROS without H2O2, and did not test structural protein binding or cellular water affinity.
+- [[SRC-0485 - Prasad (2010)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `contradicts/mechanism`, in [[fats-functions-malfunctions]]) — Supports that 20 uM unesterified PUFAs elevate [Ca2+]i, ROS, and cell death in isolated murine thymocytes, but DIRECTLY CONTRADICTS CLM-0455's proposed mechanism of whole-cell permeability and extracellular calcium entry ('allowing more calcium to enter the cell'): removing extracellular Ca2+ had no effect on [Ca2+]i elevation or cell death, whereas ER Ca2+ depletion with thapsigargin blocked both, demonstrating internal ER Ca2+ release rather than plasma-membrane calcium leak.
+- [[SRC-0484 - Dombrowsky (2011)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[fats-functions-malfunctions]]) — Supports that a high EPA/DHA diet increased basal and PAF-induced mesenteric vascular fluid/dextran permeability in isolated perfused rat intestine, but does not measure endotoxin translocation, intracellular structural-protein water binding, mitochondrial swelling, or comparison against stearic acid.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
@@ -220,3 +245,10 @@ tags:
 #### [[unsaturatedfats]] (¶48, `asserted_bare`)
 > The endothelial lining of blood vessels is protected by saturated fats and oleic acid, damaged by polyunsaturated, and their barrier function is improved by the absence of PUFA.
 - *Attribution note:* Asserted directly without citation.
+
+## Verification Search Log
+- `pubmed_search.py`: `("polyunsaturated fatty acids"[tiab] AND ("membrane fluidity" OR "phospholipid bilayer") AND review[pt]) OR ("fatty acids"[ti] AND uncoupling[ti] AND mitochondria[ti])` → Retrieved Gutiérrez et al. (2019) and bilayer/lipid-raft reviews.
+- `pubmed_search.py`: `Wojtczak[Author] AND (2008[dp] OR 2016[dp]) AND "fatty acids" AND mitochondria` → Retrieved Schönfeld & Wojtczak (2008, PMID 18482593) on FFA protonophoric uncoupling and Complex I/III ROS modulation.
+- `pubmed_search.py`: `("palmitic acid"[tiab] OR "stearic acid"[tiab]) AND (lipotoxicity[tiab] OR mitochondrial[tiab] OR "endoplasmic reticulum stress"[tiab]) AND review[pt]` → Retrieved Marra & Svegliati-Baroni (2018) on saturated palmitic-acid lipotoxicity.
+- `pubmed_search.py`: `"Palmitic and Oleic Acid: The Yin and Yang of Fatty Acids in Type 2 Diabetes"` → Retrieved Palomer et al. (2018, PMID 29290500) contrasting palmitic acid lipotoxicity against unsaturated oleic acid protection.
+- `pubmed_search.py`: `("omega-3"[tiab] OR "n-3 polyunsaturated"[tiab]) AND ("intestinal permeability"[tiab] OR "blood-brain barrier"[tiab] OR "endothelial function"[tiab]) AND (meta-analysis[pt] OR "randomized controlled trial"[pt] OR review[pt])` → Retrieved Sherratt et al. (2024) on omega-3 endothelial and clinical effects.

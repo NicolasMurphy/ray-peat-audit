@@ -4,17 +4,17 @@ claim_id: CLM-0416
 claim_tier: thesis
 claim_type: physiological
 biological_context: mammalian_general
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
-own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+verification_status: verified
+phenomenon_status: partially_confirmed
+mechanism_status: partially_right
+own_source_contradicts: contradicts_mechanism
+own_source_contradiction_count: 1
+evidence_scope: human_rct_or_regulator
+confidence: high
+timing_vs_field: divergent_no_consensus
 first_asserted_date: 1993–2006
 date_precision: date_range
-field_first_primary_year: null
+field_first_primary_year: 1984
 field_consensus_year: null
 citation_rollup: mixed
 article_count: 10
@@ -42,20 +42,42 @@ tags:
 - **Proposed Mechanism:** Light activates cytochrome oxidase to maintain oxidative glucose metabolism, whereas darkness removes this activation and induces a glycolytic shift toward lactic acid production.
 - **First Asserted:** `1993–2006` (date_range) — Earliest Wayback verified in aging-estrogen-progesterone (latest ref: 2000, copyright: 2006, Wayback: 2006-08-10); also asserted in 9 other article(s).
 - **Citation Status:** `mixed` (10 Peat-cited source(s) across 10 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `partially_right` | **Timing vs. Field:** `divergent_no_consensus`
+- **Own Cited Source Contradicts Claim:** `contradicts_mechanism` (`1` contradicting source(s)) — [SRC-2678] Lynch et al. (1977, PMID 192851) directly contradicts Peat's mechanistic equation of darkness with a sympathetic-adrenal stress response: its title and adrenalectomy/ganglionectomy data prove darkness-induced melatonin is mediated via trans-synaptic SCG circadian nerves, NOT the adrenal-medullary stress pathway.
+
+## Verdict Analysis
+### Phenomenon
+The light-activation half of this thesis has real, bounded empirical support, whereas the darkness-as-antirespiratory-toxin half is inverted by human clinical sleep and circadian physiology. In cellular and animal models, red and near-infrared light (670–830 nm photobiomodulation) stimulates mitochondrial cytochrome c oxidase (Complex IV) and ATP synthesis, rescuing toxin-inhibited neurons ([Wong-Riley et al., 2005, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/15557336/); [de Freitas & Hamblin, 2016, IEEE J Sel Top Quantum Electron](https://pubmed.ncbi.nlm.nih.gov/28070154/)); bright light therapy is an RCT-validated treatment for seasonal affective disorder (SMD −0.37, RR 1.42 across 19 RCTs; [Pjrek et al., 2020, Psychother Psychosom](https://pubmed.ncbi.nlm.nih.gov/31574513/)); and a small 2024 human proof-of-concept study reported that 15 min of 670 nm red light exposure reduced 2-h OGTT blood glucose elevation by 27.7% ([Powner & Jeffery, 2024, J Biophotonics](https://pubmed.ncbi.nlm.nih.gov/38378043/)). Conversely, Peat's core claim that physiological darkness damages mitochondria and shifts nighttime metabolism toward antirespiratory lactic acid, lethargy, and weight gain is refuted: in controlled human sleep trials, it is LIGHT exposure during sleep (100 lx vs dim <3 lx darkness)—not darkness—that elevates nocturnal heart rate, increases sympathetic tone, and induces next-morning insulin resistance ([Mason et al., 2022, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/35286195/)), and darkness-regulated melatonin functions as a mitochondrial antioxidant and cardioprotective regulator rather than a mitochondrial toxin ([Baltatu et al., 2017, Cell Mol Life Sci](https://pubmed.ncbi.nlm.nih.gov/28791422/)).
+
+### Proposed Mechanism
+Peat's mechanism is partially right on red/NIR photon absorption by mitochondrial cytochrome c oxidase (Complex IV heme/copper centers, hypothesized to photodissociate inhibitory nitric oxide and boost electron transport; [Wong-Riley et al., 2005, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/15557336/); [de Freitas & Hamblin, 2016, IEEE J Sel Top Quantum Electron](https://pubmed.ncbi.nlm.nih.gov/28070154/)). However, the converse mechanistic claim—that darkness strips systemic tissues of CCO activation to induce nocturnal lactic acid fermentation, hypothyroid blockade, and adrenal-like melatonin stress—is biochemically unsupported and directly contradicted by Peat's own cited study ([Lynch et al., 1977, J Neural Transm](https://pubmed.ncbi.nlm.nih.gov/192851/)), which proved that darkness-induced pineal melatonin synthesis operates through a trans-synaptic circadian superior cervical ganglion pathway independent of the adrenal medulla, distinct from stress-induced melatonin. Likewise, his cited human thyroid circadian paper reported only minor within-normal-range diurnal T4/T3 fluctuations of no clinical consequence, not nocturnal thyroid blockade ([Lucke et al., 1977, Acta Endocrinol (Copenh)](https://pubmed.ncbi.nlm.nih.gov/578614/)).
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `1984` | **Mainstream / Regulatory Consensus:** `N/A`
+
+Red/NIR photobiomodulation of mitochondrial enzymes and bright light therapy for SAD originated in the 1980s–2005 ([Wong-Riley et al., 2005, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/15557336/)), concurrent with or preceding Peat's earliest verified Wayback date (2006-08-10; range 1993–2006), and a small 2024 human pilot later linked 670 nm light to reduced OGTT glycemic spikes ([Powner & Jeffery, 2024, J Biophotonics](https://pubmed.ncbi.nlm.nih.gov/38378043/)). However, Peat's central bioenergetic doctrine—that physiological darkness itself is a major catabolic stressor causing nocturnal mitochondrial damage and lactic acid accumulation—has never been adopted by circadian or metabolic physiology and runs directly opposite to human light-at-night cardiometabolic evidence ([Mason et al., 2022, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/35286195/)).
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Lynch et al., 1977, J Neural Transm](https://pubmed.ncbi.nlm.nih.gov/192851/) (PMID:192851, DOI:10.1007/BF01250561) — `primary_literature` / `refutes_mechanism`: Peat's own cited source (SRC-2678), demonstrating adrenalectomy blocks stress-induced but NOT darkness-induced pineal melatonin synthesis.
+- [Lucke et al., 1977, Acta Endocrinol (Copenh)](https://pubmed.ncbi.nlm.nih.gov/578614/) (PMID:578614, DOI:10.1530/acta.0.0860081) — `primary_literature` / `qualifies_phenomenon`: Peat's own cited source (SRC-3364), concluding diurnal T4/T3 fluctuations are minor, remain within the normal range, and are not present in all individuals.
+- [Wong-Riley et al., 2005, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/15557336/) (PMID:15557336, DOI:10.1074/jbc.M409650200) — `primary_literature` / `supports_mechanism`: Demonstrated 670/830 nm LED photobiomodulation parallels oxidized cytochrome c oxidase absorption and partially restores neuronal CCO activity and ATP after KCN/TTX inhibition.
+- [de Freitas & Hamblin, 2016, IEEE J Sel Top Quantum Electron](https://pubmed.ncbi.nlm.nih.gov/28070154/) (PMID:28070154, DOI:10.1109/JSTQE.2016.2561201) — `primary_literature` / `supports_mechanism`: Reviews photobiomodulation mechanisms centered on red/NIR photon absorption by Complex IV (cytochrome c oxidase) and NO photodissociation, while noting ongoing mechanistic uncertainty.
+- [Baltatu et al., 2017, Cell Mol Life Sci](https://pubmed.ncbi.nlm.nih.gov/28791422/) (PMID:28791422, DOI:10.1007/s00018-017-2613-y) — `primary_literature` / `refutes_phenomenon`: Reviews nocturnal melatonin's antioxidant and mitochondrial-protective actions in cardiovascular physiology, contradicting Peat's framing of darkness/melatonin as mitochondrial stress.
+- [Pjrek et al., 2020, Psychother Psychosom](https://pubmed.ncbi.nlm.nih.gov/31574513/) (PMID:31574513, DOI:10.1159/000502891) — `systematic_review_or_meta` / `supports_phenomenon`: Meta-analysis of 19 RCTs showing bright light therapy is effective for seasonal affective disorder (SMD -0.37, RR 1.42).
+- [Mason et al., 2022, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/35286195/) (PMID:35286195, DOI:10.1073/pnas.2113290119) — `primary_literature` / `refutes_phenomenon`: Controlled human sleep study proving light exposure during sleep (100 lx vs <3 lx darkness) elevates heart rate and induces next-morning insulin resistance.
+- [Powner & Jeffery, 2024, J Biophotonics](https://pubmed.ncbi.nlm.nih.gov/38378043/) (PMID:38378043, DOI:10.1002/jbio.202300521) — `primary_literature` / `supports_phenomenon`: Small human proof-of-concept study showing 15 min of 670 nm red light exposure reduced 2-h post-OGTT blood glucose AUC by 27.7%.
 
 ## Peat's Cited Sources
-- [[SRC-2678 - Lynch (1977)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[aging-eyes]])
-- [[SRC-0934 - Pikulev (1984)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[co2]])
+- [[SRC-2678 - Lynch (1977)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `contradicts/mechanism`, in [[aging-eyes]]) — While confirming that physical immobilization stress increases rat pineal melatonin via the adrenal medulla, Lynch et al. (1977) directly contradict Peat's mechanistic equation of darkness with a sympathetic-adrenal stress response (aging-eyes p4): their title and data explicitly dissociate darkness-induced melatonin (unaffected by adrenalectomy, driven by trans-synaptic SCG circadian innervation) from adrenal-medullary stress melatonin, and they never link darkness to mitochondrial or cytochrome oxidase impairment.
+- [[SRC-0934 - Pikulev (1984)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[co2]]) — Shows 632.8 nm red laser irradiation alters some rat brain Krebs-cycle and glutamate-metabolism enzymes in vivo (partly via adrenergic signaling), but does not test cytochrome oxidase, glucose oxidation, darkness-induced lactic acid shifts, or weight gain.
 - [[SRC-2679 - Oxenkrug (1985)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[aging-eyes]])
 - [[SRC-2680 - Seggie (1985)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[aging-eyes]])
-- [[SRC-2681 - Weinstock (1985)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[aging-eyes]])
+- [[SRC-2681 - Weinstock (1985)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[aging-eyes]])
 - [[SRC-3644 - Shu (2002)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[stemcells]])
-- [[SRC-3364 - Lucke (1977)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[water]])
-- [[SRC-3363 - Zatz (1989)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[water]])
-- [[SRC-3361 - Unknown (1991)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[water]])
-- [[SRC-3362 - Zatz (1991)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[water]])
+- [[SRC-3364 - Lucke (1977)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[water]]) — Supports a modest physiological nocturnal TSH peak and T4/T3 nadir between 11 PM and 3 AM in 4-5 volunteers, but Peat exaggerates minor within-normal-range circadian fluctuations into nocturnal thyroid blockade causing hypothyroid cytochrome oxidase impairment and stress vulnerability.
+- [[SRC-3363 - Zatz (1989)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[water]]) — Supports that ouabain and K+-free solution mimic dark pulses in resetting the circadian pacemaker of cultured chick pineal cells, but does not measure cytochrome oxidase, glucose oxidation, or lactic acid or establish darkness as a mammalian mitochondrial stressor.
+- [[SRC-3361 - Unknown (1991)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[water]]) — Supports Peat's specific cited detail that low salt/cell swelling mimics dark-pulse circadian phase shifting in cultured chick pineal cells, but Peat extrapolates an avian circadian-pacemaker phase-response phenomenon into darkness suppressing mammalian cytochrome oxidase and inducing antirespiratory lactic acid production.
+- [[SRC-3362 - Zatz (1991)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[water]]) — Supports that hypotonic low-salt pulses mimic dark-pulse circadian phase shifting in cultured chick pineal cells, but Peat extrapolates this avian clock phase-response finding into darkness suppressing mitochondrial cytochrome oxidase and promoting lactic acid in mammals.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
@@ -150,3 +172,9 @@ tags:
 > During the night, there are many changes that suggest that the thyroid functions are being blocked, for example a surge in the thyroid stimulating hormone, with T4 and T3 being lowest between 11 PM and 3 AM (Lucke, et al., 1977), while temperature and energy production are at their lowest. This suggests that the problems of hypothyroidism will be most noticeable during the night.
 - *Local mechanism phrasing:* Nocturnal blockade of thyroid hormone output lowers temperature and energy production overnight.
 - *Attribution note:* Explicitly cites Lucke et al. (1977, ref 32).
+
+## Verification Search Log
+- `pubmed_search.py`: `Wong-Riley AND "Photobiomodulation directly benefits" AND 2005[dp]` → Retrieved Wong-Riley et al. (2005, JBC) linking 670/830 nm photobiomodulation directly to cytochrome c oxidase.
+- `pubmed_search.py`: `Powner[Author] AND "670 nm" AND glucose` → Retrieved Powner & Jeffery (2024) showing 670 nm red light lowered human OGTT blood glucose AUC by 27.7%.
+- `pubmed_search.py`: `Mason[Author] AND Zee[Author] AND "light exposure" AND sleep AND 2022[dp]` → Retrieved Mason et al. (2022, PNAS) showing nighttime light during sleep impairs insulin sensitivity relative to dim darkness.
+- `pubmed_search.py`: `"seasonal affective disorder"[ti] AND "light therapy"[ti] AND (meta-analysis[pt] OR systematic review[pt])` → Retrieved Pjrek et al. (2020) meta-analysis of 19 RCTs confirming bright light therapy efficacy for SAD.

@@ -4,18 +4,18 @@ claim_id: CLM-0867
 claim_tier: thesis
 claim_type: mechanistic
 biological_context: cellular_biochemical
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
+verification_status: verified
+phenomenon_status: partially_confirmed
+mechanism_status: wrong_mechanism
+own_source_contradicts: "no"
 own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+evidence_scope: human_observational
+confidence: high
+timing_vs_field: divergent_no_consensus
 first_asserted_date: 1997–2007
 date_precision: date_range
-field_first_primary_year: null
-field_consensus_year: null
+field_first_primary_year: 1993
+field_consensus_year: 2011
 citation_rollup: mixed
 article_count: 2
 cited_source_count: 23
@@ -34,8 +34,33 @@ tags:
 - **Proposed Mechanism:** Decreasing cellular ATP and energy charge randomizes ordered intracellular water (detectable by MRI before opacity), disrupts longitudinal electroosmotic nutrient streaming, swaps Mg for Ca, activates crystallin proteolysis, and drives protein/collagen cross-linking.
 - **First Asserted:** `1997–2007` (date_range) — Earliest Wayback verified in transparency-cataracts (latest ref: 1997, copyright: 2006, Wayback: 2007-12-29); also asserted in 1 other article(s).
 - **Citation Status:** `mixed` (23 Peat-cited source(s) across 2 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `wrong_mechanism` | **Timing vs. Field:** `divergent_no_consensus`
+- **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
+
+## Verdict Analysis
+### Phenomenon
+Mainstream cataract research confirms several descriptive observations in Peat's thesis while refuting his overarching claims of metabolic reversibility and unified swollen-yet-stiff pathology. Consistent with Peat, age-related cataract is biologically distinct from normal lens aging ([Truscott, 2005, Exp Eye Res](https://pubmed.ncbi.nlm.nih.gov/15862178/); [Michael & Bron, 2011, Philos Trans R Soc Lond B Biol Sci](https://pubmed.ncbi.nlm.nih.gov/21402586/)); experimental osmotic/cortical cataracts do exhibit early MRI T1/T2 prolongation prior to visible opacity ([Mori, 1993, Nippon Ganka Gakkai Zasshi](https://pubmed.ncbi.nlm.nih.gov/8256667/)), epithelial ATP/Na+,K+-ATPase impairment, Ca2+ and Na+ influx, K+ loss, and proteolysis ([Spector, 1995, FASEB J](https://pubmed.ncbi.nlm.nih.gov/7672510/); [Nagai & Ito, 2007, Toxicology](https://pubmed.ncbi.nlm.nih.gov/17936468/)); and advanced nuclear cataracts exhibit dramatic protein cross-linking and mechanical stiffening ([Heys & Truscott, 2008, Exp Eye Res](https://pubmed.ncbi.nlm.nih.gov/18289531/)). However, two central assertions are refuted: first, established human age-related cataracts are NOT reversible by restoring metabolic energy—surgical lens extraction remains the only proven curative treatment worldwide ([Liu et al., 2017, Lancet](https://pubmed.ncbi.nlm.nih.gov/28242111/); [Spector, 1995, FASEB J](https://pubmed.ncbi.nlm.nih.gov/7672510/)), while experimental anti-aggregation compounds like lanosterol remain strictly preclinical ([Lyu et al., 2021, NPJ Regen Med](https://pubmed.ncbi.nlm.nih.gov/34599192/)). Second, Peat conflates fundamentally distinct cataract subtypes: cortical cataracts involve membrane permeability failure and localized osmotic swelling without marked nuclear stiffening, whereas nuclear cataracts involve homogeneous oxidative protein cross-linking and hardening without osmotic swelling ([Heys & Truscott, 2008, Exp Eye Res](https://pubmed.ncbi.nlm.nih.gov/18289531/); [Michael & Bron, 2011, Philos Trans R Soc Lond B Biol Sci](https://pubmed.ncbi.nlm.nih.gov/21402586/)).
+
+### Proposed Mechanism
+While ATP depletion, pump failure, and Ca2+-activated proteolysis occur in experimental and cortical cataracts, Peat's unifying biophysical mechanism fails on four established physiological facts. First, the avascular lens core lacks mitochondria and normally depends on anaerobic glycolysis in a physiologically hypoxic milieu; excessive intraocular oxygen exposure (e.g., after vitrectomy), NOT impaired oxidative respiration, drives oxidative nuclear cataractogenesis ([Holekamp et al., 2005, Am J Ophthalmol](https://pubmed.ncbi.nlm.nih.gov/15733992/); [Shui et al., 2006, Invest Ophthalmol Vis Sci](https://pubmed.ncbi.nlm.nih.gov/16565394/)). Second, elevated lactic acid acidifies rather than alkalinizes intracellular pH. Third, MRI T1/T2 prolongation in early sugar/cortical cataract reflects osmotic water accumulation and macromolecular hydration pools ([Mori, 1993, Nippon Ganka Gakkai Zasshi](https://pubmed.ncbi.nlm.nih.gov/8256667/)), not Ling/Drost-Hansen randomization of bulk ordered intracellular water. Fourth, longitudinal lens fluid circulation is driven by membrane ion pumps, gap junctions, and aquaporins rather than electroosmotic streaming ([Mathias et al., 2007, J Membr Biol](https://pubmed.ncbi.nlm.nih.gov/17568975/)).
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `1993` | **Mainstream / Regulatory Consensus:** `2011`
+
+Peat formulated this unified energy-deficiency, ordered-water, reversible-cataract thesis across transparency-cataracts (1997-2007, Wayback 2007-12-29) and cataracts-water-energy-light-aging. Mainstream lens biology never adopted this structured-water or metabolic-reversal model, instead establishing hyperoxic/GSH-barrier nuclear oxidation versus osmotic cortical pathology ([Truscott, 2005, Exp Eye Res](https://pubmed.ncbi.nlm.nih.gov/15862178/); [Michael & Bron, 2011, Philos Trans R Soc Lond B Biol Sci](https://pubmed.ncbi.nlm.nih.gov/21402586/)) and surgical extraction as the sole proven therapy for established human cataracts ([Liu et al., 2017, Lancet](https://pubmed.ncbi.nlm.nih.gov/28242111/)).
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Mori, 1993, Nippon Ganka Gakkai Zasshi](https://pubmed.ncbi.nlm.nih.gov/8256667/) (PMID:8256667) — `primary_literature` / `supports_phenomenon`: Confirmed MRI T1/T2 prolongation precedes histological changes in rat galactosemic sugar cataract.
+- [Spector, 1995, FASEB J](https://pubmed.ncbi.nlm.nih.gov/7672510/) (PMID:7672510) — `systematic_review_or_meta` / `qualifies_phenomenon`: Confirms oxidative ATP/pump/hydration collapse in cortical cataract while explicitly stating oxidative lens damage does not appear reversible.
+- [Truscott, 2005, Exp Eye Res](https://pubmed.ncbi.nlm.nih.gov/15862178/) (PMID:15862178, DOI:10.1016/j.exer.2004.12.007) — `systematic_review_or_meta` / `qualifies_phenomenon`: Establishes nuclear cataract as distinct from normal aging and driven by loss of nuclear GSH protection against oxidation.
+- [Holekamp et al., 2005, Am J Ophthalmol](https://pubmed.ncbi.nlm.nih.gov/15733992/) (PMID:15733992, DOI:10.1016/j.ajo.2004.09.046) — `primary_literature` / `refutes_mechanism`: Demonstrated in humans that vitrectomy sharply elevates perilenticular oxygen tension, linking excessive oxygen rather than impaired oxidative respiration to nuclear cataract.
+- [Shui et al., 2006, Invest Ophthalmol Vis Sci](https://pubmed.ncbi.nlm.nih.gov/16565394/) (PMID:16565394, DOI:10.1167/iovs.05-1475) — `primary_literature` / `refutes_mechanism`: Mapped intraocular oxygen showing low physiological oxygen around the lens and proportional ROS-linked O2 consumption increases under hyperoxia.
+- [Nagai & Ito, 2007, Toxicology](https://pubmed.ncbi.nlm.nih.gov/17936468/) (PMID:17936468, DOI:10.1016/j.tox.2007.09.002) — `primary_literature` / `supports_phenomenon`: Showed ATP loss and Ca2+-ATPase dysfunction elevating Ca2+ in hereditary UPL rat cataracts.
+- [Mathias et al., 2007, J Membr Biol](https://pubmed.ncbi.nlm.nih.gov/17568975/) (PMID:17568975, DOI:10.1007/s00232-007-9019-y) — `systematic_review_or_meta` / `refutes_mechanism`: Establishes ion-pump/gap-junction/aquaporin osmotic microcirculation rather than electroosmosis.
+- [Heys & Truscott, 2008, Exp Eye Res](https://pubmed.ncbi.nlm.nih.gov/18289531/) (PMID:18289531, DOI:10.1016/j.exer.2007.12.009) — `primary_literature` / `qualifies_phenomenon`: Showed marked mechanical stiffening in human nuclear cataracts but not consistently in cortical cataracts.
+- [Michael & Bron, 2011, Philos Trans R Soc Lond B Biol Sci](https://pubmed.ncbi.nlm.nih.gov/21402586/) (PMID:21402586, DOI:10.1098/rstb.2010.0300) — `systematic_review_or_meta` / `qualifies_phenomenon`: Distinguishes homogeneous oxidative/cross-linking nuclear cataracts (driven by GSH barrier) from stepwise membrane-permeability cortical cataracts.
+- [Liu et al., 2017, Lancet](https://pubmed.ncbi.nlm.nih.gov/28242111/) (PMID:28242111, DOI:10.1016/S0140-6736(17)30544-5) — `systematic_review_or_meta` / `refutes_phenomenon`: Lancet clinical seminar confirming surgery remains the only established curative treatment for human age-related cataract.
+- [Lyu et al., 2021, NPJ Regen Med](https://pubmed.ncbi.nlm.nih.gov/34599192/) (PMID:34599192, DOI:10.1038/s41536-021-00171-x) — `primary_literature` / `refutes_phenomenon`: Confirms surgery remains the only established clinical cataract treatment, with lanosterol strictly at the preclinical/in vitro stage.
 
 ## Peat's Cited Sources
 - [[SRC-2772 - Laursen (1976)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[transparency-cataracts]])
@@ -46,20 +71,20 @@ tags:
 - [[SRC-2771 - Unknown (1987)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[transparency-cataracts]])
 - [[SRC-2774 - Tsubota (1987)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[transparency-cataracts]])
 - [[SRC-2770 - Mizuno (1989)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[transparency-cataracts]])
-- [[SRC-2778 - Walsh (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[transparency-cataracts]])
-- [[SRC-2779 - Varma (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[transparency-cataracts]])
+- [[SRC-2778 - Walsh (1994)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[transparency-cataracts]])
+- [[SRC-2779 - Varma (1995)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[transparency-cataracts]])
 - [[SRC-2776 - Unknown (1997)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[transparency-cataracts]])
-- [[SRC-2740 - Walter (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
-- [[SRC-2741 - Raymond (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
-- [[SRC-2739 - Lord (1858)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
-- [[SRC-2738 - ABBOTT (1962)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
-- [[SRC-2737 - Mori (1993)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
+- [[SRC-2740 - Walter (nd)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[cataracts-water-energy-light-aging]]) — Accurately reflects Drost-Hansen's vicinal-water framework proposing altered interfacial water properties near surfaces, but Peat extrapolates this contested general physical-chemistry hypothesis to explain ocular lens cataractogenesis, ATP-driven water ordering, and cataract reversibility, none of which Drost-Hansen tested.
+- [[SRC-2741 - Raymond (nd)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[cataracts-water-energy-light-aging]]) — Accurately notes Damadian's 1971 NMR observation linking prolonged T1/T2 relaxation times to greater water motional freedom in malignant rat tumors, but extrapolates far beyond it to claim clinical medicine failed to assimilate NMR water relaxation (modern MRI contrast relies directly on T1/T2 water relaxation) and to support Peat's reversible metabolic cataract model.
+- [[SRC-2739 - Lord (1858)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[cataracts-water-energy-light-aging]]) — Only 1858 bibliographic metadata and secondary summaries were retrieved (not the primary Proceedings of the Royal Society text itself); scored unretrievable per strict methodology.
+- [[SRC-2738 - ABBOTT (1962)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[cataracts-water-energy-light-aging]]) — Direct abstract and full text of Abbott & Baskin (1962) could not be retrieved from PubMed, PMC XML, or OpenAlex due to missing historical abstract and Wiley XML restriction; fidelity is scored unretrievable per strict source-audit rules.
+- [[SRC-2737 - Mori (1993)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[cataracts-water-energy-light-aging]]) — Directly supports Peat's observation that MRI T1/T2 water signals change in rat galactosemic cataract before visible histological opacity. However, Mori (1993) studied osmotic sugar cataract (aldose reductase pathway) and did not demonstrate ATP-depletion-induced randomization of ordered interfacial water, intracellular alkalinization, or metabolic reversal of human age-related cataracts.
 - [[SRC-2746 - Mishra (1997)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
 - [[SRC-2743 - R (2000)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
 - [[SRC-2744 - Hu (2000)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
 - [[SRC-2748 - Moffat (2002)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
 - [[SRC-2747 - Donaldson (2004)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
-- [[SRC-2742 - Heys (2008)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
+- [[SRC-2742 - Heys (2008)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[cataracts-water-energy-light-aging]]) — Supports elevated stiffness specifically in advanced human nuclear cataracts (while cortical cataracts often did not stiffen), but Peat generalizes stiffness to all cataracts and pairs it with increased water content—conflating hardened nuclear cataracts with osmotically swollen cortical cataracts to construct a unified energy-deficiency model Heys & Truscott did not test.
 - [[SRC-2745 - Eldred (2011)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
 
 ## Wording Variants & Adduced Evidence Occurrences
@@ -142,3 +167,7 @@ tags:
 #### [[transparency-cataracts]] (¶26, `asserted_bare`)
 > One man who took thyroid, USP, and vitamin E told me that his cataracts had regressed, but I havent known other people who tried this.
 - *Attribution note:* Anecdotal personal communication.
+
+## Verification Search Log
+- `pubmed_search.py`: `(Michael[au] AND Bron[au] AND lens[ti] AND 2011[dp]) OR (Beebe[au] AND oxygen[ti] AND "nuclear cataract"[tiab]) OR ("lanosterol"[tiab] AND cataract[ti] AND (review[pt] OR human[tiab]))` → Retrieved Michael & Bron 2011 (PMID 21402586) and Lyu et al. 2021 lanosterol/surgery review (PMID 34599192).
+- `pubmed_search.py`: `(Liu[au] AND "Cataracts"[ti] AND Lancet[ta] AND 2017[dp]) OR (Beebe[au] AND oxygen[ti] AND lens[ti])` → Retrieved Liu et al. 2017 Lancet seminar (PMID 28242111) and Shui et al. 2006 rabbit lens oxygen study (PMID 16565394).

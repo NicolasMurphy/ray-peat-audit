@@ -4,18 +4,18 @@ claim_id: CLM-0874
 claim_tier: thesis
 claim_type: physiological
 biological_context: human_clinical
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
-own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+verification_status: verified
+phenomenon_status: partially_confirmed
+mechanism_status: partially_right
+own_source_contradicts: contradicts_both
+own_source_contradiction_count: 2
+evidence_scope: human_observational
+confidence: high
+timing_vs_field: concurrent
 first_asserted_date: 1997–2007
 date_precision: date_range
-field_first_primary_year: null
-field_consensus_year: null
+field_first_primary_year: 2000
+field_consensus_year: 2005
 citation_rollup: mixed
 article_count: 1
 cited_source_count: 4
@@ -33,14 +33,42 @@ tags:
 - **Proposed Mechanism:** Age-related lens browning occurs uniformly with normal aging dehydration (distinct from localized cataract swelling), and central neural visual processing corrects for the yellow optical filtering.
 - **First Asserted:** `1997–2007` (date_range) — Earliest Wayback verified in transparency-cataracts (latest ref: 1997, copyright: 2006, Wayback: 2007-12-29).
 - **Citation Status:** `mixed` (4 Peat-cited source(s) across 1 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `partially_right` | **Timing vs. Field:** `concurrent`
+- **Own Cited Source Contradicts Claim:** `contradicts_both` (`2` contradicting source(s)) — Two bibliography-inferred sources directly contradict CLM-0874: [SRC-2781] Harding (1994-1995, Doc Ophthalmol 88:345-9, PMID 7635002) explicitly negates Peat's damaged-tryptophan mechanism by stating tryptophan destruction 'was not found in brown cataract lenses' and treats lens browning as brown nuclear cataract pathology; [SRC-2793] Babizhayev (1989, Graefes Arch Clin Exp Ophthalmol 227:384-91, PMID 2777108) directly contradicts Peat's benign-drying phenomenon by linking progressive oxidized-PUFA blue-green lipid fluorophores directly to human cataract initiation and maturation.
+
+## Verdict Analysis
+### Phenomenon
+Peat's vision-science insight that central neural adaptation compensates for normal age-related lens yellowing to preserve perceived color appearance is strikingly well confirmed, yet his claim that age-related lens browning is harmless, uniform drying that does not significantly impair vision is refuted by clinical ophthalmology. Psychophysical studies across the lifespan and longitudinal measurements before and after cataract extraction prove that although the aging human lens absorbs progressively more short-wavelength (blue) light, suprathreshold color appearance, achromatic white settings, and basic color naming remain nearly identical between young and older observers because the visual nervous system undergoes long-term chromatic renormalization ([Delahunt et al., 2004, Vis Neurosci](https://pubmed.ncbi.nlm.nih.gov/15518204/); [Werner et al., 2004, Opt Rev](https://pubmed.ncbi.nlm.nih.gov/19844600/); [Hardy et al., 2005, Psychol Sci](https://pubmed.ncbi.nlm.nih.gov/15828980/); [Lillo et al., 2012, Span J Psychol](https://pubmed.ncbi.nlm.nih.gov/22774419/); [Tregillus et al., 2016, J Opt Soc Am A](https://pubmed.ncbi.nlm.nih.gov/26924924/)). Biochemical analyses also confirm that Maillard advanced glycation endproducts (AGEs) and tryptophan-pathway kynurenine derivatives accumulate in aging human lenses ([Bron et al., 2000, Ophthalmologica](https://pubmed.ncbi.nlm.nih.gov/10657747/); [Smuda et al., 2015, Biochemistry](https://pubmed.ncbi.nlm.nih.gov/25849437/)). However, lens yellowing/browning is NOT harmless uniform dehydration separate from visually disabling cataract: brunescence concentrates predominantly in the lens nucleus and progresses on a continuum into nuclear sclerotic and brunescent cataracts that increase intraocular light scatter, degrade contrast sensitivity and glare tolerance, and significantly impair fine color discrimination—especially along the blue-yellow (tritan) and protan axes—with measurable recovery after cataract surgery ([Jolly et al., 2022, Ophthalmol Sci](https://pubmed.ncbi.nlm.nih.gov/36249699/); [Alghamdi, 2026, Cureus](https://pubmed.ncbi.nlm.nih.gov/41988617/)). Furthermore, reduced short-wavelength transmittance in aged lenses diminishes non-visual melanopsin-driven circadian light signaling and nighttime melatonin suppression compared with younger lenses ([Eto et al., 2021, Ophthalmic Physiol Opt](https://pubmed.ncbi.nlm.nih.gov/33772847/); [Desmettre et al., 2024, J Fr Ophtalmol](https://pubmed.ncbi.nlm.nih.gov/38241770/)), even though pupillary light reflexes partially compensate in healthy aging ([Rukmini et al., 2017, Sci Rep](https://pubmed.ncbi.nlm.nih.gov/28266650/)).
+
+### Proposed Mechanism
+Peat's neural-compensation mechanism is genuinely right, whereas his lens-chemistry and uniform-dehydration mechanism is only partially right and internally conflicts with his own cited sources. Vision neuroscience confirms that central von Kries-type chromatic renormalization compensates for the aging lens's yellow spectral filtering—demonstrated directly by dramatic yellow-direction shifts in achromatic settings immediately after cataract removal that gradually drift back toward preoperative settings over months ([Delahunt et al., 2004, Vis Neurosci](https://pubmed.ncbi.nlm.nih.gov/15518204/); [Lillo et al., 2012, Span J Psychol](https://pubmed.ncbi.nlm.nih.gov/22774419/)). Biochemically, however, age-related lens yellowing is not uniform physiological drying distinct from cataract: it concentrates in the lens nucleus and arises primarily from protein-bound fluorogens—especially glutathione-3-hydroxykynurenine glycoside derived from tryptophan UV filters—and Maillard AGEs (CML, CEL, MG-H1 from glucose/methylglyoxal and ascorbate), which cross-link crystallins into high-molecular-weight light-scattering aggregates that drive nuclear sclerosis and brunescent cataract ([Bron et al., 2000, Ophthalmologica](https://pubmed.ncbi.nlm.nih.gov/10657747/); [Smuda et al., 2015, Biochemistry](https://pubmed.ncbi.nlm.nih.gov/25849437/)). Notably, Peat's own cited sources contradict both halves of his biochemical framing: Harding explicitly rejected tryptophan destruction in brown cataracts ([Harding, 1994-1995, Doc Ophthalmol](https://pubmed.ncbi.nlm.nih.gov/7635002/)), while Babizhayev linked oxidized-PUFA blue-green lipid fluorophores directly to human cataract initiation and maturation ([Babizhayev, 1989, Graefes Arch Clin Exp Ophthalmol](https://pubmed.ncbi.nlm.nih.gov/2777108/)).
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `2000` | **Mainstream / Regulatory Consensus:** `2005`
+
+Peat's essay transparency-cataracts carries a 2006 copyright and verified Wayback capture of 2007-12-29 (latest reference 1997). Mainstream vision science established neural chromatic renormalization compensating for aging lens brunescence in the exact same 2004–2005 window ([Delahunt et al., 2004, Vis Neurosci](https://pubmed.ncbi.nlm.nih.gov/15518204/); [Werner et al., 2004, Opt Rev](https://pubmed.ncbi.nlm.nih.gov/19844600/); [Hardy et al., 2005, Psychol Sci](https://pubmed.ncbi.nlm.nih.gov/15828980/)), within 2–3 years of Peat's verified Wayback bound, while nuclear fluorogen/AGE cross-linking biochemistry had been reviewed in 2000 ([Bron et al., 2000, Ophthalmologica](https://pubmed.ncbi.nlm.nih.gov/10657747/)). Subsequent studies quantified both the partial preservation of pupillary responses ([Rukmini et al., 2017, Sci Rep](https://pubmed.ncbi.nlm.nih.gov/28266650/)) and the clinically meaningful tritan color-discrimination, contrast-sensitivity, and circadian losses of brunescent nuclear cataracts ([Jolly et al., 2022, Ophthalmol Sci](https://pubmed.ncbi.nlm.nih.gov/36249699/)).
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Babizhayev, 1989, Graefes Arch Clin Exp Ophthalmol](https://pubmed.ncbi.nlm.nih.gov/2777108/) (PMID:2777108, DOI:10.1007/BF02169418) — `primary_literature` / `refutes_phenomenon`: Peat's own cited source directly linking progressive PUFA-derived blue-green lipid fluorophores to human cataract development and maturation.
+- [Harding, 1994-1995, Doc Ophthalmol](https://pubmed.ncbi.nlm.nih.gov/7635002/) (PMID:7635002, DOI:10.1007/BF01203687) — `primary_literature` / `refutes_mechanism`: Peat's own cited source explicitly stating tryptophan destruction is NOT found in brown cataract lenses.
+- [Bron et al., 2000, Ophthalmologica](https://pubmed.ncbi.nlm.nih.gov/10657747/) (PMID:10657747, DOI:10.1159/000027475) — `primary_literature` / `qualifies_phenomenon`: Comprehensive aging-lens review documenting nuclear glutathione-3-hydroxykynurenine glycoside accumulation, crystallin cross-linking, increased light scatter, and fall in blue light transmission.
+- [Delahunt et al., 2004, Vis Neurosci](https://pubmed.ncbi.nlm.nih.gov/15518204/) (PMID:15518204, DOI:10.1017/s0952523804213025) — `primary_literature` / `supports_mechanism`: Demonstrated long-term neural renormalization of chromatic mechanisms after cataract surgery removing yellowed lenses.
+- [Werner et al., 2004, Opt Rev](https://pubmed.ncbi.nlm.nih.gov/19844600/) (PMID:19844600, DOI:10.1007/s10043-004-0226-9) — `primary_literature` / `supports_phenomenon`: Showed color appearance across the lifespan is largely independent of ocular media yellowing due to neural renormalization, though threshold spatial-chromatic sensitivity declines.
+- [Hardy et al., 2005, Psychol Sci](https://pubmed.ncbi.nlm.nih.gov/15828980/) (PMID:15828980, DOI:10.1111/j.0956-7976.2005.01534.x) — `primary_literature` / `supports_phenomenon`: Demonstrated virtually identical blue/green color naming between older and younger adults despite measured lens brunescence.
+- [Lillo et al., 2012, Span J Psychol](https://pubmed.ncbi.nlm.nih.gov/22774419/) (PMID:22774419, DOI:10.5209/rev_sjop.2012.v15.n2.38856) — `primary_literature` / `supports_mechanism`: Showed a von Kries-type neural white-normalization compensation model explains >90% of variance in basic color term use among aged observers.
+- [Smuda et al., 2015, Biochemistry](https://pubmed.ncbi.nlm.nih.gov/25849437/) (PMID:25849437, DOI:10.1021/bi5013194) — `primary_literature` / `supports_mechanism`: LC-MS/MS quantification of 21 Maillard AGE protein modifications in aging and cataractous human lenses, dominated by glucose Amadori and methylglyoxal products.
+- [Tregillus et al., 2016, J Opt Soc Am A](https://pubmed.ncbi.nlm.nih.gov/26924924/) (PMID:26924924, DOI:10.1364/JOSAA.33.00A129) — `primary_literature` / `supports_mechanism`: Confirmed perceptual compensation timescales when young adults wore 70-year-old lens-simulating yellow filters for 5 days.
+- [Rukmini et al., 2017, Sci Rep](https://pubmed.ncbi.nlm.nih.gov/28266650/) (PMID:28266650, DOI:10.1038/srep43832) — `primary_literature` / `qualifies_phenomenon`: Showed pupillary responses to blue light are partially preserved in normal aging and mild cataract via compensatory mechanisms, though attenuated by severe cataract.
+- [Eto et al., 2021, Ophthalmic Physiol Opt](https://pubmed.ncbi.nlm.nih.gov/33772847/) (PMID:33772847, DOI:10.1111/opo.12809) — `primary_literature` / `refutes_phenomenon`: Demonstrated age-related loss of short-wavelength crystalline lens transmittance and pupil size markedly lowers non-visual melanopsin photoreception and melatonin suppression.
+- [Jolly et al., 2022, Ophthalmol Sci](https://pubmed.ncbi.nlm.nih.gov/36249699/) (PMID:36249699, DOI:10.1016/j.xops.2022.100153) — `primary_literature` / `refutes_phenomenon`: Clinical pre/post-cataract cohort showing cataractous lenses significantly impair both tritan (p=0.020) and protan (p=0.024) color discrimination, most profoundly in nuclear sclerotic cataract.
+- [Desmettre et al., 2024, J Fr Ophtalmol](https://pubmed.ncbi.nlm.nih.gov/38241770/) (PMID:38241770, DOI:10.1016/j.jfo.2023.104043) — `primary_literature` / `qualifies_phenomenon`: Review noting short-wavelength blue light attenuation from lens yellowing and aging compromises scotopic and circadian photoreception in older adults.
+- [Alghamdi, 2026, Cureus](https://pubmed.ncbi.nlm.nih.gov/41988617/) (PMID:41988617, DOI:10.7759/cureus.105241) — `primary_literature` / `refutes_phenomenon`: Clinical review synthesizing evidence that nuclear lens yellowing/cataract impairs blue-yellow tritan color vision, contrast sensitivity, and glare tolerance, with rapid recovery after surgery.
 
 ## Peat's Cited Sources
-- [[SRC-2792 - Pirie (1971)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[transparency-cataracts]])
-- [[SRC-2791 - Shvedova (1987)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[transparency-cataracts]])
-- [[SRC-2793 - Babizhayev (1989)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[transparency-cataracts]])
-- [[SRC-2781 - Unknown (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[transparency-cataracts]])
+- [[SRC-2792 - Pirie (1971)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[transparency-cataracts]]) — Supports photo-oxidative tryptophan cleavage to N'-formylkynurenine in lens proteins, but Pirie specifically related this process to brown cataracts rather than harmless age-related lens drying without visual impairment (and note Pirie directly conflicts with Peat's co-cited Harding 1994-95).
+- [[SRC-2791 - Shvedova (1987)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[transparency-cataracts]]) — Supports accumulation of PUFA-derived lipofuscin-like fluorescent products in lens lipids, but Shvedova et al. studied elevated lipid peroxidation as a pathological marker of hereditary cataract in mice rather than benign non-cataractous aging dehydration that leaves vision unimpaired.
+- [[SRC-2793 - Babizhayev (1989)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `contradicts/phenomenon`, in [[transparency-cataracts]]) — Directly contradicts Peat's thesis that unsaturated-fatty-acid-derived lens yellowing/browning is merely harmless uniform aging dehydration distinct from cataract: Babizhayev explicitly linked progressive accumulation of oxidized-PUFA blue-green lipid fluorophores directly to human cataract initiation and maturation.
+- [[SRC-2781 - Unknown (1994)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `contradicts/mechanism`, in [[transparency-cataracts]]) — Peat claims age-related lens browning involves damaged tryptophan and represents benign uniform aging dehydration rather than visually harmful cataract; Harding's own abstract explicitly contradicts the tryptophan mechanism ('the first change in the laboratory was the destruction of tryptophan, but this was not found in brown cataract lenses') and treats lens browning as brown nuclear cataract pathology.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
@@ -54,3 +82,9 @@ tags:
 > After people of ages ranging from 10 to 80 had given exactly the same matches, I realized that the nervous system probably corrects for the yellow filter effect of the brown lens.
 - *Local mechanism phrasing:* Central nervous system compensates for the brown lens's yellow-filter transmission shift.
 - *Attribution note:* Author's informal personal experiment (described in P41-42) without publication citation.
+
+## Verification Search Log
+- `pubmed_search.py`: `Werner JS[au] AND (cataract[tiab] OR lens[tiab]) AND (color[tiab] OR chromatic[tiab])` → Retrieved Delahunt et al. 2004 (PMID 15518204), Werner et al. 2004 (PMID 19844600), Hardy et al. 2005 (PMID 15828980), and Tregillus et al. 2016 (PMID 26924924) proving neural chromatic renormalization.
+- `pubmed_search.py`: `("lens"[ti] OR "cataract"[ti]) AND ("color constancy"[tiab] OR "chromatic adaptation"[tiab] OR "color vision"[ti] OR "tritan"[tiab]) AND (aging[tiab] OR age[tiab] OR yellowing[tiab] OR brunescence[tiab])` → Retrieved Lillo et al. 2012 (PMID 22774419) and Alghamdi 2026 clinical color-vision review (PMID 41988617).
+- `pubmed_search.py`: `("lens"[ti] OR "cataract"[ti]) AND ("Maillard"[tiab] OR "kynurenine"[tiab] OR "advanced glycation"[tiab]) AND (review[pt] OR aging[tiab])` → Retrieved Bron et al. 2000 aging lens review (PMID 10657747) and Smuda et al. 2015 LC-MS/MS Maillard AGE analysis (PMID 25849437).
+- `pubmed_search.py`: `("lens yellowing"[tiab] OR "crystalline lens"[ti] OR "aging lens"[tiab]) AND ("circadian"[tiab] OR "melanopsin"[tiab])` → Retrieved Rukmini et al. 2017 (PMID 28266650), Eto et al. 2021 (PMID 33772847), and Desmettre et al. 2024 (PMID 38241770); also retrieved Jolly et al. 2022 pre/post-cataract tritan cohort (PMID 36249699).

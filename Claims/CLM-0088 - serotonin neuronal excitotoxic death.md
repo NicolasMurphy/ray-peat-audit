@@ -79,7 +79,7 @@ The link between cellular energy limitation and NMDA-mediated excitotoxic neuron
 - [[SRC-0004 - Koren-Schwartzer (1994)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[serotonin-depression-aggression]]) — Shows brain ATP depletion characteristic of cerebral ischemia after systemic serotonin injection in rats, but did not investigate excitotoxic neuronal death, NMDA/glutamate signaling, or excitatory neuronal activation.
 - [[SRC-0013 - McEwen (1997)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[serotonin-depression-aggression]]) — The paper discusses an interaction between stress-released serotonin and excitatory amino acids (glutamate) in rat hippocampal CA3 dendritic atrophy (blocked by phenytoin), but it studies non-lethal dendritic remodeling rather than excitotoxic cell death and does not examine or mention limitation of mitochondrial/ATP cellular energy production.
 - [[SRC-0120 - Hanna (1989)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
-- [[SRC-0183 - Narukami (1991)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
+- [[SRC-0183 - Narukami (1991)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions

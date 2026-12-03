@@ -4,18 +4,18 @@ claim_id: CLM-0516
 claim_tier: thesis
 claim_type: pharmacological
 biological_context: mammalian_general
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
+verification_status: verified
+phenomenon_status: partially_confirmed
+mechanism_status: wrong_mechanism
+own_source_contradicts: "no"
 own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+evidence_scope: human_rct_or_regulator
+confidence: high
+timing_vs_field: citing_established
 first_asserted_date: 1986–2006
 date_precision: date_range
-field_first_primary_year: null
-field_consensus_year: null
+field_first_primary_year: 2002
+field_consensus_year: 2005
 citation_rollup: mixed
 article_count: 4
 cited_source_count: 10
@@ -36,20 +36,47 @@ tags:
 - **Proposed Mechanism:** Synthetic progestins exert anti-progesterone, anti-gestational actions and can damage chromosomes, producing carcinogenic and toxic effects opposite to natural progesterone.
 - **First Asserted:** `1986–2006` (date_range) — Earliest Wayback verified in coronaryprogesterone (latest ref: 1999, copyright: 2006, Wayback: 2006-06-07); also asserted in 3 other article(s).
 - **Citation Status:** `mixed` (10 Peat-cited source(s) across 4 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `wrong_mechanism` | **Timing vs. Field:** `citing_established`
+- **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
+
+## Verdict Analysis
+### Phenomenon
+Modern clinical endocrinology strongly confirms Peat's central pharmacological critique that natural progesterone and synthetic progestins are NOT interchangeable as a homogeneous class, while refuting several of his sweeping toxicological generalizations. On the confirmed side: synthetic progestins display highly divergent off-target nuclear-receptor profiles—for example, medroxyprogesterone acetate (MPA) exhibits significant glucocorticoid and weak androgenic activity whereas 19-nortestosterone derivatives have androgenic activity and lack natural progesterone's antimineralocorticoid action ([Kuhl, 2005, Climacteric](https://pubmed.ncbi.nlm.nih.gov/16112947/); [Piette, 2020, Best Pract Res Clin Obstet Gynaecol](https://pubmed.ncbi.nlm.nih.gov/32739288/)). In the Women's Health Initiative RCT (n=16,608), conjugated equine estrogens plus MPA increased invasive breast cancer (+8 cases per 10,000 person-years; [Rossouw et al., 2002, JAMA](https://pubmed.ncbi.nlm.nih.gov/12117397/)). Observational cohort studies and a meta-analysis of 86,881 postmenopausal women confirm that estrogen combined with micronized natural progesterone is associated with lower breast cancer risk than estrogen plus synthetic progestins over the first 5 years (RR 0.67, 95% CI 0.55–0.81; [Fournier et al., 2005, Int J Cancer](https://pubmed.ncbi.nlm.nih.gov/15551359/); [Asi et al., 2016, Syst Rev](https://pubmed.ncbi.nlm.nih.gov/27456847/); [Stute et al., 2018, Climacteric](https://pubmed.ncbi.nlm.nih.gov/29384406/)). On the refuted side: (1) synthetic progestins are NOT 'anti-progesterone' or 'strongly estrogenic'—they are potent progesterone receptor (PR) agonists that inhibit ovulation via hypothalamic-pituitary GnRH/LH negative feedback (not direct ovarian luteolysis) and protect the endometrium ([Kuhl, 2005, Climacteric](https://pubmed.ncbi.nlm.nih.gov/16112947/)); (2) natural progesterone is NOT completely devoid of mammary carcinogenic risk: Peat's own cited BALB/c mouse study demonstrated 28% (9/44) infiltrating mammary carcinomas with natural progesterone alone vs 58–98% with MPA ([Kordon et al., 1993, Breast Cancer Res Treat](https://pubmed.ncbi.nlm.nih.gov/8123867/)), limited observational evidence suggests increased human BC risk with estrogen + micronized progesterone beyond 5 years ([Stute et al., 2018, Climacteric](https://pubmed.ncbi.nlm.nih.gov/29384406/)), and the worldwide individual-participant meta-analysis concluded excess BC risk occurs across combined estrogen-progestagen MHT regimens ([Collaborative Group on Hormonal Factors in Breast Cancer, 2019, Lancet](https://pubmed.ncbi.nlm.nih.gov/31474332/)); and (3) clinical synthetic progestins do NOT cause nongenital teratogenic birth defects ([Brent, 2005, Birth Defects Res A Clin Mol Teratol](https://pubmed.ncbi.nlm.nih.gov/16206282/)).
+
+### Proposed Mechanism
+Peat's proposed causal mechanism—that synthetic progestins cause breast cancer and toxicity because they exert 'anti-progesterone, anti-gestational actions and can damage chromosomes'—is directly contradicted by modern molecular oncology and steroid pharmacology. Medroxyprogesterone acetate and related synthetic progestins are high-affinity **progesterone receptor (PR) agonists**, not antagonists ([Kuhl, 2005, Climacteric](https://pubmed.ncbi.nlm.nih.gov/16112947/)). Landmark mechanistic studies proved that progestin-driven mammary carcinogenesis operates via **PR-dependent massive induction of paracrine RANKL (receptor activator of NF-κB ligand)** signaling through RANK to drive mammary stem-cell proliferation and tumorigenesis—not direct clastogenic chromosome damage ([Schramek et al., 2010, Nature](https://pubmed.ncbi.nlm.nih.gov/20881962/); [Gonzalez-Suarez et al., 2010, Nature](https://pubmed.ncbi.nlm.nih.gov/20881963/)). Indeed, Peat's own cited paper ([Aldaz et al., 1996, Carcinogenesis](https://pubmed.ncbi.nlm.nih.gov/8824536/)) found MPA acted as a proliferative promoter expanding target cells for DMBA rather than directly mutating ras genes, and [Campagnoli et al. (2005, J Steroid Biochem Mol Biol)](https://pubmed.ncbi.nlm.nih.gov/15908197/) attributed MPA's excess risk over natural progesterone to continuous-regimen inhibition of epithelial sloughing plus off-target metabolic/hepatocellular effects (insulin resistance, IGF-I potentiation, reduced SHBG).
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `2002` | **Mainstream / Regulatory Consensus:** `2005`
+
+By Peat's earliest verified Wayback captures (`coronaryprogesterone` June 2006; `estrogen-progesterone-cancer` Dec 2007), the clinical breast-cancer excess of CEE+MPA ([Rossouw et al., 2002, JAMA](https://pubmed.ncbi.nlm.nih.gov/12117397/)), the divergent breast-cancer profile of natural progesterone vs synthetic progestins in E3N ([Fournier et al., 2005, Int J Cancer](https://pubmed.ncbi.nlm.nih.gov/15551359/); [Campagnoli et al., 2005, J Steroid Biochem Mol Biol](https://pubmed.ncbi.nlm.nih.gov/15908197/)), and the receptor-pharmacology differences across progestogens ([Kuhl, 2005, Climacteric](https://pubmed.ncbi.nlm.nih.gov/16112947/)) were already established in mainstream literature—and Peat directly cited Campagnoli (2005) in his own bibliography.
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Kordon et al., 1993, Breast Cancer Res Treat](https://pubmed.ncbi.nlm.nih.gov/8123867/) (PMID:8123867, DOI:10.1007/BF00666353) — `primary_literature` / `qualifies_phenomenon`: Peat's own cited study showing natural progesterone alone induced infiltrating mammary carcinomas in 28% of BALB/c mice (vs 58-98% MPA).
+- [Aldaz et al., 1996, Carcinogenesis](https://pubmed.ncbi.nlm.nih.gov/8824536/) (PMID:8824536, DOI:10.1093/carcin/17.9.2069) — `primary_literature` / `refutes_mechanism`: Peat's own cited study showing MPA promoted DMBA mammary tumors by expanding proliferating target cells rather than mutating ras genes.
+- [Rossouw et al., 2002, JAMA](https://pubmed.ncbi.nlm.nih.gov/12117397/) (PMID:12117397, DOI:10.1001/jama.288.3.321) — `primary_literature` / `supports_phenomenon`: WHI double-blind RCT (n=16,608) proving CEE + MPA increases invasive breast cancer (+8 per 10,000 person-years).
+- [Fournier et al., 2005, Int J Cancer](https://pubmed.ncbi.nlm.nih.gov/15551359/) (PMID:15551359, DOI:10.1002/ijc.20710) — `primary_literature` / `supports_phenomenon`: E3N-EPIC cohort (n=54,548) demonstrating different breast cancer risks across progestogen classes vs micronized progesterone.
+- [Kuhl, 2005, Climacteric](https://pubmed.ncbi.nlm.nih.gov/16112947/) (PMID:16112947, DOI:10.1080/13697130500148875) — `primary_literature` / `refutes_mechanism`: Comprehensive pharmacology review showing synthetic progestins are PR agonists with diverse off-target glucocorticoid/androgenic/antimineralocorticoid profiles.
+- [Campagnoli et al., 2005, J Steroid Biochem Mol Biol](https://pubmed.ncbi.nlm.nih.gov/15908197/) (PMID:15908197, DOI:10.1016/j.jsbmb.2005.02.014) — `primary_literature` / `qualifies_phenomenon`: Peat's own cited review attributing synthetic progestin BC risk to continuous regimen and metabolic/IGF-1/SHBG effects.
+- [Brent, 2005, Birth Defects Res A Clin Mol Teratol](https://pubmed.ncbi.nlm.nih.gov/16206282/) (PMID:16206282, DOI:10.1002/bdra.20184) — `primary_literature` / `refutes_phenomenon`: Review documenting that clinically used progestational agents do not cause nongenital malformations and FDA removed the 1977 boxed warning in 1999.
+- [Schramek et al., 2010, Nature](https://pubmed.ncbi.nlm.nih.gov/20881962/) (PMID:20881962, DOI:10.1038/nature09387) — `primary_literature` / `refutes_mechanism`: Proved MPA-driven mammary carcinogenesis is mediated by PR-induced RANKL/RANK epithelial proliferation rather than clastogenic mutagenesis.
+- [Gonzalez-Suarez et al., 2010, Nature](https://pubmed.ncbi.nlm.nih.gov/20881963/) (PMID:20881963, DOI:10.1038/nature09495) — `primary_literature` / `refutes_mechanism`: Confirmed RANKL mediates both physiological progesterone mammary proliferation and progestin-induced mammary carcinogenesis.
+- [Asi et al., 2016, Syst Rev](https://pubmed.ncbi.nlm.nih.gov/27456847/) (PMID:27456847, DOI:10.1186/s13643-016-0294-5) — `systematic_review_or_meta` / `supports_phenomenon`: Meta-analysis (n=86,881) showing estrogen + natural progesterone carries lower BC risk than estrogen + synthetic progestins (RR 0.67, 95% CI 0.55-0.81).
+- [Stute et al., 2018, Climacteric](https://pubmed.ncbi.nlm.nih.gov/29384406/) (PMID:29384406, DOI:10.1080/13697137.2017.1421925) — `systematic_review_or_meta` / `qualifies_phenomenon`: Systematic review concluding micronized progesterone + estrogen does not raise BC risk up to 5 years, with limited evidence of increased risk >5 years.
+- [Collaborative Group on Hormonal Factors in Breast Cancer, 2019, Lancet](https://pubmed.ncbi.nlm.nih.gov/31474332/) (PMID:31474332, DOI:10.1016/S0140-6736(19)31709-X) — `systematic_review_or_meta` / `qualifies_phenomenon`: Worldwide individual-participant meta-analysis showing excess BC risk with combined estrogen-progestagen MHT (1 in 50 daily, 1 in 70 intermittent over 5 years).
+- [Piette, 2020, Best Pract Res Clin Obstet Gynaecol](https://pubmed.ncbi.nlm.nih.gov/32739288/) (PMID:32739288, DOI:10.1016/j.bpobgyn.2020.06.002) — `primary_literature` / `supports_phenomenon`: Review confirming no homogeneous class effect exists between natural progesterone and synthetic progestins.
 
 ## Peat's Cited Sources
-- [[SRC-0701 - Unknown (1979)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
+- [[SRC-0701 - Unknown (1979)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
 - [[SRC-0702 - Unknown (1980)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
-- [[SRC-2107 - Hulley (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[coronaryprogesterone]])
+- [[SRC-2107 - Hulley (1998)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[coronaryprogesterone]])
 - [[SRC-0691 - Unknown (2002)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
-- [[SRC-0659 - Campagnoli (2005)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
-- [[SRC-0700 - Unknown (1974)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
-- [[SRC-0699 - Unknown (1979)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
-- [[SRC-0676 - IARC (1987)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
-- [[SRC-0686 - Kordon (1993)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
-- [[SRC-0703 - Aldaz (1996)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
+- [[SRC-0659 - Campagnoli (2005)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[estrogen-progesterone-cancer]]) — Non-adversarial bibliography citation in estrogen-progesterone-cancer (ref 21, abstract partially quoted verbatim). Accurately supports the distinction in combined-HRT breast cancer risk between synthetic progestins and cyclic natural progesterone, but Peat extrapolates far beyond Campagnoli et al.'s review—which attributes synthetic progestin risk to continuous regimen effects and hepatocellular metabolic potentiation (insulin resistance, IGF-I, lower SHBG)—to claim synthetic progestins are anti-progesterone, chromosome-damaging, or teratogenic.
+- [[SRC-0700 - Unknown (1974)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `misrepresents`, in [[estrogen-progesterone-cancer]]) — Adversarial citation listed under 'REFERENCES from IARC and OEHHA' in estrogen-progesterone-cancer (ref 4) critiquing IARC's progesterone classification. As with SRC-0699, p.25 cites the 1974 monograph under MPA's supporting evidence, whereas pp. 135-146 is actually the Volume 6 monograph evaluating natural progesterone.
+- [[SRC-0699 - Unknown (1979)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `misrepresents`, in [[estrogen-progesterone-cancer]]) — Adversarial citation listed under 'REFERENCES from IARC and OEHHA' in estrogen-progesterone-cancer (ref 3) as part of Peat's critique of IARC/OEHHA classifying natural progesterone as a carcinogen. Note also a citation mismatch: p.25 cites two IARC monographs (1974 and 1979) as supporting evidence for MPA, whereas the exact page range listed in ref 3 (Vol. 21, pp. 491-515) is the monograph on natural progesterone (which reported mouse mammary/ovarian/uterine tumors), not MPA.
+- [[SRC-0676 - IARC (1987)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `supports`, in [[estrogen-progesterone-cancer]]) — Partially adversarial citation. In estrogen-progesterone-cancer p.25 Peat non-adversarially and accurately summarizes IARC Supplement 7's entry for medroxyprogesterone acetate (inadequate human evidence, sufficient animal evidence, Group 2B, slightly generalizing in vitro mouse sister chromatid exchange as 'can damage chromosomes'); in p.26 Peat explicitly cites IARC's parallel Group 2B listing of natural progesterone as an adversarial citation to argue IARC wrongly conflated progesterone with synthetic progestins.
+- [[SRC-0686 - Kordon (1993)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `misrepresents`, in [[estrogen-progesterone-cancer]]) — Adversarial citation in estrogen-progesterone-cancer (Peat explicitly attacks OEHHA's reliance on Kordon et al. 1993 as lacking an untreated control group and contrasts it with Aldaz 1996). However, Peat selectively reports only the MPA tumor rates (58% and 98%) in p.123 and glosses Group 1 as merely 'the fewest tumors' in the body text while omitting that natural progesterone alone induced infiltrating mammary carcinomas in 28% (9/44) of virgin BALB/c mice and that the authors explicitly concluded natural progesterone itself is carcinogenic in this model via a pathway distinct from MPA.
+- [[SRC-0703 - Aldaz (1996)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[estrogen-progesterone-cancer]]) — Non-adversarial explicit citation in estrogen-progesterone-cancer p.124. Peat accurately quotes verbatim that controversy exists over MPA and that 'MPA by itself did not produce any mammary tumors' in CD2F1 mice, but omits the paper's main conclusion that MPA powerfully promoted DMBA-induced mammary carcinogenesis (P<0.0001) by expanding target epithelial cells rather than via direct chromosomal mutagenesis.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
@@ -105,3 +132,8 @@ tags:
 #### [[ru486]] (¶49, `asserted_bare`)
 > And synthetic progestins often do imitate estrogen and increase cellular proliferation.
 - *Attribution note:* Asserted without citation.
+
+## Verification Search Log
+- `pubmed_search.py`: `("micronized progesterone"[tiab] OR "natural progesterone"[tiab]) AND "breast cancer"[ti] AND ("systematic review"[pt] OR Fournier[au])` → Retrieved Stute et al. 2018 systematic review and Fournier et al. 2005 E3N-EPIC cohort.
+- `pubmed_search.py`: `(Rossouw[au] AND 2002[dp] AND "JAMA"[ta] AND progestin) OR (Asi[au] AND 2016[dp] AND progesterone AND "breast cancer"); Lancet 2019 Collaborative Group` → Retrieved WHI 2002 JAMA, Asi et al. 2016 Syst Rev meta-analysis, and Collaborative Group 2019 Lancet.
+- `pubmed_search.py`: `(Schramek[au] AND 2010[dp] AND RANKL) OR (Gonzalez-Suarez[au] AND 2010[dp] AND RANKL); Kuhl[au] AND progestins[tiab] AND pharmacology[tiab]` → Retrieved Schramek 2010 Nature, Gonzalez-Suarez 2010 Nature, and Kuhl 2005 Climacteric pharmacology review.

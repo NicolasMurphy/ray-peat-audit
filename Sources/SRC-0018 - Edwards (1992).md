@@ -34,10 +34,10 @@ tags:
 - **Citation Graph Centrality:** `2` dependent claims (`0` sole-source), listed in `2` article(s)
 
 ## Verified Source Findings
-Correlational in vitro brain-slice study of Sprague-Dawley rats separated into learned helpless (LH), non-learned helpless (NLH), and naive control (NC) groups following uncontrollable shock. Found a statistically significant increase in endogenous and K+-stimulated serotonin (5-HT) release in hippocampal slices of LH rats compared with NLH and NC rats, with no apparent differences in hippocampal acetylcholine, dopamine, or noradrenaline release. Authors noted these correlations further implicate presynaptic hippocampal 5-HT mechanisms in the behavioral deficit induced by uncontrollable shock.
+Edwards E, Kornrich W, van Houtten P, Henn FA (1992, Neurochem Int 21(1):29-35) measured in vitro neurotransmitter release in hippocampal slices from adult Sprague-Dawley rats exposed to uncontrollable shock. Learned-helpless rats exhibited significantly increased endogenous and K+-stimulated hippocampal 5-HT release compared with non-helpless and naive controls, with no differences in ACh, dopamine, or noradrenaline release.
 
 ## Dependent Claims
-- [[CLM-0019 - early life stress malnutrition tryptophan adult serotonin dominance]] (`bibliography_inferred`, fidelity: `pending`, in [[intelligence]])
+- [[CLM-0019 - early life stress malnutrition tryptophan adult serotonin dominance]] (`bibliography_inferred`, fidelity: `extrapolates`, in [[intelligence]]) — Supports increased hippocampal 5-HT release in an acute adult rat learned-helplessness model, but does not test prenatal/early-life stress, social isolation, malnutrition, tryptophan excess, durable adult enzymatic upregulation, pituitary alteration, or cancer.
 - [[CLM-0117 - excess serotonin learned helplessness]] (`bibliography_inferred`, fidelity: `extrapolates`, in [[serotonin-depression-aggression]]) — Directly supports increased endogenous and K+-stimulated 5-HT release in hippocampal slices of LH rats, but only establishes a regional ex vivo correlation rather than global serotonin elevation or experimental proof of causal induction. | Correlational in vitro measurement of endogenous and K+-evoked hippocampal slice 5-HT release in LH rats; did not inject serotonin or experimentally elevate serotonin to test induction of sedation, helplessness, or apathy. | Uses the uncontrollable shock / shock-escape learned helplessness paradigm in rats; contains no swimming/drowning experiment and no energy-depletion hypothesis.
 
 ## Raw Citations in Peat's Articles
@@ -46,3 +46,4 @@ Correlational in vitro brain-slice study of Sprague-Dawley rats separated into l
 
 ## Retrieval Search Log
 - `NCBI PubMed esummary / input dossier`: `PMID:1303140 (Edwards et al. 1992 Neurochem Int)` → Verified PMID 1303140, DOI 10.1016/0197-0186(92)90065-y, and complete PubMed abstract; no PMC open-access full text (paywalled 1992 Elsevier article).
+- `pubmed_search.py`: `--pmids 1303140` → Retrieved complete PubMed abstract and DOI 10.1016/0197-0186(92)90065-y.

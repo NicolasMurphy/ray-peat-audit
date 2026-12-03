@@ -4,18 +4,18 @@ claim_id: CLM-0539
 claim_tier: thesis
 claim_type: dietary
 biological_context: human_clinical
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
-own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+verification_status: verified
+phenomenon_status: refuted
+mechanism_status: wrong_mechanism
+own_source_contradicts: contradicts_both
+own_source_contradiction_count: 3
+evidence_scope: human_rct_or_regulator
+confidence: high
+timing_vs_field: behind_or_outdated
 first_asserted_date: 2002–2010
 date_precision: date_range
-field_first_primary_year: null
-field_consensus_year: null
+field_first_primary_year: 1981
+field_consensus_year: 2001
 citation_rollup: mixed
 article_count: 2
 cited_source_count: 8
@@ -34,20 +34,44 @@ tags:
 - **Proposed Mechanism:** Calcium deficiency stimulates enhanced parathyroid gland activity and intracellular calcium elevation driving vascular contraction, whereas supplemental dietary calcium lowers PTH, cytosolic calcium, and blood pressure.
 - **First Asserted:** `2002–2010` (date_range) — Earliest Wayback verified in calcium (latest ref: 2002, copyright: 2006, Wayback: 2010-01-10); also asserted in 1 other article(s).
 - **Citation Status:** `mixed` (8 Peat-cited source(s) across 2 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `refuted` | **Mechanism Verdict:** `wrong_mechanism` | **Timing vs. Field:** `behind_or_outdated`
+- **Own Cited Source Contradicts Claim:** `contradicts_both` (`3` contradicting source(s)) — Three of Peat's own cited sources directly contradict CLM-0539 across both phenomenon and mechanism: [SRC-0771] Ellison et al. (1986, Hypertension, PMID 3011665) contradicts Peat's phenomenon claims on IV calcium vasodilation and inverse sodium-BP effects—showing IV calcium infusion INCREASED SBP in all subjects, INCREASED MAP in hypertensives (P=0.007), and INCREASED DBP specifically on HIGH dietary sodium (with no inverse baseline sodium effect); [SRC-0774] Young et al. (1995, Am J Hypertens, PMID 8845076) contradicts Peat's chronic-PTH-elevation mechanism by finding NO baseline elevation of intact PTH (36 vs 40 pg/mL) or ionized Ca difference in essential hypertension; and [SRC-3736] Hilpert et al. (2009, J Am Coll Nutr, PMID 19828899) contradicts Peat's PTH-suppression mechanism by finding serum PTH was UNCHANGED on a dairy-rich diet even when subgroup intracellular calcium fell.
+
+## Verdict Analysis
+### Phenomenon
+Peat's thesis—that dietary calcium deficiency rather than excess dietary sodium is the primary nutritional cause of essential hypertension, that population data show an inverse salt–blood pressure relationship, and that intravenous calcium relaxes blood vessels—is decisively refuted by international epidemiology, feeding trials, hard-outcome RCTs, and three of Peat's own cited papers. First, while Peat relied on David McCarron's heavily criticized cross-sectional NHANES I dietary-recall report ([McCarron et al., 1984, Science](https://pubmed.ncbi.nlm.nih.gov/6729459/)), the landmark 52-center INTERSALT study using gold-standard 24-hour urinary sodium excretion (n=10,079) established significant positive associations between sodium excretion, blood pressure, and age-related BP rise ([Intersalt Cooperative Research Group, 1988, BMJ](https://pubmed.ncbi.nlm.nih.gov/3416162/)). The DASH-Sodium randomized feeding trial (n=412) proved sodium reduction significantly lowered SBP on both a Western control diet (-6.7 mm Hg) and the high-calcium DASH diet (-3.0 mm Hg; combined -11.5 mm Hg in hypertensives; [Sacks et al., 2001, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/11136953/)). A dose-response meta-analysis of 133 RCTs (n=12,197) confirmed linear BP reductions with sodium reduction (-4.26 mm Hg SBP overall; -2.13 mm Hg per 50 mmol Na in trials >14 days; [Huang et al., 2020, BMJ](https://pubmed.ncbi.nlm.nih.gov/32094151/)), and the SSaSS cluster-RCT (n=20,995) proved sodium reduction via salt substitution cut stroke by 14% (P=0.006), major CV events by 13% (P<0.001), and all-cause death by 12% (P<0.001; [Neal et al., 2021, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/34459569/)). Second, although supplemental calcium does exert a real, small blood-pressure-lowering effect—Cochrane meta-analysis of 18 RCTs (n=3,140) found MD -1.37 mm Hg SBP (95% CI -2.08 to -0.66) and -1.45 mm Hg DBP ([Cormick et al., 2022, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/35014026/))—this modest effect is far too small to make calcium deficiency the primary nutritional driver of hypertension over sodium, potassium, and adiposity. Third, acute intravenous calcium infusion actually INCREASES peripheral vascular resistance and raises systolic and diastolic blood pressure ([Marone et al., 1981, Kidney Int](https://pubmed.ncbi.nlm.nih.gov/7029119/)), directly confirmed by Peat's own cited study showing IV calcium raised SBP in both groups, raised MAP in hypertensives (P=0.007), and raised DBP specifically during HIGH sodium intake ([Ellison et al., 1986, Hypertension](https://pubmed.ncbi.nlm.nih.gov/3011665/)).
+
+### Proposed Mechanism
+Peat's causal mechanism—that dietary calcium deficiency chronically elevates PTH to load vascular smooth muscle with calcium and that dietary or intravenous calcium relaxes blood vessels primarily by suppressing PTH—is contradicted by both mainstream physiology and Peat's own cited human trials. First, Peat's cited controlled study of essential hypertensives vs normotensives ([Young et al., 1995, Am J Hypertens](https://pubmed.ncbi.nlm.nih.gov/8845076/)) found NO baseline elevation of intact PTH (36 ± 9 vs 40 ± 14 pg/mL) and NO baseline difference in serum ionized calcium or 1,25(OH)2D, attributing higher EDTA-stimulated peak PTH to an intrinsic parathyroid alteration rather than chronic baseline PTH elevation from calcium deficiency. Second, Peat's cited dairy crossover RCT in stage 1 hypertensives ([Hilpert et al., 2009, J Am Coll Nutr](https://pubmed.ncbi.nlm.nih.gov/19828899/)) directly measured PTH and found serum calcium, PTH, calcitonin, and renin were UNCHANGED across diets (attributing subgroup intracellular-Ca reductions to lowered 1,25(OH)2D, with identical ~2 mm Hg overall BP reduction on high-dairy and low-dairy fruit-and-vegetable diets). Third, acute IV calcium directly raises peripheral vascular resistance and BP rather than dilating vessels via PTH suppression ([Marone et al., 1981, Kidney Int](https://pubmed.ncbi.nlm.nih.gov/7029119/); [Ellison et al., 1986, Hypertension](https://pubmed.ncbi.nlm.nih.gov/3011665/)).
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `1981` | **Mainstream / Regulatory Consensus:** `2001`
+
+Well before Peat's 2002–2010 essays revived McCarron's 1984 NHANES I inverse-salt claim ([McCarron et al., 1984, Science](https://pubmed.ncbi.nlm.nih.gov/6729459/)), the field had already established acute hypercalcemic vasoconstriction ([Marone et al., 1981, Kidney Int](https://pubmed.ncbi.nlm.nih.gov/7029119/); [Ellison et al., 1986, Hypertension](https://pubmed.ncbi.nlm.nih.gov/3011665/)), positive 24-hour sodium–BP relationships in INTERSALT ([Intersalt Cooperative Research Group, 1988, BMJ](https://pubmed.ncbi.nlm.nih.gov/3416162/)), and robust RCT proof of sodium reduction lowering BP even atop a high-calcium DASH diet ([Sacks et al., 2001, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/11136953/)). Subsequent meta-analyses and SSaSS further cemented sodium reduction while quantifying calcium's small ~1.4 mm Hg effect ([Huang et al., 2020, BMJ](https://pubmed.ncbi.nlm.nih.gov/32094151/); [Neal et al., 2021, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/34459569/); [Cormick et al., 2022, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/35014026/)).
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Marone et al., 1981, Kidney Int](https://pubmed.ncbi.nlm.nih.gov/7029119/) (PMID:7029119, DOI:10.1038/ki.1981.109) — `primary_literature` / `refutes_mechanism`: Acute IV calcium infusion in humans raised SBP (144 to 184 mm Hg, P<0.001), DBP (78 to 93 mm Hg, P<0.01), and total peripheral resistance (+37%, P<0.05).
+- [McCarron et al., 1984, Science](https://pubmed.ncbi.nlm.nih.gov/6729459/) (PMID:6729459, DOI:10.1126/science.6729459) — `primary_literature` / `establishes_timeline`: Historical origin of Peat's claim: cross-sectional NHANES I dietary-recall correlation noting lower calcium and higher sodium inversely correlated with BP.
+- [Ellison et al., 1986, Hypertension](https://pubmed.ncbi.nlm.nih.gov/3011665/) (PMID:3011665, DOI:10.1161/01.hyp.8.6.497) — `primary_literature` / `refutes_phenomenon`: Peat's own cited source (SRC-0771): IV calcium raised SBP in both groups, raised MAP in hypertensives (P=0.007), and raised DBP specifically on high dietary sodium.
+- [Intersalt Cooperative Research Group, 1988, BMJ](https://pubmed.ncbi.nlm.nih.gov/3416162/) (PMID:3416162, DOI:10.1136/bmj.297.6644.319) — `primary_literature` / `refutes_phenomenon`: 52-center international study (n=10,079) using 24-h urinary sodium proving positive within-center sodium–BP and cross-center sodium–BP-slope associations.
+- [Young et al., 1995, Am J Hypertens](https://pubmed.ncbi.nlm.nih.gov/8845076/) (PMID:8845076, DOI:10.1016/0895-7061(95)00214-6) — `primary_literature` / `refutes_mechanism`: Peat's own cited source (SRC-0774): no baseline difference in intact PTH (36 vs 40 pg/mL), ionized Ca, or 1,25(OH)2D between hypertensive and normotensive men.
+- [Sacks et al., 2001, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/11136953/) (PMID:11136953, DOI:10.1056/NEJM200101043440101) — `primary_literature` / `refutes_phenomenon`: DASH-Sodium RCT (n=412): reducing sodium lowered SBP by 6.7 mm Hg on control diet and 3.0 mm Hg atop high-calcium DASH diet (-11.5 mm Hg combined in hypertensives).
+- [Hilpert et al., 2009, J Am Coll Nutr](https://pubmed.ncbi.nlm.nih.gov/19828899/) (PMID:19828899, DOI:10.1080/07315724.2009.10719765) — `primary_literature` / `refutes_mechanism`: Peat's own cited source (SRC-3736): dairy-rich diet left serum PTH unchanged while lowering 1,25(OH)2D and subgroup erythrocyte (Ca)i.
+- [Huang et al., 2020, BMJ](https://pubmed.ncbi.nlm.nih.gov/32094151/) (PMID:32094151, DOI:10.1136/bmj.m315) — `systematic_review_or_meta` / `refutes_phenomenon`: Dose-response meta-analysis of 133 RCTs (n=12,197): linear BP fall with 24-h urinary sodium reduction (-4.26 mm Hg SBP overall; -2.13 mm Hg per 50 mmol in trials >14 d).
+- [Neal et al., 2021, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/34459569/) (PMID:34459569, DOI:10.1056/NEJMoa2105675) — `primary_literature` / `refutes_phenomenon`: SSaSS cluster-RCT (n=20,995): reducing sodium via 75% NaCl / 25% KCl salt substitute cut stroke 14%, major CV events 13%, and all-cause death 12%.
+- [Cormick et al., 2022, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/35014026/) (PMID:35014026, DOI:10.1002/14651858.CD010037.pub4) — `systematic_review_or_meta` / `qualifies_phenomenon`: Cochrane meta-analysis (18 RCTs, n=3,140): calcium supplementation produces a real but modest BP reduction (-1.37 mm Hg SBP, -1.45 mm Hg DBP).
 
 ## Peat's Cited Sources
-- [[SRC-0772 - McCarron (1980)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[calcium]])
-- [[SRC-0772 - McCarron (1980)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[milk]])
-- [[SRC-0771 - Ellison (1986)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[calcium]])
-- [[SRC-0773 - McCarron (1987)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[calcium]])
-- [[SRC-0773 - McCarron (1987)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[milk]])
-- [[SRC-0775 - Rao (1994)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[calcium]])
+- [[SRC-0772 - McCarron (1980)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[calcium]]) — Supports elevated PTH in a small pilot cohort of hypertensive patients, but attributes it to an intrinsic renal urinary calcium leak rather than dietary calcium deficiency, and provides no evidence that calcium deficiency is the primary nutritional cause of hypertension or that dietary salt is inversely associated with blood pressure.
+- [[SRC-0772 - McCarron (1980)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[milk]]) — Supports elevated PTH in a small pilot cohort of hypertensive patients, but attributes it to an intrinsic renal urinary calcium leak rather than dietary calcium deficiency, and provides no evidence that calcium deficiency is the primary nutritional cause of hypertension or that dietary salt is inversely associated with blood pressure.
+- [[SRC-0771 - Ellison (1986)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `contradicts/phenomenon`, in [[calcium]]) — Direct own-source contradiction on phenomenon: Peat selectively quotes only the final two sentences of the abstract while asserting in CLM-0539 that dietary salt is inversely associated with BP and that intravenous calcium infusion relaxes blood vessels and lowers BP (milk p38). Ellison et al. (1986) reported the opposite: IV calcium infusion significantly INCREASED systolic BP in both groups and mean arterial pressure in hypertensives (P=0.007), while HIGH dietary sodium specifically caused diastolic BP to rise during calcium infusion (and baseline sodium showed no inverse BP effect).
+- [[SRC-0773 - McCarron (1987)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[calcium]]) — Narrative review proposing a theoretical intracellular-calcium-transport construct to reconcile calcium channel blockers and supplemental dietary calcium; does not demonstrate that dietary calcium deficiency supersedes sodium as the primary nutritional cause of essential hypertension or that salt intake is inversely associated with blood pressure.
+- [[SRC-0773 - McCarron (1987)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[milk]]) — Narrative review proposing a theoretical intracellular-calcium-transport construct to reconcile calcium channel blockers and supplemental dietary calcium; does not demonstrate that dietary calcium deficiency supersedes sodium as the primary nutritional cause of essential hypertension or that salt intake is inversely associated with blood pressure.
+- [[SRC-0775 - Rao (1994)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[calcium]]) — Supports dietary calcium lowering systolic BP, PTH, and thrombin-stimulated platelet Ca2+ percent responses in inbred spontaneously hypertensive rats (though basal cytosolic Ca2+ was actually lowest in the low-Ca group), but does not test dietary sodium or demonstrate that calcium deficiency rather than excess sodium is the primary nutritional cause of human essential hypertension.
 - [[SRC-3738 - Hatton (1994)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[milk]])
-- [[SRC-0774 - Young (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[calcium]])
-- [[SRC-0774 - Young (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[milk]])
-- [[SRC-3736 - Hilpert (2009)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[milk]])
+- [[SRC-0774 - Young (1995)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `contradicts/mechanism`, in [[calcium]]) — Direct own-source contradiction on mechanism: Peat cites Young et al. (1995) to support his mechanism that dietary calcium deficiency causes chronic elevation of PTH driving hypertension, whereas Young et al.'s own data showed NO chronic baseline elevation of intact PTH in hypertensives (36 +/- 9 vs 40 +/- 14 pg/mL in controls) and NO difference in baseline ionized calcium, 1,25(OH)2D, or urinary calcium—explicitly concluding that heightened maximal EDTA-stimulated PTH reflects an intrinsic parathyroid secretory alteration independent of calcium or vitamin D levels.
+- [[SRC-0774 - Young (1995)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `contradicts/mechanism`, in [[milk]]) — Direct own-source contradiction on mechanism: Peat cites Young et al. (1995) to support his mechanism that dietary calcium deficiency causes chronic elevation of PTH driving hypertension, whereas Young et al.'s own data showed NO chronic baseline elevation of intact PTH in hypertensives (36 +/- 9 vs 40 +/- 14 pg/mL in controls) and NO difference in baseline ionized calcium, 1,25(OH)2D, or urinary calcium—explicitly concluding that heightened maximal EDTA-stimulated PTH reflects an intrinsic parathyroid secretory alteration independent of calcium or vitamin D levels.
+- [[SRC-3736 - Hilpert (2009)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `contradicts/mechanism`, in [[milk]]) — Direct own-source contradiction on mechanism: Peat cites Hilpert et al. (2009) under his thesis that dietary calcium/dairy lowers blood pressure and intracellular calcium primarily by suppressing chronically elevated PTH, whereas Hilpert et al. explicitly measured PTH and found serum calcium, PTH, calcitonin, and renin activity were UNCHANGED (attributing the subgroup (Ca)i and DBP effect to 1,25(OH)2D reduction, and finding identical ~2 mmHg overall BP reductions on dairy-rich and low-dairy F&V diets).
 - [[SRC-3737 - Kris-Etherton (2009)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[milk]])
 
 ## Wording Variants & Adduced Evidence Occurrences
@@ -67,3 +91,11 @@ tags:
 > Intravenous infusion of calcium can relax blood vessels and improve heart function. The suppression of PTH is probably the main mechanism.
 - *Local mechanism phrasing:* Acute elevation of serum calcium suppresses PTH secretion, relieving vascular and myocardial calcium-retention stiffness.
 - *Attribution note:* Asserted without direct citation.
+
+## Verification Search Log
+- `pubmed_search.py`: `Intersalt[ti] AND 1988[dp]` → Retrieved INTERSALT 1988 BMJ landmark international study (PMID 3416162).
+- `pubmed_search.py`: `Sacks FM[au] AND "DASH-Sodium" AND 2001[dp]` → Retrieved DASH-Sodium 2001 NEJM RCT (PMID 11136953).
+- `pubmed_search.py`: `Huang L[au] AND sodium AND "blood pressure" AND BMJ[ta] AND 2020[dp]` → Retrieved Huang et al. 2020 BMJ meta-analysis of 133 sodium RCTs (PMID 32094151).
+- `pubmed_search.py`: `Neal B[au] AND "salt substitute" AND "N Engl J Med"[ta] AND 2021[dp]` → Retrieved SSaSS 2021 NEJM cluster-RCT (PMID 34459569).
+- `pubmed_search.py`: `Cormick G[au] AND "calcium supplementation" AND hypertension AND Cochrane` → Retrieved Cormick et al. 2022 Cochrane meta-analysis of calcium supplementation for BP (PMID 35014026).
+- `pubmed_search.py`: `Marone C[au] AND "calcium infusion" AND "blood pressure"` → Retrieved Marone et al. 1981 Kidney Int proving acute IV calcium raises vascular resistance and BP (PMID 7029119).

@@ -67,13 +67,13 @@ Peat asserted this claim in 2006 (Wayback 2006-07-16), explicitly citing [Nanji 
 - [Hodson et al., 2020, Proc Nutr Soc](https://pubmed.ncbi.nlm.nih.gov/30942685/) (PMID:30942685, DOI:10.1017/S0029665119000569) — `primary_literature` / `refutes_phenomenon`: Human metabolic review confirming diets enriched in saturated fat increase liver fat accumulation more than unsaturated fat-enriched diets.
 
 ## Peat's Cited Sources
-- [[SRC-2267 - Unknown (1986)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[oils-in-context]])
+- [[SRC-2267 - Unknown (1986)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[oils-in-context]])
 - [[SRC-2359 - Nanji (1986)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
 - [[SRC-1603 - Unknown (1989)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturated-oils]])
 - [[SRC-1602 - Unknown (1994)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturated-oils]])
 - [[SRC-2362 - Nanji (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
 - [[SRC-2360 - Nanji (1996)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
-- [[SRC-2021 - Nanji (1997)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
+- [[SRC-2021 - Nanji (1997)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[fats-degeneration3]])
 - [[SRC-2358 - Aleynik (1998)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
 - [[SRC-0537 - Nanji (2001)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[fats-functions-malfunctions]]) — Directly confirms that switching from fish oil to palm oil or medium-chain triglycerides reversed 6-week ethanol/fish-oil-induced hepatic inflammation, necrosis, and fibrosis in male Wistar rats (n=6/group) despite continued ethanol administration; however, Peat's broader thesis extrapolates from this short-term intragastric rodent alcohol/fish-oil model to general reversal of established tissue fibrosis and clinical liver cirrhosis without clinical or non-alcoholic evidence.
 - [[SRC-2363 - Nanji (2001)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])

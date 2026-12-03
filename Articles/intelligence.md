@@ -24,18 +24,18 @@ tags:
 - **Extracted Canonical Claims:** `12` | **Bibliography Entries:** `40`
 
 ## Claims Asserted in This Article
-- [[CLM-0009 - increased serotonin impairs learning consolidation]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0012 - serotonin stimulates acth cortisol secretion]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0019 - early life stress malnutrition tryptophan adult serotonin dominance]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0101 - platelet derived serotonin vasoconstriction vasospasm blood clotting]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0009 - increased serotonin impairs learning consolidation]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
+- [[CLM-0012 - serotonin stimulates acth cortisol secretion]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0019 - early life stress malnutrition tryptophan adult serotonin dominance]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0101 - platelet derived serotonin vasoconstriction vasospasm blood clotting]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
 - [[CLM-0372 - environmental enrichment brain growth cholinesterase]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
-- [[CLM-0676 - pregnenolone major brain hormone improves memory performan]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-1046 - intelligence cognitive speed governed by modifiable metabo]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-1047 - self directed stimulating schooling improves iq and exam o]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-1048 - high iq prodigies do not burn out but suffer isolation mal]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-1049 - iq testing eugenic racial superiority origins goddard term]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-1050 - empathic solidarity client centered therapy education outp]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-1051 - catabolic stimulants amphetamine estrogen cause long term]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0676 - pregnenolone major brain hormone improves memory performan]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-1046 - intelligence cognitive speed governed by modifiable metabo]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
+- [[CLM-1047 - self directed stimulating schooling improves iq and exam o]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-1048 - high iq prodigies do not burn out but suffer isolation mal]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
+- [[CLM-1049 - iq testing eugenic racial superiority origins goddard term]] (`phenomenon: partially_confirmed`, `mechanism: none_proposed`)
+- [[CLM-1050 - empathic solidarity client centered therapy education outp]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-1051 - catabolic stimulants amphetamine estrogen cause long term]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
 
 ## Bibliography
 5. [[SRC-4161 - Madsen (1984)]] — Madsen (1984). Rapid communication: whole blood serotonin and the type A behavior pattern. Psychosom Med.

@@ -4,18 +4,18 @@ claim_id: CLM-0666
 claim_tier: thesis
 claim_type: physiological
 biological_context: human_clinical
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
-own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+verification_status: verified
+phenomenon_status: partially_confirmed
+mechanism_status: partially_right
+own_source_contradicts: contradicts_mechanism
+own_source_contradiction_count: 1
+evidence_scope: human_observational
+confidence: high
+timing_vs_field: citing_established
 first_asserted_date: 1997–2006
 date_precision: date_range
-field_first_primary_year: null
-field_consensus_year: null
+field_first_primary_year: 1951
+field_consensus_year: 1992
 citation_rollup: mixed
 article_count: 7
 cited_source_count: 22
@@ -39,27 +39,49 @@ tags:
 - **Proposed Mechanism:** Low T3-dependent mitochondrial respiratory energy retards cellular repolarization and return to the energized resting state after excitation, causing cells to take up water, vessels to leak, muscles/nerves to swell, and neural/muscular recovery to slow.
 - **First Asserted:** `1997–2006` (date_range) — Earliest Wayback verified in coronaryprogesterone (latest ref: 1999, copyright: 2006, Wayback: 2006-06-07); also asserted in 6 other article(s).
 - **Citation Status:** `mixed` (22 Peat-cited source(s) across 7 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `partially_right` | **Timing vs. Field:** `citing_established`
+- **Own Cited Source Contradicts Claim:** `contradicts_mechanism` (`1` contradicting source(s)) — [SRC-3329] Itabashi et al. (1988, Nihon Naika Gakkai Zasshi, PMID 2905728) directly contradicts Peat's mechanism: Peat cited it in water p. 21 as proof that hypothyroid muscle over-hydration enlarges extraocular muscles behind the eyes, whereas Itabashi et al. explicitly diagnosed autoimmune Graves' infiltrative ophthalmopathy driven by strongly positive thyroid-stimulating antibodies (TSAb/TBII) in a Hashimoto's patient whose destroyed thyroid could not respond to TSAb.
+
+## Verdict Analysis
+### Phenomenon
+The core clinical manifestations of hypothyroidism enumerated by Peat are well-established medical facts, though he overgeneralizes hypothyroid myxedema to generic muscular/nerve fatigue and misattributes Graves' infiltrative ophthalmopathy to hypothyroid waterlogging. Specifically, primary clinical literature robustly confirms that overt hypothyroidism causes: (1) markedly slowed skeletal muscle relaxation in the Achilles tendon reflex (Woltman's sign; [Lambert et al., 1951, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/14873788/)); (2) impaired myocardial diastolic relaxation, reduced cardiac output, and increased systemic vascular resistance ([Klein & Ojamaa, 2001, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/11172193/); [Mohr-Kahaly et al., 1996, Z Kardiol](https://pubmed.ncbi.nlm.nih.gov/9064969/)); (3) impaired skeletal muscle oxidative energy recovery during and after exercise on 31P-MRS ([Kaminsky et al., 1992, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/1727810/)); (4) high rates of neuromuscular dysfunction, axonal neuropathy, and nerve-compression entrapment—in a prospective cohort of newly diagnosed hypothyroid patients, 79% had neuromuscular complaints, 42% had sensorimotor axonal neuropathy, and 29% had carpal tunnel syndrome ([Duyff et al., 2000, J Neurol Neurosurg Psychiatry](https://pubmed.ncbi.nlm.nih.gov/10811699/)); and (5) increased capillary permeability to plasma albumin driving generalized myxedematous edema reversible with L-thyroxine ([Parving et al., 1979, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/460364/)). However, Peat overextends these hypothyroid findings when claiming that chronic exercise fatigue generically causes cellular water swelling that compresses nerves, or that extraocular muscle hypertrophy in hypothyroidism results from simple thyroid-deficiency over-hydration (which is directly contradicted by his own cited case report, [Itabashi et al., 1988, Nihon Naika Gakkai Zasshi](https://pubmed.ncbi.nlm.nih.gov/2905728/)).
+
+### Proposed Mechanism
+Peat's mechanistic explanation is only partially right. He accurately recognizes that hypothyroidism impairs skeletal-muscle mitochondrial oxidative phosphorylation and phosphocreatine recovery ([Kaminsky et al., 1992, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/1727810/)) and increases microvascular transcapillary escape of albumin ([Parving et al., 1979, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/460364/)). However, two pillars of his proposed unified mechanism—that slowed muscle relaxation stems from impaired ATP-driven membrane 'repolarization' and that tissue/nerve swelling reflects excited cells taking up intracellular water—are incorrect or incomplete: (1) Slowed cardiac and skeletal muscle relaxation in hypothyroidism is driven primarily by **nuclear T3-receptor (TR) transcriptional downregulation of sarcoplasmic reticulum Ca2+-ATPase (SERCA2a/SERCA1)**, upregulation of its inhibitor phospholamban, and shifts toward slow beta-myosin heavy chain isoforms—slowing cytosolic Ca2+ reuptake into the sarcoplasmic reticulum rather than slowing action-potential repolarization per se ([Klein & Ojamaa, 2001, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/11172193/); [Mohr-Kahaly et al., 1996, Z Kardiol](https://pubmed.ncbi.nlm.nih.gov/9064969/)). (2) Myxedematous tissue swelling and entrapment neuropathies (such as carpal tunnel syndrome) arise primarily from **extracellular interstitial accumulation of hydrophilic glycosaminoglycans (hyaluronic acid/mucopolysaccharides)** alongside extravasated plasma albumin and sluggish lymphatic clearance, NOT merely intracellular water swelling of fatigued depolarized cells ([Parving et al., 1979, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/460364/); [Smith et al., 1989, Endocr Rev](https://pubmed.ncbi.nlm.nih.gov/2673756/)). Notably, Peat's own cited case of extraocular muscle enlargement in a hypothyroid man ([Itabashi et al., 1988, Nihon Naika Gakkai Zasshi](https://pubmed.ncbi.nlm.nih.gov/2905728/)) explicitly attributed the hypertrophy and optic nerve compression to autoimmune **thyroid-stimulating antibody (TSAb)-driven Graves' infiltrative ophthalmopathy** coexisting with Hashimoto's thyroid destruction—directly negating Peat's over-hydration mechanism.
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `1951` | **Mainstream / Regulatory Consensus:** `1992`
+
+Every confirmed clinical phenomenon Peat describes was firmly established in mainstream clinical endocrinology well before his 1997–2006 articles: delayed Achilles reflex relaxation in 1951 ([Lambert et al., 1951, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/14873788/)), increased transcapillary albumin escape in 1979 ([Parving et al., 1979, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/460364/)), interstitial glycosaminoglycan accumulation in 1989 ([Smith et al., 1989, Endocr Rev](https://pubmed.ncbi.nlm.nih.gov/2673756/)), 31P-MRS skeletal-muscle mitochondrial bioenergetic impairment in 1992 ([Kaminsky et al., 1992, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/1727810/)), and nuclear T3-receptor/SERCA regulation of diastolic relaxation by 1996–2001 ([Mohr-Kahaly et al., 1996, Z Kardiol](https://pubmed.ncbi.nlm.nih.gov/9064969/); [Klein & Ojamaa, 2001, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/11172193/)).
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Lambert et al., 1951, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/14873788/) (PMID:14873788, DOI:10.1210/jcem-11-10-1186) — `primary_literature` / `supports_phenomenon`: Classic clinical physiology study quantifying delayed Achilles tendon reflex relaxation (Woltman's sign) in myxedema.
+- [Parving et al., 1979, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/460364/) (PMID:460364, DOI:10.1056/NEJM197908303010902) — `primary_literature` / `qualifies_phenomenon`: Demonstrated increased transcapillary albumin escape, extravascular albumin accumulation, and slow lymphatic drainage in primary myxedema, reversible with L-thyroxine.
+- [Itabashi et al., 1988, Nihon Naika Gakkai Zasshi](https://pubmed.ncbi.nlm.nih.gov/2905728/) (PMID:2905728, DOI:10.2169/naika.77.695) — `primary_literature` / `refutes_mechanism`: Peat's own cited case report: explicitly attributed marked extraocular muscle hypertrophy and optic nerve compression in a hypothyroid Hashimoto's patient to autoimmune TSAb-positive Graves' infiltrative ophthalmopathy, not hypothyroid cellular over-hydration.
+- [Smith et al., 1989, Endocr Rev](https://pubmed.ncbi.nlm.nih.gov/2673756/) (PMID:2673756, DOI:10.1210/edrv-10-3-366) — `systematic_review_or_meta` / `refutes_mechanism`: Authoritative Endocrine Reviews synthesis showing thyroid-deficiency tissue swelling stems primarily from extracellular glycosaminoglycan (hyaluronan) accumulation.
+- [Kaminsky et al., 1992, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/1727810/) (PMID:1727810, DOI:10.1210/jcem.74.1.1727810) — `primary_literature` / `supports_mechanism`: 31P-MRS study in human hypothyroid skeletal muscle showing elevated resting Pi/ATP, greater exercise PCr drop/acidosis, and slowed PCr recovery reflecting impaired mitochondrial metabolism.
+- [Mohr-Kahaly et al., 1996, Z Kardiol](https://pubmed.ncbi.nlm.nih.gov/9064969/) (PMID:9064969) — `systematic_review_or_meta` / `qualifies_phenomenon`: Peat-cited cardiovascular thyroid review confirming slowed diastolic relaxation and myofibrillar swelling/GAGs in hypothyroidism, but attributing T3-accelerated relaxation to nuclear T3-receptor induction of SR Ca2+-ATPase (SERCA) pump units.
+- [Duyff et al., 2000, J Neurol Neurosurg Psychiatry](https://pubmed.ncbi.nlm.nih.gov/10811699/) (PMID:10811699, DOI:10.1136/jnnp.68.6.750) — `primary_literature` / `supports_phenomenon`: Prospective clinical/electrodiagnostic study finding 79% neuromuscular symptoms, 38% weakness, 42% axonal neuropathy, and 29% carpal tunnel syndrome in newly diagnosed hypothyroidism.
+- [Klein & Ojamaa, 2001, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/11172193/) (PMID:11172193, DOI:10.1056/NEJM200102153440707) — `systematic_review_or_meta` / `refutes_mechanism`: Landmark NEJM review detailing nuclear TR/SERCA2a/phospholamban and MHC-alpha/beta transcriptional mechanisms governing thyroid-dependent cardiac contractility and diastolic relaxation.
 
 ## Peat's Cited Sources
 - [[SRC-3333 - Silberberg (1974)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[water]])
-- [[SRC-3305 - Ramsay (1975)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[water]])
+- [[SRC-3305 - Ramsay (1975)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[water]])
 - [[SRC-2126 - Pog (1980)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[coronaryprogesterone]])
 - [[SRC-2125 - Vogel (1986)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[coronaryprogesterone]])
 - [[SRC-3989 - Lochm (1993)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[fatigue-aging-recuperation]])
 - [[SRC-3332 - McLean (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[water]])
-- [[SRC-3307 - Mallie (1997)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[water]])
+- [[SRC-3307 - Mallie (1997)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[water]])
 - [[SRC-2124 - Starr (1999)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[coronaryprogesterone]])
 - [[SRC-3993 - F (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fatigue-aging-recuperation]])
 - [[SRC-3994 - F (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fatigue-aging-recuperation]])
-- [[SRC-2141 - ISERI (1952)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[heart-hormones]])
-- [[SRC-2142 - Lewin (1966)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[heart-hormones]])
+- [[SRC-2141 - ISERI (1952)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[heart-hormones]]) — 1952 Am Heart J paper lacks a PubMed/OpenAlex abstract and open full text (metadata_only); cannot verify quantitative water/electrolyte findings or whether it addressed hypothyroidism or diastolic failure.
+- [[SRC-2142 - Lewin (1966)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[heart-hormones]]) — Accurately supports Peat's narrow sub-point in heart-hormones p. 15 that cardiac myoglobin was depleted in a myoglobinuria patient, but extrapolates far beyond the single case report (which attributed primary paroxysmal myoglobinuria to a possible autoimmune process and never studied hypothyroidism, mitochondrial respiratory energy, cellular swelling, or relaxation).
 - [[SRC-3988 - Angelino (1966)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fatigue-aging-recuperation]])
-- [[SRC-3329 - Itabashi (1988)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[water]])
-- [[SRC-1300 - Mohr-Kahaly (1996)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[hypothyroidism]])
-- [[SRC-2143 - van (1998)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[heart-hormones]])
-- [[SRC-3328 - Shmidt (2000)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[water]])
+- [[SRC-3329 - Itabashi (1988)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `contradicts/mechanism`, in [[water]]) — OWN-SOURCE CONTRADICTION (mechanism): In water p. 21, Peat cites Itabashi et al. (1988) as evidence that 'Enlargement of any muscle can result from the excessive hydration produced by thyroid deficiency, but when it happens to the muscles behind the eyes (Itabashi, et al., 1988), it often leads to a diagnosis of hyperthyroidism, rather than hypothyroidism.' In fact, Itabashi et al. explicitly concluded the extraocular muscle hypertrophy and optic nerve compression represented autoimmune Graves' (Basedow) infiltrative ophthalmopathy driven by highly elevated thyroid-stimulating antibodies (TSAb/TBII) in a patient whose thyroid gland had been destroyed by preceding chronic Hashimoto's thyroiditis—directly contradicting Peat's claim that thyroid-deficiency cellular over-hydration caused the muscle enlargement.
+- [[SRC-1300 - Mohr-Kahaly (1996)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[hypothyroidism]]) — Directly supports Peat's inline point that thyroid status governs cardiac diastolic relaxation speed and notes myofibrillar swelling, GAG accumulation, mitochondrial disruption, and hypertension in hypothyroidism; however, diverges sharply from Peat's broader mechanism by attributing T3's accelerated relaxation to nuclear T3 receptor (c-erbA) transcriptional induction of SR Ca2+-ATPase (SERCA) pump units rather than respiratory-energy-driven membrane repolarization, and does not cover Achilles reflex or nerve compression.
+- [[SRC-2143 - van (1998)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[heart-hormones]]) — Supports Peat's inline remark in heart-hormones p. 15 that skeletal muscle exhibits impaired mitochondrial oxidative phosphorylation and slowed PCr recovery in chronic heart failure, but extrapolates beyond the study to support hypothyroidism-induced cellular water uptake, delayed repolarization, vascular leakage, and nerve compression.
+- [[SRC-3328 - Shmidt (2000)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[water]]) — Russian historical reprint lacks a PubMed abstract and open full text (metadata_only); cannot audit passage-level fidelity.
 - [[SRC-3330 - Ries (2000)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[water]])
 - [[SRC-3990 - Lunde (2001)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fatigue-aging-recuperation]])
 - [[SRC-3991 - Lunde (2001)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fatigue-aging-recuperation]])
@@ -176,3 +198,8 @@ tags:
 > The swollen heart, like any muscle, loses the ability to quickly and completely relax, and so it doesn't fill adequately between contractions. Elastic tissues, such as arteries and lungs, stiffen when they are over-hydrated, losing their normal functions. In small blood vessels, swelling narrows the channel, increasing resistance to the flow of blood.
 - *Local mechanism phrasing:* Water-swollen muscle cannot relax quickly or completely, and swollen elastic walls stiffen and narrow vascular channels.
 - *Attribution note:* Physiological mechanism asserted without direct citation.
+
+## Verification Search Log
+- `pubmed_search.py`: `Lambert EH[au] AND 1951[dp] AND myxedema; Parving HH[au] AND 1979[dp] AND myxedema; Smith TJ[au] AND Bahn RS[au] AND 1989[dp] AND glycosaminoglycans` → Retrieved Lambert 1951 (PMID 14873788), Parving 1979 (PMID 460364), and Smith et al. 1989 (PMID 2673756).
+- `pubmed_search.py`: `Kaminsky P[au] AND hypothyroid* AND magnetic resonance spectroscopy; Duyff RF[au] AND 2000[dp] AND thyroid; Klein I[au] AND Ojamaa K[au] AND 2001[dp]` → Retrieved Kaminsky 1992 (PMID 1727810), Duyff 2000 (PMID 10811699), and Klein & Ojamaa 2001 (PMID 11172193).
+- `pubmed_search.py`: `Mohr-Kahaly[au] AND 1996[dp]; Itabashi[au] AND 1988[dp] AND (thyroid OR hypothyroid* OR eye)` → Resolved Peat's cited Mohr-Kahaly 1996 (PMID 9064969) and Itabashi 1988 (PMID 2905728); retrieved Itabashi Japanese abstract via OpenAlex proving own-source contradiction.

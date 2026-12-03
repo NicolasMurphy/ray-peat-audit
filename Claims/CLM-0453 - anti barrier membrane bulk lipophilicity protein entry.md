@@ -85,10 +85,10 @@ Peat advanced this anti-membrane-pump bulk-phase critique in 1999-2007—three t
 - [[SRC-2777 - Palva (1978)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[transparency-cataracts]])
 - [[SRC-1266 - Azimova (1984)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[tissue-bound-estrogen]]) — Supports Peat's narrow report that Azimova et al. (1984) described in vivo plasma-membrane translocation of TBPA-hormone complex into target-cell cytoplasm and mitochondria, but Peat extrapolates far beyond this Soviet study to invalidate semipermeable membranes and ion pumps (Azimova et al. specifically observed selective target-cell uptake vs exclusion in spleen macrophages, indexed under Receptors, Cell Surface, not nonspecific lipophilic bulk absorption).
 - [[SRC-1929 - Azimova (1985)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[tissue-bound-estrogen]])
-- [[SRC-3784 - Unknown (1990)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[carrageenan]])
+- [[SRC-3784 - Unknown (1990)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[carrageenan]])
 - [[SRC-1268 - Unknown (nd)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[thyroid]]) — Supports Peat's narrow report that Azimova et al. (1984) observed in vivo translocation of 125I-TBPA into rat liver cytoplasm and mitochondrial inner membrane/matrix, but Peat extrapolates far beyond this single Soviet autoradiographic study to declare the semipermeable barrier-membrane and active ion-pump model of the cell invalid.
-- [[SRC-1931 - Gilbert (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[tissue-bound-estrogen]])
-- [[SRC-1931 - Gilbert (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[multiple-sclerosis]])
+- [[SRC-1931 - Gilbert (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `pending`, in [[tissue-bound-estrogen]])
+- [[SRC-1931 - Gilbert (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `pending`, in [[multiple-sclerosis]])
 - [[SRC-3575 - A (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[leakiness]])
 - [[SRC-3979 - A (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fatigue-aging-recuperation]])
 - [[SRC-4260 - Gilbert (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[physiology-texts-and-the-real-world]])

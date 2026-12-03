@@ -4,17 +4,17 @@ claim_id: CLM-0203
 claim_tier: thesis
 claim_type: physiological
 biological_context: mammalian_general
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
-own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+verification_status: verified
+phenomenon_status: partially_confirmed
+mechanism_status: partially_right
+own_source_contradicts: contradicts_phenomenon
+own_source_contradiction_count: 1
+evidence_scope: human_observational
+confidence: high
+timing_vs_field: divergent_no_consensus
 first_asserted_date: 2000–2006
 date_precision: date_range
-field_first_primary_year: null
+field_first_primary_year: 1971
 field_consensus_year: null
 citation_rollup: mixed
 article_count: 6
@@ -38,18 +38,44 @@ tags:
 - **Proposed Mechanism:** Declining food supply, cold exposure, and high dietary PUFA increase brain tryptophan/serotonin while lowering serotonin-degrading MAO (decreasing 5-HIAA) and raising norepinephrine-degrading MAO to induce hypometabolic withdrawal.
 - **First Asserted:** `2000–2006` (date_range) — Earliest Wayback verified in aging-estrogen-progesterone (latest ref: 2000, copyright: 2006, Wayback: 2006-08-10); also asserted in 5 other article(s).
 - **Citation Status:** `mixed` (8 Peat-cited source(s) across 6 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `partially_right` | **Timing vs. Field:** `divergent_no_consensus`
+- **Own Cited Source Contradicts Claim:** `contradicts_phenomenon` (`1` contradicting source(s)) — [SRC-1769] (Saltzman et al., 1998, Horm Behav, PMID 9571014) contradicts Peat's adduced phenomenon claim in aging-estrogen-progesterone that social subordination involves 'high estrogen': Saltzman et al. explicitly state that subordinate female marmosets undergo 'hypoestrogenemic anovulation' (and have markedly lower cortisol), with higher E2/E1 only relative to surgically ovariectomized females lacking ovaries.
+
+## Verdict Analysis
+### Phenomenon
+Hibernation physiology partially supports the animal half of this thesis while refuting Peat's overarching analogy to human winter depression and his lumping of all polyunsaturated fats. In mammalian hibernators such as ground squirrels, brain serotonergic activity (including elevated midbrain tryptophan hydroxylase Vmax persisting at 7°C) and circadian/photoperiodic pineal melatonin signaling genuinely participate in seasonal preparation for and modulation of torpor and hibernation ([Spafford & Pengelley, 1971, Comp Biochem Physiol A](https://pubmed.ncbi.nlm.nih.gov/4397602/); [Popova et al., 1993, Pharmacol Biochem Behav](https://pubmed.ncbi.nlm.nih.gov/8255926/); [Körtner & Geiser, 2000, Chronobiol Int](https://pubmed.ncbi.nlm.nih.gov/10757457/); [Zakharova & Tarahovsky, 2025, Neuroscience](https://pubmed.ncbi.nlm.nih.gov/41151668/)). Dietary n-6 polyunsaturated fat (specifically linoleic acid) also lengthens torpor bouts and permits lower minimum body temperatures in hibernators—but long-chain n-3 PUFA (DHA) has the EXACT OPPOSITE effect, delaying or preventing torpor onset ([Giroud et al., 2013, PLoS One](https://pubmed.ncbi.nlm.nih.gov/23650545/); [Giroud et al., 2018, Front Physiol](https://pubmed.ncbi.nlm.nih.gov/30279661/)). Crucially, the claim that human winter stress/depression (seasonal affective disorder, SAD) represents a hyper-serotonergic hibernation analogue is directly contradicted by human neurochemistry: internal jugular venous sampling in 101 healthy men showed brain serotonin turnover is LOWEST in winter and rises rapidly with bright sunlight ([Lambert et al., 2002, Lancet](https://pubmed.ncbi.nlm.nih.gov/12480364/)), and PET imaging in SAD demonstrates elevated winter serotonin transporter (5-HTT) binding—implying increased synaptic clearance and REDUCED synaptic serotonin availability—that declines with bright-light therapy ([Levitan, 2007, Dialogues Clin Neurosci](https://pubmed.ncbi.nlm.nih.gov/17969868/); [Tyrer et al., 2016, Acta Psychiatr Scand](https://pubmed.ncbi.nlm.nih.gov/27553523/)). Furthermore, Peat's own cited social-subordination paper ([Saltzman et al., 1998, Horm Behav](https://pubmed.ncbi.nlm.nih.gov/9571014/)) explicitly documented 'hypoestrogenemic anovulation' and suppressed cortisol in subordinate marmosets rather than high estrogen.
+
+### Proposed Mechanism
+Peat's mechanistic chain is only partially right. Brain tryptophan hydroxylase upregulation and seasonal monoamine balance shifts do occur prior to and during hibernation in ground squirrels ([Popova et al., 1993, Pharmacol Biochem Behav](https://pubmed.ncbi.nlm.nih.gov/8255926/); [Zakharova & Tarahovsky, 2025, Neuroscience](https://pubmed.ncbi.nlm.nih.gov/41151668/)). However, modern hibernation neuroscience identifies a seasonal switch in central adenosine A1 receptor (A1AR) sensitivity—not CO2 depletion or antithyroid PUFA elevation of serotonin and differential MAO shifts—as a primary CNS trigger of torpor onset: intracerebroventricular A1AR agonism triggers torpor exclusively during the hibernation season and A1AR blockade reverses spontaneous torpor entry ([Jinka et al., 2011, J Neurosci](https://pubmed.ncbi.nlm.nih.gov/21795527/)). Likewise, n-6 linoleic acid facilitates deep hibernation not by raising brain serotonin or suppressing thyroid metabolism, but through diet- and circannually-regulated phospholipid remodeling that preserves cardiac sarcoplasmic reticulum Ca2+-ATPase (SERCA2a) activity at near-freezing temperatures—whereas n-3 DHA impairs SERCA2a and blocks torpor ([Arnold et al., 2011, PLoS One](https://pubmed.ncbi.nlm.nih.gov/21533242/); [Giroud et al., 2013, PLoS One](https://pubmed.ncbi.nlm.nih.gov/23650545/); [Giroud et al., 2018, Front Physiol](https://pubmed.ncbi.nlm.nih.gov/30279661/)). And in human winter depression, serotonergic signaling moves in the opposite direction (lower winter turnover and heightened SERT clearance; [Lambert et al., 2002, Lancet](https://pubmed.ncbi.nlm.nih.gov/12480364/); [Tyrer et al., 2016, Acta Psychiatr Scand](https://pubmed.ncbi.nlm.nih.gov/27553523/)).
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `1971` | **Mainstream / Regulatory Consensus:** `N/A`
+
+Brain serotonergic involvement in ground-squirrel hibernation was investigated decades before Peat ([Spafford & Pengelley, 1971, Comp Biochem Physiol A](https://pubmed.ncbi.nlm.nih.gov/4397602/); [Popova et al., 1993, Pharmacol Biochem Behav](https://pubmed.ncbi.nlm.nih.gov/8255926/)). However, Peat's 2000–2006 overarching synthesis portraying human winter depression as a PUFA- and low-CO2-driven hyper-serotonergic hibernation equivalent was already contradicted by human brain serotonin turnover measurements in 2002 ([Lambert et al., 2002, Lancet](https://pubmed.ncbi.nlm.nih.gov/12480364/)) and later superseded by central A1AR purinergic and cardiac SERCA2a lipid-remodeling mechanisms ([Jinka et al., 2011, J Neurosci](https://pubmed.ncbi.nlm.nih.gov/21795527/); [Giroud et al., 2013, PLoS One](https://pubmed.ncbi.nlm.nih.gov/23650545/)), remaining an unadopted contrarian hypothesis.
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Spafford & Pengelley, 1971, Comp Biochem Physiol A](https://pubmed.ncbi.nlm.nih.gov/4397602/) (PMID:4397602, DOI:10.1016/0300-9629(71)90051-x) — `primary_literature` / `establishes_timeline`: Early demonstration of serotonergic modulation of hibernation in golden-mantled ground squirrels.
+- [Popova et al., 1993, Pharmacol Biochem Behav](https://pubmed.ncbi.nlm.nih.gov/8255926/) (PMID:8255926, DOI:10.1016/0091-3057(93)90309-h) — `primary_literature` / `supports_phenomenon`: Peat's own cited study confirming increased midbrain tryptophan hydroxylase Vmax before and during hibernation in ground squirrels.
+- [Saltzman et al., 1998, Horm Behav](https://pubmed.ncbi.nlm.nih.gov/9571014/) (PMID:9571014, DOI:10.1006/hbeh.1998.1436) — `primary_literature` / `refutes_phenomenon`: Peat's own cited source; documents hypoestrogenemic anovulation and suppressed cortisol in socially subordinate female marmosets, contradicting Peat's 'high estrogen' reading.
+- [Körtner & Geiser, 2000, Chronobiol Int](https://pubmed.ncbi.nlm.nih.gov/10757457/) (PMID:10757457, DOI:10.1081/cbi-100101036) — `primary_literature` / `context`: Review of circadian and circannual rhythmicity in daily torpor and hibernation.
+- [Lambert et al., 2002, Lancet](https://pubmed.ncbi.nlm.nih.gov/12480364/) (PMID:12480364, DOI:10.1016/s0140-6736(02)11737-5) — `primary_literature` / `refutes_phenomenon`: Direct human jugular venous sampling showing brain serotonin turnover is lowest in winter and rises with bright sunlight.
+- [Levitan, 2007, Dialogues Clin Neurosci](https://pubmed.ncbi.nlm.nih.gov/17969868/) (PMID:17969868, DOI:10.31887/DCNS.2007.9.3/rlevitan) — `primary_literature` / `refutes_phenomenon`: Reviews chronobiology and serotonergic deficit/dysregulation in winter seasonal affective disorder.
+- [Arnold et al., 2011, PLoS One](https://pubmed.ncbi.nlm.nih.gov/21533242/) (PMID:21533242, DOI:10.1371/journal.pone.0018641) — `primary_literature` / `refutes_mechanism`: Showed circannual diet-independent remodeling of organ membrane n-6 and n-3 phospholipids precedes hibernation in alpine marmots.
+- [Jinka et al., 2011, J Neurosci](https://pubmed.ncbi.nlm.nih.gov/21795527/) (PMID:21795527, DOI:10.1523/JNEUROSCI.1240-11.2011) — `primary_literature` / `refutes_mechanism`: Demonstrated seasonal CNS priming of adenosine A1 receptors (A1AR) triggers torpor onset and A1AR blockade reverses spontaneous torpor entry.
+- [Giroud et al., 2013, PLoS One](https://pubmed.ncbi.nlm.nih.gov/23650545/) (PMID:23650545, DOI:10.1371/journal.pone.0063111) — `primary_literature` / `refutes_mechanism`: Showed high membrane n-6 linoleic acid boosts cardiac SERCA2a activity to enable deep torpor, whereas n-3 DHA suppresses SERCA2a and prevents torpor.
+- [Tyrer et al., 2016, Acta Psychiatr Scand](https://pubmed.ncbi.nlm.nih.gov/27553523/) (PMID:27553523, DOI:10.1111/acps.12632) — `primary_literature` / `refutes_phenomenon`: PET imaging showing winter SAD is characterized by elevated 5-HTT binding (reduced synaptic 5-HT) lowered by bright light therapy.
+- [Giroud et al., 2018, Front Physiol](https://pubmed.ncbi.nlm.nih.gov/30279661/) (PMID:30279661, DOI:10.3389/fphys.2018.01235) — `primary_literature` / `qualifies_phenomenon`: Confirmed opposite effects of dietary n-6 linoleic acid (facilitates hibernation) vs n-3 DHA (delays hibernation onset) via cardiac SERCA2.
+- [Zakharova & Tarahovsky, 2025, Neuroscience](https://pubmed.ncbi.nlm.nih.gov/41151668/) (PMID:41151668, DOI:10.1016/j.neuroscience.2025.10.041) — `primary_literature` / `supports_phenomenon`: Recent characterization of seasonal brain monoamine balance changes across hibernation cycles in ground squirrels.
 
 ## Peat's Cited Sources
-- [[SRC-0331 - Gallup (1977)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[thyroid-insanities]])
+- [[SRC-0331 - Gallup (1977)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[thyroid-insanities]]) — Supports serotonergic mediation of fear-induced tonic immobility in chickens, but extrapolates far beyond the paper to mammalian hibernation/torpor, CO2 depletion, PUFA, and human winter depression.
 - [[SRC-0085 - Popova (1981)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[serotonin-disease-aging-inflammation]]) — Documents increased brain 5-HT with lowered 5-HIAA and MAO during entry into hibernation (and opposite changes during arousal) in ground squirrels, while steady-state hibernating 5-HT/5-HIAA matched active levels; it does not analogize hibernation serotonin to human stress or depressive illness. | Reports decreased brain MAO activity during entry into hibernation and deep hibernation, but says nothing about high-PUFA diets, elevated brain tryptophan, or a simultaneous increase in a distinct norepinephrine-degrading MAO isoform. | Directly reports that during entry into hibernation (body temperature 11–9 °C), brain 5-HIAA decreases alongside lowered MAO activity and increased tissue 5-HT (and reverses on arousal), though it measures tissue 5-HT/5-HIAA and MAO activity rather than directly quantifying postsynaptic physiological signaling.
-- [[SRC-0084 - Popova (1993)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
-- [[SRC-0332 - Kocsard-Varo (2000)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[thyroid-insanities]])
-- [[SRC-0333 - K (2000)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[thyroid-insanities]])
-- [[SRC-0334 - Deboer (2000)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[thyroid-insanities]])
-- [[SRC-1770 - Shvareva (1989)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[aging-estrogen-progesterone]])
-- [[SRC-1769 - Saltzman (1998)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[aging-estrogen-progesterone]])
+- [[SRC-0084 - Popova (1993)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `supports`, in [[serotonin-disease-aging-inflammation]]) — Directly supports the brain serotonin/TPH elevation during transition into and maintenance of hibernation in ground squirrels; does not test PUFA, MAO isoform shifts, or human winter depression.
+- [[SRC-0332 - Kocsard-Varo (2000)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[thyroid-insanities]]) — Theoretical Medical Hypotheses essay without experimental data; supports only the general notion that hibernators periodically exit torpor to sleep and mentions pineal differences, without testing serotonin, CO2, PUFA, or human depression.
+- [[SRC-0333 - K (2000)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `tangential`, in [[thyroid-insanities]]) — Reviews circadian/circannual organization of torpor and periodic arousals; does not address serotonin induction by low CO2, MAO shifts, or analogies to human depression.
+- [[SRC-0334 - Deboer (2000)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[thyroid-insanities]])
+- [[SRC-1770 - Shvareva (1989)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[aging-estrogen-progesterone]]) — Documents measurable estradiol secretion during winter follicular recrudescence (without progesterone until May) in hibernating arctic ground squirrels, but provides no evidence that estrogen causes hibernation or defensive hypometabolic suppression.
+- [[SRC-1769 - Saltzman (1998)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `contradicts/phenomenon`, in [[aging-estrogen-progesterone]]) — Peat cited Saltzman et al. (with year typo '1989') to claim 'Social subordination in animals often involves high estrogen and reduced fertility'; Saltzman et al. explicitly state that subordinate female marmosets undergo 'hypoestrogenemic anovulation' (and have markedly lower cortisol), with higher E2/E1 only relative to surgically ovariectomized females lacking ovaries.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
@@ -130,10 +156,7 @@ tags:
 - ← `related_to` [[CLM-0091 - serotonin body temperature metabolic rate]] (Serotonin-induced hypothermia in cool environments illustrates serotonin's thermoregulatory role in hibernation.)
 
 ## Verification Search Log
-- `pubmed`: `Voitenko[Author] AND hibernation AND monoamine oxidase` → Retrieved Popova & Voitenko (1981, PMID 6166952) and Voitenko (1977, PMID 863031).
-- `pubmed`: `("MAO-A" OR "MAO-B" OR "monoamine oxidase A" OR "monoamine oxidase B" OR "MAO A" OR "MAO B") AND (hibernation OR torpor)` → Retrieved Semenova et al. (2000, PMID 11081224), Semenova (2004, PMID 15174262), and Semenova et al. (2004, PMID 15587799) documenting seasonal MAO-A substrate-specificity shifts.
-- `pubmed`: `(Shih[Author] AND "monoamine oxidase" AND 1999[dp]) OR (Youdim[Author] AND "monoamine oxidase" AND 2006[dp])` → Retrieved Shih, Chen & Ridd (1999, PMID 10202537) and Youdim & Bakhle (2006, PMID 16402116) confirming MAO-A degrades both serotonin and norepinephrine.
-- `pubmed`: `("polyunsaturated" OR "linoleic") AND hibernation AND torpor` → Retrieved Geiser & Kenagy (1987, PMID 3578556) and Ruf & Arnold (2008, PMID 18171691) on dietary PUFAs and hibernation physiology.
-- `pubmed`: `hibernation AND "5-HIAA" AND serotonin` → Retrieved Popova & Voitenko (1981, PMID 6166952), Lin & Pivorun (1989, PMID 2813470), Bauman et al. (1989, PMID 2605488), Novotná & Janský (1976, PMID 131333), and Zakharova & Tarahovsky (2025, PMID 41151668).
-- `pubmed`: `(hibernation OR torpor) AND ("5-hydroxyindoleacetic" OR "5-HIAA" OR "serotonin release") AND ("ground squirrel" OR hamster OR marmot)` → Retrieved Reid et al. (1992, PMID 10607025) showing elevated CSF 5-HT and 5-HIAA in hibernating marmots.
-- `pubmed`: `Popova[Author] AND (hibernation OR Citellus)` → Retrieved Popova, Voronova & Kulikov (1993, PMID 8255926) on TPH upregulation and Naumenko et al. (2008, PMID 17711450) on 5-HT1A mRNA in hibernation.
+- `pubmed_search.py`: `serotonin AND hibernation AND ("5-HIAA" OR "tryptophan hydroxylase" OR "MAO" OR "torpor")` → Retrieved Popova et al. (1993) and Zakharova & Tarahovsky (2025) on hibernator monoamine regulation.
+- `pubmed_search.py`: `Jinka[Author] AND adenosine AND hibernation` → Retrieved Jinka et al. (2011) establishing seasonal central A1AR signaling as a primary torpor trigger.
+- `pubmed_search.py`: `Ruf T[Author] AND Arnold W[Author] AND polyunsaturated AND hibernation` → Retrieved Arnold et al. (2011) and Giroud et al. (2013, 2018) establishing cardiac SERCA2a mediation and opposing n-6 LA vs n-3 DHA effects.
+- `pubmed_search.py`: `"seasonal affective disorder" AND (serotonin OR "serotonin transporter") AND winter` → Retrieved Lambert et al. (2002), Levitan (2007), and Tyrer et al. (2016) showing reduced winter brain serotonin turnover and higher 5-HTT binding in human SAD.

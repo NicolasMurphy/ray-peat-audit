@@ -4,18 +4,18 @@ claim_id: CLM-0698
 claim_tier: thesis
 claim_type: clinical_outcome
 biological_context: human_clinical
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
+verification_status: verified
+phenomenon_status: refuted
+mechanism_status: partially_right
+own_source_contradicts: "no"
 own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+evidence_scope: human_rct_or_regulator
+confidence: high
+timing_vs_field: behind_or_outdated
 first_asserted_date: 1995–2007
 date_precision: date_range
-field_first_primary_year: null
-field_consensus_year: null
+field_first_primary_year: 1993
+field_consensus_year: 1998
 citation_rollup: mixed
 article_count: 2
 cited_source_count: 9
@@ -34,21 +34,45 @@ tags:
 - **Proposed Mechanism:** Hyperglycemia frequently reflects elevated antagonistic stress hormones (cortisol, adrenaline, glucagon, growth hormone) rather than insulin deficiency; exogenous or intensive insulin therapy directly causes or exacerbates retinal damage (via HIF-1alpha and VEGF-mediated blood-retinal barrier breakdown) and can further elevate cortisol.
 - **First Asserted:** `1995–2007` (date_range) — Earliest Wayback verified in diabetes (latest ref: 1995, copyright: 2006, Wayback: 2007-12-29); also asserted in 1 other article(s).
 - **Citation Status:** `mixed` (9 Peat-cited source(s) across 2 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `refuted` | **Mechanism Verdict:** `partially_right` | **Timing vs. Field:** `behind_or_outdated`
+- **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
+
+## Verdict Analysis
+### Phenomenon
+Peat's overarching clinical thesis—that hyperglycemia is frequently misdiagnosed as diabetes when cortisol is the true problem and that exogenous insulin therapy causes or exacerbates diabetic retinopathy and human asthma—is decisively refuted by landmark randomized controlled trials and clinical epidemiology. First, rather than causing diabetic retinopathy, **intensive insulin therapy dramatically PREVENTS and SLOWS diabetic retinopathy and microvascular complications**: in the landmark Diabetes Control and Complications Trial (DCCT; n = 1,441 type 1 diabetic patients followed 6.5 years), intensive insulin therapy reduced the primary development of retinopathy by **76%** (95% CI 62–85%), slowed retinopathy progression by **54%**, cut proliferative retinopathy by **47%**, reduced albuminuria by **54%**, and reduced clinical neuropathy by **60%** ([DCCT Research Group, 1993, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/8366922/)). Likewise, in UKPDS 33 (n = 3,867 type 2 diabetic patients followed 10 years), intensive glycemic control with insulin or sulfonylureas reduced microvascular endpoints—including retinal photocoagulation—by **25%** (p = 0.0099) without increasing cardiovascular mortality ([UKPDS Group, 1998, Lancet](https://pubmed.ncbi.nlm.nih.gov/9742976/)). Peat extrapolates a real but transient **early worsening** of retinopathy observed in 13.1% vs 7.6% of DCCT patients during rapid initial HbA1c lowering (with >50% recovery by 18 months and vastly superior long-term visual outcomes; [DCCT Research Group, 1998, Arch Ophthalmol](https://pubmed.ncbi.nlm.nih.gov/9682700/)) into a false indictment of insulin therapy. Second, diabetes is NOT 'frequently misdiagnosed' primary hypercortisolism: overt Cushing's syndrome is rare (2–3 cases/million/year; [Steffensen et al., 2010, Neuroendocrinology](https://pubmed.ncbi.nlm.nih.gov/20829610/)), and even among poorly controlled overweight type 2 diabetic inpatients (HbA1c > 8%) systematically screened for occult Cushing's syndrome, definitive hypercortisolism accounted for only **2%** ([Catargi et al., 2003, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/14671173/)); HPA elevation in established diabetics (as in Peat's cited [Coiro et al., 1995, Metabolism](https://pubmed.ncbi.nlm.nih.gov/7723679/)) is typically secondary and worsens with neuropathy. Third, although insulin restored blunted ovalbumin airway cell recruitment in alloxan-diabetic rats ([Vianna & Garcia-Leme, 1995, Am J Respir Crit Care Med](https://pubmed.ncbi.nlm.nih.gov/7881676/)), large modern human cohorts show type 2 diabetes is associated with **increased** (not reduced) asthma exacerbations, and insulin does not drive excess asthma attacks relative to comparators in UK CPRD data spanning >2 million adults with asthma ([Lee et al., 2025, JAMA Intern Med](https://pubmed.ncbi.nlm.nih.gov/39556360/)).
+
+### Proposed Mechanism
+Despite the refuted clinical conclusion, two specific physiological sub-mechanisms embedded in Peat's rationale are scientifically real—hence `mechanism_status = partially_right`: (1) blood glucose homeostasis truly depends on antagonistic counter-regulatory hormones (cortisol, catecholamines, glucagon, GH) opposing insulin, and glucocorticoids directly contribute to high-fat-diet skeletal-muscle insulin resistance ([Kusunoki et al., 1995, Diabetes](https://pubmed.ncbi.nlm.nih.gov/7789638/)); and (2) **acute** intensive insulin initiation during rapid glycemic reduction can transiently exacerbate retinal blood-retinal barrier leakage via HIF-1alpha and VEGF upregulation ([Poulaki et al., 2002, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/11901189/); [DCCT Research Group, 1998, Arch Ophthalmol](https://pubmed.ncbi.nlm.nih.gov/9682700/)). However, Peat's overarching causal claim fails because chronic hyperglycemia—not exogenous insulin—drives long-term microvascular, retinal, renal, and neural destruction ([DCCT Research Group, 1993, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/8366922/); [UKPDS Group, 1998, Lancet](https://pubmed.ncbi.nlm.nih.gov/9742976/)), and primary Cushing's hypercortisolism accounts for only ~2% even of poorly controlled type 2 diabetes ([Catargi et al., 2003, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/14671173/)).
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `1993` | **Mainstream / Regulatory Consensus:** `1998`
+
+Both DCCT ([DCCT Research Group, 1993, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/8366922/); [DCCT Research Group, 1998, Arch Ophthalmol](https://pubmed.ncbi.nlm.nih.gov/9682700/)) and UKPDS 33 ([UKPDS Group, 1998, Lancet](https://pubmed.ncbi.nlm.nih.gov/9742976/))—as well as prospective screening showing occult Cushing's accounts for only 2% of poorly controlled T2DM ([Catargi et al., 2003, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/14671173/))—had already definitively refuted Peat's clinical thesis years before his Wayback-verified 2007 essays (`1995–2007`).
+
+### Verification Evidence (Primary Literature & Regulators)
+- [DCCT Research Group, 1993, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/8366922/) (PMID:8366922, DOI:10.1056/NEJM199309303291401) — `primary_literature` / `refutes_phenomenon`: Landmark RCT (n=1,441 T1DM): intensive insulin therapy cut new retinopathy by 76%, slowed progression by 54%, cut albuminuria by 54%, and cut neuropathy by 60%.
+- [Coiro et al., 1995, Metabolism](https://pubmed.ncbi.nlm.nih.gov/7723679/) (PMID:7723679, DOI:10.1016/0026-0495(95)90064-0) — `primary_literature` / `qualifies_phenomenon`: Peat's cited study showing elevated basal/CRH cortisol in established insulin-dependent diabetics (especially with neuropathy), not misdiagnosed non-diabetics.
+- [Kusunoki et al., 1995, Diabetes](https://pubmed.ncbi.nlm.nih.gov/7789638/) (PMID:7789638, DOI:10.2337/diab.44.6.718) — `primary_literature` / `supports_mechanism`: Peat's cited rat clamp study showing antiglucocorticoid RU486 ameliorates 62–68% of high-fat-diet skeletal muscle insulin resistance.
+- [Vianna & Garcia-Leme, 1995, Am J Respir Crit Care Med](https://pubmed.ncbi.nlm.nih.gov/7881676/) (PMID:7881676, DOI:10.1164/ajrccm/151.3_Pt_1.809) — `primary_literature` / `qualifies_phenomenon`: Peat's cited rat study showing insulin restored blunted allergen-induced airway lavage cell infiltration in alloxan-diabetic rats.
+- [DCCT Research Group, 1998, Arch Ophthalmol](https://pubmed.ncbi.nlm.nih.gov/9682700/) (PMID:9682700, DOI:10.1001/archopht.116.7.874) — `primary_literature` / `qualifies_phenomenon`: Documented transient early worsening of retinopathy in 13.1% vs 7.6% upon rapid intensive insulin initiation, concluding long-term benefits vastly outweighed early worsening.
+- [UKPDS Group, 1998, Lancet](https://pubmed.ncbi.nlm.nih.gov/9742976/) (PMID:9742976) — `primary_literature` / `refutes_phenomenon`: UKPDS 33 RCT (n=3,867 T2DM, 10-year follow-up): intensive control with insulin or sulfonylureas reduced microvascular endpoints including retinal photocoagulation by 25% (p=0.0099).
+- [Poulaki et al., 2002, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/11901189/) (PMID:11901189, DOI:10.1172/JCI13776) — `primary_literature` / `supports_mechanism`: Demonstrated acute intensive insulin exacerbates blood-retinal barrier breakdown in diabetic rats via HIF-1alpha and VEGF, explaining transient early worsening.
+- [Catargi et al., 2003, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/14671173/) (PMID:14671173, DOI:10.1210/jc.2003-030254) — `primary_literature` / `refutes_phenomenon`: Prospective screening of 200 poorly controlled overweight T2DM inpatients identified definitive occult Cushing's syndrome in only 2%.
+- [Steffensen et al., 2010, Neuroendocrinology](https://pubmed.ncbi.nlm.nih.gov/20829610/) (PMID:20829610, DOI:10.1159/000314297) — `primary_literature` / `refutes_phenomenon`: Epidemiological review confirming overt Cushing's syndrome is rare (2–3/million/year) rather than a frequent cause of clinical diabetes.
+- [Lee et al., 2025, JAMA Intern Med](https://pubmed.ncbi.nlm.nih.gov/39556360/) (PMID:39556360, DOI:10.1001/jamainternmed.2024.5982) — `primary_literature` / `refutes_phenomenon`: Large UK CPRD cohort (>2M asthma adults): type 2 diabetes increases rather than reduces asthma attacks, and add-on insulin was not associated with worsening exacerbations.
 
 ## Peat's Cited Sources
-- [[SRC-1355 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
-- [[SRC-1355 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
-- [[SRC-1356 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
-- [[SRC-1356 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
+- [[SRC-1355 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[glycemia]]) — Supports Peat's specific quoted finding that basal and CRH-stimulated cortisol levels are elevated in patients with insulin-dependent diabetes mellitus. However, Coiro et al. studied established insulin-dependent diabetics (where HPA hyperfunction worsens with diabetic neuropathy), NOT patients misdiagnosed with diabetes due to primary hypercortisolism, and provided no evidence that insulin therapy causes diabetic retinopathy or other complications.
+- [[SRC-1355 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[diabetes]]) — Supports Peat's specific quoted finding that basal and CRH-stimulated cortisol levels are elevated in patients with insulin-dependent diabetes mellitus. However, Coiro et al. studied established insulin-dependent diabetics (where HPA hyperfunction worsens with diabetic neuropathy), NOT patients misdiagnosed with diabetes due to primary hypercortisolism, and provided no evidence that insulin therapy causes diabetic retinopathy or other complications.
+- [[SRC-1356 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[glycemia]]) — Supports a tissue-specific contributory role of glucocorticoids in high-fat-diet-induced skeletal muscle insulin resistance in rats, but does not examine human diagnostic misattribution of diabetes, beta-cell failure, or adverse diabetic complications caused by exogenous insulin therapy.
+- [[SRC-1356 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[diabetes]]) — Supports a tissue-specific contributory role of glucocorticoids in high-fat-diet-induced skeletal muscle insulin resistance in rats, but does not examine human diagnostic misattribution of diabetes, beta-cell failure, or adverse diabetic complications caused by exogenous insulin therapy.
 - [[SRC-1441 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
 - [[SRC-1442 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
 - [[SRC-1357 - Poulaki (2002)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
-- [[SRC-1358 - Harvey (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
-- [[SRC-1359 - Bernardo (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
-- [[SRC-1440 - Robinson (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
-- [[SRC-1439 - Unknown (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
+- [[SRC-1358 - Harvey (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[glycemia]]) — Generic eponymous attribution without a specific cited paper; PubMed record for the 1932/1994 reprint (PMID 16353601) is metadata_only without retrievable abstract or open full text, so direct textual fidelity cannot be scored (though Cushing historically established secondary diabetes in pituitary basophilism, not misdiagnosis of routine diabetes or insulin toxicity).
+- [[SRC-1359 - Bernardo (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[glycemia]]) — Generic eponymous attribution without a specific hypophysectomy-pancreatectomy citation in Peat's bibliography (which instead listed Houssay's 1947 diet papers), and the indexed 1932 record has no PubMed abstract (metadata_only). Historically, Houssay did demonstrate pituitary antagonism of insulin in pancreatectomized animals, though he did not claim routine clinical diabetes is misdiagnosed or that insulin causes diabetic retinopathy.
+- [[SRC-1440 - Robinson (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[diabetes]]) — PubMed record (PMID 7791896) contains metadata only with no abstract and the 1-page Nature letter is paywalled; cannot verify its exact claims against Peat's assertion about 'positive sides' of diabetes (such as reduced asthma or precocious intelligence).
+- [[SRC-1439 - Unknown (1995)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[diabetes]]) — Accurately supports Peat's narrow cited observation that Vianna & Garcia-Leme noted older clinical impressions of milder asthma in diabetes and demonstrated in alloxan-diabetic rats that insulin restores suppressed allergen-induced airway inflammation. However, extrapolating this rat allergic-inflammation model into a clinical warning that exogenous insulin causes serious diabetic complications or should be withheld in diabetes vastly exceeds the study.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
@@ -80,3 +104,7 @@ tags:
 > Since the work of Cushing and Houssay, it has been understood that blood sugar is controlled by antagonistic hormones: Remove the pituitary along with the pancreas, and the lack of insulin doesn't cause hyperglycemia. If something increases cortisol a little, the body can maintain normal blood sugar by secreting more insulin, but that tends to increase cortisol production. A certain degree of glycemia is produced by a particular balance between opposing hormones.
 - *Local mechanism phrasing:* Blood glucose reflects a dynamic balance between antagonistic hormones (pituitary/cortisol vs insulin).
 - *Attribution note:* Names Cushing and Houssay inline (bottom refs 29-30 are Houssay's 1947 diet/glucose papers, not his hypophysectomy-pancreatectomy studies).
+
+## Verification Search Log
+- `pubmed_search.py`: `8366922[pmid] OR 9742976[pmid] OR ("Early worsening of diabetic retinopathy" AND DCCT) OR (Poulaki V[au] AND insulin AND "blood-retinal barrier" AND 2002[dp])` → Retrieved DCCT 1993 NEJM (PMID 8366922), DCCT 1998 Arch Ophthalmol (PMID 9682700), UKPDS 33 1998 Lancet (PMID 9742976), and Poulaki 2002 JCI (PMID 11901189).
+- `pubmed_search.py`: `(Steffensen C[au] AND Cushing AND diabetes) OR (Catargi B[au] AND Cushing AND 2003[dp]) OR (insulin AND asthma AND (cohort OR "meta-analysis") AND diabetes)` → Retrieved Catargi 2003 (PMID 14671173), Steffensen 2010 (PMID 20829610), and Lee et al. 2025 JAMA Intern Med (PMID 39556360).

@@ -4,18 +4,18 @@ claim_id: CLM-0514
 claim_tier: thesis
 claim_type: clinical_outcome
 biological_context: mammalian_general
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
+verification_status: verified
+phenomenon_status: partially_confirmed
+mechanism_status: partially_right
+own_source_contradicts: "no"
 own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+evidence_scope: human_rct_or_regulator
+confidence: high
+timing_vs_field: divergent_no_consensus
 first_asserted_date: 1986–2006
 date_precision: date_range
-field_first_primary_year: null
-field_consensus_year: null
+field_first_primary_year: 1977
+field_consensus_year: 2019
 citation_rollup: mixed
 article_count: 8
 cited_source_count: 48
@@ -40,8 +40,34 @@ tags:
 - **Proposed Mechanism:** Progesterone exerts antiestrogenic, antiproliferative, pro-differentiative, and pro-apoptotic actions that prevent or reverse tumors when administered continuously rather than intermittently.
 - **First Asserted:** `1986–2006` (date_range) — Earliest Wayback verified in breastcancer (latest ref: 2001, copyright: 2006, Wayback: 2006-06-07); also asserted in 7 other article(s).
 - **Citation Status:** `mixed` (48 Peat-cited source(s) across 8 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `partially_right` | **Timing vs. Field:** `divergent_no_consensus`
+- **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
+
+## Verdict Analysis
+### Phenomenon
+Modern oncology and regulatory toxicology confirm two narrow components of this thesis—non-mutagenicity and endometrial/ovarian protection—while directly refuting Peat's central assertions that natural progesterone prevents or reverses human breast cancer, requires continuous daily exposure for breast protection, and is non-carcinogenic across experimental animals. Confirmed components: natural progesterone is non-clastogenic/non-mutagenic in standard genotoxicity assays ([IARC Monographs Supplement 7, 1987](https://publications.iarc.fr/Book-And-Report-Series/Iarc-Monographs-Supplements/Overall-Evaluations-Of-Carcinogenicity-An-Updating-Of-IARC-Monographs-Volumes-1-To-42-1987)); it unequivocally protects the endometrium against estrogen-induced hyperplasia and well-differentiated endometrial adenocarcinoma ([Kim & Chapman-Davis, 2010, Semin Reprod Med](https://pubmed.ncbi.nlm.nih.gov/20104432/); [Gompel, 2020, Best Pract Res Clin Obstet Gynaecol](https://pubmed.ncbi.nlm.nih.gov/32732107/); [FDA Prometrium Label](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=019781)); and it exerts protective differentiation/apoptotic signaling against ovarian surface epithelial tumorigenesis ([Diep et al., 2015, J Mol Endocrinol](https://pubmed.ncbi.nlm.nih.gov/25587053/)). In the French E3N observational cohort, short-to-medium-term menopausal hormone therapy (MHT) with estrogen plus natural micronized progesterone showed lower breast cancer risk than estrogen plus synthetic progestins (RR 1.00 vs 1.69, [Fournier et al., 2008, Breast Cancer Res Treat](https://pubmed.ncbi.nlm.nih.gov/17333341/); [Fournier et al., 2014, Breast Cancer Res Treat](https://pubmed.ncbi.nlm.nih.gov/24781971/)). However, Peat's breast cancer protection and continuous-exposure claims are refuted by definitive epidemiological and regulatory evidence: the worldwide individual-participant meta-analysis of 108,647 breast cancer cases found excess breast cancer risk with every systemic MHT regimen, higher risk for estrogen-progestogen than estrogen-only therapy (5-14 y RR 2.08 vs 1.33), and—directly contradicting Peat—SIGNIFICANTLY HIGHER breast cancer risk with continuous daily progestogen than intermittent progestogen (RR 2.30 vs 1.93, heterogeneity p<0.0001) ([Collaborative Group on Hormonal Factors in Breast Cancer, 2019, Lancet](https://pubmed.ncbi.nlm.nih.gov/31474332/)). Similarly, the small 1981 Cowan infertility cohort finding was not replicated by modern prospective cohorts: an Endocrine Reviews synthesis concluded endogenous circulating progesterone does not confer consistent breast cancer protection ([Trabert et al., 2020, Endocr Rev](https://pubmed.ncbi.nlm.nih.gov/31512725/)), and sensitive LC-MS/MS prospective data in postmenopausal women found higher endogenous progesterone was associated with a 16% INCREASED breast cancer risk overall (HR 1.16, p=0.048; invasive HR 1.24, p=0.004), with inverse risk restricted to the lowest estradiol quintile ([Trabert et al., 2020, JAMA Netw Open](https://pubmed.ncbi.nlm.nih.gov/32329771/)). Both IARC (Group 2B, [IARC Monographs Supplement 7, 1987](https://publications.iarc.fr/Book-And-Report-Series/Iarc-Monographs-Supplements/Overall-Evaluations-Of-Carcinogenicity-An-Updating-Of-IARC-Monographs-Volumes-1-To-42-1987)) and the U.S. National Toxicology Program ([NTP Report on Carcinogens](https://ntp.niehs.nih.gov/whatwestudy/assessments/cancer/roc)) maintain progesterone as possibly / reasonably anticipated to be a human carcinogen based on sufficient experimental animal evidence (including neonatal mammary tumorigenesis in Peat's adversarially cited [Jones & Bern, 1977, Cancer Res](https://pubmed.ncbi.nlm.nih.gov/830422/)).
+
+### Proposed Mechanism
+Peat's proposed mechanism is tissue-selectively right in the uterus and ovary, but mechanistically inverted in breast epithelium. In the endometrium, progesterone binds nuclear progesterone receptors (PR-A/PR-B) to oppose estrogen-driven proliferation, promote secretory differentiation, and inhibit endometrial carcinogenesis ([Kim & Chapman-Davis, 2010, Semin Reprod Med](https://pubmed.ncbi.nlm.nih.gov/20104432/); [Gompel, 2020, Best Pract Res Clin Obstet Gynaecol](https://pubmed.ncbi.nlm.nih.gov/32732107/)), and in ovarian epithelium PR signaling is protective ([Diep et al., 2015, J Mol Endocrinol](https://pubmed.ncbi.nlm.nih.gov/25587053/)). In sharp contrast, within normal human breast tissue and hormone-responsive mammary models, progesterone acts IN CONCERT WITH estrogen—via ERalpha-dependent PR induction and paracrine effectors (such as RANKL and WNT4)—to expand mammary stem/progenitor cells and promote proliferative and pro-survival gene programs ([Diep et al., 2015, J Mol Endocrinol](https://pubmed.ncbi.nlm.nih.gov/25587053/); [Trabert et al., 2020, Endocr Rev](https://pubmed.ncbi.nlm.nih.gov/31512725/)). Accordingly, continuous daily progestogen exposure increases rather than reduces breast cancer incidence compared with intermittent exposure ([Collaborative Group on Hormonal Factors in Breast Cancer, 2019, Lancet](https://pubmed.ncbi.nlm.nih.gov/31474332/)).
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `1977` | **Mainstream / Regulatory Consensus:** `2019`
+
+Endometrial cancer protection by progesterone and non-mutagenicity were well established before Peat's 1986-2006 date range (earliest Wayback 2006-06-07), and the French E3N cohort subsequently supported lower short-term breast cancer risk for micronized progesterone relative to synthetic progestins ([Fournier et al., 2008, Breast Cancer Res Treat](https://pubmed.ncbi.nlm.nih.gov/17333341/)). However, Peat's overarching claims—that natural progesterone actively prevents or reverses breast cancer, is non-carcinogenic in animal bioassays, and requires continuous exposure for antitumor efficacy—diverged from regulatory toxicology ([IARC Monographs Supplement 7, 1987](https://publications.iarc.fr/Book-And-Report-Series/Iarc-Monographs-Supplements/Overall-Evaluations-Of-Carcinogenicity-An-Updating-Of-IARC-Monographs-Volumes-1-To-42-1987); [NTP Report on Carcinogens](https://ntp.niehs.nih.gov/whatwestudy/assessments/cancer/roc)) and were decisively refuted by modern breast PR biology and prospective epidemiology ([Collaborative Group on Hormonal Factors in Breast Cancer, 2019, Lancet](https://pubmed.ncbi.nlm.nih.gov/31474332/); [Trabert et al., 2020, JAMA Netw Open](https://pubmed.ncbi.nlm.nih.gov/32329771/)).
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Jones & Bern, 1977, Cancer Res](https://pubmed.ncbi.nlm.nih.gov/830422/) (PMID:830422) — `primary_literature` / `refutes_phenomenon`: Peat's adversarially cited study whose own abstract reports neonatal progesterone alone caused earlier onset and higher incidence of mammary tumors in BALB/cfC3H mice.
+- [IARC Monographs Supplement 7, 1987](https://publications.iarc.fr/Book-And-Report-Series/Iarc-Monographs-Supplements/Overall-Evaluations-Of-Carcinogenicity-An-Updating-Of-IARC-Monographs-Volumes-1-To-42-1987) — `regulator_document` / `refutes_phenomenon`: Classifies progesterone as Group 2B based on sufficient animal carcinogenicity evidence and inadequate human evidence, while noting negative clastogenicity.
+- [Fournier et al., 2008, Breast Cancer Res Treat](https://pubmed.ncbi.nlm.nih.gov/17333341/) (PMID:17333341, DOI:10.1007/s10549-007-9523-x) — `primary_literature` / `qualifies_phenomenon`: French E3N cohort (n=80,377) showing estrogen plus micronized progesterone (RR 1.00) carried lower breast cancer risk than estrogen plus synthetic progestins (RR 1.69).
+- [Kim & Chapman-Davis, 2010, Semin Reprod Med](https://pubmed.ncbi.nlm.nih.gov/20104432/) (PMID:20104432, DOI:10.1055/s-0029-1242998) — `primary_literature` / `supports_phenomenon`: Reviews established endometrial protection by progesterone opposing unopposed estrogen hyperplasia and adenocarcinoma.
+- [Fournier et al., 2014, Breast Cancer Res Treat](https://pubmed.ncbi.nlm.nih.gov/24781971/) (PMID:24781971, DOI:10.1007/s10549-014-2934-6) — `primary_literature` / `qualifies_phenomenon`: Extended E3N follow-up confirming differential risk between synthetic progestins and progesterone/dydrogesterone in short-term MHT.
+- [Diep et al., 2015, J Mol Endocrinol](https://pubmed.ncbi.nlm.nih.gov/25587053/) (PMID:25587053, DOI:10.1530/JME-14-0252) — `primary_literature` / `refutes_mechanism`: Demonstrates tissue-opposite PR actions: proliferative/pro-survival with estrogen in breast vs antiproliferative in uterus and protective in ovary.
+- [Collaborative Group on Hormonal Factors in Breast Cancer, 2019, Lancet](https://pubmed.ncbi.nlm.nih.gov/31474332/) (PMID:31474332, DOI:10.1016/S0140-6736(19)31709-X) — `systematic_review_or_meta` / `refutes_phenomenon`: Worldwide IPD meta-analysis (108,647 breast cancer cases) showing estrogen-progestogen MHT carries higher breast cancer risk than estrogen alone (RR 2.08 vs 1.33) and daily progestogen exceeds intermittent progestogen (RR 2.30 vs 1.93, p<0.0001).
+- [Trabert et al., 2020, Endocr Rev](https://pubmed.ncbi.nlm.nih.gov/31512725/) (PMID:31512725, DOI:10.1210/endrev/bnz001) — `primary_literature` / `refutes_mechanism`: Comprehensive Endocrine Reviews synthesis detailing paracrine mammary proliferative actions of progesterone/PR in concert with ERalpha and lack of protective epidemiology.
+- [Trabert et al., 2020, JAMA Netw Open](https://pubmed.ncbi.nlm.nih.gov/32329771/) (PMID:32329771, DOI:10.1001/jamanetworkopen.2020.3645) — `primary_literature` / `refutes_phenomenon`: Sensitive LC-MS/MS prospective case-cohort study in postmenopausal women showing higher endogenous progesterone associated with 16% increased breast cancer risk (HR 1.16, p=0.048; invasive HR 1.24, p=0.004).
+- [Gompel, 2020, Best Pract Res Clin Obstet Gynaecol](https://pubmed.ncbi.nlm.nih.gov/32732107/) (PMID:32732107, DOI:10.1016/j.bpobgyn.2020.05.003) — `primary_literature` / `supports_phenomenon`: Confirms progestogens prevent and can regress endometrial hyperplasia and well-differentiated endometrial cancer.
+- [FDA Prometrium Label](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=019781) — `regulator_document` / `supports_phenomenon`: Approves micronized progesterone for prevention of estrogen-induced endometrial hyperplasia while retaining class warnings for breast cancer with combined MHT.
+- [NTP Report on Carcinogens](https://ntp.niehs.nih.gov/whatwestudy/assessments/cancer/roc) — `regulator_document` / `refutes_phenomenon`: Maintains progesterone (first listed 1985 through 15th RoC) as reasonably anticipated to be a human carcinogen based on sufficient experimental animal evidence.
 
 ## Peat's Cited Sources
 - [[SRC-3145 - Unknown (1939)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[ru486]])
@@ -49,21 +75,21 @@ tags:
 - [[SRC-3142 - Unknown (1962)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[ru486]])
 - [[SRC-3143 - Unknown (1962)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[ru486]])
 - [[SRC-3140 - Dao (1971)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[ru486]])
-- [[SRC-0660 - Cowan (1981)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cancer-progesterone]])
+- [[SRC-0660 - Cowan (1981)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `supports`, in [[cancer-progesterone]]) — Directly supports the epidemiological sub-claim accurately quoted by Peat (5.4x premenopausal breast cancer risk and 10x cancer mortality in the PD infertility group), though Peat omits that postmenopausal breast cancer did not differ and extrapolates this single small infertility cohort to broad exogenous progesterone cancer prevention/reversal.
 - [[SRC-0671 - Secreto (1984)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
 - [[SRC-0671 - Secreto (1984)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cancer-progesterone]])
 - [[SRC-0667 - Mauvais-Jarvis (1986)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
-- [[SRC-0668 - Mauvais-Jarvis (1987)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
+- [[SRC-0668 - Mauvais-Jarvis (1987)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
 - [[SRC-0652 - Elliott (1992)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
 - [[SRC-0652 - Elliott (1992)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cancer-progesterone]])
 - [[SRC-1651 - Lin (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cancer-progesterone]])
-- [[SRC-0662 - Formby (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
-- [[SRC-0662 - Formby (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[ru486]])
+- [[SRC-0662 - Formby (1998)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
+- [[SRC-0662 - Formby (1998)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[ru486]])
 - [[SRC-0674 - Ueda (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
-- [[SRC-0661 - Formby (1999)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
-- [[SRC-0661 - Formby (1999)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[ru486]])
+- [[SRC-0661 - Formby (1999)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
+- [[SRC-0661 - Formby (1999)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[ru486]])
 - [[SRC-0655 - Persson (2000)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
-- [[SRC-0664 - Hu (2000)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
+- [[SRC-0664 - Hu (2000)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
 - [[SRC-3144 - Kalinina (2000)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[ru486]])
 - [[SRC-0665 - Ivarsson (2001)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
 - [[SRC-1648 - Unknown (2001)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cancer-progesterone]])
@@ -71,35 +97,35 @@ tags:
 - [[SRC-1652 - Peck (2002)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cancer-progesterone]])
 - [[SRC-0653 - Estrogen (2003)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
 - [[SRC-1650 - Leonetti (2003)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cancer-progesterone]])
-- [[SRC-3138 - Alkhalaf (2003)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[ru486]])
+- [[SRC-3138 - Alkhalaf (2003)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[ru486]])
 - [[SRC-3139 - Blumenthal (2003)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[ru486]])
 - [[SRC-0670 - Micheli (2004)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
 - [[SRC-0670 - Micheli (2004)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cancer-progesterone]])
 - [[SRC-0672 - Sturgeon (2004)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
 - [[SRC-0672 - Sturgeon (2004)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cancer-progesterone]])
 - [[SRC-0673 - Sumida (2004)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
-- [[SRC-0659 - Campagnoli (2005)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
+- [[SRC-0659 - Campagnoli (2005)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
 - [[SRC-0666 - Kaaks (2005)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
 - [[SRC-0669 - McDonnel (2005)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
 - [[SRC-0669 - McDonnel (2005)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cancer-progesterone]])
 - [[SRC-1649 - Ishibashi (2005)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cancer-progesterone]])
-- [[SRC-0663 - Gizard (2006)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
-- [[SRC-0675 - U (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
+- [[SRC-0663 - Gizard (2006)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
+- [[SRC-0675 - U (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[estrogen-progesterone-cancer]]) — Peat provides no title, docket number, date, or URL for the 'EPA document draft on the internet'. While web searches link the herbicide/rat context to the 2000 EPA FIFRA SAP atrazine mode-of-action review, the exact draft passage could not be retrieved for fidelity verification.
 - [[SRC-0685 - Plu-Bureau (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
 - [[SRC-1653 - Unknown (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[cancer-progesterone]]) — Bibliographic existence of Hertz et al. (1951, JNCI PMID 14850955; Blakiston symposium pp. 366-374) is confirmed, but no abstract or open-access full text could be retrieved to verify the extent of cervical tumor regression or continuous-vs-intermittent dosing claims.
 - [[SRC-3147 - Plu-Bureau (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[ru486]])
-- [[SRC-0677 - Unknown (1946)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
-- [[SRC-0678 - Lipschutz (1950)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
+- [[SRC-0677 - Unknown (1946)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[estrogen-progesterone-cancer]]) — Adversarial citation: Peat accurately reports Burrows & Hoch-Ligeti's null result (failure to reduce C3H mouse mammary cancer) and caution against cross-strain generalization, but dismisses the paper without evidence as 'designed propagandistically' because it used weekly injections rather than continuous exposure.
+- [[SRC-0678 - Lipschutz (1950)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[estrogen-progesterone-cancer]]) — 1950 Williams & Wilkins monograph is verified bibliographically (documenting antifibromatogenic action of continuous progesterone against estrogen-induced benign guinea-pig fibroids), but full text and specific experimental tables were not retrieved directly.
 - [[SRC-0682 - Ulfelder (1962)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
 - [[SRC-0683 - Jolles (1962)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
 - [[SRC-0681 - Unknown (1968)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
 - [[SRC-0680 - Unknown (1973)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
-- [[SRC-0679 - Unknown (1977)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
-- [[SRC-0660 - Cowan (1981)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
+- [[SRC-0679 - Unknown (1977)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `misrepresents`, in [[estrogen-progesterone-cancer]]) — Adversarial citation: Peat cites Jones & Bern (1977) in estrogen-progesterone-cancer p59-61 to argue against IARC's animal carcinogenicity evidence, quoting low genital lesion counts and claiming it does not refer to progesterone carcinogenicity, while omitting the paper's explicit abstract finding that neonatal progesterone alone caused an earlier age of onset and a HIGHER incidence of mammary tumors.
+- [[SRC-0660 - Cowan (1981)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `supports`, in [[estrogen-progesterone-cancer]]) — Directly supports the epidemiological sub-claim accurately quoted by Peat (5.4x premenopausal breast cancer risk and 10x cancer mortality in the PD infertility group), though Peat omits that postmenopausal breast cancer did not differ and extrapolates this single small infertility cohort to broad exogenous progesterone cancer prevention/reversal.
 - [[SRC-0684 - Grubbs (1983)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
-- [[SRC-0676 - IARC (1987)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
+- [[SRC-0676 - IARC (1987)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `misrepresents`, in [[estrogen-progesterone-cancer]]) — Adversarial citation: Peat explicitly cites IARC Supplement 7 (1987) to dispute its Group 2B listing of progesterone. While he accurately notes IARC found no human carcinogenicity data and no chromosomal damage, he misrepresents the entry as citing 'only one study... a test in beagles', omitting that Supplement 7 built on multiple mouse/rodent/canine tumorigenesis studies reviewed in IARC Vol. 21 (1979) to conclude sufficient evidence of animal carcinogenicity.
 - [[SRC-3146 - Mauvais-Jarvis (1989)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[ru486]])
-- [[SRC-0686 - Kordon (1993)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
+- [[SRC-0686 - Kordon (1993)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
@@ -228,3 +254,9 @@ tags:
 #### [[the-cancer-matrix]] (¶27, `asserted_bare`)
 > When the cure rate, for example for breast cancer surgery, varies with the amount of progesterone in the body, there is very little interest in investigating the processes involved, because lucrative products aren't involved.
 - *Attribution note:* Asserted without citation.
+
+## Verification Search Log
+- `pubmed_search.py`: `(Fournier[Author] AND progesterone AND "breast cancer" AND E3N) OR ("Collaborative Group on Hormonal Factors in Breast Cancer" AND 2019[dp] AND menopausal)` → Retrieved Collaborative Group 2019 Lancet meta-analysis (PMID 31474332) and E3N cohort studies (PMID 17333341, PMID 24781971).
+- `pubmed_search.py`: `(Trabert[Author] AND progesterone AND "breast cancer") OR (Key[Author] AND "Endogenous Hormones" AND progesterone AND "breast cancer")` → Retrieved Trabert et al. 2020 Endocr Rev (PMID 31512725) and Trabert et al. 2020 JAMA Netw Open (PMID 32329771).
+- `pubmed_search.py`: `progesterone[Title] AND ("endometrial cancer" OR "ovarian cancer") AND (protection OR prevention OR therapy) AND review[pt]` → Retrieved Diep et al. 2015 (PMID 25587053), Kim & Chapman-Davis 2010 (PMID 20104432), and Gompel 2020 (PMID 32732107).
+- `search_web`: `"Progesterone" "Report on Carcinogens" "reasonably anticipated" NTP site:ntp.niehs.nih.gov OR site:nih.gov` → Verified NTP Report on Carcinogens listing of progesterone from 4th (1985) through 15th edition.

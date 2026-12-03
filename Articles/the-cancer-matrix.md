@@ -24,25 +24,25 @@ tags:
 - **Extracted Canonical Claims:** `19` | **Bibliography Entries:** `36`
 
 ## Claims Asserted in This Article
-- [[CLM-0015 - carbon dioxide protects against platelet serotonin release]] (`phenomenon: partially_confirmed`, `mechanism: none_proposed`)
+- [[CLM-0015 - carbon dioxide protects against platelet serotonin release]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
 - [[CLM-0016 - excess serotonin promotes tissue vascular fibrosis]] (`phenomenon: confirmed`, `mechanism: confirmed`)
 - [[CLM-0360 - estrogen collagen formation]] (`phenomenon: mixed_or_contested`, `mechanism: partially_right`)
 - [[CLM-0419 - dichloroacetic acid treats lactic acidosis but carcinogeni]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
-- [[CLM-0441 - carbon dioxide bicarbonate protect against edema ammonia p]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0441 - carbon dioxide bicarbonate protect against edema ammonia p]] (`phenomenon: mixed_or_contested`, `mechanism: wrong_mechanism`)
 - [[CLM-0469 - mutations neither sufficient nor necessary tissue cancer]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
-- [[CLM-0471 - lactic acid excitatory inflammatory angiogenic cancer]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0473 - radiation surgery chemo imaging trigger pro tumor cascades]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0475 - host vitality governs tumor rejection occult cancers]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0471 - lactic acid excitatory inflammatory angiogenic cancer]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0473 - radiation surgery chemo imaging trigger pro tumor cascades]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0475 - host vitality governs tumor rejection occult cancers]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
 - [[CLM-0478 - aspirin synergizes niacinamide prog sugar co2 red light]] (`phenomenon: mixed_or_contested`, `mechanism: partially_right`)
-- [[CLM-0514 - progesterone protects against cancer not carcinogenic]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0578 - hypothyroidism lowers co2 and estrogen causes respiratory]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0585 - tumors high cell death recruit stem cells abnormal ecm his]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0614 - excess systemic collagen crosslinking causes brittle bones]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0514 - progesterone protects against cancer not carcinogenic]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0578 - hypothyroidism lowers co2 and estrogen causes respiratory]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
+- [[CLM-0585 - tumors high cell death recruit stem cells abnormal ecm his]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
+- [[CLM-0614 - excess systemic collagen crosslinking causes brittle bones]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
 - [[CLM-0718 - cancer mortality decline and cure rates artifacts of age r]] (`phenomenon: refuted`, `mechanism: none_proposed`)
-- [[CLM-0728 - collagen accumulation crosslinking stiffness vicious cycle]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0729 - heme oxygenase carbon monoxide inhibits respiration drives]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0730 - apigenin and naringenin flavonoids inhibit inflammation no]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0731 - oxygen glucose deprivation and 2 deoxyglucose activate int]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0728 - collagen accumulation crosslinking stiffness vicious cycle]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0729 - heme oxygenase carbon monoxide inhibits respiration drives]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0730 - apigenin and naringenin flavonoids inhibit inflammation no]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0731 - oxygen glucose deprivation and 2 deoxyglucose activate int]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
 
 ## Bibliography
 1. [[SRC-1734 - Balestrieri (2012)]] — Balestrieri (2012). Interplay between membrane lipid peroxidation, transglutaminase activity, and cyclooxygenase 2 expression in the tissue adjoining to breast cancer. Journal of cellular physiology.

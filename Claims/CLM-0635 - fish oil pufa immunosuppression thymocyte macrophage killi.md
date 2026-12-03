@@ -4,18 +4,18 @@ claim_id: CLM-0635
 claim_tier: thesis
 claim_type: physiological
 biological_context: mammalian_general
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
+verification_status: verified
+phenomenon_status: partially_confirmed
+mechanism_status: partially_right
+own_source_contradicts: "no"
 own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+evidence_scope: human_rct_or_regulator
+confidence: high
+timing_vs_field: divergent_no_consensus
 first_asserted_date: 1986–2007
 date_precision: date_range
-field_first_primary_year: null
-field_consensus_year: null
+field_first_primary_year: 1989
+field_consensus_year: 2007
 citation_rollup: mixed
 article_count: 9
 cited_source_count: 35
@@ -41,13 +41,38 @@ tags:
 - **Proposed Mechanism:** PUFAs block cellular glucose oxidation and inhibit lymphocyte inactivation of cortisol—potentiating cortisol-mediated thymocyte apoptosis—while EPA directly kills macrophages (unaffected by vitamin E), PUFA incorporation triggers activation-induced T-cell death, and PUFAs disrupt immune-synapse signaling.
 - **First Asserted:** `1986–2007` (date_range) — Earliest Wayback verified in coconut-oil (latest ref: none, copyright: 2006, Wayback: 2007-02-20); also asserted in 8 other article(s).
 - **Citation Status:** `mixed` (35 Peat-cited source(s) across 9 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `partially_right` | **Timing vs. Field:** `divergent_no_consensus`
+- **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
+
+## Verdict Analysis
+### Phenomenon
+Several specific preclinical findings and one clinical outcome in this thesis are confirmed: in vitro and murine studies demonstrate that n-3 PUFAs alter T-cell immunological synapses and promote Th1 activation-induced apoptosis ([Kim et al., 2010, Prog Lipid Res](https://pubmed.ncbi.nlm.nih.gov/20176053/)), free EPA (15 ug/mL) killed >90% of J774 macrophages in clonogenic assays unaffected by alpha-tocopherol ([Fyfe & Abbey, 2000, Prostaglandins Leukot Essent Fatty Acids](https://pubmed.ncbi.nlm.nih.gov/10841044/)), unesterified LA/AA/EPA inhibited lymphocyte cortisol catabolism in vitro ([Klein et al., 1989, Metabolism](https://pubmed.ncbi.nlm.nih.gov/2537454/)), high-fish-oil rodent diets impaired clearance of specific intracellular pathogens in some models while improving survival in others ([Anderson & Fritsche, 2002, J Nutr](https://pubmed.ncbi.nlm.nih.gov/12468590/)), and a Cochrane meta-analysis of 16 RCTs (733 kidney transplant recipients) confirmed fish oil did NOT improve patient survival, graft survival, or acute rejection ([Lim et al., 2007, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/17443580/)). However, Peat's overarching clinical thesis—that dietary fish oil causes dangerous systemic immunosuppression akin to AIDS, broadly depletes human NK/phagocyte immunity, and worsens human bacterial infection mortality—is refuted by human clinical trials: in a double-blind RCT in healthy adults, 4.7 g/day EPA or 4.9 g/day DHA had NO significant effect on neutrophil/monocyte phagocytosis, cytokine secretion, or adhesion molecules (only DHA reduced T-cell CD69 activation, whereas EPA did not; [Kew et al., 2004, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/15051614/)); in 150 healthy adults, higher PBMC PUFA proportions positively correlated with phagocytosis, oxidative burst, lymphocyte proliferation, and IFN-gamma ([Kew et al., 2003, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/12716683/)); in adult sepsis RCT meta-analyses (20 RCTs, n=1,514; 9 RCTs, n=312), omega-3 supplementation REDUCED mortality (RR 0.82, 95% CI 0.69–0.97; OR 0.52, p=0.04) with no infectious safety signal ([Wang et al., 2020, J Int Med Res](https://pubmed.ncbi.nlm.nih.gov/33373266/); [Wolbrink et al., 2020, Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/31959476/)); and in 9 HIV RCTs (n=578), omega-3s were safe and improved lipids without worsening immunodeficiency ([Fogacci et al., 2020, Mar Drugs](https://pubmed.ncbi.nlm.nih.gov/32492789/)).
+
+### Proposed Mechanism
+Peat's mechanism is partially right in identifying membrane lipid-raft remodeling at the T-cell immunological synapse, murine activation-induced T-cell death ([Kim et al., 2010, Prog Lipid Res](https://pubmed.ncbi.nlm.nih.gov/20176053/)), and in vitro inhibition of lymphocyte cortisol catabolism ([Klein et al., 1989, Metabolism](https://pubmed.ncbi.nlm.nih.gov/2537454/)) and J774 clonogenic toxicity ([Fyfe & Abbey, 2000, Prostaglandins Leukot Essent Fatty Acids](https://pubmed.ncbi.nlm.nih.gov/10841044/)). However, Peat omits that Klein et al. (1989) found identical cortisol-catabolism inhibition for n-6 linoleate/arachidonate and n-3 EPA (not fish-oil superiority over seed oils), that Fyfe & Abbey (2000) found no drop in total proliferation-assay cell numbers and non-apoptotic cytotoxicity from unesterified EPA, and that modern clinical immunology establishes that physiological EPA/DHA modulate excessive inflammation mainly via NF-kappaB inhibition, PPAR-gamma activation, eicosanoid competition, and specialized pro-resolving mediators (resolvins, protectins, maresins) rather than blocking systemic lymphocyte glucose oxidation or inducing cortisol-driven thymocyte ablation in humans ([Calder, 2017, Biochem Soc Trans](https://pubmed.ncbi.nlm.nih.gov/28900017/)).
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `1989` | **Mainstream / Regulatory Consensus:** `2007`
+
+The in vitro lymphocyte cortisol-catabolism studies ([Klein et al., 1989, Metabolism](https://pubmed.ncbi.nlm.nih.gov/2537454/)), macrophage cytotoxicity ([Fyfe & Abbey, 2000, Prostaglandins Leukot Essent Fatty Acids](https://pubmed.ncbi.nlm.nih.gov/10841044/)), mixed animal infection data ([Anderson & Fritsche, 2002, J Nutr](https://pubmed.ncbi.nlm.nih.gov/12468590/)), and null transplant graft survival ([Lim et al., 2007, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/17443580/)) were contemporaneous with or preceded Peat's 1986–2007 essays. However, Peat's overarching clinical thesis—that fish oil is more dangerously immunosuppressive than seed oils and worsens bacterial infection death and AIDS-like thymocyte loss—was never adopted and is refuted by human sepsis, HIV, and healthy-adult immune RCTs ([Kew et al., 2004, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/15051614/); [Wang et al., 2020, J Int Med Res](https://pubmed.ncbi.nlm.nih.gov/33373266/)).
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Klein et al., 1989, Metabolism](https://pubmed.ncbi.nlm.nih.gov/2537454/) (PMID:2537454, DOI:10.1016/0026-0495(89)90088-7) — `primary_literature` / `supports_mechanism`: Peat-cited in vitro study showing LA, AA, and EPA (unlike SFAs) inhibit lymphocyte cortisol catabolism and heighten cortisol vulnerability.
+- [Fyfe & Abbey, 2000, Prostaglandins Leukot Essent Fatty Acids](https://pubmed.ncbi.nlm.nih.gov/10841044/) (PMID:10841044, DOI:10.1054/plef.2000.0142) — `primary_literature` / `supports_mechanism`: Peat-cited J774 macrophage study showing 15 ug/mL free EPA killed >90% in clonogenic assays unaffected by vitamin E (though proliferation cell counts were unchanged and death was non-apoptotic).
+- [Anderson & Fritsche, 2002, J Nutr](https://pubmed.ncbi.nlm.nih.gov/12468590/) (PMID:12468590, DOI:10.1093/jn/132.12.3566) — `primary_literature` / `qualifies_phenomenon`: Reviews animal live-pathogen challenges showing n-3 PUFAs both impair and improve host infectious resistance depending on pathogen, with equivocal human data.
+- [Kew et al., 2003, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/12716683/) (PMID:12716683, DOI:10.1093/ajcn/77.5.1278) — `primary_literature` / `refutes_phenomenon`: Cross-sectional study (n=150) finding higher PBMC PUFA levels positively correlated with phagocytosis, oxidative burst, lymphocyte proliferation, and IFN-gamma.
+- [Kew et al., 2004, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/15051614/) (PMID:15051614, DOI:10.1093/ajcn/79.4.674) — `primary_literature` / `refutes_phenomenon`: Human double-blind RCT showing 4.7 g/d EPA or 4.9 g/d DHA did not impair neutrophil/monocyte phagocytosis, cytokines, or adhesion molecules (EPA did not alter T-cell CD69).
+- [Lim et al., 2007, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/17443580/) (PMID:17443580, DOI:10.1002/14651858.CD005282.pub2) — `systematic_review_or_meta` / `supports_phenomenon`: Cochrane meta-analysis of 16 RCTs (n=733) confirming fish oil does not improve kidney transplant patient survival, graft survival, or acute rejection.
+- [Kim et al., 2010, Prog Lipid Res](https://pubmed.ncbi.nlm.nih.gov/20176053/) (PMID:20176053, DOI:10.1016/j.plipres.2010.01.002) — `primary_literature` / `supports_mechanism`: Reviews n-3 PUFA perturbation of T-cell immunological synapse lipid rafts and promotion of Th1 apoptosis in preclinical models.
+- [Calder, 2017, Biochem Soc Trans](https://pubmed.ncbi.nlm.nih.gov/28900017/) (PMID:28900017, DOI:10.1042/BST20160474) — `primary_literature` / `refutes_mechanism`: Establishes physiological anti-inflammatory mechanisms of EPA/DHA via NF-kappaB, PPAR-gamma, lipid rafts, and specialized pro-resolving mediators.
+- [Wang et al., 2020, J Int Med Res](https://pubmed.ncbi.nlm.nih.gov/33373266/) (PMID:33373266, DOI:10.1177/0300060520953684) — `systematic_review_or_meta` / `refutes_phenomenon`: Meta-analysis of 20 human sepsis RCTs (n=1,514) showing omega-3 supplementation reduced mortality (RR 0.82) and ICU length of stay.
+- [Wolbrink et al., 2020, Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/31959476/) (PMID:31959476, DOI:10.1016/j.clnu.2019.12.006) — `systematic_review_or_meta` / `refutes_phenomenon`: Meta-analysis of 14 RCTs in acute pancreatitis/sepsis finding reduced sepsis mortality (OR 0.52, p=0.04) and no safety concerns.
+- [Fogacci et al., 2020, Mar Drugs](https://pubmed.ncbi.nlm.nih.gov/32492789/) (PMID:32492789, DOI:10.3390/md18060292) — `systematic_review_or_meta` / `refutes_phenomenon`: Meta-analysis of 9 RCTs (578 HIV patients) demonstrating omega-3 PUFAs are safe and improve triglycerides/HDL without excess adverse events.
 
 ## Peat's Cited Sources
-- [[SRC-1155 - Klein (1989)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
+- [[SRC-1155 - Klein (1989)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[glycemia]]) — Directly supports Peat's in vitro subclaim that linoleate, arachidonate, and EPA (unlike SFAs) inhibit lymphocyte cortisol catabolism and sensitize lymphocytes to cortisol, but groups n-6 and n-3 PUFAs together without showing fish oils are more immunosuppressive than seed oils, and does not test glucose oxidation, macrophages, NK cells, infections, or organ transplants.
 - [[SRC-1164 - Young (1989)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[fishoil]])
-- [[SRC-1165 - Kelley (1989)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[fishoil]])
+- [[SRC-1165 - Kelley (1989)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[fishoil]])
 - [[SRC-1163 - Istfan (2001)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[fishoil]])
 - [[SRC-1557 - Bassaganya-Riera (2001)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsuitablefats]])
 - [[SRC-1162 - Chapkin (2002)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[fishoil]])
@@ -58,14 +83,14 @@ tags:
 - [[SRC-1527 - Dewille (1981)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
 - [[SRC-1566 - Unknown (1983)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturated-oils]])
 - [[SRC-1568 - Unknown (1985)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturated-oils]])
-- [[SRC-2267 - Unknown (1986)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[oils-in-context]])
-- [[SRC-1157 - Klein (1987)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fishoil]])
+- [[SRC-2267 - Unknown (1986)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[oils-in-context]])
+- [[SRC-1157 - Klein (1987)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[fishoil]]) — Supports Peat's specific quote that an AIDS plasma ethanol extract increased cortisol-induced lymphocyte death 7-fold in vitro by inhibiting cortisol catabolism, but does not identify dietary fish oil or omega-3 PUFAs as the active component or show greater immunosuppression than seed oils.
 - [[SRC-1570 - E (1987)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturated-oils]])
-- [[SRC-1159 - Christeff (1988)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fishoil]])
-- [[SRC-1403 - Nunez (1988)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
-- [[SRC-1155 - Klein (1989)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fishoil]])
-- [[SRC-1156 - Klein (1989)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fishoil]])
-- [[SRC-1158 - Klein (1990)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fishoil]])
+- [[SRC-1159 - Christeff (1988)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[fishoil]]) — Supports elevated serum cortisol and higher relative %PUFA in ARC and early AIDS-I, but Peat omits that total FFA was normal in AIDS-I, that end-stage AIDS-II patients actually had 35% LOWER total FFA and NORMAL %PUFA, and that the study did not examine dietary fish oils/omega-3s or causal immunosuppression.
+- [[SRC-1403 - Nunez (1988)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[glycemia]])
+- [[SRC-1155 - Klein (1989)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[fishoil]]) — Directly supports Peat's in vitro subclaim that linoleate, arachidonate, and EPA (unlike SFAs) inhibit lymphocyte cortisol catabolism and sensitize lymphocytes to cortisol, but groups n-6 and n-3 PUFAs together without showing fish oils are more immunosuppressive than seed oils, and does not test glucose oxidation, macrophages, NK cells, infections, or organ transplants.
+- [[SRC-1156 - Klein (1989)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[fishoil]]) — Identifies an uncharacterized 300-350 Da inhibitory fraction in cancer patient serum that reduces lymphocyte cortisol catabolism in vitro (matching molecular weight of fatty acids), but does not chemically identify the fraction as fish oil or omega-3 PUFAs nor show clinical immunosuppression.
+- [[SRC-1158 - Klein (1990)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[fishoil]]) — Supports that CLL lymphocytes catabolize less cortisol per cell, but never measures fatty acids, PUFAs, or fish oil and therefore does not link dietary omega-3 fats to leukemia lymphocyte cortisol vulnerability.
 - [[SRC-1528 - Guimar (1990)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
 - [[SRC-1541 - Masini (1990)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsuitablefats]])
 - [[SRC-2303 - Calder (1992)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
@@ -77,7 +102,7 @@ tags:
 - [[SRC-2815 - Ferrante (1994)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[regeneration-degeneration]])
 - [[SRC-2304 - Haw (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
 - [[SRC-2307 - Ross (1997)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
-- [[SRC-1160 - Fyfe (2000)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fishoil]])
+- [[SRC-1160 - Fyfe (2000)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[fishoil]]) — Supports Peat's exact in vitro statistic that 15 ug/ml EPA killed >90% of J774 macrophages in clonogenic assays unaffected by alpha-tocopherol, but Peat omits that proliferation-assay total cell counts were unchanged vs controls, that unesterified free EPA in culture is non-physiological, and that the study never tested clinical immunosuppression, infection mortality, or comparison against omega-6 seed oils.
 - [[SRC-1542 - Omura (2001)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsuitablefats]])
 - [[SRC-2814 - Sweeney (2001)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[regeneration-degeneration]])
 - [[SRC-1161 - Switzer (2003)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fishoil]])
@@ -171,3 +196,11 @@ tags:
 > The immunosuppressive effects of PUFA are very general. Many metabolites that are known to have harmful effects on the immune system are increased by the PUFA (histamine [Masini, et al., 1990], serotonin, lactate, nitric oxide [Omura, et al., 2001]).
 - *Local mechanism phrasing:* Metabolic activation of PUFAs into free radicals triggers mast-cell histamine release while EPA stimulates endothelial nitric oxide synthase independently of cytosolic Ca2+.
 - *Attribution note:* Explicitly cites Masini et al. 1990 (duplicated as refs 1 and 30) and Omura et al. 2001 (ref 3).
+
+## Verification Search Log
+- `pubmed_search.py`: `Calder[Author] AND ("omega-3" OR "n-3") AND ("immune function" OR inflammation) AND review[pt]` → Retrieved Calder (2017, PMID 28900017) on human omega-3 immunomodulation and pro-resolving mediators.
+- `pubmed_search.py`: `Kew[Author] AND (2003[dp] OR 2004[dp]) AND "Am J Clin Nutr"[ta] AND immune` → Retrieved Kew et al. (2003, 2004) human immune function RCT and PBMC cohort data.
+- `pubmed_search.py`: `Anderson[Author] AND Fritsche[Author] AND 2002[dp]` → Retrieved Anderson & Fritsche (2002, PMID 12468590) reviewing pathogen-specific n-3 infection resistance.
+- `pubmed_search.py`: `"omega-3"[ti] AND (sepsis[ti] OR infection[ti]) AND "meta-analysis"[pt]` → Retrieved Wang et al. (2020) and Wolbrink et al. (2020) showing reduced sepsis mortality in human RCTs.
+- `pubmed_search.py`: `Lim[Author] AND 2007[dp] AND "fish oil" AND renal AND transplant` → Retrieved Lim et al. (2007 Cochrane, PMID 17443580) confirming null renal graft survival.
+- `pubmed_search.py`: `(Kim[Author] AND Chapkin[Author] AND "immunological synapse" AND "n-3") OR ("omega-3"[tiab] AND HIV[tiab] AND ("randomized controlled trial"[pt] OR "meta-analysis"[pt]))` → Retrieved Kim et al. (2010) on immune synapse and Fogacci et al. (2020) HIV RCT meta-analysis.

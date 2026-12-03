@@ -25,15 +25,15 @@ tags:
 
 ## Claims Asserted in This Article
 - [[CLM-0138 - estrogen cellular atp depletion impaired oxidative metabolism]] (`phenomenon: refuted`, `mechanism: none_proposed`)
-- [[CLM-0528 - estrogen abortifacient suffocates embryo progesterone prot]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0751 - continuous weak estrogen exposure more carcinogenic harmfu]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0753 - historical estrogen prescribing covered nearly 200 indicat]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0754 - environmental estrogenic pollutants synergize cause wildli]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0755 - des causes maternal cancer clots miscarriages and transgen]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0756 - estriol is potent estrogen promoting breast cancer anti pr]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0757 - elevated estriol 16 hydroxylation associated with breast c]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0758 - phytoestrogens cause reproductive brain deformities and un]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0759 - soybeans and legumes contain antithyroid enzyme inhibiting]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0528 - estrogen abortifacient suffocates embryo progesterone prot]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0751 - continuous weak estrogen exposure more carcinogenic harmfu]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
+- [[CLM-0753 - historical estrogen prescribing covered nearly 200 indicat]] (`phenomenon: partially_confirmed`, `mechanism: none_proposed`)
+- [[CLM-0754 - environmental estrogenic pollutants synergize cause wildli]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0755 - des causes maternal cancer clots miscarriages and transgen]] (`phenomenon: partially_confirmed`, `mechanism: none_proposed`)
+- [[CLM-0756 - estriol is potent estrogen promoting breast cancer anti pr]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0757 - elevated estriol 16 hydroxylation associated with breast c]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0758 - phytoestrogens cause reproductive brain deformities and un]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0759 - soybeans and legumes contain antithyroid enzyme inhibiting]] (`phenomenon: refuted`, `mechanism: partially_right`)
 
 ## Bibliography
 1. [[SRC-1954 - Unknown (1995)]] — Unknown (1995). Dr. Bernard Weiss, Dept. of Environmental Medicine, University of Rochester School of Medicine, Rochester, NY. and 17 others, work session o.

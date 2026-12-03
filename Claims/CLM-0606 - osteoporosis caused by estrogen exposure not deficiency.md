@@ -4,18 +4,18 @@ claim_id: CLM-0606
 claim_tier: thesis
 claim_type: clinical_outcome
 biological_context: mammalian_general
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
-own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+verification_status: verified
+phenomenon_status: refuted
+mechanism_status: wrong_mechanism
+own_source_contradicts: contradicts_both
+own_source_contradiction_count: 2
+evidence_scope: human_rct_or_regulator
+confidence: high
+timing_vs_field: behind_or_outdated
 first_asserted_date: 1997–2006
 date_precision: date_range
-field_first_primary_year: null
-field_consensus_year: null
+field_first_primary_year: 1996
+field_consensus_year: 2002
 citation_rollup: mixed
 article_count: 7
 cited_source_count: 16
@@ -39,26 +39,52 @@ tags:
 - **Proposed Mechanism:** Cumulative estrogen exposure stunts adolescent bone growth, activates bone-loss-promoting estrogen receptor-beta signaling (and raises prolactin and serotonin), and ages hypothalamic nerves regulating gonadotropins to cause menopause rather than simple ovarian egg depletion.
 - **First Asserted:** `1997–2006` (date_range) — Earliest Wayback verified in aging-estrogen-progesterone (latest ref: 2000, copyright: 2006, Wayback: 2006-08-10); also asserted in 6 other article(s).
 - **Citation Status:** `mixed` (16 Peat-cited source(s) across 7 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `refuted` | **Mechanism Verdict:** `wrong_mechanism` | **Timing vs. Field:** `behind_or_outdated`
+- **Own Cited Source Contradicts Claim:** `contradicts_both` (`2` contradicting source(s)) — [SRC-1055] Windahl et al. (1999, PMID 10510330) and [SRC-1056] Windahl et al. (2001, PMID 11499861) both directly contradict CLM-0606 on phenomenon and mechanism: Windahl 1999 confirmed ovariectomy causes trabecular BMD loss reversed by estrogen ('the protective effect of estrogens on trabecular BMD'), and Windahl 2001 attributed aged ERbeta-/- trabecular preservation to enhanced anabolic ERalpha signaling. Furthermore, [SRC-1052] Bergström et al. (2009, PMID 19916682) was misrepresented as rising incidence when it actually reported declining age-adjusted hip-fracture incidence in both sexes.
+
+## Verdict Analysis
+### Phenomenon
+Gold-standard human randomized controlled trials, regulatory drug approvals, molecular bone biology, and ecological pharmacology directly refute the thesis that estrogen causes osteoporosis rather than estrogen deficiency. In the two Women's Health Initiative (WHI) double-blind placebo-controlled trials (27,347 postmenopausal women), both combined CEE+MPA (hip fracture HR 0.66, 95% CI 0.45–0.98; combined fractures HR 0.76, 95% CI 0.69–0.85; [Rossouw et al., 2002, JAMA](https://pubmed.ncbi.nlm.nih.gov/12117397/)) and unopposed CEE alone (hip fracture HR 0.61, 95% CI 0.41–0.91; total fractures HR 0.70, 95% CI 0.63–0.79; [Anderson et al., 2004, JAMA](https://pubmed.ncbi.nlm.nih.gov/15082697/); [Manson et al., 2013, JAMA](https://pubmed.ncbi.nlm.nih.gov/24084921/)) prevented 30–39% of hip and total fractures; prevention of postmenopausal osteoporosis remains an approved FDA indication ([FDA Premarin Label, NDA004782](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=004782)). Moreover, Peat's Australian hip-fracture anecdote omits its decisive confounder: the exact Australian Capital Territory study documenting a 28.3% hip-fracture drop alongside a 54.6% HRT decline in 2001–2006 simultaneously recorded a *245% surge in bisphosphonate prescriptions* ([Fisher et al., 2009, Bone](https://pubmed.ncbi.nlm.nih.gov/19409518/)), and the same authors' follow-up showed that when bisphosphonate prescriptions dropped 14% in 2007–2008, female hip fractures *rebounded* +22.6% to +25.2% ([Fisher et al., 2010, Clin Interv Aging](https://pubmed.ncbi.nlm.nih.gov/21228901/)). Similarly, Peat's cited Swedish paper ([Bergström et al., 2009, Acta Orthop](https://pubmed.ncbi.nlm.nih.gov/19916682/)) actually found *declining* age-adjusted hip-fracture incidence in both men and women, not rising estrogen-driven osteoporosis.
+
+### Proposed Mechanism
+Peat's mechanistic explanation—that cumulative estrogen exposure promotes bone loss via ERbeta and induces menopause via hypothalamic nerve aging—is refuted, including by his own cited ERbeta knockout papers. Estrogen is the dominant protective hormonal regulator of skeletal mass in both women and men, acting directly via ERalpha on osteoclasts, osteocytes, and osteoblasts to inhibit osteoclastic resorption and maintain bone formation ([Khosla et al., 2012, Trends Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/22595550/); [Väänänen & Härkönen, 1996, Maturitas](https://pubmed.ncbi.nlm.nih.gov/8865143/)). While ERbeta does repress pubertal female periosteal radial expansion in mice—contributing to sex differences in cortical geometry—Peat's own cited ERbeta−/− studies explicitly confirmed that ovariectomy causes trabecular bone loss reversed by estrogen ([Windahl et al., 1999, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/10510330/)) and attributed the bone-sparing phenotype in aged ERbeta−/− mice to unleashing *estrogen's own stimulatory anabolic signaling via ERalpha* ([Windahl et al., 2001, J Bone Miner Res](https://pubmed.ncbi.nlm.nih.gov/11499861/)). Finally, human menopause is fundamentally driven by progressive ovarian follicular depletion (reflected by declining AMH and rising FSH), not estrogen-induced hypothalamic nerve aging ([Broekmans et al., 2009, Endocr Rev](https://pubmed.ncbi.nlm.nih.gov/19589949/)).
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `1996` | **Mainstream / Regulatory Consensus:** `2002`
+
+Estrogen deficiency as a central driver of postmenopausal osteoporosis was established clinical endocrinology decades before Peat's 1997–2006 articles ([Väänänen & Härkönen, 1996, Maturitas](https://pubmed.ncbi.nlm.nih.gov/8865143/)), and definitive double-blind fracture-reduction efficacy was proven by both WHI trials prior to Peat's 2006 Wayback verification ([Rossouw et al., 2002, JAMA](https://pubmed.ncbi.nlm.nih.gov/12117397/); [Anderson et al., 2004, JAMA](https://pubmed.ncbi.nlm.nih.gov/15082697/)).
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Väänänen & Härkönen, 1996, Maturitas](https://pubmed.ncbi.nlm.nih.gov/8865143/) (PMID:8865143, DOI:10.1016/0378-5122(96)01015-8) — `primary_literature` / `establishes_timeline`: 1996 review establishing estrogen deficiency-induced osteoclastic resorption and epiphyseal closure physiology prior to Peat's essays.
+- [Windahl et al., 1999, J Clin Invest](https://pubmed.ncbi.nlm.nih.gov/10510330/) (PMID:10510330, DOI:10.1172/JCI6730) — `primary_literature` / `refutes_phenomenon`: Peat's own cited ERbeta-/- study explicitly confirming ovariectomy causes trabecular BMD loss reversed by estrogen.
+- [Windahl et al., 2001, J Bone Miner Res](https://pubmed.ncbi.nlm.nih.gov/11499861/) (PMID:11499861, DOI:10.1359/jbmr.2001.16.8.1388) — `primary_literature` / `refutes_mechanism`: Peat's own cited study attributing aged ERbeta-/- bone protection to unleashing estrogen's anabolic ERalpha bone-forming action.
+- [Rossouw et al., 2002, JAMA](https://pubmed.ncbi.nlm.nih.gov/12117397/) (PMID:12117397, DOI:10.1001/jama.288.3.321) — `primary_literature` / `refutes_phenomenon`: WHI E+P RCT (n=16,608): CEE+MPA reduced hip fracture by 34% (HR 0.66, 95% CI 0.45-0.98) and combined fractures by 24% (HR 0.76).
+- [Anderson et al., 2004, JAMA](https://pubmed.ncbi.nlm.nih.gov/15082697/) (PMID:15082697, DOI:10.1001/jama.291.14.1701) — `primary_literature` / `refutes_phenomenon`: WHI CEE-alone RCT (n=10,739): unopposed estrogen reduced hip fracture by 39% (HR 0.61, 95% CI 0.41-0.91) and total fractures by 30% (HR 0.70).
+- [Fisher et al., 2009, Bone](https://pubmed.ncbi.nlm.nih.gov/19409518/) (PMID:19409518, DOI:10.1016/j.bone.2009.04.244) — `primary_literature` / `refutes_phenomenon`: The exact Australian ACT study behind Peat's 28.3% hip-fracture / 54.6% HRT drop figures—which simultaneously documented a 245% surge in bisphosphonate prescriptions.
+- [Bergström et al., 2009, Acta Orthop](https://pubmed.ncbi.nlm.nih.gov/19916682/) (PMID:19916682, DOI:10.3109/17453670903278282) — `primary_literature` / `qualifies_phenomenon`: Peat's cited Swedish hip-fracture study showing declining age-adjusted incidence in both sexes alongside demographic aging of >=90-year-olds.
+- [Broekmans et al., 2009, Endocr Rev](https://pubmed.ncbi.nlm.nih.gov/19589949/) (PMID:19589949, DOI:10.1210/er.2009-0006) — `primary_literature` / `refutes_mechanism`: Establishes that progressive ovarian follicular depletion—not estrogen-driven hypothalamic nerve aging—dictates natural human menopause.
+- [Fisher et al., 2010, Clin Interv Aging](https://pubmed.ncbi.nlm.nih.gov/21228901/) (PMID:21228901, DOI:10.2147/CIA.S13909) — `primary_literature` / `refutes_phenomenon`: Follow-up in the ACT showing a 14% drop in bisphosphonate prescriptions in 2007-2008 coincided with a +22.6% to +25.2% rebound in female hip fractures.
+- [Khosla et al., 2012, Trends Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/22595550/) (PMID:22595550, DOI:10.1016/j.tem.2012.03.008) — `primary_literature` / `refutes_mechanism`: Establishes estrogen as the primary protective regulator of bone remodeling in both women and men via direct osteocyte, osteoclast, and osteoblast signaling.
+- [Manson et al., 2013, JAMA](https://pubmed.ncbi.nlm.nih.gov/24084921/) (PMID:24084921, DOI:10.1001/jama.2013.278040) — `primary_literature` / `refutes_phenomenon`: Integrated 13-year WHI overview confirming hip-fracture protection during both CEE+MPA and CEE-alone intervention phases.
+- [FDA Premarin Label, NDA004782](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=004782) — `regulator_document` / `refutes_phenomenon`: FDA-approved indication explicitly includes prevention of postmenopausal osteoporosis.
 
 ## Peat's Cited Sources
-- [[SRC-2063 - Unknown (1979)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[osteoporosis]])
-- [[SRC-2059 - Unknown (1983)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[osteoporosis]])
+- [[SRC-2063 - Unknown (1979)]] (`bibliography_inferred`, retrieval: `metadata_only`, fidelity: `pending`, in [[osteoporosis]])
+- [[SRC-2059 - Unknown (1983)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[osteoporosis]])
 - [[SRC-2025 - Kassem (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-osteoporosis]])
-- [[SRC-2049 - Unknown (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[osteoporosis]])
+- [[SRC-2049 - Unknown (1996)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[osteoporosis]])
 - [[SRC-3586 - G (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[tissue-destruction]])
 - [[SRC-3587 - G (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[tissue-destruction]])
-- [[SRC-1054 - Unknown (1952)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[osteoporosis-aging]])
-- [[SRC-1053 - ELZAY (1964)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[osteoporosis-aging]])
-- [[SRC-1057 - Boyce (1990)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[osteoporosis-aging]])
+- [[SRC-1054 - Unknown (1952)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[osteoporosis-aging]]) — Only PubMed bibliographic metadata (PMID 13022836, no abstract; paywalled full text) were retrieved; actual results on ovariectomy and dental caries in immature rats could not be independently audited.
+- [[SRC-1053 - ELZAY (1964)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[osteoporosis-aging]]) — PubMed indexes only bibliographic metadata for Elzay (1964, PMID 14159036) with no abstract and paywalled SAGE full text; Peat's isolated osteoclast quote cannot be verified in experimental context (specifically whether it reflected estrogen alone vs co-administered parathyroid extract or endosteal hyperostosis in mice).
+- [[SRC-1057 - Boyce (1990)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[osteoporosis-aging]]) — Accurately supports the narrow canine observation that OVH beagle dogs had no significant iliac cancellous bone-volume loss at 10 months, but extrapolates a species-specific animal-model limitation into refutation of human estrogen-deficiency osteoporosis—contrary to the authors' explicit premise of modeling 'the bone loss associated with ovarian insufficiency.'
 - [[SRC-1773 - Yeh (1996)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[aging-estrogen-progesterone]])
 - [[SRC-1992 - Unknown (1996)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[bonedensity]])
-- [[SRC-1055 - Windahl (1999)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[osteoporosis-aging]])
+- [[SRC-1055 - Windahl (1999)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `contradicts/both`, in [[osteoporosis-aging]]) — Supports the narrow sub-claim that ERbeta represses pubertal radial cortical bone expansion in female mice, but directly contradicts CLM-0606's central phenomenon and mechanism ('Osteoporosis is not caused by estrogen deficiency; rather, estrogen promotes bone loss'): Windahl et al. explicitly confirm that ovariectomy causes trabecular BMD loss in both WT and ERbeta-/- mice and highlight 'the protective effect of estrogens on trabecular BMD.'
 - [[SRC-2024 - Murrillo-Uribe (1999)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-osteoporosis]])
 - [[SRC-1772 - Piyabhan (2000)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[aging-estrogen-progesterone]])
-- [[SRC-1056 - Windahl (2001)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[osteoporosis-aging]])
-- [[SRC-1052 - Bergstrom (2009)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[osteoporosis-aging]])
+- [[SRC-1056 - Windahl (2001)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `contradicts/both`, in [[osteoporosis-aging]]) — Supports that ERbeta deletion partially protects aging female mice from trabecular bone loss, but contradicts CLM-0606's thesis that estrogen causes osteoporosis: Windahl et al. explicitly attribute the anabolic bone-sparing phenotype in ERbeta-/- mice to unleashing estrogen's own stimulatory bone-forming action via upregulated ERalpha (and found osteoclast resorption markers unaffected).
+- [[SRC-1052 - Bergstrom (2009)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `misrepresents`, in [[osteoporosis-aging]]) — Peat cites Bergström et al. (2009) in osteoporosis-aging para 3 to claim osteoporosis incidence has been increasing in recent decades across countries (with Australia as an exception where HRT fell), quoting only the opening background phrase that absolute counts doubled over 30-40 years while omitting the study's actual primary finding that age-adjusted hip-fracture incidence DECLINED in both women and men in Sweden (driven instead by demographic aging of >=90-year-olds), with zero mention of HRT or estrogen.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
@@ -168,3 +194,9 @@ tags:
 #### [[tissue-destruction]] (¶8, `explicitly_cited`)
 > Since reading Bourne's book, I have doubted that it was rational to use estrogen to prevent osteoporosis, especially when it is known to be carcinogenic and when the ratio of estrogen to and
 - *Attribution note:* References Bourne's book inline.
+
+## Verification Search Log
+- `pubmed_search.py`: `("Women's Health Initiative" OR meta-analysis[pt]) AND ("conjugated equine" OR "hormone therapy") AND "hip fracture" AND randomized` → Retrieved WHI 2002, 2004, and 2013 JAMA RCTs confirming 34-39% hip fracture reduction with estrogen therapy.
+- `pubmed_search.py`: `Fisher[Author] AND "hip fracture" AND Australia AND bisphosphonates` → Retrieved Fisher et al. (2009, Bone) and (2010, Clin Interv Aging) showing 245% bisphosphonate surge drove the ACT hip-fracture drop and subsequent rebound when BP use fell.
+- `pubmed_search.py`: `Khosla[Author] AND estrogen AND osteoporosis AND (deficiency OR bone) AND review[pt]` → Retrieved Khosla et al. (2012) establishing protective estrogen-ERalpha bone physiology.
+- `pubmed_search.py`: `Broekmans[Author] AND menopause AND follicle AND aging` → Retrieved Broekmans et al. (2009, Endocr Rev) establishing ovarian follicle depletion as primary driver of human menopause.

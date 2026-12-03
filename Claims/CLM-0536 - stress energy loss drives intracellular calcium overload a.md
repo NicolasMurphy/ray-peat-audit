@@ -4,18 +4,18 @@ claim_id: CLM-0536
 claim_tier: thesis
 claim_type: mechanistic
 biological_context: mammalian_general
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
-own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+verification_status: verified
+phenomenon_status: partially_confirmed
+mechanism_status: partially_right
+own_source_contradicts: contradicts_mechanism
+own_source_contradiction_count: 1
+evidence_scope: human_observational
+confidence: high
+timing_vs_field: citing_established
 first_asserted_date: 1995–2007
 date_precision: date_range
-field_first_primary_year: null
-field_consensus_year: null
+field_first_primary_year: 1979
+field_consensus_year: 1999
 citation_rollup: mixed
 article_count: 6
 cited_source_count: 21
@@ -38,31 +38,54 @@ tags:
 - **Proposed Mechanism:** Stressed or de-energized cells lose intracellular magnesium and potassium and take up sodium and calcium; mitochondrial calcium binding eventually reaches an inactivating threshold that forces glycolytic lactic acid production and begins abnormal calcification in mitochondria, creating a vicious cycle of cellular excitation, energy inhibition, inflammation, fibrosis, and gross soft-tissue calcification.
 - **First Asserted:** `1995–2007` (date_range) — Earliest Wayback verified in diabetes (latest ref: 1995, copyright: 2006, Wayback: 2007-12-29); also asserted in 5 other article(s).
 - **Citation Status:** `mixed` (21 Peat-cited source(s) across 6 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `partially_right` | **Timing vs. Field:** `citing_established`
+- **Own Cited Source Contradicts Claim:** `contradicts_mechanism` (`1` contradicting source(s)) — [SRC-2048] Groisman et al. (1996, PMID 8912821), cited inline to argue fetal/neonatal anterior pituitary calcifications reflect hypoxic stress-induced calcification, found concretions in 100% of 200 fetuses/infants under 1 month and explicitly concluded they are normal developmental findings that should not be attributed to ischemic-anoxic events.
+
+## Verdict Analysis
+### Phenomenon
+Peat accurately captures an established pathway of acute cellular injury while overgeneralizing it into a universal explanation for chronic organ calcification, cataracts, and skeletal bone loss. **Confirmed in acute ischemia, excitotoxicity, and toxic cell death:** Severe cellular ATP depletion compromises ATP-dependent Na+/K+-ATPase and Ca2+-ATPase pumps, causing K+/Mg2+ efflux, Na+/water/Ca2+ influx, mitochondrial Ca2+ overload, opening of the mitochondrial permeability transition pore (mPTP), collapse of oxidative phosphorylation, shift to anaerobic glycolysis/lactate, necrosis/apoptosis, and dystrophic calcification ([Schanne et al., 1979, Science](https://pubmed.ncbi.nlm.nih.gov/386513/); [Crompton, 1999, Biochem J](https://pubmed.ncbi.nlm.nih.gov/10393078/); [Murgia et al., 2009, J Mol Cell Cardiol](https://pubmed.ncbi.nlm.nih.gov/19285982/); [Meerson, 1983, Adv Myocardiol](https://pubmed.ncbi.nlm.nih.gov/6190205/)). Chronic vascular calcification also epidemiologically co-occurs with osteoporosis (the bone–vascular paradox; [Abedin et al., 2004, Arterioscler Thromb Vasc Biol](https://pubmed.ncbi.nlm.nih.gov/15155384/)). **Overextended/contradicted:** (1) Chronic arterial and valvular calcification is **not** simply passive dystrophic calcification following fibrosis and mitochondrial inactivation—modern vascular biology proved it is an actively regulated osteogenic cell-fate program involving vascular smooth muscle and endothelial-to-mesenchymal osteoblastic differentiation, BMPs, alkaline phosphatase, and even osteoclast-like resorption ([Abedin et al., 2004, Arterioscler Thromb Vasc Biol](https://pubmed.ncbi.nlm.nih.gov/15155384/); [Zhang et al., 2021, Front Cell Dev Biol](https://pubmed.ncbi.nlm.nih.gov/34079793/); [Yao et al., 2021, JCI Insight](https://pubmed.ncbi.nlm.nih.gov/33848269/)); (2) physiological mitochondrial Ca2+ uptake during normal excitation actually **stimulates** three rate-limiting TCA-cycle dehydrogenases to boost oxidative phosphorylation rather than poisoning respiration ([McKenzie et al., 2017, J Vis Exp](https://pubmed.ncbi.nlm.nih.gov/28190045/)); and (3) Peat's specific cited example of fetal/newborn pituitary calcifications as hypoxic stress-induced calcification is directly refuted by his own source, which found concretions in 100% of 200 normal fetuses/infants under 1 month and concluded they represent normal developmental physiology unrelated to ischemia/anoxia ([Groisman et al., 1996, Hum Pathol](https://pubmed.ncbi.nlm.nih.gov/8912821/)).
+
+### Proposed Mechanism
+Peat's mechanism is partially right for acute necrotic/ischemic/excitotoxic cell injury: ATP failure allows intracellular Na+ and Ca2+ loading, and excessive matrix Ca2+ triggers mPTP opening, inner-membrane depolarization, bioenergetic collapse, glycolytic lactate accumulation, and dystrophic calcium phosphate nucleation in injured cells ([Schanne et al., 1979, Science](https://pubmed.ncbi.nlm.nih.gov/386513/); [Crompton, 1999, Biochem J](https://pubmed.ncbi.nlm.nih.gov/10393078/); [Murgia et al., 2009, J Mol Cell Cardiol](https://pubmed.ncbi.nlm.nih.gov/19285982/)). However, it is incomplete and inaccurate as a unified mechanism for chronic systemic calcification and bone loss: arterial calcification is driven primarily by active osteochondrogenic gene reprogramming (BMP/Wnt/Runx2/ALP) and matrix-vesicle mineralization ([Abedin et al., 2004, Arterioscler Thromb Vasc Biol](https://pubmed.ncbi.nlm.nih.gov/15155384/); [Zhang et al., 2021, Front Cell Dev Biol](https://pubmed.ncbi.nlm.nih.gov/34079793/)), normal physiological mitochondrial Ca2+ transients stimulate aerobic respiration ([McKenzie et al., 2017, J Vis Exp](https://pubmed.ncbi.nlm.nih.gov/28190045/)), and fetal pituitary concretions arise via normal developmental cell death rather than hypoxic energy depletion ([Groisman et al., 1996, Hum Pathol](https://pubmed.ncbi.nlm.nih.gov/8912821/)).
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `1979` | **Mainstream / Regulatory Consensus:** `1999`
+
+Calcium-dependent toxic cell death and mitochondrial Ca2+ overload/mPTP collapse were established foundational cell biology from 1979 through the 1990s ([Schanne et al., 1979, Science](https://pubmed.ncbi.nlm.nih.gov/386513/); [Meerson, 1983, Adv Myocardiol](https://pubmed.ncbi.nlm.nih.gov/6190205/); [Crompton, 1999, Biochem J](https://pubmed.ncbi.nlm.nih.gov/10393078/)), well before Peat's 1995–2007 articles. Meanwhile, Peat's passive mitochondrial/fibrotic view of arterial calcification was already being superseded by active osteogenic vascular calcification biology by the early 2000s ([Abedin et al., 2004, Arterioscler Thromb Vasc Biol](https://pubmed.ncbi.nlm.nih.gov/15155384/)).
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Schanne et al., 1979, Science](https://pubmed.ncbi.nlm.nih.gov/386513/) (PMID:386513, DOI:10.1126/science.386513) — `primary_literature` / `supports_phenomenon`: Classic demonstration that extracellular Ca2+ influx across damaged plasma membranes acts as a final common pathway in toxic cell death.
+- [Meerson, 1983, Adv Myocardiol](https://pubmed.ncbi.nlm.nih.gov/6190205/) (PMID:6190205, DOI:10.1007/978-1-4757-4441-5_1) — `primary_literature` / `supports_phenomenon`: Demonstrated stress catecholamine-induced lipid peroxidation, sarcolemmal Ca2+ overload, myofibrillar contracture, and impaired mitochondrial ATP resynthesis in rat hearts.
+- [Groisman et al., 1996, Hum Pathol](https://pubmed.ncbi.nlm.nih.gov/8912821/) (PMID:8912821, DOI:10.1016/s0046-8177(96)90305-6) — `primary_literature` / `refutes_mechanism`: Peat's own cited source: proved fetal/neonatal anterior pituitary calcified concretions occur in 100% of normal infants <1 month and should not be attributed to ischemic-anoxic stress.
+- [Crompton, 1999, Biochem J](https://pubmed.ncbi.nlm.nih.gov/10393078/) (PMID:10393078) — `primary_literature` / `supports_mechanism`: Reviews mitochondrial permeability transition pore (mPTP) activation by high Ca2+, oxidative stress, and low ATP in necrotic and apoptotic cell death.
+- [Abedin et al., 2004, Arterioscler Thromb Vasc Biol](https://pubmed.ncbi.nlm.nih.gov/15155384/) (PMID:15155384, DOI:10.1161/01.ATV.0000133194.94939.42) — `primary_literature` / `refutes_mechanism`: Establishes vascular calcification as active osteogenic biomineralization co-occurring with osteoporosis rather than passive mitochondrial dystrophic calcification.
+- [Murgia et al., 2009, J Mol Cell Cardiol](https://pubmed.ncbi.nlm.nih.gov/19285982/) (PMID:19285982, DOI:10.1016/j.yjmcc.2009.03.003) — `primary_literature` / `supports_mechanism`: Reviews mitochondrial Ca2+ homeostasis as the convergence point regulating both cardiac bioenergetics and necrotic/apoptotic cell death.
+- [McKenzie et al., 2017, J Vis Exp](https://pubmed.ncbi.nlm.nih.gov/28190045/) (PMID:28190045, DOI:10.3791/55166) — `primary_literature` / `refutes_mechanism`: Notes physiological mitochondrial Ca2+ uptake stimulates three rate-limiting TCA dehydrogenases to enhance OXPHOS, whereas overload triggers mPTP and ΔΨm collapse.
+- [Zhang et al., 2021, Front Cell Dev Biol](https://pubmed.ncbi.nlm.nih.gov/34079793/) (PMID:34079793, DOI:10.3389/fcell.2021.620882) — `primary_literature` / `refutes_mechanism`: Reviews active endothelial-mesenchymal transition, BMP signaling, hyperphosphatemia, and alkaline phosphatase induction in vascular calcification.
+- [Yao et al., 2021, JCI Insight](https://pubmed.ncbi.nlm.nih.gov/33848269/) (PMID:33848269, DOI:10.1172/jci.insight.143023) — `primary_literature` / `refutes_mechanism`: Demonstrates reversible osteoblastic cell-fate transitions controlled by GSK3beta signaling in vascular calcification.
 
 ## Peat's Cited Sources
 - [[SRC-1445 - Unknown (1913)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
 - [[SRC-0756 - Proschek (1982)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[calcium]])
-- [[SRC-0754 - Fujita (1985)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[calcium]])
+- [[SRC-0754 - Fujita (1985)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[calcium]])
 - [[SRC-0757 - Ouchi (1989)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[calcium]])
-- [[SRC-0755 - Fujita (1991)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[calcium]])
+- [[SRC-0755 - Fujita (1991)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[calcium]])
 - [[SRC-1443 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
 - [[SRC-1444 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
 - [[SRC-1446 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
 - [[SRC-1447 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
 - [[SRC-1448 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
 - [[SRC-1451 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
-- [[SRC-2049 - Unknown (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[osteoporosis]])
+- [[SRC-2049 - Unknown (1996)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[osteoporosis]])
 - [[SRC-0758 - Ramsey-Goldman (2001)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[calcium]])
-- [[SRC-0759 - Hans (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[calcium]])
-- [[SRC-1449 - F (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
-- [[SRC-2050 - Gajdusek (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[osteoporosis]])
-- [[SRC-1450 - Unknown (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
-- [[SRC-2048 - Unknown (1996)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[osteoporosis]])
+- [[SRC-0759 - Hans (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[calcium]]) — Unreferenced inline attribution to Selye's 1960s calciphylaxis monograph/papers; PubMed records contain metadata only (no abstracts) and primary full text was not directly retrieved, so fidelity cannot be scored beyond confirming bibliographic existence.
+- [[SRC-1449 - F (nd)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[diabetes]]) — Accurately reflects Meerson's experimental cardiac-stress model (catecholamines -> lipid peroxidation -> sarcolemmal Ca2+ leak -> myofibrillar rigidity/impaired mitochondrial ATP resynthesis), but Peat extrapolates beyond acute stress-induced cardiomyopathy to chronic diabetes, speculative intracellular calcium-fatty-acid soap precipitation, and systemic soft-tissue calcification with skeletal bone loss.
+- [[SRC-2050 - Gajdusek (nd)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[osteoporosis]]) — Supports Peat's specific observation that calcium and aluminum co-accumulate in degenerating brain regions in Gajdusek's Guam studies, while Peat extrapolates beyond this specific environmental Ca/Mg/Al hypothesis to a generalized excitation/lactic-acid/mitochondrial-calcification model across all organs.
+- [[SRC-1450 - Unknown (1995)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[diabetes]]) — Journal article not indexed in PubMed or OpenAlex and primary publisher abstract/full text was not directly retrieved, so citation fidelity is scored unretrievable.
+- [[SRC-2048 - Unknown (1996)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `contradicts/mechanism`, in [[osteoporosis]]) — Supports the bare anatomical finding of intracellular pituitary calcified concretions with concomitant cell death in fetuses/neonates, but directly contradicts CLM-0536's stress/hypoxia-injury mechanism: Peat interprets these concretions as 'representing fetal stress from hypoxia', whereas Groisman et al. found them in 100% of cases under 1 month and explicitly concluded they represent normal developmental cell death that 'should not be attributed to intrauterine viral infections or ischemic-anoxic events.'
 - [[SRC-2743 - R (2000)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
 - [[SRC-2744 - Hu (2000)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
-- [[SRC-2742 - Heys (2008)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
+- [[SRC-2742 - Heys (2008)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[cataracts-water-energy-light-aging]]) — Supports the narrow observational claim that nuclear cataract lenses are stiffer than normal lenses (though cortical cataracts often did not differ), but does not measure or test water/Na+/Ca2+ uptake, cellular energy depletion, mitochondrial calcification, or fibrosis.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
@@ -165,3 +188,8 @@ tags:
 > Since damaged mitochondria are known to start the process of pathological calcification in the heart and kidneys, it probably occurs in other tissues that are respiratorily stressed.
 - *Local mechanism phrasing:* Mitochondrial respiratory damage initiates soft-tissue calcification.
 - *Attribution note:* Matches uncited bottom ref 28 (Etcharry et al. 1995: Fahr's disease basal ganglia calcification associated with mitochondrial myopathy).
+
+## Verification Search Log
+- `pubmed_search.py`: `(Schanne[Author] AND 1979[dp] AND calcium) OR (Crompton[Author] AND 1999[dp] AND "mitochondrial permeability transition")` → Retrieved Schanne 1979 Science and Crompton 1999 Biochem J.
+- `pubmed_search.py`: `("mitochondrial calcium"[ti] AND ("permeability transition"[tiab] OR excitotoxicity[tiab] OR necrosis[tiab])) AND (Giorgi[Author] OR Duchen[Author])` → Retrieved Murgia et al. 2009 and McKenzie/Duchen 2017.
+- `pubmed_search.py`: `("vascular calcification"[ti] AND (osteogenic[tiab] OR "bone"[ti] OR paradox[tiab]) AND (Demer[Author] OR Tintut[Author] OR Bostrom[Author]))` → Retrieved Abedin/Demer 2004 ATVB, Yao 2021 JCI Insight, and Zhang/Bostrom 2021.

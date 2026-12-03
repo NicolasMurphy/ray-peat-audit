@@ -4,18 +4,18 @@ claim_id: CLM-0645
 claim_tier: thesis
 claim_type: mechanistic
 biological_context: mammalian_general
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
+verification_status: verified
+phenomenon_status: partially_confirmed
+mechanism_status: partially_right
+own_source_contradicts: "no"
 own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+evidence_scope: human_rct_or_regulator
+confidence: high
+timing_vs_field: citing_established
 first_asserted_date: 1993–2006
 date_precision: date_range
-field_first_primary_year: null
-field_consensus_year: null
+field_first_primary_year: 1988
+field_consensus_year: 1994
 citation_rollup: mixed
 article_count: 7
 cited_source_count: 15
@@ -39,25 +39,49 @@ tags:
 - **Proposed Mechanism:** Progesterone and its metabolites reinforce inhibitory GABA and glycine receptor activity while dampening excitatory glutamate/aspartate signaling; estrogen and genistein exert the exact opposite actions, inhibiting GABA/glycine and amplifying excitatory amino acid signaling.
 - **First Asserted:** `1993–2006` (date_range) — Earliest Wayback verified in alzheimers2 (latest ref: 1995, copyright: 2006, Wayback: 2006-10-31); also asserted in 6 other article(s).
 - **Citation Status:** `mixed` (15 Peat-cited source(s) across 7 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `partially_right` | **Timing vs. Field:** `citing_established`
+- **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
+
+## Verdict Analysis
+### Phenomenon
+Core neurosteroid elements of this thesis are well established, while several broad extensions are refuted by clinical trials and modern oncology. Confirmed elements: 3alpha-reduced progesterone metabolites—principally allopregnanolone—act as potent sedative, anxiolytic, and anticonvulsant positive allosteric modulators of GABA_A receptors ([Paul & Purdy, 1992, FASEB J](https://pubmed.ncbi.nlm.nih.gov/1347506/); [Lan & Gee, 1994, Horm Behav](https://pubmed.ncbi.nlm.nih.gov/7729823/)), leading to regulatory approval of neuroactive steroids such as brexanolone, ganaxolone, and zuranolone ([Zorumski et al., 2025, Neurosci Biobehav Rev](https://pubmed.ncbi.nlm.nih.gov/40127877/)). Estrogen (proconvulsant) and progesterone (anticonvulsant) exert opposing effects on seizure threshold in animal models and catamenial epilepsy ([Foldvary-Schaefer et al., 2004, Cleve Clin J Med](https://pubmed.ncbi.nlm.nih.gov/15379295/)), and estradiol augments cerebellar Purkinje glutamatergic/sensorimotor excitation ([Smith, 1995, J Neurophysiol](https://pubmed.ncbi.nlm.nih.gov/7500135/)). Refuted or overstated elements: (1) the definitive Phase III double-blind RCT of adjunctive cyclic natural progesterone in intractable partial epilepsy (n = 294) showed *no significant overall benefit over placebo* in either catamenial or noncatamenial women, with clinical separation limited to a severe perimenstrual C1 >= 3 subgroup (37.8% vs 11.1%, P = 0.037; [Herzog et al., 2012, Neurology](https://pubmed.ncbi.nlm.nih.gov/22649214/)); (2) contrary to Peat's assertion that GABA opposes estrogen to inhibit breast cancer growth, GABA_A receptor pi-subunit (GABRP) signaling is overexpressed in aggressive breast cancers and *stimulates* ERK-driven tumor growth and metastasis ([Wang et al., 2025, Mol Cell](https://pubmed.ncbi.nlm.nih.gov/39642883/)); and (3) no clinical evidence substantiates estrogen causing hypocalcemic tetany or psychosis via generalized glycine/GABA blockade.
+
+### Proposed Mechanism
+Peat's mechanistic framework is partially right on allopregnanolone positive allosteric modulation of GABA_A ([Paul & Purdy, 1992, FASEB J](https://pubmed.ncbi.nlm.nih.gov/1347506/); [Zorumski et al., 2025, Neurosci Biobehav Rev](https://pubmed.ncbi.nlm.nih.gov/40127877/)), estradiol potentiation of glutamatergic firing in specific circuits ([Smith, 1995, J Neurophysiol](https://pubmed.ncbi.nlm.nih.gov/7500135/)), and micromolar genistein inhibition of GABA_A chloride flux ([Menzikov et al., 2025, Int J Mol Sci](https://pubmed.ncbi.nlm.nih.gov/40565196/)). However, three major mechanistic claims are wrong: (1) pregnenolone sulfate—a major endogenous pregnenolone derivative—is a potent *negative* allosteric antagonist of GABA_A receptors (bicuculline/picrotoxin-like proconvulsant), the exact opposite of Peat's bundling of pregnenolone as uniformly GABA-reinforcing ([Majewska et al., 1988, Neurosci Lett](https://pubmed.ncbi.nlm.nih.gov/3138576/); [Paul & Purdy, 1992, FASEB J](https://pubmed.ncbi.nlm.nih.gov/1347506/)); (2) progesterone modulates neuronal excitability *bidirectionally*—while allopregnanolone enhances GABA_A inhibition, progesterone acting at classical nuclear progesterone receptors (PRs) *increases* excitatory AMPA receptor expression ([Kapur & Joshi, 2021, Neurosci Lett](https://pubmed.ncbi.nlm.nih.gov/33421486/)); and (3) in GABRP-expressing cancers, physiological GABA activates non-canonical G-protein/ERK *pro-growth* signaling rather than classical chloride-mediated tumor suppression ([Wang et al., 2025, Mol Cell](https://pubmed.ncbi.nlm.nih.gov/39642883/)).
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `1988` | **Mainstream / Regulatory Consensus:** `1994`
+
+Positive GABA_A modulation by allopregnanolone, negative GABA_A antagonism by pregnenolone sulfate, and estradiol enhancement of cerebellar glutamate excitation were all established in primary literature prior to or concurrent with Peat's 1993–2006 articles ([Majewska et al., 1988, Neurosci Lett](https://pubmed.ncbi.nlm.nih.gov/3138576/); [Paul & Purdy, 1992, FASEB J](https://pubmed.ncbi.nlm.nih.gov/1347506/); [Lan & Gee, 1994, Horm Behav](https://pubmed.ncbi.nlm.nih.gov/7729823/); [Smith, 1995, J Neurophysiol](https://pubmed.ncbi.nlm.nih.gov/7500135/)). Peat accurately cited the established neurosteroid core while overgeneralizing it to pregnenolone, glycine, and breast cancer.
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Majewska et al., 1988, Neurosci Lett](https://pubmed.ncbi.nlm.nih.gov/3138576/) (PMID:3138576, DOI:10.1016/0304-3940(88)90202-9) — `primary_literature` / `refutes_mechanism`: Proves neurosteroid pregnenolone sulfate acts as an allosteric GABA_A receptor antagonist, directly contradicting Peat's inclusion of pregnenolone as uniformly GABA-reinforcing.
+- [Paul & Purdy, 1992, FASEB J](https://pubmed.ncbi.nlm.nih.gov/1347506/) (PMID:1347506) — `primary_literature` / `supports_mechanism`: Landmark review establishing that 3alpha-reduced progesterone metabolites (allopregnanolone) potentiate GABA_A channels, while pregnenolone sulfate is a proconvulsant GABA_A antagonist.
+- [Lan & Gee, 1994, Horm Behav](https://pubmed.ncbi.nlm.nih.gov/7729823/) (PMID:7729823, DOI:10.1006/hbeh.1994.1052) — `primary_literature` / `supports_mechanism`: Reviews specific GABA_A allosteric binding site and anticonvulsant/anxiolytic activity of 3alpha-reduced progesterone metabolites.
+- [Smith, 1995, J Neurophysiol](https://pubmed.ncbi.nlm.nih.gov/7500135/) (PMID:7500135, DOI:10.1152/jn.1995.74.3.1095) — `primary_literature` / `supports_mechanism`: Demonstrates 17beta-estradiol augments rat cerebellar Purkinje cell excitatory responses to glutamate/quisqualate and locomotor discharge.
+- [Foldvary-Schaefer et al., 2004, Cleve Clin J Med](https://pubmed.ncbi.nlm.nih.gov/15379295/) (PMID:15379295, DOI:10.3949/ccjm.71.suppl_2.s11) — `primary_literature` / `supports_phenomenon`: Reviews opposing proconvulsant estrogen and anticonvulsant progesterone effects in catamenial epilepsy.
+- [Herzog et al., 2012, Neurology](https://pubmed.ncbi.nlm.nih.gov/22649214/) (PMID:22649214, DOI:10.1212/WNL.0b013e318259e1f9) — `primary_literature` / `qualifies_phenomenon`: Phase III double-blind RCT (n=294): cyclic natural progesterone showed no overall superiority to placebo in partial/catamenial epilepsy, with benefit restricted to severe C1 >= 3 perimenstrual seizures (37.8% vs 11.1%).
+- [Kapur & Joshi, 2021, Neurosci Lett](https://pubmed.ncbi.nlm.nih.gov/33421486/) (PMID:33421486, DOI:10.1016/j.neulet.2020.135619) — `primary_literature` / `refutes_mechanism`: Demonstrates bidirectional progesterone neuromodulation: inhibitory via allopregnanolone/GABA_A, but excitatory via nuclear PR upregulation of AMPA receptors.
+- [Zorumski et al., 2025, Neurosci Biobehav Rev](https://pubmed.ncbi.nlm.nih.gov/40127877/) (PMID:40127877, DOI:10.1016/j.neubiorev.2025.106119) — `primary_literature` / `supports_phenomenon`: Summarizes FDA approvals of GABA_A-PAM pregnane neurosteroids (brexanolone, ganaxolone, zuranolone) for neuropsychiatric and seizure indications.
+- [Menzikov et al., 2025, Int J Mol Sci](https://pubmed.ncbi.nlm.nih.gov/40565196/) (PMID:40565196, DOI:10.3390/ijms26125731) — `primary_literature` / `supports_mechanism`: Shows genistein inhibits GABA_A receptor-mediated Cl- influx and Cl-ATPase activity in rat cortical neurons.
+- [Wang et al., 2025, Mol Cell](https://pubmed.ncbi.nlm.nih.gov/39642883/) (PMID:39642883, DOI:10.1016/j.molcel.2024.11.016) — `primary_literature` / `refutes_phenomenon`: Cryo-EM and functional study showing GABRP responds to physiological GABA via G-protein/ERK signaling to stimulate tumor growth in GABRP-positive cancers.
 
 ## Peat's Cited Sources
-- [[SRC-1220 - Durelli (1976)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[gelatin]])
+- [[SRC-1220 - Durelli (1976)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[gelatin]])
 - [[SRC-3180 - Macaione (1981)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[ru486]])
 - [[SRC-1687 - Smith (1991)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cancer-progesterone]])
-- [[SRC-2442 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers2]])
+- [[SRC-2442 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[alzheimers2]])
 - [[SRC-1221 - Wang (2000)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[gelatin]])
-- [[SRC-2602 - Unknown (1984)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[multiple-sclerosis]])
+- [[SRC-2602 - Unknown (1984)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[multiple-sclerosis]])
 - [[SRC-2603 - Unknown (1984)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[multiple-sclerosis]])
 - [[SRC-2601 - Unknown (1987)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[multiple-sclerosis]])
 - [[SRC-2441 - Siesjo (1989)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers2]])
-- [[SRC-2437 - Unknown (1994)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers2]])
-- [[SRC-2436 - Unknown (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers2]])
-- [[SRC-2438 - Unknown (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers2]])
-- [[SRC-2439 - Unknown (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers2]])
-- [[SRC-2440 - Unknown (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers2]])
-- [[SRC-2021 - Nanji (1997)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[rosacea-inflammation-aging]])
+- [[SRC-2437 - Unknown (1994)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[alzheimers2]]) — Directly supports positive allosteric GABA_A modulation and anticonvulsant effects of 3alpha-reduced progesterone metabolites (allopregnanolone), but does not cover glycine receptors, pregnenolone itself, estrogen/genistein opposing GABA/glycine, or breast cancer inhibition.
+- [[SRC-2436 - Unknown (1995)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `tangential`, in [[alzheimers2]]) — Supports Peat's sidebar note in alzheimers2 that arachidonic acid and PGF2alpha suppress hippocampal IPSPs, but provides no evidence on progesterone, pregnenolone, estrogen, or genistein actions on GABA, glycine, or glutamate.
+- [[SRC-2438 - Unknown (1995)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[alzheimers2]]) — Supports that allopregnanolone potently modulates GABA_A receptors after in vivo metabolic conversion from pregnenolone sulfate, but explicitly notes 5alpha-DHP lacks rapid receptor effects and actually studied reversal of NMDA-antagonist amnesia rather than suppression of glutamatergic excitation, glycine potentiation, or estrogen/genistein antagonism.
+- [[SRC-2439 - Unknown (1995)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[alzheimers2]]) — Accurately supports the mechanistic sub-claim that 17beta-estradiol augments excitatory glutamatergic/quisqualate responses and sensorimotor discharge in rat cerebellar Purkinje cells, but does not demonstrate GABA/glycine antagonism, genistein effects, seizures, tetany, psychosis, or breast cancer outcomes.
+- [[SRC-2440 - Unknown (1995)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[alzheimers2]]) — Supports clinical seizure reduction with adjunctive progesterone in a small open-label catamenial epilepsy series (n=25), though it lacks placebo control and does not test glycine signaling, estrogen/genistein neurotoxicity, tetany, psychosis, or breast cancer.
+- [[SRC-2021 - Nanji (1997)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `tangential`, in [[rosacea-inflammation-aging]]) — Concerns saturated fatty acids reversing rat alcoholic liver fibrosis via reduced endotoxin/COX-2/TNF-alpha; unrelated to steroid modulation of GABA, glycine, glutamate, epilepsy, or breast cancer.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
@@ -115,3 +139,10 @@ tags:
 > The specific kinds of excitation produced by estrogen that relate to reproduction occur against a background of very generalized cellular excitation, that includes increased sensitivity of sensory nerves, increased activity of motor nerves, changes in the EEG, and, if the estrogen effect is very high, epilepsy, tetany, or psychosis.
 - *Local mechanism phrasing:* Estrogen produces generalized cellular and neural hyperexcitability.
 - *Attribution note:* No inline citation; matches bottom bibliography refs 4 (Durelli 1976, Premarin cortical epileptogenic foci) and 21 (Wang 2000, estrogen and progestin in epileptogenesis).
+
+## Verification Search Log
+- `pubmed_search.py`: `Herzog[Author] AND "Progesterone vs placebo therapy for women with epilepsy" AND 2012[dp]` → Retrieved Herzog et al. (2012, Neurology) Phase III RCT showing null primary outcome with C1 >= 3 subgroup benefit.
+- `pubmed_search.py`: `Majewska[Author] AND "pregnenolone sulfate" AND GABA` → Retrieved Majewska et al. (1988) showing pregnenolone sulfate antagonizes GABA_A currents.
+- `pubmed_search.py`: `(progesterone OR allopregnanolone) AND ("catamenial epilepsy" OR "GABAA receptor") AND (Herzog OR randomized OR review[pt])` → Retrieved Paul & Purdy (1992), Foldvary-Schaefer et al. (2004), and Kapur & Joshi (2021) on bidirectional progesterone neuromodulation.
+- `pubmed_search.py`: `GABRP[tiab] AND "breast cancer" AND (metastasis OR proliferation OR growth)` → Retrieved Wang et al. (2025, Mol Cell) showing GABA/GABRP drives ERK-mediated cancer growth.
+- `pubmed_search.py`: `genistein[ti] AND ("GABAA" OR "glycine receptor")` → Retrieved Menzikov et al. (2025) confirming genistein inhibition of GABA_A Cl- influx.

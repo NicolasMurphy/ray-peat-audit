@@ -12,7 +12,7 @@ canonical_url: null
 language: null
 region_note: null
 resolution_method: pubmed_checked_miss
-retrieval_status: pending
+retrieval_status: unretrievable
 dependent_claim_count: 1
 sole_source_claim_count: 0
 listed_in_article_count: 0
@@ -29,10 +29,16 @@ tags:
 - **Year:** `n.d.` | **Venue:** Unknown
 - **Identifiers:** PMID `none` | DOI `none` | PMCID `none`
 - **URL:** _Unresolved_
-- **Retrieval Status:** `pending` (resolved via `pubmed_checked_miss`)
+- **Retrieval Status:** `unretrievable` (resolved via `pubmed_checked_miss`)
 - **Citation Graph Centrality:** `1` dependent claims (`0` sole-source), listed in `0` article(s)
 
+## Verified Source Findings
+Peat refers vaguely in estrogen-osteoporosis (p.3) to an unnamed 'former editor of Yearbook of Endocrinology' who allegedly reviewed prolactin-osteoporosis and estrogen-prolactin studies. Neither author name, publication year, volume, nor article title is provided; web searches across historical Year Book of Endocrinology editors (Thompson, Gordan, Schwartz, Bagdade, Mazzaferri, Schott) identified no verifiable matching review or quotation.
+
 ## Dependent Claims
-- [[CLM-0617 - prolactin inhibits thyroid oxidative metabolism causes ost]] (`explicitly_cited`, fidelity: `pending`, in [[estrogen-osteoporosis]])
+- [[CLM-0617 - prolactin inhibits thyroid oxidative metabolism causes ost]] (`explicitly_cited`, fidelity: `unretrievable`, in [[estrogen-osteoporosis]]) — Anonymous, undated attribution ('former editor of Yearbook of Endocrinology') with no bibliographic details; specific passage cannot be located or verified.
 
 ## Raw Citations in Peat's Articles
+
+## Retrieval Search Log
+- `search_web`: `"Year Book of Endocrinology" "editor" "prolactin" "osteoporosis" "estrogen"` → Confirmed multiple historical editors of Year Book of Endocrinology but could not identify any specific review or passage matching Peat's unattributed anecdote.

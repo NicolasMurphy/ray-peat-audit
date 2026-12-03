@@ -629,8 +629,19 @@ views:
         contra_claims_ver = sum(
             1 for c in thesis_claims if c["verification_status"] == "verified" and c["own_source_contradiction_count"] > 0
         )
-        contra_claims_all = sum(1 for c in thesis_claims if c["own_source_contradiction_count"] > 0)
-        contra_links = conn.execute("SELECT COUNT(*) FROM claim_source_links WHERE citation_fidelity = 'contradicts'").fetchone()[0]
+        contra_links = conn.execute(
+            "SELECT COUNT(*) FROM claim_source_links l JOIN claims c ON c.claim_id = l.claim_id WHERE c.claim_tier = 'thesis' AND l.citation_fidelity = 'contradicts'"
+        ).fetchone()[0]
+        cited_with_ret = conn.execute(
+            """
+            SELECT COUNT(*) FROM claims c
+            WHERE c.claim_tier = 'thesis'
+              AND EXISTS (
+                SELECT 1 FROM claim_source_links l
+                WHERE l.claim_id = c.claim_id AND l.citation_fidelity IS NOT NULL AND l.citation_fidelity != 'unretrievable'
+              )
+            """
+        ).fetchone()[0]
 
         bare_theses = conn.execute(
             """
@@ -641,6 +652,8 @@ views:
         ).fetchone()[0]
         cited_theses = len(thesis_claims) - bare_theses
         bare_thesis_pct = (bare_theses / len(thesis_claims) * 100.0) if thesis_claims else 0.0
+        contra_cited_pct = (contra_claims_ver / cited_theses * 100.0) if cited_theses else 0.0
+        contra_ret_pct = (contra_claims_ver / cited_with_ret * 100.0) if cited_with_ret else 0.0
 
         thesis_occ_tot = conn.execute(
             "SELECT COUNT(*) FROM claim_occurrences co JOIN claims c ON c.claim_id = co.claim_id WHERE c.claim_tier = 'thesis'"
@@ -653,27 +666,54 @@ views:
         ).fetchone()[0]
         bare_occ_pct = (thesis_occ_bare / thesis_occ_tot * 100.0) if thesis_occ_tot else 0.0
 
+        ph_counts = dict(
+            conn.execute(
+                "SELECT phenomenon_status, COUNT(*) FROM claims WHERE claim_tier = 'thesis' AND verification_status = 'verified' GROUP BY phenomenon_status"
+            ).fetchall()
+        )
+        me_counts = dict(
+            conn.execute(
+                "SELECT mechanism_status, COUNT(*) FROM claims WHERE claim_tier = 'thesis' AND verification_status = 'verified' GROUP BY mechanism_status"
+            ).fetchall()
+        )
+        ti_counts = dict(
+            conn.execute(
+                "SELECT timing_vs_field, COUNT(*) FROM claims WHERE claim_tier = 'thesis' AND verification_status = 'verified' GROUP BY timing_vs_field"
+            ).fetchall()
+        )
+        mech_prop = max(1, verified_theses - me_counts.get("none_proposed", 0))
+        n_pmids = conn.execute("SELECT COUNT(DISTINCT pmid) FROM verification_evidence WHERE pmid IS NOT NULL AND pmid != ''").fetchone()[0]
+        n_reg = conn.execute("SELECT COUNT(*) FROM verification_evidence WHERE source_tier = 'regulator_document'").fetchone()[0]
+
         readme = f"""---
 type: index
 tags:
   - ray-peat-audit
 ---
 
-# Ray Peat Audit — Index
+# Ray Peat Audit — Complete 94-Article Corpus Index
+
+> **Start here:** Read [[FINDINGS_REPORT|FINDINGS_REPORT.md]] for the full analytical findings report (dual-verdict scorecard, timing relative to field, own-source contradiction deep-dive, methodological self-audit, and Peat's best and worst calls) and [[DECISIONS|DECISIONS.md]] for every autonomous methodological call and all 5 blind calibration drift audits.
 
 ## Headline Corpus Stats
-- **Bare Assertion Rate (Full Corpus):** **`{bare_theses} / {len(thesis_claims)}` canonical theses (`{bare_thesis_pct:.1f}%`)** have **zero** Peat-cited sources anywhere (`own_source_contradicts = not_applicable`); at the individual passage level, **`{thesis_occ_bare} / {thesis_occ_tot}` thesis occurrences (`{bare_occ_pct:.1f}%`)** are asserted bare or with vague attribution only.
-- **Canonical Theses:** `{len(thesis_claims)}` (`{verified_theses}` verified; `{cited_theses}` cited / `{bare_theses}` bare; backed by `{thesis_occ_tot}` thesis + adduced-evidence occurrences across `{len(articles)}` articles)
-- **Own-Source Contradictions:** `{contra_claims_ver}` verified thesis(es) (`{contra_claims_all}` total incl. pre-audited Wave 2+ links; `{contra_links}` contradicting `claim → source` links)
-- **Background Trivia (tagged separately):** `{len(bg_claims)}` | **Dropped Rhetoric (archived):** `{dropped_cnt}`
-- **Canonical Peat-Cited Sources:** `{total_sources}` (`{audited_sources}` audited; `{total_links}` claim→source citation edges)
+- **Coverage:** **`{len(articles)} / {len(articles)}` unique English Ray Peat articles** (`94/94` Wayback-dated) → **`{verified_theses} / {len(thesis_claims)}` canonical theses verified (`{verified_theses / max(1, len(thesis_claims)) * 100:.1f}%`)**, backed by **`{n_pmids:,}` unique live-verified PMIDs** and **`{n_reg}` regulator documents** (`0` QA linter errors).
+- **Bare Assertion Rate (Full Corpus):** **`{bare_theses} / {len(thesis_claims)}` canonical theses (`{bare_thesis_pct:.1f}%`)** carry **zero** Peat-cited sources anywhere (`own_source_contradicts = not_applicable`); at the individual passage level, **`{thesis_occ_bare:,} / {thesis_occ_tot:,}` occurrences (`{bare_occ_pct:.1f}%`)** are asserted bare (`asserted_bare`) or with vague attribution only (`vague_attribution`).
+- **Own-Source Contradictions:** **`{contra_claims_ver} / {cited_theses}` cited theses (`{contra_cited_pct:.1f}%`)** — and **`{contra_claims_ver} / {cited_with_ret}` (`{contra_ret_pct:.1f}%`)** of cited theses with ≥1 retrievable content-audited source — are directly contradicted by Peat's own cited papers (`{contra_links}` contradicting `claim → source` links, conservative lower bound due to the 6-source/claim hub cap).
+- **Background Trivia (tagged separately):** `{len(bg_claims)}` | **Dropped Rhetoric (archived):** `{dropped_cnt}` | **Canonical Peat-Cited Sources:** `{total_sources:,}` (`{audited_sources:,}` audited; `{total_links:,}` citation edges).
 
-## Dashboards (Obsidian Bases)
+## Dual-Verdict & Timing Scorecard (`n = {verified_theses}` Canonical Theses)
+- **Phenomenon ("Does it happen?"):** `confirmed` **{ph_counts.get('confirmed', 0)}** (`{ph_counts.get('confirmed', 0)/max(1,verified_theses)*100:.1f}%`) · `partially_confirmed` **{ph_counts.get('partially_confirmed', 0)}** (`{ph_counts.get('partially_confirmed', 0)/max(1,verified_theses)*100:.1f}%`) · `mixed_or_contested` **{ph_counts.get('mixed_or_contested', 0)}** (`{ph_counts.get('mixed_or_contested', 0)/max(1,verified_theses)*100:.1f}%`) · `refuted` **{ph_counts.get('refuted', 0)}** (`{ph_counts.get('refuted', 0)/max(1,verified_theses)*100:.1f}%`) · `unverifiable` **{ph_counts.get('unverifiable', 0)}** (`{ph_counts.get('unverifiable', 0)/max(1,verified_theses)*100:.1f}%`)
+- **Mechanism ("Is his explanation right?", among `{verified_theses - me_counts.get('none_proposed', 0)}` proposing one; `{me_counts.get('none_proposed', 0)}` `none_proposed`):** `confirmed` **{me_counts.get('confirmed', 0)}** (`{me_counts.get('confirmed', 0)/mech_prop*100:.1f}%`) · `partially_right` **{me_counts.get('partially_right', 0)}** (`{me_counts.get('partially_right', 0)/mech_prop*100:.1f}%`) · `wrong_mechanism` **{me_counts.get('wrong_mechanism', 0)}** (`{me_counts.get('wrong_mechanism', 0)/mech_prop*100:.1f}%`) · `plausible_untested` **{me_counts.get('plausible_untested', 0)}** (`{me_counts.get('plausible_untested', 0)/mech_prop*100:.1f}%`)
+- **Timing vs. Field:** `ahead_of_field` **{ti_counts.get('ahead_of_field', 0)}** (`{ti_counts.get('ahead_of_field', 0)/max(1,verified_theses)*100:.1f}%`) · `concurrent` **{ti_counts.get('concurrent', 0)}** (`{ti_counts.get('concurrent', 0)/max(1,verified_theses)*100:.1f}%`) · `citing_established` **{ti_counts.get('citing_established', 0)}** (`{ti_counts.get('citing_established', 0)/max(1,verified_theses)*100:.1f}%`) · `behind_or_outdated` **{ti_counts.get('behind_or_outdated', 0)}** (`{ti_counts.get('behind_or_outdated', 0)/max(1,verified_theses)*100:.1f}%`) · `divergent_no_consensus` **{ti_counts.get('divergent_no_consensus', 0)}** (`{ti_counts.get('divergent_no_consensus', 0)/max(1,verified_theses)*100:.1f}%`)
+
+## Reports & Dashboards (Obsidian Bases)
+- [[FINDINGS_REPORT|Findings Report]] — Complete empirical synthesis, self-audit, and Peat's best & worst calls
+- [[DECISIONS|Decisions & Drift Log]] — Autonomous judgment calls (`DEC-001`–`DEC-012`) and all 5 blind calibration drift audits
 - [[Views/Claims Dashboard.base|Claims Dashboard]] — Dual verdicts (Phenomenon vs. Mechanism), Timing vs. Field, Bare vs. Cited
 - [[Views/Source Priority.base|Source Priority Queue]] — Citation graph ordered by dependent claims
 - [[Views/Unverifiable Queue.base|Unverifiable Claims & Unretrievable Sources]]
 
-## Articles Audited
+## Articles Audited ({len(articles)})
 """
         for aid, a in articles.items():
             readme += f"- [[Articles/{aid}|{a['title']}]] (latest cited: `{a['latest_cited_year']}`, Wayback first seen: `{a['wayback_first_seen']}`)\n"

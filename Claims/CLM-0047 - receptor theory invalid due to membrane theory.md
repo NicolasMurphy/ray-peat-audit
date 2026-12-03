@@ -4,18 +4,18 @@ claim_id: CLM-0047
 claim_tier: thesis
 claim_type: mechanistic
 biological_context: cellular_in_vitro
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
+verification_status: verified
+phenomenon_status: refuted
+mechanism_status: wrong_mechanism
+own_source_contradicts: "no"
 own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+evidence_scope: animal_in_vivo
+confidence: high
+timing_vs_field: behind_or_outdated
 first_asserted_date: 1998–2007
 date_precision: date_range
-field_first_primary_year: null
-field_consensus_year: null
+field_first_primary_year: 1993
+field_consensus_year: 1997
 citation_rollup: mixed
 article_count: 12
 cited_source_count: 20
@@ -44,15 +44,36 @@ tags:
 - **Proposed Mechanism:** Submolecular bioelectronic qualities and cellular energetic/structural state—not mechanical lock-and-key membrane receptors—govern how hormones and drugs act on cells.
 - **First Asserted:** `1998–2007` (date_range) — Earliest Wayback verified in aspirin-brain-cancer (latest ref: 2002, copyright: 2006, Wayback: 2007-12-25); also asserted in 11 other article(s).
 - **Citation Status:** `mixed` (20 Peat-cited source(s) across 12 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `refuted` | **Mechanism Verdict:** `wrong_mechanism` | **Timing vs. Field:** `behind_or_outdated`
+- **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
+
+## Verdict Analysis
+### Phenomenon
+Peat's thesis that specific receptor-ligand theory and membrane-pump biology are 'scientifically invalid' myths or fixation artifacts has been thoroughly refuted by molecular genetics, atomic-resolution structural biology, and live-cell biophysics. Specific membrane and nuclear receptors are not merely operational constructs inferred from competing ligands: they have been genetically cloned, knocked out in vivo, and crystallized bound to their physiological and pharmacological ligands. Targeted disruption of the mouse estrogen receptor alpha gene (*Esr1*) abolished classic estradiol-induced uterine hypertrophy and vaginal cornification in living animals, proving that physiological estrogen signaling requires a specific nuclear receptor protein rather than nonspecific solvent/phase effects ([Lubahn et al., 1993, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/8248223/)), and X-ray crystallography resolved the estrogen receptor ligand-binding domain at 2.6–3.1 Å bound directly to 17beta-estradiol and raloxifene, demonstrating how agonist versus antagonist binding repositions helix 12 to control coactivator recruitment ([Brzozowski et al., 1997, Nature](https://pubmed.ncbi.nlm.nih.gov/9338790/)). For membrane signaling, X-ray crystallography captured the active ternary complex of the beta2-adrenergic GPCR coupled to the Gs heterotrimer, revealing a 14 Å outward transmembrane conformational switch transmitting agonist binding directly across the lipid bilayer ([Rasmussen et al., 2011, Nature](https://pubmed.ncbi.nlm.nih.gov/21772288/)). Even LSD—Peat's flagship example of electronic charge-transfer supposedly bypassing specific receptors—was crystallized inside the human 5-HT2B serotonin receptor pocket, where a specific extracellular loop 2 'lid' governs LSD's exceptionally slow dissociation and beta-arrestin2 signaling; mutating that single structural lid accelerates dissociation and selectively alters signaling ([Wacker et al., 2017, Cell](https://pubmed.ncbi.nlm.nih.gov/28129538/)). Likewise, the active transmembrane ion-pump paradigm rejected by Peat and Gilbert Ling was confirmed at 3.5 Å atomic resolution in the crystal structure of the Na+,K+-ATPase occluding potassium congeners within its transmembrane helices ([Morth et al., 2007, Nature](https://pubmed.ncbi.nlm.nih.gov/18075585/)). While modern pharmacology has indeed moved past naive rigid 'lock-and-key' metaphors toward conformational ensembles, allostery, and biased signaling ([Kenakin, 2011, J Pharmacol Exp Ther](https://pubmed.ncbi.nlm.nih.gov/21030484/)), these advances deepen rather than invalidate specific receptor-ligand theory.
+
+### Proposed Mechanism
+Peat's proposed alternative mechanism—combining Albert Szent-Gyorgyi's bulk protein semiconduction / electronic charge-transfer with Gilbert Ling's association-induction model (in which adsorbed ATP or progesterone globally reorders cytoplasmic water and shifts protein electron density to select K+ over Na+ without membrane pumps or specific receptors)—is refuted at both the biophysical and structural levels. First, wide-field 2H nuclear magnetic relaxation dispersion (NMRD) measurements in intact living cells directly disproved Ling's central premise of globally ordered intracellular water: approximately 85% of cell water exhibits bulk-like rotational dynamics, with only ~15% directly hydrating biomolecular surfaces slowed modestly (rotational correlation time ~27 ps) ([Persson & Halle, 2008, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/18436650/)). Second, cellular K+/Na+ gradients are actively generated by transmembrane Na+,K+-ATPase pumps ([Morth et al., 2007, Nature](https://pubmed.ncbi.nlm.nih.gov/18075585/)), and submolecular electronic interactions (hydrogen bonds, pi-stacking, electrostatics) operate *locally inside specific receptor binding pockets* to stabilize distinct receptor conformations rather than acting globally via non-exclusive bulk bioelectronic states ([Brzozowski et al., 1997, Nature](https://pubmed.ncbi.nlm.nih.gov/9338790/); [Wacker et al., 2017, Cell](https://pubmed.ncbi.nlm.nih.gov/28129538/); [Kenakin, 2011, J Pharmacol Exp Ther](https://pubmed.ncbi.nlm.nih.gov/21030484/)).
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `1993` | **Mainstream / Regulatory Consensus:** `1997`
+
+Targeted estrogen-receptor gene knockout ([Lubahn et al., 1993, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/8248223/)) and atomic crystal structures of steroid-receptor complexes ([Brzozowski et al., 1997, Nature](https://pubmed.ncbi.nlm.nih.gov/9338790/)) had already decisively confirmed specific receptor-ligand mechanisms before Peat's 1998–2007 essays dismissed receptors as invalid myths. Subsequent landmark structures of the Na+,K+-ATPase ([Morth et al., 2007, Nature](https://pubmed.ncbi.nlm.nih.gov/18075585/)), GPCR–G-protein complexes ([Rasmussen et al., 2011, Nature](https://pubmed.ncbi.nlm.nih.gov/21772288/)), LSD–5-HT2B ([Wacker et al., 2017, Cell](https://pubmed.ncbi.nlm.nih.gov/28129538/)), and live-cell 2H-NMRD water dynamics ([Persson & Halle, 2008, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/18436650/)) further closed the case against Ling's and Peat's anti-receptor/anti-pump framework.
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Lubahn et al., 1993, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/8248223/) (PMID:8248223, DOI:10.1073/pnas.90.23.11162) — `primary_literature` / `refutes_phenomenon`: Targeted disruption of the mouse ERalpha gene abolished physiological estradiol-stimulated uterine growth and vaginal cornification.
+- [Brzozowski et al., 1997, Nature](https://pubmed.ncbi.nlm.nih.gov/9338790/) (PMID:9338790, DOI:10.1038/39645) — `primary_literature` / `refutes_phenomenon`: 2.6–3.1 Å X-ray crystal structures of the estrogen receptor LBD complexed with estradiol and raloxifene proving specific pocket recognition and helix-12 switching.
+- [Morth et al., 2007, Nature](https://pubmed.ncbi.nlm.nih.gov/18075585/) (PMID:18075585, DOI:10.1038/nature06419) — `primary_literature` / `refutes_mechanism`: 3.5 Å crystal structure of the Na+,K+-ATPase transmembrane ion pump occluding potassium congeners, refuting Ling's no-pump model.
+- [Persson & Halle, 2008, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/18436650/) (PMID:18436650, DOI:10.1073/pnas.0709585105) — `primary_literature` / `refutes_mechanism`: Live-cell 2H NMRD proving ~85% of intracellular water exhibits bulk-like dynamics, directly refuting bulk ordered-water association-induction theories.
+- [Rasmussen et al., 2011, Nature](https://pubmed.ncbi.nlm.nih.gov/21772288/) (PMID:21772288, DOI:10.1038/nature10361) — `primary_literature` / `refutes_phenomenon`: Active-state crystal structure of the beta2-adrenergic GPCR coupled to Gs protein showing a 14 Å transmembrane conformational transmission.
+- [Kenakin, 2011, J Pharmacol Exp Ther](https://pubmed.ncbi.nlm.nih.gov/21030484/) (PMID:21030484, DOI:10.1124/jpet.110.173948) — `systematic_review_or_meta` / `qualifies_phenomenon`: Modern receptor pharmacology review showing how conformational ensembles and biased agonism refine (rather than invalidate) specific receptor signaling.
+- [Wacker et al., 2017, Cell](https://pubmed.ncbi.nlm.nih.gov/28129538/) (PMID:28129538, DOI:10.1016/j.cell.2016.12.033) — `primary_literature` / `refutes_mechanism`: Crystal structure of LSD bound to the human 5-HT2B serotonin receptor demonstrating specific pocket/EL2-lid structural kinetics and mutagenesis validation.
 
 ## Peat's Cited Sources
-- [[SRC-0972 - Albert (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[gelatin]])
+- [[SRC-0972 - Albert (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[gelatin]]) — Author-only inline mention ('Albert Szent-Gyorgyi') with no specific work cited; fidelity cannot be verified against a specific source.
 - [[SRC-1039 - Hans (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[gelatin]]) — Bare author name ('Hans Selye') without specific title, year, or page reference; cannot verify what specific Selye passage Peat invokes against conventional receptor-ligand theory.
-- [[SRC-1201 - Albert (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[gelatin]])
-- [[SRC-1202 - I (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[gelatin]])
-- [[SRC-1931 - Gilbert (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cascara-energy-cancer-fda-laxative-abuse]])
+- [[SRC-1201 - Albert (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[gelatin]]) — Unspecified inline mention of Szent-Gyorgyi's cardiac steroid studies without bibliographic reference; fidelity cannot be audited against a specific text.
+- [[SRC-1202 - I (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[gelatin]]) — Author-only inline mention ('I. P. Pavlov') without a specific bibliographic citation; cannot audit citation fidelity.
+- [[SRC-1931 - Gilbert (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[cascara-energy-cancer-fda-laxative-abuse]]) — Author-only inline mention ('Gilbert Ling') without a specific journal article or book citation; cannot verify passage-level fidelity.
 - [[SRC-3309 - Unknown (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cascara-energy-cancer-fda-laxative-abuse]])
 - [[SRC-3941 - Albert (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cascara-energy-cancer-fda-laxative-abuse]])
 - [[SRC-3942 - William (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cascara-energy-cancer-fda-laxative-abuse]])
@@ -62,12 +83,12 @@ tags:
 - [[SRC-3984 - Albert (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fatigue-aging-recuperation]])
 - [[SRC-3981 - Albert (1941)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fatigue-aging-recuperation]])
 - [[SRC-3982 - Albert (1941)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fatigue-aging-recuperation]])
-- [[SRC-0187 - Szent-Györgyi (1960)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
-- [[SRC-0190 - Pullman (1963)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
+- [[SRC-0187 - Szent-Györgyi (1960)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[serotonin-disease-aging-inflammation]]) — Bare inline attribution to Szent-Gyorgyi's 1960s electronic biology/charge-transfer work without a specific cited paper or book; fidelity cannot be verified against a specific source text.
+- [[SRC-0190 - Pullman (1963)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[serotonin-disease-aging-inflammation]]) — Book-level bibliographic confirmation only (metadata_only); full text of Quantum Biochemistry (1963) not retrieved, so whether Pullman & Pullman rejected specific receptor-ligand theory cannot be verified directly from the text.
 - [[SRC-3242 - Maggi (1985)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[Estrogen-Receptors-what-do-they-explain]])
 - [[SRC-3241 - Burtea (1993)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[Estrogen-Receptors-what-do-they-explain]])
-- [[SRC-3244 - Watson (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[Estrogen-Receptors-what-do-they-explain]])
-- [[SRC-3243 - Verrecchia (1997)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[Estrogen-Receptors-what-do-they-explain]])
+- [[SRC-3244 - Watson (1995)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[Estrogen-Receptors-what-do-they-explain]])
+- [[SRC-3243 - Verrecchia (1997)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[Estrogen-Receptors-what-do-they-explain]])
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
@@ -210,3 +231,9 @@ tags:
 #### [[thyroid-insanities]] (¶34, `asserted_bare`)
 > A particular drug has many effects other than those that are commonly recognized as its "mechanism of action," but when an "antidepressant" or a "tranquilizer" or a "serotonin reuptake inhibitor" alleviates a particular condition, some people argue that the condition must have been caused by the "specific chemistry" that the drug is thought to affect.
 - *Attribution note:* Rejects inferring specific synaptic etiology from a drug's purported receptor mechanism of action.
+
+## Verification Search Log
+- `pubmed_search.py`: `Lubahn DB[au] AND 1993[dp] AND estrogen receptor; Brzozowski AM[au] AND 1997[dp] AND oestrogen AND Nature[ta]` → Retrieved ERalpha knockout (PMID 8248223) and ERalpha LBD crystal structure (PMID 9338790).
+- `pubmed_search.py`: `Rasmussen SG[au] AND Kobilka[au] AND 2011[dp] AND Nature[ta]; Wacker D[au] AND LSD AND 5-HT2B AND 2017[dp]` → Retrieved active beta2AR-Gs complex (PMID 21772288) and LSD-bound 5-HT2B receptor structure (PMID 28129538).
+- `pubmed_search.py`: `Morth JP[au] AND 2007[dp] AND Nature[ta] AND ATPase; Persson E[au] AND Halle B[au] AND 2008[dp]` → Retrieved Na+,K+-ATPase structure (PMID 18075585) and Persson & Halle live-cell 2H NMRD water dynamics (PMID 18436650).
+- `pubmed_search.py`: `Kenakin T[au] AND 2011[dp] AND functional selectivity` → Retrieved Kenakin (2011, PMID 21030484) review of biased/conformational receptor signaling.

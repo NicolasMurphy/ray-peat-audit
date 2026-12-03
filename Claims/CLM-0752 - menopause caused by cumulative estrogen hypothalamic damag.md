@@ -4,17 +4,17 @@ claim_id: CLM-0752
 claim_tier: thesis
 claim_type: physiological
 biological_context: mammalian_general
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
-own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+verification_status: verified
+phenomenon_status: partially_confirmed
+mechanism_status: partially_right
+own_source_contradicts: contradicts_both
+own_source_contradiction_count: 1
+evidence_scope: human_observational
+confidence: high
+timing_vs_field: divergent_no_consensus
 first_asserted_date: 1993–2007
 date_precision: date_range
-field_first_primary_year: null
+field_first_primary_year: 1982
 field_consensus_year: null
 citation_rollup: mixed
 article_count: 6
@@ -38,8 +38,34 @@ tags:
 - **Proposed Mechanism:** Prolonged cumulative estrogen exposure from puberty onward produces menopause (in bottom bibliography, via free-radical-mediated catechol-estrogen destruction of hypothalamic arcuate beta-endorphin neurons and impaired LH/pituitary-hypothalamic regulation), with unopposed postmenopausal tissue-bound estrogen causing even greater harm.
 - **First Asserted:** `1993–2007` (date_range) — Earliest Wayback verified in menopause (latest ref: 1995, copyright: 2006, Wayback: 2007-12-29); also asserted in 5 other article(s).
 - **Citation Status:** `mixed` (17 Peat-cited source(s) across 6 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `partially_right` | **Timing vs. Field:** `divergent_no_consensus`
+- **Own Cited Source Contradicts Claim:** `contradicts_both` (`1` contradicting source(s)) — [SRC-3191] Peat cites Sopelak & Butcher (1982, Biol Reprod, PMID 6810966) to deny follicle depletion and claim old ovaries cycle normally in young hosts while young ovaries fail in old hosts; in fact, Sopelak & Butcher found 75% of both young and old transplant recipients became acyclic, old ovaries had limited cycling capacity in either young or old hosts compared to young ovaries, and the authors explicitly concluded that reduced ovarian follicle/oocyte count plays a major role in reproductive decline (contradicting both phenomenon and mechanism).
+
+## Verdict Analysis
+### Phenomenon
+This thesis conflates rodent neuroendocrine reproductive senescence with human menopause and directly contradicts one of its own key cited sources. In rodents, age-related disruption of the hypothalamic-pituitary axis genuinely acts as a major pacemaker alongside ovarian aging: cumulative cyclic or pharmacologic estradiol exposure alters arcuate-nucleus synaptology and beta-endorphin neurons, contributing to attenuated LH surges and constant estrus ([Desjardins et al., 1992, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/1425446/); [Leedom et al., 1994, Ann N Y Acad Sci](https://pubmed.ncbi.nlm.nih.gov/7802419/); [Wise, 1999, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/10600782/)). However, Peat's categorical denial that menopause is caused by the ovaries running out of eggs or by estrogen deficiency is decisively refuted in humans—and even contradicted in rats by Peat's own cited ovarian-transplant experiment: [Sopelak & Butcher (1982, Biol Reprod)](https://pubmed.ncbi.nlm.nih.gov/6810966/) explicitly found that old rat ovaries had limited capacity to cycle in *either* young or old hosts and concluded that reduced ovarian follicle number plays a major role in reproductive decline (likely via reduced inhibin). In women, human menopause is fundamentally driven by exhaustion of the finite primordial ovarian follicle pool established in fetal life ([McGee & Hsueh, 2000, Endocr Rev](https://pubmed.ncbi.nlm.nih.gov/10782364/); [Hall, 2015, Endocrinol Metab Clin North Am](https://pubmed.ncbi.nlm.nih.gov/26316238/); [Robinson et al., 2024, Fertil Steril](https://pubmed.ncbi.nlm.nih.gov/37993053/)). Progressive loss of granulosa-cell inhibin-B and estradiol removes negative feedback, driving elevated FSH and LH—a sequence immediately reproduced by premature ovarian failure before age 40, where oocyte donation remains the sole successful fertility treatment ([van Kasteren, 2000, Ned Tijdschr Geneeskd](https://pubmed.ncbi.nlm.nih.gov/11086487/); [Dasgupta & Rehman, 2006, Minerva Ginecol](https://pubmed.ncbi.nlm.nih.gov/16498368/)). Even neuroendocrine researchers whom Peat cites describe menopause as 'multiple pacemakers' interacting with ovarian follicle depletion, never denying egg depletion ([Wise et al., 1996, Science](https://pubmed.ncbi.nlm.nih.gov/8658198/); [Balough et al., 2024, Nat Aging](https://pubmed.ncbi.nlm.nih.gov/39672896/)).
+
+### Proposed Mechanism
+Peat's mechanism is partially right for a specific pharmacologic rodent model: high-dose estradiol valerate destroys ~60% of rat hypothalamic arcuate beta-endorphin neurons via catechol-estrogen free-radical oxidation in local peroxidase-positive astrocytes, preventable by vitamin E ([Desjardins et al., 1992, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/1425446/)), and repeated preovulatory estrogen surges remodel rat arcuate synapses ([Leedom et al., 1994, Ann N Y Acad Sci](https://pubmed.ncbi.nlm.nih.gov/7802419/)). However, extrapolating this pharmacologic rodent model as the sole cause of human menopause is mechanistically invalid: human postmenopausal gonadotropin elevation results primarily from ovarian follicular exhaustion and falling inhibin-B and estradiol negative feedback ([Dasgupta & Rehman, 2006, Minerva Ginecol](https://pubmed.ncbi.nlm.nih.gov/16498368/); [Hall, 2015, Endocrinol Metab Clin North Am](https://pubmed.ncbi.nlm.nih.gov/26316238/)). Furthermore, Peat's claim of persistent unopposed 'tissue-bound estrogen' causing progressive postmenopausal harm contradicts modern human intracrinology showing ovarian estradiol cessation lowers circulating E2 below active thresholds while peripheral tissues locally synthesize small intracellular amounts from declining adrenal DHEA ([Labrie et al., 2017, Menopause](https://pubmed.ncbi.nlm.nih.gov/28098598/)).
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `1982` | **Mainstream / Regulatory Consensus:** `N/A`
+
+Dual ovarian-follicle and hypothalamic-pituitary contributions to rodent reproductive senescence were already characterized in the 1980s–1990s ([Sopelak & Butcher, 1982, Biol Reprod](https://pubmed.ncbi.nlm.nih.gov/6810966/); [Wise et al., 1996, Science](https://pubmed.ncbi.nlm.nih.gov/8658198/)). Peat's 1993–2007 thesis denying ovarian oocyte/follicle depletion in human menopause and attributing menopause exclusively to lifelong hypothalamic estrogen neurotoxicity remains a contrarian position never accepted by reproductive endocrinology.
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Sopelak & Butcher, 1982, Biol Reprod](https://pubmed.ncbi.nlm.nih.gov/6810966/) (PMID:6810966, DOI:10.1095/biolreprod27.1.29) — `primary_literature` / `refutes_phenomenon`: Peat's own cited ovarian-transplant rat study concluding reduced ovarian follicle/oocyte count plays a major role in reproductive senescence alongside hypothalamic-pituitary changes.
+- [Desjardins et al., 1992, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/1425446/) (PMID:1425446, DOI:10.1210/endo.131.5.1425446) — `primary_literature` / `supports_mechanism`: Demonstrated pharmacologic estradiol valerate destroys 60% of rat arcuate beta-endorphin neurons via free radicals, prevented by vitamin E.
+- [Leedom et al., 1994, Ann N Y Acad Sci](https://pubmed.ncbi.nlm.nih.gov/7802419/) (PMID:7802419, DOI:10.1111/j.1749-6632.1994.tb55787.x) — `primary_literature` / `supports_mechanism`: Reviewed cumulative estrogen-driven synaptic remodeling in the aging rat hypothalamic arcuate nucleus.
+- [Wise et al., 1996, Science](https://pubmed.ncbi.nlm.nih.gov/8658198/) (PMID:8658198, DOI:10.1126/science.273.5271.67) — `primary_literature` / `qualifies_phenomenon`: Framed menopause as 'multiple pacemakers' integrating ovarian and neuroendocrine aging rather than denying follicular depletion.
+- [Wise, 1999, Am J Physiol](https://pubmed.ncbi.nlm.nih.gov/10600782/) (PMID:10600782, DOI:10.1152/ajpendo.1999.277.6.E965) — `primary_literature` / `qualifies_phenomenon`: Reviewed neuroendocrine co-pacemaker desynchronization interacting with the ovary during menopausal transition.
+- [McGee & Hsueh, 2000, Endocr Rev](https://pubmed.ncbi.nlm.nih.gov/10782364/) (PMID:10782364, DOI:10.1210/edrv.21.2.0394) — `primary_literature` / `refutes_phenomenon`: Establishes that depletion of the finite primordial ovarian follicle pool established early in life drives mammalian reproductive senescence.
+- [van Kasteren, 2000, Ned Tijdschr Geneeskd](https://pubmed.ncbi.nlm.nih.gov/11086487/) (PMID:11086487) — `primary_literature` / `refutes_phenomenon`: Documents premature ovarian failure (FSH > 40 IU/L before age 40) and fertility restoration only via oocyte donation.
+- [Dasgupta & Rehman, 2006, Minerva Ginecol](https://pubmed.ncbi.nlm.nih.gov/16498368/) (PMID:16498368) — `primary_literature` / `refutes_mechanism`: Details early perimenopausal decline in ovarian inhibin-B followed by falling estradiol and marked FSH elevation alongside neuroendocrine interplay.
+- [Hall, 2015, Endocrinol Metab Clin North Am](https://pubmed.ncbi.nlm.nih.gov/26316238/) (PMID:26316238, DOI:10.1016/j.ecl.2015.05.010) — `primary_literature` / `refutes_phenomenon`: Authoritative review confirming human menopause stems from a waning ovarian follicle pool followed by cessation of ovarian estradiol secretion.
+- [Labrie et al., 2017, Menopause](https://pubmed.ncbi.nlm.nih.gov/28098598/) (PMID:28098598, DOI:10.1097/GME.0000000000000808) — `primary_literature` / `refutes_mechanism`: Demonstrates postmenopausal ovarian estradiol cessation lowers circulating E2 while local intracellular steroids derive from declining adrenal DHEA.
+- [Robinson et al., 2024, Fertil Steril](https://pubmed.ncbi.nlm.nih.gov/37993053/) (PMID:37993053, DOI:10.1016/j.fertnstert.2023.11.012) — `primary_literature` / `refutes_phenomenon`: Confirms the long-lived postmitotic oocyte established in fetal life is the primary locus of female reproductive aging in women.
+- [Balough et al., 2024, Nat Aging](https://pubmed.ncbi.nlm.nih.gov/39672896/) (PMID:39672896, DOI:10.1038/s43587-024-00769-y) — `primary_literature` / `qualifies_phenomenon`: Reviews physiological mouse reproductive aging involving both HPO-axis dysregulation and ovarian stroma/egg quantity-quality decline.
 
 ## Peat's Cited Sources
 - [[SRC-1947 - Unknown (1985)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[tissue-bound-estrogen]])
@@ -51,14 +77,14 @@ tags:
 - [[SRC-1946 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[tissue-bound-estrogen]])
 - [[SRC-3195 - August (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[hot-flashes-energy-aging]])
 - [[SRC-3196 - A (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[hot-flashes-energy-aging]])
-- [[SRC-3191 - Sopelak (1982)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[hot-flashes-energy-aging]])
-- [[SRC-3190 - Unknown (1983)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[hot-flashes-energy-aging]])
-- [[SRC-2602 - Unknown (1984)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[multiple-sclerosis]])
-- [[SRC-1982 - Unknown (1989)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[menopause]])
-- [[SRC-1812 - Desjardins (1992)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[hot-flashes-energy-aging]])
+- [[SRC-3191 - Sopelak (1982)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `contradicts/both`, in [[hot-flashes-energy-aging]]) — Directly contradicts CLM-0752 on both phenomenon and mechanism: Peat cites Sopelak & Butcher (1982) to argue menopause is not caused by follicle depletion and that old ovaries function normally when transplanted into young hosts while young ovaries fail in old hosts. In reality, Sopelak & Butcher found 75% of BOTH young and old recipients became acyclic, old ovaries had limited capacity to cycle in EITHER young OR old hosts compared to young ovaries, cycling required more oocytes/ovarian tissue, and the authors explicitly concluded that reduced ovarian follicle number plays a major role in reproductive decline (likely via lower inhibin), with hypothalamic-pituitary changes specifically driving constant estrus rather than replacing follicular depletion.
+- [[SRC-3190 - Unknown (1983)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[hot-flashes-energy-aging]]) — 1983 Plenum book chapter lacking retrievable open full text or peer-reviewed abstract.
+- [[SRC-2602 - Unknown (1984)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `tangential`, in [[multiple-sclerosis]]) — The verifiable component (Smith et al. 1987, PMID 2890417) studied rapid estradiol enhancement of glutamate responses in cerebellar Purkinje neurons—unrelated to hypothalamic ovarian regulation or menopause—while the incomplete companion citation 'P. M. Wise, Menopause, 1984' cannot be matched to a specific 1984 work.
+- [[SRC-1982 - Unknown (1989)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[menopause]]) — PMID 2690143 has bibliographic metadata only in PubMed and OpenAlex without an abstract or open full text; exact arguments cannot be verified (note also Peat misgenders Phyllis M. Wise as 'he').
+- [[SRC-1812 - Desjardins (1992)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[hot-flashes-energy-aging]]) — Supports the specific rodent mechanism that pharmacologic estradiol valerate destroys arcuate beta-endorphin neurons via catechol-estrogen free radicals (prevented by vitamin E) and induces rat anovulatory/PCOS-like acyclicity. However, Peat extrapolates a pharmacologic EV-injection rat model into human menopause, denying ovarian oocyte depletion and claiming unopposed postmenopausal tissue-bound estrogen causes progressive harm—none of which Desjardins et al. tested.
 - [[SRC-3194 - D (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[hot-flashes-energy-aging]])
 - [[SRC-3193 - Unknown (1997)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[hot-flashes-energy-aging]])
-- [[SRC-3192 - Unknown (1999)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[hot-flashes-energy-aging]])
+- [[SRC-3192 - Unknown (1999)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[hot-flashes-energy-aging]]) — Supports that hypothalamic-pituitary neural aging acts as a co-pacemaker alongside ovarian aging during menopausal transition, but Peat turns Wise's 'multiple pacemakers' model into an absolute denial of ovarian follicle exhaustion and attributes menopause exclusively to cumulative estrogen neurotoxicity.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
@@ -115,3 +141,8 @@ tags:
 > General aging contributes to the specific changes that lead to menopause, but the animal experiments show that fertility can be prolonged to a much greater age by preventing excitotoxic exhaustion of the hypothalamic nerves.
 - *Local mechanism phrasing:* Preventing excitotoxic exhaustion of hypothalamic regulatory nerves extends reproductive fertility.
 - *Attribution note:* Refers broadly to 'the animal experiments' without citation in p16 (echoing Wise ref 4).
+
+## Verification Search Log
+- `pubmed_search.py`: `menopause[ti] AND ("ovarian" OR "follicle" OR "oocyte") AND ("hypothalamus" OR "neuroendocrine") AND review[pt]` → Retrieved Hall (2015), Dasgupta & Rehman (2006), and Wise et al. (1996) defining follicular depletion with neuroendocrine co-pacemakers.
+- `pubmed_search.py`: `("reproductive aging" OR "reproductive senescence") AND (rodent OR rat) AND (human OR primate) AND (hypothalamic OR ovarian) AND review[pt]` → Retrieved McGee & Hsueh (2000), Robinson et al. (2024), and Balough et al. (2024).
+- `pubmed_search.py`: `("oocyte donation" OR "egg donation") AND postmenopausal AND (pregnancy OR fertility OR age)` → Retrieved van Kasteren (2000) on premature ovarian failure and oocyte donation.

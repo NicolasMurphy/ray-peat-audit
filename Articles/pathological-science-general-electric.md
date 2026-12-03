@@ -24,17 +24,17 @@ tags:
 - **Extracted Canonical Claims:** `11` | **Bibliography Entries:** `31`
 
 ## Claims Asserted in This Article
-- [[CLM-0047 - receptor theory invalid due to membrane theory]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0896 - blood sludging hyperviscosity hemoconcentration in stress]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0928 - weak physical agents radio sound red light low dose xrays]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-1067 - general electric and langmuir commercial distortion of sci]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-1068 - polanyi multilayer adsorption and crystal physics suppress]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-1069 - ordered interfacial vicinal structured water in proteins c]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-1070 - long range phase boundary electrical fields project across]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-1071 - polywater anomalous capillary water validity and establish]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-1072 - ge nuclear power and xray promotion vs grid losses rickove]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-1073 - practical dietary metabolic and isotopic dilution defenses]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-1074 - environmental geomagnetic astronomical and surface modulat]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0047 - receptor theory invalid due to membrane theory]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
+- [[CLM-0896 - blood sludging hyperviscosity hemoconcentration in stress]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0928 - weak physical agents radio sound red light low dose xrays]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
+- [[CLM-1067 - general electric and langmuir commercial distortion of sci]] (`phenomenon: partially_confirmed`, `mechanism: none_proposed`)
+- [[CLM-1068 - polanyi multilayer adsorption and crystal physics suppress]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
+- [[CLM-1069 - ordered interfacial vicinal structured water in proteins c]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
+- [[CLM-1070 - long range phase boundary electrical fields project across]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
+- [[CLM-1071 - polywater anomalous capillary water validity and establish]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
+- [[CLM-1072 - ge nuclear power and xray promotion vs grid losses rickove]] (`phenomenon: partially_confirmed`, `mechanism: none_proposed`)
+- [[CLM-1073 - practical dietary metabolic and isotopic dilution defenses]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-1074 - environmental geomagnetic astronomical and surface modulat]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
 
 ## Bibliography
 1. [[SRC-4218 - Unknown (nd)]] — Unknown (n.d.). DM Anderson, Role of interfacial water and water in thin films in the origin of life,http://history.nasa.gov/CP-2156/ch1.4.htm.

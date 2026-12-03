@@ -24,18 +24,18 @@ tags:
 - **Extracted Canonical Claims:** `12` | **Bibliography Entries:** `14`
 
 ## Claims Asserted in This Article
-- [[CLM-0514 - progesterone protects against cancer not carcinogenic]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0516 - synthetic progestins antiprogestational carcinogenic not p]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0520 - progesterone insoluble crystallizes oil alcohol solvents]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0523 - benzyl alcohol toxicity nerve damage infant deaths progest]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0528 - estrogen abortifacient suffocates embryo progesterone prot]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0529 - natural steroids progesterone orally active acid stable]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0530 - progesterone controls epilepsy safer than teratogenic anti]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0531 - vitamin e progesterone shared mitochondrial coupling oxyge]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0532 - progesterone in tocopherol chylomicron lymphatic bioavaila]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0533 - erythrocyte carried free progesterone assay bioavailabilit]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0534 - steroid acetates block steroid metabolizing enzymes danger]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0535 - tocopherol acetate half absorbed vs natural tocopherol]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0514 - progesterone protects against cancer not carcinogenic]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0516 - synthetic progestins antiprogestational carcinogenic not p]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
+- [[CLM-0520 - progesterone insoluble crystallizes oil alcohol solvents]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0523 - benzyl alcohol toxicity nerve damage infant deaths progest]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
+- [[CLM-0528 - estrogen abortifacient suffocates embryo progesterone prot]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0529 - natural steroids progesterone orally active acid stable]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0530 - progesterone controls epilepsy safer than teratogenic anti]] (`phenomenon: partially_confirmed`, `mechanism: none_proposed`)
+- [[CLM-0531 - vitamin e progesterone shared mitochondrial coupling oxyge]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
+- [[CLM-0532 - progesterone in tocopherol chylomicron lymphatic bioavaila]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
+- [[CLM-0533 - erythrocyte carried free progesterone assay bioavailabilit]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0534 - steroid acetates block steroid metabolizing enzymes danger]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
+- [[CLM-0535 - tocopherol acetate half absorbed vs natural tocopherol]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
 
 ## Bibliography
 1. [[SRC-0737 - Unknown (1986)]] — Unknown (1986). 1. A A. Gidley-Baird, et aI., Failure of implantation in human in vitro fertilization and embryo transfer patients: the effects of altered p.

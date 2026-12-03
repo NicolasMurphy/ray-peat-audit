@@ -4,17 +4,17 @@ claim_id: CLM-0461
 claim_tier: thesis
 claim_type: mechanistic
 biological_context: mammalian_general
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
-own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+verification_status: verified
+phenomenon_status: mixed_or_contested
+mechanism_status: partially_right
+own_source_contradicts: contradicts_mechanism
+own_source_contradiction_count: 1
+evidence_scope: human_rct_or_regulator
+confidence: high
+timing_vs_field: divergent_no_consensus
 first_asserted_date: 1995–2007
 date_precision: date_range
-field_first_primary_year: null
+field_first_primary_year: 1991
 field_consensus_year: null
 citation_rollup: mixed
 article_count: 13
@@ -45,17 +45,44 @@ tags:
 - **Proposed Mechanism:** Estrogen enhances glutamate signaling, glutamate triggers free fatty acid release, DHA/arachidonic acid block aspartate/glutamate reuptake to prolong excitation, and resulting intracellular calcium elevation activates phospholipases to release more free fatty acids in a self-reinforcing excitotoxic cascade.
 - **First Asserted:** `1995–2007` (date_range) — Earliest Wayback verified in coconut-oil (latest ref: none, copyright: 2006, Wayback: 2007-02-20); also asserted in 12 other article(s).
 - **Citation Status:** `mixed` (38 Peat-cited source(s) across 13 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `mixed_or_contested` | **Mechanism Verdict:** `partially_right` | **Timing vs. Field:** `divergent_no_consensus`
+- **Own Cited Source Contradicts Claim:** `contradicts_mechanism` (`1` contradicting source(s)) — [SRC-0516] Weiland (1992, Endocrinology 131(6):2697-2702, PMID 1446611), cited inline by Peat in fats-functions-malfunctions to support 'Estrogen increases the activity of the excitatory transmitter glutamate (Weiland, 1992)', directly contradicts his excitatory-estrogen/inhibitory-progesterone mechanism: this paper measured GABA-synthesizing GAD mRNA (not glutamate receptors) and found estradiol INCREASED inhibitory GABAergic GAD mRNA in hippocampal CA1 while progesterone REVERSED that increase (Peat apparently confused it with Weiland's August 1992 NMDA-binding paper, 131(2):662-668).
+
+## Verdict Analysis
+### Phenomenon
+Evidence for Peat's claim bifurcates sharply across its components. For endogenous arachidonic acid (AA) and its lipid-peroxidation products, key elements are confirmed: NMDA receptor activation releases free AA via Ca2+-dependent PLA2 ([Pellerin & Wolfe, 1991, Neurochem Res](https://pubmed.ncbi.nlm.nih.gov/1686068/)), free AA and reactive aldehydes like acrolein directly inhibit neuronal and astrocytic glutamate uptake ([Volterra et al., 1992, Adv Exp Med Biol](https://pubmed.ncbi.nlm.nih.gov/1378992/); [Trotti et al., 1995, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/7730372/); [Lovell et al., 2000, Free Radic Biol Med](https://pubmed.ncbi.nlm.nih.gov/11053772/)), and oral conjugated equine estrogens plus medroxyprogesterone acetate initiated after age 65 doubled probable dementia incidence in the WHIMS trial (HR 2.05, p=0.01; [Shumaker et al., 2003, JAMA](https://pubmed.ncbi.nlm.nih.gov/12771112/)). Conversely, the core neurobiological claims regarding BOTH estradiol and DHA are contradicted by primary neuroscience and human trials: (1) estrogen receptors predominantly PROTECT neurons against glutamate-induced excitotoxicity and UPREGULATE astrocytic glutamate transporters (GLAST/GLT-1; EAAT1/EAAT2) to enhance synaptic glutamate clearance ([Lan et al., 2014, Neurol Sci](https://pubmed.ncbi.nlm.nih.gov/25228013/); [Pajarillo et al., 2019, Neuropharmacology](https://pubmed.ncbi.nlm.nih.gov/30851309/)); and (2) brain DHA is depleted (not elevated) in Alzheimer's disease, DHA generates pro-survival neuroprotective mediators ([Bazinet & Layé, 2014, Nat Rev Neurosci](https://pubmed.ncbi.nlm.nih.gov/25387473/)), subchronic DHA raises seizure thresholds in rats ([Trépanier et al., 2014, Epilepsy Behav](https://pubmed.ncbi.nlm.nih.gov/24662925/)), and an 18-month phase-3 RCT of 2 g/day DHA in 402 Alzheimer's disease patients showed NO worsening of cognitive decline (p=0.41) or brain atrophy (p=0.79; [Quinn et al., 2010, JAMA](https://pubmed.ncbi.nlm.nih.gov/21045096/)).
+
+### Proposed Mechanism
+Peat's mechanistic cascade is partially right regarding arachidonic acid: NMDA activation releases endogenous AA ([Pellerin & Wolfe, 1991, Neurochem Res](https://pubmed.ncbi.nlm.nih.gov/1686068/)), and unesterified AA directly binds purified glutamate transporters from the aqueous phase to slow glutamate uptake ([Trotti et al., 1995, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/7730372/)). However, the estrogen and DHA arms of his mechanism mischaracterize established neurobiology: while estradiol regulates physiological CA1 NMDA-dependent dendritic spine plasticity ([Woolley & McEwen, 1994, J Neurosci](https://pubmed.ncbi.nlm.nih.gov/7996203/)), estrogen upregulates rather than suppresses astrocytic glutamate clearance and protects against glutamate neurotoxicity ([Pajarillo et al., 2019, Neuropharmacology](https://pubmed.ncbi.nlm.nih.gov/30851309/); [Lan et al., 2014, Neurol Sci](https://pubmed.ncbi.nlm.nih.gov/25228013/)), and Peat's own cited [Weiland, 1992, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/1446611/) actually showed estradiol INCREASES inhibitory GABA-synthesizing GAD mRNA in CA1 while progesterone reverses it. Likewise, acute free DHA's potentiation of NMDA currents in dissociated cortical neurons simultaneously inhibited kainate currents and was proposed as a physiological LTP mechanism rather than excitotoxic neurodegeneration ([Nishikawa et al., 1994, J Physiol](https://pubmed.ncbi.nlm.nih.gov/7514666/)).
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `1991` | **Mainstream / Regulatory Consensus:** `N/A`
+
+NMDA-induced arachidonic acid release ([Pellerin & Wolfe, 1991, Neurochem Res](https://pubmed.ncbi.nlm.nih.gov/1686068/)), AA inhibition of glutamate transporters ([Volterra et al., 1992, Adv Exp Med Biol](https://pubmed.ncbi.nlm.nih.gov/1378992/)), and DHA modulation of cortical NMDA currents ([Nishikawa et al., 1994, J Physiol](https://pubmed.ncbi.nlm.nih.gov/7514666/)) all preceded Peat's 1995–2007 assertions. However, Peat's overarching synthesis—that estrogen and dietary DHA synergistically amplify excitotoxic Alzheimer's neurodegeneration—diverges from modern neuroscience, which finds estrogen enhances glutamate clearance and neuroprotection while DHA is neutral in AD RCTs ([Pajarillo et al., 2019, Neuropharmacology](https://pubmed.ncbi.nlm.nih.gov/30851309/); [Quinn et al., 2010, JAMA](https://pubmed.ncbi.nlm.nih.gov/21045096/)).
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Pellerin & Wolfe, 1991, Neurochem Res](https://pubmed.ncbi.nlm.nih.gov/1686068/) (PMID:1686068, DOI:10.1007/BF00965841) — `primary_literature` / `supports_mechanism`: Peat-cited hippocampal slice study showing NMDA/glutamate activation rapidly releases endogenous arachidonic acid.
+- [Volterra et al., 1992, Adv Exp Med Biol](https://pubmed.ncbi.nlm.nih.gov/1378992/) (PMID:1378992, DOI:10.1007/978-1-4615-3426-6_13) — `primary_literature` / `supports_mechanism`: Demonstrates free arachidonic acid and PUFAs directly inhibit neuronal and astrocytic glutamate uptake.
+- [Weiland, 1992, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/1446611/) (PMID:1446611, DOI:10.1210/endo.131.6.1446611) — `primary_literature` / `refutes_mechanism`: Peat-cited Endocrinology 131(6) paper directly showing estradiol increases inhibitory GABA-synthesizing GAD mRNA in CA1 while progesterone reverses it.
+- [Nishikawa et al., 1994, J Physiol](https://pubmed.ncbi.nlm.nih.gov/7514666/) (PMID:7514666, DOI:10.1113/jphysiol.1994.sp020051) — `primary_literature` / `qualifies_phenomenon`: Peat-cited patch-clamp study showing acute free DHA potentiates NMDA currents while suppressing kainate currents, interpreted as physiological LTP rather than excitotoxicity.
+- [Woolley & McEwen, 1994, J Neurosci](https://pubmed.ncbi.nlm.nih.gov/7996203/) (PMID:7996203, DOI:10.1523/JNEUROSCI.14-12-07680.1994) — `primary_literature` / `qualifies_phenomenon`: Establishes estradiol increases hippocampal CA1 dendritic spine density via physiological NMDA-dependent synaptic plasticity.
+- [Trotti et al., 1995, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/7730372/) (PMID:7730372, DOI:10.1074/jbc.270.17.9890) — `primary_literature` / `supports_mechanism`: Proves unesterified AA inhibits purified reconstituted glutamate transporter directly from the aqueous phase.
+- [Lovell et al., 2000, Free Radic Biol Med](https://pubmed.ncbi.nlm.nih.gov/11053772/) (PMID:11053772, DOI:10.1016/s0891-5849(00)00346-4) — `primary_literature` / `supports_phenomenon`: Peat-cited study showing lipid-peroxidation aldehyde acrolein impairs glutamate uptake in cortical cultures and is elevated in AD brain (though brain PUFAs are decreased).
+- [Shumaker et al., 2003, JAMA](https://pubmed.ncbi.nlm.nih.gov/12771112/) (PMID:12771112, DOI:10.1001/jama.289.20.2651) — `primary_literature` / `supports_phenomenon`: WHIMS RCT showing oral CEE+MPA initiated at age >=65 doubled probable dementia risk (HR 2.05, p=0.01).
+- [Quinn et al., 2010, JAMA](https://pubmed.ncbi.nlm.nih.gov/21045096/) (PMID:21045096, DOI:10.1001/jama.2010.1510) — `primary_literature` / `refutes_phenomenon`: Phase-3 double-blind RCT (n=402, 18 months) showing 2 g/day DHA neither worsened nor slowed cognitive decline or MRI brain atrophy in Alzheimer's disease.
+- [Lan et al., 2014, Neurol Sci](https://pubmed.ncbi.nlm.nih.gov/25228013/) (PMID:25228013, DOI:10.1007/s10072-014-1937-8) — `primary_literature` / `refutes_phenomenon`: Reviews extensive evidence demonstrating estrogen receptors mediate neuroprotection against glutamate-induced excitotoxicity.
+- [Bazinet & Layé, 2014, Nat Rev Neurosci](https://pubmed.ncbi.nlm.nih.gov/25387473/) (PMID:25387473, DOI:10.1038/nrn3820) — `primary_literature` / `refutes_phenomenon`: Nature Reviews Neuroscience synthesis detailing protective signaling roles of brain DHA and anti-inflammatory DHA mediators in neurological disorders.
+- [Trépanier et al., 2014, Epilepsy Behav](https://pubmed.ncbi.nlm.nih.gov/24662925/) (PMID:24662925, DOI:10.1016/j.yebeh.2014.02.020) — `primary_literature` / `refutes_phenomenon`: Demonstrates 14-day DHA administration elevates unesterified serum DHA and raises seizure thresholds rather than provoking excitotoxicity.
+- [Pajarillo et al., 2019, Neuropharmacology](https://pubmed.ncbi.nlm.nih.gov/30851309/) (PMID:30851309, DOI:10.1016/j.neuropharm.2019.03.002) — `primary_literature` / `refutes_mechanism`: Reviews that estrogen/SERMs enhance astrocytic glutamate transporter (GLAST/GLT-1) expression and synaptic glutamate uptake to prevent excitotoxicity.
 
 ## Peat's Cited Sources
 - [[SRC-1183 - Yu (1986)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
 - [[SRC-2387 - Unknown (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers]])
-- [[SRC-2365 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers]])
+- [[SRC-2365 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[alzheimers]])
 - [[SRC-2388 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers]])
 - [[SRC-0518 - Strokin (2003)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[fats-functions-malfunctions]])
 - [[SRC-1521 - Roy (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
-- [[SRC-2617 - Unknown (1973)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[epilepsy-progesterone]])
+- [[SRC-2617 - Unknown (1973)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[epilepsy-progesterone]])
 - [[SRC-2618 - Unknown (1980)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[epilepsy-progesterone]])
 - [[SRC-1184 - Chan (1982)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fishoil]])
 - [[SRC-1185 - Chan (1982)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fishoil]])
@@ -63,34 +90,34 @@ tags:
 - [[SRC-2644 - Unknown (1985)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[epilepsy-progesterone]])
 - [[SRC-1183 - Yu (1986)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fishoil]])
 - [[SRC-1183 - Yu (1986)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[rosacea-inflammation-aging]])
-- [[SRC-2626 - Unknown (1987)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[epilepsy-progesterone]])
-- [[SRC-2629 - Unknown (1987)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[epilepsy-progesterone]])
+- [[SRC-2626 - Unknown (1987)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[epilepsy-progesterone]])
+- [[SRC-2629 - Unknown (1987)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[epilepsy-progesterone]])
 - [[SRC-1182 - Chan (1988)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fishoil]])
 - [[SRC-1847 - May (1989)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-age-stress]])
 - [[SRC-1989 - Unknown (1989)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[menopause]])
 - [[SRC-1848 - Pujol (1990)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-age-stress]])
 - [[SRC-2447 - Unknown (1990)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[epilepsy-progesterone]])
-- [[SRC-1181 - Pellerin (1991)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fishoil]])
-- [[SRC-1181 - Pellerin (1991)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[rosacea-inflammation-aging]])
-- [[SRC-0516 - Weiland (1992)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-functions-malfunctions]])
+- [[SRC-1181 - Pellerin (1991)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[fishoil]]) — Supports that NMDA/glutamate activation rapidly releases endogenous AA in rat hippocampal slices, but frames this as normal LTP signaling and provides no evidence of excitotoxic cell death, Alzheimer's neurodegeneration, dietary PUFA harm, or estrogen amplification.
+- [[SRC-1181 - Pellerin (1991)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[rosacea-inflammation-aging]]) — Supports that NMDA/glutamate activation rapidly releases endogenous AA in rat hippocampal slices, but frames this as normal LTP signaling and provides no evidence of excitotoxic cell death, Alzheimer's neurodegeneration, dietary PUFA harm, or estrogen amplification.
+- [[SRC-0516 - Weiland (1992)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `contradicts/mechanism`, in [[fats-functions-malfunctions]]) — Peat cites Weiland (1992) inline in fats-functions-malfunctions for 'Estrogen increases the activity of the excitatory transmitter glutamate (Weiland, 1992)', but his bibliography entry (ref 93, Endocrinology 131(6):2697-2702) is Weiland's GAD/GABA paper rather than her Aug 1992 NMDA-binding paper (131(2):662-668). The cited paper directly contradicts Peat's excitatory-estrogen/inhibitory-progesterone mechanism by showing estradiol INCREASES mRNA for inhibitory GABA-synthesizing GAD in CA1 while progesterone REVERSES that increase.
 - [[SRC-1846 - Weiland (1992)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-age-stress]])
 - [[SRC-1850 - Volterra (1992)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-age-stress]])
-- [[SRC-2643 - Unknown (1993)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[epilepsy-progesterone]])
-- [[SRC-1180 - Nishikawa (1994)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fishoil]])
-- [[SRC-1180 - Nishikawa (1994)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[rosacea-inflammation-aging]])
+- [[SRC-2643 - Unknown (1993)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[epilepsy-progesterone]])
+- [[SRC-1180 - Nishikawa (1994)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[fishoil]]) — Supports Peat's narrow biophysical statement that intact DHA directly facilitates NMDA receptor currents in cortical neurons, but Peat omits that DHA simultaneously inhibited kainate excitatory currents, that other PUFAs had no effect, and that authors framed this as physiological synaptic plasticity (LTP) rather than excitotoxic injury, Alzheimer's disease, or estrogen interaction.
+- [[SRC-1180 - Nishikawa (1994)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[rosacea-inflammation-aging]]) — Supports Peat's narrow biophysical statement that intact DHA directly facilitates NMDA receptor currents in cortical neurons, but Peat omits that DHA simultaneously inhibited kainate excitatory currents, that other PUFAs had no effect, and that authors framed this as physiological synaptic plasticity (LTP) rather than excitotoxic injury, Alzheimer's disease, or estrogen interaction.
 - [[SRC-2445 - Unknown (1994)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[epilepsy-progesterone]])
-- [[SRC-0515 - Kolko (1996)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-functions-malfunctions]])
+- [[SRC-0515 - Kolko (1996)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[fats-functions-malfunctions]]) — Supports that glutamate synergizes with exogenous venom sPLA2 in vitro to release [3H]arachidonate and increase cortical neuronal death, but did not test estrogen, DHA, synaptic glutamate/aspartate clearance, dietary PUFAs, or Alzheimer's pathology.
 - [[SRC-1849 - Lombardi (1996)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-age-stress]])
-- [[SRC-2642 - Unknown (1996)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[epilepsy-progesterone]])
-- [[SRC-2645 - J (1996)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[epilepsy-progesterone]])
+- [[SRC-2642 - Unknown (1996)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[epilepsy-progesterone]])
+- [[SRC-2645 - J (1996)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[epilepsy-progesterone]])
 - [[SRC-1852 - Beaman-Hall (1998)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-age-stress]])
 - [[SRC-1853 - Bezzi (1998)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-age-stress]])
 - [[SRC-1854 - Valencia (1998)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-age-stress]])
 - [[SRC-1851 - Sanchez-Carbente (1999)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-age-stress]])
-- [[SRC-1169 - Lovell (2000)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fishoil]])
+- [[SRC-1169 - Lovell (2000)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[fishoil]]) — Supports that the lipid-peroxidation aldehyde acrolein impairs glutamate uptake and glucose transport in cortical cultures and is elevated in AD brain, but does not test dietary PUFAs, intact DHA/AA, estrogen, or phospholipase lipolysis (and notes AD brains actually exhibit decreased PUFA levels).
 - [[SRC-1187 - Lovell (2001)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fishoil]])
 - [[SRC-1520 - Ou (2002)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
-- [[SRC-0517 - Danysz (2003)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-functions-malfunctions]])
+- [[SRC-0517 - Danysz (2003)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `tangential`, in [[fats-functions-malfunctions]]) — Supports only the general background premise that tonic NMDA excitotoxicity contributes to Alzheimer's disease; contains zero discussion of estrogen, PUFAs, DHA, arachidonic acid, or phospholipase lipolysis.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
@@ -226,3 +253,9 @@ tags:
 > Anxiety and panic may be interpreted as alertness, calmness may be interpreted as stupidity. Specifically, long-term potentiation (LTP) may contribute to seizures, senility, and excitotoxicity, as well as to learning, but many titles and conclusions equate increased LTP with "improved LTP," implying that it has biological value to the animal.
 - *Local mechanism phrasing:* Excessive synaptic potentiation and excitation lower seizure thresholds and promote excitotoxicity.
 - *Attribution note:* Asserted directly without citation.
+
+## Verification Search Log
+- `pubmed_search.py`: `(estradiol[tiab] OR estrogen[tiab]) AND excitotoxicity[tiab] AND glutamate[tiab] AND (neuroprotection OR NMDA OR Alzheimer)` → Retrieved Lan et al. (2014) and Pajarillo et al. (2019) establishing ER neuroprotection and estrogen upregulation of GLT-1/GLAST glutamate transporters.
+- `pubmed_search.py`: `(Quinn[Author] AND 2010[dp] AND docosahexaenoic AND Alzheimer) OR (Bazinet[Author] AND 2014[dp] AND "polyunsaturated fatty acids" AND brain)` → Retrieved Quinn et al. (2010 JAMA DHA AD RCT), Bazinet & Layé (2014), and Trépanier et al. (2014).
+- `pubmed_search.py`: `Shumaker[Author] AND 2003[dp] AND JAMA[ta] AND dementia` → Retrieved Shumaker et al. (2003 JAMA WHIMS RCT, PMID 12771112).
+- `pubmed_search.py`: `Volterra[Author] AND "arachidonic acid" AND glutamate AND uptake` → Retrieved Volterra et al. (1992, 1994) and Trotti et al. (1995) confirming direct AA inhibition of glutamate uptake.

@@ -4,18 +4,18 @@ claim_id: CLM-0831
 claim_tier: thesis
 claim_type: mechanistic
 biological_context: human_clinical
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
-own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+verification_status: verified
+phenomenon_status: partially_confirmed
+mechanism_status: partially_right
+own_source_contradicts: contradicts_mechanism
+own_source_contradiction_count: 1
+evidence_scope: human_observational
+confidence: high
+timing_vs_field: citing_established
 first_asserted_date: 2004–2007
 date_precision: date_range
-field_first_primary_year: null
-field_consensus_year: null
+field_first_primary_year: 1956
+field_consensus_year: 1998
 citation_rollup: always_cited
 article_count: 1
 cited_source_count: 12
@@ -33,21 +33,47 @@ tags:
 - **Proposed Mechanism:** Beyond immediate DNA damage, ionizing radiation triggers a lifelong inflammatory cascade elevating acute-phase proteins (CRP, IL-6, serum amyloid A) and serotonin/vascular permeability, driving amyloidogenesis and delayed brain vacuolation.
 - **First Asserted:** `2004–2007` (date_range) — Earliest Wayback verified in madcow (latest ref: 2004, copyright: 2006, Wayback: 2007-03-12).
 - **Citation Status:** `always_cited` (12 Peat-cited source(s) across 1 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `partially_right` | **Timing vs. Field:** `citing_established`
+- **Own Cited Source Contradicts Claim:** `contradicts_mechanism` (`1` contradicting source(s)) — Anderson (1971, PMID 5109976, SRC-2493), cited by Peat to support his thesis that ionizing radiation promotes amyloid deposition via a persistent inflammatory/acute-phase-protein cascade, directly contradicted Peat's proposed mechanism: germfree mice exposed to high-dose 700 rad (7 Gy) radiation developed increased disseminated amyloidosis with 'no evidence of significant inflammatory processes at necropsy,' which Anderson attributed instead to defective immunoglobulin production.
+
+## Verdict Analysis
+### Phenomenon
+Radiation epidemiology confirms Peat's core statements on lifelong inflammatory markers in atomic-bomb survivors and developmental neuro-oncological toxicity of prenatal/infancy irradiation, while refuting his leaps to 'very low dose' inflammation, amyloid dementia, prion-like vacuolation, and SAT-score declines. Confirmed findings include: (1) Hiroshima/Nagasaki A-bomb survivors exhibit radiation dose-dependent elevations in plasma CRP, IL-6, ROS, and ESR persisting >50–60 years after exposure ([Hayashi et al., 2003, Int J Radiat Biol](https://pubmed.ncbi.nlm.nih.gov/12569016/); [Hayashi et al., 2012, FASEB J](https://pubmed.ncbi.nlm.nih.gov/22872680/)); (2) diagnostic in utero X-rays (~10–20 mGy) increase childhood leukemia and brain/solid cancers by ~40–50% ([Stewart et al., 1956, Lancet](https://pubmed.ncbi.nlm.nih.gov/13358242/); [Wakeford, 2008, Radiat Prot Dosimetry](https://pubmed.ncbi.nlm.nih.gov/18922822/)); (3) moderate-to-high prenatal A-bomb exposure (especially weeks 8–15 post-ovulation) causes microcephaly, reduced IQ, and severe intellectual disability ([Wood et al., 1967, Pediatrics](https://pubmed.ncbi.nlm.nih.gov/6066886/); [Otake & Schull, 1998, Int J Radiat Biol](https://pubmed.ncbi.nlm.nih.gov/9712546/)); (4) cranial hemangioma irradiation in infancy (>100–250 mGy) reduces adult cognitive test scores and high-school attendance ([Hall et al., 2004, BMJ](https://pubmed.ncbi.nlm.nih.gov/14703539/)); and (5) high-dose therapeutic cranial radiotherapy is associated with elevated cerebral vascular β-amyloid angiopathy in autopsy series ([Sugihara et al., 1995, Acta Neuropathol](https://pubmed.ncbi.nlm.nih.gov/7484088/)). Conversely, major claims in Peat's thesis are unsupported or refuted: very low doses (<0.1–0.5 Gy) exert complex non-linear immune effects and clinically act ANTI-inflammatorily in low-dose radiotherapy ([Lumniczky et al., 2021, Environ Int](https://pubmed.ncbi.nlm.nih.gov/33293042/)); longitudinal follow-up of 2,286 A-bomb survivors (≤4 Gy) found NO association between radiation dose and Alzheimer's disease, vascular dementia, or all-cause dementia ([Yamada et al., 2009, J Neurol Sci](https://pubmed.ncbi.nlm.nih.gov/19327783/)); delayed brain radiation necrosis after high-dose radiotherapy reflects microvascular/white-matter necrosis rather than infectious PrPSc 'prion' spongiform disease ([Furuse et al., 2015, Med Mol Morphol](https://pubmed.ncbi.nlm.nih.gov/26462915/)); and Sternglass & Bell's (1979) ecological claim linking nuclear fallout to declining U.S. SAT scores is rejected in epidemiology as a spurious correlation driven by massive 1960s–1970s demographic expansion of the SAT test-taking pool.
+
+### Proposed Mechanism
+Peat's mechanistic framing is partially right in recognizing that ionizing radiation produces durable non-DNA-break tissue effects—specifically chronic subclinical inflammation, altered immune homeostasis, and microvascular/cytokine pathology ([Hayashi et al., 2012, FASEB J](https://pubmed.ncbi.nlm.nih.gov/22872680/); [Lumniczky et al., 2021, Environ Int](https://pubmed.ncbi.nlm.nih.gov/33293042/))—but fails on his causal pathways for amyloidosis, brain vacuolation, and prenatal brain damage. First, Peat's own cited mouse amyloidosis study used a high sublethal whole-body dose (700 rad / 7 Gy) and explicitly found 'no evidence of significant inflammatory processes at necropsy' in the amyloid-prone germfree mice, attributing amyloidosis to hypogammaglobulinemia/immunodeficiency rather than persistent inflammation ([Anderson, 1971, Am J Pathol](https://pubmed.ncbi.nlm.nih.gov/5109976/)). Second, delayed brain radiation necrosis (occurring after high-dose radiotherapy, not low-dose exposure) results from direct endothelial and oligodendrocyte injury producing vascular hyalinization, ischemia, demyelination, and secondary macrophage infiltration—NOT prion-like misfolding or acute-phase SAA amyloidogenesis ([Furuse et al., 2015, Med Mol Morphol](https://pubmed.ncbi.nlm.nih.gov/26462915/)). Third, prenatal radiation-induced microcephaly and intellectual disability arise chiefly from acute radiation killing of proliferating neuroblasts and disrupted neuronal migration during weeks 8–15 of gestation ([Otake & Schull, 1998, Int J Radiat Biol](https://pubmed.ncbi.nlm.nih.gov/9712546/)).
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `1956` | **Mainstream / Regulatory Consensus:** `1998`
+
+All confirmed core phenomena in Peat's 2004–2007 essay (Wayback 2007-03-12) were already established in primary radiation epidemiology prior to his writing—including prenatal diagnostic X-ray childhood cancer risk ([Stewart et al., 1956, Lancet](https://pubmed.ncbi.nlm.nih.gov/13358242/)), prenatal A-bomb microcephaly and cortical migration defects ([Wood et al., 1967, Pediatrics](https://pubmed.ncbi.nlm.nih.gov/6066886/); [Otake & Schull, 1998, Int J Radiat Biol](https://pubmed.ncbi.nlm.nih.gov/9712546/)), persistent A-bomb inflammatory markers ([Hayashi et al., 2003, Int J Radiat Biol](https://pubmed.ncbi.nlm.nih.gov/12569016/)), and infancy cranial radiation cognitive decline ([Hall et al., 2004, BMJ](https://pubmed.ncbi.nlm.nih.gov/14703539/)). Meanwhile, his extrapolations linking low-dose radiation to prion brain vacuolation, dementia, and SAT-score declines remained outside scientific consensus ([Yamada et al., 2009, J Neurol Sci](https://pubmed.ncbi.nlm.nih.gov/19327783/)).
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Stewart et al., 1956, Lancet](https://pubmed.ncbi.nlm.nih.gov/13358242/) (PMID:13358242, DOI:10.1016/s0140-6736(56)91923-7) — `primary_literature` / `supports_phenomenon`: Landmark Oxford Survey report first linking in utero diagnostic X-rays to increased childhood leukemia and malignant disease.
+- [Wood et al., 1967, Pediatrics](https://pubmed.ncbi.nlm.nih.gov/6066886/) (PMID:6066886) — `primary_literature` / `supports_phenomenon`: Landmark 20-year evaluation documenting reduced head size (microcephaly) and intellectual disability in children exposed in utero to the Hiroshima atomic bomb.
+- [Anderson, 1971, Am J Pathol](https://pubmed.ncbi.nlm.nih.gov/5109976/) (PMID:5109976) — `primary_literature` / `refutes_mechanism`: Peat's own cited mouse study showing 700 rad (7 Gy) irradiation increased amyloidosis in germfree mice despite NO evidence of significant inflammatory processes at necropsy, contradicting Peat's inflammation mechanism.
+- [Sugihara et al., 1995, Acta Neuropathol](https://pubmed.ncbi.nlm.nih.gov/7484088/) (PMID:7484088, DOI:10.1007/BF00294312) — `primary_literature` / `qualifies_phenomenon`: Peat's cited autopsy series (n=123 neoplasm patients) showing ~2x higher cerebral A-beta vascular amyloid angiopathy specifically after high-dose therapeutic cranial radiotherapy.
+- [Otake & Schull, 1998, Int J Radiat Biol](https://pubmed.ncbi.nlm.nih.gov/9712546/) (PMID:9712546, DOI:10.1080/095530098141555) — `primary_literature` / `supports_phenomenon`: Synthesizes prenatal A-bomb brain damage (microcephaly, lower IQ, severe intellectual disability, and MRI-confirmed ectopic gray matter from impaired neuronal migration at 8–15 weeks gestation).
+- [Hayashi et al., 2003, Int J Radiat Biol](https://pubmed.ncbi.nlm.nih.gov/12569016/) (PMID:12569016) — `primary_literature` / `supports_phenomenon`: Peat's cited cohort study (n=453 A-bomb survivors) showing radiation dose-dependent elevations in CRP (+28%/Gy) and IL-6 (+9.8%/Gy) decades post-exposure.
+- [Hall et al., 2004, BMJ](https://pubmed.ncbi.nlm.nih.gov/14703539/) (PMID:14703539, DOI:10.1136/bmj.328.7430.19) — `primary_literature` / `supports_phenomenon`: Peat's cited Swedish cohort (n=3,094 men irradiated in infancy for cutaneous hemangioma) showing dose-dependent declines in adult cognitive test scores and high-school attendance above ~100–250 mGy.
+- [Wakeford, 2008, Radiat Prot Dosimetry](https://pubmed.ncbi.nlm.nih.gov/18922822/) (PMID:18922822, DOI:10.1093/rpd/ncn272) — `primary_literature` / `supports_phenomenon`: Reviews confirmation across case-control studies that antenatal diagnostic radiography (~10–20 mGy) causes an ~50% proportional increase in childhood leukemia risk.
+- [Yamada et al., 2009, J Neurol Sci](https://pubmed.ncbi.nlm.nih.gov/19327783/) (PMID:19327783, DOI:10.1016/j.jns.2009.03.003) — `primary_literature` / `refutes_phenomenon`: Longitudinal RERF Adult Health Study (n=2,286 A-bomb survivors, <=4 Gy) finding NO association between atomic-bomb radiation dose and incidence of Alzheimer's disease, vascular dementia, or all-cause dementia.
+- [Hayashi et al., 2012, FASEB J](https://pubmed.ncbi.nlm.nih.gov/22872680/) (PMID:22872680, DOI:10.1096/fj.12-215228) — `primary_literature` / `supports_phenomenon`: Follow-up analysis (n=442 A-bomb survivors) confirming persistent >60-year radiation-dose-dependent increases in composite ROS, IL-6, CRP, and ESR inflammation scores.
+- [Furuse et al., 2015, Med Mol Morphol](https://pubmed.ncbi.nlm.nih.gov/26462915/) (PMID:26462915, DOI:10.1007/s00795-015-0123-2) — `primary_literature` / `refutes_mechanism`: Pathological review establishing that delayed brain radiation necrosis arises from high-dose radiotherapy injury to vascular endothelial cells and oligodendrocytes (hyalinization, ischemia, demyelination)—not prion pathology.
+- [Lumniczky et al., 2021, Environ Int](https://pubmed.ncbi.nlm.nih.gov/33293042/) (PMID:33293042, DOI:10.1016/j.envint.2020.106212) — `primary_literature` / `qualifies_phenomenon`: Reviews complex immune remodeling by low-dose ionizing radiation, contrasting accelerated immune senescence with clinically anti-inflammatory effects of low-dose radiotherapy.
 
 ## Peat's Cited Sources
 - [[SRC-2503 - Alice (1955)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[madcow]])
-- [[SRC-2497 - Rosenblum (1967)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[madcow]])
+- [[SRC-2497 - Rosenblum (1967)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[madcow]]) — Only MEDLINE bibliographic metadata exists with no abstract or retrievable full text; scored unretrievable rather than inferring dose, direction, or mechanism from the title alone.
 - [[SRC-2504 - Unknown (1967)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[madcow]])
-- [[SRC-2495 - Mandybur (1968)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[madcow]])
-- [[SRC-2493 - Anderson (1971)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[madcow]])
+- [[SRC-2495 - Mandybur (1968)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[madcow]]) — MEDLINE record contains bibliographic metadata only (no abstract or open full text); per audit rules, citation fidelity is marked unretrievable without guessing unreported findings.
+- [[SRC-2493 - Anderson (1971)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `contradicts/mechanism`, in [[madcow]]) — While Anderson (1971) reported increased amyloidosis in mice exposed to high-dose whole-body irradiation (700 rad / 7 Gy—far above 'very low doses'), the paper explicitly found 'no evidence of significant inflammatory processes at necropsy' in the amyloid-prone germfree mice and attributed amyloidosis to defective immunoglobulin production/immunodeficiency. This directly contradicts Peat's proposed mechanism that radiation promotes amyloid deposition via a persistent inflammatory/acute-phase-protein cascade.
 - [[SRC-2502 - Unknown (1979)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[madcow]])
 - [[SRC-2500 - Vickers (1991)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[madcow]])
-- [[SRC-2496 - Neilson (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[madcow]])
-- [[SRC-2498 - Siegal (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[madcow]])
+- [[SRC-2496 - Neilson (1995)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[madcow]]) — Ecological time-series hypothesis linking Pacific weapons fallout to Japanese MND/ALS mortality; provides no direct support for Peat's specific claims regarding low-dose radiation causing lifelong CRP/IL-6/SAA inflammation, amyloid deposition, prion-like brain vacuolation, or prenatal cognitive/cancer injury.
+- [[SRC-2498 - Siegal (1995)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[madcow]]) — Supports delayed serotonin and microvessel-permeability alterations after high therapeutic focal irradiation (15 Gy) of rat spinal cord, but Peat extrapolates this high-dose focal CNS model to very low doses of ionizing radiation, systemic acute-phase proteins, amyloidogenesis, and prion-like brain vacuolation (none of which occurred in Siegal & Pfeffer's rats).
 - [[SRC-2499 - Sugihara (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[madcow]])
-- [[SRC-2494 - Hayashi (2003)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[madcow]])
+- [[SRC-2494 - Hayashi (2003)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `supports`, in [[madcow]]) — Directly supports Peat's statement that acute-phase inflammatory markers (CRP and IL-6) show radiation dose-dependent elevations persisting decades later in atomic-bomb survivors, though effects were modeled per 1 Gy and Hayashi et al. did not measure serum amyloid A, cerebral amyloid, or prion-like brain vacuolation.
 - [[SRC-2501 - Hall (2004)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[madcow]])
 
 ## Wording Variants & Adduced Evidence Occurrences
@@ -61,3 +87,9 @@ tags:
 #### [[madcow]] (¶21, `explicitly_cited`)
 > Radiation damage to the brain is most visible early in life, and in old age. In 1955, Alice Stewart showed that prenatal x-rays increase the incidence of brain cancer, leukemia, and other cancers. In 1967, a study in Japanese bomb survivors found that prenatal exposure to radiation had reduced their head size and brain size. In 1979, Sternglass and Bell showed extremely close correspondence between scores on the SAT and prenatal exposure to radiation.
 - *Attribution note:* Sternglass & Bell (1979) matched to ref 73; Hall et al. (2004, ref 49, Swedish low-dose infancy radiation lowering adult cognition) in bibliography; Stewart (1955) and 1967 Japanese study are inline-only.
+
+## Verification Search Log
+- `pubmed_search.py`: `((Stewart[au] AND "malignant disease"[ti] AND childhood AND (1956[dp] OR 1958[dp])) OR (Wakeford[au] AND "in utero"[ti] AND radiation[ti]) OR (Otake[au] AND Schull[au] AND ("brain"[ti] OR "mental retardation"[ti] OR microcephaly[ti])))` → Retrieved Stewart 1956 Lancet (PMID 13358242), Wakeford 2008 (PMID 18922822), and Otake & Schull 1998 (PMID 9712546) confirming prenatal cancer, microcephaly, and neuronal-migration pathology.
+- `pubmed_search.py`: `(Hayashi[au] AND inflammation[ti] AND "atomic-bomb"[tiab] AND 2012[dp]) OR (Wood[au] AND "mental retardation"[ti] AND "in utero"[ti] AND 1967[dp]) OR (Lumniczky[au] AND "low dose"[ti] AND radiation[ti] AND immune)` → Retrieved Hayashi 2012 FASEB J (PMID 22872680), Wood 1967 Pediatrics (PMID 6066886), and Lumniczky 2021 Environ Int (PMID 33293042).
+- `pubmed_search.py`: `(Yamada[au] AND dementia[ti] AND "atomic bomb"[tiab]) OR ("radiation necrosis"[ti] AND brain[ti] AND (vacuolation[tiab] OR demyelination[tiab] OR pathology[tiab]) AND review[pt])` → Retrieved Yamada 2009 J Neurol Sci (PMID 19327783) showing null A-bomb radiation-dementia association and Furuse 2015 (PMID 26462915) detailing vascular/oligodendrocyte pathology of delayed radiation necrosis.
+- `search_web`: `"Sternglass" "SAT" "fallout" critique OR refuted OR "demographic" OR "radiation"` → Verified scientific and psychometric consensus refuting Sternglass & Bell's fallout-SAT hypothesis as a spurious correlation confounded by 1960s-1970s test-taker pool expansion.

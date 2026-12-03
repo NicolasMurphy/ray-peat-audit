@@ -4,18 +4,18 @@ claim_id: CLM-0823
 claim_tier: thesis
 claim_type: mechanistic
 biological_context: cellular_biochemical
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
+verification_status: verified
+phenomenon_status: partially_confirmed
+mechanism_status: partially_right
+own_source_contradicts: "no"
 own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+evidence_scope: in_vitro_only
+confidence: high
+timing_vs_field: divergent_no_consensus
 first_asserted_date: 1993–2006
 date_precision: date_range
-field_first_primary_year: null
-field_consensus_year: null
+field_first_primary_year: 1989
+field_consensus_year: 2016
 citation_rollup: mixed
 article_count: 7
 cited_source_count: 20
@@ -39,8 +39,29 @@ tags:
 - **Proposed Mechanism:** Inactive glycolytic and regulatory enzymes adsorb onto cellular structure and RNA and desorb globally when temperature, hypoxia, or hormonal/neural stimuli trigger phase transitions in cell water, steering metabolism continuously like an analog system.
 - **First Asserted:** `1993–2006` (date_range) — Earliest Wayback verified in alzheimers2 (latest ref: 1995, copyright: 2006, Wayback: 2006-10-31); also asserted in 6 other article(s).
 - **Citation Status:** `mixed` (20 Peat-cited source(s) across 7 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `partially_right` | **Timing vs. Field:** `divergent_no_consensus`
+- **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
+
+## Verdict Analysis
+### Phenomenon
+Peat's thesis captures a genuinely real and important aspect of modern cell biology—that metabolic enzymes are spatially organized onto cytoskeletal scaffolds, biomolecular condensates, and RNA rather than merely floating in a dilute test tube—but overreaches by claiming this operates *instead of* membrane receptor signaling, diffusion, and genetic regulation via global phase transitions of cell water. On the confirmed side, landmark molecular cell biology has validated reversible cytoskeletal sequestration and hypoxia-regulated condensation of glycolytic enzymes as well as widespread enzyme–RNA interactions: [Hu et al., 2016, Cell](https://pubmed.ncbi.nlm.nih.gov/26824656/) demonstrated that insulin and growth factors stimulate PI3K–Rac signaling to remodel the actin cytoskeleton and **mobilize filamentous-actin-bound aldolase A**, directly accelerating glycolytic flux; [Jin et al., 2017, Cell Rep](https://pubmed.ncbi.nlm.nih.gov/28746874/) discovered that hypoxic stress induces glycolytic enzymes (including phosphofructokinase Pfk2p) to coalesce into non-membrane-bound granules ('G bodies') in yeast and human cells, boosting glucose consumption; and proteome-wide RNA-interactome studies revealed that numerous intermediary metabolic enzymes (including GAPDH, enolase, and aconitase) bind directly to RNA as 'moonlighting' post-transcriptional regulators ([Castello et al., 2015, Trends Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/26520658/)). On the refuted side, these spatial mechanisms operate *in concert with and downstream of*—not 'rather than'—canonical membrane receptor switches (PI3K in [Hu et al., 2016, Cell](https://pubmed.ncbi.nlm.nih.gov/26824656/)), kinase signaling (AMPK/Snf1 in [Jin et al., 2017, Cell Rep](https://pubmed.ncbi.nlm.nih.gov/28746874/)), classic allosteric and covalent enzyme regulation (e.g., AMP/phosphorylation T-to-R switching in glycogen phosphorylase, [Barford & Johnson, 1989, Nature](https://pubmed.ncbi.nlm.nih.gov/2770867/)), and transcriptional gene regulation.
+
+### Proposed Mechanism
+Peat's proposed mechanism is only partially right: reversible binding of glycolytic enzymes to cytoskeletal structures (F-actin–aldolase A, [Hu et al., 2016, Cell](https://pubmed.ncbi.nlm.nih.gov/26824656/)) and enzyme–RNA interactions ([Castello et al., 2015, Trends Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/26520658/)) genuinely exist, yet his central proposed physical trigger—global **phase transitions in bulk intracellular water** causing coordinated enzyme desorption—is contradicted by live-cell biophysics and molecular biology. Direct 2H NMRD measurements in intact cells established that ~85% of intracellular water exhibits normal bulk-like rotational dynamics rather than a globally ordered gel phase capable of Drost-Hansen/Ling bulk phase transitions ([Persson & Halle, 2008, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/18436650/)). Moreover, hypoxic stress actually triggers *coalescence/condensation* of glycolytic enzymes into AMPK/Snf1-dependent G bodies rather than water-phase desorption ([Jin et al., 2017, Cell Rep](https://pubmed.ncbi.nlm.nih.gov/28746874/)), insulin releases actin-bound aldolase through canonical membrane PI3K–Rac signaling ([Hu et al., 2016, Cell](https://pubmed.ncbi.nlm.nih.gov/26824656/)), and glycogen phosphorylase activation proceeds via discrete quaternary conformational switching triggered by AMP and covalent phosphorylation ([Barford & Johnson, 1989, Nature](https://pubmed.ncbi.nlm.nih.gov/2770867/)). Even Peat's own cited papers either examined inorganic silica gel ([Wiggins, 1973, Biophys J](https://pubmed.ncbi.nlm.nih.gov/4348836/)) or found iron deficiency altered GAPDH mRNA stability *without* changing intracellular localization ([Quail & Yeoh, 1995, FEBS Lett](https://pubmed.ncbi.nlm.nih.gov/7867783/)).
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `1989` | **Mainstream / Regulatory Consensus:** `2016`
+
+Although Peat's 1993–2006 emphasis on cytoskeletal sequestration of glycolytic enzymes and enzyme–RNA binding proved directionally prescient ahead of 2015–2017 molecular cell biology discoveries ([Castello et al., 2015, Trends Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/26520658/); [Hu et al., 2016, Cell](https://pubmed.ncbi.nlm.nih.gov/26824656/); [Jin et al., 2017, Cell Rep](https://pubmed.ncbi.nlm.nih.gov/28746874/)), his overarching biophysical thesis—that global bulk cell-water phase transitions replace membrane switches, diffusion, and genetic readouts as an 'epigenetic analog control system'—was never adopted by mainstream cell biology and had its bulk structured-water premise directly refuted by [Persson & Halle, 2008, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/18436650/).
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Wiggins, 1973, Biophys J](https://pubmed.ncbi.nlm.nih.gov/4348836/) (PMID:4348836, DOI:10.1016/S0006-3495(73)85992-2) — `primary_literature` / `context`: Peat-cited inorganic silica-gel ion-partitioning study; does not demonstrate living cell-water phase transitions or enzyme desorption.
+- [Barford & Johnson, 1989, Nature](https://pubmed.ncbi.nlm.nih.gov/2770867/) (PMID:2770867, DOI:10.1038/340609a0) — `primary_literature` / `refutes_mechanism`: 2.9 Å crystal structure showing glycogen phosphorylase allosteric T-to-R switching is governed by specific AMP binding and covalent phosphorylation.
+- [Quail & Yeoh, 1995, FEBS Lett](https://pubmed.ncbi.nlm.nih.gov/7867783/) (PMID:7867783, DOI:10.1016/0014-5793(95)00023-3) — `primary_literature` / `context`: Peat-cited study showing iron deficiency raised rat liver GAPDH mRNA stability without altering transcription or intracellular localization.
+- [Persson & Halle, 2008, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/18436650/) (PMID:18436650, DOI:10.1073/pnas.0709585105) — `primary_literature` / `refutes_mechanism`: Live-cell 2H NMRD proving ~85% of intracellular water is bulk-like, contradicting global bulk water phase-transition models.
+- [Castello et al., 2015, Trends Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/26520658/) (PMID:26520658, DOI:10.1016/j.tem.2015.09.012) — `systematic_review_or_meta` / `supports_phenomenon`: Review of RNA-interactome studies confirming widespread RNA-binding 'moonlighting' roles of intermediary metabolic enzymes.
+- [Hu et al., 2016, Cell](https://pubmed.ncbi.nlm.nih.gov/26824656/) (PMID:26824656, DOI:10.1016/j.cell.2015.12.042) — `primary_literature` / `supports_phenomenon`: Proved insulin/growth-factor PI3K-Rac signaling mobilizes F-actin-bound aldolase A to increase glycolysis—confirming cytoskeletal enzyme sequestration while showing canonical membrane PI3K signaling drives release.
+- [Jin et al., 2017, Cell Rep](https://pubmed.ncbi.nlm.nih.gov/28746874/) (PMID:28746874, DOI:10.1016/j.celrep.2017.06.082) — `primary_literature` / `qualifies_phenomenon`: Demonstrated hypoxic stress induces AMPK/Snf1-dependent coalescence of glycolytic enzymes into 'G bodies' rather than water-phase desorption.
 
 ## Peat's Cited Sources
 - [[SRC-4102 - Unknown (1957)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[membranes]])
@@ -53,16 +74,16 @@ tags:
 - [[SRC-4095 - Unknown (1982)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[membranes]])
 - [[SRC-4096 - Unknown (1984)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[membranes]])
 - [[SRC-4097 - Unknown (1984)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[membranes]])
-- [[SRC-3473 - Walter (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[phosphate-activation-aging]])
+- [[SRC-3473 - Walter (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[phosphate-activation-aging]]) — Author-only inline mention ('Walter Drost-Hansen') without a specific bibliographic citation; passage-level fidelity cannot be audited.
 - [[SRC-3474 - M (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[phosphate-activation-aging]])
 - [[SRC-4194 - Sidney (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[howdoyouknow]])
 - [[SRC-4195 - Mae-Wan (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[howdoyouknow]])
 - [[SRC-4196 - Fritz (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[howdoyouknow]])
-- [[SRC-2474 - Oparin (1940)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers2]])
-- [[SRC-3472 - Wiggins (1973)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[phosphate-activation-aging]])
-- [[SRC-2472 - Unknown (1994)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers2]])
-- [[SRC-2444 - Unknown (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers2]])
-- [[SRC-2473 - T (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers2]])
+- [[SRC-2474 - Oparin (1940)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[alzheimers2]]) — Uncertain inline memory attribution ('Oparin, I think') with no specific ~1940 publication cited; fidelity cannot be verified.
+- [[SRC-3472 - Wiggins (1973)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[phosphate-activation-aging]]) — Supports Peat's specific inline statement that Wiggins (1973) observed preferential K+ over Na+ partitioning in surface water of inorganic silica gel, but extrapolates from a non-living silica-gel physical model to claim living cell water undergoes global phase transitions that desorb glycolytic enzymes and act as an analog epigenetic control system.
+- [[SRC-2472 - Unknown (1994)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[alzheimers2]]) — Edited academic book confirmed bibliographically (metadata_only); full text not retrieved, so specific claims regarding enzyme-RNA binding and cell-water phase transitions cannot be audited directly.
+- [[SRC-2444 - Unknown (1995)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[alzheimers2]]) — Demonstrates post-transcriptional stabilization of liver GAPDH mRNA during iron deficiency—explicitly noting intracellular localization did NOT change—and does not support Peat's thesis that glycolytic enzymes adsorb/desorb globally via cell-water phase transitions to form an analog epigenetic control system.
+- [[SRC-2473 - T (1995)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[alzheimers2]]) — 2-page 1995 commentary indexed on PubMed (PMID 7568417) without an abstract or retrievable full text (metadata_only); cannot verify passage-level fidelity.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
@@ -150,3 +171,8 @@ tags:
 #### [[physiology-texts-and-the-real-world]] (¶1, `asserted_bare`)
 > Random diffusion governs energy metabolism, gene induction, and other intracellular events. Enzyme reactions occur when dissolved molecules randomly diffusing come into contact with a suitable enzyme, as described by the Michaelis-Menton equation.
 - *Attribution note:* Listed under 'Idols of medical physiology, foundations and cornerstones for the landfill.'
+
+## Verification Search Log
+- `pubmed_search.py`: `Hu H[au] AND Juvekar[au] AND aldolase AND actin AND 2016[dp]; Jin M[au] AND Fuller GG[au] AND glycolytic AND hypoxia AND 2017[dp]` → Retrieved Hu et al. 2016 (Cell, PMID 26824656) on PI3K-actin aldolase mobilization and Jin et al. 2017 (Cell Rep, PMID 28746874) on hypoxic G bodies.
+- `pubmed_search.py`: `Castello A[au] AND Hentze MW[au] AND enzymes AND RNA AND 2015[dp]; Barford D[au] AND Johnson LN[au] AND 1989[dp] AND phosphorylase` → Retrieved Castello et al. 2015 (PMID 26520658) on RNA-binding metabolic enzymes and Barford & Johnson 1989 (PMID 2770867) on glycogen phosphorylase allostery.
+- `pubmed_search.py`: `Persson E[au] AND Halle B[au] AND 2008[dp]` → Retrieved Persson & Halle 2008 (PNAS, PMID 18436650) disproving bulk structured intracellular water.

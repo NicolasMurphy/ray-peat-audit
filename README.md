@@ -4,21 +4,29 @@ tags:
   - ray-peat-audit
 ---
 
-# Ray Peat Audit — Index
+# Ray Peat Audit — Complete 94-Article Corpus Index
+
+> **Start here:** Read [[FINDINGS_REPORT|FINDINGS_REPORT.md]] for the full analytical findings report (dual-verdict scorecard, timing relative to field, own-source contradiction deep-dive, methodological self-audit, and Peat's best and worst calls) and [[DECISIONS|DECISIONS.md]] for every autonomous methodological call and all 5 blind calibration drift audits.
 
 ## Headline Corpus Stats
-- **Bare Assertion Rate (Full Corpus):** **`149 / 823` canonical theses (`18.1%`)** have **zero** Peat-cited sources anywhere (`own_source_contradicts = not_applicable`); at the individual passage level, **`1954 / 4397` thesis occurrences (`44.4%`)** are asserted bare or with vague attribution only.
-- **Canonical Theses:** `823` (`68` verified; `674` cited / `149` bare; backed by `4397` thesis + adduced-evidence occurrences across `94` articles)
-- **Own-Source Contradictions:** `19` verified thesis(es) (`19` total incl. pre-audited Wave 2+ links; `27` contradicting `claim → source` links)
-- **Background Trivia (tagged separately):** `54` | **Dropped Rhetoric (archived):** `17`
-- **Canonical Peat-Cited Sources:** `4248` (`200` audited; `5045` claim→source citation edges)
+- **Coverage:** **`94 / 94` unique English Ray Peat articles** (`94/94` Wayback-dated) → **`823 / 823` canonical theses verified (`100.0%`)**, backed by **`7,101` unique live-verified PMIDs** and **`262` regulator documents** (`0` QA linter errors).
+- **Bare Assertion Rate (Full Corpus):** **`149 / 823` canonical theses (`18.1%`)** carry **zero** Peat-cited sources anywhere (`own_source_contradicts = not_applicable`); at the individual passage level, **`1,954 / 4,397` occurrences (`44.4%`)** are asserted bare (`asserted_bare`) or with vague attribution only (`vague_attribution`).
+- **Own-Source Contradictions:** **`190 / 674` cited theses (`28.2%`)** — and **`190 / 592` (`32.1%`)** of cited theses with ≥1 retrievable content-audited source — are directly contradicted by Peat's own cited papers (`256` contradicting `claim → source` links, conservative lower bound due to the 6-source/claim hub cap).
+- **Background Trivia (tagged separately):** `54` | **Dropped Rhetoric (archived):** `17` | **Canonical Peat-Cited Sources:** `4,248` (`2,412` audited; `5,045` citation edges).
 
-## Dashboards (Obsidian Bases)
+## Dual-Verdict & Timing Scorecard (`n = 823` Canonical Theses)
+- **Phenomenon ("Does it happen?"):** `confirmed` **23** (`2.8%`) · `partially_confirmed` **548** (`66.6%`) · `mixed_or_contested` **47** (`5.7%`) · `refuted` **204** (`24.8%`) · `unverifiable` **1** (`0.1%`)
+- **Mechanism ("Is his explanation right?", among `695` proposing one; `128` `none_proposed`):** `confirmed` **8** (`1.2%`) · `partially_right` **352** (`50.6%`) · `wrong_mechanism` **334** (`48.1%`) · `plausible_untested` **1** (`0.1%`)
+- **Timing vs. Field:** `ahead_of_field` **1** (`0.1%`) · `concurrent` **16** (`1.9%`) · `citing_established` **264** (`32.1%`) · `behind_or_outdated` **245** (`29.8%`) · `divergent_no_consensus` **297** (`36.1%`)
+
+## Reports & Dashboards (Obsidian Bases)
+- [[FINDINGS_REPORT|Findings Report]] — Complete empirical synthesis, self-audit, and Peat's best & worst calls
+- [[DECISIONS|Decisions & Drift Log]] — Autonomous judgment calls (`DEC-001`–`DEC-012`) and all 5 blind calibration drift audits
 - [[Views/Claims Dashboard.base|Claims Dashboard]] — Dual verdicts (Phenomenon vs. Mechanism), Timing vs. Field, Bare vs. Cited
 - [[Views/Source Priority.base|Source Priority Queue]] — Citation graph ordered by dependent claims
 - [[Views/Unverifiable Queue.base|Unverifiable Claims & Unretrievable Sources]]
 
-## Articles Audited
+## Articles Audited (94)
 - [[Articles/Estrogen-Receptors-what-do-they-explain|Estrogen Receptors - what do they explain?]] (latest cited: `1998`, Wayback first seen: `2014-06-26`)
 - [[Articles/adaptive-substance|Adaptive substance, creative regeneration: Mainstream science, repression, and creativity]] (latest cited: `2005`, Wayback first seen: `2008-01-19`)
 - [[Articles/aging-estrogen-progesterone|Aging, estrogen, and progesterone.]] (latest cited: `2000`, Wayback first seen: `2006-08-10`)

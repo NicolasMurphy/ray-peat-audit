@@ -4,18 +4,18 @@ claim_id: CLM-0439
 claim_tier: thesis
 claim_type: mechanistic
 biological_context: mammalian_general
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
-own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+verification_status: verified
+phenomenon_status: partially_confirmed
+mechanism_status: partially_right
+own_source_contradicts: contradicts_both
+own_source_contradiction_count: 1
+evidence_scope: animal_in_vivo
+confidence: high
+timing_vs_field: behind_or_outdated
 first_asserted_date: 2005–2014
 date_precision: date_range
-field_first_primary_year: null
-field_consensus_year: null
+field_first_primary_year: 1983
+field_consensus_year: 2005
 citation_rollup: always_cited
 article_count: 1
 cited_source_count: 4
@@ -33,14 +33,39 @@ tags:
 - **Proposed Mechanism:** Unlike negatively charged proteins repelled by negative capillary wall charges, positively charged molecules electrostatically associate with cellular proteins to traverse the blood-brain barrier and accumulate in brain tissue.
 - **First Asserted:** `2005–2014` (date_range) — Earliest Wayback verified in meat-physiology-stress (latest ref: 2005, copyright: 2006, Wayback: 2014-02-13).
 - **Citation Status:** `always_cited` (4 Peat-cited source(s) across 1 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `partially_right` | **Timing vs. Field:** `behind_or_outdated`
+- **Own Cited Source Contradicts Claim:** `contradicts_both` (`1` contradicting source(s)) — Jonkman et al. (1983, PMID 6133524, SRC-0437), explicitly cited by Peat to claim that 'highly positively charged molecules tend to concentrate in the brain,' directly proved the opposite: whole-body autoradiography in monkeys and mice detected NO central nervous system radioactivity after infusion of the permanently positively charged quaternary ammonium cation thiazinamium (outside circumventricular barrier 'windows' such as the posterior pituitary and fourth ventricle), concluding that thiazinamium cations cannot cross the blood-brain barrier, whereas only its lipophilic tertiary-amine analog promethazine readily entered the brain.
+
+## Verdict Analysis
+### Phenomenon
+Only one narrow component of Peat's claim—that chemically cationized proteins/antibodies can cross the blood-brain barrier (BBB) via adsorptive-mediated transcytosis (AMT)—is confirmed, whereas his overarching generalization that positively charged molecules readily penetrate the BBB and concentrate in the brain (along with his supporting claims on quaternary cations, polyamines, guanidine derivatives, and chemical memory transfer) is decisively refuted—including by his own explicitly cited reference. Chemically cationized antibodies and polyamine-modified proteins do electrostatically bind negatively charged brain endothelial luminal membranes and undergo vesicular AMT across the BBB, although constrained by affinity damage, serum inhibition, immunogenicity, and toxicity ([Hervé et al., 2001, J Soc Biol](https://pubmed.ncbi.nlm.nih.gov/11833458/); [Hervé et al., 2008, AAPS J](https://pubmed.ncbi.nlm.nih.gov/18726697/)). By contrast, Peat's assertion that 'highly positively charged molecules tend to concentrate in the brain (Jonkman, et al., 1983)' is a 180-degree own-source contradiction: Jonkman et al. (1983) proved that the permanently positively charged quaternary ammonium cation thiazinamium showed **no radioactivity in the central nervous system** (outside circumventricular barrier 'windows' like the posterior pituitary and fourth ventricle), concluding thiazinamium cations cannot cross the BBB, whereas only its lipophilic tertiary-amine analog promethazine readily entered the brain ([Jonkman et al., 1983, Arzneimittelforschung](https://pubmed.ncbi.nlm.nih.gov/6133524/)). Likewise, endogenous positively charged polyamines (putrescine, spermidine, spermine) display strongly restricted BBB entry in adult rats (Brain Uptake Index only 5.3–6.1%: [Shin et al., 1985, J Neurochem](https://pubmed.ncbi.nlm.nih.gov/3973604/)), guanidino compounds do not nonspecifically concentrate in brain but depend on specific solute-carrier influx/efflux transporters (e.g., CRT/SLC6A8 and OCT3/SLC22A3) with negligible BBB permeability for several uremic guanidines ([Tachikawa & Hosoya, 2011, Fluids Barriers CNS](https://pubmed.ncbi.nlm.nih.gov/21352605/)), and the BBB genuinely excludes ~100% of unmodified large-molecule therapeutics and >98% of small-molecule drugs ([Pardridge, 2005, NeuroRx](https://pubmed.ncbi.nlm.nih.gov/15717053/); [Abbott et al., 2010, Neurobiol Dis](https://pubmed.ncbi.nlm.nih.gov/19664713/); [Pardridge, 2012, J Cereb Blood Flow Metab](https://pubmed.ncbi.nlm.nih.gov/22929442/)). Furthermore, Peat's adduced anecdotes of McConnell's and Ungar's chemical transfer of memory via ingested/injected peptides or RNA failed multi-laboratory replication and chemical scrutiny decades earlier ([Byrne et al., 1966, Science](https://pubmed.ncbi.nlm.nih.gov/5939939/); [Stewart, 1972, Nature](https://pubmed.ncbi.nlm.nih.gov/4558349/)).
+
+### Proposed Mechanism
+Peat's electrostatic mechanism is partially right strictly for engineered cationic macromolecules undergoing adsorptive-mediated transcytosis (AMT)—where cationic surface groups bind anionic glycocalyx/membrane domains on brain capillary endothelium to trigger endocytosis and abluminal exocytosis ([Hervé et al., 2001, J Soc Biol](https://pubmed.ncbi.nlm.nih.gov/11833458/); [Hervé et al., 2008, AAPS J](https://pubmed.ncbi.nlm.nih.gov/18726697/)). However, it is fundamentally wrong as a general transport rule for small cationic molecules and neurotoxins: permanent positive charge *blocks* passive transcellular BBB diffusion (as directly proven by Peat's own citation [Jonkman et al., 1983, Arzneimittelforschung](https://pubmed.ncbi.nlm.nih.gov/6133524/) and polyamine uptake kinetics [Shin et al., 1985, J Neurochem](https://pubmed.ncbi.nlm.nih.gov/3973604/)); ammonia crosses the BBB predominantly as *uncharged, unionized* NH3 via passive diffusion alongside specific membrane ion-protein transport (~20% as NH4+: [Ott & Larsen, 2004, Neurochem Int](https://pubmed.ncbi.nlm.nih.gov/14602081/)); and guanidine derivatives require dedicated carrier-mediated influx/efflux transporters rather than nonspecific protein association ([Tachikawa & Hosoya, 2011, Fluids Barriers CNS](https://pubmed.ncbi.nlm.nih.gov/21352605/); [Pardridge, 2012, J Cereb Blood Flow Metab](https://pubmed.ncbi.nlm.nih.gov/22929442/)).
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `1983` | **Mainstream / Regulatory Consensus:** `2005`
+
+Well before Peat's 2005–2014 essay (Wayback 2014-02-13), BBB pharmacology had established that permanent small cations and polyamines are excluded from the brain ([Jonkman et al., 1983, Arzneimittelforschung](https://pubmed.ncbi.nlm.nih.gov/6133524/); [Shin et al., 1985, J Neurochem](https://pubmed.ncbi.nlm.nih.gov/3973604/)), ammonia uptake reflects neutral NH3 diffusion plus specific ion transport ([Ott & Larsen, 2004, Neurochem Int](https://pubmed.ncbi.nlm.nih.gov/14602081/)), cationized-protein AMT is a specialized vesicular delivery method within (not overturning) tight-junction BBB selectivity ([Hervé et al., 2001, J Soc Biol](https://pubmed.ncbi.nlm.nih.gov/11833458/); [Pardridge, 2005, NeuroRx](https://pubmed.ncbi.nlm.nih.gov/15717053/)), and chemical memory transfer had been refuted since 1966–1972 ([Byrne et al., 1966, Science](https://pubmed.ncbi.nlm.nih.gov/5939939/); [Stewart, 1972, Nature](https://pubmed.ncbi.nlm.nih.gov/4558349/)).
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Byrne et al., 1966, Science](https://pubmed.ncbi.nlm.nih.gov/5939939/) (PMID:5939939, DOI:10.1126/science.153.3736.658) — `primary_literature` / `refutes_phenomenon`: Landmark multi-laboratory Science report by 23 investigators failing to replicate chemical transfer of learned behavior via brain extracts.
+- [Stewart, 1972, Nature](https://pubmed.ncbi.nlm.nih.gov/4558349/) (PMID:4558349, DOI:10.1038/238202a0) — `primary_literature` / `refutes_phenomenon`: Published alongside Ungar's 1972 Nature paper, exposing severe chemical and analytical flaws in Ungar's scotophobin 'memory peptide' claim.
+- [Jonkman et al., 1983, Arzneimittelforschung](https://pubmed.ncbi.nlm.nih.gov/6133524/) (PMID:6133524) — `primary_literature` / `refutes_phenomenon`: Peat's own cited source; directly contradicts him by proving permanently positively charged quaternary ammonium thiazinamium cations do NOT cross the BBB, unlike lipophilic tertiary-amine promethazine.
+- [Shin et al., 1985, J Neurochem](https://pubmed.ncbi.nlm.nih.gov/3973604/) (PMID:3973604, DOI:10.1111/j.1471-4159.1985.tb08724.x) — `primary_literature` / `refutes_phenomenon`: Direct rat intracarotid uptake study proving polyamines (putrescine, spermidine, spermine) have very restricted BBB transport (BUI 5.3-6.1%).
+- [Hervé et al., 2001, J Soc Biol](https://pubmed.ncbi.nlm.nih.gov/11833458/) (PMID:11833458) — `primary_literature` / `supports_mechanism`: Peat's cited review showing polyamine cationization of antibodies triggers electrostatic adsorptive-mediated transcytosis across the BBB, while affirming BBB exclusion of unmodified antibodies and toxicity/affinity limits.
+- [Ott & Larsen, 2004, Neurochem Int](https://pubmed.ncbi.nlm.nih.gov/14602081/) (PMID:14602081, DOI:10.1016/s0197-0186(03)00153-0) — `primary_literature` / `refutes_mechanism`: Reviews cerebral ammonia entry showing predominant passive diffusion of uncharged NH3 supplemented (~20%) by membrane-protein ion transporters for NH4+, not nonspecific capillary protein attraction.
+- [Pardridge, 2005, NeuroRx](https://pubmed.ncbi.nlm.nih.gov/15717053/) (PMID:15717053, DOI:10.1602/neurorx.2.1.3) — `primary_literature` / `refutes_phenomenon`: Authoritative BBB review confirming exclusion of ~100% of unmodified large-molecule biologics and >98% of small-molecule drugs.
+- [Hervé et al., 2008, AAPS J](https://pubmed.ncbi.nlm.nih.gov/18726697/) (PMID:18726697, DOI:10.1208/s12248-008-9055-2) — `primary_literature` / `supports_mechanism`: Comprehensive follow-up review of adsorptive-mediated transcytosis for cationized proteins and cell-penetrating peptides across the BBB, emphasizing toxicity and immunogenicity barriers.
+- [Abbott et al., 2010, Neurobiol Dis](https://pubmed.ncbi.nlm.nih.gov/19664713/) (PMID:19664713, DOI:10.1016/j.nbd.2009.07.030) — `primary_literature` / `refutes_phenomenon`: Reviews tight-junction physical barrier and selective membrane/vesicular transport architecture of the brain microvessel endothelium.
+- [Tachikawa & Hosoya, 2011, Fluids Barriers CNS](https://pubmed.ncbi.nlm.nih.gov/21352605/) (PMID:21352605, DOI:10.1186/2045-8118-8-13) — `primary_literature` / `refutes_mechanism`: Demonstrates guanidino compound levels in brain are governed by specific BBB/BCSFB influx and efflux transporters (e.g., CRT/SLC6A8, OCT3) with negligible BBB permeability for several uremic guanidines.
+- [Pardridge, 2012, J Cereb Blood Flow Metab](https://pubmed.ncbi.nlm.nih.gov/22929442/) (PMID:22929442, DOI:10.1038/jcbfm.2012.126) — `primary_literature` / `refutes_mechanism`: Details strict physicochemical rules for passive lipid-mediated BBB diffusion (<400 Da, <8 H-bonds) versus endogenous carrier- and receptor-mediated transport.
 
 ## Peat's Cited Sources
-- [[SRC-0440 - Georges (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[meat-physiology-stress]])
-- [[SRC-0439 - James (1957)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[meat-physiology-stress]])
-- [[SRC-0437 - Jonkman (1983)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[meat-physiology-stress]])
-- [[SRC-0438 - Herve (2001)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[meat-physiology-stress]])
+- [[SRC-0440 - Georges (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[meat-physiology-stress]]) — Vague inline author-only reference ('Georges Ungar'); corresponding 1968-1975 PubMed records (e.g., PMID 4558348) are metadata-only without abstracts or open full text, so direct primary-text fidelity is scored unretrievable under strict Rule 1.
+- [[SRC-0439 - James (1957)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[meat-physiology-stress]]) — No primary abstract or full text is retrievable for McConnell's 1962 cannibalism paper or 1959 regeneration paper (PMID 13641455 is metadata-only), and Peat misdates the cannibalism claim to 1957; scored unretrievable under strict Rule 1 (noting historically that memory transfer via ingested planarians failed independent replication).
+- [[SRC-0437 - Jonkman (1983)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `contradicts/both`, in [[meat-physiology-stress]]) — Direct own-source contradiction on both phenomenon and mechanism. Peat explicitly cites '(Jonkman, et al., 1983)' to support his statement that 'Highly positively charged molecules tend to concentrate in the brain' and penetrate the BBB. In reality, Jonkman et al. (1983) proved the exact opposite: the permanently positively charged quaternary ammonium cation thiazinamium showed NO radioactivity in the CNS (outside circumventricular 'windows' such as the posterior pituitary and fourth ventricle) and could NOT cross the blood-brain barrier, whereas only its lipophilic tertiary-amine analog promethazine freely entered the brain.
+- [[SRC-0438 - Herve (2001)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[meat-physiology-stress]]) — Directly supports Peat's narrow sentence that researchers are attempting to deliver excluded antibodies across the BBB by chemically cationizing them with polyamines to interact with negative endothelial charges (adsorptive-mediated transcytosis). However, Hervé et al. (2001) explicitly affirm the strength of the BBB against unmodified molecules and emphasize major toxicity, serum-inhibition, and affinity-loss hurdles—not supporting Peat's broader claim that positively charged small molecules generally concentrate in the brain or overturning BBB selectivity.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
@@ -53,3 +78,7 @@ tags:
 #### [[meat-physiology-stress]] (¶32, `explicitly_cited`)
 > In 1957 James McConnell discovered that when flatworms were fed other flatworms that had been trained, their performance was improved by 50%, compared with normal flatworms. Later, similar experiments were done with rats and fish, showing that tissue extracts from trained animals modified the behavior of the untrained animals so that it approximated that of the trained animals. Georges Ungar, who did many experiments with higher animals, demonstrated changes in brain RNA associated with learning, and he and McConnell believed that proteins and peptides were likely to be the type of substance that transmitted the learning.
 - *Attribution note:* Explicitly cites James McConnell (1957) and Georges Ungar inline; neither appears in the bottom bibliography.
+
+## Verification Search Log
+- `pubmed_search.py`: `(Abbott NJ[au] AND "Structure and function of the blood-brain barrier" AND 2010[dp]) OR (Ott P[au] AND Larsen FS[au] AND ammonia AND "blood-brain" AND 2004[dp]) OR (Shin WW[au] AND polyamines AND "blood-brain barrier" AND 1985[dp]) OR (Byrne WL[au] AND "Memory transfer" AND 1966[dp] AND Science[ta]) OR (Stewart WW[au] AND scotophobin AND 1972[dp] AND Nature[ta])` → Retrieved Abbott 2010 (PMID 19664713), Ott & Larsen 2004 (PMID 14602081), Shin et al. 1985 (PMID 3973604), Byrne et al. 1966 (PMID 5939939), and Stewart 1972 (PMID 4558349).
+- `pubmed_search.py`: `(Tachikawa M[au] AND guanidino AND "blood-brain barrier" AND 2008:2015[dp]) OR (Pardridge WM[au] AND "blood-brain barrier" AND (2005[dp] OR 2012[dp]) AND review[pt])` → Retrieved Tachikawa & Hosoya 2011 (PMID 21352605), Pardridge 2005 (PMID 15717053), and Pardridge 2012 (PMID 22929442).

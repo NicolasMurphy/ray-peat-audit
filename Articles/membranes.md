@@ -24,21 +24,21 @@ tags:
 - **Extracted Canonical Claims:** `15` | **Bibliography Entries:** `32`
 
 ## Claims Asserted in This Article
-- [[CLM-0415 - unsaturated oils pufas inhibit thyroid displace cardiolipi]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0415 - unsaturated oils pufas inhibit thyroid displace cardiolipi]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
 - [[CLM-0448 - endogenous sfa omega9 support cell structure and energy]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
 - [[CLM-0453 - anti barrier membrane bulk lipophilicity protein entry]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
-- [[CLM-0455 - pufa increase cell barrier permeability swelling ca death]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0455 - pufa increase cell barrier permeability swelling ca death]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
 - [[CLM-0460 - pufa and peroxidation products impair mitochondrial cox]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
-- [[CLM-0490 - pufa not essential burr efad micronutrient deficiency]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0627 - fish oil experiments confounded without fat soluble vitami]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0705 - seed and fish oil industry pr drove efa and anti cholester]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0801 - uv peroxidation of skin pufa drives photoaging wrinkling a]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0805 - pufa membrane fluidity reflects chaotropic protein damage]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0823 - cell water phase transitions and structural binding as epi]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-1041 - pufa eicosanoid lipoxygenase toxicity refutes good prostag]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-1042 - dry environment origin of life without lipid membranes]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-1043 - em osmic acid lipid extraction refutes lipid bilayer membr]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-1044 - pufa drug like immunosuppression eczema psoriasis and purg]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0490 - pufa not essential burr efad micronutrient deficiency]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
+- [[CLM-0627 - fish oil experiments confounded without fat soluble vitami]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0705 - seed and fish oil industry pr drove efa and anti cholester]] (`phenomenon: partially_confirmed`, `mechanism: none_proposed`)
+- [[CLM-0801 - uv peroxidation of skin pufa drives photoaging wrinkling a]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0805 - pufa membrane fluidity reflects chaotropic protein damage]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
+- [[CLM-0823 - cell water phase transitions and structural binding as epi]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-1041 - pufa eicosanoid lipoxygenase toxicity refutes good prostag]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-1042 - dry environment origin of life without lipid membranes]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-1043 - em osmic acid lipid extraction refutes lipid bilayer membr]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
+- [[CLM-1044 - pufa drug like immunosuppression eczema psoriasis and purg]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
 
 ## Bibliography
 1. [[SRC-4078 - Unknown (1993)]] — Unknown (1993). Gilbert N. Ling, A Revolution in the Physiology of the Living Cell, Krieger Publ., Melbourne, Florida, 1993.

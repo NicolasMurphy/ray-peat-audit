@@ -24,21 +24,21 @@ tags:
 - **Extracted Canonical Claims:** `15` | **Bibliography Entries:** `44`
 
 ## Claims Asserted in This Article
-- [[CLM-0537 - low dietary calcium worsens soft tissue calcification and]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0539 - calcium deficiency not sodium excess explains hypertension]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0541 - pth excess drives calcium influx hormonal inflammatory cas]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0544 - co2 and bicarbonate antagonize pth and promote bone format]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0546 - milk superior to leafy vegetables and soy rice substitutes]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0553 - pthrp drives cancer hypercalcemia and breast cancer bone m]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0692 - celiac gluten sensitivity links to diabetes and hypothyroi]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0699 - protein without carbohydrate triggers insulin hypoglycemia]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0835 - oxidized pufas drive tissue immunogenicity female transpla]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0986 - plant stress defense toxins and allergens]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0987 - true cows milk allergy is rare and commercial milk reactio]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0988 - lactose intolerance is exaggerated adaptable and driven by]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0989 - milk and dietary calcium prevent obesity and dementia via]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0990 - milk promotes safe gut flora reduces endotoxin and inhibit]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0991 - milk juvenile growth profile limits sole adult use while l]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0537 - low dietary calcium worsens soft tissue calcification and]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0539 - calcium deficiency not sodium excess explains hypertension]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
+- [[CLM-0541 - pth excess drives calcium influx hormonal inflammatory cas]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0544 - co2 and bicarbonate antagonize pth and promote bone format]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
+- [[CLM-0546 - milk superior to leafy vegetables and soy rice substitutes]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0553 - pthrp drives cancer hypercalcemia and breast cancer bone m]] (`phenomenon: confirmed`, `mechanism: partially_right`)
+- [[CLM-0692 - celiac gluten sensitivity links to diabetes and hypothyroi]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
+- [[CLM-0699 - protein without carbohydrate triggers insulin hypoglycemia]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
+- [[CLM-0835 - oxidized pufas drive tissue immunogenicity female transpla]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
+- [[CLM-0986 - plant stress defense toxins and allergens]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0987 - true cows milk allergy is rare and commercial milk reactio]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
+- [[CLM-0988 - lactose intolerance is exaggerated adaptable and driven by]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0989 - milk and dietary calcium prevent obesity and dementia via]] (`phenomenon: mixed_or_contested`, `mechanism: wrong_mechanism`)
+- [[CLM-0990 - milk promotes safe gut flora reduces endotoxin and inhibit]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0991 - milk juvenile growth profile limits sole adult use while l]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
 
 ## Bibliography
 1. [[SRC-3715 - Abdullahi (1975)]] — Abdullahi (1975). Effect of calcitonin on carrageenan foot oedema. Agents and actions.

@@ -24,22 +24,22 @@ tags:
 - **Extracted Canonical Claims:** `16` | **Bibliography Entries:** `52`
 
 ## Claims Asserted in This Article
-- [[CLM-0415 - unsaturated oils pufas inhibit thyroid displace cardiolipi]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0487 - aging obesity diabetes impaired sugar oxidation]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0554 - salt losing diuretics and salt restriction cause edema and]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0647 - estrogen drives chronic lipolysis hepatic lipogenesis and]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0723 - prenatal early life estrogen pufa radiation imprinting ear]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0739 - estrogen activates hpa axis and adrenals driving pcos hirs]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0750 - hypothyroidism impairs hepatic estrogen detoxification and]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0754 - environmental estrogenic pollutants synergize cause wildli]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0905 - thymic atrophy immunodeficiency driven by estrogen cortiso]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0906 - autoantibodies clear debris and shock proteins while estro]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0907 - stress and toxins activate endogenous retroviruses causing]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0908 - stress induced catabolic wasting via cortisol proteases in]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0909 - aids endocrine profile high cortisol acth estrogen pufas l]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0910 - progesterone inhibits hiv replication transmission and was]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0911 - hiv unproven as sole aids cause cumulative environmental i]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0912 - post 1993 aids mortality decline driven by waning prenatal]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0415 - unsaturated oils pufas inhibit thyroid displace cardiolipi]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
+- [[CLM-0487 - aging obesity diabetes impaired sugar oxidation]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0554 - salt losing diuretics and salt restriction cause edema and]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0647 - estrogen drives chronic lipolysis hepatic lipogenesis and]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
+- [[CLM-0723 - prenatal early life estrogen pufa radiation imprinting ear]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0739 - estrogen activates hpa axis and adrenals driving pcos hirs]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0750 - hypothyroidism impairs hepatic estrogen detoxification and]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
+- [[CLM-0754 - environmental estrogenic pollutants synergize cause wildli]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0905 - thymic atrophy immunodeficiency driven by estrogen cortiso]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
+- [[CLM-0906 - autoantibodies clear debris and shock proteins while estro]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
+- [[CLM-0907 - stress and toxins activate endogenous retroviruses causing]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
+- [[CLM-0908 - stress induced catabolic wasting via cortisol proteases in]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
+- [[CLM-0909 - aids endocrine profile high cortisol acth estrogen pufas l]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
+- [[CLM-0910 - progesterone inhibits hiv replication transmission and was]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
+- [[CLM-0911 - hiv unproven as sole aids cause cumulative environmental i]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
+- [[CLM-0912 - post 1993 aids mortality decline driven by waning prenatal]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
 
 ## Bibliography
 1. [[SRC-3046 - Nielsen (1996)]] — Nielsen (1996). Histamine-2 receptor antagonists as immunomodulators: new therapeutic views?. Annals of medicine.

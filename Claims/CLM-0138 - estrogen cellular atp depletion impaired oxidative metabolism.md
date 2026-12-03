@@ -67,7 +67,7 @@ Peat's bare assertion (earliest window 1999–2012, repeated in 2012–2013 essa
 - [Klinge, 2020, Redox Biol](https://pubmed.ncbi.nlm.nih.gov/32001259/) (PMID:32001259, DOI:10.1016/j.redox.2020.101435) — `primary_literature` / `refutes_mechanism`: Review detailing how estradiol via ERalpha/ERbeta activates NRF-1, PGC-1alpha, and TFAM to promote mitochondrial biogenesis, respiratory chain transcription, and oxidative metabolism.
 
 ## Peat's Cited Sources
-- [[SRC-1757 - Sipe (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[aging-estrogen-progesterone]])
+- [[SRC-1757 - Sipe (1994)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[aging-estrogen-progesterone]])
 - [[SRC-1758 - Thomas (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[aging-estrogen-progesterone]])
 - [[SRC-1768 - Guti (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[aging-estrogen-progesterone]])
 - [[SRC-1767 - Gutierrez-Correa (1999)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[aging-estrogen-progesterone]])
@@ -78,7 +78,7 @@ Peat's bare assertion (earliest window 1999–2012, repeated in 2012–2013 essa
 - [[SRC-1815 - Rajakumar (1987)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-age-stress]])
 - [[SRC-1760 - Kocsis (1988)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[aging-estrogen-progesterone]])
 - [[SRC-3265 - McEnery (1989)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[Estrogen-Receptors-what-do-they-explain]])
-- [[SRC-1812 - Desjardins (1992)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-age-stress]])
+- [[SRC-1812 - Desjardins (1992)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[estrogen-age-stress]])
 - [[SRC-1809 - Lew (1993)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-age-stress]])
 - [[SRC-1811 - Brawer (1993)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-age-stress]])
 - [[SRC-1814 - Schipper (1994)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-age-stress]])

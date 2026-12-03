@@ -4,18 +4,18 @@ claim_id: CLM-0810
 claim_tier: thesis
 claim_type: mechanistic
 biological_context: mammalian_general
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
+verification_status: verified
+phenomenon_status: partially_confirmed
+mechanism_status: partially_right
+own_source_contradicts: "no"
 own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+evidence_scope: human_observational
+confidence: high
+timing_vs_field: divergent_no_consensus
 first_asserted_date: 2003–2007
 date_precision: date_range
-field_first_primary_year: null
-field_consensus_year: null
+field_first_primary_year: 1989
+field_consensus_year: 2013
 citation_rollup: mixed
 article_count: 5
 cited_source_count: 30
@@ -37,8 +37,33 @@ tags:
 - **Proposed Mechanism:** Estrogen activates the phospholipase that preferentially liberates arachidonic acid and induces both capillary leakiness and excessive fibrin formation; extravasated fibrin escapes into basement membranes and extracellular matrix to serve as a provisional scaffold for dense, contracting fibrous tissue—whereas progesterone inhibits that phospholipase and exerts direct antifibromatogenic actions.
 - **First Asserted:** `2003–2007` (date_range) — Earliest Wayback verified in bleeding-clotting-cancer (latest ref: 2003, copyright: 2006, Wayback: 2007-12-29); also asserted in 4 other article(s).
 - **Citation Status:** `mixed` (30 Peat-cited source(s) across 5 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `partially_right` | **Timing vs. Field:** `divergent_no_consensus`
+- **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
+
+## Verdict Analysis
+### Phenomenon
+The coagulation-fibrin-fibrosis component is grounded in real vascular pathology, whereas Peat's sweeping endocrine attribution (blaming estrogen/PLA2/AA for systemic organ fibrosis and solid tumorigenesis, and claiming progesterone and pregnenolone cure fibromas, retroperitoneal fibrosis, and organ fibroses) is directly contradicted across multiple major organ systems. Confirmed elements: vascular hyperpermeability and extravascular fibrinogen/fibrin deposition genuinely create a 'provisional matrix' and coagulation-signaling scaffold contributing to wound healing, tumor stroma ([Brown et al., 1989, Am Rev Respir Dis](https://pubmed.ncbi.nlm.nih.gov/2478057/)), CCl4-induced rat liver fibrogenesis ([Neubauer et al., 1995, Gastroenterology](https://pubmed.ncbi.nlm.nih.gov/7698580/)), Peyronie-like plaques ([Davila et al., 2003, BJU Int](https://pubmed.ncbi.nlm.nih.gov/12780843/)), and pulmonary/organ fibrosis ([Mercer & Chambers, 2013, Biochim Biophys Acta](https://pubmed.ncbi.nlm.nih.gov/23298546/)); sporadic older case reports also described progestin responses in refractory retroperitoneal fibromatosis ([Barnhill et al., 1987, Obstet Gynecol](https://pubmed.ncbi.nlm.nih.gov/2957621/)). Directly refuted elements: (1) endogenous **estrogen is antifibrotic—not profibrotic—in the liver and heart**, suppressing hepatic stellate cell activation and slowing cirrhosis in premenopausal women ([Shimizu, 2003, Liver Int](https://pubmed.ncbi.nlm.nih.gov/12640729/)) and blocking angiotensin-II myofibroblast transition and cardiac fibrosis via ER-beta ([Pedram et al., 2010, Mol Endocrinol](https://pubmed.ncbi.nlm.nih.gov/20810711/)); (2) in **human uterine fibroids (leiomyomas)**, **progesterone is essential for tumor maintenance and growth**—estradiol alone fails to grow xenografts while antiprogestins (RU486/ulipristal) shrink tumors ([Ishikawa et al., 2010, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/20375184/); [Bulun, 2013, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/24088094/)), the exact opposite of Peat's claim; (3) **idiopathic retroperitoneal fibrosis** is an immune-mediated/IgG4-spectrum fibro-inflammatory periaortitis treated with glucocorticoids, immunosuppressants, or rituximab—not an estrogenic disease cured by progesterone/pregnenolone ([Vaglio & Maritati, 2016, J Am Soc Nephrol](https://pubmed.ncbi.nlm.nih.gov/26860343/)); (4) fibrin-platelet signaling is even *hepatoprotective* against cholestatic liver fibrosis in mice ([Joshi et al., 2015, J Thromb Haemost](https://pubmed.ncbi.nlm.nih.gov/25353084/)); and (5) **pregnenolone** has zero clinical trial evidence for preventing or curing human fibrosis.
+
+### Proposed Mechanism
+Extravasated fibrin serving as a provisional extracellular scaffold and pro-inflammatory/coagulation signal during chronic injury IS a validated component of wound healing and tissue fibrosis ([Brown et al., 1989, Am Rev Respir Dis](https://pubmed.ncbi.nlm.nih.gov/2478057/); [Neubauer et al., 1995, Gastroenterology](https://pubmed.ncbi.nlm.nih.gov/7698580/); [Mercer & Chambers, 2013, Biochim Biophys Acta](https://pubmed.ncbi.nlm.nih.gov/23298546/)). However, Peat's upstream causal chain is contradicted on multiple fronts: solid-tumor microvascular hyperpermeability is driven by **tumor-secreted vascular permeability factor (VEGF)** after malignant transformation rather than estrogen/AA-triggered fibrin initiating cancer ([Brown et al., 1989, Am Rev Respir Dis](https://pubmed.ncbi.nlm.nih.gov/2478057/)); estradiol/ER-beta actively *inhibits* TGF-beta1/SMAD3/JNK myofibroblast fibrogenesis in heart and liver ([Shimizu, 2003, Liver Int](https://pubmed.ncbi.nlm.nih.gov/12640729/); [Pedram et al., 2010, Mol Endocrinol](https://pubmed.ncbi.nlm.nih.gov/20810711/)); and progesterone *promotes* human uterine leiomyoma proliferation and ECM accumulation via progesterone-receptor signaling rather than preventing fibroids via PLA2 inhibition ([Ishikawa et al., 2010, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/20375184/); [Bulun, 2013, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/24088094/)).
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `1989` | **Mainstream / Regulatory Consensus:** `2013`
+
+The leaky-vessel -> fibrin -> provisional-matrix fibrosis sequence was established in 1989–1995 ([Brown et al., 1989, Am Rev Respir Dis](https://pubmed.ncbi.nlm.nih.gov/2478057/); [Neubauer et al., 1995, Gastroenterology](https://pubmed.ncbi.nlm.nih.gov/7698580/)), and estradiol's *antifibrotic* role in liver disease was already documented by 2003 ([Shimizu, 2003, Liver Int](https://pubmed.ncbi.nlm.nih.gov/12640729/))—before Peat's 2007 Wayback date. Subsequent landmark research confirmed estrogen prevents cardiac fibrosis ([Pedram et al., 2010, Mol Endocrinol](https://pubmed.ncbi.nlm.nih.gov/20810711/)), progesterone drives human uterine fibroids ([Ishikawa et al., 2010, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/20375184/); [Bulun, 2013, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/24088094/)), and RPF is an immune-mediated periaortitis ([Vaglio & Maritati, 2016, J Am Soc Nephrol](https://pubmed.ncbi.nlm.nih.gov/26860343/)). Peat's unifying estrogen/AA/fibrin-fibrosis and progesterone/pregnenolone-cure thesis remains an idiosyncratic doctrine rejected across hepatology, cardiology, gynecology, rheumatology, and oncology.
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Barnhill et al., 1987, Obstet Gynecol](https://pubmed.ncbi.nlm.nih.gov/2957621/) (PMID:2957621) — `primary_literature` / `qualifies_phenomenon`: Peat-cited single-patient case report of refractory retroperitoneal fibromatosis responding to medroxyprogesterone acetate, noting primary therapy is wide excision and medical responses vary.
+- [Brown et al., 1989, Am Rev Respir Dis](https://pubmed.ncbi.nlm.nih.gov/2478057/) (PMID:2478057, DOI:10.1164/ajrccm/140.4.1104) — `primary_literature` / `establishes_timeline`: Peat-cited review establishing tumor-secreted vascular permeability factor (VEGF) -> extravasated fibrin gel -> granulation/fibrosis in solid tumors, wounds, and lung disease.
+- [Neubauer et al., 1995, Gastroenterology](https://pubmed.ncbi.nlm.nih.gov/7698580/) (PMID:7698580, DOI:10.1016/0016-5085(95)90211-2) — `primary_literature` / `supports_mechanism`: Peat-cited rat liver injury study demonstrating fibrinogen/fibrin provisional-matrix deposition during CCl4 fibrogenesis.
+- [Davila et al., 2003, BJU Int](https://pubmed.ncbi.nlm.nih.gov/12780843/) (PMID:12780843, DOI:10.1046/j.1464-410x.2003.04224.x) — `primary_literature` / `supports_phenomenon`: Peat-cited rat model showing local fibrin injection induces Peyronie-like fibrotic plaques via TGF-beta1.
+- [Shimizu, 2003, Liver Int](https://pubmed.ncbi.nlm.nih.gov/12640729/) (PMID:12640729, DOI:10.1034/j.1600-0676.2003.00811.x) — `primary_literature` / `refutes_phenomenon`: Establishes estradiol acts via ER-beta as an antifibrotic agent suppressing hepatic stellate cell activation and slowing liver fibrosis progression.
+- [Pedram et al., 2010, Mol Endocrinol](https://pubmed.ncbi.nlm.nih.gov/20810711/) (PMID:20810711, DOI:10.1210/me.2010-0154) — `primary_literature` / `refutes_phenomenon`: Demonstrated 17beta-estradiol acting through ER-beta prevents cardiac fibroblast-to-myofibroblast transition and cardiac fibrosis.
+- [Ishikawa et al., 2010, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/20375184/) (PMID:20375184, DOI:10.1210/en.2009-1225) — `primary_literature` / `refutes_phenomenon`: Human leiomyoma xenograft study proving progesterone is essential for fibroid growth/maintenance while antiprogestin RU486 and progesterone withdrawal shrink tumors.
+- [Mercer & Chambers, 2013, Biochim Biophys Acta](https://pubmed.ncbi.nlm.nih.gov/23298546/) (PMID:23298546, DOI:10.1016/j.bbadis.2012.12.013) — `systematic_review_or_meta` / `supports_mechanism`: Modern review confirming uncontrolled coagulation and coagulation-receptor signaling contribute to lung, liver, kidney, and heart fibrosis.
+- [Bulun, 2013, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/24088094/) (PMID:24088094, DOI:10.1056/NEJMra1209993) — `systematic_review_or_meta` / `refutes_phenomenon`: NEJM clinical review establishing progesterone as the primary mitogen for human uterine fibroids.
+- [Joshi et al., 2015, J Thromb Haemost](https://pubmed.ncbi.nlm.nih.gov/25353084/) (PMID:25353084, DOI:10.1111/jth.12770) — `primary_literature` / `qualifies_phenomenon`: Demonstrated PAR-4 and fibrin-platelet alphaIIb-beta3 engagement actually reduce cholestatic liver injury and fibrosis in mice.
+- [Vaglio & Maritati, 2016, J Am Soc Nephrol](https://pubmed.ncbi.nlm.nih.gov/26860343/) (PMID:26860343, DOI:10.1681/ASN.2015101110) — `systematic_review_or_meta` / `refutes_phenomenon`: Establishes idiopathic retroperitoneal fibrosis as an immune-mediated/IgG4-spectrum periaortitis treated with glucocorticoids, immunosuppressants, or rituximab.
 
 ## Peat's Cited Sources
 - [[SRC-2988 - Nadiradze (1989)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[bleeding-clotting-cancer]])
@@ -52,22 +77,22 @@ tags:
 - [[SRC-2985 - Zacharski (2003)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[bleeding-clotting-cancer]])
 - [[SRC-2990 - Zacharski (2003)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[bleeding-clotting-cancer]])
 - [[SRC-2991 - Zacharski (2003)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[bleeding-clotting-cancer]])
-- [[SRC-2342 - Loeb (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
+- [[SRC-2342 - Loeb (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[fats-degeneration3]]) — Bare inline surname reference ('Loeb') with no title, year, or retrievable abstract/full text.
 - [[SRC-2989 - Hans (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[bleeding-clotting-cancer]])
-- [[SRC-2341 - Alejandro (1940)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
+- [[SRC-2341 - Alejandro (1940)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[fats-degeneration3]]) — Bare inline author/year mention without a specific bibliographic citation or retrievable 1940 abstract/full text (and historical structure-activity summaries indicate Lipschutz found 3-keto steroids like progesterone—not 3-hydroxy pregnenolone—possessed strong antifibromatogenic potency in guinea pigs).
 - [[SRC-2344 - Barousse (1978)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
 - [[SRC-2349 - Introzzi (1978)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
 - [[SRC-2350 - Lanari (1978)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
 - [[SRC-2346 - Casadei (1979)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
 - [[SRC-2351 - Lanari (1979)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
 - [[SRC-2817 - Staatz (1980)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[regeneration-degeneration]])
-- [[SRC-2979 - Copley (1983)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[bleeding-clotting-cancer]])
+- [[SRC-2979 - Copley (1983)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[bleeding-clotting-cancer]])
 - [[SRC-2345 - Bilder (1985)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
-- [[SRC-2343 - Barnhill (1987)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
-- [[SRC-2339 - Brown (1989)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
+- [[SRC-2343 - Barnhill (1987)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[fats-degeneration3]]) — Supports a single anecdotal case of refractory retroperitoneal fibromatosis responding to synthetic progestin (medroxyprogesterone acetate), but authors emphasized non-uniform medical responses and primary surgical excision; provides no evidence for estrogen/PLA2/AA etiology, pregnenolone efficacy, or broad cure of systemic organ fibroses.
+- [[SRC-2339 - Brown (1989)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[fats-degeneration3]]) — Directly supports the leaky-vessel -> extravasated fibrin gel -> fibrosis sequence in tumors, wounds, and lung disease, but attributes tumor vessel hyperpermeability to vascular permeability factor (VEGF) secreted by existing tumors to generate stroma/angiogenesis—not to estrogen/arachidonic-acid-driven fibrin initiating tumors or curable by progesterone/pregnenolone.
 - [[SRC-3574 - Hamaguchi (1991)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[leakiness]])
-- [[SRC-2340 - Neubauer (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
-- [[SRC-2338 - Davila (2003)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
+- [[SRC-2340 - Neubauer (1995)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[fats-degeneration3]]) — Supports fibrin/fibronectin forming a 'provisional matrix' via a clotting-like process during CCl4-induced rat liver fibrogenesis, but does not implicate estrogen, PLA2/arachidonic acid, or progesterone/pregnenolone treatment.
+- [[SRC-2338 - Davila (2003)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[fats-degeneration3]]) — Supports that extravasated/injected fibrin acts as a profibrotic inducer (via local TGF-beta1 and myofibroblasts) in rat and human Peyronie's disease plaques, but provides no support for Peat's upstream estrogen/PLA2/arachidonic-acid mechanism, solid tumorigenesis, or progesterone/pregnenolone therapy.
 - [[SRC-2347 - Hermann (2003)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
 - [[SRC-2348 - Horton (2003)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
 - [[SRC-2352 - Staff (2003)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
@@ -165,3 +190,10 @@ tags:
 > Besides minimizing dietary PUFA, other things are known that will reduce the fibrosis associated with injury, inflammation, or aging. Thyroid hormone, progesterone, and carbon dioxide all reduce inflammation while facilitating normal tissue remodeling. Fibrosis of the heart and liver, which are often considered to be unavoidably progressive, can be regressed by thyroid hormone, and various fibroses, including breast, liver, and mesentery, have been regressed by progesterone treatment.
 - *Local mechanism phrasing:* Reduction of inflammation and restoration of normal tissue remodeling.
 - *Attribution note:* Therapeutic fibrosis regression asserted without inline or bibliography citation.
+
+## Verification Search Log
+- `pubmed_search.py`: `(Mercer PF[Author] AND Chambers RC[Author] AND coagulation AND fibrosis AND 2013[dp]) OR (Kopec AK[Author] AND Luyendyk JP[Author] AND fibrin AND liver AND fibrosis)` → Retrieved Mercer & Chambers (2013, PMID 23298546) and Joshi/Kopec et al. (2015, PMID 25353084) on coagulation/fibrin in organ fibrosis.
+- `pubmed_search.py`: `Ishikawa H[Author] AND "Progesterone is essential for maintenance and growth of uterine leiomyoma" AND 2010[dp]` → Retrieved Ishikawa et al. (2010, PMID 20375184) and Bulun (2013, PMID 24088094) proving progesterone drives human uterine fibroids.
+- `pubmed_search.py`: `Vaglio A[Author] AND "Retroperitoneal Fibrosis" AND 2016[dp]` → Retrieved Vaglio & Maritati (2016, PMID 26860343) on immunopathogenesis and standard therapy of idiopathic RPF.
+- `pubmed_search.py`: `Shimizu I[Author] AND "Estrogen" AND "hepatic fibrosis"` → Retrieved Shimizu (2003, PMID 12640729) demonstrating antifibrotic hepatic action of estradiol.
+- `pubmed_search.py`: `Pedram A[Author] AND "Estrogen inhibits cardiac hypertrophy" OR (Pedram A[Author] AND estrogen AND "cardiac fibrosis" AND 2010[dp])` → Retrieved Pedram et al. (2010, PMID 20810711) showing ER-beta prevents cardiac fibrosis.

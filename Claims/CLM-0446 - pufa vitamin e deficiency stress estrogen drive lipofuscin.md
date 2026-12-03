@@ -99,7 +99,7 @@ Lipofuscin's origin from PUFA peroxidation and its modulation by vitamin E and s
 - [[SRC-2264 - Hartroft (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[coconut-oil]])
 - [[SRC-2301 - Hartroft (1967)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
 - [[SRC-1148 - Hartroft (1968)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fishoil]])
-- [[SRC-2267 - Unknown (1986)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[oils-in-context]])
+- [[SRC-2267 - Unknown (1986)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[oils-in-context]])
 - [[SRC-1147 - Allard (1997)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fishoil]])
 
 ## Wording Variants & Adduced Evidence Occurrences

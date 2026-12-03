@@ -4,18 +4,18 @@ claim_id: CLM-0710
 claim_tier: thesis
 claim_type: dietary
 biological_context: mammalian_general
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
+verification_status: verified
+phenomenon_status: refuted
+mechanism_status: wrong_mechanism
+own_source_contradicts: "no"
 own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+evidence_scope: human_rct_or_regulator
+confidence: high
+timing_vs_field: divergent_no_consensus
 first_asserted_date: 1986–2006
 date_precision: date_range
-field_first_primary_year: null
-field_consensus_year: null
+field_first_primary_year: 1947
+field_consensus_year: 2017
 citation_rollup: mixed
 article_count: 5
 cited_source_count: 11
@@ -37,21 +37,48 @@ tags:
 - **Proposed Mechanism:** Highly unsaturated seed oils suppress metabolic rate and mitochondrial energy production so animals fatten rapidly while eating less food, whereas coconut oil increases feed consumption while slowing weight gain.
 - **First Asserted:** `1986–2006` (date_range) — Earliest Wayback verified in alzheimers2 (latest ref: 1995, copyright: 2006, Wayback: 2006-10-31); also asserted in 4 other article(s).
 - **Citation Status:** `mixed` (11 Peat-cited source(s) across 5 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `refuted` | **Mechanism Verdict:** `wrong_mechanism` | **Timing vs. Field:** `divergent_no_consensus`
+- **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
+
+## Verdict Analysis
+### Phenomenon
+Human randomized controlled trials, systematic reviews, and major cardiovascular guidelines directly refute Peat's claim that dietary polyunsaturated seed oils cause rapid fattening/obesity via antithyroid suppression whereas coconut oil cures obesity and prevents heart disease and cancer. In the double-blind human overfeeding RCT LIPOGAIN, overfeeding n-6 PUFA (sunflower oil) vs. saturated fat (palm oil) by +750 kcal/day for 7 weeks caused equal total weight gain, yet SATURATED fat caused markedly more liver fat and twice the visceral fat accumulation, whereas n-6 PUFA produced nearly three-fold greater lean-tissue gain and lowered atherogenic LDL:HDL and ApoB:ApoA1 ratios ([Rosqvist et al., 2014, Diabetes](https://pubmed.ncbi.nlm.nih.gov/24550191/); [Iggman et al., 2014, J Am Heart Assoc](https://pubmed.ncbi.nlm.nih.gov/25319187/)). In a systematic review and meta-analysis of 16 clinical trials, coconut oil significantly raised LDL-cholesterol by +10.47 mg/dL compared with nontropical vegetable oils while producing NO significant improvement in body weight, body fat percentage, waist circumference, C-reactive protein, or glycemia ([Neelakantan et al., 2020, Circulation](https://pubmed.ncbi.nlm.nih.gov/31928080/)); another meta-analysis found at most a clinically trivial -0.75 kg body-weight change with zero significant effect on fat mass or waist circumference ([Swarnamali et al., 2023, Minerva Endocrinol](https://pubmed.ncbi.nlm.nih.gov/34786908/)), while interventional trials showed long-term coconut fat intake worsened insulin resistance (HOMA-IR, P=0.049; [Dhanasekara et al., 2022, Nutr Metab Cardiovasc Dis](https://pubmed.ncbi.nlm.nih.gov/34802850/)). For cardiovascular disease and cancer, both the American Heart Association Presidential Advisory ([Sacks et al., 2017, Circulation](https://pubmed.ncbi.nlm.nih.gov/28620111/)) and the 2020 Cochrane Review of 15 long-term RCTs (56,675 participants; [Hooper et al., 2020, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/32827219/)) show that replacing saturated fat with polyunsaturated vegetable oils reduces combined cardiovascular events by 17–30% with no increase in cancer incidence or cancer mortality. Historically, while 1940s agricultural trials did test the antithyroid drug thiouracil for swine fattening ([Beeson & Andrews, 1947, J Anim Sci](https://pubmed.ncbi.nlm.nih.gov/18932792/); [Muhrer & Warner, 1947, J Anim Sci](https://pubmed.ncbi.nlm.nih.gov/18932804/)), Peat's cited 1946 Encyclopaedia Britannica 'lean pigs' entry (SRC-1582) is unretrievable, and corn-soybean livestock rations dominate for caloric density and amino-acid complementarity rather than antithyroid seed-oil suppression.
+
+### Proposed Mechanism
+Peat's mechanistic premise—that seed-oil PUFAs suppress thyroid function and mitochondrial energy expenditure to fatten mammals on fewer calories while coconut oil stimulates thyroid/metabolism to keep humans lean—is unsupported in human physiology. Although purified C8:0/C10:0 medium-chain triglycerides (MCTs) undergo rapid portal hepatic beta-oxidation and yield modest weight reductions (~0.5 kg to 1.6% vs. LCTs) in human RCT meta-analyses ([Mumme & Stonehouse, 2015, J Acad Nutr Diet](https://pubmed.ncbi.nlm.nih.gov/25636220/); [He et al., 2024, Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/38936302/)), whole coconut oil is dominated by C12:0 lauric acid (~45–50%) plus C14:0/C16:0 saturated fats that are absorbed largely via chylomicrons like long-chain fats, so pure-MCT thermogenic benefits do not translate to whole coconut oil ([Sankararaman & Sferra, 2018, Curr Nutr Rep](https://pubmed.ncbi.nlm.nih.gov/29974400/); [Wallace, 2019, J Am Coll Nutr](https://pubmed.ncbi.nlm.nih.gov/30395784/)). Conversely, overfeeding n-6 PUFA vs. saturated fat in humans does not suppress energy expenditure into greater adiposity—it produces less visceral and hepatic fat than saturated fat ([Rosqvist et al., 2014, Diabetes](https://pubmed.ncbi.nlm.nih.gov/24550191/)).
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `1947` | **Mainstream / Regulatory Consensus:** `2017`
+
+Thiouracil swine fattening studies date to 1947 ([Beeson & Andrews, 1947, J Anim Sci](https://pubmed.ncbi.nlm.nih.gov/18932792/)), and purified MCT thermogenesis was explored in the 1980s, but Peat's 1986–2006 contrarian thesis—that dietary seed-oil PUFAs cause human obesity via antithyroid metabolic suppression while coconut oil cures obesity and prevents heart disease and cancer—was never adopted by clinical nutrition or endocrinology and has been decisively refuted by human overfeeding RCTs, Circulation/Cochrane meta-analyses, and the 2017 AHA Advisory ([Rosqvist et al., 2014, Diabetes](https://pubmed.ncbi.nlm.nih.gov/24550191/); [Sacks et al., 2017, Circulation](https://pubmed.ncbi.nlm.nih.gov/28620111/); [Neelakantan et al., 2020, Circulation](https://pubmed.ncbi.nlm.nih.gov/31928080/); [Hooper et al., 2020, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/32827219/)).
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Beeson & Andrews, 1947, J Anim Sci](https://pubmed.ncbi.nlm.nih.gov/18932792/) (PMID:18932792) — `primary_literature` / `establishes_timeline`: Historical 1947 swine feeding trial documenting experimental thiouracil fattening.
+- [Muhrer & Warner, 1947, J Anim Sci](https://pubmed.ncbi.nlm.nih.gov/18932804/) (PMID:18932804) — `primary_literature` / `establishes_timeline`: 1947 study of thiouracil and protamone on growing swine.
+- [Rosqvist et al., 2014, Diabetes](https://pubmed.ncbi.nlm.nih.gov/24550191/) (PMID:24550191, DOI:10.2337/db13-1622) — `primary_literature` / `refutes_phenomenon`: Double-blind LIPOGAIN overfeeding RCT: overfeeding SFA increased liver and visceral fat (2x) vs. n-6 PUFA, which increased lean tissue (3x).
+- [Iggman et al., 2014, J Am Heart Assoc](https://pubmed.ncbi.nlm.nih.gov/25319187/) (PMID:25319187, DOI:10.1161/JAHA.114.001095) — `primary_literature` / `refutes_phenomenon`: LIPOGAIN cardiometabolic analysis showing n-6 PUFA overfeeding lowered LDL:HDL and ApoB:ApoA1 ratios relative to SFA.
+- [Mumme & Stonehouse, 2015, J Acad Nutr Diet](https://pubmed.ncbi.nlm.nih.gov/25636220/) (PMID:25636220, DOI:10.1016/j.jand.2014.10.022) — `systematic_review_or_meta` / `qualifies_phenomenon`: Meta-analysis of 13 RCTs showing modest (-0.51 kg) weight reduction with purified C8/C10 MCT oil vs. LCTs.
+- [Sacks et al., 2017, Circulation](https://pubmed.ncbi.nlm.nih.gov/28620111/) (PMID:28620111, DOI:10.1161/CIR.0000000000000510) — `regulator_document` / `refutes_phenomenon`: AHA Presidential Advisory concluding replacing saturated fat with polyunsaturated vegetable oils lowers CVD by ~30% and advising against coconut oil.
+- [Sankararaman & Sferra, 2018, Curr Nutr Rep](https://pubmed.ncbi.nlm.nih.gov/29974400/) (PMID:29974400, DOI:10.1007/s13668-018-0230-5) — `primary_literature` / `refutes_mechanism`: Review explaining commercial MCT weight-loss data cannot be generalized to coconut oil, which raises LDL-C.
+- [Wallace, 2019, J Am Coll Nutr](https://pubmed.ncbi.nlm.nih.gov/30395784/) (PMID:30395784, DOI:10.1080/07315724.2018.1497562) — `primary_literature` / `refutes_mechanism`: Review detailing that coconut oil's predominant lauric acid (C12:0) behaves metabolically largely as an LCT.
+- [Neelakantan et al., 2020, Circulation](https://pubmed.ncbi.nlm.nih.gov/31928080/) (PMID:31928080, DOI:10.1161/CIRCULATIONAHA.119.043052) — `systematic_review_or_meta` / `refutes_phenomenon`: Meta-analysis of 16 clinical trials showing coconut oil raises LDL-C (+10.47 mg/dL) vs. nontropical plant oils with no benefit on body weight, body fat, waist circumference, inflammation, or glycemia.
+- [Hooper et al., 2020, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/32827219/) (PMID:32827219, DOI:10.1002/14651858.CD011737.pub3) — `systematic_review_or_meta` / `refutes_phenomenon`: Cochrane meta-analysis of 15 long-term RCTs (n=56,675) showing saturated fat reduction lowers combined CVD events by 17% with no increase in cancer incidence or mortality.
+- [Dhanasekara et al., 2022, Nutr Metab Cardiovasc Dis](https://pubmed.ncbi.nlm.nih.gov/34802850/) (PMID:34802850, DOI:10.1016/j.numecd.2021.09.014) — `systematic_review_or_meta` / `refutes_phenomenon`: Meta-analysis of interventional trials showing long-term coconut fat intake significantly increased insulin resistance (HOMA-IR).
+- [Swarnamali et al., 2023, Minerva Endocrinol](https://pubmed.ncbi.nlm.nih.gov/34786908/) (PMID:34786908, DOI:10.23736/S2724-6507.21.03654-X) — `systematic_review_or_meta` / `qualifies_phenomenon`: Meta-analysis of 9 clinical trials showing trivial -0.75 kg weight difference with coconut oil and zero significant change in fat mass or waist circumference.
+- [He et al., 2024, Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/38936302/) (PMID:38936302, DOI:10.1016/j.clnu.2024.06.016) — `systematic_review_or_meta` / `qualifies_phenomenon`: Meta-analysis confirming pure MCTs modestly reduce weight (-1.62%) whereas mixed medium-long-chain triglycerides do not.
 
 ## Peat's Cited Sources
 - [[SRC-2393 - Unknown (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers2]])
 - [[SRC-2455 - Unknown (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers2]])
 - [[SRC-2453 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers2]])
-- [[SRC-2454 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers2]])
+- [[SRC-2454 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `metadata_only`, fidelity: `pending`, in [[alzheimers2]])
 - [[SRC-1546 - Kouba (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsuitablefats]])
-- [[SRC-1545 - Ga (2001)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsuitablefats]])
-- [[SRC-1544 - Ga (2003)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsuitablefats]])
-- [[SRC-2265 - G (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[coconut-oil]])
-- [[SRC-1582 - Encycl (1946)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturated-oils]])
-- [[SRC-2267 - Unknown (1986)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[oils-in-context]])
-- [[SRC-1583 - B (1991)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturated-oils]])
+- [[SRC-1545 - Ga (2001)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[unsuitablefats]]) — Supports higher carcass lipid content despite lower energy intake in rats fed 15% soybean or fish oil compared with low-fat chow, but lacked any coconut-oil/saturated-fat comparator (confounding high-fat diet with PUFA), showed no excess weight gain with soybean oil alone, and did not evaluate thyroid suppression, metabolic rate, livestock feed history, or human obesity/cancer.
+- [[SRC-1544 - Ga (2003)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[unsuitablefats]]) — Shows fish-oil and soybean+fish-oil 15% fat diets raised rat weight gain and hepatic lipid deposition (and all three fat diets lowered hepatic glycogen), yet notably the 15% soybean oil diet alone did NOT increase body weight gain or liver lipid accumulation over chow, and the study lacked any saturated-fat/coconut-oil comparator and never measured thyroid function or metabolic rate.
+- [[SRC-2265 - G (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[coconut-oil]]) — 1939 Journal of Nutrition full text is paywalled without a PubMed abstract (metadata only); moreover, bibliographic metadata reveals Peat conflated Crile & Quiring's 1939 highland Guatemalan Maya-Quiche study (maize/endemic goiter region) with Yucatan coconut-eating populations.
+- [[SRC-1582 - Encycl (1946)]] (`explicitly_cited`, retrieval: `unretrievable`, fidelity: `unretrievable`, in [[unsaturated-oils]]) — No verifiable entry or page in the 1946 Encyclopaedia Britannica Book of the Year could be retrieved to confirm the lean-pigs coconut oil claim.
+- [[SRC-2267 - Unknown (1986)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[oils-in-context]]) — Embedded ref [77] (Ling et al., 1986, PMID 3950760) supports reduced fat deposition and weight gain in pair-fed rats given purified MCT vs. LCT, but Ling et al. did not test whole coconut oil (predominantly C12 lauric acid), thyroid function, T3 responsiveness, seed-oil antithyroid effects, or human obesity/CVD/cancer.
+- [[SRC-1583 - B (1991)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[unsaturated-oils]]) — The cited Science News 139:268 (1991) news blurb itself was not directly retrievable (metadata only); note that the verified underlying primary Qureshi/Bradlow 1991 AJCN trials (PMID 2012010, 2012015) do corroborate that palm-oil tocotrienol concentrates lowered LDL cholesterol and platelet factor 4, while providing zero evidence on coconut oil, obesity, thyroid function, or pregnenolone-like hormones.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
@@ -131,3 +158,9 @@ tags:
 > The PUFA slowed metabolism, and that effect was good for agriculture.
 - *Local mechanism phrasing:* PUFAs lower basal metabolic rate, improving feed-to-fat conversion in livestock.
 - *Attribution note:* Asserted directly without citation.
+
+## Verification Search Log
+- `pubmed_search.py`: `"coconut oil"[ti] AND ("meta-analysis"[pt] OR "systematic review"[pt])` → Retrieved Neelakantan et al. (2020 Circulation), Dhanasekara et al. (2022), and Swarnamali et al. (2023).
+- `pubmed_search.py`: `(Sacks FM[Author] AND 2017[dp] AND "Dietary Fats and Cardiovascular Disease") OR (Hooper L[Author] AND 2020[dp] AND "saturated fat"[ti])` → Retrieved AHA 2017 Presidential Advisory and 2020 Cochrane saturated fat RCT review.
+- `pubmed_search.py`: `(Rosqvist[Author] AND 2014[dp] AND "Overfeeding polyunsaturated") OR ("medium-chain triglycerides"[ti] AND "meta-analysis"[pt])` → Retrieved LIPOGAIN human overfeeding RCT (Rosqvist/Iggman 2014) and MCT meta-analyses (Mumme 2015, He 2024).
+- `pubmed_search.py`: `(thiouracil[tiab] AND swine[tiab]) OR ("coconut oil"[tiab] AND "lauric acid"[tiab] AND review[pt])` → Retrieved 1947 thiouracil swine papers (Beeson/Muhrer 1947) and Wallace (2019)/Sankararaman (2018) coconut oil reviews.

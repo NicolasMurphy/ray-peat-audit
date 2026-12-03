@@ -24,21 +24,21 @@ tags:
 - **Extracted Canonical Claims:** `15` | **Bibliography Entries:** `35`
 
 ## Claims Asserted in This Article
-- [[CLM-0415 - unsaturated oils pufas inhibit thyroid displace cardiolipi]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0415 - unsaturated oils pufas inhibit thyroid displace cardiolipi]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
 - [[CLM-0422 - protein deficiency increases estrogen exposure]] (`phenomenon: mixed_or_contested`, `mechanism: none_proposed`)
-- [[CLM-0452 - pufa displace t4 vit a from ttr and estrogen from ssbg]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0452 - pufa displace t4 vit a from ttr and estrogen from ssbg]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
 - [[CLM-0525 - estrogen industry pr campaign pricing whi compounding peti]] (`phenomenon: partially_confirmed`, `mechanism: none_proposed`)
-- [[CLM-0661 - hormones act immediately on mitochondria and chromatin not]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0720 - dietary bulk foods raw carrots prevent intestinal estrogen]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0722 - tissue estrogen synthesis and reactivation via aromatase c]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0723 - prenatal early life estrogen pufa radiation imprinting ear]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0732 - estrogenicity universal phenolic and stress response beyon]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0733 - estrogen dominance increases with aging driving degenerati]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0744 - natural and weak estrogens add estrogenic burden full toxi]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0745 - japanese low breast cancer independent of soy urinary phyt]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0746 - tea caffeine anticancer while polyphenols flavonoids suppr]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0747 - all legumes contain estrogenic antithyroid mutagenic carci]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0748 - lignin and fermentable fibers estrogenic pro carcinogenic]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0661 - hormones act immediately on mitochondria and chromatin not]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
+- [[CLM-0720 - dietary bulk foods raw carrots prevent intestinal estrogen]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0722 - tissue estrogen synthesis and reactivation via aromatase c]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0723 - prenatal early life estrogen pufa radiation imprinting ear]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0732 - estrogenicity universal phenolic and stress response beyon]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
+- [[CLM-0733 - estrogen dominance increases with aging driving degenerati]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
+- [[CLM-0744 - natural and weak estrogens add estrogenic burden full toxi]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0745 - japanese low breast cancer independent of soy urinary phyt]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
+- [[CLM-0746 - tea caffeine anticancer while polyphenols flavonoids suppr]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
+- [[CLM-0747 - all legumes contain estrogenic antithyroid mutagenic carci]] (`phenomenon: refuted`, `mechanism: partially_right`)
+- [[CLM-0748 - lignin and fermentable fibers estrogenic pro carcinogenic]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
 
 ## Bibliography
 1. [[SRC-1891 - Petrakis (1996)]] — Petrakis (1996). Stimulatory influence of soy protein isolate on breast secretion in pre- and postmenopausal women. Cancer epidemiology, biomarkers & prevention : a publication of the American Association for Cancer Research, cosponsored by the American Society of Preventive Oncology.

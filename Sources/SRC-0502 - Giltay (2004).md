@@ -34,10 +34,10 @@ tags:
 - **Citation Graph Centrality:** `3` dependent claims (`0` sole-source), listed in `2` article(s)
 
 ## Verified Source Findings
-Giltay et al. (2004, Am J Clin Nutr) compared plasma DHA on rigidly controlled diets (72 men, 103 women) and conducted randomized sex-hormone interventions in transsexual subjects. Women had 15 +/- 4% higher DHA proportions than men (p<0.0005). In male-to-female subjects, oral ethinyl estradiol increased DHA by 42 +/- 8% (p<0.0005), whereas TRANSDERMAL 17beta-estradiol did NOT increase DHA; parenteral testosterone reduced DHA by 22% (p<0.0005) in female-to-male subjects. Authors concluded estrogens raise female DHA likely by upregulating hepatic DHA synthesis from plant precursors to meet fetal brain demand.
+Giltay EJ, Gooren LJ, Toorians AW, Katan MB, Zock PL (2004, Am J Clin Nutr 80(5):1167-1174) showed that women on identical controlled diets had 15% higher plasma DHA than men (p<0.0005), oral ethinyl estradiol (though NOT transdermal 17beta-estradiol) raised DHA by 42% in male-to-female transsexual subjects, and parenteral testosterone reduced DHA by 22% in female-to-male subjects, likely via hepatic upregulation of DHA synthesis for fetal brain development.
 
 ## Dependent Claims
-- [[CLM-0368 - excess tryptophan estrogen pufas drive aging degeneration]] (`bibliography_inferred`, fidelity: `pending`, in [[unsaturatedfats]])
+- [[CLM-0368 - excess tryptophan estrogen pufas drive aging degeneration]] (`bibliography_inferred`, fidelity: `extrapolates`, in [[unsaturatedfats]]) — Supports that women have higher plasma DHA than men and that oral ethinyl estradiol (though NOT transdermal 17beta-estradiol, a key omission by Peat) elevates DHA, but authors frame this as a physiological adaptation supporting fetal neurodevelopment and provide no evidence for PUFA feedback onto estrogen, tryptophan/serotonin interaction, iron accumulation, or accelerated aging.
 - [[CLM-0457 - tissue pufa proportion progressively accumulates with age]] (`explicitly_cited`, fidelity: `pending`, in [[unsaturatedfats]])
 - [[CLM-0458 - estrogen elevates lipolysis dha drives alzheimers dementia]] (`explicitly_cited`, fidelity: `extrapolates`, in [[fats-functions-malfunctions]]) — Supports higher circulating DHA in women than men and elevation by oral ethinyl estradiol, but transdermal 17beta-estradiol failed to raise DHA, authors attribute the effect to hepatic synthesis from ALA rather than stress lipolysis, and the study offers zero evidence linking DHA or estrogen to neurodegeneration or dementia.
 
@@ -47,3 +47,4 @@ Giltay et al. (2004, Am J Clin Nutr) compared plasma DHA on rigidly controlled d
 
 ## Retrieval Search Log
 - `pubmed`: `Pre-embedded PubMed record PMID 15531662` → Verified complete MEDLINE metadata, DOI 10.1093/ajcn/80.5.1167, and full peer-reviewed abstract.
+- `pubmed_search.py`: `--pmids 15531662` → Retrieved complete PubMed abstract and DOI 10.1093/ajcn/80.5.1167.

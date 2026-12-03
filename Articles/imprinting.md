@@ -24,18 +24,18 @@ tags:
 - **Extracted Canonical Claims:** `12` | **Bibliography Entries:** `37`
 
 ## Claims Asserted in This Article
-- [[CLM-0572 - stress nutrition aging dna histone methylation disease sil]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0723 - prenatal early life estrogen pufa radiation imprinting ear]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0738 - prenatal progesterone enlarges cortex estrogen shrinks her]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0754 - environmental estrogenic pollutants synergize cause wildli]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0823 - cell water phase transitions and structural binding as epi]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0824 - directed mutations rna reverse flow and stress mobilized g]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0879 - weismann and morgan neo darwinism suppressed regeneration]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0880 - adult organs and oocytes undergo continuous streaming rege]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0907 - stress and toxins activate endogenous retroviruses causing]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0930 - estrogen linked to heat shock stress proteins opposed by p]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-1036 - non genetic environmental causation of chronic and congeni]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-1045 - progesterone thyroid co2 universal structural energetic pr]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0572 - stress nutrition aging dna histone methylation disease sil]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
+- [[CLM-0723 - prenatal early life estrogen pufa radiation imprinting ear]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0738 - prenatal progesterone enlarges cortex estrogen shrinks her]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
+- [[CLM-0754 - environmental estrogenic pollutants synergize cause wildli]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0823 - cell water phase transitions and structural binding as epi]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0824 - directed mutations rna reverse flow and stress mobilized g]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0879 - weismann and morgan neo darwinism suppressed regeneration]] (`phenomenon: partially_confirmed`, `mechanism: none_proposed`)
+- [[CLM-0880 - adult organs and oocytes undergo continuous streaming rege]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
+- [[CLM-0907 - stress and toxins activate endogenous retroviruses causing]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
+- [[CLM-0930 - estrogen linked to heat shock stress proteins opposed by p]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
+- [[CLM-1036 - non genetic environmental causation of chronic and congeni]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-1045 - progesterone thyroid co2 universal structural energetic pr]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
 
 ## Bibliography
 1. [[SRC-4142 - Unknown (1998)]] — Unknown (1998). Taruscio D, et al., Human endogenous retroviruses and environmental endocrine disrupters: a connection worth exploring? Teratology. 1998 Aug.

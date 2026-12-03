@@ -24,22 +24,22 @@ tags:
 - **Extracted Canonical Claims:** `16` | **Bibliography Entries:** `30`
 
 ## Claims Asserted in This Article
-- [[CLM-0473 - radiation surgery chemo imaging trigger pro tumor cascades]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0537 - low dietary calcium worsens soft tissue calcification and]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0544 - co2 and bicarbonate antagonize pth and promote bone format]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0548 - adequate animal protein lowers pth and prevents osteoporos]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0549 - vitamins k e a regulate calcium metabolism and prevent ost]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0578 - hypothyroidism lowers co2 and estrogen causes respiratory]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0606 - osteoporosis caused by estrogen exposure not deficiency]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0609 - t4 only therapy and high tsh bone protection dogma misinte]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0624 - pufas mufas free fatty acids inflammatory mediators promot]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0473 - radiation surgery chemo imaging trigger pro tumor cascades]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0537 - low dietary calcium worsens soft tissue calcification and]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0544 - co2 and bicarbonate antagonize pth and promote bone format]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
+- [[CLM-0548 - adequate animal protein lowers pth and prevents osteoporos]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0549 - vitamins k e a regulate calcium metabolism and prevent ost]] (`phenomenon: partially_confirmed`, `mechanism: none_proposed`)
+- [[CLM-0578 - hypothyroidism lowers co2 and estrogen causes respiratory]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
+- [[CLM-0606 - osteoporosis caused by estrogen exposure not deficiency]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
+- [[CLM-0609 - t4 only therapy and high tsh bone protection dogma misinte]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
+- [[CLM-0624 - pufas mufas free fatty acids inflammatory mediators promot]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
 - [[CLM-0718 - cancer mortality decline and cure rates artifacts of age r]] (`phenomenon: refuted`, `mechanism: none_proposed`)
-- [[CLM-0767 - secular increase in age adjusted osteoporosis fractures an]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0768 - xray bone densitometry unreliable confounded by fat water]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0769 - quantitative ultrasound superior to xray for bone assessme]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0770 - us government aec suppressed radiation hazards causing mil]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0771 - excess fluoride increases bone fracture risk]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0772 - insulin anabolic for bone explaining lower fracture risk i]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0767 - secular increase in age adjusted osteoporosis fractures an]] (`phenomenon: partially_confirmed`, `mechanism: none_proposed`)
+- [[CLM-0768 - xray bone densitometry unreliable confounded by fat water]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0769 - quantitative ultrasound superior to xray for bone assessme]] (`phenomenon: partially_confirmed`, `mechanism: none_proposed`)
+- [[CLM-0770 - us government aec suppressed radiation hazards causing mil]] (`phenomenon: partially_confirmed`, `mechanism: none_proposed`)
+- [[CLM-0771 - excess fluoride increases bone fracture risk]] (`phenomenon: partially_confirmed`, `mechanism: none_proposed`)
+- [[CLM-0772 - insulin anabolic for bone explaining lower fracture risk i]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
 
 ## Bibliography
 1. [[SRC-1992 - Unknown (1996)]] — Unknown (1996). 1. Proc Assoc Am Physicians 1996 Mar;108(2):155-64 Potential mechanism of estrogen-mediated decrease in bone formation: estrogen increases p.

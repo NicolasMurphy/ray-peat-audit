@@ -4,18 +4,18 @@ claim_id: CLM-0728
 claim_tier: thesis
 claim_type: mechanistic
 biological_context: mammalian_general
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
+verification_status: verified
+phenomenon_status: partially_confirmed
+mechanism_status: partially_right
+own_source_contradicts: "no"
 own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+evidence_scope: human_observational
+confidence: high
+timing_vs_field: citing_established
 first_asserted_date: 2013–2015
 date_precision: date_range
-field_first_primary_year: null
-field_consensus_year: null
+field_first_primary_year: 1975
+field_consensus_year: 2009
 citation_rollup: mixed
 article_count: 2
 cited_source_count: 12
@@ -34,21 +34,48 @@ tags:
 - **Proposed Mechanism:** Chronic inflammation, aging, foreign-body isolation, radiation, estrogen, and oxidized PUFAs increase collagen deposition and enzymatic/oxidative cross-linking (blocking macrophage clearance); cells migrate onto stiffer cross-linked collagen (durotaxis) and exert continuous energy-costly isotonic contraction, consuming oxygen and generating lactic acid, which reciprocally induces more collagen, angiogenesis, lysyl oxidase cross-linking, rigid capillary-plugging metastatic cells, and calcification.
 - **First Asserted:** `2013–2015` (date_range) — Earliest Wayback verified in the-cancer-matrix (latest ref: 2013, copyright: 2006, Wayback: 2015-10-05); also asserted in 1 other article(s).
 - **Citation Status:** `mixed` (12 Peat-cited source(s) across 2 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `partially_right` | **Timing vs. Field:** `citing_established`
+- **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
+
+## Verdict Analysis
+### Phenomenon
+Peat's mechanobiology synthesis accurately captures an important real paradigm in cancer and cardiac fibrosis—that extracellular matrix (ECM) collagen deposition, lysyl oxidase (LOX) cross-linking, and tissue stiffening drive tumor invasion, durotaxis, higher cellular traction forces, and cardiac diastolic stiffness—while making two major empirical claims that primary dermatology and cancer biophysics directly refute. Confirmed elements: solid tumors exhibit pronounced collagen cross-linking and ECM stiffening, which promotes focal-adhesion signaling, elevated cellular traction stresses, and malignant invasion, and inhibiting LOX-mediated collagen cross-linking suppresses tumor stiffness, incidence, and invasiveness ([Huang & Ingber, 2005, Cancer Cell](https://pubmed.ncbi.nlm.nih.gov/16169461/); [Levental et al., 2009, Cell](https://pubmed.ncbi.nlm.nih.gov/19931152/); [Kraning-Rush et al., 2012, PLoS One](https://pubmed.ncbi.nlm.nih.gov/22389710/); [Farhat et al., 2021, Gastrointest Tumors](https://pubmed.ncbi.nlm.nih.gov/34568293/)). Likewise, myocardial interstitial collagen accumulation and cross-linking genuinely increase in the aging heart ([de Souza, 2002, Biogerontology](https://pubmed.ncbi.nlm.nih.gov/12510171/); [Horn & Trafford, 2016, J Mol Cell Cardiol](https://pubmed.ncbi.nlm.nih.gov/26578393/)), and radiotherapy increases cross-linked type I collagen in irradiated skin ([Sassi et al., 2001, Radiother Oncol](https://pubmed.ncbi.nlm.nih.gov/11230894/)). Refuted elements: (1) Peat's assertion that collagen accumulates with aging in skin (dismissing dermal collagen loss as plastic-surgery myth) is directly contradicted by quantitative human skin biopsies showing dermal collagen content and type I/III procollagen synthesis progressively DECREASE with chronological age ([Shuster et al., 1975, Br J Dermatol](https://pubmed.ncbi.nlm.nih.gov/1220811/); [Varani et al., 2006, Am J Pathol](https://pubmed.ncbi.nlm.nih.gov/16723701/)); collagen change with aging is organ-specific (accumulating in fibrotic heart/vessels/tumors while declining in aged skin). (2) Peat's claim that metastatic circulating cancer cells are stiffer/more rigid and plug capillaries is inverted by single-cell cancer nanomechanics: atomic force microscopy and magnetic-tweezer assays on human patient tumor cells prove highly metastatic cancer cells are paradoxically >80% SOFTER (5-fold less stiff) than benign or weakly invasive cells, and artificially stiffening cancer cells actually REDUCES invasiveness ([Cross et al., 2008, Nanotechnology](https://pubmed.ncbi.nlm.nih.gov/21832563/); [Swaminathan et al., 2011, Cancer Res](https://pubmed.ncbi.nlm.nih.gov/21642375/); [Alibert et al., 2017, Biol Cell](https://pubmed.ncbi.nlm.nih.gov/28244605/)).
+
+### Proposed Mechanism
+Peat's mechanism is partially right on ECM collagen cross-linking (LOX), substrate-stiffness-driven traction stresses, radiation-induced cross-linking, and the protective caveat of carcinogen encapsulation ([Levental et al., 2009, Cell](https://pubmed.ncbi.nlm.nih.gov/19931152/); [Kraning-Rush et al., 2012, PLoS One](https://pubmed.ncbi.nlm.nih.gov/22389710/); [Sassi et al., 2001, Radiother Oncol](https://pubmed.ncbi.nlm.nih.gov/11230894/)). However, mainstream mechanobiology proves matrix stiffness promotes malignancy primarily via integrin clustering, focal adhesion kinase (FAK), Rho/ROCK contractility, PI3K/ERK, and endothelial CCN1/beta-catenin mechanotransduction ([Huang & Ingber, 2005, Cancer Cell](https://pubmed.ncbi.nlm.nih.gov/16169461/); [Levental et al., 2009, Cell](https://pubmed.ncbi.nlm.nih.gov/19931152/); [Reid et al., 2017, EMBO J](https://pubmed.ncbi.nlm.nih.gov/28694244/)), rather than Peat's unestablished bioenergetic loop wherein isotonic cell contraction exhausts oxygen and generates lactic acid as the universal upstream driver of collagen cross-linking and calcification. Moreover, Peat's capillary-plugging metastasis mechanism (rigid circulating tumor cells) is directly contradicted by evidence that invasive metastatic cells soften to deform through basement membranes and microvasculature ([Swaminathan et al., 2011, Cancer Res](https://pubmed.ncbi.nlm.nih.gov/21642375/); [Alibert et al., 2017, Biol Cell](https://pubmed.ncbi.nlm.nih.gov/28244605/)).
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `1975` | **Mainstream / Regulatory Consensus:** `2009`
+
+Peat's 2013–2015 the-cancer-matrix essay (Wayback 2015-10-05) explicitly synthesized already-established 2001–2013 mechanobiology papers ([Sassi et al., 2001, Radiother Oncol](https://pubmed.ncbi.nlm.nih.gov/11230894/); [Huang & Ingber, 2005, Cancer Cell](https://pubmed.ncbi.nlm.nih.gov/16169461/); [Kraning-Rush et al., 2012, PLoS One](https://pubmed.ncbi.nlm.nih.gov/22389710/)) years after [Levental et al., 2009, Cell](https://pubmed.ncbi.nlm.nih.gov/19931152/) had already cemented LOX-driven ECM collagen cross-linking and stiffening as a mainstream oncology paradigm. At the same time, his claims of skin collagen accumulation and rigid metastatic cells ran directly behind established findings from [Shuster et al., 1975, Br J Dermatol](https://pubmed.ncbi.nlm.nih.gov/1220811/), [Varani et al., 2006, Am J Pathol](https://pubmed.ncbi.nlm.nih.gov/16723701/), [Cross et al., 2008, Nanotechnology](https://pubmed.ncbi.nlm.nih.gov/21832563/), and [Swaminathan et al., 2011, Cancer Res](https://pubmed.ncbi.nlm.nih.gov/21642375/).
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Shuster et al., 1975, Br J Dermatol](https://pubmed.ncbi.nlm.nih.gov/1220811/) (PMID:1220811, DOI:10.1111/j.1365-2133.1975.tb05113.x) — `primary_literature` / `refutes_phenomenon`: Classic human quantitative dermatology proving dermal skin collagen content progressively decreases with age.
+- [Sassi et al., 2001, Radiother Oncol](https://pubmed.ncbi.nlm.nih.gov/11230894/) (PMID:11230894, DOI:10.1016/s0167-8140(00)00253-x) — `primary_literature` / `supports_phenomenon`: Demonstrated radiotherapy increases type I collagen turnover and HHL cross-linked collagen accumulation in human breast-cancer patients' skin.
+- [de Souza, 2002, Biogerontology](https://pubmed.ncbi.nlm.nih.gov/12510171/) (PMID:12510171, DOI:10.1023/a:1021312027486) — `systematic_review_or_meta` / `supports_phenomenon`: Reviews myocardial fibrillar collagen accumulation and cross-linking with cardiac aging.
+- [Huang & Ingber, 2005, Cancer Cell](https://pubmed.ncbi.nlm.nih.gov/16169461/) (PMID:16169461, DOI:10.1016/j.ccr.2005.08.009) — `systematic_review_or_meta` / `supports_mechanism`: Established the ECM stiffness–integrin–Rho/ERK positive mechanical feedback loop in malignant transformation.
+- [Varani et al., 2006, Am J Pathol](https://pubmed.ncbi.nlm.nih.gov/16723701/) (PMID:16723701, DOI:10.2353/ajpath.2006.051302) — `primary_literature` / `refutes_phenomenon`: Demonstrated chronologically aged human skin exhibits reduced type I and III collagen synthesis and fibroblast mechanical stimulation, refuting dermal collagen accumulation with aging.
+- [Cross et al., 2008, Nanotechnology](https://pubmed.ncbi.nlm.nih.gov/21832563/) (PMID:21832563, DOI:10.1088/0957-4484/19/38/384003) — `primary_literature` / `refutes_phenomenon`: AFM nanomechanics on human patient effusion cells proving metastatic cancer cells are >80% softer than benign cells.
+- [Levental et al., 2009, Cell](https://pubmed.ncbi.nlm.nih.gov/19931152/) (PMID:19931152, DOI:10.1016/j.cell.2009.10.027) — `primary_literature` / `supports_phenomenon`: Landmark study proving LOX-mediated collagen cross-linking stiffens tumor ECM, enhances integrin/PI3K signaling and invasion, and LOX inhibition suppresses malignancy.
+- [Swaminathan et al., 2011, Cancer Res](https://pubmed.ncbi.nlm.nih.gov/21642375/) (PMID:21642375, DOI:10.1158/0008-5472.CAN-11-0247) — `primary_literature` / `refutes_mechanism`: Proved cancer cell stiffness inversely correlates with invasion (most invasive cells 5x softer) and stiffening cells reduces invasiveness.
+- [Kraning-Rush et al., 2012, PLoS One](https://pubmed.ncbi.nlm.nih.gov/22389710/) (PMID:22389710, DOI:10.1371/journal.pone.0032572) — `primary_literature` / `supports_phenomenon`: Demonstrated increased matrix stiffness and collagen density elevate cellular traction forces, especially in metastatic breast, prostate, and lung cancer cells.
+- [Horn & Trafford, 2016, J Mol Cell Cardiol](https://pubmed.ncbi.nlm.nih.gov/26578393/) (PMID:26578393, DOI:10.1016/j.yjmcc.2015.11.005) — `systematic_review_or_meta` / `supports_phenomenon`: Reviews age-related cardiac ECM fibrotic remodeling and collagen cross-linking contributing to heart failure.
+- [Reid et al., 2017, EMBO J](https://pubmed.ncbi.nlm.nih.gov/28694244/) (PMID:28694244, DOI:10.15252/embj.201694912) — `primary_literature` / `qualifies_phenomenon`: Shows tumor matrix stiffness promotes metastatic intravasation via stiffness-induced endothelial CCN1 and beta-catenin signaling.
+- [Alibert et al., 2017, Biol Cell](https://pubmed.ncbi.nlm.nih.gov/28244605/) (PMID:28244605, DOI:10.1111/boc.201600078) — `systematic_review_or_meta` / `refutes_mechanism`: Review resolving the tissue-vs-cell stiffness paradox: solid tumors have stiff ECM stroma while individual metastatic cancer cells are softer and more deformable.
+- [Farhat et al., 2021, Gastrointest Tumors](https://pubmed.ncbi.nlm.nih.gov/34568293/) (PMID:34568293, DOI:10.1159/000511244) — `systematic_review_or_meta` / `supports_phenomenon`: Reviews LOX-catalyzed ECM collagen cross-linking and stiffening as drivers of gastrointestinal cancer invasion and progression.
 
 ## Peat's Cited Sources
-- [[SRC-1726 - Hans (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[the-cancer-matrix]])
+- [[SRC-1726 - Hans (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[the-cancer-matrix]]) — Matches Selye's 1959 Nature note (PMID 14444792) which has no PubMed abstract or retrieved full text (metadata_only); Peat's detailed claims regarding periodic lymph-fluid renewal preserving filament youthfulness could not be verified from the original paper.
 - [[SRC-1728 - Miyaji (1997)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[the-cancer-matrix]])
 - [[SRC-2746 - Mishra (1997)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
-- [[SRC-1724 - Sassi (2001)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[the-cancer-matrix]])
-- [[SRC-1723 - Huang (2005)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[the-cancer-matrix]])
-- [[SRC-1722 - Zimin (2010)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[the-cancer-matrix]])
+- [[SRC-1724 - Sassi (2001)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[the-cancer-matrix]]) — Supports Peat's citation that radiotherapy increases type I collagen synthesis, cross-linking (HHL), and accumulation of cross-linked collagen in human skin, while slightly overstating 'slows its removal' since Sassi et al. actually found overall type I collagen degradation/turnover increased alongside synthesis (though MMP-2/TIMP-2 declined).
+- [[SRC-1723 - Huang (2005)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `supports`, in [[the-cancer-matrix]]) — Directly supports Peat's explicit citations on palpable tumor stiffness and stiff ECM stimulating cellular contractility and mechanical positive feedback (though Huang & Ingber attribute the feedback loop to integrin–ERK–Rho mechanotransduction rather than Peat's downstream lactic-acid/hypoxia cascade).
+- [[SRC-1722 - Zimin (2010)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[the-cancer-matrix]]) — Supports Peat's specific reference that connective-tissue collagen content was higher in surgical cancer patients than non-tumor controls, though Peat extrapolates a localized surgical hernia biopsy to 'total body collagen content' accumulating with aging and predisposing the whole body to carcinogenesis.
 - [[SRC-1731 - Tan (2010)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[the-cancer-matrix]])
 - [[SRC-1730 - Lee (2011)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[the-cancer-matrix]])
 - [[SRC-2745 - Eldred (2011)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
-- [[SRC-1727 - Kraning-Rush (2012)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[the-cancer-matrix]])
-- [[SRC-1725 - Zhang (2013)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[the-cancer-matrix]])
+- [[SRC-1727 - Kraning-Rush (2012)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `supports`, in [[the-cancer-matrix]]) — Directly supports Peat's sub-claim that stiffer, denser collagen matrices increase cellular contractile traction stresses, especially in metastatic cells (though it does not test lactic acid generation or rigid capillary plugging).
+- [[SRC-1725 - Zhang (2013)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `supports`, in [[the-cancer-matrix]]) — Accurately cited by Peat specifically for the protective-encapsulation caveat ('this collagen reaction can be protective, by isolating the irritant toxin (Zhang, et al., 2013)'), even though Zhang's core finding—that collagenase destruction of the fibrous capsule induces rapid tumor development—qualifies Peat's broader collagen-drives-carcinogenesis thesis.
 - [[SRC-1729 - Vincent (2013)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[the-cancer-matrix]])
 
 ## Wording Variants & Adduced Evidence Occurrences
@@ -88,3 +115,9 @@ tags:
 > The increased energy cost of this "isotonic contraction" of the cell filaments requires more energy to sustain, and will tend to create lactic acid, the way intense muscle contraction does, while consuming oxygen at a higher rate. The increased lactic acid and decreased oxygen availability stimulate the synthesis of more collagen, the growth of new blood vessels, expression of enzymes for increasing the stiffness of the collagen, and other processes associated with inflammation, aging, and cancer. Blocking even one of these processes, the lysyl oxidase cross-linking enzyme, can reduce the invasiveness of a cancer (Lee, et al., 2011). Some observations (Tan, et al., 2010) show that the circulating cells of metastatic cancer are more rigid than other cells, which would increase the likelihood that they will block capillaries, creating oxygen-deprived nests of collagen-secreting cells.
 - *Local mechanism phrasing:* Isotonic filament contraction consumes oxygen and generates lactate, inducing further collagen, angiogenesis, and LOX cross-linking; rigid circulating tumor cells lodge in capillaries to form hypoxic collagen-secreting metastatic nests.
 - *Attribution note:* Explicitly cites Lee et al. (2011, ref 16) and Tan et al. (2010, ref 29).
+
+## Verification Search Log
+- `pubmed_search.py`: `(Levental[au] AND Weaver[au] AND 2009[dp] AND Cell[ta]) OR ("lysyl oxidase"[ti] AND stiffness[tiab] AND metastasis[tiab] AND review[pt])` → Retrieved Levental et al. 2009 Cell and Farhat et al. 2021 confirming LOX collagen cross-linking drives tumor stiffness and invasion.
+- `pubmed_search.py`: `(Shuster[au] AND "Br J Dermatol"[ta] AND 1975[dp] AND collagen) OR (Varani[au] AND "Am J Pathol"[ta] AND 2006[dp] AND collagen)` → Retrieved Shuster 1975 and Varani 2006 proving chronological dermal collagen loss with aging.
+- `pubmed_search.py`: `(collagen[ti] AND aging[ti] AND (myocardial[ti] OR cardiac[ti] OR heart[ti])) AND (cross-linking[tiab] OR fibrosis[tiab]) AND review[pt]` → Retrieved de Souza 2002 and Horn & Trafford 2016 confirming myocardial collagen accumulation and cross-linking with aging.
+- `pubmed_search.py`: `("cancer cells"[ti] OR "metastatic"[ti]) AND (stiffness[ti] OR deformability[ti] OR "softer"[tiab] OR nanomechanical[ti]) AND (Cross[au] OR Swaminathan[au] OR review[pt])` → Retrieved Alibert 2017, Swaminathan 2011, and Cross 2008 proving individual metastatic cancer cells are softer, not more rigid.

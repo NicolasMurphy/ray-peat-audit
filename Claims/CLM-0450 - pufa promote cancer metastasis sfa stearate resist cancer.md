@@ -4,18 +4,18 @@ claim_id: CLM-0450
 claim_tier: thesis
 claim_type: physiological
 biological_context: mammalian_general
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
+verification_status: verified
+phenomenon_status: partially_confirmed
+mechanism_status: partially_right
+own_source_contradicts: "no"
 own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+evidence_scope: human_rct_or_regulator
+confidence: high
+timing_vs_field: divergent_no_consensus
 first_asserted_date: 1986–2006
 date_precision: date_range
-field_first_primary_year: null
-field_consensus_year: null
+field_first_primary_year: 1984
+field_consensus_year: 2020
 citation_rollup: mixed
 article_count: 13
 cited_source_count: 55
@@ -45,17 +45,41 @@ tags:
 - **Proposed Mechanism:** Unsaturated fatty acids alter cytoskeletal mechanics and cell motility/invasiveness, stimulate growth and aerobic glycolysis, and lower tissue SFA:PUFA ratios, whereas stearic acid and saturated fats restrain tumor invasion, glycolysis, and spontaneous tumorigenesis.
 - **First Asserted:** `1986–2006` (date_range) — Earliest Wayback verified in breastcancer (latest ref: 2001, copyright: 2006, Wayback: 2006-06-07); also asserted in 12 other article(s).
 - **Citation Status:** `mixed` (55 Peat-cited source(s) across 13 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `partially_right` | **Timing vs. Field:** `divergent_no_consensus`
+- **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
+
+## Verdict Analysis
+### Phenomenon
+Specific experimental animal and in vitro phenomena in this claim are real: in DMBA-induced rat mammary carcinogenesis, tumor yield increases proportionately with dietary linoleic acid from 0.5% up to a ~4% plateau ([Ip et al., 1985, Cancer Res](https://pubmed.ncbi.nlm.nih.gov/3921234/)), a high-stearic-acid diet delayed spontaneous mammary adenocarcinoma onset in A/ST mice by 3 months ([Bennett, 1984, Int J Cancer](https://pubmed.ncbi.nlm.nih.gov/6490204/)), and 0.3 mM stearate inhibited human fibrosarcoma ECM invasion in vitro ([Singh et al., 1995, Invasion Metastasis](https://pubmed.ncbi.nlm.nih.gov/8621270/)). However, Peat's sweeping clinical generalization—that dietary omega-6 and omega-3 PUFAs promote human cancer/metastasis while dietary saturated fats confer cancer resistance—is refuted by large-scale human randomized trials and meta-analyses: a Cochrane systematic review of 47 RCTs (108,194 participants, >=12 months) found increasing long-chain omega-3 PUFAs had little or no effect on cancer diagnosis (RR 1.02, 95% CI 0.98–1.07), cancer death (RR 0.97, 0.90–1.06), or breast cancer (RR 1.03, 0.89–1.20), with only a slight imprecise signal for very high total PUFA (RR 1.19, 0.99–1.42; cancer death RR 1.10, 0.48–2.49; [Hanson et al., 2020, Br J Cancer](https://pubmed.ncbi.nlm.nih.gov/32114592/)); the VITAL RCT (n=25,871) confirmed null effects of marine n-3 on invasive cancer (HR 1.03, p=0.56) and cancer mortality (HR 0.97; [Manson et al. (VITAL), 2019, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/30415637/)); a meta-analysis of 21 prospective cohorts (883,585 women) actually associated higher marine n-3 PUFA with 14% LOWER breast cancer risk (RR 0.86, 0.78–0.94; [Zheng et al., 2013, BMJ](https://pubmed.ncbi.nlm.nih.gov/23814120/)); and the 2020 Cochrane saturated-fat reduction review (~59,000 participants) found reducing saturated fat had no harmful effect on cancer diagnoses or mortality ([Hooper et al., 2020, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/32428300/)). Notably, Peat's own cited [Bougnoux et al., 1992, Breast Cancer Res Treat](https://pubmed.ncbi.nlm.nih.gov/1571571/) reported that LOW tumor phosphatidylethanolamine PUFAs predicted HIGH early visceral metastasis risk, and Peat misrepresented [Hawley & Gordon, 1976, Lab Invest](https://pubmed.ncbi.nlm.nih.gov/175217/) (which studied healthy human neutrophils, not cancer, and found saturated palmitic acid damaged them).
+
+### Proposed Mechanism
+Peat's mechanism is partially right in that stearate specifically disrupts beta-1 integrin/vinculin focal adhesions to inhibit tumor cell laminin invasion in vitro ([Singh et al., 1995, Invasion Metastasis](https://pubmed.ncbi.nlm.nih.gov/8621270/)) and dietary linoleate facilitates rodent DMBA mammary tumorigenesis ([Ip et al., 1985, Cancer Res](https://pubmed.ncbi.nlm.nih.gov/3921234/)). However, three major mechanistic claims fail: (1) anti-invasion is NOT a general property of saturated fat—[Singh et al., 1995, Invasion Metastasis](https://pubmed.ncbi.nlm.nih.gov/8621270/) explicitly showed saturated myristate (C14:0) and palmitate (C16:0) had NO effect on tumor invasion; (2) reduced tumor or erythrocyte stearic-to-oleic ratios ([Bougnoux et al., 1992, Breast Cancer Res Treat](https://pubmed.ncbi.nlm.nih.gov/1571571/)) reflect oncogenic upregulation of stearoyl-CoA desaturase-1 (SCD1)—which converts endogenous SFAs into monounsaturated oleic acid—rather than dietary PUFA overload, and dietary stearic acid in [Bennett, 1984, Int J Cancer](https://pubmed.ncbi.nlm.nih.gov/6490204/) did NOT increase tissue stearic acid proportions ([Tracz-Gaszewska & Dobrzyn, 2019, Cancers](https://pubmed.ncbi.nlm.nih.gov/31284458/)); and (3) no primary evidence establishes that dietary saturated fats broadly suppress the Warburg effect/aerobic glycolysis in human tumors.
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `1984` | **Mainstream / Regulatory Consensus:** `2020`
+
+Rodent linoleic-acid mammary promotion ([Ip et al., 1985, Cancer Res](https://pubmed.ncbi.nlm.nih.gov/3921234/)), mouse stearic-acid tumor latency delay ([Bennett, 1984, Int J Cancer](https://pubmed.ncbi.nlm.nih.gov/6490204/)), and in vitro stearate anti-invasion ([Singh et al., 1995, Invasion Metastasis](https://pubmed.ncbi.nlm.nih.gov/8621270/)) all preceded Peat's 1986–2006 articles. However, Peat's overarching claim that both n-6 and n-3 PUFAs drive human cancer while dietary saturated fats confer cancer resistance has never been adopted by clinical oncology and was largely refuted by subsequent large-scale RCT meta-analyses ([Hanson et al., 2020, Br J Cancer](https://pubmed.ncbi.nlm.nih.gov/32114592/); [Hooper et al., 2020, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/32428300/)).
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Hawley & Gordon, 1976, Lab Invest](https://pubmed.ncbi.nlm.nih.gov/175217/) (PMID:175217) — `primary_literature` / `context`: Peat-cited paper misrepresented as cancer-resistance evidence; actually studied healthy human neutrophils and found saturated palmitic acid damaged chemotaxis and ultrastructure.
+- [Bennett, 1984, Int J Cancer](https://pubmed.ncbi.nlm.nih.gov/6490204/) (PMID:6490204, DOI:10.1002/ijc.2910340416) — `primary_literature` / `supports_phenomenon`: Peat-cited study showing 15% stearic-acid diet delayed spontaneous mouse mammary tumor latency by 3 months without increasing tissue stearic acid proportions.
+- [Ip et al., 1985, Cancer Res](https://pubmed.ncbi.nlm.nih.gov/3921234/) (PMID:3921234) — `primary_literature` / `supports_phenomenon`: Demonstrates DMBA-induced rat mammary tumorigenesis increases with dietary linoleate from 0.5% to ~4.4% then plateaus.
+- [Bougnoux et al., 1992, Breast Cancer Res Treat](https://pubmed.ncbi.nlm.nih.gov/1571571/) (PMID:1571571, DOI:10.1007/BF01834624) — `primary_literature` / `qualifies_phenomenon`: Peat-cited breast cancer study showing low tumor PC stearic acid predicted metastasis, while noting the authors' prior study found LOW tumor PE PUFAs predicted HIGH early visceral metastasis.
+- [Singh et al., 1995, Invasion Metastasis](https://pubmed.ncbi.nlm.nih.gov/8621270/) (PMID:8621270) — `primary_literature` / `supports_mechanism`: Peat-cited in vitro assay showing 0.3 mM stearate inhibited HT-1080 laminin adhesion/invasion via beta-1 integrin, whereas saturated myristate and palmitate had no effect.
+- [Zheng et al., 2013, BMJ](https://pubmed.ncbi.nlm.nih.gov/23814120/) (PMID:23814120, DOI:10.1136/bmj.f3706) — `systematic_review_or_meta` / `refutes_phenomenon`: BMJ meta-analysis of 21 prospective cohorts (883,585 women) finding higher marine n-3 PUFA intake associated with 14% lower breast cancer risk (RR 0.86).
+- [Manson et al. (VITAL), 2019, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/30415637/) (PMID:30415637, DOI:10.1056/NEJMoa1811403) — `primary_literature` / `refutes_phenomenon`: VITAL placebo-controlled RCT (n=25,871, 5.3 yr) showing 1 g/day marine n-3 did not increase invasive cancer (HR 1.03, p=0.56) or cancer death (HR 0.97).
+- [Tracz-Gaszewska & Dobrzyn, 2019, Cancers](https://pubmed.ncbi.nlm.nih.gov/31284458/) (PMID:31284458, DOI:10.3390/cancers11070948) — `primary_literature` / `refutes_mechanism`: Reviews that low tumor SFA:MUFA ratios stem from oncogenic SCD1 upregulation converting endogenous SFAs to MUFAs rather than dietary PUFA excess.
+- [Hanson et al., 2020, Br J Cancer](https://pubmed.ncbi.nlm.nih.gov/32114592/) (PMID:32114592, DOI:10.1038/s41416-020-0761-6) — `systematic_review_or_meta` / `refutes_phenomenon`: Cochrane meta-analysis of 47 RCTs (108,194 participants) showing LCn3 has no effect on cancer incidence/death/breast cancer and total PUFA has at most a slight imprecise signal at high doses.
+- [Hooper et al., 2020, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/32428300/) (PMID:32428300, DOI:10.1002/14651858.CD011737.pub2) — `systematic_review_or_meta` / `refutes_phenomenon`: Cochrane SFA-reduction review (~59,000 RCT participants) finding no excess cancer diagnoses or mortality when replacing saturated fat with PUFA/carbohydrate.
 
 ## Peat's Cited Sources
 - [[SRC-0588 - Theise (1966)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cancer-disorder-energy]])
 - [[SRC-0587 - Ne (1967)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cancer-disorder-energy]])
 - [[SRC-1164 - Young (1989)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[fishoil]])
 - [[SRC-1699 - Beardshall (1989)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cancer-progesterone]])
-- [[SRC-0472 - Persad (1990)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cancer-progesterone]])
+- [[SRC-0472 - Persad (1990)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[cancer-progesterone]]) — Supports the observational correlation that advanced prostate cancer patients have lower erythrocyte stearic:oleic ratios, but this reflects stearic-to-oleic desaturation (SCD1 activity) as a disease progression marker—not dietary PUFA intake, causal carcinogenesis, or tumor resistance from dietary saturated fat.
 - [[SRC-1700 - Fermor (1992)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cancer-progesterone]])
-- [[SRC-1540 - Yam (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsuitablefats]])
+- [[SRC-1540 - Yam (1996)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[unsuitablefats]])
 - [[SRC-1632 - Hilakivi-Clarke (1997)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[breastcancer]])
 - [[SRC-3866 - Yam (1997)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[vitamin-e]])
 - [[SRC-1167 - Mannini (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[fishoil]])
@@ -69,29 +93,29 @@ tags:
 - [[SRC-0467 - Reiss (2011)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[fats-functions-malfunctions]])
 - [[SRC-2263 - Albert (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[coconut-oil]])
 - [[SRC-1495 - F (1914)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
-- [[SRC-1493 - Unknown (1917)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
-- [[SRC-1492 - Unknown (1927)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
-- [[SRC-0586 - Suzuki (1962)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cancer-disorder-energy]])
+- [[SRC-1493 - Unknown (1917)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `pending`, in [[unsaturatedfats]])
+- [[SRC-1492 - Unknown (1927)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `pending`, in [[unsaturatedfats]])
+- [[SRC-0586 - Suzuki (1962)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[cancer-disorder-energy]])
 - [[SRC-0585 - Spector (1969)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cancer-disorder-energy]])
-- [[SRC-1601 - Unknown (1971)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturated-oils]])
-- [[SRC-0471 - Hawley (1976)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-functions-malfunctions]])
+- [[SRC-1601 - Unknown (1971)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `pending`, in [[unsaturated-oils]])
+- [[SRC-0471 - Hawley (1976)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `misrepresents`, in [[fats-functions-malfunctions]]) — Peat cites Hawley & Gordon (1976) inline in fats-functions-malfunctions to assert that 'The degree of saturation of the body's fatty acids corresponds to resistance to several types of cancer that have been studied.' In reality, this study examined normal human neutrophils—not cancer cells or cancer resistance—did not test PUFAs or stearic acid, and actually showed that saturated palmitic acid damaged neutrophils and crippled chemotaxis while unsaturated oleic acid did not.
 - [[SRC-1491 - Holman (1981)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
 - [[SRC-1480 - Unknown (1982)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
 - [[SRC-1599 - Unknown (1983)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturated-oils]])
-- [[SRC-0469 - Bennett (1984)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-functions-malfunctions]])
-- [[SRC-0469 - Bennett (1984)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cancer-disorder-energy]])
+- [[SRC-0469 - Bennett (1984)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[fats-functions-malfunctions]]) — Supports that a stearic-acid-rich diet delayed spontaneous mammary tumor latency and reduced tumor n-6 PUFAs in A/ST mice, but feeding stearic acid did NOT increase tissue stearic acid proportions (contrary to Peat's tissue-SFA-enrichment mechanism), did not prevent tumors, did not test omega-3 fats or glycolysis/invasion, and cannot be generalized to human cancer causation.
+- [[SRC-0469 - Bennett (1984)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[cancer-disorder-energy]]) — Supports that a stearic-acid-rich diet delayed spontaneous mammary tumor latency and reduced tumor n-6 PUFAs in A/ST mice, but feeding stearic acid did NOT increase tissue stearic acid proportions (contrary to Peat's tissue-SFA-enrichment mechanism), did not prevent tumors, did not test omega-3 fats or glycolysis/invasion, and cannot be generalized to human cancer causation.
 - [[SRC-1489 - Cave (1984)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
 - [[SRC-2280 - Ip (1985)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
 - [[SRC-1598 - Unknown (1986)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturated-oils]])
-- [[SRC-2267 - Unknown (1986)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[oils-in-context]])
+- [[SRC-2267 - Unknown (1986)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[oils-in-context]])
 - [[SRC-1594 - Unknown (1987)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturated-oils]])
-- [[SRC-0472 - Persad (1990)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-functions-malfunctions]])
+- [[SRC-0472 - Persad (1990)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[fats-functions-malfunctions]]) — Supports the observational correlation that advanced prostate cancer patients have lower erythrocyte stearic:oleic ratios, but this reflects stearic-to-oleic desaturation (SCD1 activity) as a disease progression marker—not dietary PUFA intake, causal carcinogenesis, or tumor resistance from dietary saturated fat.
 - [[SRC-1541 - Masini (1990)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsuitablefats]])
-- [[SRC-0470 - Bougnoux (1992)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-functions-malfunctions]])
+- [[SRC-0470 - Bougnoux (1992)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[fats-functions-malfunctions]]) — Supports Peat's specific correlational statement that metastasizing breast tumors had lower phosphatidylcholine stearic acid, but Peat extrapolates an observational tumor biomarker (reflecting tumor SCD1/lipid remodeling) into dietary SFA protection and omits the abstract's explicit statement that the same authors previously found LOW tumor phosphatidylethanolamine PUFAs predicted HIGH risk of early visceral metastasis—opposite to CLM-0450's PUFA-metastasis claim.
 - [[SRC-0584 - Porras-Reyes (1992)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cancer-disorder-energy]])
 - [[SRC-1595 - Unknown (1994)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturated-oils]])
 - [[SRC-1597 - Unknown (1994)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturated-oils]])
-- [[SRC-0473 - Singh (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-functions-malfunctions]])
+- [[SRC-0473 - Singh (1995)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[fats-functions-malfunctions]]) — Supports that 0.3 mM stearate inhibits human tumor cell adhesion to laminin and ECM invasion in vitro, but Peat omits that other saturated fatty acids (myristate and palmitate) had NO effect (undermining a general 'degree of saturation' effect), and the paper did not test PUFAs, aerobic glycolysis, or in vivo cancer resistance.
 - [[SRC-1600 - Unknown (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturated-oils]])
 - [[SRC-2281 - Rose (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
 - [[SRC-1490 - Unknown (1997)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
@@ -106,7 +130,7 @@ tags:
 - [[SRC-2286 - Klieveri (2000)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
 - [[SRC-1542 - Omura (2001)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsuitablefats]])
 - [[SRC-2283 - Chen (2001)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
-- [[SRC-0557 - Lu (2002)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cancer-disorder-energy]])
+- [[SRC-0557 - Lu (2002)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `tangential`, in [[cancer-disorder-energy]]) — Shows aerobic glycolysis stabilizes HIF-1alpha in tumor cells, but never examines polyunsaturated fatty acids, stearic acid, saturated fats, or dietary lipid modulation of tumorigenesis or glycolysis.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
@@ -304,3 +328,9 @@ tags:
 #### [[unsuitablefats]] (¶29, `bibliography_inferred`)
 > The food-derived polyunsaturated fatty acids play important roles in the development of all of the problems associated with aging--reduced immunity, insomnia, decreased learning ability, substitution of fat for muscle, susceptibility to tissue peroxidation and inflammation, growth of tumors, etc., and are probably involved in most other health problems, even in children.
 - *Attribution note:* No inline citations in para 29; bottom bibliography supports PUFA carcinogenesis/genotoxicity via Bartfai et al. 2000 (ref 6, shark liver oil genotoxicity/carcinogenic risk), Sasaki et al. 1998 (ref 38, elevated n-3/n-6 ratio promotes rat mammary tumors), and Yam et al. 1996 (ref 44, high omega-6 PUFA tumorigenesis).
+
+## Verification Search Log
+- `pubmed_search.py`: `Hanson[Author] AND 2020[dp] AND "Br J Cancer"[ta] AND polyunsaturated` → Retrieved Hanson et al. (2020, PMID 32114592) Cochrane meta-analysis of 47 RCTs on PUFAs and cancer.
+- `pubmed_search.py`: `("omega-3"[ti] OR "polyunsaturated"[ti]) AND "breast cancer"[ti] AND "meta-analysis"[pt]` → Retrieved Zheng et al. (2013 BMJ, PMID 23814120) showing 14% lower breast cancer risk with marine n-3.
+- `pubmed_search.py`: `"Requirement of essential fatty acid for mammary tumorigenesis in the rat"` → Retrieved Ip et al. (1985, PMID 3921234) defining the 4% linoleate plateau in DMBA rat mammary tumors.
+- `pubmed_search.py`: `("stearoyl-CoA desaturase"[ti] AND cancer[ti] AND review[pt])` → Retrieved Tracz-Gaszewska & Dobrzyn (2019) establishing oncogenic SCD1 as driver of low tumor SFA:MUFA ratios.

@@ -25,14 +25,14 @@ tags:
 
 ## Claims Asserted in This Article
 - [[CLM-0372 - environmental enrichment brain growth cholinesterase]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
-- [[CLM-0824 - directed mutations rna reverse flow and stress mobilized g]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0860 - supplemental oxygen without co2 causes vasoconstriction ro]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0945 - exogenous gh fails in heart failure bone repair and causes]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-1036 - non genetic environmental causation of chronic and congeni]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-1037 - epigenetic developmental determination of nutritional requ]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-1038 - co2 carbamino protein regulation vs glycation and stress]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-1039 - atmospheric co2 planetary metabolism and ecological preser]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-1040 - carbon dioxide therapy safety clinical efficacy and medica]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0824 - directed mutations rna reverse flow and stress mobilized g]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0860 - supplemental oxygen without co2 causes vasoconstriction ro]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
+- [[CLM-0945 - exogenous gh fails in heart failure bone repair and causes]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-1036 - non genetic environmental causation of chronic and congeni]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-1037 - epigenetic developmental determination of nutritional requ]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-1038 - co2 carbamino protein regulation vs glycation and stress]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-1039 - atmospheric co2 planetary metabolism and ecological preser]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
+- [[CLM-1040 - carbon dioxide therapy safety clinical efficacy and medica]] (`phenomenon: refuted`, `mechanism: partially_right`)
 
 ## Bibliography
 2. [[SRC-4077 - Unknown (1940)]] — Unknown (1940). Y. Henderson, "Carbon Dioxide," Cyclopedia of Medicine, 1940. "Before considering these matters, it will be best that the mind be cleared of.

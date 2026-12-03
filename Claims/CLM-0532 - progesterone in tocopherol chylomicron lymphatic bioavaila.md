@@ -4,18 +4,18 @@ claim_id: CLM-0532
 claim_tier: thesis
 claim_type: pharmacological
 biological_context: human_clinical
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
+verification_status: verified
+phenomenon_status: refuted
+mechanism_status: wrong_mechanism
+own_source_contradicts: "no"
 own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+evidence_scope: human_rct_or_regulator
+confidence: high
+timing_vs_field: behind_or_outdated
 first_asserted_date: 1986–2007
 date_precision: date_range
-field_first_primary_year: null
-field_consensus_year: null
+field_first_primary_year: 1985
+field_consensus_year: 1993
 citation_rollup: mixed
 article_count: 3
 cited_source_count: 1
@@ -35,11 +35,34 @@ tags:
 - **Proposed Mechanism:** Progesterone dissolved in vitamin E is incorporated into chylomicrons absorbed via the intestinal lymphatics, bypassing portal-vein hepatic first-pass glucuronidation and prompt excretion that limit oral progesterone powder.
 - **First Asserted:** `1986–2007` (date_range) — Earliest Wayback verified in three-hormones (latest ref: none, copyright: 2006, Wayback: 2007-12-10); also asserted in 2 other article(s).
 - **Citation Status:** `mixed` (1 Peat-cited source(s) across 3 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `refuted` | **Mechanism Verdict:** `wrong_mechanism` | **Timing vs. Field:** `behind_or_outdated`
+- **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
+
+## Verdict Analysis
+### Phenomenon
+Clinical pharmacokinetic evidence directly refutes Peat's potency and bioavailability claims for oral lipid-dissolved progesterone, and no published human clinical trial supports his proprietary vitamin E (tocopherol) formulation matching intramuscular injection or outperforming vaginal suppositories by 20-fold. In prospective randomized human crossover studies, oral micronized progesterone formulated in lipid/oil (e.g., Utrogestan) exhibits only **8.6% to ~10% relative bioavailability compared with intramuscular progesterone in oil**—even though concomitant food doubles absorption ([Simon et al., 1993, Fertil Steril](https://pubmed.ncbi.nlm.nih.gov/8513955/)). Head-to-head crossover comparison between 100 mg oral and 100 mg vaginal micronized progesterone proves the EXACT OPPOSITE of Peat's 20-fold oral advantage: **vaginal administration produces higher circulating progesterone levels** (and markedly higher endometrial tissue levels capable of full secretory transformation), whereas oral administration produces lower intact progesterone and much higher levels of hepatic metabolites including 5α/5β-pregnanolones and deoxycorticosterone ([Nahoul et al., 1993, Maturitas](https://pubmed.ncbi.nlm.nih.gov/8515718/); [de Ziegler & Fanchin, 2000, Steroids](https://pubmed.ncbi.nlm.nih.gov/11108875/); [Kuhl, 2005, Climacteric](https://pubmed.ncbi.nlm.nih.gov/16112947/)). Similarly, Peat's assertion of 'very rapid' clinically potent transdermal absorption with olive oil is contradicted by clinical evaluations showing transdermal progesterone formulations raise serum progesterone only marginally and fail to deliver reliable systemic clinical effects ([Stanczyk, 1999, J Reprod Med](https://pubmed.ncbi.nlm.nih.gov/11392023/); [Wren, 2005, Med J Aust](https://pubmed.ncbi.nlm.nih.gov/15748136/)). Ironically, the one real clinical phenomenon Peat notes—acute sedation/'drunkenness' after oral progesterone—is indeed documented in human studies ([van Broekhoven et al., 2006, Psychoneuroendocrinology](https://pubmed.ncbi.nlm.nih.gov/17034954/)), but it occurs at high oral doses specifically because of first-pass metabolite formation rather than liver-bypassing intact progesterone.
+
+### Proposed Mechanism
+Peat's proposed chylomicron/intestinal-lymphatic bypass mechanism is wrong on both pharmaceutical-transport and clinical-metabolism grounds. First, efficient intestinal lymphatic transport via chylomicrons requires extreme lipophilicity (typically logP > 5) and high long-chain triglyceride solubility ([Trevaskis et al., 2015, Nat Rev Drug Discov](https://pubmed.ncbi.nlm.nih.gov/26471369/)). Progesterone (moderate lipophilicity, logP ~3.9) does NOT achieve major chylomicron lymphatic bypass even in lipid solutions: in an in vivo rat lipid-formulation study directly comparing progesterone with lymphatically transported vitamin D3, vitamin D3 showed long-chain-triglyceride (LCT) superiority abolished by cycloheximide lymphatic blockade, whereas progesterone followed in vitro micellar lipolysis (MCT > LCT > SCT) and remained subject to massive presystemic portal/hepatic metabolism ([Dahan & Hoffman, 2006, Pharm Res](https://pubmed.ncbi.nlm.nih.gov/16902814/)). Second, the very drowsiness/anesthetic effect Peat invokes as proof that oral tocopherol-progesterone bypasses hepatic first-pass metabolism actually proves the opposite: oral progesterone causes pronounced sedation and reduced saccadic eye velocity specifically BECAUSE >90% hepatic first-pass 5α/5β-reduction converts it into potent GABA(A)-active sedative neurosteroids (allopregnanolone and pregnanolone)—metabolite surges far larger after oral than vaginal dosing ([Nahoul et al., 1993, Maturitas](https://pubmed.ncbi.nlm.nih.gov/8515718/); [van Broekhoven et al., 2006, Psychoneuroendocrinology](https://pubmed.ncbi.nlm.nih.gov/17034954/)).
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `1985` | **Mainstream / Regulatory Consensus:** `1993`
+
+Human crossover pharmacokinetic trials establishing ~8.6–10% relative oral-vs-IM bioavailability ([Simon et al., 1993, Fertil Steril](https://pubmed.ncbi.nlm.nih.gov/8513955/)), vaginal superiority and heavy oral first-pass pregnanolone generation ([Nahoul et al., 1993, Maturitas](https://pubmed.ncbi.nlm.nih.gov/8515718/); [de Ziegler & Fanchin, 2000, Steroids](https://pubmed.ncbi.nlm.nih.gov/11108875/)), minimal transdermal systemic delivery ([Wren, 2005, Med J Aust](https://pubmed.ncbi.nlm.nih.gov/15748136/)), and lipid-formulated progesterone's lack of LCT lymphatic bypass ([Dahan & Hoffman, 2006, Pharm Res](https://pubmed.ncbi.nlm.nih.gov/16902814/)) were all established prior to Peat's 2007 Wayback-verified essays (`three-hormones`, `progesterone-deceptions`).
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Simon et al., 1993, Fertil Steril](https://pubmed.ncbi.nlm.nih.gov/8513955/) (PMID:8513955) — `primary_literature` / `refutes_phenomenon`: Randomized human crossover trial proving oral micronized progesterone in oil has only 8.6% (~10%) relative bioavailability vs IM progesterone in oil.
+- [Nahoul et al., 1993, Maturitas](https://pubmed.ncbi.nlm.nih.gov/8515718/) (PMID:8515718, DOI:10.1016/0378-5122(93)90064-o) — `primary_literature` / `refutes_phenomenon`: Human crossover study showing 100 mg vaginal progesterone gives HIGHER plasma progesterone than 100 mg oral, while oral yields much higher 5alpha/5beta-pregnanolone and DOC metabolites.
+- [Stanczyk, 1999, J Reprod Med](https://pubmed.ncbi.nlm.nih.gov/11392023/) (PMID:11392023) — `primary_literature` / `refutes_phenomenon`: Pharmacokinetic review comparing oral, IM, vaginal, percutaneous, sublingual, and rectal progesterone routes.
+- [de Ziegler & Fanchin, 2000, Steroids](https://pubmed.ncbi.nlm.nih.gov/11108875/) (PMID:11108875, DOI:10.1016/s0039-128x(00)00123-9) — `primary_literature` / `refutes_phenomenon`: Review establishing poor oral progesterone bioavailability due to extensive liver metabolism, rendering oral progesterone inferior to vaginal/IM for endometrial transformation.
+- [Kuhl, 2005, Climacteric](https://pubmed.ncbi.nlm.nih.gov/16112947/) (PMID:16112947, DOI:10.1080/13697130500148875) — `primary_literature` / `refutes_phenomenon`: Comprehensive steroid PK review documenting >90% hepatic first-pass clearance of oral progesterone and route-dependent bioavailability.
+- [Wren, 2005, Med J Aust](https://pubmed.ncbi.nlm.nih.gov/15748136/) (PMID:15748136, DOI:10.5694/j.1326-5377.2005.tb06676.x) — `primary_literature` / `refutes_phenomenon`: Clinical review concluding transdermal progesterone creams produce only minimal plasma progesterone elevations without clinical efficacy.
+- [van Broekhoven et al., 2006, Psychoneuroendocrinology](https://pubmed.ncbi.nlm.nih.gov/17034954/) (PMID:17034954, DOI:10.1016/j.psyneuen.2006.08.007) — `primary_literature` / `refutes_mechanism`: Human study showing oral progesterone decreases saccadic eye velocity and increases sedation via conversion to GABA(A)-active allopregnanolone.
+- [Dahan & Hoffman, 2006, Pharm Res](https://pubmed.ncbi.nlm.nih.gov/16902814/) (PMID:16902814, DOI:10.1007/s11095-006-9054-x) — `primary_literature` / `refutes_mechanism`: Rat in vivo lipid-formulation study showing oral progesterone undergoes heavy presystemic metabolism (MCT > LCT) unlike lymphatically absorbed vitamin D3 (LCT > MCT).
+- [Trevaskis et al., 2015, Nat Rev Drug Discov](https://pubmed.ncbi.nlm.nih.gov/26471369/) (PMID:26471369, DOI:10.1038/nrd4608) — `primary_literature` / `refutes_mechanism`: Authoritative review of intestinal lymphatic drug transport criteria (extreme lipophilicity/triglyceride solubility required for chylomicron hitchhiking).
 
 ## Peat's Cited Sources
-- [[SRC-0748 - Unknown (1951)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[progesterone-deceptions]])
+- [[SRC-0748 - Unknown (1951)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[progesterone-deceptions]]) — 1951 print symposium proceedings confirmed bibliographically only; p. 401 full text is not retrievable online (metadata_only), and note that even if Hertz discussed high progesterone doses, Peat's comparative potency claims for tocopherol-dissolved progesterone are entirely his own uncited assertions.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
@@ -93,3 +116,8 @@ tags:
 #### [[three-hormones]] (¶7, `asserted_bare`)
 > If progesterone is taken dissolved in vitamin E, it is absorbed very efficiently, and distributed quickly to all of the tissues.
 - *Attribution note:* Asserted without citation.
+
+## Verification Search Log
+- `pubmed_search.py`: `(Simon[au] AND 1993[dp] AND "micronized progesterone"[ti]) OR (Nahoul[au] AND 1993[dp] AND progesterone[ti] AND vaginal)` → Retrieved Simon 1993 Fertil Steril (8.6% oral vs IM bioavailability) and Nahoul 1993 Maturitas (vaginal > oral P; oral > vaginal pregnanolones).
+- `pubmed_search.py`: `progesterone[tiab] AND ("lymphatic transport"[tiab] OR "intestinal lymphatic"[tiab]); Trevaskis[au] AND Porter[au] AND 2015[dp]` → Retrieved Dahan & Hoffman 2006 Pharm Res and Trevaskis et al. 2015 Nat Rev Drug Discov.
+- `pubmed_search.py`: `progesterone[tiab] AND (tocopherol[tiab] OR "vitamin E"[tiab]) AND (bioavailability[tiab] OR pharmacokinetics[tiab]); Wren[au] AND 2005[dp]` → Confirmed zero human PK trials of progesterone dissolved in vitamin E; retrieved Wren 2005 transdermal review and van Broekhoven 2006 sedation study.

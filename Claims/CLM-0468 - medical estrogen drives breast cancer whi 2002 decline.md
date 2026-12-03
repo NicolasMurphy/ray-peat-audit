@@ -69,17 +69,17 @@ The WHI CEE+MPA primary report appeared in 2002 ([Rossouw et al., 2002, JAMA](ht
 - [FDA Premarin NDA004782 Label](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=004782) — `regulator_document` / `qualifies_phenomenon`: Official FDA label for CEE-alone noting stroke, DVT, endometrial cancer (intact uterus), and probable dementia warnings, without an MI or breast cancer increase warning (and approved for selected metastatic breast cancer palliation).
 
 ## Peat's Cited Sources
-- [[SRC-1644 - Vermeulen (1978)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cancer-progesterone]])
+- [[SRC-1644 - Vermeulen (1978)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[cancer-progesterone]])
 - [[SRC-1771 - Holtzman (1981)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[aging-estrogen-progesterone]])
 - [[SRC-1645 - Vermeulen-Meiners (1984)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cancer-progesterone]])
 - [[SRC-1643 - Thijssen (1986)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cancer-progesterone]])
 - [[SRC-0652 - Elliott (1992)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
-- [[SRC-1641 - Santoro (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cancer-progesterone]])
+- [[SRC-1641 - Santoro (1996)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[cancer-progesterone]])
 - [[SRC-1629 - Russo (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[breastcancer]])
 - [[SRC-0655 - Persson (2000)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
 - [[SRC-1628 - Chiechi (2000)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[breastcancer]])
 - [[SRC-1642 - Sengos (2000)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cancer-progesterone]])
-- [[SRC-1646 - Yager (2000)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cancer-progesterone]])
+- [[SRC-1646 - Yager (2000)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[cancer-progesterone]])
 - [[SRC-0654 - Kaaks (2002)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
 - [[SRC-0653 - Estrogen (2003)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])
 - [[SRC-0657 - B (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[estrogen-progesterone-cancer]])

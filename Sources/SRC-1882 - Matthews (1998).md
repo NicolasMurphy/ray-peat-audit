@@ -5,14 +5,14 @@ first_author: Matthews
 year: 1998
 journal_or_venue: null
 source_type: journal_article
-doi: null
-pmid: null
+doi: 10.1523/JNEUROSCI.18-01-00156.1998
+pmid: 9412496
 pmcid: null
-canonical_url: null
+canonical_url: "https://pubmed.ncbi.nlm.nih.gov/9412496/"
 language: null
 region_note: null
 resolution_method: pubmed_checked_miss
-retrieval_status: pending
+retrieval_status: abstract_only
 dependent_claim_count: 1
 sole_source_claim_count: 0
 listed_in_article_count: 0
@@ -27,12 +27,18 @@ tags:
 ## Bibliographic Metadata
 - **Authors:** Matthews
 - **Year:** `1998` | **Venue:** Unknown
-- **Identifiers:** PMID `none` | DOI `none` | PMCID `none`
-- **URL:** _Unresolved_
-- **Retrieval Status:** `pending` (resolved via `pubmed_checked_miss`)
+- **Identifiers:** PMID `9412496` | DOI `10.1523/JNEUROSCI.18-01-00156.1998` | PMCID `none`
+- **URL:** https://pubmed.ncbi.nlm.nih.gov/9412496/
+- **Retrieval Status:** `abstract_only` (resolved via `pubmed_checked_miss`)
 - **Citation Graph Centrality:** `1` dependent claims (`0` sole-source), listed in `0` article(s)
 
+## Verified Source Findings
+Matthews RT et al. (1998, J Neurosci 18(1):156-163) showed oral creatine and cyclocreatine protected rats against malonate and 3-nitropropionic acid striatal neurotoxicity by raising brain phosphocreatine/ATP and reducing lactate, hydroxyl radicals, and 3-nitrotyrosine. Magnesium and calcium antagonism were not studied.
+
 ## Dependent Claims
-- [[CLM-0540 - magnesium is basic protective calcium antagonist and defic]] (`explicitly_cited`, fidelity: `pending`, in [[estrogen-age-stress]])
+- [[CLM-0540 - magnesium is basic protective calcium antagonist and defic]] (`explicitly_cited`, fidelity: `tangential`, in [[estrogen-age-stress]]) — Supports bioenergetic neuroprotection via creatine/phosphocreatine in animal Huntington-toxin models, but never investigates magnesium, calcium antagonism, Mg-ATP/Ca-ADP complexes, hypothyroidism, aldosterone, cramps, or bone.
 
 ## Raw Citations in Peat's Articles
+
+## Retrieval Search Log
+- `pubmed_search.py`: `Matthews[Author] AND 1998[dp] AND creatine AND Huntington` → Resolved PMID 9412496 and DOI 10.1523/JNEUROSCI.18-01-00156.1998; retrieved full PubMed abstract.

@@ -4,17 +4,17 @@ claim_id: CLM-0473
 claim_tier: thesis
 claim_type: clinical_outcome
 biological_context: human_clinical
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
+verification_status: verified
+phenomenon_status: partially_confirmed
+mechanism_status: partially_right
+own_source_contradicts: "no"
 own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+evidence_scope: human_rct_or_regulator
+confidence: high
+timing_vs_field: divergent_no_consensus
 first_asserted_date: 2000–2006
 date_precision: date_range
-field_first_primary_year: null
+field_first_primary_year: 1992
 field_consensus_year: null
 citation_rollup: mixed
 article_count: 5
@@ -37,24 +37,53 @@ tags:
 - **Proposed Mechanism:** Injured and dying cells release serotonin, nitric oxide, apoptotic growth signals, and inflammatory mediators while locally synthesizing estrogen and cortisol and stimulating systemic endocrine glands, activating cell-replacement and invasion pathways that cause recurrence and spread unless organismal recuperative capacity is improved.
 - **First Asserted:** `2000–2006` (date_range) — Earliest Wayback verified in breastcancer (latest ref: 2001, copyright: 2006, Wayback: 2006-06-07); also asserted in 4 other article(s).
 - **Citation Status:** `mixed` (14 Peat-cited source(s) across 5 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `partially_right` | **Timing vs. Field:** `divergent_no_consensus`
+- **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
+
+## Verdict Analysis
+### Phenomenon
+Modern oncology confirms several real biological stress responses within this claim: (1) ionizing radiation triggers genuine *radiation-induced bystander effects* in non-irradiated cells via cytokines, reactive species, and exosomes ([Nagasawa & Little, 1992, Cancer Res](https://pubmed.ncbi.nlm.nih.gov/1423287/); [Marín et al., 2015, Rep Pract Oncol Radiother](https://pubmed.ncbi.nlm.nih.gov/25535579/); [Ni et al., 2019, Front Oncol](https://pubmed.ncbi.nlm.nih.gov/31555599/)); (2) apoptotic tumor cells during radiotherapy can stimulate repopulation of surviving tumor cells via caspase-3/PGE2 ([Huang et al., 2011, Nat Med](https://pubmed.ncbi.nlm.nih.gov/21725296/)); (3) surgical stress can transiently enhance pro-angiogenic/metastatic pathways in preclinical models ([Goldstein & Mascitelli, 2011, QJM](https://pubmed.ncbi.nlm.nih.gov/21398662/)); and (4) *repeated/cumulative* diagnostic and dental X-ray exposures show modest case-control associations with thyroid cancer, though certainty is low/very low due to recall bias and falling modern doses ([Han & Kim, 2018, Thyroid](https://pubmed.ncbi.nlm.nih.gov/29160170/); [Memon et al., 2019, Thyroid](https://pubmed.ncbi.nlm.nih.gov/31502516/); [Chadli et al., 2026, BMC Oral Health](https://pubmed.ncbi.nlm.nih.gov/42071202/)). However, Peat's overarching clinical claims are decisively refuted: (a) large individual-patient RCT meta-analyses (EBCTCG) prove radiotherapy after breast-conserving surgery cuts 10-year recurrence from 35.0% to 19.3% and reduces 15-year breast cancer death ([EBCTCG, 2011, Lancet](https://pubmed.ncbi.nlm.nih.gov/22019144/)), postmastectomy radiotherapy reduces recurrence and 20-year mortality ([EBCTCG, 2014, Lancet](https://pubmed.ncbi.nlm.nih.gov/24656685/)), and adjuvant polychemotherapy cuts annual breast cancer mortality by 20–38% ([EBCTCG, 2005, Lancet](https://pubmed.ncbi.nlm.nih.gov/15894097/)); (b) no clinical evidence shows a *single* dental X-ray (~0.001–0.005 mSv) drives systemic tumor recurrence or metastasis ([Chadli et al., 2026, BMC Oral Health](https://pubmed.ncbi.nlm.nih.gov/42071202/)); (c) MRI gadolinium-based contrast agents are non-ionizing with no established carcinogenic or metastasis-promoting effect (modern Group II GBCAs carry <0.07% NSF risk even in stage 4–5 CKD and trace deposition shows no clinical harm in normal kidney function; [Woolen et al., 2020, JAMA Intern Med](https://pubmed.ncbi.nlm.nih.gov/31816007/); [Starekova et al., 2024, AJR Am J Roentgenol](https://pubmed.ncbi.nlm.nih.gov/37850581/)); and (d) menstrual-phase timing of breast cancer surgery (cited via Lemon 1996) proved inconclusive across 58 studies ([Klonoff-Cohen et al., 2016, Crit Rev Oncol Hematol](https://pubmed.ncbi.nlm.nih.gov/27066938/)).
+
+### Proposed Mechanism
+Peat's mechanistic account is partially right on specific molecular steps: caspase-3 activation in dying irradiated tumor cells drives PGE2 release to stimulate tumor repopulation ([Huang et al., 2011, Nat Med](https://pubmed.ncbi.nlm.nih.gov/21725296/)), exosomes/inflammatory cytokines mediate radiation bystander effects ([Marín et al., 2015, Rep Pract Oncol Radiother](https://pubmed.ncbi.nlm.nih.gov/25535579/); [Ni et al., 2019, Front Oncol](https://pubmed.ncbi.nlm.nih.gov/31555599/)), and skin injury/IL-1beta locally induces epidermal CYP11B1 cortisol synthesis ([Vukelic et al., 2011, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/21239489/)). However, three mechanistic extrapolations fail: (1) local epidermal cortisol in Vukelic et al. acts as anti-inflammatory negative feedback during skin wound healing rather than driving tumor metastasis; (2) surgical-stress tumor promotion operates primarily through catecholamine/beta2-adrenergic VEGF angiogenesis and NK-cell suppression rather than local estrogen/serotonin cascades ([Goldstein & Mascitelli, 2011, QJM](https://pubmed.ncbi.nlm.nih.gov/21398662/)); and (3) clinically, net cytoreduction by surgery, radiotherapy, and chemotherapy overwhelmingly outweighs repopulation signaling in randomized trials ([EBCTCG, 2011, Lancet](https://pubmed.ncbi.nlm.nih.gov/22019144/)).
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `1992` | **Mainstream / Regulatory Consensus:** `N/A`
+
+Radiation-induced bystander effects were first demonstrated in 1992 ([Nagasawa & Little, 1992, Cancer Res](https://pubmed.ncbi.nlm.nih.gov/1423287/)), and Peat's later articles directly cited 2011 primary studies ([Huang et al., 2011, Nat Med](https://pubmed.ncbi.nlm.nih.gov/21725296/); [Vukelic et al., 2011, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/21239489/); [Goldstein & Mascitelli, 2011, QJM](https://pubmed.ncbi.nlm.nih.gov/21398662/)) after publication. Meanwhile, Peat's broader clinical thesis—equating a single dental X-ray, MRI contrast, and curative surgery/radiotherapy/chemotherapy with net cancer-promoting hormonal cascades—remains divergent from oncology and radiation-protection consensus.
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Nagasawa & Little, 1992, Cancer Res](https://pubmed.ncbi.nlm.nih.gov/1423287/) (PMID:1423287) — `primary_literature` / `establishes_timeline`: Foundational demonstration of the radiation-induced bystander effect in unirradiated cells.
+- [EBCTCG, 2005, Lancet](https://pubmed.ncbi.nlm.nih.gov/15894097/) (PMID:15894097, DOI:10.1016/S0140-6736(05)66544-0) — `systematic_review_or_meta` / `refutes_phenomenon`: Meta-analysis of 194 RCTs proving adjuvant polychemotherapy cuts annual breast cancer mortality by 20–38%.
+- [EBCTCG, 2011, Lancet](https://pubmed.ncbi.nlm.nih.gov/22019144/) (PMID:22019144, DOI:10.1016/S0140-6736(11)61629-2) — `systematic_review_or_meta` / `refutes_phenomenon`: Individual-patient meta-analysis of 17 RCTs (10,801 women): radiotherapy cuts 10-yr recurrence from 35.0% to 19.3% and lowers 15-yr breast cancer death.
+- [Huang et al., 2011, Nat Med](https://pubmed.ncbi.nlm.nih.gov/21725296/) (PMID:21725296, DOI:10.1038/nm.2385) — `primary_literature` / `supports_mechanism`: Proved apoptotic tumor cells during radiotherapy activate caspase-3 and release PGE2 to stimulate repopulation of surviving tumor cells.
+- [Vukelic et al., 2011, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/21239489/) (PMID:21239489, DOI:10.1074/jbc.M110.188268) — `primary_literature` / `qualifies_phenomenon`: Showed IL-1beta and skin wounding induce local epidermal cortisol via CYP11B1 as negative feedback limiting excessive inflammation.
+- [Goldstein & Mascitelli, 2011, QJM](https://pubmed.ncbi.nlm.nih.gov/21398662/) (PMID:21398662, DOI:10.1093/qjmed/hcr039) — `primary_literature` / `supports_phenomenon`: Commentary reviewing preclinical evidence that surgical catecholamine/beta2-adrenergic surges upregulate VEGF and impair immunity.
+- [EBCTCG, 2014, Lancet](https://pubmed.ncbi.nlm.nih.gov/24656685/) (PMID:24656685, DOI:10.1016/S0140-6736(14)60488-8) — `systematic_review_or_meta` / `refutes_phenomenon`: Meta-analysis of 22 RCTs (8,135 women) confirming postmastectomy radiotherapy reduces recurrence and 20-year breast cancer mortality.
+- [Marín et al., 2015, Rep Pract Oncol Radiother](https://pubmed.ncbi.nlm.nih.gov/25535579/) (PMID:25535579, DOI:10.1016/j.rpor.2014.08.004) — `primary_literature` / `supports_mechanism`: Reviews radiation-induced bystander signaling in radiotherapy.
+- [Klonoff-Cohen et al., 2016, Crit Rev Oncol Hematol](https://pubmed.ncbi.nlm.nih.gov/27066938/) (PMID:27066938, DOI:10.1016/j.critrevonc.2016.02.004) — `systematic_review_or_meta` / `refutes_phenomenon`: Systematic review of 58 studies finding inconclusive evidence for menstrual-cycle timing of breast cancer surgery.
+- [Han & Kim, 2018, Thyroid](https://pubmed.ncbi.nlm.nih.gov/29160170/) (PMID:29160170, DOI:10.1089/thy.2017.0159) — `systematic_review_or_meta` / `qualifies_phenomenon`: Meta-analysis finding observational association between diagnostic X-rays/dental X-rays and thyroid cancer (OR 1.69).
+- [Memon et al., 2019, Thyroid](https://pubmed.ncbi.nlm.nih.gov/31502516/) (PMID:31502516, DOI:10.1089/thy.2019.0105) — `systematic_review_or_meta` / `qualifies_phenomenon`: Meta-analysis of retrospective case-control studies noting multiple/repeated dental X-rays associate with thyroid cancer (RR 1.87) with recall-bias caveats and very low individual modern risk.
+- [Ni et al., 2019, Front Oncol](https://pubmed.ncbi.nlm.nih.gov/31555599/) (PMID:31555599, DOI:10.3389/fonc.2019.00869) — `primary_literature` / `supports_mechanism`: Reviews radiation-derived exosomes mediating bystander effects and radioresistance.
+- [Woolen et al., 2020, JAMA Intern Med](https://pubmed.ncbi.nlm.nih.gov/31816007/) (PMID:31816007, DOI:10.1001/jamainternmed.2019.5284) — `systematic_review_or_meta` / `refutes_phenomenon`: Meta-analysis of 4,931 CKD stage 4–5 patients showing 0% (<0.07% upper CI) NSF risk with Group II gadolinium MRI contrast agents.
+- [Starekova et al., 2024, AJR Am J Roentgenol](https://pubmed.ncbi.nlm.nih.gov/37850581/) (PMID:37850581, DOI:10.2214/AJR.23.30036) — `primary_literature` / `refutes_phenomenon`: Modern GBCA safety review finding no evidence of adverse biological/clinical harm or cancer promotion from gadolinium retention in normal kidney function.
+- [Chadli et al., 2026, BMC Oral Health](https://pubmed.ncbi.nlm.nih.gov/42071202/) (PMID:42071202, DOI:10.1186/s12903-026-08522-0) — `systematic_review_or_meta` / `qualifies_phenomenon`: PRISMA/GRADE meta-analysis (19 studies, 415,887 participants): low/very low certainty; concludes current evidence is insufficient to confirm cancer risk from low-dose dental radiography.
 
 ## Peat's Cited Sources
 - [[SRC-1625 - Simon (1977)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[breastcancer]])
 - [[SRC-1626 - Simon (1977)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[breastcancer]])
 - [[SRC-1624 - Unknown (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[breastcancer]])
-- [[SRC-1623 - Benjamin (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[breastcancer]])
+- [[SRC-1623 - Benjamin (1998)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[breastcancer]])
 - [[SRC-1627 - Goodwin (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[breastcancer]])
 - [[SRC-0571 - Paquette (2007)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cancer-disorder-energy]])
 - [[SRC-0572 - Paquette (2011)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cancer-disorder-energy]])
-- [[SRC-0575 - Polezhaev (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cancer-disorder-energy]])
+- [[SRC-0575 - Polezhaev (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[cancer-disorder-energy]]) — Unspecified bare author reference ('Polezhaev') with no title, year, or bibliographic entry; exact cited experiment cannot be verified against a specific text.
 - [[SRC-1750 - G (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[the-cancer-matrix]])
-- [[SRC-1749 - Hardin (1956)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[the-cancer-matrix]])
-- [[SRC-0556 - Holley (1974)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cancer-disorder-energy]])
-- [[SRC-0574 - Lemon (1996)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cancer-disorder-energy]])
-- [[SRC-0573 - Vukelic (2011)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cancer-disorder-energy]])
-- [[SRC-1746 - Unknown (2011)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[the-cancer-matrix]])
+- [[SRC-1749 - Hardin (1956)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[the-cancer-matrix]]) — PubMed and OpenAlex index metadata only for Jones (1956, PMID 13312067) with no abstract or open full text to verify Peat's attribution.
+- [[SRC-0556 - Holley (1974)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[cancer-disorder-energy]]) — Peat explicitly cites the concatenated Huang et al. (2011, PMID 21725296) paper inside ref #19, which genuinely supports that apoptotic dying tumor cells during radiotherapy emit caspase-3-dependent PGE2 growth signals driving tumor repopulation. However, Peat extrapolates this radiotherapy apoptosis/PGE2 mechanism to single dental X-rays, MRI contrast, serotonin/NO/local estrogen-cortisol cascades, and blanket rejection of cytotoxic therapy (while the canonical-parsed Holley 1974 entry is an unrelated myeloma linoleic-acid cell-culture study).
+- [[SRC-0574 - Lemon (1996)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[cancer-disorder-energy]]) — Accurately summarizes Lemon & Rodriguez-Sierra's (1996) retrospective conclusion that menstrual-phase timing of breast cancer surgery might influence long-term survival, though the authors stressed the need for prospective RCTs (which later refuted the effect) and invoked luteal NK-cell surveillance rather than Peat's broad injury-induced estrogen/serotonin/NO/radiation-repopulation framework.
+- [[SRC-0573 - Vukelic (2011)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[cancer-disorder-energy]]) — Supports that tissue injury and IL-1beta induce local epidermal cortisol synthesis, but Vukelic et al. studied skin wound healing—where local cortisol acts as anti-inflammatory negative feedback—and did not examine ionizing radiation, cancer recurrence/metastasis, local estrogen synthesis, or serotonin/NO cascades.
+- [[SRC-1746 - Unknown (2011)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[the-cancer-matrix]]) — Accurately reflects Goldstein & Mascitelli's commentary hypothesis that surgical stress might promote dormant tumor growth, though it is an unverified hypothesis article centered on catecholamine/beta2-adrenergic VEGF signaling rather than radiation, chemotherapy, imaging, serotonin/NO, or local estrogen/cortisol synthesis.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
@@ -155,3 +184,10 @@ tags:
 #### [[the-cancer-matrix]] (¶23, `explicitly_cited`)
 > The radical mastectomy, which removed massive amounts of apparently normal tissue as well as the breast tumor, was practiced for hundreds of years, and was the standard treatment for breast cancer until the 1980s, after G.W. Crile, Jr., had publicized the evidence showing that simply removing the tumor lump itself didn't cause a higher mortality rate, and that the surgery produced much less disability.
 - *Attribution note:* Names G.W. Crile, Jr. inline without a bottom reference.
+
+## Verification Search Log
+- `pubmed_search.py`: `("radiation-induced bystander" OR "caspase-3" OR "tumor repopulation") AND (radiotherapy OR PGE2) AND cancer AND review[pt]` → Retrieved Marín et al. (2015) and Ni et al. (2019) on radiation bystander effects and exosomes.
+- `pubmed_search.py`: `EBCTCG AND (radiotherapy OR chemotherapy) AND "breast cancer" AND ("recurrence" OR "mortality") AND "Lancet"[ta]` → Retrieved EBCTCG 2005, 2011, and 2014 Lancet individual-patient RCT meta-analyses proving survival and recurrence reductions.
+- `pubmed_search.py`: `("dental radiography" OR "dental X-ray" OR "dental x-rays") AND ("cancer risk" OR "thyroid cancer" OR "effective dose") AND (review[pt] OR "meta-analysis"[pt])` → Retrieved Han & Kim (2018), Memon et al. (2019), and Chadli et al. (2026) meta-analyses on dental X-ray cancer risk.
+- `pubmed_search.py`: `gadolinium[ti] AND ("retention" OR "safety" OR "nephrogenic systemic fibrosis") AND (FDA OR review[pt]) AND 2017:2026[dp]` → Retrieved Woolen et al. (2020) and Starekova et al. (2024) on MRI gadolinium safety.
+- `pubmed_search.py`: `("menstrual cycle" OR "luteal") AND "breast cancer surgery"[tiab] AND ("randomized" OR "prospective" OR "meta-analysis"[pt])` → Retrieved Klonoff-Cohen et al. (2016) systematic review of 58 studies finding menstrual-phase surgery timing inconclusive.

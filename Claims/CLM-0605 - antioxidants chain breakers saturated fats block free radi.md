@@ -4,18 +4,18 @@ claim_id: CLM-0605
 claim_tier: thesis
 claim_type: mechanistic
 biological_context: cellular_in_vitro
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
+verification_status: verified
+phenomenon_status: partially_confirmed
+mechanism_status: partially_right
+own_source_contradicts: "no"
 own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+evidence_scope: human_rct_or_regulator
+confidence: high
+timing_vs_field: citing_established
 first_asserted_date: 1994–2007
 date_precision: date_range
-field_first_primary_year: null
-field_consensus_year: null
+field_first_primary_year: 1981
+field_consensus_year: 1987
 citation_rollup: mixed
 article_count: 5
 cited_source_count: 8
@@ -37,18 +37,46 @@ tags:
 - **Proposed Mechanism:** Chain-breaking antioxidants and saturated fats terminate or block the spread of lipid free-radical chain reactions without interfering with mitochondrial electron transport or beneficial physiological oxidation.
 - **First Asserted:** `1994–2007` (date_range) — Earliest Wayback verified in coconut-oil (latest ref: none, copyright: 2006, Wayback: 2007-02-20); also asserted in 4 other article(s).
 - **Citation Status:** `mixed` (8 Peat-cited source(s) across 5 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `partially_right` | **Timing vs. Field:** `citing_established`
+- **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
+
+## Verdict Analysis
+### Phenomenon
+The classical free-radical chemistry core of this claim is well established, but Peat's expanded list of 'chain breakers' and his clinical cardiovascular claims are substantially inaccurate or refuted. Vitamins E (alpha-tocopherol) and C genuinely function as lipid- and water-soluble chain-breaking antioxidants that trap peroxyl radicals without inhibiting mitochondrial respiration ([Burton et al., 1985, Philos Trans R Soc Lond B](https://pubmed.ncbi.nlm.nih.gov/2869517/); [Niki, 1987, Ann N Y Acad Sci](https://pubmed.ncbi.nlm.nih.gov/3304060/); [Niki, 1987, Br J Cancer Suppl](https://pubmed.ncbi.nlm.nih.gov/3307868/)); endogenous uric acid ([Ames et al., 1981, PNAS](https://pubmed.ncbi.nlm.nih.gov/6947260/)) and bilirubin/biliverdin ([Stocker et al., 1987, Science](https://pubmed.ncbi.nlm.nih.gov/3029864/); [Stocker & Ames, 1987, PNAS](https://pubmed.ncbi.nlm.nih.gov/3479781/)) are verified physiological radical scavengers; and higher membrane saturated-to-polyunsaturated fat ratios reduce membrane lipid peroxidizability ([Hulbert et al., 2007, Physiol Rev](https://pubmed.ncbi.nlm.nih.gov/17928583/)). However, three major elements of Peat's claim fail: (1) thyroxine/thyroid hormone does NOT protect tissues from lipid peroxidation in vivo—hyperthyroidism robustly INCREASES mitochondrial ROS generation, hepatic and cardiac lipid peroxidation, and oxidative vulnerability ([Venditti et al., 1997, J Endocrinol](https://pubmed.ncbi.nlm.nih.gov/9390017/); [Venditti et al., 2003, Free Radic Biol Med](https://pubmed.ncbi.nlm.nih.gov/12927598/); [Venditti & Di Meo, 2006, Cell Mol Life Sci](https://pubmed.ncbi.nlm.nih.gov/16389448/)); (2) redox-inert cations (sodium, magnesium, lithium) cannot chemically act as free-radical chain breakers, and inorganic selenite acted as a thiol pro-oxidant in Peat's own cited liver study ([Farina et al., 2003, Nutrition](https://pubmed.ncbi.nlm.nih.gov/12781854/)); and (3) large human RCT syntheses and the USPSTF refute Peat's clinical assertion that vitamin E or antioxidant supplements prevent human heart disease—finding no cardiovascular benefit (OR 0.96 across 62,136 participants), increased hemorrhagic stroke risk, and elevated all-cause mortality at high doses (>=400 IU/d) ([Miller et al., 2005, Ann Intern Med](https://pubmed.ncbi.nlm.nih.gov/15537682/); [O'Connor et al., 2022, JAMA](https://pubmed.ncbi.nlm.nih.gov/35727272/); [Maggio et al., 2024, Nutr Rev](https://pubmed.ncbi.nlm.nih.gov/37698992/)).
+
+### Proposed Mechanism
+Peat's mechanism accurately describes radical-trapping chain termination by alpha-tocopherol, ascorbate, urate, and biliverdin/bilirubin without inhibiting oxidative phosphorylation ([Burton et al., 1985, Philos Trans R Soc Lond B](https://pubmed.ncbi.nlm.nih.gov/2869517/); [Niki, 1987, Br J Cancer Suppl](https://pubmed.ncbi.nlm.nih.gov/3307868/); [Stocker et al., 1987, Science](https://pubmed.ncbi.nlm.nih.gov/3029864/)). However, it misstates the chemistry of the non-radical agents: saturated fatty acids are NOT radical-terminating chain breakers—they passively resist autoxidation because they lack bis-allylic methylene carbons, lowering the membrane peroxidizability index ([Hulbert et al., 2007, Physiol Rev](https://pubmed.ncbi.nlm.nih.gov/17928583/)); selenium acts predominantly via enzymatic selenoproteins (glutathione peroxidases, thioredoxin reductases) rather than direct chain-breaking; redox-inactive Na+, Mg2+, and Li+ cannot terminate peroxyl radical chains; and thyroid hormone physiologically elevates mitochondrial electron-carrier abundance and ROS leakage ([Venditti & Di Meo, 2006, Cell Mol Life Sci](https://pubmed.ncbi.nlm.nih.gov/16389448/)).
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `1981` | **Mainstream / Regulatory Consensus:** `1987`
+
+The verified core of Peat's claim—chain-breaking lipid-peroxidation kinetics of vitamins E and C, uric acid, and bilirubin/biliverdin—was established in landmark biochemical papers between 1981 and 1987 ([Ames et al., 1981, PNAS](https://pubmed.ncbi.nlm.nih.gov/6947260/); [Burton et al., 1985, Philos Trans R Soc Lond B](https://pubmed.ncbi.nlm.nih.gov/2869517/); [Niki, 1987, Ann N Y Acad Sci](https://pubmed.ncbi.nlm.nih.gov/3304060/); [Stocker et al., 1987, Science](https://pubmed.ncbi.nlm.nih.gov/3029864/)), well before Peat's 1994–2007 essays. Meanwhile, his clinical vitamin E CVD prevention assertions and characterization of thyroxine/cations as chain breakers were contradicted by subsequent human RCT meta-analyses ([Miller et al., 2005, Ann Intern Med](https://pubmed.ncbi.nlm.nih.gov/15537682/); [O'Connor et al., 2022, JAMA](https://pubmed.ncbi.nlm.nih.gov/35727272/)) and thyroid oxidative-stress research ([Venditti & Di Meo, 2006, Cell Mol Life Sci](https://pubmed.ncbi.nlm.nih.gov/16389448/)).
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Ames et al., 1981, PNAS](https://pubmed.ncbi.nlm.nih.gov/6947260/) (PMID:6947260, DOI:10.1073/pnas.78.11.6858) — `primary_literature` / `establishes_timeline`: Landmark paper demonstrating uric acid acts as a physiological radical scavenger in human plasma.
+- [Burton et al., 1985, Philos Trans R Soc Lond B](https://pubmed.ncbi.nlm.nih.gov/2869517/) (PMID:2869517, DOI:10.1098/rstb.1985.0164) — `primary_literature` / `supports_mechanism`: Foundational work establishing alpha-tocopherol as the major lipid-soluble chain-breaking antioxidant trapping peroxyl radicals.
+- [Niki, 1987, Ann N Y Acad Sci](https://pubmed.ncbi.nlm.nih.gov/3304060/) (PMID:3304060, DOI:10.1111/j.1749-6632.1987.tb23761.x) — `primary_literature` / `supports_mechanism`: Establishes synergistic chain-breaking peroxyl radical scavenging by vitamins E and C.
+- [Niki, 1987, Br J Cancer Suppl](https://pubmed.ncbi.nlm.nih.gov/3307868/) (PMID:3307868) — `primary_literature` / `supports_mechanism`: Distinguishes lipid-phase (vitamin E) and aqueous-phase (vitamin C, uric acid, glutathione) chain-breaking antioxidants.
+- [Stocker et al., 1987, Science](https://pubmed.ncbi.nlm.nih.gov/3029864/) (PMID:3029864, DOI:10.1126/science.3029864) — `primary_literature` / `supports_phenomenon`: Demonstrates bilirubin acts as an efficient physiological chain-breaking antioxidant against lipid peroxyl radicals.
+- [Stocker & Ames, 1987, PNAS](https://pubmed.ncbi.nlm.nih.gov/3479781/) (PMID:3479781, DOI:10.1073/pnas.84.22.8130) — `primary_literature` / `supports_phenomenon`: Demonstrates peroxyl radical trapping stoichiometry of bilirubin and biliverdin (4.7 radicals per biliverdin).
+- [Venditti et al., 1997, J Endocrinol](https://pubmed.ncbi.nlm.nih.gov/9390017/) (PMID:9390017, DOI:10.1677/joe.0.1550151) — `primary_literature` / `refutes_phenomenon`: Shows hyperthyroid T3 treatment increases lipid peroxidation and oxidative susceptibility in rat liver and heart.
+- [Venditti et al., 2003, Free Radic Biol Med](https://pubmed.ncbi.nlm.nih.gov/12927598/) (PMID:12927598, DOI:10.1016/s0891-5849(03)00331-9) — `primary_literature` / `refutes_phenomenon`: Shows T3 elevates mitochondrial hydroperoxides and protein carbonyls whereas hypothyroidism lowers them.
+- [Farina et al., 2003, Nutrition](https://pubmed.ncbi.nlm.nih.gov/12781854/) (PMID:12781854, DOI:10.1016/s0899-9007(02)01078-x) — `primary_literature` / `qualifies_phenomenon`: Peat's own cited rat liver study showing coconut oil lowered baseline TBARS vs. soybean oil while selenite depleted thiols as a pro-oxidant.
+- [Miller et al., 2005, Ann Intern Med](https://pubmed.ncbi.nlm.nih.gov/15537682/) (PMID:15537682, DOI:10.7326/0003-4819-142-1-200501040-00110) — `systematic_review_or_meta` / `refutes_phenomenon`: Meta-analysis of 19 RCTs (n=135,967) finding high-dose vitamin E (>=400 IU/d) increased all-cause mortality.
+- [Venditti & Di Meo, 2006, Cell Mol Life Sci](https://pubmed.ncbi.nlm.nih.gov/16389448/) (PMID:16389448, DOI:10.1007/s00018-005-5457-9) — `primary_literature` / `refutes_mechanism`: Comprehensive review showing thyroid hormone increases mitochondrial electron-carrier content and ROS/RNS generation.
+- [Hulbert et al., 2007, Physiol Rev](https://pubmed.ncbi.nlm.nih.gov/17928583/) (PMID:17928583, DOI:10.1152/physrev.00047.2006) — `primary_literature` / `qualifies_phenomenon`: Establishes that fatty acids differ dramatically in peroxidation susceptibility (membrane peroxidizability index), explaining saturated fats' passive resistance rather than active chain-breaking.
+- [O'Connor et al., 2022, JAMA](https://pubmed.ncbi.nlm.nih.gov/35727272/) (PMID:35727272, DOI:10.1001/jama.2021.15650) — `systematic_review_or_meta` / `refutes_phenomenon`: USPSTF systematic review (84 studies, n=739,803) finding vitamin E has no benefit for CVD events or mortality and increases hemorrhagic stroke.
+- [Maggio et al., 2024, Nutr Rev](https://pubmed.ncbi.nlm.nih.gov/37698992/) (PMID:37698992, DOI:10.1093/nutrit/nuad114) — `systematic_review_or_meta` / `refutes_phenomenon`: Meta-analysis of 16 RCTs showing vitamin E does not reduce stroke and with other antioxidants increases hemorrhagic stroke (RR 1.22).
 
 ## Peat's Cited Sources
-- [[SRC-2193 - Burlakova (1980)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cholesterol-longevity]])
-- [[SRC-2196 - Kok (1991)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cholesterol-longevity]])
-- [[SRC-1051 - Unknown (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[iron-dangers]])
+- [[SRC-2193 - Burlakova (1980)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[cholesterol-longevity]]) — Supports that antioxidants inhibit pathological lipid peroxidation in cardiovascular disease, but does not establish saturated-fat chain-breaking cooperation or Peat's diverse list of hormonal/mineral chain breakers—and in fact explicitly notes antioxidants increase membrane accumulation of easily oxidized unsaturated phospholipids and membrane fluidity.
+- [[SRC-2196 - Kok (1991)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[cholesterol-longevity]]) — Supports the hypothesis that low selenium relative to n-6 PUFAs (with low vitamin E) associates with coronary stenosis, but serum PUFA levels themselves did not differ between cases and controls, saturated fats were not shown to be protective, and the authors stressed definitive causal conclusions could not be drawn.
+- [[SRC-1051 - Unknown (1994)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[iron-dangers]]) — Supports that one specific sulfur-containing ketimine dimer protects bovine heart submitochondrial particles from lipid peroxidation without inhibiting Complex I NADH-oxidase, but Peat extrapolates this single in vitro compound to vitamins E/C, saturated fats, and a broad list of hormones/minerals (thyroxine, sodium, magnesium, lithium, iodine, vitamin A) acting as chain-breaking antioxidants.
 - [[SRC-2648 - Unknown (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[epilepsy-progesterone]])
-- [[SRC-2642 - Unknown (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[epilepsy-progesterone]])
-- [[SRC-2197 - Mahfouz (1997)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cholesterol-longevity]])
-- [[SRC-2195 - Kang (2001)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cholesterol-longevity]])
-- [[SRC-2194 - Farina (2003)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cholesterol-longevity]])
+- [[SRC-2642 - Unknown (1996)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[epilepsy-progesterone]])
+- [[SRC-2197 - Mahfouz (1997)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[cholesterol-longevity]]) — Supports that high-dose vitamins E and C reduce experimental rabbit cholesterol-induced atherosclerosis via lowered oxysterol/lipoprotein oxidation, but does not address human CVD trials, saturated-fat chain-breaking synergy, or Peat's broader list of mineral/hormonal chain breakers.
+- [[SRC-2195 - Kang (2001)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[cholesterol-longevity]]) — Supports protective effects of selenium supplementation on immune/NO markers in high-fat-diet atherogenic rats, but does not demonstrate radical chain-breaking kinetics, non-inhibition of mitochondrial respiration, saturated-fat antioxidant synergy, or human CVD prevention.
+- [[SRC-2194 - Farina (2003)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[cholesterol-longevity]]) — Supports lower hepatic TBARS susceptibility on coconut oil vs. soybean oil and dietary-fat-dependent in vitro protection by selenite against mercury-induced lipid peroxidation, but selenite acted as a thiol pro-oxidant rather than a classic chain-breaking antioxidant, and neither atherosclerosis nor mitochondrial respiration was tested.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
@@ -91,3 +119,9 @@ tags:
 #### [[fats-degeneration3]] (¶8, `asserted_bare`)
 > Several of the degenerative conditions produced by the "essential fatty acids" can be reversed by use of saturated fats, varying in length from the short chains of coconut oil to the very long chains of waxes.
 - *Attribution note:* Introductory thesis asserted bare; see also Molina et al. 2003 (p39/p110) on long-chain sugarcane-wax fatty acids.
+
+## Verification Search Log
+- `pubmed_search.py`: `(tocopherol[tiab] OR "vitamin E"[tiab]) AND "chain-breaking"[tiab] AND (Burton[Author] OR Niki[Author])` → Retrieved Burton et al. (1985) and Niki (1987) establishing chain-breaking antioxidant chemistry.
+- `pubmed_search.py`: `(Ames BN[Author] AND "uric acid"[ti]) OR (Stocker R[Author] AND bilirubin[ti] AND 1987[dp])` → Retrieved Ames et al. (1981) and Stocker et al. (1987) on uric acid and bilirubin/biliverdin.
+- `pubmed_search.py`: `(Venditti[Author] AND "thyroid"[ti] AND "oxidative stress"[tiab])` → Retrieved Venditti & Di Meo (1997, 2003, 2006) proving thyroid hormone increases mitochondrial ROS and lipid peroxidation in vivo.
+- `pubmed_search.py`: `(Hulbert AJ[Author] AND 2007[dp] AND "Physiol Rev"[ta]) OR (O'Connor EA[Author] AND 2022[dp] AND JAMA[ta] AND "vitamin")` → Retrieved Hulbert et al. (2007) on membrane peroxidizability and USPSTF 2022 JAMA review on vitamin E/CVD.

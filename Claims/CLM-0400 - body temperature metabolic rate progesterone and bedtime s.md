@@ -4,18 +4,18 @@ claim_id: CLM-0400
 claim_tier: thesis
 claim_type: physiological
 biological_context: human_clinical
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
+verification_status: verified
+phenomenon_status: partially_confirmed
+mechanism_status: wrong_mechanism
+own_source_contradicts: "no"
 own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+evidence_scope: human_rct_or_regulator
+confidence: high
+timing_vs_field: divergent_no_consensus
 first_asserted_date: 2000–2006
 date_precision: date_range
-field_first_primary_year: null
-field_consensus_year: null
+field_first_primary_year: 1983
+field_consensus_year: 2019
 citation_rollup: mixed
 article_count: 6
 cited_source_count: 10
@@ -38,20 +38,42 @@ tags:
 - **Proposed Mechanism:** Adequate cellular ATP/CO2 and higher body temperature stabilize the high-energy resting state required for slow-wave sleep; warming interventions, thyroid, salt, and sugar suppress waking adrenaline and elevate temperature.
 - **First Asserted:** `2000–2006` (date_range) — Earliest Wayback verified in aging-estrogen-progesterone (latest ref: 2000, copyright: 2006, Wayback: 2006-08-10); also asserted in 5 other article(s).
 - **Citation Status:** `mixed` (10 Peat-cited source(s) across 6 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `wrong_mechanism` | **Timing vs. Field:** `divergent_no_consensus`
+- **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
+
+## Verdict Analysis
+### Phenomenon
+Several individual sleep interventions named in this claim have genuine clinical trial support, whereas others—notably thyroid hormone as a general sleep aid and bedtime salty/sugary snacks for slow-wave sleep—are unsupported or opposite in direction. First, warm baths/showers (40-42.5 C, 1-2 h before bed) and warming the feet genuinely shorten sleep-onset latency and improve sleep efficiency and subjective quality ([Krauchi et al., 1999, Nature](https://pubmed.ncbi.nlm.nih.gov/10485703/); meta-analysis of 17 studies: [Haghayegh et al., 2019, Sleep Med Rev](https://pubmed.ncbi.nlm.nih.gov/31102877/)). Second, oral micronized progesterone (300 mg at 23:00 h) reduced wake after sleep onset by 53% and increased slow-wave sleep by ~50% under disturbed sleep conditions in a double-blind crossover RCT of postmenopausal women ([Caufriez et al., 2011, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/21289261/)). Third, severe dietary sodium restriction (<500 mg/day) increased nighttime plasma norepinephrine and reduced REM and slow-wave sleep in healthy young men ([Vitiello et al., 1983, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/6822653/)), and a high-glycemic-index carbohydrate meal shortened sleep-onset latency when eaten 4 h—more than 1 h—before bed without changing slow-wave sleep or sleep duration ([Afaghi et al., 2007, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/17284739/)). However, contrary to Peat's claim that raising metabolic rate via thyroid hormone improves sleep, hyperthyroidism/thyrotoxicosis classically CAUSES insomnia and fragmented sleep, while both overt hypo- and hyperthyroidism overlap with sleep disorders ([Green et al., 2021, Front Endocrinol](https://pubmed.ncbi.nlm.nih.gov/34504473/); [Lee & Pearce, 2023, JAMA](https://pubmed.ncbi.nlm.nih.gov/37847271/)), and no clinical trial shows bedtime or overnight salty/sugary foods improve slow-wave sleep or sleep duration on normal diets.
+
+### Proposed Mechanism
+Peat's unifying thermoregulatory mechanism—that raising core body temperature, metabolic rate, and cellular ATP/CO2 stabilizes deep slow-wave sleep—is directly inverted relative to human sleep physiology. Both the classic warm-feet experiment ([Krauchi et al., 1999, Nature](https://pubmed.ncbi.nlm.nih.gov/10485703/)) and the meta-analysis of pre-bedtime warm baths ([Haghayegh et al., 2019, Sleep Med Rev](https://pubmed.ncbi.nlm.nih.gov/31102877/)) establish that distal skin warming promotes sleep onset and slow-wave sleep by increasing palm/sole vasodilation and heat dissipation to produce a DECLINE in core body temperature—not a rise. Likewise, oral progesterone restores disturbed sleep primarily through sedative GABAergic neuroactive metabolites (such as allopregnanolone) rather than raising core temperature or ATP/CO2 ([Caufriez et al., 2011, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/21289261/)), high-GI carbohydrate sleep-onset shortening is attributed to insulin-facilitated brain tryptophan/serotonin uptake rather than warming and adrenaline suppression ([Afaghi et al., 2007, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/17284739/)), and Peat's cited rodent BAT-SWS study actually used a beta-3 ADRENERGIC agonist while cortical brain temperature did NOT rise ([Dewasmes et al., 2003, Neurosci Lett](https://pubmed.ncbi.nlm.nih.gov/12633889/)).
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `1983` | **Mainstream / Regulatory Consensus:** `2019`
+
+Peat asserted this thesis in 2000-2006 (Wayback upper bound 2006-08-10)—years after severe sodium restriction's nocturnal-norepinephrine sleep disruption ([Vitiello et al., 1983, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/6822653/)) and the distal-vasodilation core-cooling mechanism of warm feet ([Krauchi et al., 1999, Nature](https://pubmed.ncbi.nlm.nih.gov/10485703/)) had already been published. Sleep medicine never adopted his contrarian thesis that raising core body temperature via thyroid hormone, salt, and sugar drives deep slow-wave sleep, and subsequent meta-analyses confirmed the core-cooling mechanism ([Haghayegh et al., 2019, Sleep Med Rev](https://pubmed.ncbi.nlm.nih.gov/31102877/)).
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Vitiello et al., 1983, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/6822653/) (PMID:6822653, DOI:10.1210/jcem-56-3-553) — `primary_literature` / `supports_phenomenon`: Showed extreme low-sodium diet (<500 mg/d) elevated nighttime plasma norepinephrine and reduced SWS/REM sleep in healthy young men.
+- [Krauchi et al., 1999, Nature](https://pubmed.ncbi.nlm.nih.gov/10485703/) (PMID:10485703, DOI:10.1038/43366) — `primary_literature` / `refutes_mechanism`: Landmark demonstration that warming feet promotes rapid sleep onset via distal vasodilation and core heat dissipation (cooling), not raising core temperature.
+- [Dewasmes et al., 2003, Neurosci Lett](https://pubmed.ncbi.nlm.nih.gov/12633889/) (PMID:12633889, DOI:10.1016/s0304-3940(03)00018-1) — `primary_literature` / `refutes_mechanism`: Peat-cited rat study showing SWS rose after beta-3 adrenergic activation of BAT without any increase in cortical brain temperature.
+- [Afaghi et al., 2007, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/17284739/) (PMID:17284739, DOI:10.1093/ajcn/85.2.426) — `primary_literature` / `qualifies_phenomenon`: Crossover trial showing a high-GI meal 4 h (better than 1 h) before bed shortened SOL without altering SWS or duration, attributed to tryptophan/serotonin uptake.
+- [Caufriez et al., 2011, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/21289261/) (PMID:21289261, DOI:10.1210/jc.2010-2558) — `primary_literature` / `supports_phenomenon`: Double-blind RCT in postmenopausal women showing bedtime 300 mg progesterone cut WASO by 53% and raised SWS ~50% under disturbed sleep via sedative neurosteroid pathways.
+- [Haghayegh et al., 2019, Sleep Med Rev](https://pubmed.ncbi.nlm.nih.gov/31102877/) (PMID:31102877, DOI:10.1016/j.smrv.2019.04.008) — `systematic_review_or_meta` / `refutes_mechanism`: Meta-analysis of 17 studies confirming warm baths/showers 1-2 h before bed improve sleep quality/efficiency and shorten SOL specifically by facilitating core body temperature decline.
+- [Green et al., 2021, Front Endocrinol](https://pubmed.ncbi.nlm.nih.gov/34504473/) (PMID:34504473, DOI:10.3389/fendo.2021.725829) — `primary_literature` / `qualifies_phenomenon`: Review documenting clinical overlap of both hyperthyroidism and hypothyroidism with insomnia and sleep disorders.
+- [Lee & Pearce, 2023, JAMA](https://pubmed.ncbi.nlm.nih.gov/37847271/) (PMID:37847271, DOI:10.1001/jama.2023.19052) — `primary_literature` / `refutes_phenomenon`: Clinical review confirming insomnia is a hallmark symptom of hyperthyroidism/thyrotoxicosis, refuting thyroid excess as a general sleep enhancer.
 
 ## Peat's Cited Sources
 - [[SRC-3340 - Dohanics (1990)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[water]])
 - [[SRC-3404 - Gougeon (1991)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
-- [[SRC-0846 - Sharma (1993)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
-- [[SRC-3339 - Burns (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[water]])
-- [[SRC-3341 - Murck (2003)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[water]])
-- [[SRC-0908 - Horton (1988)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[salt]])
-- [[SRC-0909 - Horton (1988)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[salt]])
-- [[SRC-1787 - Ramm (1990)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[aging-estrogen-progesterone]])
-- [[SRC-1786 - Nakanishi (1997)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[aging-estrogen-progesterone]])
-- [[SRC-0907 - Dewasmes (2003)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[salt]])
+- [[SRC-0846 - Sharma (1993)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[edema-heart-failure-hypertension-sarcopenia]]) — Supports that severe dietary sodium restriction elevates sympathetic noradrenaline and urinary serotonin/5-HIAA in healthy young men, but did not assess sleep, insomnia, body temperature, bedtime salty/sugary foods, or older adults.
+- [[SRC-3339 - Burns (1996)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[water]])
+- [[SRC-3341 - Murck (2003)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[water]])
+- [[SRC-0908 - Horton (1988)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `misrepresents`, in [[salt]]) — Peat cites Horton et al. (1988) to claim 'Increasing GABA in the brain increases brown fat heat production,' omitting that in this Neuropharmacology paper direct i.c.v. GABA alone had NO significant effect on BAT thermogenesis and GABAA activation actually inhibited it (only selective GABAB agonism raised BAT heat production), and neither sleep nor sodium was studied.
+- [[SRC-0909 - Horton (1988)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[salt]]) — Supports that chronic pharmacologic inhibition of GABA transaminase increases rat BAT thermogenic capacity, but did not measure slow-wave sleep, sodium, sugar, thyroid hormone, or human sleep outcomes.
+- [[SRC-1787 - Ramm (1990)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[aging-estrogen-progesterone]]) — Supports the positive link between slow-wave sleep and cerebral protein synthesis in rats, extrapolated by Peat to broad claims about thermogenesis, metabolic rate, thyroid, progesterone, and bedtime salt/sugar improving human sleep.
+- [[SRC-1786 - Nakanishi (1997)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[aging-estrogen-progesterone]]) — Supports the specific correlation between deep NREM sleep duration and regional cerebral protein synthesis rates in rhesus monkeys, but provides no evidence regarding metabolic rate, body temperature, aging sleep decline, progesterone, thyroid, or bedtime salt/sugar interventions.
+- [[SRC-0907 - Dewasmes (2003)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[salt]]) — Supports that selective beta-3 adrenergic activation of rat BAT thermogenesis correlated with increased SWS, but brain/cortical temperature did not rise, adrenergic agonism (rather than adrenaline suppression) drove the effect, and dietary salt/sugar/thyroid/human sleep were not tested.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
@@ -115,3 +137,8 @@ tags:
 > The sleep-inducing effect of salty food is probably related to the anti-excitatory effects of hyperosmolarity, of adequate thyroid function, and of carbon dioxide.
 - *Local mechanism phrasing:* Hyperosmolarity reduces nerve sensitivity and excitation, facilitating sleep.
 - *Attribution note:* Asserted without direct citation.
+
+## Verification Search Log
+- `pubmed_search.py`: `--pmids 10485703,31102877,21289261` → Verified Krauchi (1999, Nature), Haghayegh (2019, Sleep Med Rev), and Caufriez (2011, JCEM).
+- `pubmed_search.py`: `Vitiello[Author] AND sodium AND sleep / Afaghi[Author] AND "High-glycemic-index carbohydrate meals" AND sleep` → Retrieved Vitiello et al. (1983, PMID 6822653) and Afaghi et al. (2007, PMID 17284739).
+- `pubmed_search.py`: `(hyperthyroidism OR thyrotoxicosis) AND (insomnia OR "sleep architecture") AND humans[MeSH]` → Retrieved Lee & Pearce (2023, JAMA, PMID 37847271) and Green et al. (2021, PMID 34504473).

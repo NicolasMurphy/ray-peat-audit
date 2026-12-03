@@ -4,17 +4,17 @@ claim_id: CLM-0561
 claim_tier: thesis
 claim_type: physiological
 biological_context: mammalian_general
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
-own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+verification_status: verified
+phenomenon_status: partially_confirmed
+mechanism_status: partially_right
+own_source_contradicts: contradicts_phenomenon
+own_source_contradiction_count: 1
+evidence_scope: human_observational
+confidence: high
+timing_vs_field: divergent_no_consensus
 first_asserted_date: 2005–2008
 date_precision: date_range
-field_first_primary_year: null
+field_first_primary_year: 2000
 field_consensus_year: null
 citation_rollup: mixed
 article_count: 6
@@ -38,26 +38,49 @@ tags:
 - **Proposed Mechanism:** Uncoupled mitochondrial respiration consumes substantial fuel and oxygen even at rest to produce more carbon dioxide without proportionate ATP generation, lowering reactive cellular damage and supporting longer lifespan.
 - **First Asserted:** `2005–2008` (date_range) — Earliest Wayback verified in adaptive-substance (latest ref: 2005, copyright: 2001, Wayback: 2008-01-19); also asserted in 5 other article(s).
 - **Citation Status:** `mixed` (16 Peat-cited source(s) across 6 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `partially_right` | **Timing vs. Field:** `divergent_no_consensus`
+- **Own Cited Source Contradicts Claim:** `contradicts_phenomenon` (`1` contradicting source(s)) — [SRC-1499] Northrop (1926, PMID 19872254/PMC2140822) and Loeb & Northrop (1916, PMID 16586628) directly contradict Peat's claim (unsaturatedfats p18) that 'around 1916, Northrup observed that fruit flies that metabolized at the highest rate lived the longest': colder, slower-metabolizing flies lived much longer, and Northrop (1926) explicitly showed light-accelerated CO2 production did not extend lifespan.
+
+## Verdict Analysis
+### Phenomenon
+Modern comparative and experimental biogerontology supports half of this thesis while contradicting its sweeping generalization to mammals and humans. First, strict universal versions of Pearl's 1928 'rate of living' theory are indeed widely rejected across taxonomic classes (e.g., birds and bats have high mass-specific metabolic rates and long lifespans; [Speakman, 2005, J Exp Biol](https://pubmed.ncbi.nlm.nih.gov/15855403/); [Hulbert, 2003, J Exp Biol](https://pubmed.ncbi.nlm.nih.gov/12796449/)). Second, in specific rodent and intraspecific models, higher resting respiration accompanied by mild mitochondrial uncoupling DOES correlate with or causally extend lifespan: outbred mice in the top metabolic-intensity quartile had 17% higher resting O2 consumption, greater skeletal-muscle proton leak, and 36% longer lifespan ([Speakman et al., 2004, Aging Cell](https://pubmed.ncbi.nlm.nih.gov/15153176/)), low-dose 2,4-dinitrophenol uncoupling increased tissue respiration, lowered oxidative damage, and extended mouse lifespan ([Caldeira da Silva et al., 2008, Aging Cell](https://pubmed.ncbi.nlm.nih.gov/18505478/)), and homozygous tau-mutant hamsters with ~20% higher mass-specific metabolic rate lived 14–16% longer ([Oklejewicz & Daan, 2002, J Biol Rhythms](https://pubmed.ncbi.nlm.nih.gov/12054192/)). HOWEVER, higher metabolic rate does NOT universally predict longevity across mammals or humans: Peat's own cited review ([Speakman, 2005, J Exp Biol](https://pubmed.ncbi.nlm.nih.gov/15855403/)) reported a significant NEGATIVE interspecific correlation between residual lifespan and residual daily energy expenditure in mammals; two landmark human prospective cohorts—the Baltimore Longitudinal Study of Aging (HR 1.53 for top BMR tier; [Ruggiero et al., 2008, J Gerontol A Biol Sci Med Sci](https://pubmed.ncbi.nlm.nih.gov/18693224/)) and Pima Indians (HR 1.25–1.29 per +100 kcal/24 h; [Jumpertz et al., 2011, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/21450984/))—found HIGHER resting/24-h metabolic rate predicts HIGHER human mortality; and the 2-year human CALERIE caloric-restriction RCT showed sustained metabolic SLOWING (−80 to −120 kcal/day), lower thyroid axis activity, and REDUCED oxidative stress (F2-isoprostanes) ([Redman et al., 2018, Cell Metab](https://pubmed.ncbi.nlm.nih.gov/29576535/)).
+
+### Proposed Mechanism
+Peat's mechanism is partially right in identifying mild mitochondrial uncoupling (proton leak) as a real physiological pathway capable of lowering mitochondrial reactive oxygen species (ROS) and extending lifespan in rodents ([Brand, 2000, Exp Gerontol](https://pubmed.ncbi.nlm.nih.gov/11053672/); [Speakman et al., 2004, Aging Cell](https://pubmed.ncbi.nlm.nih.gov/15153176/); [Caldeira da Silva et al., 2008, Aging Cell](https://pubmed.ncbi.nlm.nih.gov/18505478/)). However, Brand's 'uncoupling to survive' mechanism works by dissipating inner-membrane proton-motive force (oxidizing ubiquinone and suppressing superoxide production at Complexes I/III)—NOT because uncoupling 'produces more carbon dioxide' as a protective longevity mediator. Moreover, Peat's accompanying claim that calorie restriction operates by maintaining a higher metabolic rate is contradicted by human CALERIE data showing persistent metabolic slowing with lower thyroid activity and reduced oxidative damage ([Redman et al., 2018, Cell Metab](https://pubmed.ncbi.nlm.nih.gov/29576535/)), and membrane acyl unsaturation/peroxidizability is a separate major correlate of comparative longevity ([Hulbert, 2003, J Exp Biol](https://pubmed.ncbi.nlm.nih.gov/12796449/)).
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `2000` | **Mainstream / Regulatory Consensus:** `N/A`
+
+Brand's 'uncoupling to survive' hypothesis (2000; [Brand, 2000, Exp Gerontol](https://pubmed.ncbi.nlm.nih.gov/11053672/)) and Speakman's mouse uncoupling study (2004; [Speakman et al., 2004, Aging Cell](https://pubmed.ncbi.nlm.nih.gov/15153176/)) preceded Peat's earliest verified Wayback date (2008-01-19; date range 2005–2008), and low-dose DNP lifespan extension in mice appeared concurrently in 2008 ([Caldeira da Silva et al., 2008, Aging Cell](https://pubmed.ncbi.nlm.nih.gov/18505478/)). However, biogerontology has never reached consensus that higher metabolic rate generally extends mammalian lifespan—and subsequent human longitudinal cohorts and CALERIE RCT evidence (2008–2018) point in the opposite direction for human BMR and mortality ([Ruggiero et al., 2008, J Gerontol A Biol Sci Med Sci](https://pubmed.ncbi.nlm.nih.gov/18693224/); [Redman et al., 2018, Cell Metab](https://pubmed.ncbi.nlm.nih.gov/29576535/)).
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Brand, 2000, Exp Gerontol](https://pubmed.ncbi.nlm.nih.gov/11053672/) (PMID:11053672, DOI:10.1016/s0531-5565(00)00135-2) — `primary_literature` / `supports_mechanism`: Originating 'uncoupling to survive' paper proposing mitochondrial proton leak lowers ubiquinone reduction state and superoxide ROS generation.
+- [Oklejewicz & Daan, 2002, J Biol Rhythms](https://pubmed.ncbi.nlm.nih.gov/12054192/) (PMID:12054192, DOI:10.1177/07430402017003004) — `primary_literature` / `supports_phenomenon`: Peat's own cited source (SRC-0872) showing homozygous tau-mutant hamsters (+20% mass-specific MR) lived 14-16% longer, though cause remained unresolved.
+- [Hulbert, 2003, J Exp Biol](https://pubmed.ncbi.nlm.nih.gov/12796449/) (PMID:12796449, DOI:10.1242/jeb.00399) — `primary_literature` / `context`: Membrane-pacemaker hypothesis linking comparative longevity across birds and mammals to membrane fatty-acyl peroxidation resistance rather than metabolic rate alone.
+- [Speakman et al., 2004, Aging Cell](https://pubmed.ncbi.nlm.nih.gov/15153176/) (PMID:15153176, DOI:10.1111/j.1474-9728.2004.00097.x) — `primary_literature` / `supports_phenomenon`: Outbred mice in the highest metabolic-intensity quartile had 17% higher resting O2 consumption, higher muscle proton conductance (ANT/UCP3), and 36% longer lifespan.
+- [Speakman, 2005, J Exp Biol](https://pubmed.ncbi.nlm.nih.gov/15855403/) (PMID:15855403, DOI:10.1242/jeb.01556) — `primary_literature` / `qualifies_phenomenon`: Peat's own cited review (SRC-0869): notes cross-class failure of rate-of-living and intraspecific uncoupling, while reporting a significant NEGATIVE correlation between residual lifespan and residual DEE in mammals.
+- [Caldeira da Silva et al., 2008, Aging Cell](https://pubmed.ncbi.nlm.nih.gov/18505478/) (PMID:18505478, DOI:10.1111/j.1474-9726.2008.00407.x) — `primary_literature` / `supports_phenomenon`: Low-dose 2,4-dinitrophenol mild mitochondrial uncoupling enhanced tissue respiration, lowered ROS and DNA/protein oxidation, improved metabolic markers, and extended mouse lifespan.
+- [Ruggiero et al., 2008, J Gerontol A Biol Sci Med Sci](https://pubmed.ncbi.nlm.nih.gov/18693224/) (PMID:18693224, DOI:10.1093/gerona/63.7.698) — `primary_literature` / `refutes_phenomenon`: 40-year Baltimore Longitudinal Study of Aging (n=1,227): higher BMR was an independent risk factor for human mortality (HR 1.28 and 1.53 in upper tiers).
+- [Jumpertz et al., 2011, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/21450984/) (PMID:21450984, DOI:10.1210/jc.2010-2944) — `primary_literature` / `refutes_phenomenon`: Longitudinal study in 652 nondiabetic Pima Indians showing higher 24-h energy expenditure (HR 1.29) and RMR (HR 1.25 per +100 kcal/d) predict higher natural mortality.
+- [Redman et al., 2018, Cell Metab](https://pubmed.ncbi.nlm.nih.gov/29576535/) (PMID:29576535, DOI:10.1016/j.cmet.2018.02.019) — `primary_literature` / `refutes_phenomenon`: 2-year human CALERIE RCT showing 15% caloric restriction produced sustained metabolic slowing (-80 to -120 kcal/d), reduced thyroid axis activity, and lower oxidative damage.
 
 ## Peat's Cited Sources
-- [[SRC-1496 - Unknown (1917)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
+- [[SRC-1496 - Unknown (1917)]] (`bibliography_inferred`, retrieval: `metadata_only`, fidelity: `pending`, in [[unsaturatedfats]])
 - [[SRC-1502 - Unknown (1935)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
 - [[SRC-0871 - Unknown (1967)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[salt]])
 - [[SRC-0873 - Chinet (1978)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[salt]])
 - [[SRC-0868 - Masoro (1982)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[salt]])
 - [[SRC-0867 - Lambert (2004)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[salt]])
 - [[SRC-0866 - Bevilacqua (2005)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[salt]])
-- [[SRC-1498 - Raymond (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
-- [[SRC-1500 - Unnamed (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
+- [[SRC-1498 - Raymond (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[unsaturatedfats]]) — Adversarial citation: Peat invokes Pearl's 1928 rate-of-living monograph and water-only cantaloupe seedling experiments solely as the historical theory he argues against, without citing a verifiable primary passage; monograph full text was not retrieved.
+- [[SRC-1500 - Unnamed (nd)]] (`explicitly_cited`, retrieval: `unretrievable`, fidelity: `unretrievable`, in [[unsaturatedfats]]) — Unnamed 'study of nurses' provides no author, journal, year, or identifiable citation and could not be retrieved.
 - [[SRC-1501 - Raymond (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
-- [[SRC-1499 - John (1916)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
+- [[SRC-1499 - John (1916)]] (`explicitly_cited`, retrieval: `full_text`, fidelity: `contradicts/phenomenon`, in [[unsaturatedfats]]) — While Northrop (1926) did reject Rubner/Pearl's constant lifetime CO2 limit, Northrop's actual experiments directly contradict Peat's claim (unsaturatedfats p18) that 'around 1916, Northrup observed that fruit flies that metabolized at the highest rate lived the longest': Loeb & Northrop (1916/1917) found cooler, slower-metabolizing flies lived much longer, and Northrop (1926, full text PMC2140822) explicitly stated that light-accelerated CO2 production had no lifespan-extending effect and attributed longer light-culture lifespan to lower temperature.
 - [[SRC-4033 - Smoake (1977)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fatigue-aging-recuperation]])
-- [[SRC-0870 - Unknown (2000)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[salt]])
-- [[SRC-0872 - Unknown (2002)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[salt]])
+- [[SRC-0870 - Unknown (2000)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[salt]]) — FASEB J 2000 meeting abstract text could not be directly retrieved from PubMed, OpenAlex, or open archives (its subsequent full peer-reviewed publication is Speakman et al. 2004, PMID 15153176).
+- [[SRC-0872 - Unknown (2002)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[salt]]) — Supports that homozygous tau-mutant hamsters with ~20% higher mass-specific metabolic rate lived 14-16% longer than wild-type controls (counter to simple rate-of-living), but authors did not measure mitochondrial uncoupling, ROS, or CO2 and explicitly stated the cause of extended lifespan remains unresolved.
 - [[SRC-4034 - Speakman (2004)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fatigue-aging-recuperation]])
-- [[SRC-0869 - Unknown (2005)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[salt]])
+- [[SRC-0869 - Unknown (2005)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[salt]]) — Supports Peat's intraspecific small-dog/uncoupling points and the decline of simple rate-of-living dogma (note Peat cites 'Speakman, 2003' in prose for this 2005 review), but Peat omits Speakman's own finding of a significant NEGATIVE interspecific correlation between residual lifespan and residual daily energy expenditure in mammals and mixed intraspecific/ectotherm evidence.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
@@ -141,3 +164,10 @@ tags:
 #### [[unsuitablefats]] (¶11, `asserted_bare`)
 > Building on the idea that the oils are health-promoters which increase metabolic efficiency, the never-viable "rate of aging" theory was resuscitated: The anti-respiratory effect of PUFA is used (illogically) to return to the idea that aging occurs in proportion to the amount of oxygen consumed, because animals which lack the supposedly essential nutrients ("defective animals") consume oxygen rapidly--burning calories rapidly, they are supposed to be like a candle that won't last as long if it burns intensely. The old theory is simply resuscitated to explain why the anti-respiratory action of PUFA might be beneficial, justifying further promotion of their use as food and drugs.
 - *Attribution note:* Asserted directly without citation.
+
+## Verification Search Log
+- `pubmed_search.py`: `"Uncoupling to survive? The role of mitochondrial inefficiency in ageing"` → Retrieved Brand (2000) proposing proton-leak uncoupling reduces mitochondrial ROS.
+- `pubmed_search.py`: `"Mild mitochondrial uncoupling in mice affects energy metabolism"` → Retrieved Caldeira da Silva et al. (2008) proving low-dose DNP extends mouse lifespan.
+- `pubmed_search.py`: `Ruggiero[Author] AND "basal metabolic rate" AND mortality AND 2008[dp]` → Retrieved BLSA 40-year cohort showing high BMR increases human mortality risk.
+- `pubmed_search.py`: `Jumpertz[Author] AND "energy expenditure" AND mortality AND 2011[dp]` → Retrieved Pima Indian cohort showing higher 24-h EE and RMR predict natural mortality.
+- `pubmed_search.py`: `"Metabolic Slowing and Reduced Oxidative Damage with Sustained Caloric Restriction"` → Retrieved Redman et al. (2018, Cell Metab) CALERIE 2-year human CR trial.

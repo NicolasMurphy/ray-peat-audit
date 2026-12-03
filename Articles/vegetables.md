@@ -25,17 +25,17 @@ tags:
 
 ## Claims Asserted in This Article
 - [[CLM-0422 - protein deficiency increases estrogen exposure]] (`phenomenon: mixed_or_contested`, `mechanism: none_proposed`)
-- [[CLM-0711 - pufa inhibit proteolytic enzymes impairing digestion fibri]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0711 - pufa inhibit proteolytic enzymes impairing digestion fibri]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
 - [[CLM-0718 - cancer mortality decline and cure rates artifacts of age r]] (`phenomenon: refuted`, `mechanism: none_proposed`)
-- [[CLM-0719 - ruminant biohydrogenation purifies milk beef lamb against]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0723 - prenatal early life estrogen pufa radiation imprinting ear]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0986 - plant stress defense toxins and allergens]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0992 - animal livers detoxify and excrete pesticides and phytotox]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0993 - gustatory instincts guide nutrient seeking and bitter plan]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0994 - non endogenous plant defensive chemicals used as drugs car]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0995 - plant toxins concentrate in seeds and leaves making fruits]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0996 - standard protein charts mislead by ignoring water content]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0997 - natural phytochemicals and culinary herbs are mutagenic cy]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0719 - ruminant biohydrogenation purifies milk beef lamb against]] (`phenomenon: partially_confirmed`, `mechanism: confirmed`)
+- [[CLM-0723 - prenatal early life estrogen pufa radiation imprinting ear]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0986 - plant stress defense toxins and allergens]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0992 - animal livers detoxify and excrete pesticides and phytotox]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0993 - gustatory instincts guide nutrient seeking and bitter plan]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0994 - non endogenous plant defensive chemicals used as drugs car]] (`phenomenon: confirmed`, `mechanism: partially_right`)
+- [[CLM-0995 - plant toxins concentrate in seeds and leaves making fruits]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
+- [[CLM-0996 - standard protein charts mislead by ignoring water content]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0997 - natural phytochemicals and culinary herbs are mutagenic cy]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
 
 ## Bibliography
 1. [[SRC-3749 - Meyer (1989)]] — Meyer (1989). Thiaminase activities and thiamine content of Pteridium aquilinum, Equisetum ramosissimum, Malva parviflora, Pennisetum clandestinum and Medicago sativa. The Onderstepoort journal of veterinary research.

@@ -4,18 +4,18 @@ claim_id: CLM-0541
 claim_tier: thesis
 claim_type: physiological
 biological_context: mammalian_general
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
-own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+verification_status: verified
+phenomenon_status: partially_confirmed
+mechanism_status: partially_right
+own_source_contradicts: contradicts_both
+own_source_contradiction_count: 3
+evidence_scope: human_rct_or_regulator
+confidence: high
+timing_vs_field: divergent_no_consensus
 first_asserted_date: 2002–2010
 date_precision: date_range
-field_first_primary_year: null
-field_consensus_year: null
+field_first_primary_year: 1978
+field_consensus_year: 2022
 citation_rollup: mixed
 article_count: 4
 cited_source_count: 35
@@ -36,8 +36,33 @@ tags:
 - **Proposed Mechanism:** Calcium or magnesium deficiency (and estrogen/serotonin-elevated prolactin) triggers PTH secretion, which removes calcium from bone, drives intracellular calcium accumulation, elevates platelet calcium, and mutually stimulates IL-6 and serotonin secretion to promote inflammatory tissue fibrosis, erythropoietic/marrow anemia, hypercoagulation, polyuric dehydration, neuromuscular paralysis, and antimetabolic aging/diabetes.
 - **First Asserted:** `2002–2010` (date_range) — Earliest Wayback verified in calcium (latest ref: 2002, copyright: 2006, Wayback: 2010-01-10); also asserted in 3 other article(s).
 - **Citation Status:** `mixed` (35 Peat-cited source(s) across 4 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `partially_right` | **Timing vs. Field:** `divergent_no_consensus`
+- **Own Cited Source Contradicts Claim:** `contradicts_both` (`3` contradicting source(s)) — [SRC-3512] Yuan et al. (2012, PMID 22615584, PMC3355080) directly contradicts both phenomenon and mechanism: Klotho-/- mice have SUPPRESSED (not elevated) PTH, and PTH deletion failed to prevent severe kidney/lung soft-tissue calcifications from which all Kl-/-;PTH-/- mice still died <16 weeks. [SRC-1344] Kuwabara et al. (2009, PMID 18825300) inverts Peat's causal arrow (IBD malabsorption caused vitamin K/D deficiency and secondary PTH rise, not PTH causing inflammation/lipolysis). [SRC-3731] Soilu-Hänninen et al. (2008, PMID 17578859) negates 'remissions consistently occur at low PTH' (62% of remissions had iPTH >20 ng/L, and MS patients had blunted winter PTH).
+
+## Verdict Analysis
+### Phenomenon
+Several classical and cardiometabolic links to parathyroid hormone (PTH) excess are genuine: dietary calcium or vitamin D deficiency triggers secondary PTH elevation that mobilizes bone calcium ([Bilezikian et al., 2022, J Bone Miner Res](https://pubmed.ncbi.nlm.nih.gov/36245251/)); primary hyperparathyroidism (PHPT) elevates inflammatory biomarkers such as IL-6 and hs-CRP ([Emam et al., 2012, Med Princ Pract](https://pubmed.ncbi.nlm.nih.gov/22179481/)) and correlates with metabolic syndrome, hypertension, cardiovascular disease, and modestly higher type 2 diabetes risk ([Ahlström et al., 2009, Clin Endocrinol (Oxf)](https://pubmed.ncbi.nlm.nih.gov/19250270/); [Hjelmesaeth et al., 2009, Cardiovasc Diabetol](https://pubmed.ncbi.nlm.nih.gov/19187564/); 200,464-person cohort showing PHPT increased hypertension AHR 1.22, CVD AHR 1.28, and T2D AHR 1.07, while parathyroidectomy lowered *incident* T2D AHR 0.56; [Tsur et al., 2025, JAMA Netw Open](https://pubmed.ncbi.nlm.nih.gov/41269693/)); and severe PHPT/hypercalcemia causes polyuria/dehydration, neuromuscular weakness, and marrow fibrosis/anemia in advanced disease. However, major pillars of Peat's thesis are **refuted**: (1) **magnesium deficiency does NOT elevate PTH—severe hypomagnesemia directly IMPAIRS/SUPPRESSES PTH secretion**, producing functional hypoparathyroidism and hypocalcemia ([Rude et al., 1978, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/263326/); [Tahara & Nishizawa, 2007, Clin Calcium](https://pubmed.ncbi.nlm.nih.gov/17660616/)); (2) **parathyroidectomy does not 'eliminate diabetes'**—international PHPT guidelines do not list diabetes as a surgical indication ([Bilezikian et al., 2022, J Bone Miner Res](https://pubmed.ncbi.nlm.nih.gov/36245251/)), a 2023 Cochrane review of 8 RCTs (n=447) found high uncertainty for non-biochemical outcomes ([Pappachan et al., 2023, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/36883976/)), and even the 2025 observational cohort showed reduced new-onset T2D incidence rather than cure of established diabetes ([Tsur et al., 2025, JAMA Netw Open](https://pubmed.ncbi.nlm.nih.gov/41269693/)); and (3) three of Peat's own cited papers directly contradict his specific pathology claims—[Yuan et al. (2012, PLoS Genet)](https://pubmed.ncbi.nlm.nih.gov/22615584/) showed Klotho-/- mice have *suppressed* PTH and PTH deletion failed to prevent lethal kidney/lung soft-tissue calcification, [Soilu-Hänninen et al. (2008, J Neurol Neurosurg Psychiatry)](https://pubmed.ncbi.nlm.nih.gov/17578859/) found 62% of MS remissions still had iPTH >20 ng/L and MS patients had *blunted* winter PTH responses, and [Kuwabara et al. (2009, Osteoporos Int)](https://pubmed.ncbi.nlm.nih.gov/18825300/) showed IBD malabsorption caused secondary PTH elevation rather than PTH driving IBD inflammation.
+
+### Proposed Mechanism
+Parts of the classical endocrine cascade are accurate: hypocalcemia stimulates CaSR-mediated PTH release, driving osteoclastic bone resorption, intracellular Ca2+ influx in target cells, osteoblastic IL-6 release, and hypercalcemic nephrogenic polyuria ([Bilezikian et al., 2022, J Bone Miner Res](https://pubmed.ncbi.nlm.nih.gov/36245251/)). However, key elements of Peat's proposed mechanism fail: (1) magnesium depletion impairs rather than stimulates PTH release ([Rude et al., 1978, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/263326/)); (2) Peat's grand unified positive-feedback loop uniting PTH with estrogen, prolactin, and mast-cell serotonin to drive systemic tissue fibrosis, platelet hypercoagulation, MS relapses, and diabetes lacks clinical validation; and (3) both [Kuwabara et al. (2009, Osteoporos Int)](https://pubmed.ncbi.nlm.nih.gov/18825300/) (malabsorption -> secondary PTH, not PTH -> lipolytic inflammation) and [Yuan et al. (2012, PLoS Genet)](https://pubmed.ncbi.nlm.nih.gov/22615584/) (Klotho-/- calcification occurred under suppressed PTH and persisted after PTH knockout) directly negate Peat's causal direction.
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `1978` | **Mainstream / Regulatory Consensus:** `2022`
+
+While classical PTH skeletal/renal physiology was long established and observational PHPT–metabolic syndrome correlations appeared in 2009–2025 ([Ahlström et al., 2009, Clin Endocrinol (Oxf)](https://pubmed.ncbi.nlm.nih.gov/19250270/); [Tsur et al., 2025, JAMA Netw Open](https://pubmed.ncbi.nlm.nih.gov/41269693/)), Peat's 2002–2010 thesis framing PTH—via Ca/Mg deficiency and serotonin/prolactin/estrogen feedback loops—as a universal driver of tissue fibrosis, MS relapses, and curable diabetes has never been adopted by endocrine guidelines ([Bilezikian et al., 2022, J Bone Miner Res](https://pubmed.ncbi.nlm.nih.gov/36245251/)), and his magnesium-deficiency-raises-PTH assertion conflicted with human physiology established in 1978 ([Rude et al., 1978, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/263326/)).
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Rude et al., 1978, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/263326/) (PMID:263326, DOI:10.1210/jcem-47-4-800) — `primary_literature` / `refutes_mechanism`: Landmark human physiological study proving magnesium deficiency IMPAIRS PTH secretion (magnesium infusion acutely restored PTH release in hypomagnesemic patients).
+- [Tahara & Nishizawa, 2007, Clin Calcium](https://pubmed.ncbi.nlm.nih.gov/17660616/) (PMID:17660616) — `primary_literature` / `refutes_mechanism`: Reviews mechanism by which intracellular magnesium depletion impairs parathyroid hormone secretion causing functional hypoparathyroidism.
+- [Soilu-Hänninen et al., 2008, J Neurol Neurosurg Psychiatry](https://pubmed.ncbi.nlm.nih.gov/17578859/) (PMID:17578859, DOI:10.1136/jnnp.2006.105320) — `primary_literature` / `refutes_phenomenon`: Peat's own cited source: 62% of MS remissions had iPTH >20 ng/L and MS patients had blunted winter PTH responses.
+- [Ahlström et al., 2009, Clin Endocrinol (Oxf)](https://pubmed.ncbi.nlm.nih.gov/19250270/) (PMID:19250270, DOI:10.1111/j.1365-2265.2009.03558.x) — `primary_literature` / `supports_phenomenon`: Peat's own cited PIVUS cohort (n=1,016) showing cross-sectional PTH correlation with MetS criteria.
+- [Hjelmesaeth et al., 2009, Cardiovasc Diabetol](https://pubmed.ncbi.nlm.nih.gov/19187564/) (PMID:19187564, DOI:10.1186/1475-2840-8-7) — `primary_literature` / `qualifies_phenomenon`: Peat's own cited study (n=1,017) showing PTH predicted MetS/BP independently of diabetes, with no PTH correlation to hyperglycemia and null multivariate association for vitamin D/Mg.
+- [Kuwabara et al., 2009, Osteoporos Int](https://pubmed.ncbi.nlm.nih.gov/18825300/) (PMID:18825300, DOI:10.1007/s00198-008-0764-2) — `primary_literature` / `refutes_mechanism`: Peat's own cited source: showed IBD malabsorption caused vitamin K/D deficiency, secondary PTH elevation, and low BMD—inverting Peat's causal claim.
+- [Emam et al., 2012, Med Princ Pract](https://pubmed.ncbi.nlm.nih.gov/22179481/) (PMID:22179481, DOI:10.1159/000334588) — `primary_literature` / `supports_phenomenon`: Peat's own cited study showing elevated hs-CRP and IL-6 correlated with PTH in asymptomatic PHPT.
+- [Yuan et al., 2012, PLoS Genet](https://pubmed.ncbi.nlm.nih.gov/22615584/) (PMID:22615584, DOI:10.1371/journal.pgen.1002726) — `primary_literature` / `refutes_phenomenon`: Peat's own cited source: Klotho-/- mice had suppressed PTH and PTH deletion failed to rescue severe kidney/lung soft-tissue calcifications.
+- [Bilezikian et al., 2022, J Bone Miner Res](https://pubmed.ncbi.nlm.nih.gov/36245251/) (PMID:36245251, DOI:10.1002/jbmr.4677) — `regulator_document` / `qualifies_phenomenon`: Fifth International Workshop PHPT consensus guidelines defining classical skeletal/renal manifestations and surgical indications (diabetes is not a surgical indication).
+- [Pappachan et al., 2023, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/36883976/) (PMID:36883976, DOI:10.1002/14651858.CD013035.pub2) — `systematic_review_or_meta` / `qualifies_phenomenon`: Cochrane systematic review of 8 PHPT RCTs (n=447): confirms 99% biochemical cure with parathyroidectomy but high uncertainty for cardiometabolic/morbidity outcomes.
+- [Tsur et al., 2025, JAMA Netw Open](https://pubmed.ncbi.nlm.nih.gov/41269693/) (PMID:41269693, DOI:10.1001/jamanetworkopen.2025.44623) — `primary_literature` / `qualifies_phenomenon`: 200,464-person retrospective cohort showing PHPT modestly increased HTN (AHR 1.22), CVD (AHR 1.28), and T2D (AHR 1.07), and parathyroidectomy reduced incident T2D (AHR 0.56) rather than curing established diabetes.
 
 ## Peat's Cited Sources
 - [[SRC-0797 - Hilgard (1972)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[calcium]])
@@ -47,19 +72,19 @@ tags:
 - [[SRC-0796 - Gura (1982)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[calcium]])
 - [[SRC-0790 - Tsakalos (1983)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[calcium]])
 - [[SRC-0795 - Massry (1983)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[calcium]])
-- [[SRC-0754 - Fujita (1985)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[calcium]])
+- [[SRC-0754 - Fujita (1985)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[calcium]])
 - [[SRC-0757 - Ouchi (1989)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[calcium]])
 - [[SRC-0784 - Fujita (1990)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[calcium]])
-- [[SRC-0755 - Fujita (1991)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[calcium]])
+- [[SRC-0755 - Fujita (1991)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[calcium]])
 - [[SRC-0782 - Amann (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[calcium]])
-- [[SRC-0794 - Schmid (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[calcium]])
+- [[SRC-0794 - Schmid (1994)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[calcium]])
 - [[SRC-1343 - Kumar (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glucose-sucrose-diabetes]])
 - [[SRC-0792 - Forman (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[calcium]])
 - [[SRC-0776 - Navarro (1997)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[calcium]])
 - [[SRC-0785 - Gorai (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[calcium]])
 - [[SRC-0793 - Olukoga (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[calcium]])
 - [[SRC-0798 - Martina (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[calcium]])
-- [[SRC-0762 - Petrov (1999)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[calcium]])
+- [[SRC-0762 - Petrov (1999)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[calcium]])
 - [[SRC-0783 - Chiu (2000)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[calcium]])
 - [[SRC-0787 - Gregory (2000)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[calcium]])
 - [[SRC-0788 - Konecna (2000)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[calcium]])
@@ -68,13 +93,13 @@ tags:
 - [[SRC-3732 - Zaitsu (2007)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[milk]])
 - [[SRC-3735 - Sabbatini (2002)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[milk]])
 - [[SRC-3733 - Costa-Hong (2007)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[milk]])
-- [[SRC-1344 - Unknown (2008)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[glucose-sucrose-diabetes]])
-- [[SRC-3731 - Soilu-H (2008)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[milk]])
+- [[SRC-1344 - Unknown (2008)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `contradicts/mechanism`, in [[glucose-sucrose-diabetes]]) — Peat explicitly cites Kuwabara (2008) in glucose-sucrose-diabetes as acknowledging 'the contribution of PTH to inflammation and degeneration... the mechanism undoubtedly involves the fact that it is lipolytic.' Kuwabara et al. directly invert that causal arrow: intestinal malabsorption in pre-existing IBD caused vitamin K and D deficiency, secondary PTH elevation, and low BMD, with zero mention of PTH causing inflammation, lipolysis, or diabetes.
+- [[SRC-3731 - Soilu-H (2008)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `contradicts/phenomenon`, in [[milk]]) — Peat explicitly asserts that 'Multiple sclerosis relapses consistently occur at times of high PTH, and remissions consistently occur at times of low PTH (Soilu-Hänninen, et al., 2008).' The paper's own data negate this: 20 ng/L is a low-normal iPTH cutoff (not high PTH), 62% of patients in remission ALSO had iPTH > 20 ng/L (only 38% were <= 20 ng/L), and MS patients actually had a BLUNTED PTH response in winter.
 - [[SRC-3734 - Esposito (2008)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[milk]])
-- [[SRC-3729 - Ahlstr (2009)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[milk]])
-- [[SRC-3730 - Hjelmesaeth (2009)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[milk]])
-- [[SRC-3511 - Unknown (2011)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[phosphate-activation-aging]])
-- [[SRC-3512 - Yuan (2012)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[phosphate-activation-aging]])
+- [[SRC-3729 - Ahlstr (2009)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[milk]]) — Supports cross-sectional correlation between higher serum PTH and metabolic syndrome components (BP, triglycerides, insulin resistance, BMI) in 70-year-olds, but cannot establish causal pathogenesis of diabetes, tissue fibrosis, or cure by parathyroidectomy.
+- [[SRC-3730 - Hjelmesaeth (2009)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[milk]]) — Supports an independent cross-sectional association between PTH and prevalent metabolic syndrome / blood pressure in morbidly obese adults, but PTH was NOT correlated with non-BP components (including hyperglycemia/diabetes), neither vitamin D nor magnesium predicted MetS in multivariate analysis, and the authors explicitly caution against causal inference.
+- [[SRC-3511 - Unknown (2011)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[phosphate-activation-aging]]) — Supports a strong cross-sectional correlation between elevated PTH and serum IL-6/hs-CRP in primary hyperparathyroidism, but extrapolates far beyond this small observational study to claim positive-feedback loops with serotonin/prolactin/estrogen, tissue fibrosis, paralysis, and diabetes cure by parathyroidectomy.
+- [[SRC-3512 - Yuan (2012)]] (`explicitly_cited`, retrieval: `full_text`, fidelity: `contradicts/both`, in [[phosphate-activation-aging]]) — Peat cites Yuan et al. (2012) as showing that deleting PTH compensates for 'accelerated calcification and osteoporosis' in Klotho-/- mice. The full text directly contradicts both the phenomenon and mechanism: (1) Klotho-/- mice already had SUPPRESSED (not elevated) PTH levels, and (2) PTH deletion rescued osteomalacia (not osteoporosis) but FAILED to rescue severe soft-tissue calcifications in kidney and lung, from which all Kl-/-;PTH-/- mice still died before 16 weeks.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
@@ -147,3 +172,8 @@ tags:
 > Removal of the parathyroid gland has reduced heart problems and mortality (Costa-Hong, et al., 2007) and insomnia (Esposito, et al., 2008; Sabbatini, et al., 2002) in people with kidney disease and excess PTH.
 - *Local mechanism phrasing:* Surgical elimination of excess PTH relieves PTH-driven cardiovascular injury and sleep disruption.
 - *Attribution note:* Explicitly cites Costa-Hong et al. (2007, ref 9), Esposito et al. (2008, ref 14), and Sabbatini et al. (2002, ref 32).
+
+## Verification Search Log
+- `pubmed_search.py`: `("magnesium deficiency"[ti] OR hypomagnesemia[ti]) AND ("parathyroid hormone"[ti] OR PTH[ti] OR hypoparathyroidism[ti])` → Retrieved Rude et al. 1978 JCEM (PMID 263326) and Tahara 2007 proving hypomagnesemia suppresses PTH secretion.
+- `pubmed_search.py`: `parathyroidectomy AND ("diabetes" OR "insulin resistance") AND "primary hyperparathyroidism" AND ("meta-analysis" OR "systematic review" OR "cohort")` → Retrieved 2023 Cochrane PHPT review (PMID 36883976) and Tsur et al. 2025 JAMA Netw Open cohort (PMID 41269693).
+- `pubmed_search.py`: `"primary hyperparathyroidism"[ti] AND ("guidelines"[ti] OR "Bilezikian"[au] OR "cardiovascular"[ti] OR "anemia"[ti]) AND ("review"[pt] OR "consensus")` → Retrieved Bilezikian et al. 2022 JBMR Fifth International Workshop PHPT guidelines (PMID 36245251).

@@ -24,22 +24,22 @@ tags:
 - **Extracted Canonical Claims:** `16` | **Bibliography Entries:** `63`
 
 ## Claims Asserted in This Article
-- [[CLM-0450 - pufa promote cancer metastasis sfa stearate resist cancer]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0450 - pufa promote cancer metastasis sfa stearate resist cancer]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
 - [[CLM-0468 - medical estrogen drives breast cancer whi 2002 decline]] (`phenomenon: partially_confirmed`, `mechanism: none_proposed`)
-- [[CLM-0514 - progesterone protects against cancer not carcinogenic]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0515 - progesterone antiproliferative antimitogenic breast densit]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0516 - synthetic progestins antiprogestational carcinogenic not p]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0517 - invasive injection implant irritation inflammation carcino]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0518 - ethanol antagonizes progesterone anticancer actions]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0519 - cyclodextrins nephrotoxic cocarcinogenic and carcinogenic]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0520 - progesterone insoluble crystallizes oil alcohol solvents]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0521 - estrogen progesterone oppose mammary tumor virus expressio]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0522 - immature rat ovary converts progesterone to estrogen]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0523 - benzyl alcohol toxicity nerve damage infant deaths progest]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0524 - saccharin mild carcinogen human urine calcium phosphate]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0514 - progesterone protects against cancer not carcinogenic]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0515 - progesterone antiproliferative antimitogenic breast densit]] (`phenomenon: refuted`, `mechanism: partially_right`)
+- [[CLM-0516 - synthetic progestins antiprogestational carcinogenic not p]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
+- [[CLM-0517 - invasive injection implant irritation inflammation carcino]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0518 - ethanol antagonizes progesterone anticancer actions]] (`phenomenon: unverifiable`, `mechanism: none_proposed`)
+- [[CLM-0519 - cyclodextrins nephrotoxic cocarcinogenic and carcinogenic]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
+- [[CLM-0520 - progesterone insoluble crystallizes oil alcohol solvents]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0521 - estrogen progesterone oppose mammary tumor virus expressio]] (`phenomenon: refuted`, `mechanism: none_proposed`)
+- [[CLM-0522 - immature rat ovary converts progesterone to estrogen]] (`phenomenon: partially_confirmed`, `mechanism: none_proposed`)
+- [[CLM-0523 - benzyl alcohol toxicity nerve damage infant deaths progest]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
+- [[CLM-0524 - saccharin mild carcinogen human urine calcium phosphate]] (`phenomenon: refuted`, `mechanism: none_proposed`)
 - [[CLM-0525 - estrogen industry pr campaign pricing whi compounding peti]] (`phenomenon: partially_confirmed`, `mechanism: none_proposed`)
-- [[CLM-0526 - iarc ntp oehha progesterone carcinogen listing unfounded]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0527 - usc keck pike balance pharma oehha prop65 conflicts of int]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0526 - iarc ntp oehha progesterone carcinogen listing unfounded]] (`phenomenon: partially_confirmed`, `mechanism: none_proposed`)
+- [[CLM-0527 - usc keck pike balance pharma oehha prop65 conflicts of int]] (`phenomenon: partially_confirmed`, `mechanism: none_proposed`)
 
 ## Bibliography
 2. [[SRC-0721 - Unknown (1985)]] — Unknown (1985). 1. National Toxicology Program, U.S. Department of Health and Human Services, Fourth Annual Report on Carcinogens (Summary), pages 392-393,.

@@ -24,22 +24,22 @@ tags:
 - **Extracted Canonical Claims:** `16` | **Bibliography Entries:** `44`
 
 ## Claims Asserted in This Article
-- [[CLM-0368 - excess tryptophan estrogen pufas drive aging degeneration]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0368 - excess tryptophan estrogen pufas drive aging degeneration]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
 - [[CLM-0376 - cholinergic excitotoxicity drives tbi neurodegeneration an]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
-- [[CLM-0461 - estrogen and pufa amplify neural excitotoxicity and aging]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0540 - magnesium is basic protective calcium antagonist and defic]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0587 - endotoxin fasted exercise biophysical water uptake aerobic]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0594 - excess iron and aluminum involved in neurodegenerative bra]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0637 - endogenous omega9 fats protect against inflammatory pufa]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0741 - naloxone antiendorphin reverses stress restores pituitary]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0796 - cholesterol required for nuclear matrix chromosomes mitoti]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0812 - fetal and aging brain injury share energetic hormonal fact]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0813 - aging not closed system entropy increase water disorder re]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0814 - estrogen increases water disorder driving dedifferentiatio]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0815 - dementia screening education bias and active cognitive pro]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0816 - estrogen exposure and progesterone loss increase alzheimer]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0817 - adenosine and inosine provide protective anti excitotoxic]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0818 - noble gases camphor adamantane amantadine structure water]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0461 - estrogen and pufa amplify neural excitotoxicity and aging]] (`phenomenon: mixed_or_contested`, `mechanism: partially_right`)
+- [[CLM-0540 - magnesium is basic protective calcium antagonist and defic]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0587 - endotoxin fasted exercise biophysical water uptake aerobic]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0594 - excess iron and aluminum involved in neurodegenerative bra]] (`phenomenon: mixed_or_contested`, `mechanism: partially_right`)
+- [[CLM-0637 - endogenous omega9 fats protect against inflammatory pufa]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0741 - naloxone antiendorphin reverses stress restores pituitary]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0796 - cholesterol required for nuclear matrix chromosomes mitoti]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0812 - fetal and aging brain injury share energetic hormonal fact]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
+- [[CLM-0813 - aging not closed system entropy increase water disorder re]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0814 - estrogen increases water disorder driving dedifferentiatio]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
+- [[CLM-0815 - dementia screening education bias and active cognitive pro]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0816 - estrogen exposure and progesterone loss increase alzheimer]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
+- [[CLM-0817 - adenosine and inosine provide protective anti excitotoxic]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0818 - noble gases camphor adamantane amantadine structure water]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
 
 ## Bibliography
 5. [[SRC-2372 - Unknown (1970)]] — Unknown (1970). A. I. Zotin, "Aging and rejuvenation from the standpoint of the thermodynamics of irreversible processes," Priroda 9, 49-55, 1970. [The proc.

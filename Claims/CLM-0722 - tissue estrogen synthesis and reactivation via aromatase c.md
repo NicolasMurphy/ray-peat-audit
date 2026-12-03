@@ -4,18 +4,18 @@ claim_id: CLM-0722
 claim_tier: thesis
 claim_type: mechanistic
 biological_context: human_clinical
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
+verification_status: verified
+phenomenon_status: partially_confirmed
+mechanism_status: partially_right
+own_source_contradicts: "no"
 own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+evidence_scope: human_rct_or_regulator
+confidence: high
+timing_vs_field: citing_established
 first_asserted_date: 1995–2006
 date_precision: date_range
-field_first_primary_year: null
-field_consensus_year: null
+field_first_primary_year: 1978
+field_consensus_year: 1999
 citation_rollup: mixed
 article_count: 12
 cited_source_count: 25
@@ -44,18 +44,47 @@ tags:
 - **Proposed Mechanism:** Cortisol stimulates estrogen synthesis within fat cells (explaining why postmenopausal obesity increases estrogen and breast cancer), whereas progesterone and thyroid hormone suppress this adipose estrogen formation.
 - **First Asserted:** `1995–2006` (date_range) — Earliest Wayback verified in breastcancer (latest ref: 2001, copyright: 2006, Wayback: 2006-06-07); also asserted in 11 other article(s).
 - **Citation Status:** `mixed` (25 Peat-cited source(s) across 12 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `partially_right` | **Timing vs. Field:** `citing_established`
+- **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
+
+## Verdict Analysis
+### Phenomenon
+The first half of this thesis—local extraglandular estrogen biosynthesis and intracrine accumulation in adipose, breast, and inflamed tissues—is solidly confirmed human endocrinology, whereas the second half—claiming progesterone and thyroid hormone broadly suppress adipose/tissue estrogen formation and protect against estrogen-driven breast pathology—is overgeneralized and clinically contradicted in breast cancer. In postmenopausal women and men, adipose tissue, skin, bone, and breast stroma are the primary sites of estrogen production via tissue-specific CYP19A1 (aromatase) promoters ([Vermeulen & Verdonck, 1978, Clin Endocrinol](https://pubmed.ncbi.nlm.nih.gov/679502/); [Simpson et al., 1997, Recent Prog Horm Res](https://pubmed.ncbi.nlm.nih.gov/9238853/); [Bulun et al., 1999, Semin Reprod Endocrinol](https://pubmed.ncbi.nlm.nih.gov/10851574/); [Simpson, 2003, J Steroid Biochem Mol Biol](https://pubmed.ncbi.nlm.nih.gov/14623515/)). Specifically, glucocorticoids (cortisol) together with class-I cytokines and TNF-alpha drive adipose promoter I.4 aromatase, while obesity-associated breast macrophage inflammation ('crown-like structures') elevates COX-2 and PGE2 to activate promoter II/I.3 aromatase transcription ([Morris et al., 2011, Cancer Prev Res](https://pubmed.ncbi.nlm.nih.gov/21622727/); [Subbaramaiah et al., 2012, Cancer Discov](https://pubmed.ncbi.nlm.nih.gov/22576212/)); local mammary aromatase overexpression alone drives hyperplasia in mice ([Tekmal et al., 1999, Endocr Relat Cancer](https://pubmed.ncbi.nlm.nih.gov/10731124/)), and endometriotic lesions exhibit aberrant aromatase and reductive 17beta-HSD1 (E1->E2) coupled with loss of progesterone-induced 17beta-HSD2 (E2->E1 inactivation) ([Zeitoun et al., 1998, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/9851796/)). However, contrary to Peat's broad claim that progesterone and thyroid hormone universally oppose tissue estrogen and breast carcinogenesis: (1) while progesterone induces 17beta-HSD2 in normal endometrium and synthetic progestin R-5020 inhibited estrone sulfatase in MCF-7 cells ([Pasqualini et al., 1994, Anticancer Res](https://pubmed.ncbi.nlm.nih.gov/7979190/)), combined estrogen plus progestin in the Women's Health Initiative RCT INCREASED invasive breast cancer (HR 1.26) whereas estrogen alone did not (HR 0.77) ([Rossouw et al., 2002, JAMA](https://pubmed.ncbi.nlm.nih.gov/12117397/); [Anderson et al., 2004, JAMA](https://pubmed.ncbi.nlm.nih.gov/15082697/)); and (2) although T3 inhibits aromatase in prepubertal rat Sertoli cells ([Ulisse et al., 1994, J Endocrinol](https://pubmed.ncbi.nlm.nih.gov/8182371/)) and shifts hepatic estradiol 2-hydroxylation ([Fishman et al., 1962, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/13893301/); [Fishman et al., 1965, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/14264262/)), clinical and experimental evidence indicates thyroid hormones ENHANCE ER-positive breast cancer growth via nuclear ER/TR-alpha crosstalk and associate with higher recurrence even during aromatase-inhibitor therapy ([Klubo-Gwiezdzinska, 2022, Clin Thyroidol](https://pubmed.ncbi.nlm.nih.gov/36937987/)).
+
+### Proposed Mechanism
+The proposed mechanism is partially right: cortisol (glucocorticoids) plus cytokines genuinely stimulate aromatase (CYP19A1 promoter I.4) in human adipose stromal cells, and COX-2/PGE2-driven breast adipose inflammation links postmenopausal obesity to elevated local breast estrogen ([Simpson, 2003, J Steroid Biochem Mol Biol](https://pubmed.ncbi.nlm.nih.gov/14623515/); [Subbaramaiah et al., 2012, Cancer Discov](https://pubmed.ncbi.nlm.nih.gov/22576212/)), while progesterone induces oxidative E2->E1 inactivation (17beta-HSD2) in eutopic secretory endometrium ([Zeitoun et al., 1998, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/9851796/)). However, the claim that progesterone and thyroid hormone suppress human adipose aromatase and uniformly antagonize local breast estrogen action is unsupported in human adipose tissue and contradicted by ER/TR-alpha proliferative crosstalk in ER+ breast cancer ([Klubo-Gwiezdzinska, 2022, Clin Thyroidol](https://pubmed.ncbi.nlm.nih.gov/36937987/)) and WHI progestin-breast cancer outcomes ([Rossouw et al., 2002, JAMA](https://pubmed.ncbi.nlm.nih.gov/12117397/)).
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `1978` | **Mainstream / Regulatory Consensus:** `1999`
+
+Peat's 1995-2006 synthesis (Wayback upper bound 2006-06-07) drew directly on established 1973-2001 human intracrinology—including adipose aromatization ([Vermeulen & Verdonck, 1978, Clin Endocrinol](https://pubmed.ncbi.nlm.nih.gov/679502/)), glucocorticoid/cytokine/PGE2 promoter control of CYP19A1 ([Simpson et al., 1997, Recent Prog Horm Res](https://pubmed.ncbi.nlm.nih.gov/9238853/); [Bulun et al., 1999, Semin Reprod Endocrinol](https://pubmed.ncbi.nlm.nih.gov/10851574/)), mammary aromatase hyperplasia ([Tekmal et al., 1999, Endocr Relat Cancer](https://pubmed.ncbi.nlm.nih.gov/10731124/)), and endometrial 17beta-HSD2 regulation ([Zeitoun et al., 1998, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/9851796/))—while adding unestablished generalizations about thyroid and progesterone suppression of adipose estrogen.
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Fishman et al., 1962, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/13893301/) (PMID:13893301, DOI:10.1210/jcem-22-4-389) — `primary_literature` / `establishes_timeline`: Early human demonstration that thyroid status modulates hepatic estrogen metabolism.
+- [Fishman et al., 1965, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/14264262/) (PMID:14264262, DOI:10.1210/jcem-25-3-365) — `primary_literature` / `qualifies_phenomenon`: Demonstrated thyroid hormone promotes hepatic 2-hydroxylation over 16alpha-hydroxylation of estrogen in humans.
+- [Vermeulen & Verdonck, 1978, Clin Endocrinol](https://pubmed.ncbi.nlm.nih.gov/679502/) (PMID:679502, DOI:10.1111/j.1365-2265.1978.tb03572.x) — `primary_literature` / `supports_phenomenon`: Showed plasma E1, E2, and E1/androstenedione ratio correlate with fat mass in postmenopausal women (while noting E2/E1 did not correlate with fat mass).
+- [Pasqualini et al., 1994, Anticancer Res](https://pubmed.ncbi.nlm.nih.gov/7979190/) (PMID:7979190) — `primary_literature` / `qualifies_phenomenon`: Showed synthetic progestagen promegestone (R-5020) lowered estrone sulfatase mRNA/activity in MCF-7 breast cancer cells in vitro.
+- [Ulisse et al., 1994, J Endocrinol](https://pubmed.ncbi.nlm.nih.gov/8182371/) (PMID:8182371, DOI:10.1677/joe.0.1400431) — `primary_literature` / `qualifies_phenomenon`: Showed T3 inhibited FSH/cAMP-induced aromatase specifically in prepubertal rat testicular Sertoli cells (not human adipose).
+- [Simpson et al., 1997, Recent Prog Horm Res](https://pubmed.ncbi.nlm.nih.gov/9238853/) (PMID:9238853) — `primary_literature` / `supports_mechanism`: Landmark synthesis of tissue-specific CYP19A1 aromatase promoters regulated by glucocorticoids, IL-6/TNF-alpha, and PGE2 in adipose and breast tumors.
+- [Zeitoun et al., 1998, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/9851796/) (PMID:9851796, DOI:10.1210/jcem.83.12.5301) — `primary_literature` / `supports_mechanism`: Showed aberrant aromatase/17beta-HSD1 and deficient progesterone-induced 17beta-HSD2 (E2->E1 inactivation) in human endometriosis.
+- [Bulun et al., 1999, Semin Reprod Endocrinol](https://pubmed.ncbi.nlm.nih.gov/10851574/) (PMID:10851574, DOI:10.1055/s-2007-1016244) — `primary_literature` / `supports_mechanism`: Established adipose aromatase promoter switching (I.4 via glucocorticoids+cytokines vs II/I.3 via PGE2) in aging, obesity, breast cancer, and endometriosis.
+- [Tekmal et al., 1999, Endocr Relat Cancer](https://pubmed.ncbi.nlm.nih.gov/10731124/) (PMID:10731124, DOI:10.1677/erc.0.0060307) — `primary_literature` / `supports_phenomenon`: Demonstrated local mammary aromatase overexpression alone maintains breast hyperplasia without circulating ovarian estrogen in mice.
+- [Rossouw et al., 2002, JAMA](https://pubmed.ncbi.nlm.nih.gov/12117397/) (PMID:12117397, DOI:10.1001/jama.288.3.321) — `primary_literature` / `refutes_phenomenon`: WHI RCT (n=16,608) showing combined CEE + progestin (MPA) increased invasive breast cancer (HR 1.26), refuting uniform progestagen breast protection.
+- [Simpson, 2003, J Steroid Biochem Mol Biol](https://pubmed.ncbi.nlm.nih.gov/14623515/) (PMID:14623515, DOI:10.1016/s0960-0760(03)00360-1) — `primary_literature` / `supports_mechanism`: Established intracrine extragonadal estrogen production in breast adipose, bone, and brain via alternative CYP19 promoters.
+- [Anderson et al., 2004, JAMA](https://pubmed.ncbi.nlm.nih.gov/15082697/) (PMID:15082697, DOI:10.1001/jama.291.14.1701) — `primary_literature` / `qualifies_phenomenon`: WHI estrogen-alone RCT (n=10,739) showing unopposed CEE did not increase breast cancer (HR 0.77, 0.59-1.01), contrasting with CEE+progestin.
+- [Morris et al., 2011, Cancer Prev Res](https://pubmed.ncbi.nlm.nih.gov/21622727/) (PMID:21622727, DOI:10.1158/1940-6207.CAPR-11-0110) — `primary_literature` / `supports_phenomenon`: Demonstrated macrophage crown-like structures (inflammation) and elevated aromatase in breast tissue of obese women.
+- [Subbaramaiah et al., 2012, Cancer Discov](https://pubmed.ncbi.nlm.nih.gov/22576212/) (PMID:22576212, DOI:10.1158/2159-8290.CD-11-0241) — `primary_literature` / `supports_mechanism`: Directly confirmed the obesity -> breast inflammation (CLS-B) -> COX-2/PGE2 -> cAMP/PKA -> CYP19 aromatase axis in humans.
+- [Klubo-Gwiezdzinska, 2022, Clin Thyroidol](https://pubmed.ncbi.nlm.nih.gov/36937987/) (PMID:36937987, DOI:10.1089/ct.2022;34.286-289) — `primary_literature` / `refutes_phenomenon`: Clinical cohort and mechanistic summary showing thyroid hormones enhance ER+ breast cancer growth via ER/TR-alpha nuclear crosstalk and associate with higher recurrence.
 
 ## Peat's Cited Sources
 - [[SRC-3228 - Resko (1976)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[hot-flashes-energy-aging]])
 - [[SRC-1645 - Vermeulen-Meiners (1984)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cancer-progesterone]])
 - [[SRC-1643 - Thijssen (1986)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cancer-progesterone]])
-- [[SRC-0668 - Mauvais-Jarvis (1987)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cancer-progesterone]])
+- [[SRC-0668 - Mauvais-Jarvis (1987)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[cancer-progesterone]])
 - [[SRC-2949 - Gobbetti (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[aspirin-brain-cancer]])
 - [[SRC-1927 - Balthazart (1997)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[tissue-bound-estrogen]])
 - [[SRC-1682 - Pasqualini (1999)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cancer-progesterone]])
-- [[SRC-1685 - Tekmal (1999)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cancer-progesterone]])
+- [[SRC-1685 - Tekmal (1999)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `supports`, in [[cancer-progesterone]]) — Directly supports Peat's specific attribution in tissue-bound-estrogen (p.30) that local mammary aromatase overexpression induces estrogen-receptor-associated breast hyperplasia independently of circulating ovarian estrogen in mice (though it does not address the rest of CLM-0722's cortisol, progesterone, thyroid, or deconjugation claims).
 - [[SRC-2950 - Harris (1999)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[aspirin-brain-cancer]])
 - [[SRC-1628 - Chiechi (2000)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[breastcancer]])
 - [[SRC-1686 - Utsumi (2000)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cancer-progesterone]])
@@ -67,14 +96,14 @@ tags:
 - [[SRC-2906 - Unknown (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[prostate-cancer]])
 - [[SRC-3584 - P (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[tissue-destruction]])
 - [[SRC-3585 - C (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[tissue-destruction]])
-- [[SRC-1928 - Cristofalo (1975)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[tissue-bound-estrogen]])
+- [[SRC-1928 - Cristofalo (1975)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[tissue-bound-estrogen]]) — Supports only that lysosomal beta-glucuronidase increases with in vitro fibroblast aging; did not measure estrogen glucuronides or intracellular estrogen accumulation, and notably found hydrocortisone stabilized lysosomes and extended WI-38 lifespan by 20-30%, cutting against Peat's broader framing of cortisol as purely pathogenic.
 - [[SRC-2907 - Unknown (1976)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[prostate-cancer]])
-- [[SRC-3687 - Knab (1977)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[autonomic-systems]])
-- [[SRC-1644 - Vermeulen (1978)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[tissue-bound-estrogen]])
-- [[SRC-2469 - A (1986)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers2]])
-- [[SRC-2468 - Unknown (1994)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers2]])
-- [[SRC-1926 - Zeitoun (1998)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[tissue-bound-estrogen]])
-- [[SRC-1685 - Tekmal (1999)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[tissue-bound-estrogen]])
+- [[SRC-3687 - Knab (1977)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[autonomic-systems]])
+- [[SRC-1644 - Vermeulen (1978)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[tissue-bound-estrogen]]) — Supports peripheral adipose aromatization linking postmenopausal fat mass to plasma E1, E2, and E1/A ratio, but does not support age-related increases in postmenopausal estrogen (E2 tended to decline), contradicts adipose reductive E1->E2 conversion (E2/E1 uncorrelated with fat mass), and does not test cortisol, progesterone, or thyroid hormone.
+- [[SRC-2469 - A (1986)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[alzheimers2]]) — The cited 1986 Prog Brain Res chapter (PMID 3033741) has metadata only without a PubMed abstract or open full text, preventing direct text audit (though Cross et al.'s companion 1986 J Neurochem paper, PMID 2942642, measured beta-glucuronidase purely as a nonspecific lysosomal marker of CNS damage with no estrogen link).
+- [[SRC-2468 - Unknown (1994)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[alzheimers2]]) — Supports in vitro inhibition of estrone sulfatase mRNA/activity by synthetic progestagen R-5020 in MCF-7 breast cancer cells, extrapolated by Peat to natural progesterone and thyroid hormone broadly suppressing tissue estrogen accumulation across organs including Alzheimer's brain.
+- [[SRC-1926 - Zeitoun (1998)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `supports`, in [[tissue-bound-estrogen]]) — Directly supports local tissue aromatase + reductive E1->E2 synthesis in endometriosis and progesterone-driven oxidative E2->E1 inactivation via 17beta-HSD2 in normal secretory endometrium (though it does not test thyroid hormone, cortisol, or adipose estrogen formation).
+- [[SRC-1685 - Tekmal (1999)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `supports`, in [[tissue-bound-estrogen]]) — Directly supports Peat's specific attribution in tissue-bound-estrogen (p.30) that local mammary aromatase overexpression induces estrogen-receptor-associated breast hyperplasia independently of circulating ovarian estrogen in mice (though it does not address the rest of CLM-0722's cortisol, progesterone, thyroid, or deconjugation claims).
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
@@ -216,3 +245,9 @@ tags:
 > In at least some tissues, progesterone inhibits the release or activation of beta-glucuronidase (which, according to Cristofalo and Kabakjian, 1975, increases with aging). Glucaric acid, which inhibits this enzyme, is being used to treat breast cancer, and glucuronic acid also tends to inhibit the intracellular release of estrogen by beta-glucuronidase.
 - *Local mechanism phrasing:* Progesterone, glucaric acid, and glucuronic acid inhibit age-elevated beta-glucuronidase release/activity, preventing local liberation of active estrogen.
 - *Attribution note:* Explicitly cites Cristofalo and Kabakjian (1975, ref 17) for age-associated increase in beta-glucuronidase; progesterone and glucaric/glucuronic acid breast-cancer inhibition are uncited.
+
+## Verification Search Log
+- `pubmed_search.py`: `Simpson[Author] AND aromatase AND adipose AND (glucocorticoids OR cortisol OR prostaglandin OR TNF) / --pmids 14623515,10851574,9238853` → Retrieved Simpson/Bulun landmark adipose aromatase promoter reviews.
+- `pubmed_search.py`: `Subbaramaiah[Author] AND COX-2 AND aromatase AND obesity AND breast` → Retrieved Subbaramaiah et al. (2012, PMID 22576212) and Morris et al. (2011, PMID 21622727) human obese breast COX-2/PGE2/aromatase studies.
+- `pubmed_search.py`: `"thyroid hormone" AND aromatase AND ("breast cancer" OR adipose OR Sertoli OR Leydig)` → Retrieved Ulisse et al. (1994, PMID 8182371) on rat Sertoli cells and Klubo-Gwiezdzinska (2022, PMID 36937987) on TH enhancing ER+ breast cancer.
+- `pubmed_search.py`: `--pmids 12117397,15082697,13893301,14264262` → Verified WHI RCTs and Fishman (1962/1965) thyroid-estrogen hydroxylation papers.

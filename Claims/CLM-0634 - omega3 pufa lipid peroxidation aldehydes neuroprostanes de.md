@@ -4,18 +4,18 @@ claim_id: CLM-0634
 claim_tier: thesis
 claim_type: mechanistic
 biological_context: mammalian_general
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
+verification_status: verified
+phenomenon_status: partially_confirmed
+mechanism_status: partially_right
+own_source_contradicts: "no"
 own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+evidence_scope: human_rct_or_regulator
+confidence: high
+timing_vs_field: divergent_no_consensus
 first_asserted_date: 1986–2007
 date_precision: date_range
-field_first_primary_year: null
-field_consensus_year: null
+field_first_primary_year: 1994
+field_consensus_year: 2020
 citation_rollup: mixed
 article_count: 8
 cited_source_count: 33
@@ -40,8 +40,35 @@ tags:
 - **Proposed Mechanism:** Incorporation of unstable omega-3 PUFAs into plasma and tissue phospholipids depletes vitamin E and fuels free-radical lipid peroxidation into toxic reactive aldehydes (acrolein, malondialdehyde, 4-hydroxynonenal, crotonaldehyde), alkanes (ethane, pentane), and prostaglandin-like isoprostanes and DHA-derived neuroprostanes that damage DNA, proteins, and organs.
 - **First Asserted:** `1986–2007` (date_range) — Earliest Wayback verified in coconut-oil (latest ref: none, copyright: 2006, Wayback: 2007-02-20); also asserted in 7 other article(s).
 - **Citation Status:** `mixed` (33 Peat-cited source(s) across 8 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `partially_right` | **Timing vs. Field:** `divergent_no_consensus`
+- **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
+
+## Verdict Analysis
+### Phenomenon
+The biochemical susceptibility portion of this thesis is confirmed: dietary DHA and EPA incorporate into plasma and tissue phospholipids, increase peroxidizability and vitamin E demand ([Valk & Hornstra, 2000, Int J Vitam Nutr Res](https://pubmed.ncbi.nlm.nih.gov/10804454/)), elevate tissue phospholipid hydroperoxides/TBARS while lowering alpha-tocopherol in high-dose rat feeding models ([Song et al., 2000, J Nutr](https://pubmed.ncbi.nlm.nih.gov/11110863/); [Mehta et al., 1994, Clin Exp Pharmacol Physiol](https://pubmed.ncbi.nlm.nih.gov/7882579/)), and endogenous brain DHA peroxidation generates F4-neuroprostanes elevated in Alzheimer's disease CSF (110 vs 64 pg/mL; [Roberts et al., 1998, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/9593698/)). However, Peat's clinical extrapolation—that dietary omega-3 fish oils drive in vivo oxidative stress and major degenerative diseases across cardiovascular, neurological, retinal, hepatic, diabetic, and HIV/AIDS systems—is directly refuted by gold-standard human randomized controlled trials: (1) in a double-blind RCT in type 2 diabetic patients, 4 g/day purified EPA or DHA actually DECREASED gold-standard in vivo lipid peroxidation (urinary F2-isoprostanes fell 19%, p=0.017, and 20%, p=0.014, vs olive oil; [Mori et al., 2003, Free Radic Biol Med](https://pubmed.ncbi.nlm.nih.gov/14583341/)); (2) in CVD, a Cochrane review of 86 RCTs (n=162,796) found marine omega-3 slightly reduced CHD events (RR 0.91) and CVD mortality (RR 0.92) without excess serious adverse events ([Abdelhamid et al., 2020, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/32114706/)), REDUCE-IT (4 g/d icosapent ethyl, n=8,179) cut major ischemic events 25% (HR 0.75, p<0.001, earning FDA cardiovascular approval; [Bhatt et al. (REDUCE-IT), 2019, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/30415628/)), and STRENGTH (4 g/d EPA+DHA, n=13,078) and VITAL (1 g/d, n=25,871) were neutral (HR 0.99 and 0.92; [Nicholls et al. (STRENGTH), 2020, JAMA](https://pubmed.ncbi.nlm.nih.gov/33190147/); [Manson et al. (VITAL), 2019, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/30415637/)); (3) 2 g/d DHA for 18 months did NOT worsen Alzheimer's decline or brain atrophy ([Quinn et al., 2010, JAMA](https://pubmed.ncbi.nlm.nih.gov/21045096/)); (4) AREDS2 (n=4,203, 5 yr) showed 1 g/d EPA+DHA did NOT accelerate retinal AMD progression (HR 0.97, p=0.70; [AREDS2 Research Group, 2013, JAMA](https://pubmed.ncbi.nlm.nih.gov/23644932/)); (5) 22 NAFLD RCTs (n=1,366) showed omega-3s IMPROVED fatty liver ([Lee et al., 2020, Nutrients](https://pubmed.ncbi.nlm.nih.gov/32932796/)); and (6) 9 HIV RCTs confirmed clinical safety ([Fogacci et al., 2020, Mar Drugs](https://pubmed.ncbi.nlm.nih.gov/32492789/)).
+
+### Proposed Mechanism
+Peat's chemical mechanism is partially right: bis-allylic double bonds in EPA/DHA genuinely confer high susceptibility to free-radical peroxidation into F4-neuroprostanes, hydroperoxides, and reactive aldehydes, raising vitamin E requirements when unbuffered ([Roberts et al., 1998, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/9593698/); [Valk & Hornstra, 2000, Int J Vitam Nutr Res](https://pubmed.ncbi.nlm.nih.gov/10804454/); [Song et al., 2000, J Nutr](https://pubmed.ncbi.nlm.nih.gov/11110863/)). However, extrapolating ex vivo TBARS and supraphysiological rodent-feeding peroxidation directly into inevitable in vivo human organ degeneration fails mechanistically: in living humans with intact enzymatic antioxidant systems (GPX4, glutathione, tocopherols), anti-inflammatory effects of clinical EPA/DHA doses typically REDUCE systemic free-radical oxidant stress as measured by GC-MS F2-isoprostanes ([Mori et al., 2003, Free Radic Biol Med](https://pubmed.ncbi.nlm.nih.gov/14583341/)), and tissue F4-neuroprostane elevation in Alzheimer's reflects disease-driven oxidative stress oxidizing resident brain DHA rather than dietary fish-oil toxicity.
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `1994` | **Mainstream / Regulatory Consensus:** `2020`
+
+High-dose rat DHA peroxidation ([Mehta et al., 1994, Clin Exp Pharmacol Physiol](https://pubmed.ncbi.nlm.nih.gov/7882579/); [Song et al., 2000, J Nutr](https://pubmed.ncbi.nlm.nih.gov/11110863/)), brain F4-neuroprostanes ([Roberts et al., 1998, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/9593698/)), and PUFA/vitamin E requirement reviews ([Valk & Hornstra, 2000, Int J Vitam Nutr Res](https://pubmed.ncbi.nlm.nih.gov/10804454/)) preceded Peat's 2007 Wayback upper bound. However, human F2-isoprostane reduction ([Mori et al., 2003, Free Radic Biol Med](https://pubmed.ncbi.nlm.nih.gov/14583341/)) and subsequent megatrials across CVD, Alzheimer's, AMD, NAFLD, and HIV refuted Peat's claim that dietary fish oils cause human degenerative disease ([Abdelhamid et al., 2020, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/32114706/); [Bhatt et al. (REDUCE-IT), 2019, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/30415628/)).
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Mehta et al., 1994, Clin Exp Pharmacol Physiol](https://pubmed.ncbi.nlm.nih.gov/7882579/) (PMID:7882579, DOI:10.1111/j.1440-1681.1994.tb02459.x) — `primary_literature` / `supports_phenomenon`: Peat-cited rat study showing 19% menhaden oil massively elevated ex vivo mammary homogenate oxidation vs corn oil.
+- [Roberts et al., 1998, J Biol Chem](https://pubmed.ncbi.nlm.nih.gov/9593698/) (PMID:9593698, DOI:10.1074/jbc.273.22.13605) — `primary_literature` / `supports_mechanism`: Demonstrates non-enzymatic free-radical oxidation of brain DHA generates F4-neuroprostanes in vivo, elevated in AD CSF.
+- [Song et al., 2000, J Nutr](https://pubmed.ncbi.nlm.nih.gov/11110863/) (PMID:11110863, DOI:10.1093/jn/130.12.3028) — `primary_literature` / `supports_phenomenon`: Peat-cited rat study showing 7 mol% DHA oil raised tissue phospholipid hydroperoxides/TBARS and depleted alpha-tocopherol.
+- [Valk & Hornstra, 2000, Int J Vitam Nutr Res](https://pubmed.ncbi.nlm.nih.gov/10804454/) (PMID:10804454, DOI:10.1024/0300-9831.70.2.31) — `primary_literature` / `supports_mechanism`: Reviews increased vitamin E requirements with higher dietary PUFA unsaturation while warning ex vivo MDA assays poorly reflect human in vivo peroxidation.
+- [Mori et al., 2003, Free Radic Biol Med](https://pubmed.ncbi.nlm.nih.gov/14583341/) (PMID:14583341, DOI:10.1016/s0891-5849(03)00407-6) — `primary_literature` / `refutes_mechanism`: Double-blind human RCT showing 4 g/d purified EPA or DHA REDUCED urinary F2-isoprostanes by 19-20% in type 2 diabetic patients.
+- [Quinn et al., 2010, JAMA](https://pubmed.ncbi.nlm.nih.gov/21045096/) (PMID:21045096, DOI:10.1001/jama.2010.1510) — `primary_literature` / `refutes_phenomenon`: AD RCT showing 2 g/d DHA for 18 months did not worsen cognitive decline or brain atrophy.
+- [AREDS2 Research Group, 2013, JAMA](https://pubmed.ncbi.nlm.nih.gov/23644932/) (PMID:23644932, DOI:10.1001/jama.2013.4997) — `primary_literature` / `refutes_phenomenon`: 5-year RCT (n=4,203) showing 1 g/d EPA+DHA did not worsen retinal AMD progression (HR 0.97, p=0.70).
+- [Bhatt et al. (REDUCE-IT), 2019, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/30415628/) (PMID:30415628, DOI:10.1056/NEJMoa1812792) — `primary_literature` / `refutes_phenomenon`: REDUCE-IT RCT (n=8,179) showing 4 g/d purified EPA cut major CV events 25% (HR 0.75, p<0.001) and CV death 20%.
+- [Manson et al. (VITAL), 2019, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/30415637/) (PMID:30415637, DOI:10.1056/NEJMoa1811403) — `primary_literature` / `refutes_phenomenon`: VITAL RCT (n=25,871) showing 1 g/d marine n-3 had neutral all-cause mortality (HR 1.02) and lower myocardial infarction (HR 0.72).
+- [Abdelhamid et al., 2020, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/32114706/) (PMID:32114706, DOI:10.1002/14651858.CD003177.pub5) — `systematic_review_or_meta` / `refutes_phenomenon`: Cochrane meta-analysis of 86 RCTs (162,796 adults) showing marine omega-3 slightly reduces CHD events/CVD death with no excess serious adverse events.
+- [Nicholls et al. (STRENGTH), 2020, JAMA](https://pubmed.ncbi.nlm.nih.gov/33190147/) (PMID:33190147, DOI:10.1001/jama.2020.22258) — `primary_literature` / `refutes_phenomenon`: STRENGTH RCT (n=13,078) showing 4 g/d EPA+DHA was neutral for MACE vs corn oil (HR 0.99, p=0.84) with no organ degeneration signal.
+- [Lee et al., 2020, Nutrients](https://pubmed.ncbi.nlm.nih.gov/32932796/) (PMID:32932796, DOI:10.3390/nu12092769) — `systematic_review_or_meta` / `refutes_phenomenon`: Meta-analysis of 22 RCTs (n=1,366) showing omega-3 supplementation improves liver fat and lipids in NAFLD.
+- [Fogacci et al., 2020, Mar Drugs](https://pubmed.ncbi.nlm.nih.gov/32492789/) (PMID:32492789, DOI:10.3390/md18060292) — `systematic_review_or_meta` / `refutes_phenomenon`: Meta-analysis of 9 RCTs (n=578) confirming omega-3 safety and lipid improvements in HIV patients.
 
 ## Peat's Cited Sources
 - [[SRC-1151 - Unknown (nd)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[fishoil]])
@@ -56,26 +83,26 @@ tags:
 - [[SRC-1572 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsaturated-oils]])
 - [[SRC-1393 - Hammes (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
 - [[SRC-1150 - Unknown (1999)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[fishoil]])
-- [[SRC-1154 - Song (2000)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsuitablefats]])
+- [[SRC-1154 - Song (2000)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[unsuitablefats]]) — Directly supports that high dietary DHA incorporates into rat plasma/liver/kidney lipids, increases phospholipid hydroperoxides and TBARS, and lowers alpha-tocopherol (without vitamin E repletion testing), but does not test reactive aldehydes like acrolein/HNE, DNA damage, neuroprostanes, or degenerative diseases, and also reported beneficial triglyceride reductions.
 - [[SRC-1152 - Song (2001)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[fishoil]])
 - [[SRC-1153 - Umegaki (2001)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[fishoil]])
 - [[SRC-1149 - Grundt (2003)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[fishoil]])
 - [[SRC-1533 - Sekine (2003)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
-- [[SRC-1543 - Dav (2005)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsuitablefats]])
+- [[SRC-1543 - Dav (2005)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[unsuitablefats]])
 - [[SRC-2317 - Chan (1980)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
-- [[SRC-2267 - Unknown (1986)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[oils-in-context]])
-- [[SRC-1580 - H (1989)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturated-oils]])
+- [[SRC-2267 - Unknown (1986)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `unretrievable`, in [[oils-in-context]]) — Head source Sinclair (1986, Prog Lipid Res 25:667-672) is paywalled without a PubMed abstract (and SRC-2267 parses the entire oils-in-context reference list as one concatenated entry); primary text of Sinclair 1986 could not be retrieved to verify MDA/sperm-count details.
+- [[SRC-1580 - H (1989)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[unsaturated-oils]]) — Bibliographic metadata verified (Prog Lipid Res 1986;25:667-672, misdated 1989 by Peat), but neither abstract nor full text could be retrieved to verify the claimed 50-fold MDA increase during Sinclair's marine-fat self-experiment.
 - [[SRC-2312 - Malis (1990)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
-- [[SRC-2279 - Takeuchi (1991)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
-- [[SRC-1578 - Unknown (1994)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturated-oils]])
+- [[SRC-2279 - Takeuchi (1991)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[fats-degeneration3]]) — Demonstrates direct in vitro inhibition of NAD-linked mitochondrial respiration by free arachidonic and C18-C20 unsaturated fatty acids (including monounsaturated C18:1/C20:1), NOT lipid peroxidation, reactive aldehydes, vitamin E depletion, neuroprostanes, or dietary fish-oil toxicity.
+- [[SRC-1578 - Unknown (1994)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[unsaturated-oils]]) — Supports that a very high (19%) fish oil diet markedly increases ex vivo oxidative susceptibility of rat mammary homogenates compared with corn oil, but did not test vitamin E repletion, reactive aldehydes, DNA damage, neuroprostanes, or human degenerative disease (and found zero DMBA tumors in any diet group).
 - [[SRC-2309 - de (1994)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
 - [[SRC-2313 - Mlakar (1994)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
 - [[SRC-2316 - Roberts (1998)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
-- [[SRC-2308 - Cocco (1999)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
-- [[SRC-1154 - Song (2000)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fishoil]])
+- [[SRC-2308 - Cocco (1999)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[fats-degeneration3]]) — Shows free arachidonic acid inhibits Complex I/III and raises H2O2 generation in isolated bovine heart mitochondria in vitro (while noting uncoupling occurred regardless of fatty acid saturation), but does not test dietary omega-3 fish oils, vitamin E depletion, reactive aldehydes, neuroprostanes, or degenerative diseases.
+- [[SRC-1154 - Song (2000)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[fishoil]]) — Directly supports that high dietary DHA incorporates into rat plasma/liver/kidney lipids, increases phospholipid hydroperoxides and TBARS, and lowers alpha-tocopherol (without vitamin E repletion testing), but does not test reactive aldehydes like acrolein/HNE, DNA damage, neuroprostanes, or degenerative diseases, and also reported beneficial triglyceride reductions.
 - [[SRC-2310 - Di (2000)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
 - [[SRC-2318 - Homayoun (2000)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
-- [[SRC-2311 - Herrero (2001)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
+- [[SRC-2311 - Herrero (2001)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[fats-degeneration3]])
 - [[SRC-2314 - Moran (2001)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
 - [[SRC-2315 - Pan (2002)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
 
@@ -186,3 +213,8 @@ tags:
 > The fact that vitamin E prevented or cured some of the major diseases in farm animals caused by excessive PUFA, and that it could retard the development of rancidity in stored oils, led quickly to the persistent belief that lipid peroxidation is the only toxic effect of the vegetable oils. However, the oils were being seen to cause other problems, including accelerated aging and obesity, but those problems weren't of interest to farmers, who wanted to sell plump young animals as cheaply and quickly as possible. Even fresh oils have toxic effects, and the oxidative damage they do is often the consequence of these other toxic actions.
 - *Local mechanism phrasing:* Fresh PUFAs exert direct non-peroxidative biological toxicities whose downstream effects include oxidative injury.
 - *Attribution note:* Asserted directly without citation.
+
+## Verification Search Log
+- `pubmed_search.py`: `(Mori[Author] AND 2003[dp] AND F2-isoprostanes AND EPA) OR (Roberts[Author] AND 1998[dp] AND neuroprostanes) OR (Valk[Author] AND Hornstra[Author] AND 2000[dp])` → Retrieved Mori et al. (2003), Roberts et al. (1998), and Valk & Hornstra (2000).
+- `pubmed_search.py`: `(Bhatt[Author] AND 2019[dp] AND icosapent AND NEJM) OR (Nicholls[Author] AND 2020[dp] AND STRENGTH AND omega-3) OR (Manson[Author] AND 2019[dp] AND VITAL AND omega-3)` → Retrieved REDUCE-IT (2019), STRENGTH (2020), and VITAL (2019) megatrials.
+- `pubmed_search.py`: `(Abdelhamid[Author] AND 2020[dp] AND "omega-3" AND Cochrane) OR ("omega-3"[ti] AND ("non-alcoholic fatty liver" OR "age-related macular") AND ("meta-analysis"[pt] OR "randomized controlled trial"[pt]))` → Retrieved Abdelhamid et al. (2020 Cochrane), AREDS2 (2013), and Lee et al. (2020 NAFLD meta-analysis).

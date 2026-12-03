@@ -4,18 +4,18 @@ claim_id: CLM-0745
 claim_tier: thesis
 claim_type: clinical_outcome
 biological_context: human_clinical
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
-own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+verification_status: verified
+phenomenon_status: refuted
+mechanism_status: wrong_mechanism
+own_source_contradicts: contradicts_phenomenon
+own_source_contradiction_count: 1
+evidence_scope: human_rct_or_regulator
+confidence: high
+timing_vs_field: divergent_no_consensus
 first_asserted_date: 1998–2008
 date_precision: date_range
-field_first_primary_year: null
-field_consensus_year: null
+field_first_primary_year: 1997
+field_consensus_year: 2012
 citation_rollup: mixed
 article_count: 1
 cited_source_count: 5
@@ -33,15 +33,40 @@ tags:
 - **Proposed Mechanism:** Because liver inertia and estrogen-mediated suppression of hepatic detoxification reduce urinary excretion of estrogens and carcinogens, lower urinary phytoestrogens in breast cancer patients indicate impaired elimination and greater tissue retention rather than lower protective intake.
 - **First Asserted:** `1998–2008` (date_range) — Earliest Wayback verified in natural-estrogens (latest ref: 1998, copyright: 2006, Wayback: 2008-03-16).
 - **Citation Status:** `mixed` (5 Peat-cited source(s) across 1 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `refuted` | **Mechanism Verdict:** `wrong_mechanism` | **Timing vs. Field:** `divergent_no_consensus`
+- **Own Cited Source Contradicts Claim:** `contradicts_phenomenon` (`1` contradicting source(s)) — Baird et al. (1995, PMID 7745019, SRC-1892), listed in Peat's 'natural-estrogens' bibliography alongside Petrakis (1996) to support estrogenic breast-cancer risks of U.S. dietary soy, directly contradicted the phenomenon: in a 97-woman RCT, 4 weeks of dietary soy foods produced no hepatic/pituitary estrogenic effects (no FSH, LH, SHBG, or estradiol shifts, no isoflavone dose-response, and non-significant P=0.06 vaginal cytology).
+
+## Verdict Analysis
+### Phenomenon
+Prospective cohorts, pre-diagnostic blood-biomarker studies, and randomized controlled trials decisively refute all three core pillars of Peat's soy–breast cancer claim. First, traditional Japanese isoflavone intake derives primarily from tofu, miso, and natto rather than soy sauce, and prospective dietary-intake meta-analyses (independent of urinary excretion) confirm an inverse dose-response between soy isoflavone intake and breast cancer incidence (3% lower risk per 10 mg/day; [Wei et al., 2020, Eur J Epidemiol](https://pubmed.ncbi.nlm.nih.gov/31754945/); [Boutas et al., 2022, In Vivo](https://pubmed.ncbi.nlm.nih.gov/35241506/)). Crucially, post-diagnosis dietary soy intake is linked to REDUCED breast cancer recurrence and mortality in BOTH Asian AND American women: the Shanghai Breast Cancer Survival Study (n=5,033) found highest-quartile soy protein reduced mortality (HR 0.71) and recurrence (HR 0.68; [Shu et al., 2009, JAMA](https://pubmed.ncbi.nlm.nih.gov/19996398/)), and the After Breast Cancer Pooling Project (n=9,514 U.S. and Chinese survivors) found ≥10 mg/day soy isoflavones significantly lowered recurrence (HR 0.75, 95% CI 0.61–0.92) consistently across both U.S. and Chinese cohorts with no geographic heterogeneity ([Nechuta et al., 2012, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/22648714/)). Second, controlled RCTs do NOT confirm Petrakis (1996)'s uncontrolled 24-woman soy-protein-isolate pilot claiming precancerous breast hyperplasia: Peat's own cited 97-woman RCT found dietary soy produced no systemic estrogenic effects ([Baird et al., 1995, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/7745019/)), a meta-analysis of 8 RCTs (n=1,287) showed no overall increase in mammographic density ([Hooper et al., 2010, Hum Reprod Update](https://pubmed.ncbi.nlm.nih.gov/20511398/)), a 6-month phase IIB biopsy RCT in high-risk Western women found no between-group change in Ki-67 or cytologic atypia ([Khan et al., 2012, Cancer Prev Res](https://pubmed.ncbi.nlm.nih.gov/22307566/)), and a 2-year double-blind MRI RCT in 194 premenopausal U.S. women showed soy isoflavones significantly DECREASED fibroglandular breast tissue ([Lu et al., 2022, Clin Nutr ESPEN](https://pubmed.ncbi.nlm.nih.gov/36513449/))—although one brief 7–30 day pre-surgical trial noted transient proliferation-gene shifts without Ki-67 or apoptosis changes ([Shike et al., 2014, J Natl Cancer Inst](https://pubmed.ncbi.nlm.nih.gov/25190728/)). Third, the prospective Japan Public Health Center cohort (n=24,226, 10.6-year follow-up) measured pre-diagnostic PLASMA genistein—not urine—and still observed a 66% lower breast cancer risk in the highest quartile (OR 0.34, 95% CI 0.16–0.74, P-trend=0.02; [Iwasaki et al., 2008, J Clin Oncol](https://pubmed.ncbi.nlm.nih.gov/18316793/)).
+
+### Proposed Mechanism
+Peat's proposed hepatic-inertia retention mechanism—arguing that breast cancer patients have lower urinary phytoestrogens because sluggish liver detoxification causes them to retain dietary phytoestrogens inside the body—makes a falsifiable physiological prediction that is directly refuted by prospective blood-biomarker data. If women destined to develop breast cancer failed to conjugate and excrete dietary phytoestrogens into urine and instead retained them systemically, their circulating BLOOD/PLASMA phytoestrogen concentrations would be elevated rather than depressed. Yet in a prospective cohort of 24,226 Japanese women followed for 10.6 years, higher pre-diagnostic PLASMA genistein was strongly associated with LOWER subsequent breast cancer risk (OR 0.34; [Iwasaki et al., 2008, J Clin Oncol](https://pubmed.ncbi.nlm.nih.gov/18316793/)). Furthermore, inverse associations hold identically when exposure is measured by dietary questionnaires rather than urine ([Shu et al., 2009, JAMA](https://pubmed.ncbi.nlm.nih.gov/19996398/); [Nechuta et al., 2012, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/22648714/)), and inter-individual variation in urinary equol excretion reflects gut-microbial daidzein-metabolizing enterotypes rather than hepatic failure ([Nagata et al., 2008, Nutr Cancer](https://pubmed.ncbi.nlm.nih.gov/18444135/)).
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `1997` | **Mainstream / Regulatory Consensus:** `2012`
+
+Peat advanced his hepatic-retention critique of Ingram (1997) and warning against U.S. soy foods between 1998 and 2008 (Wayback 2008-03-16), during an era of genuine clinical uncertainty regarding phytoestrogen safety in breast cancer. However, prospective plasma-biomarker epidemiology ([Iwasaki et al., 2008, J Clin Oncol](https://pubmed.ncbi.nlm.nih.gov/18316793/)), large U.S. and Chinese survivor cohorts ([Shu et al., 2009, JAMA](https://pubmed.ncbi.nlm.nih.gov/19996398/); [Nechuta et al., 2012, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/22648714/)), and controlled breast-tissue RCTs ([Hooper et al., 2010, Hum Reprod Update](https://pubmed.ncbi.nlm.nih.gov/20511398/); [Lu et al., 2022, Clin Nutr ESPEN](https://pubmed.ncbi.nlm.nih.gov/36513449/)) resolved consensus in favor of soy food safety and modest protective associations, never adopting Peat's hepatic-retention artifact hypothesis.
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Baird et al., 1995, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/7745019/) (PMID:7745019, DOI:10.1210/jcem.80.5.7745019) — `primary_literature` / `refutes_phenomenon`: Peat's own cited 97-woman RCT showing dietary soy foods produced no significant systemic estrogenic effects on pituitary hormones, SHBG, or estradiol.
+- [Iwasaki et al., 2008, J Clin Oncol](https://pubmed.ncbi.nlm.nih.gov/18316793/) (PMID:18316793, DOI:10.1200/JCO.2007.13.9964) — `primary_literature` / `refutes_mechanism`: Prospective cohort of 24,226 Japanese women (10.6-y follow-up) showing higher pre-diagnostic PLASMA genistein predicted 66% lower breast cancer risk (OR 0.34), falsifying the urinary hepatic-retention artifact hypothesis.
+- [Nagata et al., 2008, Nutr Cancer](https://pubmed.ncbi.nlm.nih.gov/18444135/) (PMID:18444135, DOI:10.1080/01635580701525885) — `primary_literature` / `refutes_mechanism`: Demonstrates urinary equol excretion reflects gut-microbial metabolism and dietary factors rather than hepatic retention failure.
+- [Shu et al., 2009, JAMA](https://pubmed.ncbi.nlm.nih.gov/19996398/) (PMID:19996398, DOI:10.1001/jama.2009.1783) — `primary_literature` / `refutes_phenomenon`: Shanghai Breast Cancer Survival Study (n=5,033) demonstrating post-diagnosis dietary soy food intake significantly lowered total mortality (HR 0.71) and recurrence (HR 0.68) regardless of ER status or tamoxifen.
+- [Hooper et al., 2010, Hum Reprod Update](https://pubmed.ncbi.nlm.nih.gov/20511398/) (PMID:20511398, DOI:10.1093/humupd/dmq011) — `systematic_review_or_meta` / `refutes_phenomenon`: Meta-analysis of 8 RCTs (n=1,287) showing no overall effect of dietary isoflavones on mammographic breast density (MD 0.69%, 95% CI -0.78 to 2.17).
+- [Nechuta et al., 2012, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/22648714/) (PMID:22648714, DOI:10.3945/ajcn.112.035972) — `systematic_review_or_meta` / `refutes_phenomenon`: After Breast Cancer Pooling Project (n=9,514 U.S. and Chinese survivors) showing >=10 mg/d dietary soy isoflavones reduced recurrence (HR 0.75) similarly in both U.S. and Chinese women.
+- [Khan et al., 2012, Cancer Prev Res](https://pubmed.ncbi.nlm.nih.gov/22307566/) (PMID:22307566, DOI:10.1158/1940-6207.CAPR-11-0251) — `primary_literature` / `qualifies_phenomenon`: 6-month phase IIB biopsy RCT (n=98 high-risk Western women) showing no between-group difference in breast epithelial Ki-67 or cytologic atypia (though within-group premenopausal Ki-67 rose modestly).
+- [Shike et al., 2014, J Natl Cancer Inst](https://pubmed.ncbi.nlm.nih.gov/25190728/) (PMID:25190728, DOI:10.1093/jnci/dju189) — `primary_literature` / `qualifies_phenomenon`: Short 7-30 day pre-surgical RCT (n=140) reporting a high-genistein cell-cycle transcript signature without statistically significant changes in Ki-67 proliferation or caspase-3 apoptosis.
+- [Wei et al., 2020, Eur J Epidemiol](https://pubmed.ncbi.nlm.nih.gov/31754945/) (PMID:31754945, DOI:10.1007/s10654-019-00585-4) — `systematic_review_or_meta` / `refutes_phenomenon`: 300,000-woman cohort plus dose-response meta-analysis of prospective studies showing 3% reduced breast cancer risk per 10 mg/day soy isoflavone increment.
+- [Boutas et al., 2022, In Vivo](https://pubmed.ncbi.nlm.nih.gov/35241506/) (PMID:35241506, DOI:10.21873/invivo.12737) — `systematic_review_or_meta` / `refutes_phenomenon`: Meta-analysis of prospective studies reporting inverse correlation between soy isoflavone consumption and breast cancer occurrence in pre- and postmenopausal women.
+- [Lu et al., 2022, Clin Nutr ESPEN](https://pubmed.ncbi.nlm.nih.gov/36513449/) (PMID:36513449, DOI:10.1016/j.clnesp.2022.10.007) — `primary_literature` / `refutes_phenomenon`: 2-year double-blind MRI RCT (n=194 premenopausal U.S. women) demonstrating soy isoflavones significantly reduced fibroglandular breast tissue density.
 
 ## Peat's Cited Sources
-- [[SRC-1892 - Baird (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[natural-estrogens]])
-- [[SRC-1891 - Petrakis (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[natural-estrogens]])
-- [[SRC-1889 - D (1997)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[natural-estrogens]])
-- [[SRC-1890 - Breast (1997)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[natural-estrogens]])
-- [[SRC-1888 - Zhu (1998)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[natural-estrogens]])
+- [[SRC-1892 - Baird (1995)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `contradicts/phenomenon`, in [[natural-estrogens]]) — Peat lists Baird et al. (1995) right beside Petrakis (1996) in his 'natural-estrogens' bibliography supporting his thesis that U.S. soy foods exert cancer-predisposing estrogenic effects in American women. However, Baird et al.'s 97-woman RCT directly concluded that expected systemic estrogenic effects on liver, pituitary, and estradiol were NOT seen (no FSH/LH/SHBG/estradiol changes, no isoflavone dose-response, and non-significant P=0.06 vaginal cytology), contradicting Peat's portrayal of dietary soy as a potent systemic estrogenic stimulus.
+- [[SRC-1891 - Petrakis (1996)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[natural-estrogens]]) — Supports Peat's narrower reference to a pilot study finding increased breast nipple-aspirate fluid and cytological epithelial hyperplasia in 7 of 24 American women consuming concentrated soy protein isolate (38 g/day), but Peat extrapolates this small uncontrolled isolate-powder pilot—which showed no response in postmenopausal women and no malignancy—into a broad claim that dietary U.S. soy foods cause precancerous breast changes predisposing American women to cancer.
+- [[SRC-1889 - D (1997)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[natural-estrogens]]) — Adversarial citation: Peat explicitly cites Ingram et al. (1997) to critique its urinary-biomarker design and invert its conclusion as a hepatic excretion artifact (therefore not scored as an inadvertent contradiction). Notably, Peat inaccurately characterizes Ingram's measured urinary compounds as simply soy phytoestrogens, whereas Ingram's two significant inverse findings were for equol (a gut-microbial daidzein metabolite) and enterolactone (a flax/grain lignan, not soy), and genistein could not be analyzed; Ingram et al. provide no data supporting Peat's hepatic-retention reinterpretation.
+- [[SRC-1890 - Breast (1997)]] (`explicitly_cited`, retrieval: `unretrievable`, fidelity: `unretrievable`, in [[natural-estrogens]]) — Adversarial citation paired with Ingram (1997); original Winter 1997 NHMRC Breast NEWS newsletter issue could not be retrieved from PubMed or web archives.
+- [[SRC-1888 - Zhu (1998)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[natural-estrogens]]) — Partially supports Peat's ancillary remark that green tea contains protective ingredients (oral green tea stimulated hepatic estrogen glucuronidation in rodents in vivo), but does not test soy isoflavones, breast cancer patients, or Peat's central mechanism that endogenous estrogen suppresses hepatic detoxification to create a urinary phytoestrogen excretion artifact in Ingram (1997).
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
@@ -59,3 +84,8 @@ tags:
 > American women who eat soy products undergo changes that appear to predispose them to cancer, making their tissues even more unlike those of the relatively breast-cancer resistant Japanese than they were before eating the soy foods.
 - *Local mechanism phrasing:* Isoflavone estrogenic stimulation increases nipple aspirate breast fluid, erratic plasma estradiol, and breast epithelial hyperplasia.
 - *Attribution note:* No inline citation in p11; bottom ref 1 (Petrakis et al. 1996: 38g/day soy protein isolate increased nipple aspirate fluid 2–6x, erratically elevated plasma estradiol, and produced epithelial hyperplasia in 29.2% of white women) directly matches this claim, supplemented by ref 2 (Baird et al. 1995: modest estrogenic vaginal cytology shift on soy diet).
+
+## Verification Search Log
+- `pubmed_search.py`: `(Shu[au] AND "Soy food intake"[ti] AND "breast cancer"[ti] AND JAMA[ta]) OR (Shike[au] AND soy[ti] AND "breast cancer"[ti] AND 2014[dp]) OR (Nechuta[au] AND "soy food"[ti] AND "breast cancer"[ti])` → Retrieved Shu 2009 JAMA (PMID 19996398), Nechuta 2012 AJCN (PMID 22648714), and Shike 2014 JNCI (PMID 25190728).
+- `pubmed_search.py`: `((soy[ti] OR isoflavone*[ti]) AND ("breast"[ti] AND ("Ki-67"[tiab] OR proliferation[tiab] OR density[tiab] OR hyperplasia[tiab])) AND ("randomized"[tiab] OR "meta-analysis"[pt]))` → Retrieved Hooper 2010 (PMID 20511398), Khan 2012 (PMID 22307566), and Lu 2022 (PMID 36513449) testing soy isoflavones on breast biomarkers in controlled RCTs.
+- `pubmed_search.py`: `Yamamoto[au] AND isoflavone[tiab] AND urine[tiab] AND "breast cancer"[tiab]` → Retrieved Iwasaki et al. 2008 J Clin Oncol (PMID 18316793) proving pre-diagnostic plasma genistein inversely predicts Japanese breast cancer risk, plus Nagata 2008 (PMID 18444135).

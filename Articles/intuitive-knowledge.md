@@ -25,11 +25,11 @@ tags:
 
 ## Claims Asserted in This Article
 - [[CLM-0372 - environmental enrichment brain growth cholinesterase]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
-- [[CLM-0741 - naloxone antiendorphin reverses stress restores pituitary]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-1046 - intelligence cognitive speed governed by modifiable metabo]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-1052 - generalized inventive intelligence common across animal sp]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-1053 - bekhtereva intracerebral meaning patterns stimulation ther]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-1054 - lsd psychedelic therapy serotonin to dopamine shift erases]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0741 - naloxone antiendorphin reverses stress restores pituitary]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-1046 - intelligence cognitive speed governed by modifiable metabo]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
+- [[CLM-1052 - generalized inventive intelligence common across animal sp]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-1053 - bekhtereva intracerebral meaning patterns stimulation ther]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-1054 - lsd psychedelic therapy serotonin to dopamine shift erases]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
 
 ## Bibliography
 1. [[SRC-4169 - Unknown (2000)]] — Unknown (2000). 1. Proc Natl Acad Sci U S A 2000 Apr 11;97(8):4398-403. Navigation-related structural change in the hippocampi of taxi drivers. Maguire EA,.

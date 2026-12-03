@@ -4,18 +4,18 @@ claim_id: CLM-0711
 claim_tier: thesis
 claim_type: mechanistic
 biological_context: mammalian_general
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
+verification_status: verified
+phenomenon_status: refuted
+mechanism_status: wrong_mechanism
+own_source_contradicts: "no"
 own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+evidence_scope: human_rct_or_regulator
+confidence: high
+timing_vs_field: divergent_no_consensus
 first_asserted_date: 1986–2006
 date_precision: date_range
-field_first_primary_year: null
-field_consensus_year: null
+field_first_primary_year: 1994
+field_consensus_year: 2020
 citation_rollup: mixed
 article_count: 10
 cited_source_count: 20
@@ -42,24 +42,47 @@ tags:
 - **Proposed Mechanism:** Exogenous unsaturated fatty acids—recognized by 1920 as pathogen defenses against proteolytic-phagocytic immunity—broadly inhibit endogenous proteolytic enzymes required for digestion, plasmin fibrinolysis, thyroid hormone formation, innate immunity, and protein-debris clearance.
 - **First Asserted:** `1986–2006` (date_range) — Earliest Wayback verified in coronaryprogesterone (latest ref: 1999, copyright: 2006, Wayback: 2006-06-07); also asserted in 9 other article(s).
 - **Citation Status:** `mixed` (20 Peat-cited source(s) across 10 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `refuted` | **Mechanism Verdict:** `wrong_mechanism` | **Timing vs. Field:** `divergent_no_consensus`
+- **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
+
+## Verdict Analysis
+### Phenomenon
+Human clinical trials and meta-analyses refute the thesis that dietary polyunsaturated fatty acids (including seed oils and EPA) impair human protein digestion, cause malnutrition, block blood-clot fibrinolysis, inhibit thyroid hormone formation, or suppress innate immunity. On hemostasis and thrombosis—Peat's most heavily cited clinical endpoint—large RCT meta-analyses demonstrate the exact opposite of impaired clot clearance: across 38 RCTs (n=149,051), omega-3 PUFAs significantly reduced non-fatal myocardial infarction (RR 0.87, 95% CI 0.81-0.93; EPA monotherapy RR 0.72, 0.62-0.84) and coronary heart disease events (RR 0.91), while EPA monotherapy significantly INCREASED total bleeding risk (RR 1.49, 1.20-1.84) ([Khan et al., 2021, EClinicalMedicine](https://pubmed.ncbi.nlm.nih.gov/34505026/); see also 86-RCT Cochrane review [Abdelhamid et al., 2020, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/32114706/)). In a 2024 randomized crossover trial (n=40), 1.9 g/day n-3 PUFAs lowered circulating extracellular vesicle numbers by 27% and reduced thrombin generation capacity by >20% without impairing fibrinolysis ([Bozbas et al., 2024, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/38484976/)), and a systematic review of 15 RCTs found dietary linoleic acid does not elevate fibrinogen or plasminogen activator inhibitor-1 (PAI-1) ([Johnson & Fritsche, 2012, J Acad Nutr Diet](https://pubmed.ncbi.nlm.nih.gov/22889633/)). On thyroid function and immunity, human longitudinal biomarkers show plasma PUFAs associate with LOWER gestational hypothyroidism risk ([Li et al., 2024, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/38408725/)), the VITAL RCT (n=25,871) found no immune collapse from omega-3 PUFAs ([Hahn et al., 2022, BMJ](https://pubmed.ncbi.nlm.nih.gov/35082139/)), and no human clinical trial shows dietary seed oils induce protein maldigestion or malnutrition.
+
+### Proposed Mechanism
+Peat's proposed unifying anti-proteolytic mechanism conflates unrelated biochemical phenomena. First, the well-established anti-nutritional protease inhibitors evolved in plant seeds (such as soybeans and legumes) that impair mammalian trypsin digestion are heat-labile POLYPEPTIDES—Kunitz trypsin inhibitor (KTI) and Bowman-Birk inhibitor (BBI)—NOT polyunsaturated seed-oil fatty acids ([Luo et al., 2025, Foods](https://pubmed.ncbi.nlm.nih.gov/40232001/)). Second, while purified cis-unsaturated non-esterified fatty acids (>=C16) inhibit purified plasmin fibrinolysis in vitro, Higazi et al. specifically demonstrated this with monounsaturated OLEIC acid (32-150 uM) and showed low oleic acid enabled saturated palmitic acid to inhibit plasmin too—not a selective PUFA seed-oil effect ([Higazi et al., 1994, Biochem J](https://pubmed.ncbi.nlm.nih.gov/8198542/))—and it fails to translate into in vivo human hypofibrinolysis or thrombosis ([Khan et al., 2021, EClinicalMedicine](https://pubmed.ncbi.nlm.nih.gov/34505026/)). Third, while thyroid hormone liberation from thyroglobulin does depend on cysteine proteases such as cathepsins B, K, and L ([Tepel et al., 2000, J Cell Sci](https://pubmed.ncbi.nlm.nih.gov/11082042/)), no in vivo evidence demonstrates that dietary PUFAs inhibit thyroid cathepsins to block thyroid hormone synthesis.
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `1994` | **Mainstream / Regulatory Consensus:** `2020`
+
+Peat advanced this broad anti-proteolytic PUFA hypothesis across 1986-2006 (Wayback upper bound 2006-06-07), extrapolating early-20th-century in vitro fatty-acid soap experiments and Higazi's 1994 purified-plasmin assay ([Higazi et al., 1994, Biochem J](https://pubmed.ncbi.nlm.nih.gov/8198542/)) into a sweeping clinical theory of protein malnutrition, clotting, and hypothyroidism. Mainstream biochemistry had already identified plant seed trypsin inhibitors as proteins (KTI/BBI) decades earlier ([Luo et al., 2025, Foods](https://pubmed.ncbi.nlm.nih.gov/40232001/)), and modern RCT meta-analyses never adopted and actively refute the anti-fibrinolytic/pro-thrombotic EPA and seed-oil hypothesis ([Abdelhamid et al., 2020, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/32114706/); [Khan et al., 2021, EClinicalMedicine](https://pubmed.ncbi.nlm.nih.gov/34505026/)).
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Higazi et al., 1994, Biochem J](https://pubmed.ncbi.nlm.nih.gov/8198542/) (PMID:8198542, DOI:10.1042/bj3000251) — `primary_literature` / `qualifies_phenomenon`: Peat-cited in vitro assay showing >=C16 cis-unsaturated FFAs—specifically monounsaturated oleic acid, plus palmitic acid in its presence—inhibit purified plasmin.
+- [Tepel et al., 2000, J Cell Sci](https://pubmed.ncbi.nlm.nih.gov/11082042/) (PMID:11082042, DOI:10.1242/jcs.113.24.4487) — `primary_literature` / `context`: Demonstrated thyroglobulin proteolysis releasing T4 is mediated by thyroid cysteine proteases (cathepsins B, K, L), with no evidence of dietary PUFA inhibition.
+- [Johnson & Fritsche, 2012, J Acad Nutr Diet](https://pubmed.ncbi.nlm.nih.gov/22889633/) (PMID:22889633, DOI:10.1016/j.jand.2012.03.029) — `systematic_review_or_meta` / `refutes_phenomenon`: Systematic review of 15 RCTs finding dietary linoleic acid did not increase fibrinogen or PAI-1.
+- [Abdelhamid et al., 2020, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/32114706/) (PMID:32114706, DOI:10.1002/14651858.CD003177.pub5) — `systematic_review_or_meta` / `refutes_phenomenon`: Cochrane meta-analysis of 86 RCTs (n=162,796) finding omega-3 PUFAs lower triglycerides and slightly reduce CHD mortality/events without thrombotic harm.
+- [Khan et al., 2021, EClinicalMedicine](https://pubmed.ncbi.nlm.nih.gov/34505026/) (PMID:34505026, DOI:10.1016/j.eclinm.2021.100997) — `systematic_review_or_meta` / `refutes_phenomenon`: Meta-analysis of 38 RCTs (n=149,051) showing omega-3/EPA significantly reduces MI and CHD events while EPA increases bleeding (RR 1.49), refuting pro-thrombotic/impaired clot-removal claims.
+- [Hahn et al., 2022, BMJ](https://pubmed.ncbi.nlm.nih.gov/35082139/) (PMID:35082139, DOI:10.1136/bmj-2021-066452) — `primary_literature` / `refutes_phenomenon`: VITAL RCT (n=25,871) refuting omega-3-induced immune collapse.
+- [Bozbas et al., 2024, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/38484976/) (PMID:38484976, DOI:10.1016/j.ajcnut.2024.03.008) — `primary_literature` / `refutes_phenomenon`: Randomized crossover trial (n=40) showing 1.9 g/d n-3 PUFAs reduced extracellular vesicle thrombin generation by >20% without impairing fibrinolysis.
+- [Li et al., 2024, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/38408725/) (PMID:38408725, DOI:10.1016/j.ajcnut.2024.02.016) — `primary_literature` / `refutes_phenomenon`: Longitudinal human study associating plasma PUFAs with lower gestational hypothyroidism risk.
+- [Luo et al., 2025, Foods](https://pubmed.ncbi.nlm.nih.gov/40232001/) (PMID:40232001, DOI:10.3390/foods14060975) — `primary_literature` / `refutes_mechanism`: Review confirming soybean/seed trypsin inhibitors impairing protein digestion are Kunitz (KTI) and Bowman-Birk (BBI) proteins, not polyunsaturated oils.
 
 ## Peat's Cited Sources
-- [[SRC-1552 - Higazi (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsuitablefats]])
+- [[SRC-1552 - Higazi (1994)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[unsuitablefats]]) — Supports in vitro inhibition of purified plasmin fibrinolysis by >=C16 cis-unsaturated FFAs—specifically demonstrated with monounsaturated oleic acid (and palmitic acid in the presence of low oleic acid), not selectively PUFAs/seed oils—and provides no evidence for impaired protein digestion, thyroid hormone formation, innate immunity, or in vivo human thrombosis.
 - [[SRC-3754 - Rocquelin (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[vegetables]])
 - [[SRC-1553 - Sakamoto (2000)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsuitablefats]])
-- [[SRC-2331 - Antoniades (1976)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
-- [[SRC-2334 - Lindquist (1976)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
+- [[SRC-2331 - Antoniades (1976)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[fats-degeneration3]]) — Supports that elevated total circulating FFAs sensitize rats to procoagulant-induced thrombosis, but did not distinguish PUFAs from saturated FFAs nor demonstrate inhibition of proteolytic enzymes, fibrinolysis, digestion, or thyroid hormone formation.
+- [[SRC-2334 - Lindquist (1976)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[fats-degeneration3]]) — Supports a role for norepinephrine-induced total plasma FFA elevation in delayed (24-48 h) induction of an endogenous serum urokinase inhibitor in dogs, but neither isolated PUFAs from saturated/monounsaturated FFAs nor showed direct PUFA protease inhibition affecting digestion, thyroid formation, or immunity.
 - [[SRC-2335 - Muraoka (1977)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
 - [[SRC-2578 - Gupta (1977)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[ms]])
 - [[SRC-2821 - Parnham (1977)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[regeneration-degeneration]])
 - [[SRC-2425 - A (1978)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers2]])
 - [[SRC-2337 - Wegener (1979)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
-- [[SRC-2333 - Kitagawa (1984)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
-- [[SRC-2267 - Unknown (1986)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[oils-in-context]])
-- [[SRC-2330 - Hornstra (1989)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
-- [[SRC-1552 - Higazi (1994)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
+- [[SRC-2333 - Kitagawa (1984)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[fats-degeneration3]]) — Shows only in vitro sub-lytic detergent-like membrane perturbation and Ca2+-dependent aggregation of washed bovine platelets by C18 unsaturated FFAs (including monounsaturated oleic acid); provides no evidence for physiological proteolytic enzyme inhibition, impaired fibrinolysis, digestion, or thyroid suppression.
+- [[SRC-2267 - Unknown (1986)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `unretrievable`, in [[oils-in-context]]) — Canonical source record Sinclair (1986, Prog Lipid Res 25:667-672) has metadata only with no retrievable abstract or full text; moreover, the embedded ref [46] actually cited in oils-in-context p.32 (Yucel et al. 1989, PMID 2920819) examined amino-acid inhibition of autophagy in rat hepatoma rather than PUFA inhibition of proteolytic enzymes.
+- [[SRC-2330 - Hornstra (1989)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `misrepresents`, in [[fats-degeneration3]]) — Misrepresents physiological normalization of abnormally impaired thrombogenesis in EFA-deficient rats (attributed by authors to restoring eicosanoid synthesis) as evidence that cod-liver oil/PUFAs pathologically activate clotting and impair clot removal via proteolytic enzyme inhibition.
+- [[SRC-1552 - Higazi (1994)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[fats-degeneration3]]) — Supports in vitro inhibition of purified plasmin fibrinolysis by >=C16 cis-unsaturated FFAs—specifically demonstrated with monounsaturated oleic acid (and palmitic acid in the presence of low oleic acid), not selectively PUFAs/seed oils—and provides no evidence for impaired protein digestion, thyroid hormone formation, innate immunity, or in vivo human thrombosis.
 - [[SRC-2422 - Unknown (1994)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers2]])
 - [[SRC-2423 - Unknown (1994)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers2]])
 - [[SRC-2424 - Unknown (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers2]])
@@ -174,3 +197,9 @@ tags:
 > The proteolytic enzymes are an essential part of innate immunity, and the highly unsaturated fatty acid, EPA, which is the most immunosuppressive of the fats, strongly inhibits proteolysis in some cells.
 - *Local mechanism phrasing:* EPA blocks intracellular proteolytic enzymes required by innate immune cells.
 - *Attribution note:* Asserted directly without citation.
+
+## Verification Search Log
+- `pubmed_search.py`: `("omega-3" OR "fish oil" OR EPA) AND (coagulation OR thrombosis OR bleeding OR fibrinolysis) AND ("meta-analysis" OR "systematic review")` → Retrieved Khan et al. (2021, PMID 34505026) and Abdelhamid et al. (2020, Cochrane, PMID 32114706).
+- `pubmed_search.py`: `("omega-3" OR "polyunsaturated fatty acids") AND fibrinolysis AND randomized AND humans[MeSH]` → Retrieved Bozbas et al. (2024, Am J Clin Nutr, PMID 38484976) randomized crossover coagulation/fibrinolysis trial.
+- `pubmed_search.py`: `trypsin inhibitor AND soybean AND ("Kunitz" OR "Bowman-Birk") AND protein digestion` → Retrieved Luo et al. (2025, Foods, PMID 40232001) confirming seed trypsin inhibitors are KTI/BBI proteins.
+- `pubmed_search.py`: `thyroglobulin AND proteolysis AND cathepsin AND "thyroid hormone"` → Retrieved Tepel et al. (2000, J Cell Sci, PMID 11082042) on thyroid cathepsin proteolysis.

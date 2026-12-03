@@ -25,8 +25,8 @@ tags:
 
 ## Claims Asserted in This Article
 - [[CLM-0469 - mutations neither sufficient nor necessary tissue cancer]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
-- [[CLM-0880 - adult organs and oocytes undergo continuous streaming rege]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-1063 - synectics analogical metaphorical creative problem solving]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-1081 - varied stimulation and brain injury functional compensatio]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0880 - adult organs and oocytes undergo continuous streaming rege]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
+- [[CLM-1063 - synectics analogical metaphorical creative problem solving]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-1081 - varied stimulation and brain injury functional compensatio]] (`phenomenon: confirmed`, `mechanism: partially_right`)
 
 ## Bibliography

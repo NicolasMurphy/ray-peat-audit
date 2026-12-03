@@ -24,22 +24,22 @@ tags:
 - **Extracted Canonical Claims:** `16` | **Bibliography Entries:** `25`
 
 ## Claims Asserted in This Article
-- [[CLM-0370 - hypophysectomy antiestrogenic slows aging degenerative diseases]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0370 - hypophysectomy antiestrogenic slows aging degenerative diseases]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
 - [[CLM-0385 - high altitude adaptation mitochondria t3 neuroprotection]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
-- [[CLM-0401 - hypothyroidism and stress trigger compensatory adrenaline]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0489 - serum cholesterol inversely regulated by thyroid rate]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0401 - hypothyroidism and stress trigger compensatory adrenaline]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0489 - serum cholesterol inversely regulated by thyroid rate]] (`phenomenon: confirmed`, `mechanism: partially_right`)
 - [[CLM-0657 - pbi test and synthetic t4 marketing cut hypothyroid norms]] (`phenomenon: partially_confirmed`, `mechanism: none_proposed`)
-- [[CLM-0658 - elevated tsh directly pathogenic proinflammatory healthy b]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0660 - free hormone hypothesis invalid protein bound and rbc t3 a]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0662 - pure t4 monotherapy inferior excess t4 antithyroid brain p]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0663 - thyroid dosing requires divided t3 and 14 day pulse temp c]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0664 - pre 1945 physiological indicators superior to thyroid bloo]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0665 - non thyroid stressors malnutrition and drugs suppress tsh]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0666 - hypothyroidism delays cellular repolarization causes swell]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0667 - stress hormones and lipolytic tsh induce functional hypoth]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0668 - co2 production and expired co2 superior to o2 consumption]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0669 - combining resting pulse and temperature outperforms basal]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0670 - t3 and t4 exert direct anti inflammatory and immune stabil]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0658 - elevated tsh directly pathogenic proinflammatory healthy b]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0660 - free hormone hypothesis invalid protein bound and rbc t3 a]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
+- [[CLM-0662 - pure t4 monotherapy inferior excess t4 antithyroid brain p]] (`phenomenon: mixed_or_contested`, `mechanism: wrong_mechanism`)
+- [[CLM-0663 - thyroid dosing requires divided t3 and 14 day pulse temp c]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0664 - pre 1945 physiological indicators superior to thyroid bloo]] (`phenomenon: refuted`, `mechanism: none_proposed`)
+- [[CLM-0665 - non thyroid stressors malnutrition and drugs suppress tsh]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0666 - hypothyroidism delays cellular repolarization causes swell]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0667 - stress hormones and lipolytic tsh induce functional hypoth]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0668 - co2 production and expired co2 superior to o2 consumption]] (`phenomenon: refuted`, `mechanism: partially_right`)
+- [[CLM-0669 - combining resting pulse and temperature outperforms basal]] (`phenomenon: refuted`, `mechanism: partially_right`)
+- [[CLM-0670 - t3 and t4 exert direct anti inflammatory and immune stabil]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
 
 ## Bibliography
 1. [[SRC-1307 - Bernstein (2002)]] — Bernstein (2002). Transthyretin: its response to malnutrition and stress injury. clinical usefulness and economic implications. Clinical chemistry and laboratory medicine.

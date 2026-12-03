@@ -4,18 +4,18 @@ claim_id: CLM-0880
 claim_tier: thesis
 claim_type: physiological
 biological_context: mammalian_general
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
+verification_status: verified
+phenomenon_status: partially_confirmed
+mechanism_status: wrong_mechanism
+own_source_contradicts: "no"
 own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+evidence_scope: human_observational
+confidence: high
+timing_vs_field: divergent_no_consensus
 first_asserted_date: 1998–2007
 date_precision: date_range
-field_first_primary_year: null
-field_consensus_year: null
+field_first_primary_year: 1994
+field_consensus_year: 2014
 citation_rollup: mixed
 article_count: 6
 cited_source_count: 21
@@ -38,27 +38,54 @@ tags:
 - **Proposed Mechanism:** Breakdown products from disintegrating cells stimulate new cell birth (possibly by lifting restraints on cell division), driving orderly streaming replacement of cells across adult organs when situational conditions permit.
 - **First Asserted:** `1998–2007` (date_range) — Earliest Wayback verified in william-blake (latest ref: none, copyright: 2006, Wayback: 2007-12-07); also asserted in 5 other article(s).
 - **Citation Status:** `mixed` (21 Peat-cited source(s) across 6 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `wrong_mechanism` | **Timing vs. Field:** `divergent_no_consensus`
+- **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
+
+## Verdict Analysis
+### Phenomenon
+Modern stem-cell biology and genetic lineage tracing partially confirm Peat's rejection of rigid 19th-century somatic irreversibility, yet decisively refute his sweeping claim that adult mammalian brain, heart, liver, and ovaries harbor ubiquitous stem-cell potential undergoing continuous 'streaming regeneration.' On the confirmed side: (1) Differentiated adult somatic nuclei retain epigenetic pluripotency upon artificial reprogramming—proved by cloning and induced pluripotent stem cells ([Takahashi & Yamanaka, 2006, Cell](https://pubmed.ncbi.nlm.nih.gov/16904174/)); (2) Restricted adult neurogenesis occurs in the mammalian hippocampal dentate gyrus ([Eriksson et al., 1998, Nat Med](https://pubmed.ncbi.nlm.nih.gov/9809557/)), though its magnitude in adult humans remains actively debated between studies reporting abundant immature neurons into the ninth decade ([Moreno-Jiménez et al., 2019, Nat Med](https://pubmed.ncbi.nlm.nih.gov/30911133/)) and studies finding near-undetectable adult human neurogenesis ([Sorrells et al., 2018, Nature](https://pubmed.ncbi.nlm.nih.gov/29513649/)); and (3) Carbon-14 birth-dating proved that adult human cardiomyocytes do renew slowly—declining from ~1% per year at age 25 to 0.45% at age 75, exchanging fewer than half of cardiomyocytes over a lifetime ([Bergmann et al., 2009, Science](https://pubmed.ncbi.nlm.nih.gov/19342590/)). On the **refuted** side: (1) **Adult ovarian oocyte regeneration**: although [Johnson et al., 2004, Nature](https://pubmed.ncbi.nlm.nih.gov/15014492/) (cited by Peat) briefly challenged the fixed oocyte reserve, definitive genetic lineage-tracing studies proved female mice possess **no mitotically active postnatal germline stem cells** and sustain fertility solely from stable fetal primordial follicles ([Zhang et al., 2012, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/22778414/); [Lei & Spradling, 2013, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/23630252/)), and single-cell transcriptomics of >24,000 adult human ovarian cortex cells found **zero oogonial stem cells** (showing DDX4-sorted cells were perivascular cells; [Wagner et al., 2020, Nat Commun](https://pubmed.ncbi.nlm.nih.gov/32123174/)). (2) **Cardiac stem-cell renewal**: adult mammalian heart turnover derives from rare division of **pre-existing cardiomyocytes**, whereas putative endogenous c-kit+ cardiac stem cells contribute <0.008% non-fusion cardiomyocytes ([Senyo et al., 2013, Nature](https://pubmed.ncbi.nlm.nih.gov/23222518/); [van Berlo et al., 2014, Nature](https://pubmed.ncbi.nlm.nih.gov/24805242/)). (3) **Zajicek's 'streaming liver'**: retroviral clonal tracing ([Bralet et al., 1994, Am J Pathol](https://pubmed.ncbi.nlm.nih.gov/8178942/)) and 14-strain murine fate-mapping proved adult liver homeostasis is maintained locally by **midlobular zone 2 hepatocytes** rather than continuous portal-to-central streaming ([Wei et al., 2021, Science](https://pubmed.ncbi.nlm.nih.gov/33632817/)).
+
+### Proposed Mechanism
+Peat's proposed unified mechanism—combining Filatov/Polezhaev's hypothesis that generic breakdown products of disintegrating cells lift mitotic restraints with Gershom Zajicek's universal organ 'streaming' replacement—is refuted across every non-epithelial organ he invokes. Rather than nonspecific cell-debris signals driving orderly streaming waves, adult tissue homeostasis is governed by highly distinct, organ-specific cellular lineages and molecular pathways: midlobular zone 2 hepatocyte expansion via the IGFBP2–mTOR–cyclin D1 axis in liver ([Wei et al., 2021, Science](https://pubmed.ncbi.nlm.nih.gov/33632817/)), low-rate cytokinesis of pre-existing cardiomyocytes rather than stem cells in heart ([Senyo et al., 2013, Nature](https://pubmed.ncbi.nlm.nih.gov/23222518/); [van Berlo et al., 2014, Nature](https://pubmed.ncbi.nlm.nih.gov/24805242/)), strictly stable fetal primordial follicle pools without postnatal neo-oogenesis in mammalian ovaries ([Lei & Spradling, 2013, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/23630252/); [Wagner et al., 2020, Nat Commun](https://pubmed.ncbi.nlm.nih.gov/32123174/)), and niche-restricted neural progenitors in the hippocampal dentate gyrus ([Eriksson et al., 1998, Nat Med](https://pubmed.ncbi.nlm.nih.gov/9809557/)), while full somatic pluripotency requires defined transcription-factor epigenetic reprogramming ([Takahashi & Yamanaka, 2006, Cell](https://pubmed.ncbi.nlm.nih.gov/16904174/)).
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `1994` | **Mainstream / Regulatory Consensus:** `2014`
+
+While Peat's 1998–2007 essays echoed genuine contemporary breakthroughs challenging strict post-mitotic dogma ([Eriksson et al., 1998, Nat Med](https://pubmed.ncbi.nlm.nih.gov/9809557/); [Johnson et al., 2004, Nature](https://pubmed.ncbi.nlm.nih.gov/15014492/)), his overarching thesis of ubiquitous adult 'streaming regeneration' across brain, heart, liver, and ovaries had already been refuted in liver by 1994 ([Bralet et al., 1994, Am J Pathol](https://pubmed.ncbi.nlm.nih.gov/8178942/)) and was decisively refuted in ovaries (2012–2020; [Zhang et al., 2012, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/22778414/); [Wagner et al., 2020, Nat Commun](https://pubmed.ncbi.nlm.nih.gov/32123174/)), heart (2013–2014; [van Berlo et al., 2014, Nature](https://pubmed.ncbi.nlm.nih.gov/24805242/)), and liver ([Wei et al., 2021, Science](https://pubmed.ncbi.nlm.nih.gov/33632817/)). Mainstream regenerative biology never adopted Peat's and Zajicek's streaming-regeneration framework.
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Bralet et al., 1994, Am J Pathol](https://pubmed.ncbi.nlm.nih.gov/8178942/) (PMID:8178942) — `primary_literature` / `refutes_phenomenon`: Long-term retroviral genetic lineage tracing (>1 year) in rat liver providing direct evidence against Zajicek's 'streaming liver' hypothesis.
+- [Eriksson et al., 1998, Nat Med](https://pubmed.ncbi.nlm.nih.gov/9809557/) (PMID:9809557, DOI:10.1038/3305) — `primary_literature` / `supports_phenomenon`: Postmortem BrdU demonstration of adult neurogenesis restricted to the human hippocampal dentate gyrus.
+- [Johnson et al., 2004, Nature](https://pubmed.ncbi.nlm.nih.gov/15014492/) (PMID:15014492, DOI:10.1038/nature02316) — `primary_literature` / `context`: Peat-cited 2004 Nature paper proposing postnatal mouse ovarian germline stem cells; subsequently overturned by direct lineage tracing and scRNA-seq.
+- [Takahashi & Yamanaka, 2006, Cell](https://pubmed.ncbi.nlm.nih.gov/16904174/) (PMID:16904174, DOI:10.1016/j.cell.2006.07.024) — `primary_literature` / `qualifies_phenomenon`: Proved adult somatic fibroblasts retain latent pluripotency inducible via four defined transcription factors (Oct4, Sox2, Klf4, c-Myc), rather than spontaneous streaming.
+- [Bergmann et al., 2009, Science](https://pubmed.ncbi.nlm.nih.gov/19342590/) (PMID:19342590, DOI:10.1126/science.1164680) — `primary_literature` / `qualifies_phenomenon`: 14C bomb-pulse DNA dating proving low-rate adult human cardiomyocyte turnover (~1%/yr at age 25 declining to 0.45%/yr at age 75).
+- [Zhang et al., 2012, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/22778414/) (PMID:22778414, DOI:10.1073/pnas.1206600109) — `primary_literature` / `refutes_phenomenon`: Endogenous Ddx4-Cre genetic lineage tracing proving no mitotically active female germline progenitors exist in postnatal mouse ovaries.
+- [Senyo et al., 2013, Nature](https://pubmed.ncbi.nlm.nih.gov/23222518/) (PMID:23222518, DOI:10.1038/nature11682) — `primary_literature` / `refutes_mechanism`: Stable-isotope multi-isotope imaging mass spectrometry + genetic fate-mapping proving mammalian heart renewal arises at low rates from pre-existing cardiomyocytes, not stem cells.
+- [Lei & Spradling, 2013, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/23630252/) (PMID:23630252, DOI:10.1073/pnas.1306189110) — `primary_literature` / `refutes_phenomenon`: Sensitive lineage-labeling proving female mice lack adult germline stem cells and sustain lifelong oogenesis via stable fetal primordial follicles.
+- [van Berlo et al., 2014, Nature](https://pubmed.ncbi.nlm.nih.gov/24805242/) (PMID:24805242, DOI:10.1038/nature13309) — `primary_literature` / `refutes_mechanism`: Genetic lineage tracing proving endogenous c-kit+ cardiac stem cells contribute <0.008% non-fusion cardiomyocytes.
+- [Sorrells et al., 2018, Nature](https://pubmed.ncbi.nlm.nih.gov/29513649/) (PMID:29513649, DOI:10.1038/nature25975) — `primary_literature` / `qualifies_phenomenon`: Postmortem human study reporting hippocampal neurogenesis declines sharply in childhood to undetectable levels in adults.
+- [Moreno-Jiménez et al., 2019, Nat Med](https://pubmed.ncbi.nlm.nih.gov/30911133/) (PMID:30911133, DOI:10.1038/s41591-019-0375-9) — `primary_literature` / `qualifies_phenomenon`: Controlled fixation human study reporting persistent immature dentate gyrus neurons into the ninth decade, illustrating ongoing debate over adult human hippocampal neurogenesis.
+- [Wagner et al., 2020, Nat Commun](https://pubmed.ncbi.nlm.nih.gov/32123174/) (PMID:32123174, DOI:10.1038/s41467-020-14936-3) — `primary_literature` / `refutes_phenomenon`: Single-cell RNA-seq of >24,000 adult human ovarian cortex cells confirming zero oogonial stem cells and showing DDX4-sorted cells are perivascular cells.
+- [Wei et al., 2021, Science](https://pubmed.ncbi.nlm.nih.gov/33632817/) (PMID:33632817, DOI:10.1126/science.abb1625) — `primary_literature` / `refutes_mechanism`: 14-strain fate mapping proving liver homeostasis is driven by midlobular zone 2 hepatocytes via IGFBP2-mTOR-CCND1 rather than portal-to-central streaming.
 
 ## Peat's Cited Sources
-- [[SRC-0433 - Vladimir (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[adaptive-substance]])
-- [[SRC-0434 - L (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[adaptive-substance]])
-- [[SRC-2846 - G (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[adaptive-substance]])
-- [[SRC-2845 - Potten (1977)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[adaptive-substance]])
+- [[SRC-0433 - Vladimir (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[adaptive-substance]]) — Author-only inline mention ('Filatov') without a specific paper, book, or page citation; cannot audit citation fidelity against a specific source text.
+- [[SRC-0434 - L (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[adaptive-substance]]) — Author-only inline mention ('Polezhaev') without a specific bibliographic citation; full source text not retrievable for fidelity audit.
+- [[SRC-2846 - G (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[adaptive-substance]]) — Author-only inline mention ('G. Zajicek') without a specific bibliographic citation; cannot verify passage-level fidelity against a single paper.
+- [[SRC-2845 - Potten (1977)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[adaptive-substance]]) — Documents canonical circadian stem-cell turnover strictly in three rapidly renewing mouse epithelia (tongue, skin, intestinal crypts); extrapolates far beyond its scope to claim ubiquitous streaming regeneration in adult brain, heart, and ovarian oocytes.
 - [[SRC-3599 - Zajicek (1981)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[stemcells]])
 - [[SRC-3419 - Unknown (1985)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
-- [[SRC-3420 - Unknown (1986)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
+- [[SRC-3420 - Unknown (1986)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
 - [[SRC-3418 - Unknown (1987)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
-- [[SRC-3415 - Unknown (1990)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
+- [[SRC-3415 - Unknown (1990)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
 - [[SRC-3416 - Unknown (1992)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
 - [[SRC-3417 - Zajicek (1994)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
 - [[SRC-4117 - Labosky (1994)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[imprinting]])
-- [[SRC-3412 - Unknown (1998)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
+- [[SRC-3412 - Unknown (1998)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[edema-heart-failure-hypertension-sarcopenia]]) — Directly supports adult neurogenesis within the restricted niche of the human hippocampal dentate gyrus, but extrapolates far beyond its scope to claim ubiquitous somatic stem-cell potential, heart and oocyte regeneration, and whole-organ 'streaming regeneration' stimulated by cell-disintegration products.
 - [[SRC-4116 - Donovan (1998)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[imprinting]])
 - [[SRC-3413 - Unknown (1999)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
 - [[SRC-3414 - Unknown (1999)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
-- [[SRC-2844 - Kee (2001)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[adaptive-substance]])
+- [[SRC-2844 - Kee (2001)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[adaptive-substance]]) — Supports injury-enhanced adult neurogenesis specifically within the rat hippocampal dentate gyrus—which the authors explicitly qualify as 'one of the few areas of the mammalian brain' with adult neurogenesis—while Peat extrapolates to ubiquitous multi-organ 'streaming regeneration' across brain, heart, and adult oocytes stimulated by cell-disintegration products.
 - [[SRC-3602 - Vacanti (2001)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[stemcells]])
 - [[SRC-3600 - Santarelli (2003)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[stemcells]])
 - [[SRC-3598 - Unknown (2004)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[stemcells]])
@@ -149,3 +176,8 @@ tags:
 #### [[stemcells]] (¶57, `asserted_bare`)
 > When an organ--the brain, heart, liver, or a blood vessel--is inflamed or suffering from an insufficient blood supply, stem cells introduced into the blood will migrate specifically to that organ.
 - *Attribution note:* Asserted without direct citation.
+
+## Verification Search Log
+- `pubmed_search.py`: `Bergmann O[au] AND 2009[dp] AND Science[ta] AND cardiomyocyte; Senyo SE[au] AND 2013[dp] AND Nature[ta]; van Berlo JH[au] AND 2014[dp] AND Nature[ta]` → Retrieved adult heart turnover landmarks (PMIDs 19342590, 23222518, 24805242).
+- `pubmed_search.py`: `Zhang H[au] AND 2012[dp] AND oocyte; Lei L[au] AND Spradling AC[au] AND 2013[dp] AND oocyte; Wagner M[au] AND 2020[dp] AND oogonial stem cells` → Retrieved decisive refutations of adult ovarian neo-oogenesis (PMIDs 22778414, 23630252, 32123174) plus Johnson 2004 (PMID 15014492).
+- `pubmed_search.py`: `Sorrells SF[au] AND 2018[dp] AND Nature[ta]; Moreno-Jimenez[au] AND 2019[dp] AND Nat Med[ta]; Wei Y[au] AND 2021[dp] AND Science[ta] AND hepatocyte; Bralet MP[au] AND 1994[dp] AND streaming liver` → Retrieved adult human neurogenesis debate papers (PMIDs 29513649, 30911133) and liver streaming refutations (PMIDs 8178942, 33632817) plus Yamanaka 2006 (PMID 16904174).

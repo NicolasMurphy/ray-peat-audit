@@ -4,17 +4,17 @@ claim_id: CLM-0368
 claim_tier: thesis
 claim_type: physiological
 biological_context: mammalian_general
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
+verification_status: verified
+phenomenon_status: partially_confirmed
+mechanism_status: wrong_mechanism
+own_source_contradicts: "no"
 own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+evidence_scope: human_rct_or_regulator
+confidence: high
+timing_vs_field: divergent_no_consensus
 first_asserted_date: 1986–2006
 date_precision: date_range
-field_first_primary_year: null
+field_first_primary_year: 2004
 field_consensus_year: null
 citation_rollup: mixed
 article_count: 7
@@ -39,16 +39,39 @@ tags:
 - **Proposed Mechanism:** Tryptophan/serotonin, estrogen, and PUFAs form a self-reinforcing pro-aging positive feedback network compounded by iron, toxins, and stress.
 - **First Asserted:** `1986–2006` (date_range) — Earliest Wayback verified in tryptophan-serotonin-aging (latest ref: 2006, copyright: 2006, Wayback: 2006-07-16); also asserted in 6 other article(s).
 - **Citation Status:** `mixed` (6 Peat-cited source(s) across 7 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `wrong_mechanism` | **Timing vs. Field:** `divergent_no_consensus`
+- **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
+
+## Verdict Analysis
+### Phenomenon
+Isolated pairwise biological threads within this grand aging synthesis are genuinely supported by modern geroscience: iron-dependent peroxidation of membrane PUFAs (ferroptosis) is now recognized as a major regulated cell-death pathway in age-related neurodegeneration, stroke, and organ injury ([Stockwell et al., 2017, Cell](https://pubmed.ncbi.nlm.nih.gov/28985560/)); altered tryptophan metabolism—specifically chronic inflammatory IDO1 activation along the kynurenine pathway—is implicated in aging and lifespan regulation across model organisms ([van der Goot & Nollen, 2013, Trends Mol Med](https://pubmed.ncbi.nlm.nih.gov/23562344/); [Salminen, 2022, Ageing Res Rev](https://pubmed.ncbi.nlm.nih.gov/35085834/)); oral ethinyl estradiol (though NOT transdermal 17beta-estradiol) raises plasma DHA ([Giltay et al., 2004, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/15531662/)); and estrogen can upregulate PLA2/PAF in endometrial cancer cells ([Seo et al., 2004, Cancer Res](https://pubmed.ncbi.nlm.nih.gov/15374958/)). However, Peat's overarching claim—that tryptophan/serotonin, estrogen, and dietary PUFAs jointly drive human aging degeneration and that simultaneously suppressing them produces synergistic anti-aging benefits—is contradicted by human mortality data and untested as a unified intervention: (1) pooled analysis of 17 prospective cohorts (42,466 adults, 16-year follow-up) links higher circulating marine omega-3 PUFAs to 15–18% LOWER all-cause, CVD, and cancer mortality (p<0.003; [Harris et al., 2021, Nat Commun](https://pubmed.ncbi.nlm.nih.gov/33888689/)), and 30 cohorts (n=68,659) link higher linoleic acid to 22% LOWER CVD mortality ([Marklund et al., 2019, Circulation](https://pubmed.ncbi.nlm.nih.gov/30971107/)); (2) 18-year cumulative follow-up of the Women's Health Initiative randomized trials (n=27,347) showed neither CEE+MPA (HR 1.02) nor CEE alone (HR 0.94) raised all-cause, CVD, or cancer mortality ([Manson et al. (WHI), 2017, JAMA](https://pubmed.ncbi.nlm.nih.gov/28898378/)); and (3) no clinical or mammalian lifespan trial validates synergistic anti-aging from co-restricting tryptophan/serotonin, estrogen, and PUFAs.
+
+### Proposed Mechanism
+Peat's proposed mechanism—a self-reinforcing positive-feedback network in which excessive tryptophan/serotonin, estrogen, and dietary PUFAs mutually amplify one another to drive aging—breaks down at key causal links. First, in aging biology, chronic inflammaging activates IDO1, which DEPLETES L-tryptophan and REDUCES serotonin synthesis while shunting flux into kynurenine metabolites—the opposite of excessive tryptophan/serotonin accumulation—and tryptophan is the sole de novo precursor for anti-aging NAD+ ([Salminen, 2022, Ageing Res Rev](https://pubmed.ncbi.nlm.nih.gov/35085834/); [Castro-Portuguez & Sutphin, 2020, Exp Gerontol](https://pubmed.ncbi.nlm.nih.gov/31954874/)). Second, even Peat's cited estrogen-DHA link ([Giltay et al., 2004, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/15531662/)) occurred only with oral ethinyl estradiol and NOT transdermal 17beta-estradiol, and no human trial shows dietary PUFAs reciprocally elevate endogenous estrogen. Third, while iron-catalyzed PUFA phospholipid peroxidation genuinely drives ferroptosis when GPX4/antioxidant defenses fail ([Stockwell et al., 2017, Cell](https://pubmed.ncbi.nlm.nih.gov/28985560/)), higher in vivo PUFA biomarkers correlate with lower human all-cause mortality rather than positive-feedback accelerated aging ([Harris et al., 2021, Nat Commun](https://pubmed.ncbi.nlm.nih.gov/33888689/)).
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `2004` | **Mainstream / Regulatory Consensus:** `N/A`
+
+While later geroscience formally characterized iron-PUFA ferroptosis ([Stockwell et al., 2017, Cell](https://pubmed.ncbi.nlm.nih.gov/28985560/)) and tryptophan-kynurenine aging pathways ([van der Goot & Nollen, 2013, Trends Mol Med](https://pubmed.ncbi.nlm.nih.gov/23562344/)), Peat's unified hypothesis—that excess tryptophan/serotonin, estrogen, and PUFAs form a mutually reinforcing pro-aging positive-feedback triad—remains an idiosyncratic synthesis never adopted by aging biology and contradicted by human cohort and RCT mortality data for both PUFAs and estrogen ([Harris et al., 2021, Nat Commun](https://pubmed.ncbi.nlm.nih.gov/33888689/); [Manson et al. (WHI), 2017, JAMA](https://pubmed.ncbi.nlm.nih.gov/28898378/)).
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Giltay et al., 2004, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/15531662/) (PMID:15531662, DOI:10.1093/ajcn/80.5.1167) — `primary_literature` / `qualifies_phenomenon`: Peat-cited study showing oral ethinyl estradiol (but NOT transdermal 17beta-estradiol) raises DHA, framed physiologically for fetal neurodevelopment.
+- [Seo et al., 2004, Cancer Res](https://pubmed.ncbi.nlm.nih.gov/15374958/) (PMID:15374958, DOI:10.1158/0008-5472.CAN-03-2774) — `primary_literature` / `supports_phenomenon`: Peat-cited cancer cell study showing estrogen upregulates PLA2 and PAF-mediated NF-kappaB angiogenic signaling.
+- [van der Goot & Nollen, 2013, Trends Mol Med](https://pubmed.ncbi.nlm.nih.gov/23562344/) (PMID:23562344, DOI:10.1016/j.molmed.2013.02.007) — `primary_literature` / `supports_phenomenon`: Reviews tryptophan metabolism as an evolutionarily conserved regulator of aging and age-related pathologies.
+- [Stockwell et al., 2017, Cell](https://pubmed.ncbi.nlm.nih.gov/28985560/) (PMID:28985560, DOI:10.1016/j.cell.2017.09.021) — `primary_literature` / `supports_phenomenon`: Establishes ferroptosis—iron-dependent peroxidation of membrane PUFAs—as a regulated cell-death nexus in neurodegeneration and age-related organ injury.
+- [Manson et al. (WHI), 2017, JAMA](https://pubmed.ncbi.nlm.nih.gov/28898378/) (PMID:28898378, DOI:10.1001/jama.2017.11217) — `primary_literature` / `refutes_phenomenon`: 18-year WHI RCT mortality follow-up (n=27,347) showing neither CEE+MPA (HR 1.02) nor CEE alone (HR 0.94) increased all-cause, CVD, or cancer mortality.
+- [Marklund et al., 2019, Circulation](https://pubmed.ncbi.nlm.nih.gov/30971107/) (PMID:30971107, DOI:10.1161/CIRCULATIONAHA.118.038908) — `systematic_review_or_meta` / `refutes_phenomenon`: Pooled analysis of 30 cohorts (68,659 adults) associating higher linoleic acid biomarkers with 22% LOWER cardiovascular mortality.
+- [Castro-Portuguez & Sutphin, 2020, Exp Gerontol](https://pubmed.ncbi.nlm.nih.gov/31954874/) (PMID:31954874, DOI:10.1016/j.exger.2020.110841) — `primary_literature` / `qualifies_phenomenon`: Establishes tryptophan kynurenine metabolism as the sole de novo NAD+ biosynthetic pathway supporting mitochondrial longevity.
+- [Harris et al., 2021, Nat Commun](https://pubmed.ncbi.nlm.nih.gov/33888689/) (PMID:33888689, DOI:10.1038/s41467-021-22370-2) — `systematic_review_or_meta` / `refutes_phenomenon`: Pooled analysis of 17 prospective cohorts (42,466 adults, 16 yr) showing highest-quintile blood marine omega-3 associates with 15-18% LOWER all-cause mortality.
+- [Salminen, 2022, Ageing Res Rev](https://pubmed.ncbi.nlm.nih.gov/35085834/) (PMID:35085834, DOI:10.1016/j.arr.2022.101573) — `primary_literature` / `refutes_mechanism`: Reviews that aging-associated IDO1 activation depletes L-tryptophan and lowers serotonin while stimulating kynurenine immunosuppression.
 
 ## Peat's Cited Sources
-- [[SRC-0143 - Phipps (1985)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
-- [[SRC-2364 - Unknown (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers]])
-- [[SRC-0128 - Levine (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
-- [[SRC-0502 - Giltay (2004)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[unsaturatedfats]])
-- [[SRC-1513 - Seo (2004)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
-- [[SRC-2267 - Unknown (1986)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[oils-in-context]])
+- [[SRC-0143 - Phipps (1985)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[tryptophan-serotonin-aging]]) — Reports age-related variation in plasma total tryptophan and higher total tryptophan in elderly depression, but does not measure serotonin, estrogen, PUFAs, iron, or synergistic aging degeneration.
+- [[SRC-2364 - Unknown (1994)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `tangential`, in [[alzheimers]]) — Reviews amyloid fibril pathology and dynamic turnover in aging/Alzheimer's/T2DM, with zero discussion of tryptophan, serotonin, estrogen, PUFAs, iron, or synergistic aging feedback.
+- [[SRC-0128 - Levine (1998)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `tangential`, in [[tryptophan-serotonin-aging]]) — Documents seasonal winter increases in plasma L-tryptophan in subarctic residents linked to melatonin/mood, but provides no evidence for a mutually reinforcing tryptophan/serotonin-estrogen-PUFA-iron pro-aging positive-feedback network or multi-factor anti-aging intervention.
+- [[SRC-0502 - Giltay (2004)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[unsaturatedfats]]) — Supports that women have higher plasma DHA than men and that oral ethinyl estradiol (though NOT transdermal 17beta-estradiol, a key omission by Peat) elevates DHA, but authors frame this as a physiological adaptation supporting fetal neurodevelopment and provide no evidence for PUFA feedback onto estrogen, tryptophan/serotonin interaction, iron accumulation, or accelerated aging.
+- [[SRC-1513 - Seo (2004)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[unsaturatedfats]]) — Supports one mechanistic link—that estrogen induces PLA2 expression and PAF/NF-kappaB angiogenic signaling in endometrial cancer cells—but does not test dietary PUFAs raising estrogen, tryptophan/serotonin, iron, or a synergistic pro-aging degeneration network.
+- [[SRC-2267 - Unknown (1986)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `unretrievable`, in [[oils-in-context]]) — Head source Sinclair (1986, Prog Lipid Res 25:667-672) lacks an abstract in PubMed and is paywalled; primary text could not be retrieved.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
@@ -148,3 +171,9 @@ tags:
 - ← `related_to` [[CLM-0370 - hypophysectomy antiestrogenic slows aging degenerative diseases]] (Anti-aging effects of hypophysectomy support Peat's synthesis that estrogen contributes to aging degeneration.)
 - ← `related_to` [[CLM-0371 - progesterone antiestrogenic slows aging degenerative diseases]] (Anti-aging effects of progesterone supplementation support Peat's synthesis that estrogen contributes to aging degeneration.)
 - ← `upstream_of` [[CLM-0012 - serotonin stimulates acth cortisol secretion]] (The self-perpetuating stress-catabolism-serotonin cycle accelerates aging and contributes to aging and depression.)
+
+## Verification Search Log
+- `pubmed_search.py`: `(tryptophan[ti] OR kynurenine[ti]) AND (aging[ti] OR lifespan[ti] OR longevity[ti]) AND review[pt]` → Retrieved van der Goot & Nollen (2013), Castro-Portuguez & Sutphin (2020), and Salminen (2022) on tryptophan/kynurenine aging biology.
+- `pubmed_search.py`: `"Blood n-3 fatty acid levels and total and cause-specific mortality from 17 prospective studies"` → Retrieved Harris et al. (2021 Nat Commun, PMID 33888689) showing 15-18% lower all-cause mortality with higher blood marine n-3.
+- `pubmed_search.py`: `Stockwell[Author] AND 2017[dp] AND ferroptosis AND Cell[ta]` → Retrieved Stockwell et al. (2017 Cell, PMID 28985560) establishing iron-PUFA ferroptosis.
+- `pubmed_search.py`: `Manson[Author] AND 2017[dp] AND "hormone therapy" AND mortality AND JAMA[ta]` → Retrieved Manson et al. (2017 JAMA, PMID 28898378) 18-year WHI mortality follow-up.

@@ -4,18 +4,18 @@ claim_id: CLM-0797
 claim_tier: thesis
 claim_type: clinical_outcome
 biological_context: human_clinical
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
-own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+verification_status: verified
+phenomenon_status: refuted
+mechanism_status: wrong_mechanism
+own_source_contradicts: contradicts_both
+own_source_contradiction_count: 2
+evidence_scope: human_rct_or_regulator
+confidence: high
+timing_vs_field: behind_or_outdated
 first_asserted_date: 2005–2007
 date_precision: date_range
-field_first_primary_year: null
-field_consensus_year: null
+field_first_primary_year: 2004
+field_consensus_year: 2010
 citation_rollup: mixed
 article_count: 1
 cited_source_count: 15
@@ -33,25 +33,49 @@ tags:
 - **Proposed Mechanism:** Low cholesterol deprives neurons of precursor for progesterone and other locally synthesized brain neurosteroids (which regulate mood, learning, and neural survival) and impairs mitotic chromosome stability and antioxidant/immune defenses.
 - **First Asserted:** `2005–2007` (date_range) — Earliest Wayback verified in cholesterol-longevity (latest ref: 2005, copyright: 2006, Wayback: 2007-05-01).
 - **Citation Status:** `mixed` (15 Peat-cited source(s) across 1 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `refuted` | **Mechanism Verdict:** `wrong_mechanism` | **Timing vs. Field:** `behind_or_outdated`
+- **Own Cited Source Contradicts Claim:** `contradicts_both` (`2` contradicting source(s)) — [SRC-2235] Muldoon et al. (2000, PMID 10806282) directly contradict Peat's claim that statins depress mood and broadly impair cognition: their double-blind lovastatin RCT concluded lovastatin did NOT affect psychological well-being/depression and did NOT substantially alter cognitive function. [SRC-2233] Flood et al. (1992, PMID 1531874) directly contradict Peat's progesterone-deficiency memory mechanism by explicitly finding that intracerebroventricular progesterone did NOT enhance memory retention in mice.
+
+## Verdict Analysis
+### Phenomenon
+Peat's causal thesis—that low serum cholesterol (naturally or via statins) increases all-cause, cancer, suicide, trauma, and infection mortality, impairs mood and cognition across domains, and that ~270 mg/dL supports optimal longevity—is decisively REFUTED by large-scale randomized clinical trials and individual-participant meta-analyses, and contradicted by two of his own cited sources. First, in the Cholesterol Treatment Trialists' (CTT) IPD meta-analysis of 170,000 participants across 26 RCTs, each 1.0 mmol/L (39 mg/dL) LDL-cholesterol reduction with statins significantly REDUCED all-cause mortality by 10% (RR 0.90, 95% CI 0.87–0.93, p<0.0001) and major vascular events by 22% (RR 0.78), with ZERO increase in cancer incidence (RR 1.00, 95% CI 0.96–1.04) or cancer/non-vascular death (RR 0.97, 95% CI 0.92–1.03; [CTT Collaboration, 2010, Lancet](https://pubmed.ncbi.nlm.nih.gov/21067804/)). These vascular reductions and null effects on cancer and non-vascular mortality held across ALL age groups including patients >75 years in 186,854 RCT participants ([CTT Collaboration, 2019, Lancet](https://pubmed.ncbi.nlm.nih.gov/30712900/)) and in a 35-RCT oncology meta-analysis (incidence OR 0.99, mortality OR 0.99; [Chen et al., 2023, Lipids Health Dis](https://pubmed.ncbi.nlm.nih.gov/37950285/)). Second, in 900,000 disease-free adults, lower usual total cholesterol strongly reduced IHD mortality across every age stratum including 70–89 years (HR 0.83 per mmol/L; [Prospective Studies Collaboration, 2007, Lancet](https://pubmed.ncbi.nlm.nih.gov/18061058/)). While observational cohorts do exhibit a U-shaped curve for naturally very low total cholesterol (<200 mg/dL)—widely attributed to reverse causality from frailty, malnutrition, chronic illness, and occult cancer—even in a 12.8-million-adult cohort the lowest all-cause mortality lay at 210–249 mg/dL (160–219 mg/dL in younger adults), with mortality rising steadily above 200 mg/dL (+3% to +14% per mmol/L), refuting Peat's ~270 mg/dL longevity optimum ([Yi et al., 2019, Sci Rep](https://pubmed.ncbi.nlm.nih.gov/30733566/)). Third, randomized evidence refutes broad statin-induced cognitive or mood impairment: a meta-analysis of 25 placebo-controlled statin RCTs (46,836 subjects) showed no cognitive impairment (SMD 0.01, p=0.42 in cognitively normal adults; [Ott et al., 2015, J Gen Intern Med](https://pubmed.ncbi.nlm.nih.gov/25575908/)), the EBBINGHAUS RCT confirmed zero cognitive decline even with aggressive evolocumab + statin LDL lowering (P<0.001 for noninferiority across executive function, working memory, episodic memory, and psychomotor speed; [Giugliano et al., 2017, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/28813214/); [Collins et al., 2016, Lancet](https://pubmed.ncbi.nlm.nih.gov/27616593/)), and a 5-million-person meta-analysis found no elevated depression risk with statins (OR 0.87, 95% CI 0.74–1.02; [Lee et al., 2021, J Affect Disord](https://pubmed.ncbi.nlm.nih.gov/33421857/)). Notably, Peat's own cited lovastatin RCT (Muldoon et al., 2000) explicitly concluded lovastatin did NOT impair psychological well-being or substantially alter cognition.
+
+### Proposed Mechanism
+Peat's core neurosteroid mechanism—that lower serum cholesterol deprives brain neurons of cholesterol precursor for progesterone and other locally synthesized neurosteroids—is physiologically wrong. Nearly 100% of adult brain cholesterol is synthesized autonomously de novo inside the central nervous system behind an intact blood-brain barrier, which effectively blocks exchange with circulating plasma lipoprotein cholesterol ([Björkhem & Meaney, 2004, Arterioscler Thromb Vasc Biol](https://pubmed.ncbi.nlm.nih.gov/14764421/)). Consequently, reducing peripheral serum LDL cholesterol—even to very low levels via combined statin and PCSK9-inhibitor therapy—does not deplete CNS cholesterol pools or impair neuropsychological performance ([Giugliano et al., 2017, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/28813214/)). Furthermore, Peat's own cited mouse study (Flood et al., 1992, SRC-2233) explicitly demonstrated that intracerebroventricular progesterone did NOT improve memory retention, directly undercutting his specific progesterone-deficiency explanation for learning deficits.
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `2004` | **Mainstream / Regulatory Consensus:** `2010`
+
+Well before Peat's 2005–2007 essay (Wayback 2007-05-01), blood-brain barrier cholesterol autonomy was established ([Björkhem & Meaney, 2004, Arterioscler Thromb Vasc Biol](https://pubmed.ncbi.nlm.nih.gov/14764421/)) and large statin outcome trials had already demonstrated all-cause mortality reduction without cancer or psychiatric excess—conclusions subsequently reinforced by the Prospective Studies Collaboration ([Prospective Studies Collaboration, 2007, Lancet](https://pubmed.ncbi.nlm.nih.gov/18061058/)), CTT 2010/2019 ([CTT Collaboration, 2010, Lancet](https://pubmed.ncbi.nlm.nih.gov/21067804/)), Ott et al. ([Ott et al., 2015, J Gen Intern Med](https://pubmed.ncbi.nlm.nih.gov/25575908/)), and EBBINGHAUS ([Giugliano et al., 2017, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/28813214/)).
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Björkhem & Meaney, 2004, Arterioscler Thromb Vasc Biol](https://pubmed.ncbi.nlm.nih.gov/14764421/) (PMID:14764421, DOI:10.1161/01.ATV.0000120374.59826.1b) — `primary_literature` / `refutes_mechanism`: Establishes that virtually all brain cholesterol is synthesized de novo behind the blood-brain barrier and does not exchange with circulating plasma lipoproteins.
+- [Prospective Studies Collaboration, 2007, Lancet](https://pubmed.ncbi.nlm.nih.gov/18061058/) (PMID:18061058, DOI:10.1016/S0140-6736(07)61778-4) — `systematic_review_or_meta` / `refutes_phenomenon`: 61 prospective studies (~900,000 adults): 1 mmol/L lower usual TC associated with lower IHD mortality at every age including 70-89 yr (HR 0.83).
+- [CTT Collaboration, 2010, Lancet](https://pubmed.ncbi.nlm.nih.gov/21067804/) (PMID:21067804, DOI:10.1016/S0140-6736(10)61350-5) — `systematic_review_or_meta` / `refutes_phenomenon`: IPD meta-analysis of 170,000 participants across 26 statin RCTs: 10% lower all-cause mortality (RR 0.90) and 22% fewer major vascular events per 1 mmol/L LDL reduction; zero increase in cancer incidence (RR 1.00) or non-vascular/cancer death (RR 0.97).
+- [Ott et al., 2015, J Gen Intern Med](https://pubmed.ncbi.nlm.nih.gov/25575908/) (PMID:25575908, DOI:10.1007/s11606-014-3115-3) — `systematic_review_or_meta` / `refutes_phenomenon`: Meta-analysis of 25 placebo-controlled statin RCTs (46,836 subjects): no cognitive impairment on neuropsychological testing (SMD 0.01, p=0.42).
+- [Collins et al., 2016, Lancet](https://pubmed.ncbi.nlm.nih.gov/27616593/) (PMID:27616593, DOI:10.1016/S0140-6736(16)31357-5) — `systematic_review_or_meta` / `refutes_phenomenon`: Comprehensive review of RCT evidence refuting claims that statins cause cognitive impairment, cancer, or excess non-vascular mortality.
+- [Giugliano et al., 2017, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/28813214/) (PMID:28813214, DOI:10.1056/NEJMoa1701131) — `primary_literature` / `refutes_phenomenon`: EBBINGHAUS RCT (n=1,204): adding evolocumab to statin achieved ultra-low LDL-C with noninferior cognitive performance across all domains (p<0.001).
+- [CTT Collaboration, 2019, Lancet](https://pubmed.ncbi.nlm.nih.gov/30712900/) (PMID:30712900, DOI:10.1016/S0140-6736(18)31942-1) — `systematic_review_or_meta` / `refutes_phenomenon`: IPD meta-analysis of 186,854 participants across 28 RCTs confirming vascular event reductions across all ages including >75 yr with no effect on cancer or non-vascular mortality at any age.
+- [Yi et al., 2019, Sci Rep](https://pubmed.ncbi.nlm.nih.gov/30733566/) (PMID:30733566, DOI:10.1038/s41598-018-38461-y) — `primary_literature` / `qualifies_phenomenon`: 12.8M-adult cohort showing U-curve with lowest mortality at 210-249 mg/dL (lower in younger adults) and significantly rising mortality above 200 mg/dL—refuting a 270 mg/dL optimum.
+- [Lee et al., 2021, J Affect Disord](https://pubmed.ncbi.nlm.nih.gov/33421857/) (PMID:33421857, DOI:10.1016/j.jad.2020.12.164) — `systematic_review_or_meta` / `refutes_phenomenon`: Meta-analysis of 5.03M participants showing statin use does not increase depression risk (adjusted OR 0.87, 95% CI 0.74-1.02).
+- [Chen et al., 2023, Lipids Health Dis](https://pubmed.ncbi.nlm.nih.gov/37950285/) (PMID:37950285, DOI:10.1186/s12944-023-01955-4) — `systematic_review_or_meta` / `refutes_phenomenon`: Meta-analysis of 35 statin RCTs finding null effects on cancer incidence (OR 0.99) and cancer mortality (OR 0.99).
 
 ## Peat's Cited Sources
 - [[SRC-2228 - Grieb (1999)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cholesterol-longevity]])
 - [[SRC-2229 - Tomiki (2004)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cholesterol-longevity]])
 - [[SRC-2230 - Zuliani (2004)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cholesterol-longevity]])
 - [[SRC-2241 - Forette (1989)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cholesterol-longevity]])
-- [[SRC-2233 - Flood (1992)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cholesterol-longevity]])
+- [[SRC-2233 - Flood (1992)]] (`explicitly_cited`, retrieval: `full_text`, fidelity: `contradicts/mechanism`, in [[cholesterol-longevity]]) — While supporting memory-enhancing activity of pregnenolone/DHEA/androgens in mice, Flood et al. explicitly found that intracerebroventricular progesterone DID NOT enhance memory retention—directly negating the specific progesterone-deficiency learning/memory mechanism Peat foregrounds in CLM-0797.
 - [[SRC-2238 - Wardle (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cholesterol-longevity]])
 - [[SRC-2239 - Xu (1998)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cholesterol-longevity]])
-- [[SRC-2234 - Michikawa (1999)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cholesterol-longevity]])
-- [[SRC-2219 - Tsutsui (2000)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cholesterol-longevity]])
-- [[SRC-2235 - Muldoon (2000)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cholesterol-longevity]])
+- [[SRC-2234 - Michikawa (1999)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[cholesterol-longevity]]) — In vitro cytotoxicity of direct HMG-CoA reductase/squalene synthase blockade in cultured fetal rat neurons is extrapolated to systemic serum cholesterol levels and clinical human statin therapy without accounting for blood-brain barrier separation or clinical CNS drug concentrations.
+- [[SRC-2219 - Tsutsui (2000)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[cholesterol-longevity]]) — Confirms that brain neurons synthesize neurosteroids de novo from endogenous CNS cholesterol, but does not show that lower peripheral serum cholesterol or clinical statin therapy depletes brain neurosteroids, impairs human mood/cognition, or increases mortality.
+- [[SRC-2235 - Muldoon (2000)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `contradicts/phenomenon`, in [[cholesterol-longevity]]) — Directly contradicts Peat's claim that statins impair mood and cognitive performance across domains: Muldoon et al.'s double-blind RCT explicitly concluded that 6 months of lovastatin did not affect depression/psychological well-being and did not substantially alter cognitive function (finding only minor practice-effect differences in attention/psychomotor speed of uncertain clinical significance).
 - [[SRC-2236 - O'Brien (2000)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cholesterol-longevity]])
 - [[SRC-2237 - Schreurs (2003)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cholesterol-longevity]])
-- [[SRC-2231 - Bohr (2004)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cholesterol-longevity]])
+- [[SRC-2231 - Bohr (2004)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[cholesterol-longevity]]) — Preclinical maternal cholesterol-feeding experiment in a rat neonatal-anoxia injury model extrapolated to adult human longevity, statin risks, mood/suicide, and brain neurosteroid deficiency.
 - [[SRC-2240 - Zhang (2004)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cholesterol-longevity]])
-- [[SRC-2232 - Elias (2005)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cholesterol-longevity]])
+- [[SRC-2232 - Elias (2005)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[cholesterol-longevity]]) — Directly supports the observational Framingham association between lower naturally occurring total cholesterol and lower scores on several cognitive tests, but did not test statin drugs, mortality, mood/suicide, or neurosteroid causality—which Peat extrapolates onto these observational data.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
@@ -69,3 +93,9 @@ tags:
 #### [[cholesterol-longevity]] (¶28, `explicitly_cited`)
 > After the age of fifty, low cholesterol is clearly associated with an increased risk of dying from a variety of causes. A study of old women indicated that a cholesterol level of 270 mg. per 100 ml. was associated with the best longevity (Forette, et al., 1989). "Mortality was lowest at serum cholesterol 7.0 mmol/l [=270.6 mg%], 5.2 times higher than the minimum at serum cholesterol 4.0 mmol/l, and only 1.8 times higher when cholesterol concentration was 8.8 mmol/l. This relation held true irrespective of age, even when blood pressure, body weight, history of myocardial infarction, creatinine clearance, and plasma proteins were taken into account."
 - *Attribution note:* Explicitly cites Forette et al. 1989 (ref 25).
+
+## Verification Search Log
+- `pubmed_search.py`: `(Cholesterol Treatment Trialists[cn] AND 2010[dp] AND Lancet[ta]) OR (Cholesterol Treatment Trialists[cn] AND 2019[dp] AND Lancet[ta] AND older[ti])` → Retrieved CTT 2010 (PMID 21067804) and CTT 2019 older-adults IPD meta-analyses (PMID 30712900).
+- `pubmed_search.py`: `(Giugliano[au] AND 2017[dp] AND evolocumab[tiab] AND cognitive[tiab]) OR (Ott[au] AND 2015[dp] AND statin[tiab] AND cognit*[ti]) OR (Collins[au] AND 2016[dp] AND statin[ti] AND Lancet[ta])` → Retrieved EBBINGHAUS 2017 (PMID 28813214), Ott et al. 2015 (PMID 25575908), and Collins et al. 2016 Lancet (PMID 27616593).
+- `pubmed_search.py`: `(Bjorkhem[au] AND Meaney[au] AND Brain cholesterol[ti]) OR (Prospective Studies Collaboration[cn] AND 2007[dp] AND cholesterol[ti] AND Lancet[ta]) OR (Yi[au] AND 2019[dp] AND cholesterol[ti] AND mortality[ti])` → Retrieved Björkhem & Meaney 2004 (PMID 14764421), Prospective Studies Collaboration 2007 (PMID 18061058), and Yi et al. 2019 12.8M cohort (PMID 30733566).
+- `pubmed_search.py`: `statin[ti] AND (suicide[ti] OR depression[ti] OR cancer[ti]) AND meta-analysis[pt]` → Retrieved Chen et al. 2023 cancer RCT meta-analysis (PMID 37950285) and Lee et al. 2021 depression meta-analysis (PMID 33421857).

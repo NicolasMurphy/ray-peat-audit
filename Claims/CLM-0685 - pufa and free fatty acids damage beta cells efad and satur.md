@@ -4,18 +4,18 @@ claim_id: CLM-0685
 claim_tier: thesis
 claim_type: mechanistic
 biological_context: mammalian_general
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
-own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+verification_status: verified
+phenomenon_status: refuted
+mechanism_status: wrong_mechanism
+own_source_contradicts: contradicts_both
+own_source_contradiction_count: 3
+evidence_scope: human_rct_or_regulator
+confidence: high
+timing_vs_field: behind_or_outdated
 first_asserted_date: 1995–2007
 date_precision: date_range
-field_first_primary_year: null
-field_consensus_year: null
+field_first_primary_year: 1947
+field_consensus_year: 2007
 citation_rollup: mixed
 article_count: 4
 cited_source_count: 23
@@ -36,13 +36,38 @@ tags:
 - **Proposed Mechanism:** Free polyunsaturated fatty acids impair mitochondrial respiration, generate reactive oxygen species and toxic lipid breakdown products in insulin-sensitive tissues and pancreatic beta-cells (with 'autoimmune' antibodies representing clearance of metabolically damaged cells), whereas essential fatty acid deficiency or saturated coconut oil prevents lipotoxic beta-cell death and inflammation.
 - **First Asserted:** `1995–2007` (date_range) — Earliest Wayback verified in diabetes (latest ref: 1995, copyright: 2006, Wayback: 2007-12-29); also asserted in 3 other article(s).
 - **Citation Status:** `mixed` (23 Peat-cited source(s) across 4 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `refuted` | **Mechanism Verdict:** `wrong_mechanism` | **Timing vs. Field:** `behind_or_outdated`
+- **Own Cited Source Contradicts Claim:** `contradicts_both` (`3` contradicting source(s)) — Three of Peat's own cited sources directly contradict CLM-0685: [SRC-1322] Houssay & Martínez (1947, PMID 17752774) contradicts both phenomenon and mechanism by finding highly saturated ox fat worsened alloxan diabetes just like lard, butter gave no protection, and high-PUFA corn oil slightly diminished alloxan toxicity; [SRC-1324] Wright et al. (1988, PMID 3045812) contradicts Peat's mechanism by proving via post-STZ linoleate repletion that EFAD blocks macrophage/lipid-mediator autoimmune insulitis rather than direct toxin beta-cell injury; and [SRC-1326] Benhamou et al. (1995, PMID 7667243) contradicts Peat's mechanism by showing EFAD still permitted insulitis (and 20% diabetes) while acting via APC/Th2/IL-4 immunoregulation rather than preventing direct PUFA beta-cell poisoning.
+
+## Verdict Analysis
+### Phenomenon
+Human randomized controlled feeding trials, prospective Type 1 diabetes cohorts, and cellular pancreatic beta-cell biology directly invert Peat's core claims that polyunsaturated fatty acids (PUFAs) kill beta-cells and suppress insulin secretion while saturated fats such as coconut oil protect beta-cells and enhance glucose-stimulated insulin secretion (GSIS). In a landmark multiple-treatment meta-regression of 102 randomized controlled feeding trials (4,220 adults), replacing saturated fat (SFA) with PUFA significantly lowered blood glucose, HbA1c, C-peptide, and HOMA-IR, and—directly contradicting Peat—PUFA significantly IMPROVED gold-standard acute insulin secretion capacity (+0.5 pmol/L/min, 95% CI 0.2–0.8) whether replacing carbohydrate, SFA, or MUFA ([Imamura et al., 2016, PLoS Med](https://pubmed.ncbi.nlm.nih.gov/27434027/)). Conversely, clinical trials of coconut oil show no glycemic or beta-cell benefit over nontropical PUFA-rich vegetable oils: a meta-analysis of 16 clinical trials found coconut oil significantly raised LDL-cholesterol (+10.47 mg/dL) with no significant effect on fasting glycemia or inflammation ([Neelakantan et al., 2020, Circulation](https://pubmed.ncbi.nlm.nih.gov/31928080/)), and a randomized crossover trial feeding ~54 g/day of corn oil vs coconut oil found no differences in intravenous glucose tolerance test parameters while corn oil yielded a superior non-HDL lipid profile ([Maki et al., 2018, J Nutr](https://pubmed.ncbi.nlm.nih.gov/30204921/)). At the cellular level, chronic elevated non-esterified fatty acids do contribute to Type 2 diabetes beta-cell lipotoxicity, but the saturation-toxicity relationship is the exact opposite of Peat's thesis: saturated fatty acids (especially palmitate) robustly induce pancreatic beta-cell dysfunction and apoptosis, whereas unsaturated fatty acids are well tolerated and actively PROTECT beta-cells against saturated-fat-induced apoptosis ([Newsholme et al., 2007, Clin Sci](https://pubmed.ncbi.nlm.nih.gov/17132138/); [Acosta-Montaño & García-González, 2018, Nutrients](https://pubmed.ncbi.nlm.nih.gov/29565831/); [Šrámek et al., 2021, Int J Mol Sci](https://pubmed.ncbi.nlm.nih.gov/33924206/)). For Type 1 diabetes, prospective human cohorts in genetically high-risk children likewise contradict PUFA causation: higher omega-3 PUFA intake and erythrocyte membrane n-3 levels were associated with markedly LOWER risk of islet autoimmunity in DAISY (HR 0.45 overall; HR 0.23 for ≥2 autoantibodies; [Norris et al., 2007, JAMA](https://pubmed.ncbi.nlm.nih.gov/17895458/)), and higher infancy serum DHA was linked to decreased islet autoimmunity in the Finnish DIPP cohort ([Niinistö et al., 2017, Diabetologia](https://pubmed.ncbi.nlm.nih.gov/28474159/)). Peat relies on narrow rodent models—specifically that severe essential fatty acid deficiency (EFAD) prevented low-dose streptozotocin diabetes in CD-1 mice (1/13 vs 19/19; [Wright et al., 1988, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/3045812/)) and lowered (but did not eliminate: 20% vs 68.75%) autoimmune diabetes in NOD mice ([Benhamou et al., 1995, Pancreas](https://pubmed.ncbi.nlm.nih.gov/7667243/)), and that coconut oil protected rats from acute alloxan toxicity ([Houssay & Martínez, 1947, Science](https://pubmed.ncbi.nlm.nih.gov/17752774/)). Yet even [Houssay & Martínez, 1947, Science](https://pubmed.ncbi.nlm.nih.gov/17752774/) directly refuted Peat's unsaturation dichotomy by finding saturated ox fat worsened alloxan diabetes just as badly as lard, butter did not protect, and high-PUFA corn oil slightly diminished alloxan diabetogenicity.
+
+### Proposed Mechanism
+Peat's proposed mechanism—that free PUFAs directly poison beta-cell mitochondria while 'autoimmune' antibodies merely clear metabolically damaged cells, and that EFAD or saturated fat prevents direct PUFA lipotoxicity—is contradicted by both modern cellular biology and three of Peat's own cited papers. First, in beta-cell lipotoxicity, saturated fatty acids (not PUFAs) drive ER stress/CHOP activation, ceramide/PKCδ signaling, inhibition of pro-survival Akt, decreased membrane fluidity, and mitochondrial apoptosis, whereas unsaturated fatty acids counteract saturated-fat pro-apoptotic signaling ([Newsholme et al., 2007, Clin Sci](https://pubmed.ncbi.nlm.nih.gov/17132138/); [Šrámek et al., 2021, Int J Mol Sci](https://pubmed.ncbi.nlm.nih.gov/33924206/)). Second, Peat's own cited EFAD rodent studies explicitly disproved his non-autoimmune toxic-clearance hypothesis: [Wright et al., 1988, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/3045812/) showed that injecting pure methyl linoleate 3 days AFTER streptozotocin restored insulitis and diabetes (4/4), proving EFAD did not block beta-cell chemical injury but suppressed macrophage- and eicosanoid-mediated autoimmune insulitis; similarly, [Benhamou et al., 1995, Pancreas](https://pubmed.ncbi.nlm.nih.gov/7667243/) showed EFAD left insulitis intact and lowered NOD diabetes incidence by shifting antigen-presenting cell PGE2 and T-cell responses toward Th2/IL-4 immunoregulation. Third, [Houssay & Martínez, 1947, Science](https://pubmed.ncbi.nlm.nih.gov/17752774/) showed saturated ox fat (beef tallow) was as pro-diabetogenic as lard while high-PUFA corn oil slightly reduced alloxan injury, ruling out fatty-acid unsaturation as the causal mechanism.
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `1947` | **Mainstream / Regulatory Consensus:** `2007`
+
+Autoimmune T-cell-mediated pathogenesis of Type 1 diabetes was established decades before Peat's 1995–2007 assertion window, and Peat's own cited papers from 1947 ([Houssay & Martínez, 1947, Science](https://pubmed.ncbi.nlm.nih.gov/17752774/)), 1988 ([Wright et al., 1988, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/3045812/)), and 1995 ([Benhamou et al., 1995, Pancreas](https://pubmed.ncbi.nlm.nih.gov/7667243/)) already contradicted his PUFA-vs-saturated-fat causal framework. By 2007—the year of Peat's earliest Wayback capture in `diabetes`—reviews had established saturated palmitate toxicity versus unsaturated fatty acid protection in beta-cells ([Newsholme et al., 2007, Clin Sci](https://pubmed.ncbi.nlm.nih.gov/17132138/)) and inverse n-3 PUFA associations with human islet autoimmunity ([Norris et al., 2007, JAMA](https://pubmed.ncbi.nlm.nih.gov/17895458/)), later confirmed by large human feeding meta-analyses ([Imamura et al., 2016, PLoS Med](https://pubmed.ncbi.nlm.nih.gov/27434027/)).
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Houssay & Martínez, 1947, Science](https://pubmed.ncbi.nlm.nih.gov/17752774/) (PMID:17752774, DOI:10.1126/science.105.2734.548) — `primary_literature` / `refutes_mechanism`: Peat's own cited source: saturated ox fat worsened alloxan diabetes like lard, butter failed to protect, and corn oil slightly diminished alloxan action.
+- [Wright et al., 1988, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/3045812/) (PMID:3045812, DOI:10.1073/pnas.85.16.6137) — `primary_literature` / `refutes_mechanism`: Peat's own cited source: EFAD prevented low-dose STZ diabetes via macrophage/lipid-mediator autoimmune blockade, reversed by post-STZ linoleate repletion.
+- [Benhamou et al., 1995, Pancreas](https://pubmed.ncbi.nlm.nih.gov/7667243/) (PMID:7667243, DOI:10.1097/00006676-199507000-00003) — `primary_literature` / `refutes_mechanism`: Peat's own cited source: EFAD lowered NOD diabetes (20% vs 68.75%) without stopping insulitis via APC/Th2/IL-4 immune modulation.
+- [Newsholme et al., 2007, Clin Sci](https://pubmed.ncbi.nlm.nih.gov/17132138/) (PMID:17132138, DOI:10.1042/CS20060115) — `systematic_review_or_meta` / `refutes_mechanism`: Review establishing that chronic saturated NEFAs suppress beta-cell secretion and trigger apoptosis whereas unsaturated NEFAs are less toxic and protective.
+- [Norris et al., 2007, JAMA](https://pubmed.ncbi.nlm.nih.gov/17895458/) (PMID:17895458, DOI:10.1001/jama.298.12.1420) — `primary_literature` / `refutes_phenomenon`: DAISY prospective cohort (n=1,770 high-risk children): higher omega-3 PUFA intake and RBC levels inversely associated with islet autoimmunity (HR 0.45; HR 0.23 for >=2 autoantibodies).
+- [Imamura et al., 2016, PLoS Med](https://pubmed.ncbi.nlm.nih.gov/27434027/) (PMID:27434027, DOI:10.1371/journal.pmed.1002087) — `systematic_review_or_meta` / `refutes_phenomenon`: Meta-analysis of 102 RCTs (n=4,220): replacing SFA or carb with PUFA lowered glucose, HbA1c, and HOMA-IR and significantly IMPROVED acute insulin secretion capacity (+0.5 pmol/L/min).
+- [Niinistö et al., 2017, Diabetologia](https://pubmed.ncbi.nlm.nih.gov/28474159/) (PMID:28474159, DOI:10.1007/s00125-017-4280-9) — `primary_literature` / `refutes_phenomenon`: Finnish DIPP birth cohort: higher infancy serum DHA associated with reduced risk of T1D-associated islet autoimmunity.
+- [Maki et al., 2018, J Nutr](https://pubmed.ncbi.nlm.nih.gov/30204921/) (PMID:30204921, DOI:10.1093/jn/nxy156) — `primary_literature` / `refutes_phenomenon`: Randomized crossover trial (~54 g/d corn oil vs coconut oil): no difference in IVGTT glucose/insulin homeostasis while corn oil lowered non-HDL cholesterol.
+- [Acosta-Montaño & García-González, 2018, Nutrients](https://pubmed.ncbi.nlm.nih.gov/29565831/) (PMID:29565831, DOI:10.3390/nu10040393) — `systematic_review_or_meta` / `refutes_mechanism`: Review detailing how high saturated fats drive beta-cell lipotoxicity while unsaturated fatty acids exert opposite protective metabolic effects.
+- [Neelakantan et al., 2020, Circulation](https://pubmed.ncbi.nlm.nih.gov/31928080/) (PMID:31928080, DOI:10.1161/CIRCULATIONAHA.119.043052) — `systematic_review_or_meta` / `refutes_phenomenon`: Meta-analysis of 16 clinical trials: coconut oil raised LDL-C (+10.47 mg/dL) with no glycemic or anti-inflammatory benefit over nontropical vegetable oils.
+- [Šrámek et al., 2021, Int J Mol Sci](https://pubmed.ncbi.nlm.nih.gov/33924206/) (PMID:33924206, DOI:10.3390/ijms22084285) — `systematic_review_or_meta` / `refutes_mechanism`: Molecular review showing saturated FAs induce ER-stress/CHOP/mitochondrial beta-cell apoptosis whereas unsaturated FAs are well tolerated and inhibit saturated-FA apoptosis.
 
 ## Peat's Cited Sources
 - [[SRC-1469 - Unknown (1878)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
 - [[SRC-1396 - Hazinski (1975)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
-- [[SRC-0455 - Li (1990)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glucose-sucrose-diabetes]])
+- [[SRC-0455 - Li (1990)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[glucose-sucrose-diabetes]])
 - [[SRC-1319 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glucose-sucrose-diabetes]])
 - [[SRC-1321 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glucose-sucrose-diabetes]])
 - [[SRC-1395 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
@@ -54,16 +79,16 @@ tags:
 - [[SRC-1320 - Girard (2005)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[glucose-sucrose-diabetes]])
 - [[SRC-3427 - Mao (2009)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
 - [[SRC-3426 - Boden (2012)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
-- [[SRC-1322 - Bernardo (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[glucose-sucrose-diabetes]])
-- [[SRC-1361 - Unknown (1947)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
-- [[SRC-1324 - Wright (1988)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[glucose-sucrose-diabetes]])
-- [[SRC-1325 - Lefkowith (1990)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[glucose-sucrose-diabetes]])
-- [[SRC-1326 - Benhamou (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[glucose-sucrose-diabetes]])
-- [[SRC-1356 - Unknown (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
+- [[SRC-1322 - Bernardo (nd)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `contradicts/both`, in [[glucose-sucrose-diabetes]]) — Although Houssay & Martinez (1947) did report complete alloxan protection by coconut oil vs severe toxicity on lard, their own dietary comparisons directly CONTRADICT Peat's claim that unsaturation drove lard's diabetogenicity and saturation conferred protection: highly saturated ox fat (beef tallow) worsened alloxan diabetes just as badly as lard, saturated butter offered zero protection, and high-PUFA corn oil slightly DIMINISHED alloxan action.
+- [[SRC-1361 - Unknown (1947)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[diabetes]])
+- [[SRC-1324 - Wright (1988)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `contradicts/mechanism`, in [[glucose-sucrose-diabetes]]) — While confirming that EFAD prevents multiple low-dose STZ diabetes in CD-1 mice (1/13 vs 19/19), Wright et al.'s post-STZ linoleate repletion experiment directly CONTRADICTS Peat's proposed mechanism: EFAD did not prevent direct beta-cell chemical injury or non-autoimmune metabolic toxicity, but prevented macrophage- and eicosanoid-mediated autoimmune insulitis targeting STZ-injured islets.
+- [[SRC-1325 - Lefkowith (1990)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[glucose-sucrose-diabetes]]) — Supports Peat's narrow inline statement that EFAD increases resistance to acute inflammation (via macrophage depletion and LTB4 blockade in mouse peritonitis), but extrapolates to pancreatic beta-cell protection and diabetes (neither studied), and notably found dietary n-3 PUFAs also attenuated LTB4 and acute inflammation.
+- [[SRC-1326 - Benhamou (1995)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `contradicts/mechanism`, in [[glucose-sucrose-diabetes]]) — Peat overstates the outcome ('NOD mice didn't develop diabetes', whereas 20% still developed diabetes and insulitis persisted) and directly contradicts the paper's mechanism: Benhamou et al. showed EFAD lowered diabetes incidence via Th2/IL-4 and APC/eicosanoid immunoregulation in a genetically autoimmune model—NOT because unsaturated fats alone directly poison beta-cells with antibodies merely clearing damaged cells.
+- [[SRC-1356 - Unknown (1995)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[diabetes]]) — Supports that high-fat feeding causes skeletal muscle insulin resistance partially mediated by glucocorticoids (reversed ~65% by RU486), but extrapolates far beyond the paper to claim PUFAs selectively kill beta-cells, cause type 1 diabetes, or are opposed by coconut oil.
 - [[SRC-1368 - Unknown (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
 - [[SRC-1395 - Unknown (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
 - [[SRC-1467 - Unknown (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
-- [[SRC-1323 - Reyes (2008)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[glucose-sucrose-diabetes]])
+- [[SRC-1323 - Reyes (2008)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[glucose-sucrose-diabetes]]) — Auditing the actual verbatim-quoted paper Li, Frigerio & Maechler (2008, PMID 18793163; DB had mis-resolved to Reyes 2008 influenza PMID 18802987): the review supports that lipotoxicity and mitochondrial ROS contribute to beta-cell dysfunction in obesity-associated Type 2 diabetes, but Peat extrapolates from general fatty-acid lipotoxicity in T2D to claim PUFAs specifically kill beta-cells in T1D/T2D while saturated fats protect.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
@@ -135,3 +160,9 @@ tags:
 > Saturated fats improve the insulin-secreting response to glucose.
 - *Local mechanism phrasing:* Saturated fatty acids (palmitate, stearate) support pancreatic islet insulin secretion and suppress glycolysis/lactate.
 - *Attribution note:* Bottom bibliography includes Dobbins et al. (2002, ref 12: saturated fat augments GSIS while unsaturated impairs it), Gravena et al. (2002, ref 22: palmitate/stearate superior to unsaturated fats in rat/human islets), and Bolon et al. (1997, ref 2: palmitate inhibits glycolysis/lactate).
+
+## Verification Search Log
+- `pubmed_search.py`: `("pancreatic beta" OR "beta-cell") AND (palmitate OR saturated) AND (unsaturated OR oleate OR polyunsaturated) AND (apoptosis OR lipotoxicity) AND (Review[pt] OR Meta-Analysis[pt])` → Retrieved Newsholme 2007, Acosta-Montaño 2018, and Šrámek 2021 proving saturated FAs induce beta-cell apoptosis while unsaturated FAs protect.
+- `pubmed_search.py`: `("saturated fat" OR "coconut oil") AND ("polyunsaturated" OR "linoleic") AND ("insulin secretion" OR "insulin sensitivity" OR "glucose homeostasis") AND ("meta-analysis"[pt] OR "randomized controlled trial"[pt])` → Retrieved Imamura 2016 PLoS Med (102-trial meta-analysis) and Maki 2018 J Nutr corn vs coconut oil crossover trial.
+- `pubmed_search.py`: `Neelakantan[au] AND "coconut oil" OR (Norris[au] AND "omega-3" AND "islet autoimmunity" AND JAMA[ta])` → Retrieved Neelakantan 2020 Circulation coconut oil meta-analysis and Norris 2007 JAMA DAISY T1D cohort.
+- `pubmed_search.py`: `("type 1 diabetes" OR "islet autoimmunity") AND ("fatty acids" OR "polyunsaturated" OR "omega-3" OR "linoleic") AND (cohort OR prospective OR TEDDY OR DAISY)` → Retrieved Niinistö 2017 Diabetologia DIPP infancy fatty acid cohort.

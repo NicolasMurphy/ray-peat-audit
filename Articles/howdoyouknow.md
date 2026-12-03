@@ -26,14 +26,14 @@ tags:
 ## Claims Asserted in This Article
 - [[CLM-0372 - environmental enrichment brain growth cholinesterase]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
 - [[CLM-0448 - endogenous sfa omega9 support cell structure and energy]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
-- [[CLM-0569 - perceived agency functional system anabolic neural stress]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0823 - cell water phase transitions and structural binding as epi]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0879 - weismann and morgan neo darwinism suppressed regeneration]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-1050 - empathic solidarity client centered therapy education outp]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-1055 - watson mistranslated misrepresented pavlov eliminating con]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-1056 - science journal private ownership editorial conflicts publ]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-1057 - chaos theory fails to explain heart rate variability biolo]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-1058 - liquid water structure and structural memory affect chemic]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0569 - perceived agency functional system anabolic neural stress]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
+- [[CLM-0823 - cell water phase transitions and structural binding as epi]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0879 - weismann and morgan neo darwinism suppressed regeneration]] (`phenomenon: partially_confirmed`, `mechanism: none_proposed`)
+- [[CLM-1050 - empathic solidarity client centered therapy education outp]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-1055 - watson mistranslated misrepresented pavlov eliminating con]] (`phenomenon: partially_confirmed`, `mechanism: none_proposed`)
+- [[CLM-1056 - science journal private ownership editorial conflicts publ]] (`phenomenon: confirmed`, `mechanism: none_proposed`)
+- [[CLM-1057 - chaos theory fails to explain heart rate variability biolo]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-1058 - liquid water structure and structural memory affect chemic]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
 
 ## Bibliography
 1. [[SRC-4189 - Unknown (1975)]] — Unknown (1975). essays on physiology of functional systems. P.K. Anokhin:.

@@ -4,18 +4,18 @@ claim_id: CLM-0587
 claim_tier: thesis
 claim_type: mechanistic
 biological_context: human_clinical
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
-own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+verification_status: verified
+phenomenon_status: partially_confirmed
+mechanism_status: partially_right
+own_source_contradicts: contradicts_mechanism
+own_source_contradiction_count: 1
+evidence_scope: human_rct_or_regulator
+confidence: high
+timing_vs_field: citing_established
 first_asserted_date: 1995–2005
 date_precision: date_range
-field_first_primary_year: null
-field_consensus_year: null
+field_first_primary_year: 1995
+field_consensus_year: 2002
 citation_rollup: mixed
 article_count: 12
 cited_source_count: 14
@@ -44,24 +44,47 @@ tags:
 - **Proposed Mechanism:** Endotoxin exerts a direct biophysical excitatory action causing cellular water uptake (mirroring estrogen), increases nitric oxide and aerobic glycolysis while poisoning mitochondria, and blocks hepatic glucuronidation so circulating estrogen cannot be cleared.
 - **First Asserted:** `1995–2005` (date_range) — Earliest Wayback verified in carrageenan (latest ref: 1997, copyright: 2006, Wayback: 2005-12-16); also asserted in 11 other article(s).
 - **Citation Status:** `mixed` (14 Peat-cited source(s) across 12 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `partially_right` | **Timing vs. Field:** `citing_established`
+- **Own Cited Source Contradicts Claim:** `contradicts_mechanism` (`1` contradicting source(s)) — [SRC-1019] Bundgaard et al. (2003, PMID 12446281) directly contradicts Peat's mitochondrial-poisoning mechanism for endotoxin-induced aerobic lactate production in healthy humans, demonstrating instead that epinephrine-driven activation of skeletal muscle Na+-K+-ATPase caused the aerobic lactate surge without hypoxia. Additionally, [SRC-1016] Minutoli et al. (2008, PMID 18555988) was formally retracted in 2025 (PMID 39676001).
+
+## Verdict Analysis
+### Phenomenon
+Multiple physiological components of this thesis are supported by human and experimental primary literature. Systematic reviews confirm that prolonged strenuous exercise (>=2 h at 60% VO2max, exacerbated by heat stress) increases intestinal injury, gut permeability, and systemic endotoxemia in healthy humans ([Costa et al., 2017, Aliment Pharmacol Ther](https://pubmed.ncbi.nlm.nih.gov/28589631/); [Lamprecht & Frauwallner, 2012, Med Sport Sci](https://pubmed.ncbi.nlm.nih.gov/23075554/)). In randomized crossover studies in healthy human volunteers, intravenous endotoxin triggers an epinephrine surge and raises blood lactate under fully aerobic conditions without hypoxia ([Bundgaard et al., 2003, Am J Physiol Heart Circ Physiol](https://pubmed.ncbi.nlm.nih.gov/12446281/)). Furthermore, LPS robustly induces inducible nitric oxide synthase (iNOS) ([Förstermann & Sessa, 2012, Eur Heart J](https://pubmed.ncbi.nlm.nih.gov/21890489/)), severe human sepsis features nitric-oxide-associated mitochondrial Complex I inhibition and ATP depletion ([Brealey et al., 2002, Lancet](https://pubmed.ncbi.nlm.nih.gov/12133657/); [Singer, 2008, Clin Chest Med](https://pubmed.ncbi.nlm.nih.gov/18954700/)), direct LPS causes rapid glutamatergic excitation in rat cortical slices ([Wang & White, 1999, J Neurochem](https://pubmed.ncbi.nlm.nih.gov/9930737/)), and high-dose LPS inhibits hepatic glucuronidation of p-nitrophenol in perfused mouse liver ([Bánhegyi et al., 1995, Biochem Pharmacol](https://pubmed.ncbi.nlm.nih.gov/7840784/)). However, no human clinical evidence confirms that gut-derived endotoxemia blocks hepatic estrogen clearance to cause systemic estrogen accumulation (Bánhegyi et al. preserved sulfation and never measured estrogen), and Peat's biophysical water-dynamics reference (Minutoli et al., 2008, Eur J Pharmacol) was formally retracted in 2025 ([Retraction Notice, 2025, Eur J Pharmacol](https://pubmed.ncbi.nlm.nih.gov/39676001/)).
+
+### Proposed Mechanism
+Peat's mechanism is only partially right: nitric oxide overproduction contributing to mitochondrial respiratory-chain dysfunction in severe sepsis ([Brealey et al., 2002, Lancet](https://pubmed.ncbi.nlm.nih.gov/12133657/)) and eicosanoid-mediated suppression of hepatic glucuronidation ([Bánhegyi et al., 1995, Biochem Pharmacol](https://pubmed.ncbi.nlm.nih.gov/7840784/)) are experimentally documented. However, two core mechanistic claims fail and one is directly refuted by Peat's own citation: (1) LPS acts primarily through canonical Toll-like receptor 4 (TLR4)/NF-kappaB innate immune signaling and synaptic glutamate/NMDA release ([Wang & White, 1999, J Neurochem](https://pubmed.ncbi.nlm.nih.gov/9930737/)), not a 'direct biophysical excitatory action causing cellular water uptake mirroring estrogen' (and the trehalose/QENS water-biophysics study Peat cited was retracted; [Retraction Notice, 2025, Eur J Pharmacol](https://pubmed.ncbi.nlm.nih.gov/39676001/)); and (2) in healthy humans receiving IV endotoxin, Peat's own cited trial explicitly attributed aerobic glycolysis and hyperlactatemia to epinephrine-stimulated *skeletal muscle Na+-K+-ATPase ATP turnover* rather than mitochondrial poisoning ([Bundgaard et al., 2003, Am J Physiol Heart Circ Physiol](https://pubmed.ncbi.nlm.nih.gov/12446281/)).
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `1995` | **Mainstream / Regulatory Consensus:** `2002`
+
+Peat's 1995–2005 assertions directly drew on published primary studies from 1995–2003 ([Bánhegyi et al., 1995, Biochem Pharmacol](https://pubmed.ncbi.nlm.nih.gov/7840784/); [Wang & White, 1999, J Neurochem](https://pubmed.ncbi.nlm.nih.gov/9930737/); [Bundgaard et al., 2003, Am J Physiol Heart Circ Physiol](https://pubmed.ncbi.nlm.nih.gov/12446281/)) alongside established sepsis NO/mitochondrial bioenergetics ([Brealey et al., 2002, Lancet](https://pubmed.ncbi.nlm.nih.gov/12133657/)). Thus the verified phenomena reflected established or concurrent primary physiology rather than an original prediction ahead of the field, while his unifying estrogen-like biophysical excitation hypothesis remains unaccepted.
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Bánhegyi et al., 1995, Biochem Pharmacol](https://pubmed.ncbi.nlm.nih.gov/7840784/) (PMID:7840784, DOI:10.1016/0006-2952(94)00389-4) — `primary_literature` / `qualifies_phenomenon`: High-dose LPS (50 ug/mL) inhibited p-nitrophenol glucuronidation (sparing sulfation) in perfused mouse liver via PGD2/PGE2; did not test estrogen clearance.
+- [Wang & White, 1999, J Neurochem](https://pubmed.ncbi.nlm.nih.gov/9930737/) (PMID:9930737, DOI:10.1046/j.1471-4159.1999.0720652.x) — `primary_literature` / `qualifies_phenomenon`: Direct LPS application to rat cortical slices evoked rapid (<2.5 min) glutamate/NMDA-mediated noradrenaline release, a synaptic rather than estrogen-like water-uptake mechanism.
+- [Brealey et al., 2002, Lancet](https://pubmed.ncbi.nlm.nih.gov/12133657/) (PMID:12133657, DOI:10.1016/S0140-6736(02)09459-X) — `primary_literature` / `supports_mechanism`: Human septic shock muscle biopsies (n=28) linking nitric oxide overproduction to mitochondrial Complex I inhibition, ATP depletion, and mortality.
+- [Bundgaard et al., 2003, Am J Physiol Heart Circ Physiol](https://pubmed.ncbi.nlm.nih.gov/12446281/) (PMID:12446281, DOI:10.1152/ajpheart.00639.2002) — `primary_literature` / `refutes_mechanism`: Randomized human crossover trial: IV endotoxin raised epinephrine and aerobic blood lactate without hypoxia, attributed to epinephrine-stimulated skeletal muscle Na+-K+-ATPase rather than mitochondrial poisoning.
+- [Singer, 2008, Clin Chest Med](https://pubmed.ncbi.nlm.nih.gov/18954700/) (PMID:18954700, DOI:10.1016/j.ccm.2008.06.003) — `primary_literature` / `supports_mechanism`: Reviews mitochondrial inhibition and bioenergetic shutdown in severe sepsis and systemic inflammation.
+- [Lamprecht & Frauwallner, 2012, Med Sport Sci](https://pubmed.ncbi.nlm.nih.gov/23075554/) (PMID:23075554, DOI:10.1159/000342169) — `primary_literature` / `supports_phenomenon`: Reviews high-intensity exercise-induced tight-junction disruption and endotoxemia in athletes.
+- [Förstermann & Sessa, 2012, Eur Heart J](https://pubmed.ncbi.nlm.nih.gov/21890489/) (PMID:21890489, DOI:10.1093/eurheartj/ehr304) — `primary_literature` / `supports_mechanism`: Establishes LPS/cytokine induction of iNOS (NOS II) generating large NO fluxes in inflammatory states and septic shock.
+- [Costa et al., 2017, Aliment Pharmacol Ther](https://pubmed.ncbi.nlm.nih.gov/28589631/) (PMID:28589631, DOI:10.1111/apt.14157) — `systematic_review_or_meta` / `supports_phenomenon`: Systematic review establishing exercise-induced gastrointestinal syndrome: >=2 h strenuous exercise at 60% VO2max increases intestinal injury, permeability, and endotoxemia.
+- [Retraction Notice, 2025, Eur J Pharmacol](https://pubmed.ncbi.nlm.nih.gov/39676001/) (PMID:39676001, DOI:10.1016/j.ejphar.2024.177193) — `primary_literature` / `refutes_mechanism`: Official 2025 retraction of Minutoli et al. (2008, PMID 18555988), Peat's cited biophysical water-dynamics endotoxic-shock paper.
 
 ## Peat's Cited Sources
-- [[SRC-3769 - Kujawa (1989)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[carrageenan]])
-- [[SRC-3768 - Ogata (1991)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[carrageenan]])
+- [[SRC-3769 - Kujawa (1989)]] (`bibliography_inferred`, retrieval: `metadata_only`, fidelity: `pending`, in [[carrageenan]])
+- [[SRC-3768 - Ogata (1991)]] (`bibliography_inferred`, retrieval: `full_text`, fidelity: `pending`, in [[carrageenan]])
 - [[SRC-3772 - Stadler (1991)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[carrageenan]])
 - [[SRC-2393 - Unknown (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[alzheimers]])
 - [[SRC-2127 - Unknown (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[coronaryprogesterone]])
 - [[SRC-3891 - Tiihonen (2008)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cascara-energy-cancer-fda-laxative-abuse]])
-- [[SRC-1018 - B (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[lactate]])
-- [[SRC-0901 - Simon (1998)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[rosacea-inflammation-aging]])
-- [[SRC-1017 - Wang (1999)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[lactate]])
-- [[SRC-3559 - Wang (1999)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[rosacea-inflammation-aging]])
-- [[SRC-1019 - Bundgaard (2003)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[lactate]])
+- [[SRC-1018 - B (1995)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[lactate]]) — Supports high-dose LPS inhibition of hepatic glucuronidation of p-nitrophenol via eicosanoid intercellular signaling in perfused mouse liver (with sulfation preserved), but did not measure estrogen glucuronidation or circulating estrogen accumulation, nor biophysical excitation or mitochondrial poisoning.
+- [[SRC-0901 - Simon (1998)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `tangential`, in [[rosacea-inflammation-aging]]) — Tested direct glucocorticoid effects on isolated rat kidney mitochondrial Complex IV—not bacterial endotoxin, gut absorption, cellular water uptake, NO, glycolysis, or hepatic estrogen glucuronidation—and actually ruled out direct glucocorticoid effects on mitochondrial swelling or Ca2+ fluxes.
+- [[SRC-1017 - Wang (1999)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[lactate]]) — Supports the narrow in vitro cortical-slice observation that direct LPS exposure causes rapid (<2.5 min) glutamatergic/noradrenergic 'inappropriate excitation,' but Peat extrapolates from synaptic glutamate/NMDA release to nonspecific estrogen-like biophysical cellular water uptake, mitochondrial poisoning, and systemic estrogen accumulation.
+- [[SRC-3559 - Wang (1999)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[rosacea-inflammation-aging]]) — Supports rapid LPS-evoked glutamatergic/noradrenergic excitation in rat cortical slices in vitro, but Peat extrapolates this synaptic mechanism to nonspecific estrogen-like biophysical cellular water uptake, systemic mitochondrial poisoning, and hepatic estrogen retention.
+- [[SRC-1019 - Bundgaard (2003)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `contradicts/mechanism`, in [[lactate]]) — Directly supports the phenomenon that IV endotoxin elicits an epinephrine surge and raises aerobic blood lactate in healthy humans without hypoxia, but contradicts CLM-0587's mitochondrial-poisoning mechanism: Bundgaard et al. specifically attributed the aerobic glycolysis/lactate surge to catecholamine-driven acceleration of skeletal muscle Na+-K+-ATPase ATP turnover rather than mitochondrial respiratory poisoning.
 - [[SRC-3560 - Kendall (2004)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[rosacea-inflammation-aging]])
 - [[SRC-3561 - Levy (2007)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[rosacea-inflammation-aging]])
-- [[SRC-1016 - Unknown (2008)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[lactate]])
+- [[SRC-1016 - Unknown (2008)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[lactate]]) — PAPER SUBSEQUENTLY RETRACTED (Eur J Pharmacol 2025, PMID 39676001). Even prior to retraction, it tested high-dose i.p. LPS shock (20 mg/kg) causing canonical TLR-4/NF-kappaB/iNOS organ edema—not fasting/exercise gut translocation, estrogen-like biophysical excitation, or hepatic glucuronidation blockade—and found sucrose ineffective.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
@@ -166,3 +189,9 @@ tags:
 > Some of the benefit from antibiotics probably results from the reduced endotoxin stress when intestinal bacteria are suppressed.
 - *Local mechanism phrasing:* Suppressing intestinal bacteria lowers systemic endotoxin load.
 - *Attribution note:* Asserted without direct citation.
+
+## Verification Search Log
+- `pubmed_search.py`: `(Costa[Author] OR Jeukendrup[Author]) AND endotoxemia AND exercise` → Retrieved Costa et al. (2017) systematic review on exercise-induced gut permeability and endotoxemia.
+- `pubmed_search.py`: `Brealey[Author] AND Singer[Author] AND sepsis AND mitochondrial AND 2002[dp]` → Retrieved Brealey et al. (2002, Lancet) linking NO overproduction and mitochondrial Complex I/ATP failure in human sepsis.
+- `pubmed_search.py`: `10.1016/j.ejphar.2024.177193[doi] OR ("Retraction notice to" AND "Trehalose" AND Minutoli)` → Confirmed 2025 retraction notice (PMID 39676001) of Minutoli et al. (2008).
+- `pubmed_search.py`: `(endotoxin OR lipopolysaccharide) AND ("mitochondrial respiration" OR "nitric oxide" OR "aerobic glycolysis") AND (sepsis OR human) AND review[pt]` → Retrieved Förstermann & Sessa (2012) on LPS-induced iNOS and sepsis bioenergetics.

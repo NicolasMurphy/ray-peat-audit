@@ -24,17 +24,17 @@ tags:
 - **Extracted Canonical Claims:** `12` | **Bibliography Entries:** `0`
 
 ## Claims Asserted in This Article
-- [[CLM-0606 - osteoporosis caused by estrogen exposure not deficiency]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0617 - prolactin inhibits thyroid oxidative metabolism causes ost]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0655 - hypothyroidism respiratory defect drives infections athero]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0671 - progesterone primary stress adaptation brain thymus multis]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0673 - pregnenolone dismissed as inert and unpatentable yielding]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0674 - age decline of youth hormones causes catabolic cortisone d]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0675 - pregnenolone uniquely normalizes cortisone endocrine gland]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0679 - dhea blocks cortisone catabolism stimulates bone growth an]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0722 - tissue estrogen synthesis and reactivation via aromatase c]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0821 - vitamin a antagonizes estrogen supports steroids depleted]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0967 - thyroid hypoglycemia adrenal axis drives stress cortisone]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0968 - prolonged excess cortisone multi organ toxicity provokes h]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0606 - osteoporosis caused by estrogen exposure not deficiency]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
+- [[CLM-0617 - prolactin inhibits thyroid oxidative metabolism causes ost]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
+- [[CLM-0655 - hypothyroidism respiratory defect drives infections athero]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0671 - progesterone primary stress adaptation brain thymus multis]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
+- [[CLM-0673 - pregnenolone dismissed as inert and unpatentable yielding]] (`phenomenon: partially_confirmed`, `mechanism: none_proposed`)
+- [[CLM-0674 - age decline of youth hormones causes catabolic cortisone d]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0675 - pregnenolone uniquely normalizes cortisone endocrine gland]] (`phenomenon: refuted`, `mechanism: partially_right`)
+- [[CLM-0679 - dhea blocks cortisone catabolism stimulates bone growth an]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0722 - tissue estrogen synthesis and reactivation via aromatase c]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0821 - vitamin a antagonizes estrogen supports steroids depleted]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0967 - thyroid hypoglycemia adrenal axis drives stress cortisone]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
+- [[CLM-0968 - prolonged excess cortisone multi organ toxicity provokes h]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
 
 ## Bibliography

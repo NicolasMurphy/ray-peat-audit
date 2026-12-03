@@ -12,7 +12,7 @@ canonical_url: "https://pubmed.ncbi.nlm.nih.gov/3436292/"
 language: rus
 region_note: null
 resolution_method: pubmed
-retrieval_status: pending
+retrieval_status: abstract_only
 dependent_claim_count: 1
 sole_source_claim_count: 0
 listed_in_article_count: 1
@@ -29,12 +29,18 @@ tags:
 - **Year:** `1987` | **Venue:** Eksperimental'naia onkologiia
 - **Identifiers:** PMID `3436292` | DOI `none` | PMCID `none`
 - **URL:** https://pubmed.ncbi.nlm.nih.gov/3436292/
-- **Retrieval Status:** `pending` (resolved via `pubmed`)
+- **Retrieval Status:** `abstract_only` (resolved via `pubmed`)
 - **Language / Region:** rus / Standard
 - **Citation Graph Centrality:** `1` dependent claims (`0` sole-source), listed in `1` article(s)
 
+## Verified Source Findings
+Shelepov VP, Pasha-zade GR, Chekulaev VA, Shapot VS (1987, Eksp Onkol 9(6):62-67; Russian with verified English abstract). In rats with transplanted Zajdela ascites hepatoma and hepatoma 27, hypoglycemic stress increased blood GH and lowered the molar insulin/GH ratio; unlike fasting controls, tumor-bearing rats showed no correlation between blood TSH and T4, which authors suggested may be caused by progressive anemia. Did not evaluate cortisol, estrogen, progesterone, proteases, AIDS, or anti-catabolic hormone therapy.
+
 ## Dependent Claims
-- [[CLM-0908 - stress induced catabolic wasting via cortisol proteases in]] (`bibliography_inferred`, fidelity: `pending`, in [[immunodeficiency]])
+- [[CLM-0908 - stress induced catabolic wasting via cortisol proteases in]] (`bibliography_inferred`, fidelity: `extrapolates`, in [[immunodeficiency]]) — Documents loss of TSH-T4 correlation (attributed to progressive anemia) and hypoglycemic GH elevation in hepatoma-bearing rats; far narrower than Peat's endocrine-protease wasting model across cancer, AIDS, hypothyroidism, and aging.
 
 ## Raw Citations in Peat's Articles
 - [[immunodeficiency]] (ref #28): Eksp Onkol 1987;9(6):62-7 [Relation between disorders of glucose metabolism, secretion of somatotropic hormone, thyroxine, thyrotropin and hematocrit indices in rats with transplanted hepatomas]. Shelepov VP, Pasha-zade GR, Chekulaev VA, Shapot VS.
+
+## Retrieval Search Log
+- `pubmed_search.py`: `--pmids 3436292` → Retrieved verified PubMed record and English abstract for Shelepov et al. (1987, PMID 3436292).

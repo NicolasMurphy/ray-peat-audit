@@ -63,7 +63,7 @@ Methysergide's synthesis as a lysergic-acid ergot derivative and its potent sero
 - [[SRC-0024 - Brazenor (1982)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `supports`, in [[serotonin-depression-aggression]]) — Directly confirms competitive serotonin antagonism by methysergide in dog coronary arteries (while noting intrinsic coronary vasoconstrictor activity; LSD structural lineage is background chemistry not discussed in the abstract).
 - [[SRC-0025 - Ieni (1985)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `supports`, in [[serotonin-depression-aggression]]) — Explicitly classifies methysergide as a 'serotonin receptor antagonist,' confirming its antiserotonin activity (though the abstract does not mention its ergot or LSD-related chemical structure).
 - [[SRC-0026 - McMillen (1987)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `supports`, in [[serotonin-depression-aggression]]) — Explicitly describes methysergide as a 5-HT receptor blocker, supporting its antiserotonin pharmacology (though it does not mention its LSD-related ergot chemical structure).
-- [[SRC-0044 - DUBACH (1962)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
+- [[SRC-0044 - DUBACH (1962)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions

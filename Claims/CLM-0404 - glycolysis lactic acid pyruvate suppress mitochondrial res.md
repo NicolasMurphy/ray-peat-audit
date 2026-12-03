@@ -4,18 +4,18 @@ claim_id: CLM-0404
 claim_tier: thesis
 claim_type: mechanistic
 biological_context: mammalian_general
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
-own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+verification_status: verified
+phenomenon_status: refuted
+mechanism_status: wrong_mechanism
+own_source_contradicts: contradicts_phenomenon
+own_source_contradiction_count: 1
+evidence_scope: animal_in_vivo
+confidence: high
+timing_vs_field: divergent_no_consensus
 first_asserted_date: 1999–2007
 date_precision: date_range
-field_first_primary_year: null
-field_consensus_year: null
+field_first_primary_year: 1993
+field_consensus_year: 2017
 citation_rollup: mixed
 article_count: 3
 cited_source_count: 16
@@ -35,26 +35,49 @@ tags:
 - **Proposed Mechanism:** Lactic acid and pyruvate physically compete with carbon dioxide for mitochondrial protein binding sites (such as lysine), inducing a phase change that destabilizes mitochondria while promoting intracellular calcium accumulation, nitric oxide formation, and a self-reinforcing glycolytic stress state.
 - **First Asserted:** `1999–2007` (date_range) — Earliest Wayback verified in altitude-mortality (latest ref: 1999, copyright: 2006, Wayback: 2007-10-18); also asserted in 2 other article(s).
 - **Citation Status:** `mixed` (16 Peat-cited source(s) across 3 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `refuted` | **Mechanism Verdict:** `wrong_mechanism` | **Timing vs. Field:** `divergent_no_consensus`
+- **Own Cited Source Contradicts Claim:** `contradicts_phenomenon` (`1` contradicting source(s)) — [SRC-4059] Seymour & Mothersill (1988, Radiat Environ Biophys, PMID 3353494) directly contradicts Peat's cited phenomenon: Peat explicitly wrote that 'Blocking the production of lactic acid can make cells more resistant (Seymour and Mothersill, 1988)... poisoning its formation could improve cell survival,' whereas Seymour & Mothersill proved the exact opposite—inhibiting glycolysis or blocking pyruvate-to-lactate with oxamate REDUCED CHO-K1 cell survival after ionizing radiation. Additionally, Peat's cited Harding & Charlton (1990, SRC-0353, PMID 2100739) measured unchanged brain oxygen consumption during lactate infusion, and Guppy et al. (1993, SRC-0961, PMID 8444168) found doubled ATP turnover and adaptive antioxidant benefits during the thymocyte Crabtree shift.
+
+## Verdict Analysis
+### Phenomenon
+Modern mammalian bioenergetics decisively refutes Peat's core thesis that glycolysis and its products (lactic acid and pyruvic acid) act as systemic metabolic toxins that directly suppress mitochondrial respiration, degrade mitochondria, deplete ATP, and kill cells. First, pyruvate is the direct physiological substrate imported into mitochondria for oxidative phosphorylation, and landmark 13C-isotope flux tracing in vivo proved that circulating lactate—far from poisoning respiration—has the highest circulatory turnover flux of all metabolites (1.1-fold higher than glucose in fed mice and 2.5-fold higher in fasted mice) and serves as the PRIMARY circulating carbon substrate feeding the mitochondrial TCA cycle across almost all mammalian tissues and tumors ([Hui et al., 2017, Nature](https://pubmed.ncbi.nlm.nih.gov/29045397/)). George Brooks's Lactate Shuttle framework similarly establishes that lactate is continuously generated under fully aerobic conditions and shuttled between producer and oxidative consumer cells (heart, brain, red skeletal muscle) as a preferred oxidative fuel, major gluconeogenic precursor, and signaling molecule ([Brooks, 2018, Cell Metab](https://pubmed.ncbi.nlm.nih.gov/29617642/)). Second, while the Crabtree effect (reversible suppression of O2 consumption by high glucose) genuinely occurs in specific rapidly proliferating normal cells, tumor lines, and high-glucose cell cultures ([Miralpeix et al., 1990, Cancer Lett](https://pubmed.ncbi.nlm.nih.gov/2157546/); [de Kok et al., 2021, Mitochondrion](https://pubmed.ncbi.nlm.nih.gov/33812964/)), it is NOT an ATP-depleting mitochondrial-killing toxicity: Peat's own cited study in proliferating rat thymocytes showed that during the Crabtree shift total ATP turnover DOUBLED, and the authors interpreted it as an adaptive advantage sparing fuel and minimizing oxidative free radicals ([Guppy et al., 1993, Eur J Biochem](https://pubmed.ncbi.nlm.nih.gov/8444168/)). Third, Peat's own cited fetal-sheep lactate infusion study reported UNCHANGED cerebral oxygen consumption despite a 30% drop in brain glucose arteriovenous difference ([Harding & Charlton, 1990, J Dev Physiol](https://pubmed.ncbi.nlm.nih.gov/2100739/)), and his explicit citation claiming blocking lactic acid makes cells more resistant/improves survival directly inverted the source's actual result: inhibiting glycolysis or pyruvate-to-lactate conversion REDUCED cell survival after ionizing radiation ([Seymour & Mothersill, 1988, Radiat Environ Biophys](https://pubmed.ncbi.nlm.nih.gov/3353494/)). Although pathologic hyperlactatemia (4–8 mM in sepsis/ischemia) can amplify mononuclear cytokine release in vitro ([Steele et al., 1998, J Infect Dis](https://pubmed.ncbi.nlm.nih.gov/9593038/)), elevated clinical lactate is primarily a biomarker of physiological strain/oxygen supply-demand mismatch rather than a direct mitochondrial poison.
+
+### Proposed Mechanism
+Peat's proposed molecular mechanism—that lactic acid and pyruvate physically compete with carbon dioxide for mitochondrial protein binding sites (such as lysine residues) to trigger a destabilizing 'phase change' in mitochondria—has zero empirical support in primary biochemistry (targeted PubMed search returned 0 studies). Established mechanisms of the short-term Crabtree effect in high-glucose proliferating or cultured cells involve thermodynamic and kinetic competition between cytosolic glycolytic kinases and mitochondrial oxidative phosphorylation for shared cytosolic ADP and inorganic phosphate (Pi), alongside glycolytic intermediate (fructose-1,6-bisphosphate) inhibition of respiratory complexes ([Rigoulet et al., 2020, Biochim Biophys Acta Bioenerg](https://pubmed.ncbi.nlm.nih.gov/32717222/)). Far from physically destabilizing mitochondria, lactate and pyruvate directly supply reducing equivalents and acetyl-CoA to intact mitochondria ([Hui et al., 2017, Nature](https://pubmed.ncbi.nlm.nih.gov/29045397/); [Brooks, 2018, Cell Metab](https://pubmed.ncbi.nlm.nih.gov/29617642/)).
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `1993` | **Mainstream / Regulatory Consensus:** `2017`
+
+During Peat's 1999–2007 writings, lactate-shuttle physiology was already gaining broad acceptance while proliferating-cell Crabtree studies ([Guppy et al., 1993, Eur J Biochem](https://pubmed.ncbi.nlm.nih.gov/8444168/)) explicitly framed aerobic glycolysis as an adaptive, high-ATP-turnover, low-ROS state rather than lactate poisoning. Peat's contrarian model portraying pyruvate and lactate as CO2-displacing mitochondrial toxins was never adopted by mainstream bioenergetics and was definitively overturned by in vivo 13C-flux tracing proving circulating lactate is the primary systemic TCA-cycle fuel ([Hui et al., 2017, Nature](https://pubmed.ncbi.nlm.nih.gov/29045397/); [Brooks, 2018, Cell Metab](https://pubmed.ncbi.nlm.nih.gov/29617642/)).
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Seymour & Mothersill, 1988, Radiat Environ Biophys](https://pubmed.ncbi.nlm.nih.gov/3353494/) (PMID:3353494, DOI:10.1007/BF01211109) — `primary_literature` / `refutes_phenomenon`: Peat's own cited source (SRC-4059): glycolysis inhibitors and blocking pyruvate-to-lactate REDUCED irradiated CHO-K1 cell survival, directly contradicting Peat's claim of improved resistance.
+- [Miralpeix et al., 1990, Cancer Lett](https://pubmed.ncbi.nlm.nih.gov/2157546/) (PMID:2157546, DOI:10.1016/0304-3835(90)90261-u) — `primary_literature` / `context`: Peat's cited source (SRC-0960) documenting the Crabtree effect in Lewis lung carcinoma cells.
+- [Harding & Charlton, 1990, J Dev Physiol](https://pubmed.ncbi.nlm.nih.gov/2100739/) (PMID:2100739) — `primary_literature` / `qualifies_phenomenon`: Peat's cited source (SRC-0353): lactate infusion lowered fetal sheep brain glucose AV difference 30% while brain oxygen consumption and blood flow were unchanged.
+- [Guppy et al., 1993, Eur J Biochem](https://pubmed.ncbi.nlm.nih.gov/8444168/) (PMID:8444168, DOI:10.1111/j.1432-1033.1993.tb17637.x) — `primary_literature` / `qualifies_phenomenon`: Peat's own cited source (SRC-0961): proliferating thymocytes show a 58% Crabtree effect with DOUBLED total ATP turnover, interpreted as an adaptive low-ROS advantage.
+- [Steele et al., 1998, J Infect Dis](https://pubmed.ncbi.nlm.nih.gov/9593038/) (PMID:9593038, DOI:10.1086/517828) — `primary_literature` / `context`: Peat's cited source (SRC-4061): pathologic 4–8 mM lactate increased mononuclear TNF-alpha and GBS-stimulated IL-1beta/IL-6 in vitro.
+- [Hui et al., 2017, Nature](https://pubmed.ncbi.nlm.nih.gov/29045397/) (PMID:29045397, DOI:10.1038/nature24057) — `primary_literature` / `refutes_phenomenon`: Landmark 13C-tracing study proving circulating lactate has the highest metabolic turnover flux in mammals and is the primary circulating TCA-cycle respiratory substrate in most tissues and tumors.
+- [Brooks, 2018, Cell Metab](https://pubmed.ncbi.nlm.nih.gov/29617642/) (PMID:29617642, DOI:10.1016/j.cmet.2018.03.008) — `primary_literature` / `refutes_phenomenon`: Authoritative synthesis of Lactate Shuttle theory establishing aerobic lactate as a major oxidative fuel, gluconeogenic precursor, and signaling molecule rather than a toxic waste product.
+- [Rigoulet et al., 2020, Biochim Biophys Acta Bioenerg](https://pubmed.ncbi.nlm.nih.gov/32717222/) (PMID:32717222, DOI:10.1016/j.bbabio.2020.148276) — `primary_literature` / `refutes_mechanism`: Reviews established thermodynamic/kinetic ADP/Pi competition and glycolytic-intermediate regulation underlying the Crabtree and Warburg effects.
+- [de Kok et al., 2021, Mitochondrion](https://pubmed.ncbi.nlm.nih.gov/33812964/) (PMID:33812964, DOI:10.1016/j.mito.2021.03.014) — `systematic_review_or_meta` / `qualifies_phenomenon`: Systematic review documenting the Crabtree effect as a high-glucose cell-culture/proliferative shift reversible by altering culture substrate.
 
 ## Peat's Cited Sources
 - [[SRC-0352 - Trump (1984)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[mitochondria-mortality]])
 - [[SRC-0351 - Park (1990)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[mitochondria-mortality]])
-- [[SRC-0353 - Harding (1990)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[mitochondria-mortality]])
-- [[SRC-0355 - Gross (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[mitochondria-mortality]])
+- [[SRC-0353 - Harding (1990)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[mitochondria-mortality]]) — Supports a 30% decrease in fetal sheep brain glucose arteriovenous difference during exogenous lactate (or beta-hydroxybutyrate) infusion, but directly reports unchanged cerebral oxygen arteriovenous difference and unchanged cerebral blood flow (showing NO suppression of mitochondrial respiration), and does not test pyruvate, mitochondrial degradation, ATP depletion, cell death, or CO2-binding competition.
+- [[SRC-0355 - Gross (1995)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[mitochondria-mortality]])
 - [[SRC-0354 - Oddis (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[mitochondria-mortality]])
 - [[SRC-0356 - Deb (1999)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[mitochondria-mortality]])
 - [[SRC-4066 - Otto (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[altitude-mortality]])
-- [[SRC-4060 - Moret (1977)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[altitude-mortality]])
-- [[SRC-4059 - Seymour (1988)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[altitude-mortality]])
-- [[SRC-0353 - Harding (1990)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[altitude-mortality]])
-- [[SRC-0960 - Miralpeix (1990)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[lactate]])
-- [[SRC-0961 - Guppy (1993)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[lactate]])
+- [[SRC-4060 - Moret (1977)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[altitude-mortality]]) — Shows piridoxilate (a dichloroacetate-like pyruvate-oxidation activator) preserved myocardial ATP with lower lactate accumulation during hypoxia in rats, but does not show that endogenous lactate or pyruvate directly poison mitochondrial respiration, compete with CO2 for lysine binding sites, or cause a systemic Crabtree effect.
+- [[SRC-4059 - Seymour (1988)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `contradicts/phenomenon`, in [[altitude-mortality]]) — Direct own-source contradiction on phenomenon: Peat explicitly cites Seymour & Mothersill (1988) to assert that 'Blocking the production of lactic acid can make cells more resistant... poisoning its formation could improve cell survival' (altitude-mortality p30), whereas Seymour & Mothersill's abstract reports the exact opposite—glycolysis inhibitors and blocking pyruvate-to-lactate with oxamate REDUCED cell survival after ionizing radiation (radiosensitization, not improved resistance/survival).
+- [[SRC-0353 - Harding (1990)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[altitude-mortality]]) — Supports a 30% decrease in fetal sheep brain glucose arteriovenous difference during exogenous lactate (or beta-hydroxybutyrate) infusion, but directly reports unchanged cerebral oxygen arteriovenous difference and unchanged cerebral blood flow (showing NO suppression of mitochondrial respiration), and does not test pyruvate, mitochondrial degradation, ATP depletion, cell death, or CO2-binding competition.
+- [[SRC-0960 - Miralpeix (1990)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[lactate]]) — Supports Peat's narrow inline point that the Crabtree effect occurs in a fast-growing cancer cell line (Lewis lung carcinoma), but does not support his broader thesis that lactate and pyruvate act as systemic mitochondrial toxins displacing CO2 from mitochondrial protein sites, depleting ATP, and killing cells.
+- [[SRC-0961 - Guppy (1993)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[lactate]]) — Supports Peat's narrow inline observation that proliferating normal cells (rat thymocytes) exhibit a Crabtree effect (58% inhibition of O2 uptake by glucose), but Peat extrapolates this into a toxic, ATP-depleting pathology—whereas Guppy et al. found total ATP turnover doubled and concluded the proliferative Crabtree shift is an adaptive advantage that spares fuel and minimizes free-radical formation.
 - [[SRC-4063 - Kumar (1993)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[altitude-mortality]])
 - [[SRC-4065 - Haesler (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[altitude-mortality]])
 - [[SRC-4064 - Sugimoto (1996)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[altitude-mortality]])
-- [[SRC-4061 - Steele (1998)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[altitude-mortality]])
+- [[SRC-4061 - Steele (1998)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[altitude-mortality]]) — Supports Peat's secondary observation that pathologic lactate concentrations (4–8 mM) can amplify proinflammatory cytokine secretion (TNF-alpha, IL-1beta, IL-6) in human mononuclear cells in vitro, but does not demonstrate suppression of mitochondrial respiration, ATP depletion, mitochondrial degradation, or CO2-binding competition.
 - [[SRC-4062 - Lombardi (1999)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[altitude-mortality]])
 
 ## Wording Variants & Adduced Evidence Occurrences
@@ -117,3 +140,9 @@ tags:
 #### [[mitochondria-mortality]] (¶44, `bibliography_inferred`)
 > Glucose, and apparently glycolysis, are required for the production of nitric oxide, as for the accumulation of calcium, at least in some types of cell, and these coordinated changes, which lower energy production, could be produced by a reduction in carbon dioxide, in a physical change even more basic than the energy level represented by ATP.
 - *Attribution note:* No inline citation; matched to Oddis & Finkel (1996, ref 26, glucose/pyruvate regulating NO in cardiac myocytes) and Gross et al. (1995, ref 29, glucose-dependent NO-activated arachidonic acid mobilization).
+
+## Verification Search Log
+- `pubmed_search.py`: `Hui S[au] AND "Glucose feeds the TCA cycle via circulating lactate"` → Retrieved Hui et al. 2017 Nature (PMID 29045397) proving circulating lactate is the primary systemic TCA-cycle fuel.
+- `pubmed_search.py`: `Brooks GA[au] AND "The Science and Translation of Lactate Shuttle Theory"` → Retrieved Brooks 2018 Cell Metab synthesis of Lactate Shuttle theory (PMID 29617642).
+- `pubmed_search.py`: `"Crabtree effect" AND (mitochondria OR oxidative OR fructose-1,6-bisphosphate) AND review[pt]` → Retrieved Rigoulet et al. 2020 (PMID 32717222) and de Kok et al. 2021 (PMID 33812964) on Crabtree mechanisms and culture context.
+- `pubmed_search.py`: `lactate AND "carbon dioxide" AND lysine AND mitochondria AND (competition OR "phase change")` → Zero peer-reviewed studies found supporting Peat's proposed lactate/pyruvate vs CO2 mitochondrial lysine-site phase-change mechanism.

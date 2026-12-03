@@ -25,17 +25,17 @@ tags:
 
 ## Claims Asserted in This Article
 - [[CLM-0453 - anti barrier membrane bulk lipophilicity protein entry]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
-- [[CLM-0489 - serum cholesterol inversely regulated by thyroid rate]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0655 - hypothyroidism respiratory defect drives infections athero]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0656 - brief hypoxia and respiratory defects drive lipid peroxida]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0489 - serum cholesterol inversely regulated by thyroid rate]] (`phenomenon: confirmed`, `mechanism: partially_right`)
+- [[CLM-0655 - hypothyroidism respiratory defect drives infections athero]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0656 - brief hypoxia and respiratory defects drive lipid peroxida]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
 - [[CLM-0657 - pbi test and synthetic t4 marketing cut hypothyroid norms]] (`phenomenon: partially_confirmed`, `mechanism: none_proposed`)
-- [[CLM-0658 - elevated tsh directly pathogenic proinflammatory healthy b]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0659 - radioactive iodine scan and trh test misleading and hazard]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0660 - free hormone hypothesis invalid protein bound and rbc t3 a]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0661 - hormones act immediately on mitochondria and chromatin not]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0662 - pure t4 monotherapy inferior excess t4 antithyroid brain p]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0663 - thyroid dosing requires divided t3 and 14 day pulse temp c]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0664 - pre 1945 physiological indicators superior to thyroid bloo]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0658 - elevated tsh directly pathogenic proinflammatory healthy b]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0659 - radioactive iodine scan and trh test misleading and hazard]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0660 - free hormone hypothesis invalid protein bound and rbc t3 a]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
+- [[CLM-0661 - hormones act immediately on mitochondria and chromatin not]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
+- [[CLM-0662 - pure t4 monotherapy inferior excess t4 antithyroid brain p]] (`phenomenon: mixed_or_contested`, `mechanism: wrong_mechanism`)
+- [[CLM-0663 - thyroid dosing requires divided t3 and 14 day pulse temp c]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0664 - pre 1945 physiological indicators superior to thyroid bloo]] (`phenomenon: refuted`, `mechanism: none_proposed`)
 
 ## Bibliography
 1. [[SRC-1245 - Unknown (1951)]] — Unknown (1951). McGavack, Thomas Hodge.: The thyroid,: St. Louis, Mosby, 1951. 646 p. ill.Several chapters contributed by various authors.Call Numbers WK200.

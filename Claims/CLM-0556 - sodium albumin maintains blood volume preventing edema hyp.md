@@ -4,18 +4,18 @@ claim_id: CLM-0556
 claim_tier: thesis
 claim_type: physiological
 biological_context: human_clinical
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
+verification_status: verified
+phenomenon_status: partially_confirmed
+mechanism_status: wrong_mechanism
+own_source_contradicts: "no"
 own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+evidence_scope: human_rct_or_regulator
+confidence: high
+timing_vs_field: behind_or_outdated
 first_asserted_date: 1996–2007
 date_precision: date_range
-field_first_primary_year: null
-field_consensus_year: null
+field_first_primary_year: 1976
+field_consensus_year: 1991
 citation_rollup: mixed
 article_count: 6
 cited_source_count: 30
@@ -38,8 +38,33 @@ tags:
 - **Proposed Mechanism:** Without adequate sodium, serum albumin cannot retain water inside blood vessels, so fluid leaks into tissues (causing edema) while plasma volume shrinks; reduced renal perfusion then stimulates renin secretion to raise blood pressure, and reduced maternal blood volume starves the fetus of oxygen and nutrients.
 - **First Asserted:** `1996–2007` (date_range) — Earliest Wayback verified in aging-eyes (latest ref: 2001, copyright: 2006, Wayback: 2007-12-29); also asserted in 5 other article(s).
 - **Citation Status:** `mixed` (30 Peat-cited source(s) across 6 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `wrong_mechanism` | **Timing vs. Field:** `behind_or_outdated`
+- **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
+
+## Verdict Analysis
+### Phenomenon
+Several background clinical observations in this compound thesis are real: preeclampsia involves contracted plasma volume (hypovolemia), vascular permeability, and proteinuria ([Saleh et al., 2016, Ther Adv Cardiovasc Dis](https://pubmed.ncbi.nlm.nih.gov/26755746/)), many essential hypertensives exhibit lower plasma volume and plasma-to-interstitial-fluid ratios ([Tarazi, 1976, Circ Res](https://pubmed.ncbi.nlm.nih.gov/773571/)), historical routine salt restriction during pregnancy does not prevent preeclampsia and has been abandoned ([Duley et al., 2005, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/16235411/)), and balanced energy/protein supplementation reduces stillbirth and small-for-gestational-age (SGA) births ([Ota et al., 2015, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/26031211/)). However, Peat's core therapeutic claims are directly refuted by gold-standard randomized clinical trial meta-analyses: (1) supplementing dietary salt does *not* lower blood pressure—across 85 RCTs spanning 0.4–7.6 g/d sodium ([Filippini et al., 2021, Circulation](https://pubmed.ncbi.nlm.nih.gov/33586450/)) and 133 RCTs in 12,197 adults ([Huang et al., 2020, BMJ](https://pubmed.ncbi.nlm.nih.gov/32094151/)), dietary sodium exhibits a direct, approximately linear dose-response relationship with systolic and diastolic BP (reducing sodium lowers BP, especially in hypertensives; increasing sodium raises it); (2) no RCT evidence shows increased salt prevents or cures preeclampsia ([Duley et al., 2005, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/16235411/)); and (3) high-protein supplementation alone does *not* prevent preeclampsia and actually *increases* SGA risk (RR 1.58, 95% CI 1.03–2.41; [Kramer & Kakuma, 2003, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/14583907/); [Ota et al., 2015, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/26031211/)).
+
+### Proposed Mechanism
+Peat's mechanistic pathway is doubly refuted by modern renal and obstetric pathophysiology. First, despite maternal hypovolemia, circulating *renin-angiotensin-aldosterone system (RAAS) activity is markedly SUPPRESSED* in preeclampsia compared with normal pregnancy, proving compensatory renal renin secretion is *not* the cause of preeclamptic hypertension ([Saleh et al., 2016, Ther Adv Cardiovasc Dis](https://pubmed.ncbi.nlm.nih.gov/26755746/); [Kametas et al., 2022, Am J Obstet Gynecol](https://pubmed.ncbi.nlm.nih.gov/35177217/)). Instead, preeclampsia is initiated by defective trophoblastic remodeling of uterine spiral arteries causing placental ischemia and release of anti-angiogenic sFlt-1 (inactivating VEGF/PlGF), leading to widespread maternal endothelial injury, endothelin-1 vasoconstriction, and capillary leak ([Friedman et al., 1991, Clin Perinatol](https://pubmed.ncbi.nlm.nih.gov/1764879/); [Granger et al., 2001, Am J Hypertens](https://pubmed.ncbi.nlm.nih.gov/11411754/); [Sane et al., 2004, Angiogenesis](https://pubmed.ncbi.nlm.nih.gov/15609074/)). Second, in essential hypertension, even Peat's cited source ([Tarazi, 1976, Circ Res](https://pubmed.ncbi.nlm.nih.gov/773571/)) attributed low PV/IF ratios to increased venous resistance rather than sodium-deficient albumin failure, and showed hypervolemic hypertensives had higher exchangeable sodium and even higher peripheral resistance than hypovolemic patients.
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `1976` | **Mainstream / Regulatory Consensus:** `1991`
+
+By 1991—well before Peat's 1996–2007 writings—obstetric medicine had already established abnormal spiral-artery placentation and endothelial injury as the core pathophysiology of preeclampsia ([Friedman et al., 1991, Clin Perinatol](https://pubmed.ncbi.nlm.nih.gov/1764879/)), abandoned routine pregnancy salt restriction without adopting high-salt therapy ([Duley et al., 2005, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/16235411/)), and demonstrated that dietary sodium reduction lowers—whereas excess sodium raises—adult blood pressure ([Huang et al., 2020, BMJ](https://pubmed.ncbi.nlm.nih.gov/32094151/); [Filippini et al., 2021, Circulation](https://pubmed.ncbi.nlm.nih.gov/33586450/)).
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Tarazi, 1976, Circ Res](https://pubmed.ncbi.nlm.nih.gov/773571/) (PMID:773571, DOI:10.1161/01.res.38.6.73) — `primary_literature` / `qualifies_phenomenon`: Documents low plasma volume and PV/IF ratio in many essential hypertensives (attributed to venous resistance), but also hypervolemic hypertensives with high exchangeable sodium and higher peripheral resistance.
+- [Friedman et al., 1991, Clin Perinatol](https://pubmed.ncbi.nlm.nih.gov/1764879/) (PMID:1764879) — `primary_literature` / `refutes_mechanism`: Establishes incomplete spiral-artery trophoblast invasion, uteroplacental hypoperfusion, and maternal endothelial injury in preeclampsia.
+- [Granger et al., 2001, Am J Hypertens](https://pubmed.ncbi.nlm.nih.gov/11411754/) (PMID:11411754, DOI:10.1016/s0895-7061(01)02086-6) — `primary_literature` / `refutes_mechanism`: Reviews placental ischemia-driven endothelial dysfunction, endothelin, thromboxane, and reduced NO in pregnancy-induced hypertension.
+- [Kramer & Kakuma, 2003, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/14583907/) (PMID:14583907, DOI:10.1002/14651858.CD000032) — `systematic_review_or_meta` / `refutes_phenomenon`: Cochrane review finding balanced energy/protein improves fetal growth, whereas high-protein supplementation alone is not beneficial and increases SGA risk.
+- [Sane et al., 2004, Angiogenesis](https://pubmed.ncbi.nlm.nih.gov/15609074/) (PMID:15609074, DOI:10.1007/s10456-004-2699-3) — `primary_literature` / `refutes_mechanism`: Documents elevated soluble VEGFR-1 (sFlt-1) neutralizing VEGF/PlGF in preeclampsia pathophysiology.
+- [Duley et al., 2005, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/16235411/) (PMID:16235411, DOI:10.1002/14651858.CD005548) — `systematic_review_or_meta` / `qualifies_phenomenon`: Cochrane review finding no benefit of salt restriction (RR 1.11, 95% CI 0.46–2.66) and no evidence supporting altered dietary salt to prevent preeclampsia.
+- [Ota et al., 2015, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/26031211/) (PMID:26031211, DOI:10.1002/14651858.CD000032.pub3) — `systematic_review_or_meta` / `qualifies_phenomenon`: Updated Cochrane review (17 trials, 9,030 women): balanced energy/protein reduces stillbirth and SGA, while high-protein supplementation significantly increases SGA (RR 1.58, 95% CI 1.03–2.41).
+- [Saleh et al., 2016, Ther Adv Cardiovasc Dis](https://pubmed.ncbi.nlm.nih.gov/26755746/) (PMID:26755746, DOI:10.1177/1753944715624853) — `primary_literature` / `refutes_mechanism`: Confirms hypovolemia and proteinuria in preeclampsia, but proves plasma renin and aldosterone are SUPPRESSED despite hypovolemia, ruling out RAAS as the hypertensive driver.
+- [Huang et al., 2020, BMJ](https://pubmed.ncbi.nlm.nih.gov/32094151/) (PMID:32094151, DOI:10.1136/bmj.m315) — `systematic_review_or_meta` / `refutes_phenomenon`: Meta-analysis of 133 RCTs (12,197 adults): dietary sodium reduction lowers SBP (-4.26 mmHg) and DBP (-2.07 mmHg) in a dose-response manner.
+- [Filippini et al., 2021, Circulation](https://pubmed.ncbi.nlm.nih.gov/33586450/) (PMID:33586450, DOI:10.1161/CIRCULATIONAHA.120.050371) — `systematic_review_or_meta` / `refutes_phenomenon`: Dose-response meta-analysis of 85 RCTs (0.4–7.6 g/d sodium) demonstrating an approximately linear direct relationship between sodium intake and BP.
+- [Kametas et al., 2022, Am J Obstet Gynecol](https://pubmed.ncbi.nlm.nih.gov/35177217/) (PMID:35177217, DOI:10.1016/j.ajog.2020.11.029) — `primary_literature` / `refutes_mechanism`: Confirms suppression of the renin-angiotensin-aldosterone system in preeclampsia.
 
 ## Peat's Cited Sources
 - [[SRC-0827 - Levine (1979)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[salt]])
@@ -47,10 +72,10 @@ tags:
 - [[SRC-3386 - Unknown (1992)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
 - [[SRC-3388 - P (2004)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
 - [[SRC-3387 - Parrinello (2009)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
-- [[SRC-0826 - Tom (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[salt]])
-- [[SRC-0826 - Tom (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
-- [[SRC-3009 - Tom (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[bleeding-clotting-cancer]])
-- [[SRC-3010 - Tom (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[bleeding-clotting-cancer]])
+- [[SRC-0826 - Tom (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[salt]]) — Bare author attribution ('Tom Brewer') with no specific citation; Brewer's indexed 1962-1977 articles lack PubMed abstracts or open-access full text.
+- [[SRC-0826 - Tom (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[edema-heart-failure-hypertension-sarcopenia]]) — Bare author attribution ('Tom Brewer') with no specific citation; Brewer's indexed 1962-1977 articles lack PubMed abstracts or open-access full text.
+- [[SRC-3009 - Tom (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[bleeding-clotting-cancer]]) — Unspecified bare attribution to Tom Brewer and associates with no specific paper cited; indexed Brewer articles lack abstracts or open full text.
+- [[SRC-3010 - Tom (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[bleeding-clotting-cancer]]) — Unspecified bare author reference to Tom Brewer; indexed Brewer articles lack abstracts or open full text.
 - [[SRC-3392 - Douglas (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
 - [[SRC-3104 - Unknown (1935)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[eclampsia]])
 - [[SRC-3394 - Unknown (1952)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
@@ -59,11 +84,11 @@ tags:
 - [[SRC-3391 - Williams (1972)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
 - [[SRC-3105 - Unknown (1974)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[eclampsia]])
 - [[SRC-3099 - Unknown (1975)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[eclampsia]])
-- [[SRC-0829 - Tarazi (1976)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[salt]])
-- [[SRC-0829 - Tarazi (1976)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
+- [[SRC-0829 - Tarazi (1976)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[salt]]) — Supports Peat's quoted observation that plasma volume and PV/IF ratio are usually lower in essential hypertension. However, Tarazi attributed the PV/IF shift to increased venous resistance rather than sodium deficiency impairing albumin oncotic pressure, documented hypervolemic hypertensives with higher exchangeable sodium responding to diuretics, found higher total peripheral resistance in hypervolemic than hypovolemic hypertensives, and never studied dietary salt lowering blood pressure or pregnancy toxemia.
+- [[SRC-0829 - Tarazi (1976)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[edema-heart-failure-hypertension-sarcopenia]]) — Supports Peat's quoted observation that plasma volume and PV/IF ratio are usually lower in essential hypertension. However, Tarazi attributed the PV/IF shift to increased venous resistance rather than sodium deficiency impairing albumin oncotic pressure, documented hypervolemic hypertensives with higher exchangeable sodium responding to diuretics, found higher total peripheral resistance in hypervolemic than hypovolemic hypertensives, and never studied dietary salt lowering blood pressure or pregnancy toxemia.
 - [[SRC-3390 - Whipp (1976)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
-- [[SRC-0830 - Unknown (1979)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[salt]])
-- [[SRC-0830 - Unknown (1979)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[water]])
+- [[SRC-0830 - Unknown (1979)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[salt]]) — 1979 monograph lacking retrievable open full text or peer-reviewed abstract; exact clinical data cited by Peat cannot be independently verified.
+- [[SRC-0830 - Unknown (1979)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[water]]) — 1979 monograph lacking retrievable open full text or peer-reviewed abstract; exact clinical data cited by Peat cannot be independently verified.
 - [[SRC-3385 - Unknown (1982)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
 - [[SRC-3344 - Cheek (1989)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[water]])
 - [[SRC-3389 - Sowers (1989)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
@@ -72,7 +97,7 @@ tags:
 - [[SRC-3381 - Feng (1996)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
 - [[SRC-3384 - Unknown (1998)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
 - [[SRC-3395 - Hayslett (1998)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
-- [[SRC-3008 - Dapper (2002)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[bleeding-clotting-cancer]])
+- [[SRC-3008 - Dapper (2002)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[bleeding-clotting-cancer]]) — Supports Peat's incidental statement that whole blood viscosity peaks during ovulation, but did not measure estrogen, plasma volume, sodium, albumin, capillary leakage, preeclampsia, or blood pressure.
 - [[SRC-3393 - Burrell (2004)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
 - [[SRC-3396 - Ray (2006)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[edema-heart-failure-hypertension-sarcopenia]])
 
@@ -159,3 +184,9 @@ tags:
 #### [[water]] (¶35, `asserted_bare`)
 > Combined with a high protein diet, eating a little extra salt usually helps to correct a variety of problems involving edema, poor circulation, and high blood pressure.
 - *Attribution note:* Clinical generalization asserted in the same paragraph without separate citation.
+
+## Verification Search Log
+- `pubmed_search.py`: `("altered dietary salt" OR "salt" OR "sodium") AND ("pre-eclampsia" OR "preeclampsia") AND ("Cochrane Database Syst Rev"[ta] OR "meta-analysis"[pt])` → Retrieved Duley et al. (2005) Cochrane review on altered dietary salt in pregnancy.
+- `pubmed_search.py`: `("sodium reduction" OR "dietary sodium" OR "salt reduction") AND "blood pressure"[ti] AND ("meta-analysis"[pt] OR "Cochrane Database Syst Rev"[ta]) AND 2015:2026[dp]` → Retrieved Filippini et al. (2021, Circulation) and Huang et al. (2020, BMJ) RCT dose-response meta-analyses.
+- `pubmed_search.py`: `preeclampsia[ti] AND ("renin-angiotensin"[tiab] OR "plasma renin"[tiab]) AND (suppressed OR reduced OR lower) AND review[pt]` → Retrieved Saleh et al. (2016) and Kametas et al. (2022) showing suppressed RAAS in preeclampsia.
+- `pubmed_search.py`: `Ota[Author] AND "Antenatal dietary education and supplementation" AND "Cochrane Database Syst Rev"[ta]` → Retrieved Ota et al. (2015) Cochrane review showing high-protein supplementation increases SGA.

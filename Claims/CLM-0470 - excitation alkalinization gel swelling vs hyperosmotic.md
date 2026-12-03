@@ -4,18 +4,18 @@ claim_id: CLM-0470
 claim_tier: thesis
 claim_type: mechanistic
 biological_context: mammalian_general
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
-own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+verification_status: verified
+phenomenon_status: refuted
+mechanism_status: wrong_mechanism
+own_source_contradicts: contradicts_both
+own_source_contradiction_count: 1
+evidence_scope: human_rct_or_regulator
+confidence: high
+timing_vs_field: behind_or_outdated
 first_asserted_date: 1997–2007
 date_precision: date_range
-field_first_primary_year: null
-field_consensus_year: null
+field_first_primary_year: 1986
+field_consensus_year: 2003
 citation_rollup: mixed
 article_count: 7
 cited_source_count: 17
@@ -39,25 +39,48 @@ tags:
 - **Proposed Mechanism:** Electrical activation shifts cytoplasmic protein gels toward internal alkalinity (reinforced by pyruvate-to-lactate conversion consuming protons intracellularly), causing non-osmotic gel swelling that narrows capillaries and deepens hypoxia; hyperosmotic fluids withdraw water directly from swollen cells.
 - **First Asserted:** `1997–2007` (date_range) — Earliest Wayback verified in altitude-mortality (latest ref: 1999, copyright: 2006, Wayback: 2007-10-18); also asserted in 6 other article(s).
 - **Citation Status:** `mixed` (17 Peat-cited source(s) across 7 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `refuted` | **Mechanism Verdict:** `wrong_mechanism` | **Timing vs. Field:** `behind_or_outdated`
+- **Own Cited Source Contradicts Claim:** `contradicts_both` (`1` contradicting source(s)) — [SRC-0545] Endres et al. (1986, PMID 2421206) measured a small initial EXTRACELLULAR (not internal) alkaline shift during vagal nerve stimulation followed by metabolic acidification, and the same group's companion 1986 study (PMID 2880318) documented concentration-dependent INTRACELLULAR ACIDIFICATION during neuronal excitation—directly inverting both the phenomenon and mechanism of CLM-0470.
+
+## Verdict Analysis
+### Phenomenon
+Every core causal and clinical pillar of this unified thesis is refuted by primary neurophysiology, exercise/cancer biochemistry, and multicenter human clinical trials—even though two isolated background facts are real (inflammation increases tissue water/edema, hyperosmolar solutions osmotically shrink swollen cells, and cancer cells maintain an elevated intracellular pH relative to extracellular pH). First, neuronal electrical excitation and excitatory amino acids cause **intracellular ACIDIFICATION**—not internal alkalinization—as documented across brain physiology ([Chesler, 2003, Physiol Rev](https://pubmed.ncbi.nlm.nih.gov/14506304/)) and directly in Peat's own cited authors' 1986 studies, where electrical stimulation caused a small initial *extracellular* alkaline shift followed by acidification ([Endres et al., 1986, Neurosci Lett](https://pubmed.ncbi.nlm.nih.gov/2421206/)) and excitatory amino acids produced concentration-dependent *intracellular acidification* ([Endres et al., 1986, Neurosci Lett (motoneurons)](https://pubmed.ncbi.nlm.nih.gov/2880318/)). Second, hypoxic/exercising muscle and ischemic tissues experience **net intracellular acidosis**—not alkalinization—because proton generation from coupled non-mitochondrial ATP hydrolysis exceeds proton consumption by lactate dehydrogenase ([Robergs et al., 2004, Am J Physiol Regul Integr Comp Physiol](https://pubmed.ncbi.nlm.nih.gov/15308499/)). Third, Peat's clinical shock claim—that isotonic fluids worsen shock edema whereas hyperosmotic resuscitation is superior—was directly refuted by the North American Resuscitation Outcomes Consortium multicenter, randomized, blinded trial in 853 traumatic hypovolemic shock patients ([Bulger et al., 2011, Ann Surg](https://pubmed.ncbi.nlm.nih.gov/21178763/)): stopped early for futility and safety concerns, neither 7.5% hypertonic saline (73.0%) nor 7.5% hypertonic saline/6% dextran 70 (74.5%) improved 28-day survival over isotonic 0.9% saline (74.4%, P=0.91), and hypertonic fluids were associated with significantly higher mortality in non-transfused patients (12.2% and 10.0% vs 4.8%, P<0.01). Fourth, hyperosmotic fluid administration has no established clinical efficacy to restrain human tumor growth.
+
+### Proposed Mechanism
+Peat's biophysical mechanism is fundamentally incorrect. Vertebrate cell volume is governed by classical transmembrane osmotic equilibria and active/passive ion and organic-osmolyte transport (Na+,K+-ATPase, NKCC1, KCl cotransporters, volume-regulated anion channels, and aquaporins—regulatory volume decrease/increase), NOT non-osmotic cytoplasmic protein-gel alkaline swelling ([Hoffmann et al., 2009, Physiol Rev](https://pubmed.ncbi.nlm.nih.gov/19126758/)). Likewise, while cancer cells do maintain a constitutively elevated intracellular pH (pHi > pHe, 'reversed pH gradient') that promotes proliferation and invasion, this is NOT caused by pyruvate-to-lactate proton consumption or alkaline electrical fields—fermentative glycolysis generates excessive acid loads that cancer cells actively extrude via upregulated membrane proton transporters and carbonic anhydrases (NHE1, MCT1/4, V-ATPase, CAIX; [Webb et al., 2011, Nat Rev Cancer](https://pubmed.ncbi.nlm.nih.gov/21833026/); [Parks et al., 2013, Nat Rev Cancer](https://pubmed.ncbi.nlm.nih.gov/23969692/)). Finally, nanometer-scale axonal mechanical transients during action potentials reflect rapid membrane Ca2+/Na+ exchange or electrostriction ([Tasaki, 1999, Jpn J Physiol](https://pubmed.ncbi.nlm.nih.gov/10393347/)), not sustained alkaline gel swelling.
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `1986` | **Mainstream / Regulatory Consensus:** `2003`
+
+Excitation-induced intracellular acidification was directly documented by Peat's own cited group in 1986 ([Endres et al., 1986, Neurosci Lett (motoneurons)](https://pubmed.ncbi.nlm.nih.gov/2880318/)) and synthesized as mainstream consensus in 2003 ([Chesler, 2003, Physiol Rev](https://pubmed.ncbi.nlm.nih.gov/14506304/)), while glycolytic/ATP-hydrolysis intracellular acidosis was clarified in 2004 ([Robergs et al., 2004, Am J Physiol Regul Integr Comp Physiol](https://pubmed.ncbi.nlm.nih.gov/15308499/))—all predating Peat's earliest verified Wayback date (2007-10-18; date range 1997–2007). Subsequent cell-volume reviews ([Hoffmann et al., 2009, Physiol Rev](https://pubmed.ncbi.nlm.nih.gov/19126758/)), cancer proton-transporter syntheses ([Webb et al., 2011, Nat Rev Cancer](https://pubmed.ncbi.nlm.nih.gov/21833026/)), and the ROC shock RCT ([Bulger et al., 2011, Ann Surg](https://pubmed.ncbi.nlm.nih.gov/21178763/)) further confirmed the thesis was superseded and refuted.
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Endres et al., 1986, Neurosci Lett](https://pubmed.ncbi.nlm.nih.gov/2421206/) (PMID:2421206, DOI:10.1016/0304-3940(86)90100-x) — `primary_literature` / `refutes_phenomenon`: Peat's own cited source: measured EXTRACELLULAR (not internal) pH during rat vagus nerve stimulation, finding a small transient extracellular alkaline shift followed by prolonged acidification.
+- [Endres et al., 1986, Neurosci Lett (motoneurons)](https://pubmed.ncbi.nlm.nih.gov/2880318/) (PMID:2880318, DOI:10.1016/0304-3940(86)90617-8) — `primary_literature` / `refutes_mechanism`: Companion 1986 study by the same authors proving excitatory amino acids cause concentration-dependent INTRACELLULAR ACIDIFICATION in frog spinal motoneurons.
+- [Tasaki, 1999, Jpn J Physiol](https://pubmed.ncbi.nlm.nih.gov/10393347/) (PMID:10393347, DOI:10.2170/jjphysiol.49.125) — `systematic_review_or_meta` / `context`: Peat's cited nerve-swelling review attributing transient axonal swelling to Ca2+-Na+ exchange in the cortical ectoplasm rather than intracellular alkalinization.
+- [Chesler, 2003, Physiol Rev](https://pubmed.ncbi.nlm.nih.gov/14506304/) (PMID:14506304, DOI:10.1152/physrev.00010.2003) — `systematic_review_or_meta` / `refutes_mechanism`: Authoritative Physiological Reviews synthesis establishing that electrical/synaptic activity acidifies neuronal cytoplasm while regulated by Na+/H+ and HCO3- transporters.
+- [Robergs et al., 2004, Am J Physiol Regul Integr Comp Physiol](https://pubmed.ncbi.nlm.nih.gov/15308499/) (PMID:15308499, DOI:10.1152/ajpregu.00114.2004) — `systematic_review_or_meta` / `refutes_mechanism`: Demonstrates that while LDH consumes a proton per pyruvate reduced to lactate, coupled non-mitochondrial ATP hydrolysis produces net intracellular metabolic acidosis during intense glycolytic work.
+- [Hoffmann et al., 2009, Physiol Rev](https://pubmed.ncbi.nlm.nih.gov/19126758/) (PMID:19126758, DOI:10.1152/physrev.00037.2007) — `systematic_review_or_meta` / `refutes_mechanism`: Comprehensive Physiological Reviews synthesis establishing transmembrane ion/osmolyte transport (not alkaline gel phase transitions) as the basis of vertebrate cell volume regulation.
+- [Bulger et al., 2011, Ann Surg](https://pubmed.ncbi.nlm.nih.gov/21178763/) (PMID:21178763, DOI:10.1097/SLA.0b013e3181fcdb22) — `primary_literature` / `refutes_phenomenon`: Multicenter randomized blinded shock trial (n=853) stopped early for futility/safety: hypertonic saline and hypertonic saline-dextran failed to improve 28-day survival over isotonic 0.9% saline (P=0.91).
+- [Webb et al., 2011, Nat Rev Cancer](https://pubmed.ncbi.nlm.nih.gov/21833026/) (PMID:21833026, DOI:10.1038/nrc3110) — `systematic_review_or_meta` / `qualifies_phenomenon`: Documents the real 'reversed pH gradient' (higher pHi than pHe) in cancer cells, proving it is actively maintained by plasma-membrane ion/proton extruders rather than LDH alkalinization.
+- [Parks et al., 2013, Nat Rev Cancer](https://pubmed.ncbi.nlm.nih.gov/23969692/) (PMID:23969692, DOI:10.1038/nrc3579) — `systematic_review_or_meta` / `refutes_mechanism`: Reviews how glycolytic cancer cells must upregulate MCTs, NHE1, V-ATPase, and carbonic anhydrases to expel excess lactic/carbonic acid loads.
 
 ## Peat's Cited Sources
 - [[SRC-0552 - Harguindey (1977)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cancer-disorder-energy]])
 - [[SRC-0555 - Mazzoni (1990)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cancer-disorder-energy]])
 - [[SRC-3315 - Somponpun (2004)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[water]])
-- [[SRC-0553 - Havard (2011)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cancer-disorder-energy]])
-- [[SRC-0554 - Hirschhaeuser (2011)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[cancer-disorder-energy]])
-- [[SRC-0549 - Weiss (1951)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cancer-disorder-energy]])
-- [[SRC-0546 - Tasaki (1980)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cancer-disorder-energy]])
+- [[SRC-0553 - Havard (2011)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[cancer-disorder-energy]])
+- [[SRC-0554 - Hirschhaeuser (2011)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[cancer-disorder-energy]])
+- [[SRC-0549 - Weiss (1951)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[cancer-disorder-energy]]) — Only bibliographic metadata and title are available via PubMed/PMC (scanned 1951 JCI article without digitized abstract or XML text), so fidelity cannot be verified beyond the title indicating a quantitative skin-water/chemical-inflammation relationship.
+- [[SRC-0546 - Tasaki (1980)]] (`explicitly_cited`, retrieval: `unretrievable`, fidelity: `unretrievable`, in [[cancer-disorder-energy]]) — No 1980 paper by Tasaki and Byrne exists in PubMed or web literature; Peat's inline reference conflates Tasaki & Iwasa (1980, e.g. PMID 7265561) with Tasaki & Byrne (1982–1992, e.g. PMID 1445300).
 - [[SRC-0551 - Tranum-Jensen (1981)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cancer-disorder-energy]])
-- [[SRC-0545 - Endres (1986)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cancer-disorder-energy]])
-- [[SRC-0547 - Tasaki (1988)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cancer-disorder-energy]])
+- [[SRC-0545 - Endres (1986)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `contradicts/both`, in [[cancer-disorder-energy]]) — Direct own-source contradiction on both phenomenon and mechanism: Peat cites Endres et al. (1986) inline in cancer-disorder-energy (p0) for 'The electrical activation of a nerve causes a quick shift towards internal alkalinity (Endres, et al., 1986).' In fact, Endres et al. (1986, PMID 2421206) recorded a small initial EXTRACELLULAR (not internal) alkaline shift followed by prolonged acidification in rat vagus nerve, and the same authors' companion 1986 paper measuring intracellular pH during excitation (PMID 2880318) documented intracellular ACIDIFICATION rather than internal alkalinity.
+- [[SRC-0547 - Tasaki (1988)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[cancer-disorder-energy]]) — Supports the narrow observation in cancer-disorder-energy (p0) that excited neurons transiently swell and inhibited neurons shrink during IPSPs, but Peat extrapolates rapid synaptic mechanical transients in bullfrog olfactory bulb into intracellular alkalinization, pyruvate-to-lactate proton-consumption swelling, vascular hypoxia, shock edema, and cancer growth control.
 - [[SRC-3314 - Oberleithner (1991)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[water]])
 - [[SRC-3311 - Inoue (1992)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[water]])
-- [[SRC-0548 - Tasaki (1999)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cancer-disorder-energy]])
+- [[SRC-0548 - Tasaki (1999)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[cancer-disorder-energy]]) — Supports transient excitation-coupled nerve swelling and anionic cortical-gel phase transitions driven by Ca2+-Na+ exchange, but Peat extrapolates this axonal biophysics to pH-alkaline gel swelling, lactate-driven edema, capillary compression, and hyperosmotic anticancer therapy—none of which Tasaki (1999) investigates.
 - [[SRC-3312 - Isobe (1999)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[water]])
-- [[SRC-0550 - Tasaki (2002)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cancer-disorder-energy]])
+- [[SRC-0550 - Tasaki (2002)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[cancer-disorder-energy]]) — Supports Peat's specific observation that weak electric currents displace swelling/shrinking phase boundaries in synthetic polyacrylate gels (governed by Ca2+/Na+ exchange), but Peat extrapolates an axonal polymer-gel model to stress/inflammation edema, intracellular alkalinization, shock fluid osmolarity, and tumor restraint.
 - [[SRC-3313 - Lee (2003)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[water]])
 - [[SRC-3578 - Alfonso (2005)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[leakiness]])
 
@@ -155,3 +178,8 @@ tags:
 > One of progesterone's fundamental actions is to cause estrogen "receptors" to disintegrate; hypertonicity has this effect in some situations. Estrogen's effects are largely produced by increased tissue hydration.
 - *Local mechanism phrasing:* Hypertonic dehydration reverses estrogen-induced tissue hydration and destabilizes estrogen receptors.
 - *Attribution note:* Supported in bibliography by Somponpun et al. (2004, ref 66, hyperosmotic modulation of ER-beta mRNA in rat hypothalamic neurons).
+
+## Verification Search Log
+- `pubmed_search.py`: `(Chesler M[Author] AND 2003[PDAT] AND "Regulation and modulation of pH in the brain") OR (Webb BA[Author] AND 2011[PDAT] AND "Dysregulated pH")` → Retrieved Chesler (2003, Physiol Rev, PMID 14506304) and Webb et al. (2011, Nat Rev Cancer, PMID 21833026).
+- `pubmed_search.py`: `(Robergs[Author] AND 2004[PDAT] AND "Biochemistry of exercise-induced metabolic acidosis") OR (Parks SK[Author] AND 2013[PDAT] AND "Disrupting proton dynamics")` → Retrieved Robergs et al. (2004, PMID 15308499) and Parks et al. (2013, Nat Rev Cancer, PMID 23969692).
+- `pubmed_search.py`: `(Hoffmann EK[Author] AND 2009[PDAT] AND "Physiology of cell volume regulation") OR (Bulger EM[Author] AND 2011[PDAT] AND "Out-of-hospital hypertonic resuscitation")` → Retrieved Hoffmann et al. (2009, Physiol Rev, PMID 19126758) and Bulger et al. (2011, Ann Surg, PMID 21178763).

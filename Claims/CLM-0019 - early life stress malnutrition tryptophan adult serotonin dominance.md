@@ -4,18 +4,18 @@ claim_id: CLM-0019
 claim_tier: thesis
 claim_type: physiological
 biological_context: mammalian_general
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
+verification_status: verified
+phenomenon_status: partially_confirmed
+mechanism_status: partially_right
+own_source_contradicts: "no"
 own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+evidence_scope: human_observational
+confidence: high
+timing_vs_field: divergent_no_consensus
 first_asserted_date: 2000–2006
 date_precision: date_range
-field_first_primary_year: null
-field_consensus_year: null
+field_first_primary_year: 1976
+field_consensus_year: 2017
 citation_rollup: mixed
 article_count: 5
 cited_source_count: 25
@@ -37,23 +37,44 @@ tags:
 - **Proposed Mechanism:** Early-life adversity or tryptophan excess durably upregulates tryptophan-to-serotonin conversion and modifies neuroendocrine pituitary regulation.
 - **First Asserted:** `2000–2006` (date_range) — Earliest Wayback verified in breastcancer (latest ref: 2001, copyright: 2006, Wayback: 2006-06-07); also asserted in 4 other article(s).
 - **Citation Status:** `mixed` (25 Peat-cited source(s) across 5 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `partially_right` | **Timing vs. Field:** `divergent_no_consensus`
+- **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
+
+## Verdict Analysis
+### Phenomenon
+Developmental neurobiology strongly confirms that prenatal and early-life stress (ELS), maltreatment, social isolation, and early malnutrition cause enduring alterations in neuroendocrine (HPA/pituitary) regulation, anxiety, and stress susceptibility into adulthood—but does NOT support Peat's claims of uniform lifelong 'serotonin dominance' or excess prenatal tryptophan causing human cancer. Confirmed developmental programming: across both rodent models and human cohorts, early-life adversity durably reduces hippocampal volume, sensitizes the amygdala, impairs prefrontal regulation, alters HPA-axis stress reactivity, and elevates adult risk of anxiety, depression, cognitive impairment, and stress vulnerability ([Lee & Jung, 2024, Neural Regen Res](https://pubmed.ncbi.nlm.nih.gov/37488887/); [Jamil et al., 2025, Prog Brain Res](https://pubmed.ncbi.nlm.nih.gov/40222792/)). Unsupported / contradicted extensions: (1) Rather than uniform whole-brain serotonin overactivation, ELS induces complex, circuit- and receptor-specific remodeling across serotonin, dopamine, norepinephrine, and SERT/epigenetic pathways ([Houwing et al., 2017, Front Cell Neurosci](https://pubmed.ncbi.nlm.nih.gov/28491024/); [Jamil et al., 2025, Prog Brain Res](https://pubmed.ncbi.nlm.nih.gov/40222792/)). Notably, Peat's own cited shock study found DECREASED presynaptic 5-HT release and uptake in the hypothalamus alongside hippocampal increases ([Edwards et al., 1992, Neuropharmacology](https://pubmed.ncbi.nlm.nih.gov/1387924/)), and his cited rat social-separation study showed that chronic imipramine (a serotonin/norepinephrine reuptake inhibitor antidepressant) PREVENTED separation-induced anxiety and raphe-hippocampal 5-HT turnover ([dos Santos et al., 2010, J Psychopharmacol](https://pubmed.ncbi.nlm.nih.gov/19939879/)). (2) The link between prenatal tryptophan excess and adult cancer rests solely on an unreplicated 1999 rat gavage experiment using massive maternal L-tryptophan doses (200 mg/kg/day), which reported pituitary prolactinomas (62%) and mammary adenomas (49%) in aged 665-day female rat offspring alongside elevated hypothalamic 5-HT, serum prolactin, and—notably—elevated serum PROGESTERONE ([Santana et al., 1999, Hum Reprod](https://pubmed.ncbi.nlm.nih.gov/10438443/)); no human epidemiology links maternal dietary tryptophan or developmental serotonin excess to adult cancer.
+
+### Proposed Mechanism
+Peat is partially right that early-life adversity durably modifies neuroendocrine pituitary-HPA axis programming and alters serotonergic neurodevelopment ([Lee & Jung, 2024, Neural Regen Res](https://pubmed.ncbi.nlm.nih.gov/37488887/); [Jamil et al., 2025, Prog Brain Res](https://pubmed.ncbi.nlm.nih.gov/40222792/)). However, modern translational neuroscience does not attribute these adult outcomes to a persistent global upregulation of tryptophan-to-serotonin conversion causing lifelong 'serotonin dominance'; instead, ELS operates through epigenetic glucocorticoid-receptor/CRH programming of the HPA axis, chronic neuroinflammation, neurotrophic-factor depletion, structural limbic-prefrontal remodeling, and bidirectional, region-specific changes in SERT, 5-HT receptor subtypes, dopamine, and norepinephrine ([Houwing et al., 2017, Front Cell Neurosci](https://pubmed.ncbi.nlm.nih.gov/28491024/); [Lee & Jung, 2024, Neural Regen Res](https://pubmed.ncbi.nlm.nih.gov/37488887/); [Edwards et al., 1992, Neuropharmacology](https://pubmed.ncbi.nlm.nih.gov/1387924/)).
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `1976` | **Mainstream / Regulatory Consensus:** `2017`
+
+Behavioral effects of social isolation ([Malick & Barnett, 1976, Pharmacol Biochem Behav](https://pubmed.ncbi.nlm.nih.gov/136664/)), adult learned-helplessness 5-HT release ([Edwards et al., 1992, Neuropharmacology](https://pubmed.ncbi.nlm.nih.gov/1387924/)), and the single rat gestational tryptophan tumor report ([Santana et al., 1999, Hum Reprod](https://pubmed.ncbi.nlm.nih.gov/10438443/)) all predated Peat's 2000-2006 assertions (earliest Wayback 2006-06-07). While early-life stress programming of adult HPA reactivity and affective vulnerability became mainstream neurobiology, Peat's overarching unification around lifelong 'serotonin dominance' causing adult human cancer remains a divergent, unaccepted hypothesis.
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Malick & Barnett, 1976, Pharmacol Biochem Behav](https://pubmed.ncbi.nlm.nih.gov/136664/) (PMID:136664, DOI:10.1016/0091-3057(76)90288-4) — `primary_literature` / `establishes_timeline`: Early 1976 study of mouse social-isolation fighting antagonized by 5-HT blockers.
+- [Edwards et al., 1992, Neuropharmacology](https://pubmed.ncbi.nlm.nih.gov/1387924/) (PMID:1387924, DOI:10.1016/0028-3908(92)90063-u) — `primary_literature` / `refutes_mechanism`: Peat's own cited paper: found DECREASED presynaptic 5-HT release and uptake in the hypothalamus alongside hippocampal increases in adult learned-helpless rats.
+- [Santana et al., 1999, Hum Reprod](https://pubmed.ncbi.nlm.nih.gov/10438443/) (PMID:10438443, DOI:10.1093/humrep/14.8.2155) — `primary_literature` / `qualifies_phenomenon`: Isolated rat study (200 mg/kg/d gestational tryptophan gavage) reporting aged-offspring pituitary prolactinomas (62%) and mammary adenomas (49%) alongside elevated hypothalamic 5-HT, prolactin, and progesterone; never replicated in humans.
+- [dos Santos et al., 2010, J Psychopharmacol](https://pubmed.ncbi.nlm.nih.gov/19939879/) (PMID:19939879, DOI:10.1177/0269881109106954) — `primary_literature` / `qualifies_phenomenon`: Peat's own cited paper: 14-day rat social separation raised anxiety and raphe-hippocampal 5-HT turnover, which was completely prevented by the antidepressant imipramine.
+- [Houwing et al., 2017, Front Cell Neurosci](https://pubmed.ncbi.nlm.nih.gov/28491024/) (PMID:28491024, DOI:10.3389/fncel.2017.00117) — `primary_literature` / `refutes_mechanism`: Reviews translational SERT x ELS interactions, showing nuanced transcriptional/epigenetic remodeling and inconsistent rodent affective phenotypes rather than simple lifelong 5-HT excess.
+- [Lee & Jung, 2024, Neural Regen Res](https://pubmed.ncbi.nlm.nih.gov/37488887/) (PMID:37488887, DOI:10.4103/1673-5374.377587) — `primary_literature` / `qualifies_phenomenon`: Reviews rodent ELS neuroendocrine programming involving HPA axis, neuroinflammation, neurotrophin loss, and combined NE, DA, and 5-HT dysregulation.
+- [Jamil et al., 2025, Prog Brain Res](https://pubmed.ncbi.nlm.nih.gov/40222792/) (PMID:40222792, DOI:10.1016/bs.pbr.2025.01.004) — `primary_literature` / `supports_phenomenon`: Review confirming enduring effects of human and animal early-life stress on hippocampal/amygdala/PFC development, HPA reactivity, anxiety, depression, and multi-neurotransmitter remodeling.
 
 ## Peat's Cited Sources
 - [[SRC-4159 - K (1975)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[intelligence]])
-- [[SRC-0076 - Malick (1976)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[intelligence]])
+- [[SRC-0076 - Malick (1976)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[intelligence]]) — Supports serotonergic involvement in 4-week social-isolation-induced fighting in male mice (explicitly cited in serotonin-disease-aging-inflammation p18), but does not test prenatal/early-life developmental programming, persistent adult upregulation of tryptophan-to-5-HT conversion, pituitary changes, or cancer.
 - [[SRC-0136 - Miller (1977)]] (`bibliography_inferred`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[tryptophan-serotonin-aging]]) — Only bibliographic metadata and MeSH terms are available in PubMed (PMID 922513), OpenAlex, and publisher search results; without an abstract or full text, citation fidelity cannot be scored.
-- [[SRC-0137 - Miller (1977)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
-- [[SRC-0137 - Miller (1977)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[ms]])
+- [[SRC-0137 - Miller (1977)]] (`bibliography_inferred`, retrieval: `metadata_only`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
+- [[SRC-0137 - Miller (1977)]] (`bibliography_inferred`, retrieval: `metadata_only`, fidelity: `pending`, in [[ms]])
 - [[SRC-0149 - Segall (1978)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `tangential`, in [[tryptophan-serotonin-aging]]) — Examined pituitary structural alterations caused by growth-arresting tryptophan deficiency, caloric restriction, and PCPA during development—not early-life excess tryptophan, stress, or persistent activation of tryptophan-to-serotonin conversion in adulthood.
 - [[SRC-4155 - Irwin (1981)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[intelligence]])
 - [[SRC-4161 - Madsen (1984)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[intelligence]])
 - [[SRC-0123 - Hern (1986)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
 - [[SRC-4156 - Cook (1990)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[intelligence]])
-- [[SRC-0017 - Edwards (1992)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[intelligence]])
-- [[SRC-0018 - Edwards (1992)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[intelligence]])
-- [[SRC-0019 - Petty (1994)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[intelligence]])
+- [[SRC-0017 - Edwards (1992)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[intelligence]]) — Supports elevated hippocampal presynaptic 5-HT release in adult rats developing learned helplessness after uncontrollable shock, but Peat omits the paper's opposite finding of significantly DECREASED hypothalamic 5-HT release/uptake and extrapolates acute adult shock in rats to prenatal/early-life developmental serotonin programming, pituitary dysfunction, and adult cancer.
+- [[SRC-0018 - Edwards (1992)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[intelligence]]) — Supports increased hippocampal 5-HT release in an acute adult rat learned-helplessness model, but does not test prenatal/early-life stress, social isolation, malnutrition, tryptophan excess, durable adult enzymatic upregulation, pituitary alteration, or cancer.
+- [[SRC-0019 - Petty (1994)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[intelligence]]) — Supports acute stress-evoked cortical 5-HT excess in adult rat learned helplessness, but does not investigate prenatal or early-life adversity, tryptophan-to-serotonin enzyme programming into adulthood, altered pituitary regulation, or cancer.
 - [[SRC-4160 - Kamoun (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[intelligence]])
 - [[SRC-0131 - Manjarrez (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
 - [[SRC-0109 - Chen (1997)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[tryptophan-serotonin-aging]])
@@ -63,11 +84,11 @@ tags:
 - [[SRC-1637 - Santana (1999)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[breastcancer]])
 - [[SRC-4152 - Heidbreder (2000)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[intelligence]])
 - [[SRC-4154 - Buhot (2000)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[intelligence]])
-- [[SRC-4158 - Unknown (2000)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[intelligence]])
-- [[SRC-0076 - Malick (1976)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
+- [[SRC-4158 - Unknown (2000)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[intelligence]])
+- [[SRC-0076 - Malick (1976)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[serotonin-disease-aging-inflammation]]) — Supports serotonergic involvement in 4-week social-isolation-induced fighting in male mice (explicitly cited in serotonin-disease-aging-inflammation p18), but does not test prenatal/early-life developmental programming, persistent adult upregulation of tryptophan-to-5-HT conversion, pituitary changes, or cancer.
 - [[SRC-0072 - Knott (1977)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `tangential`, in [[serotonin-disease-aging-inflammation]]) — Investigates acute minutes-scale disturbance stress (12-min peak) when transferring 24-h fasted adult rats from group cages to individual cages; it does not examine early-life social isolation, chronic anxiety, aggression, depression, or organic disease.
-- [[SRC-0077 - Malick (1979)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
-- [[SRC-0086 - dos Santos (2010)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[serotonin-disease-aging-inflammation]])
+- [[SRC-0077 - Malick (1979)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[serotonin-disease-aging-inflammation]]) — Supports selective antagonism of mouse isolation-induced aggression by antiserotonergic drugs, but omits that antidepressants, neuroleptics, anticholinergics, and antihistamines were equally selective; does not show lifelong developmental serotonin dominance, pituitary dysfunction, or cancer.
+- [[SRC-0086 - dos Santos (2010)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[serotonin-disease-aging-inflammation]]) — Supports that 14-day social separation increases anxiety and median raphe-hippocampal 5-HT turnover in male rats, but studied subchronic adult separation (prevented by chronic imipramine, a 5-HT/NE reuptake inhibitor) rather than persistent prenatal/early-life programming, pituitary alteration, or adult cancer.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
@@ -142,3 +163,7 @@ tags:
 ## Related Claims
 - `upstream_of` → [[CLM-0267 - protein deficiency malnutrition inflammation serotonin dominance]] (Persistent serotonin dominance diverts tryptophan away from its non-serotonergic functions.)
 - ← `related_to` [[CLM-0114 - increased serotonin aggressive behavior animals]] (Connects serotonin-associated animal aggression with altered serotonergic activity and aggression following early-life social isolation.)
+
+## Verification Search Log
+- `pubmed_search.py`: `("early life stress"[Title] OR "maternal separation"[Title] OR "prenatal stress"[Title]) AND serotonin[Title/Abstract] AND (review[pt] OR "systematic review"[pt])` → Retrieved Jamil et al. 2025 (PMID 40222792), Lee & Jung 2024 (PMID 37488887), and Houwing et al. 2017 (PMID 28491024).
+- `pubmed_search.py`: `(Santana[Author] AND 1999[dp] AND tryptophan AND tumors) OR ("prenatal" AND tryptophan[Title] AND cancer[Title/Abstract])` → Retrieved Santana et al. 1999 Hum Reprod (PMID 10438443) on gestational tryptophan gavage in rats.

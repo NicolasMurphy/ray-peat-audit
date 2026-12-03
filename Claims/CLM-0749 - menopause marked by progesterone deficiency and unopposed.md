@@ -4,18 +4,18 @@ claim_id: CLM-0749
 claim_tier: thesis
 claim_type: physiological
 biological_context: human_clinical
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
-own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+verification_status: verified
+phenomenon_status: partially_confirmed
+mechanism_status: wrong_mechanism
+own_source_contradicts: contradicts_both
+own_source_contradiction_count: 2
+evidence_scope: human_rct_or_regulator
+confidence: high
+timing_vs_field: divergent_no_consensus
 first_asserted_date: 1993–2007
 date_precision: date_range
-field_first_primary_year: null
-field_consensus_year: null
+field_first_primary_year: 1981
+field_consensus_year: 2015
 citation_rollup: mixed
 article_count: 7
 cited_source_count: 23
@@ -39,32 +39,59 @@ tags:
 - **Proposed Mechanism:** Abundant progesterone keeps tissue estrogen low by displacing estrogen and inactivating estrogen receptors; when progesterone declines in menopause and aging, tissues retain and concentrate estrogen 20- to 30-fold above plasma even when serum estrogen is low.
 - **First Asserted:** `1993–2007` (date_range) — Earliest Wayback verified in autonomic-systems (latest ref: none, copyright: 2006, Wayback: 2007-12-29); also asserted in 6 other article(s).
 - **Citation Status:** `mixed` (23 Peat-cited source(s) across 7 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `wrong_mechanism` | **Timing vs. Field:** `divergent_no_consensus`
+- **Own Cited Source Contradicts Claim:** `contradicts_both` (`2` contradicting source(s)) — [SRC-1673] (Akerlund et al., 1981, Contraception, PMID 7273763) contradicts Peat's mechanism by showing postmenopausal myometrial progesterone was NOT significantly lower than in fertile women in any cycle phase. [SRC-3182] (Øverlie et al., 2002, Maturitas, PMID 11809345) contradicts both phenomenon and mechanism by showing low estradiol/high FSH predicted premenopausal hot flushes, declining E2/rising FSH marked first-year postmenopausal onset, and high androgens predicted recovery—without even measuring progesterone.
+
+## Verdict Analysis
+### Phenomenon
+Two specific empirical sub-claims within this thesis are genuine, but Peat's overarching conclusion—that menopause is NOT a state of estrogen deficiency and instead represents prolonged functional estrogen excess driving menopausal symptoms—is decisively refuted by longitudinal human endocrinology and clinical trials. On the confirmed side: (1) during PERIMENOPAUSE (the transitional years preceding the final menstrual period), luteal progesterone falls earlier while estradiol fluctuates erratically and can surge transiently in luteal-out-of-phase cycles ([Prior & Hitchcock, 2011, Front Biosci (Schol Ed)](https://pubmed.ncbi.nlm.nih.gov/21196391/); [Santoro et al., 2021, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/33095879/)); and (2) tissue-to-plasma estradiol ratios of 20- to 50-fold can indeed be measured in postmenopausal uterine tissues independently of serum levels ([Akerlund et al., 1981, Contraception](https://pubmed.ncbi.nlm.nih.gov/7273763/); [Vermeulen-Meiners et al., 1984, J Steroid Biochem](https://pubmed.ncbi.nlm.nih.gov/6513559/)). However, the core thesis that established menopause is a state of functional estrogen excess rather than estrogen deficiency is squarely refuted: (a) In the landmark SWAN cohort (n=3,302; [Randolph et al., 2011, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/21159842/)), serum estradiol falls steeply starting ~2 years before the final menstrual period (FMP) and stabilizes at low postmenopausal levels by ~2 years after FMP; (b) [Vermeulen-Meiners et al., 1984, J Steroid Biochem](https://pubmed.ncbi.nlm.nih.gov/6513559/)—one of Peat's own cited papers—explicitly found that postmenopausal endometria with 50-fold tissue/plasma E2 ratios were histologically ATROPHIC ('These tissue levels do not lead to histological effects'), directly negating 'functional estrogen excess'; (c) Peat's own cited longitudinal study of hot flushes ([Øverlie et al., 2002, Maturitas](https://pubmed.ncbi.nlm.nih.gov/11809345/)) found LOW estradiol and high FSH associated with premenopausal vasomotor complaints and DECLINING estradiol accompanying first-year postmenopausal onset (without measuring progesterone); and (d) Systemic and local estrogen replacement—not progesterone alone—is the gold-standard, Endocrine Society–recommended treatment for vasomotor symptoms and genitourinary syndrome of menopause ([Stuenkel et al., 2015, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/26444994/); [Crandall et al., 2023, JAMA](https://pubmed.ncbi.nlm.nih.gov/36749328/)).
+
+### Proposed Mechanism
+Peat's proposed mechanism—that progesterone normally displaces estrogen from tissues and that postmenopausal progesterone disappearance causes tissues to concentrate and functionally retain excess estrogen—is contradicted by both tissue-steroid endocrinology and hypothalamic thermoregulatory neuroscience. First, Peat's own cited myometrial study ([Akerlund et al., 1981, Contraception](https://pubmed.ncbi.nlm.nih.gov/7273763/)) explicitly reported that postmenopausal myometrial tissue progesterone was NOT significantly lower than in fertile women in ANY menstrual cycle phase (and likewise concentrated up to 23.7-fold above plasma), directly undercutting progesterone disappearance as the driver of postmenopausal tissue E2 binding. Second, local postmenopausal estrogen concentrations in adipose, breast, bone, and uterine tissues reflect extragonadal intracrine/paracrine aromatization of adrenal C19 androgens (via local aromatase) and saturable binding ([Nelson & Bulun, 2001, J Am Acad Dermatol](https://pubmed.ncbi.nlm.nih.gov/11511861/); [Simpson, 2003, J Steroid Biochem Mol Biol](https://pubmed.ncbi.nlm.nih.gov/14623515/)), which fails to prevent endometrial atrophy ([Vermeulen-Meiners et al., 1984, J Steroid Biochem](https://pubmed.ncbi.nlm.nih.gov/6513559/)). Third, menopausal hot flashes are driven by ESTROGEN WITHDRAWAL disinhibiting hypothalamic kisspeptin/neurokinin B/dynorphin (KNDy) neurons, which signal via neurokinin-3 receptors (NK3R) in the median preoptic nucleus to trigger episodic cutaneous vasodilation—a mechanism confirmed by both KNDy/NK3R ablation experiments and the clinical efficacy of estrogen and NK3R antagonists ([Mittelman-Smith et al., 2012, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/23150555/); [Rance et al., 2013, Front Neuroendocrinol](https://pubmed.ncbi.nlm.nih.gov/23872331/); [Krajewski-Hall et al., 2019, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/30753503/); [Crandall et al., 2023, JAMA](https://pubmed.ncbi.nlm.nih.gov/36749328/)).
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `1981` | **Mainstream / Regulatory Consensus:** `2015`
+
+Although high postmenopausal tissue-to-plasma estradiol ratios ([Akerlund et al., 1981, Contraception](https://pubmed.ncbi.nlm.nih.gov/7273763/); [Vermeulen-Meiners et al., 1984, J Steroid Biochem](https://pubmed.ncbi.nlm.nih.gov/6513559/)) and perimenopausal progesterone decline ([Prior & Hitchcock, 2011, Front Biosci (Schol Ed)](https://pubmed.ncbi.nlm.nih.gov/21196391/)) are established observations, Peat's overarching 1993–2007 thesis that menopause itself is NOT estrogen deficiency and instead represents prolonged functional estrogen excess driving menopausal symptoms remains an idiosyncratic hypothesis contradicted by SWAN trajectories, KNDy neurobiology, and Endocrine Society clinical consensus ([Randolph et al., 2011, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/21159842/); [Stuenkel et al., 2015, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/26444994/)).
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Akerlund et al., 1981, Contraception](https://pubmed.ncbi.nlm.nih.gov/7273763/) (PMID:7273763, DOI:10.1016/0010-7824(81)90033-0) — `primary_literature` / `refutes_mechanism`: Peat's own cited paper: confirmed high tissue/plasma E2 ratio (up to 20.36) but found postmenopausal myometrial progesterone did NOT decline significantly vs fertile women in any cycle phase.
+- [Vermeulen-Meiners et al., 1984, J Steroid Biochem](https://pubmed.ncbi.nlm.nih.gov/6513559/) (PMID:6513559, DOI:10.1016/0022-4731(84)90338-8) — `primary_literature` / `refutes_phenomenon`: Showed 50-fold tissue/plasma E2 ratio in normal postmenopausal endometria that were histologically ATROPHIC ('do not lead to histological effects').
+- [Nelson & Bulun, 2001, J Am Acad Dermatol](https://pubmed.ncbi.nlm.nih.gov/11511861/) (PMID:11511861, DOI:10.1067/mjd.2001.117432) — `primary_literature` / `refutes_mechanism`: Reviews extragonadal aromatase conversion of C19 androgens into local paracrine/intracrine estrogen.
+- [Øverlie et al., 2002, Maturitas](https://pubmed.ncbi.nlm.nih.gov/11809345/) (PMID:11809345, DOI:10.1016/s0378-5122(01)00256-0) — `primary_literature` / `refutes_phenomenon`: Peat's own cited longitudinal study: linked low E2/high FSH to premenopausal hot flushes and declining E2 to first-year postmenopausal onset; did not measure progesterone.
+- [Simpson, 2003, J Steroid Biochem Mol Biol](https://pubmed.ncbi.nlm.nih.gov/14623515/) (PMID:14623515, DOI:10.1016/s0960-0760(03)00360-1) — `primary_literature` / `refutes_mechanism`: Establishes extragonadal aromatase in adipose, bone, and breast as the source of local postmenopausal estrogen.
+- [Randolph et al., 2011, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/21159842/) (PMID:21159842, DOI:10.1210/jc.2010-1746) — `primary_literature` / `refutes_phenomenon`: Landmark SWAN cohort (n=3,302) proving steep serum E2 decline starting 2 years before FMP to stable low postmenopausal levels.
+- [Prior & Hitchcock, 2011, Front Biosci (Schol Ed)](https://pubmed.ncbi.nlm.nih.gov/21196391/) (PMID:21196391, DOI:10.2741/s166) — `primary_literature` / `supports_phenomenon`: Peat's own cited review confirming declining progesterone and erratic/LOOP estradiol surges specifically during PERIMENOPAUSE.
+- [Mittelman-Smith et al., 2012, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/23150555/) (PMID:23150555, DOI:10.1073/pnas.1211517109) — `primary_literature` / `refutes_mechanism`: Demonstrated hypothalamic KNDy neurons mediate estrogen modulation of cutaneous vasodilation and core temperature.
+- [Rance et al., 2013, Front Neuroendocrinol](https://pubmed.ncbi.nlm.nih.gov/23872331/) (PMID:23872331, DOI:10.1016/j.yfrne.2013.07.003) — `primary_literature` / `refutes_mechanism`: Established KNDy/NK3R estrogen-withdrawal model of menopausal hot flushes.
+- [Stuenkel et al., 2015, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/26444994/) (PMID:26444994, DOI:10.1210/jc.2015-2236) — `regulator_document` / `refutes_phenomenon`: Endocrine Society Clinical Practice Guideline affirming estrogen-based MHT as most effective therapy for menopausal vasomotor and genitourinary deficiency symptoms.
+- [Krajewski-Hall et al., 2019, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/30753503/) (PMID:30753503, DOI:10.1210/en.2018-00934) — `primary_literature` / `refutes_mechanism`: Identified glutamatergic MnPO NK3R neurons as downstream mediators of KNDy heat-defense pathways.
+- [Santoro et al., 2021, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/33095879/) (PMID:33095879, DOI:10.1210/clinem/dgaa764) — `primary_literature` / `qualifies_phenomenon`: Reviews hormonal fluctuations of perimenopause culminating in permanent ovarian estradiol deficiency after menopause.
+- [Crandall et al., 2023, JAMA](https://pubmed.ncbi.nlm.nih.gov/36749328/) (PMID:36749328, DOI:10.1001/jama.2022.24140) — `primary_literature` / `refutes_phenomenon`: JAMA review affirming menopause reflects loss of ovarian follicular estrogen and systemic/local estrogen is first-line treatment for VMS and GSM.
 
 ## Peat's Cited Sources
 - [[SRC-1924 - Unknown (1978)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[tissue-bound-estrogen]])
 - [[SRC-1925 - Unknown (1978)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[tissue-bound-estrogen]])
 - [[SRC-1917 - Batra (1980)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[tissue-bound-estrogen]])
 - [[SRC-1918 - Batra (1980)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[tissue-bound-estrogen]])
-- [[SRC-1922 - Unknown (1981)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[tissue-bound-estrogen]])
+- [[SRC-1922 - Unknown (1981)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[tissue-bound-estrogen]])
 - [[SRC-1645 - Vermeulen-Meiners (1984)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[tissue-bound-estrogen]])
 - [[SRC-1919 - Khan-Dawood (1984)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[tissue-bound-estrogen]])
 - [[SRC-1921 - Kauppila (1985)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[tissue-bound-estrogen]])
 - [[SRC-1643 - Thijssen (1986)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[tissue-bound-estrogen]])
-- [[SRC-1896 - Musey (1987)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[tissue-bound-estrogen]])
+- [[SRC-1896 - Musey (1987)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[tissue-bound-estrogen]])
 - [[SRC-1920 - Eggert-Kruse (1994)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[tissue-bound-estrogen]])
-- [[SRC-1641 - Santoro (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[tissue-bound-estrogen]])
+- [[SRC-1641 - Santoro (1996)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[tissue-bound-estrogen]])
 - [[SRC-1923 - Unknown (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[tissue-bound-estrogen]])
 - [[SRC-1642 - Sengos (2000)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[tissue-bound-estrogen]])
-- [[SRC-1675 - Batra (1976)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[tissue-bound-estrogen]])
-- [[SRC-3687 - Knab (1977)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[autonomic-systems]])
-- [[SRC-1674 - Batra (1979)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[tissue-bound-estrogen]])
-- [[SRC-1673 - Akerlund (1981)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[tissue-bound-estrogen]])
-- [[SRC-1988 - Unknown (1985)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[menopause]])
-- [[SRC-3182 - Unknown (2002)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[hot-flashes-energy-aging]])
+- [[SRC-1675 - Batra (1976)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[tissue-bound-estrogen]]) — Supports Peat's specific methodological mention that Batra extracted tissue E2 by RIA and found low tissue/plasma E2 (<0.5) in human pregnancy, but did not study menopause—and notably reported a 16- to 20-fold tissue/plasma E2 concentration in progesterone-dominated pseudopregnant rabbits, complicating Peat's universal progesterone-displacement claim.
+- [[SRC-3687 - Knab (1977)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `pending`, in [[autonomic-systems]])
+- [[SRC-1674 - Batra (1979)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[tissue-bound-estrogen]]) — Supports plasma-to-tissue dissociation and low tissue/plasma E2 ratios during human pregnancy, but studied pregnant rather than menopausal women and does not show prolonged unopposed estrogen excess in menopause.
+- [[SRC-1673 - Akerlund (1981)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `contradicts/mechanism`, in [[tissue-bound-estrogen]]) — While confirming high tissue-to-plasma E2 ratios (up to 20.36) and preserved postmenopausal myometrial E2 relative to follicular levels, Akerlund et al. explicitly found that postmenopausal myometrial tissue progesterone was NOT significantly lower than in fertile women in ANY cycle phase (and likewise concentrated up to 23.7-fold over plasma), directly undercutting Peat's proposed mechanism that postmenopausal tissue estrogen retention results from depletion of tissue progesterone.
+- [[SRC-1988 - Unknown (1985)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[menopause]]) — 1985 Elsevier book chapter verified at bibliographic metadata level only (metadata_only); neither abstract nor full chapter text could be retrieved to verify Peat's attribution.
+- [[SRC-3182 - Unknown (2002)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `contradicts/both`, in [[hot-flashes-energy-aging]]) — Directly contradicts Peat's claims that hot-flushing women lack estrogen deficiency/decline and that vasomotor symptoms stem from progesterone failure with unopposed estrogen: Øverlie et al. did not measure progesterone, found LOW estradiol and high FSH linked to premenopausal hot flushes, DECLINING E2 and rising FSH linked to first-year postmenopausal onset, and high androgens predicting symptom recovery.
 - [[SRC-3184 - Rance (2009)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[hot-flashes-energy-aging]])
-- [[SRC-3183 - Prior (2011)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[hot-flashes-energy-aging]])
+- [[SRC-3183 - Prior (2011)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[hot-flashes-energy-aging]]) — Strongly supports Peat's sub-claim that the perimenopausal transition features declining progesterone alongside erratically elevated estradiol, but specifically characterizes perimenopause—not established postmenopause or 20- to 30-fold postmenopausal tissue estrogen excess.
 - [[SRC-3185 - Bhattacharya (2012)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[hot-flashes-energy-aging]])
 
 ## Wording Variants & Adduced Evidence Occurrences
@@ -145,3 +172,8 @@ tags:
 #### [[tissue-bound-estrogen]] (¶26, `explicitly_cited`)
 > In postmenopausal women, the tissue concentration of E2 was not significantly lower than in menstruating women in follicular phase. . . . (Akerlund, et al., 1981.)
 - *Attribution note:* Explicitly quotes and cites Akerlund, et al. (1981), matching ref 1.
+
+## Verification Search Log
+- `pubmed_search.py`: `SWAN[tiab] AND estradiol AND ("final menstrual period" OR "vasomotor") AND menopause` → Retrieved Randolph et al. (2011) SWAN trajectory study.
+- `pubmed_search.py`: `("tissue" OR "myometrial" OR "breast") AND estradiol AND postmenopausal AND (aromatase OR "plasma") AND review[pt]` → Retrieved Nelson & Bulun (2001) and Simpson (2003); paired with Vermeulen-Meiners et al. (1984) on atrophic postmenopausal endometrium.
+- `pubmed_search.py`: `Rance NE[Author] AND KNDy AND "hot flushes"` → Retrieved Mittelman-Smith et al. (2012), Rance et al. (2013), and Krajewski-Hall et al. (2019); paired with Stuenkel et al. (2015) and Crandall et al. (2023).

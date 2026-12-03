@@ -5,14 +5,14 @@ first_author: Sharma
 year: 2013
 journal_or_venue: null
 source_type: journal_article
-doi: null
-pmid: null
+doi: 10.1016/j.pbb.2012.11.011
+pmid: 23201648
 pmcid: null
-canonical_url: null
+canonical_url: "https://pubmed.ncbi.nlm.nih.gov/23201648/"
 language: null
 region_note: null
 resolution_method: pubmed_checked_miss
-retrieval_status: pending
+retrieval_status: abstract_only
 dependent_claim_count: 1
 sole_source_claim_count: 0
 listed_in_article_count: 0
@@ -27,12 +27,18 @@ tags:
 ## Bibliographic Metadata
 - **Authors:** Sharma
 - **Year:** `2013` | **Venue:** Unknown
-- **Identifiers:** PMID `none` | DOI `none` | PMCID `none`
-- **URL:** _Unresolved_
-- **Retrieval Status:** `pending` (resolved via `pubmed_checked_miss`)
+- **Identifiers:** PMID `23201648` | DOI `10.1016/j.pbb.2012.11.011` | PMCID `none`
+- **URL:** https://pubmed.ncbi.nlm.nih.gov/23201648/
+- **Retrieval Status:** `abstract_only` (resolved via `pubmed_checked_miss`)
 - **Citation Graph Centrality:** `1` dependent claims (`0` sole-source), listed in `0` article(s)
 
+## Verified Source Findings
+Sharma B, Singh N (2013, Pharmacol Biochem Behav 103(4):821-30) found that DOCA-salt hypertensive rats exhibited vascular endothelial dysfunction, Morris water-maze memory deficits, REDUCED serum nitrite/nitrate and brain GSH, and increased TBARS and brain AChE activity; selective iNOS inhibition (aminoguanidine) and NADPH oxidase inhibition (apocynin/HMAP) significantly ameliorated endothelial dysfunction, cognitive impairment, and oxidative stress.
+
 ## Dependent Claims
-- [[CLM-0384 - nitric oxide drives neurodegeneration and dementia blockin]] (`explicitly_cited`, fidelity: `pending`, in [[dark-side-of-stress-learned-helplessness]])
+- [[CLM-0384 - nitric oxide drives neurodegeneration and dementia blockin]] (`explicitly_cited`, fidelity: `extrapolates`, in [[dark-side-of-stress-learned-helplessness]]) — Supports that selective iNOS inhibition ameliorated DOCA-salt hypertension-induced vascular dementia in rats, but Peat generalizes to diverse human dementias and omits that the demented rats had REDUCED serum nitrite/nitrate (impaired endothelial NO bioavailability) that improved with treatment.
 
 ## Raw Citations in Peat's Articles
+
+## Retrieval Search Log
+- `pubmed_search.py`: `Sharma[Author] AND Singh[Author] AND 2013[dp] AND "inducible nitric oxide synthase" AND "vascular dementia"` → Retrieved verified PubMed abstract, PMID 23201648, and DOI 10.1016/j.pbb.2012.11.011.

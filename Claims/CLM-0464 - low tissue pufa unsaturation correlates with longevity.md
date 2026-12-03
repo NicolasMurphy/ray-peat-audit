@@ -4,18 +4,18 @@ claim_id: CLM-0464
 claim_tier: thesis
 claim_type: physiological
 biological_context: mammalian_general
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
+verification_status: verified
+phenomenon_status: partially_confirmed
+mechanism_status: partially_right
+own_source_contradicts: "no"
 own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+evidence_scope: human_observational
+confidence: high
+timing_vs_field: citing_established
 first_asserted_date: 2001–2007
 date_precision: date_range
-field_first_primary_year: null
-field_consensus_year: null
+field_first_primary_year: 1993
+field_consensus_year: 2007
 citation_rollup: mixed
 article_count: 6
 cited_source_count: 18
@@ -38,13 +38,36 @@ tags:
 - **Proposed Mechanism:** Lower membrane/tissue double-bond density reduces susceptibility to lipid peroxidation and mitochondrial/cellular energy decline over a lifespan.
 - **First Asserted:** `2001–2007` (date_range) — Earliest Wayback verified in vitamin-e (latest ref: 2001, copyright: 2006, Wayback: 2007-12-29); also asserted in 5 other article(s).
 - **Citation Status:** `mixed` (18 Peat-cited source(s) across 6 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `partially_right` | **Timing vs. Field:** `citing_established`
+- **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
+
+## Verdict Analysis
+### Phenomenon
+This claim conflates a genuinely reproduced comparative-biology pattern across animal species with a human dietary longevity claim that is directly refuted by modern prospective epidemiology. Confirmed across species: comparative lipidomics shows that many exceptionally long-lived species—including birds relative to size-matched mammals and naked mole-rats (maximum lifespan >28 years, with DHA in only 2–6% of phospholipids versus 27–57% in mice; [Mitchell et al., 2007, Exp Gerontol](https://pubmed.ncbi.nlm.nih.gov/18029129/))—exhibit lower membrane peroxidizability indices ([Hulbert et al., 2007, Physiol Rev](https://pubmed.ncbi.nlm.nih.gov/17928583/)). Even across animals, however, a phylogenetically and body-mass-adjusted analysis of 42 mammalian species found that maximum lifespan correlated inversely with the membrane *n-3:n-6 ratio*, NOT with total PUFA content, double-bond count, or DHA alone ([Valencak & Ruf, 2007, Aging Cell](https://pubmed.ncbi.nlm.nih.gov/17156083/)). Directly refuted in human populations: Peat's human dietary examples rely on an uncontrolled Soviet dietary survey of Azerbaijanis—whose reputed Caucasus centenarian longevity was long documented as confounded by age exaggeration and missing 19th-century birth records ([Medvedev, 1974, Gerontologist](https://pubmed.ncbi.nlm.nih.gov/4470522/))—and anecdotal impressions by Stefansson. By contrast, massive modern prospective cohorts and global biomarker consortia prove the exact opposite in humans: replacing 5% energy from saturated fat with PUFA associates with a 27% *lower* total mortality (HR 0.73, 95% CI 0.70–0.77; 126,233 adults, 33,304 deaths; [Wang et al., 2016, JAMA Intern Med](https://pubmed.ncbi.nlm.nih.gov/27379574/)); higher blood long-chain n-3 PUFAs (EPA, DPA, DHA) predict 15–18% *lower* all-cause mortality across 17 cohorts (n=42,466; [Harris et al., 2021, Nat Commun](https://pubmed.ncbi.nlm.nih.gov/33888689/)); and higher tissue/circulating linoleic acid predicts 22% *lower* CVD mortality across 30 cohorts (n=68,659; [Marklund et al., 2019, Circulation](https://pubmed.ncbi.nlm.nih.gov/30971107/)).
+
+### Proposed Mechanism
+The 'membrane pacemaker' peroxidation mechanism is partially supported in experimental and interspecies comparative biology: lowering membrane double-bond density reduces susceptibility to lipid peroxidation and protein oxidative adducts in rat heart mitochondria ([Herrero et al., 2001, Mech Ageing Dev](https://pubmed.ncbi.nlm.nih.gov/11240164/)) and is one proposed contributor to evolutionary lifespan differences alongside antioxidant plasmalogens ([Mitchell et al., 2007, Exp Gerontol](https://pubmed.ncbi.nlm.nih.gov/18029129/); [Hulbert et al., 2007, Physiol Rev](https://pubmed.ncbi.nlm.nih.gov/17928583/)). However, this interspecies evolutionary trade-off does NOT hold as a simple double-bond-density law once body size and mammalian phylogeny are controlled ([Valencak & Ruf, 2007, Aging Cell](https://pubmed.ncbi.nlm.nih.gov/17156083/)), and fails completely when extrapolated to human dietary fat ratios, where higher dietary and circulating PUFAs consistently predict lower—not higher—human mortality ([Wang et al., 2016, JAMA Intern Med](https://pubmed.ncbi.nlm.nih.gov/27379574/); [Harris et al., 2021, Nat Commun](https://pubmed.ncbi.nlm.nih.gov/33888689/)).
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `1993` | **Mainstream / Regulatory Consensus:** `2007`
+
+Peat's 2001–2007 writings directly synthesized published gerontology research on membrane unsaturation and lifespan—including rat caloric-restriction studies from 1993–1999 ([Laganiere & Yu, 1993, Gerontology](https://pubmed.ncbi.nlm.nih.gov/8440492/)), mitochondrial peroxidation experiments from 2001 ([Herrero et al., 2001, Mech Ageing Dev](https://pubmed.ncbi.nlm.nih.gov/11240164/)), and comparative naked mole-rat/mammalian syntheses from 2005–2007 ([Mitchell et al., 2007, Exp Gerontol](https://pubmed.ncbi.nlm.nih.gov/18029129/); [Hulbert et al., 2007, Physiol Rev](https://pubmed.ncbi.nlm.nih.gov/17928583/)). He was citing established comparative gerontology rather than anticipating it, while his leap to recommending low dietary PUFA:SFA ratios for human longevity contradicted both contemporaneous and subsequent large-scale human mortality cohorts ([Wang et al., 2016, JAMA Intern Med](https://pubmed.ncbi.nlm.nih.gov/27379574/); [Harris et al., 2021, Nat Commun](https://pubmed.ncbi.nlm.nih.gov/33888689/)).
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Medvedev, 1974, Gerontologist](https://pubmed.ncbi.nlm.nih.gov/4470522/) (PMID:4470522, DOI:10.1093/geront/14.5_part_1.381) — `primary_literature` / `qualifies_phenomenon`: Classic gerontological critique showing Soviet Caucasus centenarian longevity claims were heavily confounded by age exaggeration and undocumented births.
+- [Laganiere & Yu, 1993, Gerontology](https://pubmed.ncbi.nlm.nih.gov/8440492/) (PMID:8440492, DOI:10.1159/000213509) — `primary_literature` / `establishes_timeline`: Early rat aging/CR paper establishing modulation of mitochondrial membrane long-chain PUFAs and peroxidizability index.
+- [Herrero et al., 2001, Mech Ageing Dev](https://pubmed.ncbi.nlm.nih.gov/11240164/) (PMID:11240164, DOI:10.1016/s0047-6374(01)00214-7) — `primary_literature` / `supports_mechanism`: Dietary unsaturation increased rat heart mitochondrial double-bond content, lipid peroxidation, and protein oxidative adducts.
+- [Mitchell et al., 2007, Exp Gerontol](https://pubmed.ncbi.nlm.nih.gov/18029129/) (PMID:18029129, DOI:10.1016/j.exger.2007.09.004) — `primary_literature` / `supports_phenomenon`: Shotgun lipidomics confirming naked mole-rats (>28-yr lifespan) have 2-6% vs 27-57% DHA phospholipids compared with mice, alongside high plasmalogens.
+- [Hulbert et al., 2007, Physiol Rev](https://pubmed.ncbi.nlm.nih.gov/17928583/) (PMID:17928583, DOI:10.1152/physrev.00047.2006) — `systematic_review_or_meta` / `supports_phenomenon`: Landmark comparative review of the membrane pacemaker theory linking lower species membrane peroxidizability index to greater maximum lifespan.
+- [Valencak & Ruf, 2007, Aging Cell](https://pubmed.ncbi.nlm.nih.gov/17156083/) (PMID:17156083, DOI:10.1111/j.1474-9726.2006.00257.x) — `primary_literature` / `qualifies_phenomenon`: Across 42 mammals adjusted for body weight and phylogeny, MLSP decreased with higher n-3:n-6 ratio, but showed NO relation to total PUFA, double-bond count, or DHA alone.
+- [Wang et al., 2016, JAMA Intern Med](https://pubmed.ncbi.nlm.nih.gov/27379574/) (PMID:27379574, DOI:10.1001/jamainternmed.2016.2417) — `primary_literature` / `refutes_phenomenon`: NHS/HPFS prospective cohorts (n=126,233; 33,304 deaths): replacing 5% energy from SFA with PUFA associated with 27% lower all-cause mortality (HR 0.73).
+- [Marklund et al., 2019, Circulation](https://pubmed.ncbi.nlm.nih.gov/30971107/) (PMID:30971107, DOI:10.1161/CIRCULATIONAHA.118.038908) — `systematic_review_or_meta` / `refutes_phenomenon`: Global consortium of 30 prospective studies (n=68,659): higher circulating/tissue linoleic acid associated with lower total CVD (HR 0.93) and CVD mortality (HR 0.78).
+- [Harris et al., 2021, Nat Commun](https://pubmed.ncbi.nlm.nih.gov/33888689/) (PMID:33888689, DOI:10.1038/s41467-021-22370-2) — `systematic_review_or_meta` / `refutes_phenomenon`: Pooled analysis of 17 prospective cohorts (n=42,466; 15,720 deaths): highest vs lowest quintile of blood EPA/DPA/DHA associated with 15-18% lower all-cause mortality.
 
 ## Peat's Cited Sources
 - [[SRC-1502 - Unknown (1935)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsuitablefats]])
-- [[SRC-0488 - Laganiere (1993)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsuitablefats]])
-- [[SRC-0489 - Lee (1999)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsuitablefats]])
+- [[SRC-0488 - Laganiere (1993)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[unsuitablefats]]) — Supports that lifespan-extending food restriction lowers hepatic membrane 22:4/22:5/22:6 and peroxidizability index in rats, but CR actually increased essential fatty acid 18:2, and this single-species rodent study does not compare maximum lifespan across species or human dietary PUFA:SFA ratios.
+- [[SRC-0489 - Lee (1999)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[unsuitablefats]]) — Supports that lifespan-extending DR prevents age-related increases in cardiac mitochondrial peroxidizability index and lipid damage in rats without lowering overall PUFA content; does not address cross-species maximum longevity or human dietary PUFA:SFA ratios.
 - [[SRC-0534 - Pamplona (2000)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[fats-functions-malfunctions]])
 - [[SRC-1507 - Jeon (2001)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsuitablefats]])
 - [[SRC-1550 - Herrero (2001)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsuitablefats]])
@@ -56,10 +79,10 @@ tags:
 - [[SRC-0532 - Andziak (2006)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[fats-functions-malfunctions]])
 - [[SRC-1563 - Hulbert (2006)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsuitablefats]])
 - [[SRC-0536 - Valencak (2007)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[fats-functions-malfunctions]])
-- [[SRC-1504 - V (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
-- [[SRC-0531 - Grigorov (1991)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-functions-malfunctions]])
-- [[SRC-2311 - Herrero (2001)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
-- [[SRC-0530 - Mitchell (2007)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-functions-malfunctions]])
+- [[SRC-1504 - V (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[unsaturatedfats]]) — Bare inline attribution to V. Stefansson without a specific book, page, or empirical aging dataset; exact passage could not be retrieved from primary text (and Stefansson's broader writings actually argued the traditional high-fish/meat Arctic diet protected against chronic disease rather than causing PUFA-peroxide accelerated aging).
+- [[SRC-0531 - Grigorov (1991)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `supports`, in [[fats-functions-malfunctions]]) — Accurately summarizes Grigorov et al.'s (1991) observational dietary description of elderly Azerbaijanis (low PUFA:SFA ratio, fruits, vegetables, dairy), though Peat omits that the diet was also low in total fat and total energy—and Soviet Caucasus centenarian longevity claims are independently undermined by documented age-reporting artifacts.
+- [[SRC-2311 - Herrero (2001)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[fats-degeneration3]]) — Directly supports the mechanistic premise that higher cardiac mitochondrial fatty-acid double-bond density increases lipid and protein oxidative damage (and Complex III-inhibited H2O2 generation) in rats, though basal ROS was unchanged and the study did not measure lifespan or human dietary longevity.
+- [[SRC-0530 - Mitchell (2007)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `supports`, in [[fats-functions-malfunctions]]) — Directly and accurately supports Peat's comparative percentages (2-6% vs 27-57% DHA phospholipids, >28-year naked mole-rat lifespan) and peroxidation-resistance hypothesis (though Peat omits the parallel high plasmalogen finding and extends comparative species data to human diets).
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
@@ -107,3 +130,11 @@ tags:
 > Stefannson said that Eskimo women were getting old in their twenties, and that at the age of 60 they looked as old as Europeans did at 80. He was a well informed anthropologist, and his observations were probably accurate. The Eskimos he observed ate large amounts of fish, and other unsaturated fats, and sometimes ate highly decayed fish. An accelerated rate of aging would be expected from such a diet, because of the toxic lipid peroxides.
 - *Local mechanism phrasing:* High dietary intake of fish, unsaturated fats, and decayed fish elevates toxic lipid peroxides that accelerate aging.
 - *Attribution note:* Cites explorer/anthropologist V. Stefansson inline; absent from bottom bibliography.
+
+## Verification Search Log
+- `pubmed_search.py`: `Hulbert AJ[Author] AND "Life and death: metabolic rate, membrane composition" AND 2007[dp]` → Retrieved Hulbert et al. (2007, PMID 17928583) Physiol Rev comparative membrane-longevity review.
+- `pubmed_search.py`: `Valencak[Author] AND Ruf[Author] AND 2007[dp] AND lifespan` → Retrieved Valencak & Ruf (2007, PMID 17156083) phylogenetically corrected 42-mammal study.
+- `pubmed_search.py`: `Harris WS[Author] AND "Blood n-3 fatty acid levels and total and cause-specific mortality" AND 2021[dp]` → Retrieved Harris et al. (2021, PMID 33888689) 17-cohort pooling of blood n-3 and all-cause mortality.
+- `pubmed_search.py`: `Marklund M[Author] AND "Biomarkers of Dietary Omega-6 Fatty Acids" AND 2019[dp]` → Retrieved Marklund et al. (2019, PMID 30971107) 30-cohort pooling of linoleic acid and CVD/mortality.
+- `pubmed_search.py`: `Wang DD[Author] AND "Association of Specific Dietary Fats With Total and Cause-Specific Mortality" AND 2016[dp]` → Retrieved Wang et al. (2016, PMID 27379574) NHS/HPFS dietary fat and mortality analysis.
+- `pubmed_search.py`: `Medvedev ZA[Author] AND Caucasus AND longevity` → Retrieved Medvedev (1974, PMID 4470522) on Caucasus longevity age-reporting artifacts.

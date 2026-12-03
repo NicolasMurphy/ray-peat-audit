@@ -4,18 +4,18 @@ claim_id: CLM-0723
 claim_tier: thesis
 claim_type: physiological
 biological_context: mammalian_general
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
+verification_status: verified
+phenomenon_status: partially_confirmed
+mechanism_status: partially_right
+own_source_contradicts: "no"
 own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+evidence_scope: human_observational
+confidence: high
+timing_vs_field: citing_established
 first_asserted_date: 1998–2006
 date_precision: date_range
-field_first_primary_year: null
-field_consensus_year: null
+field_first_primary_year: 1982
+field_consensus_year: 2010
 citation_rollup: mixed
 article_count: 6
 cited_source_count: 18
@@ -38,30 +38,56 @@ tags:
 - **Proposed Mechanism:** Parental hormonal balance disrupted by estrogen, phytoestrogens, unsaturated fats, radiation, or protein deficiency imprints offspring chromosomes, liver, brain, pituitary, genitals, and bones toward lifelong hypothyroidism, hyperestrogenism, earlier sexual maturation, weight gain, and heightened inflammatory/autoimmune reactivity.
 - **First Asserted:** `1998–2006` (date_range) — Earliest Wayback verified in breastcancer (latest ref: 2001, copyright: 2006, Wayback: 2006-06-07); also asserted in 5 other article(s).
 - **Citation Status:** `mixed` (18 Peat-cited source(s) across 6 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `partially_right` | **Timing vs. Field:** `citing_established`
+- **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
+
+## Verdict Analysis
+### Phenomenon
+This broad Developmental Origins of Health and Disease (DOHaD) thesis mixes well-established perinatal hazards with unsupported claims about human dietary soy and PUFAs. Confirmed elements: (1) in utero exposure to potent synthetic estrogen (diethylstilbestrol, DES) definitively causes lifelong reproductive abnormalities, infertility, early menopause, and elevated breast cancer risk at age >=40 (HR 1.82, 95% CI 1.04–3.18; [Hoover et al., 2011, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/21991952/)), and prenatal pharmacological estradiol promotes autoimmune lesions in mice ([Talal et al., 1987, J Rheumatol Suppl](https://pubmed.ncbi.nlm.nih.gov/3112377/); [Ahmed et al., 1989, J Autoimmun](https://pubmed.ncbi.nlm.nih.gov/2789656/)); (2) perinatal ionizing radiation increases lifetime neoplasia and non-fatal mammary carcinomas in beagles ([Benjamin et al., 1998, Radiat Res](https://pubmed.ncbi.nlm.nih.gov/9728662/)); (3) severe prenatal undernutrition programs adult obesity, glucose intolerance, CHD, and elevated breast cancer risk in the Dutch famine cohort ([Roseboom et al., 2006, Early Hum Dev](https://pubmed.ncbi.nlm.nih.gov/16876341/)); and (4) age at menarche genuinely declined from ~16–17 years in 19th-century Europe to ~12–13 years today ([Wyshak & Frisch, 1982, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/7062994/); [Sørensen et al., 2012, Horm Res Paediatr](https://pubmed.ncbi.nlm.nih.gov/22508036/)). Refuted or unsupported elements: (1) human clinical cohorts, federal risk assessments, and comprehensive reviews directly refute that dietary soy isoflavones or soy infant formula cause early puberty, hypothyroidism, or adult breast/prostate cancer ([Strom et al., 2001, JAMA](https://pubmed.ncbi.nlm.nih.gov/11497534/): no differences across >30 adult reproductive/pubertal endpoints; [National Toxicology Program, 2010, NTP-CERHR Monograph](https://pubmed.ncbi.nlm.nih.gov/24309497/): 'minimal concern'; [Messina et al., 2022, Crit Rev Food Sci Nutr](https://pubmed.ncbi.nlm.nih.gov/33775173/): 417 human reports showing soy isoflavones do not warrant endocrine-disruptor classification or impair thyroid/reproductive endpoints); (2) no human evidence links maternal dietary PUFA intake to offspring hypothyroidism, hyperestrogenism, autoimmunity, or cancer; and (3) the 19th-to-21st-century drop in menarche age is driven primarily by improved childhood nutrition, lower infectious disease burden, and childhood adiposity rather than prenatal PUFA/phytoestrogen imprinting ([Wyshak & Frisch, 1982, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/7062994/); [Sørensen et al., 2012, Horm Res Paediatr](https://pubmed.ncbi.nlm.nih.gov/22508036/)).
+
+### Proposed Mechanism
+Perinatal developmental programming via epigenetic modification and altered steroid-receptor maturation during critical windows IS biologically real for pharmacological estrogens like DES, neonatal synthetic steroids/retinoids in rodents ([Csaba & Inczefi-Gonda, 1998, Gen Pharmacol](https://pubmed.ncbi.nlm.nih.gov/9559318/); [Gaál & Csaba, 1998, Hum Exp Toxicol](https://pubmed.ncbi.nlm.nih.gov/9821019/)), and severe gestational famine ([Roseboom et al., 2006, Early Hum Dev](https://pubmed.ncbi.nlm.nih.gov/16876341/)). However, Peat's unifying claim that ionizing radiation, protein deficiency, soy isoflavones, and dietary PUFAs all operate through one common 'parental hormonal imbalance' imprinting offspring chromosomes and organs toward lifelong hypothyroidism and hyperestrogenism is mechanistically wrong: ionizing radiation induces cancer primarily through direct somatic DNA damage/mutagenesis ([Benjamin et al., 1998, Radiat Res](https://pubmed.ncbi.nlm.nih.gov/9728662/)), gestational famine acts via metabolic/epigenetic growth programming ([Roseboom et al., 2006, Early Hum Dev](https://pubmed.ncbi.nlm.nih.gov/16876341/)), and soy isoflavones at human dietary intakes do not disrupt human thyroid or sex-steroid axes ([Messina et al., 2022, Crit Rev Food Sci Nutr](https://pubmed.ncbi.nlm.nih.gov/33775173/)).
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `1982` | **Mainstream / Regulatory Consensus:** `2010`
+
+Every confirmed pillar Peat drew upon was already established well before his 1998–2006 articles (verified Wayback 2006-06-07): secular menarche decline ([Wyshak & Frisch, 1982, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/7062994/)), prenatal estrogen autoimmunity in mice ([Talal et al., 1987, J Rheumatol Suppl](https://pubmed.ncbi.nlm.nih.gov/3112377/); [Ahmed et al., 1989, J Autoimmun](https://pubmed.ncbi.nlm.nih.gov/2789656/)), perinatal radiation carcinogenesis ([Benjamin et al., 1998, Radiat Res](https://pubmed.ncbi.nlm.nih.gov/9728662/)), and Csaba's rodent receptor imprinting ([Csaba & Inczefi-Gonda, 1998, Gen Pharmacol](https://pubmed.ncbi.nlm.nih.gov/9559318/)). Meanwhile, the 2001 human soy-formula cohort already reassured against Peat's soy-imprinting warnings ([Strom et al., 2001, JAMA](https://pubmed.ncbi.nlm.nih.gov/11497534/)), later confirmed by the 2010 NTP-CERHR monograph ([National Toxicology Program, 2010, NTP-CERHR Monograph](https://pubmed.ncbi.nlm.nih.gov/24309497/)).
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Wyshak & Frisch, 1982, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/7062994/) (PMID:7062994, DOI:10.1056/NEJM198204293061707) — `primary_literature` / `establishes_timeline`: Established historical secular decline in age at menarche in Western populations linked to improved nutrition and living conditions.
+- [Talal et al., 1987, J Rheumatol Suppl](https://pubmed.ncbi.nlm.nih.gov/3112377/) (PMID:3112377) — `primary_literature` / `supports_phenomenon`: Peat-cited mouse study showing late-gestation estrogen permanently altered offspring immune regulation toward autoimmunity.
+- [Ahmed et al., 1989, J Autoimmun](https://pubmed.ncbi.nlm.nih.gov/2789656/) (PMID:2789656, DOI:10.1016/0896-8411(89)90187-x) — `primary_literature` / `supports_phenomenon`: Peat-cited preliminary mouse study showing prenatal estrogen increased autoantibodies and salivary-gland infiltrates.
+- [Benjamin et al., 1998, Radiat Res](https://pubmed.ncbi.nlm.nih.gov/9728662/) (PMID:9728662) — `primary_literature` / `qualifies_phenomenon`: Peat-cited beagle study (n=1,680): perinatal gamma radiation increased lifetime fatal malignancies and non-fatal mammary carcinomas via radiation carcinogenesis.
+- [Csaba & Inczefi-Gonda, 1998, Gen Pharmacol](https://pubmed.ncbi.nlm.nih.gov/9559318/) (PMID:9559318, DOI:10.1016/s0306-3623(97)00379-0) — `primary_literature` / `supports_mechanism`: Peat-cited rat study demonstrating narrow neonatal window (day 3) for synthetic steroid receptor imprinting.
+- [Gaál & Csaba, 1998, Hum Exp Toxicol](https://pubmed.ncbi.nlm.nih.gov/9821019/) (PMID:9821019, DOI:10.1177/096032719801701006) — `primary_literature` / `qualifies_phenomenon`: Peat-cited study showing high-dose lactational retinol altered rat thymic GR density, though uterine ER was unchanged.
+- [Strom et al., 2001, JAMA](https://pubmed.ncbi.nlm.nih.gov/11497534/) (PMID:11497534, DOI:10.1001/jama.286.7.807) — `primary_literature` / `refutes_phenomenon`: Human retrospective cohort (n=811 adults fed soy vs cow-milk formula in infancy): no significant differences across >30 pubertal, endocrine, and reproductive outcomes.
+- [Roseboom et al., 2006, Early Hum Dev](https://pubmed.ncbi.nlm.nih.gov/16876341/) (PMID:16876341, DOI:10.1016/j.earlhumdev.2006.07.001) — `primary_literature` / `supports_phenomenon`: Dutch famine cohort (n=2,414): early-gestation maternal undernutrition increased adult obesity, CHD, glucose intolerance, and female breast cancer.
+- [National Toxicology Program, 2010, NTP-CERHR Monograph](https://pubmed.ncbi.nlm.nih.gov/24309497/) (PMID:24309497) — `regulator_document` / `refutes_phenomenon`: US NTP-CERHR federal evaluation concluding only 'minimal concern' for developmental/reproductive adverse effects from soy infant formula.
+- [Hoover et al., 2011, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/21991952/) (PMID:21991952, DOI:10.1056/NEJMoa1013961) — `primary_literature` / `supports_phenomenon`: Combined follow-up of 4,653 DES-exposed women vs 1,927 controls confirming lifelong elevated risks of infertility, early menopause, and adult breast cancer >=40 yr (HR 1.82).
+- [Sørensen et al., 2012, Horm Res Paediatr](https://pubmed.ncbi.nlm.nih.gov/22508036/) (PMID:22508036, DOI:10.1159/000336325) — `primary_literature` / `qualifies_phenomenon`: Reviews modern European secular pubertal timing trends showing earlier thelarche linked to adiposity/nutrition without evidence of PUFA/soy imprinting.
+- [Messina et al., 2022, Crit Rev Food Sci Nutr](https://pubmed.ncbi.nlm.nih.gov/33775173/) (PMID:33775173, DOI:10.1080/10408398.2021.1895054) — `systematic_review_or_meta` / `refutes_phenomenon`: Technical review of 417 human studies: soyfoods and isoflavones do not impair thyroid function, puberty, breast/endometrial tissue, or sex hormones.
 
 ## Peat's Cited Sources
 - [[SRC-1908 - Smith (1992)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[natural-estrogens]])
 - [[SRC-1897 - Unknown (1993)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[natural-estrogens]])
 - [[SRC-1907 - Unknown (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[natural-estrogens]])
 - [[SRC-1632 - Hilakivi-Clarke (1997)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[breastcancer]])
-- [[SRC-1623 - Benjamin (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[breastcancer]])
+- [[SRC-1623 - Benjamin (1998)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[breastcancer]]) — Supports that perinatal ionizing radiation increases lifetime cancer risk and non-fatal (though not fatal) mammary carcinomas in beagles, but does not support Peat's endocrine 'hormonal imprinting' (hypothyroidism/hyperestrogenism) mechanism or his dietary PUFA/phytoestrogen/autoimmunity/puberty claims.
 - [[SRC-1631 - Hilakivi-Clarke (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[breastcancer]])
 - [[SRC-1635 - Hilakivi-Clarke (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[breastcancer]])
 - [[SRC-1635 - Hilakivi-Clarke (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[natural-estrogens]])
-- [[SRC-3035 - Csaba (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[imprinting]])
+- [[SRC-3035 - Csaba (1998)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[imprinting]]) — Supports perinatal synthetic-steroid receptor imprinting in rats (allylestrenol altering adult thymic GR and uterine ER density), but does not test dietary PUFAs, soy phytoestrogens, radiation, protein deficiency, hypothyroidism, obesity, puberty timing, or cancer.
 - [[SRC-4148 - Csaba (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[imprinting]])
 - [[SRC-4149 - Csaba (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[imprinting]])
 - [[SRC-4150 - Csaba (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[imprinting]])
 - [[SRC-1630 - Hilakivi-Clarke (1999)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[breastcancer]])
 - [[SRC-1636 - Wattigney (1999)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[breastcancer]])
 - [[SRC-3765 - North (2000)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[vegetables]])
-- [[SRC-3037 - L (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[immunodeficiency]])
-- [[SRC-3036 - Talal (1987)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[immunodeficiency]])
-- [[SRC-2518 - Ahmed (1989)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[immunodeficiency]])
-- [[SRC-3035 - Csaba (1998)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[immunodeficiency]])
-- [[SRC-4147 - Ga (1998)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[imprinting]])
+- [[SRC-3037 - L (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[immunodeficiency]]) — Bare inline attribution ('L. C. Strong') without title, year, or specific retrievable study on prenatal imprinting of puberty and reproductive senescence.
+- [[SRC-3036 - Talal (1987)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[immunodeficiency]]) — Supports that late-gestation pharmacological estrogen in pregnant mice induces lasting autoimmune-like immune alterations in offspring, but does not address phytoestrogens, PUFAs, radiation, protein deficiency, thyroid status, obesity, puberty timing, or cancer.
+- [[SRC-2518 - Ahmed (1989)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[immunodeficiency]]) — Supports prenatal estrogen immunological imprinting of autoimmune infiltrates in preliminary mouse experiments, but does not address phytoestrogens, dietary PUFAs, radiation, protein deficiency, hypothyroidism, obesity, puberty timing, or adult breast/prostate cancer.
+- [[SRC-3035 - Csaba (1998)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[immunodeficiency]]) — Supports perinatal synthetic-steroid receptor imprinting in rats (allylestrenol altering adult thymic GR and uterine ER density), but does not test dietary PUFAs, soy phytoestrogens, radiation, protein deficiency, hypothyroidism, obesity, puberty timing, or cancer.
+- [[SRC-4147 - Ga (1998)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[imprinting]]) — Supports lactational transmission of a high-dose retinoid (all-trans retinol) reducing adult rat thymic glucocorticoid receptor binding capacity, though uterine estrogen receptors were explicitly unchanged and the paper did not examine estrogens, soy phytoestrogens, PUFAs, radiation, protein deficiency, thyroid status, puberty, or cancer.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
@@ -130,3 +156,11 @@ tags:
 #### [[imprinting]] (¶33, `bibliography_inferred`)
 > When babies are imprinted by the mother's diuretics, by milk substitutes, and by industrial effluents, the worst effects are likely to be seen decades later, or even generations later.
 - *Attribution note:* Transgenerational imprinting by industrial aromatic hydrocarbon (benzpyrene) through the F2 generation is supported by Csaba & Inczefi-Gonda (1998, ref 34); maternal diuretics and milk substitutes are asserted without direct bibliography citations.
+
+## Verification Search Log
+- `pubmed_search.py`: `Hoover RN[Author] AND "Adverse health outcomes in women exposed in utero to diethylstilbestrol" AND 2011[dp]` → Retrieved Hoover et al. (2011, PMID 21991952) NEJM DES lifetime follow-up.
+- `pubmed_search.py`: `Strom BL[Author] AND "Exposure to soy-based formula in infancy" AND 2001[dp]` → Retrieved Strom et al. (2001, PMID 11497534) JAMA soy-formula adult follow-up cohort.
+- `pubmed_search.py`: `"NTP-CERHR" AND "soy infant formula"` → Retrieved NTP-CERHR 2010 monograph (PMID 24309497) concluding minimal concern.
+- `pubmed_search.py`: `Messina M[Author] AND "Soy" AND (thyroid OR breast cancer OR puberty) AND 2022[dp]` → Retrieved Messina et al. (2022, PMID 33775173) reviewing 417 human soy/isoflavone studies.
+- `pubmed_search.py`: `Roseboom[Author] AND "Dutch famine" AND 2006[dp]` → Retrieved Roseboom et al. (2006, PMID 16876341) on prenatal famine programming.
+- `pubmed_search.py`: `Wyshak G[Author] AND Frisch RE[Author] AND 1982[dp]` → Retrieved Wyshak & Frisch (1982, PMID 7062994) and Sørensen et al. (2012, PMID 22508036) on secular menarche trends.

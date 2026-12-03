@@ -4,17 +4,17 @@ claim_id: CLM-0487
 claim_tier: thesis
 claim_type: mechanistic
 biological_context: mammalian_general
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
-own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+verification_status: verified
+phenomenon_status: partially_confirmed
+mechanism_status: partially_right
+own_source_contradicts: contradicts_mechanism
+own_source_contradiction_count: 1
+evidence_scope: human_rct_or_regulator
+confidence: high
+timing_vs_field: divergent_no_consensus
 first_asserted_date: 1995–2007
 date_precision: date_range
-field_first_primary_year: null
+field_first_primary_year: 1963
 field_consensus_year: null
 citation_rollup: mixed
 article_count: 7
@@ -39,8 +39,31 @@ tags:
 - **Proposed Mechanism:** Stress, starvation, maturation, and aging mobilize circulating free fatty acids that suppress cellular glucose oxidation and lower metabolic rate and respiratory quotient, replacing youthful sugar oxidation with fat oxidation.
 - **First Asserted:** `1995–2007` (date_range) — Earliest Wayback verified in diabetes (latest ref: 1995, copyright: 2006, Wayback: 2007-12-29); also asserted in 6 other article(s).
 - **Citation Status:** `mixed` (31 Peat-cited source(s) across 7 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `partially_right` | **Timing vs. Field:** `divergent_no_consensus`
+- **Own Cited Source Contradicts Claim:** `contradicts_mechanism` (`1` contradicting source(s)) — [SRC-2152] Mori et al. (2012, PMID 22705769) directly contradicts Peat's fatty-acid-shift mechanism (heart-hormones p16): Ang II/PE reduced cardiac glucose oxidation via cyclin/CDK-Rb-E2F -> PDK4 with NO change in fatty acid beta-oxidation, and therapeutic AT1R blockade restored glucose oxidation while INCREASING fatty acid oxidation.
+
+## Verdict Analysis
+### Phenomenon
+Specific tissue-level elements of this claim are confirmed, but Peat's universal synthesis across aging, obesity, diabetes, metabolic rate, and respiratory quotient (RQ) is contradicted by modern human metabolic physiology. In the diabetic and ischemic myocardium, cardiomyocytes genuinely exhibit excessive fatty acid uptake and beta-oxidation alongside suppressed glucose oxidation, reducing mechanical efficiency per unit oxygen—making partial fatty-acid oxidation inhibition an established anti-ischemic strategy ([Lopaschuk et al., 2010, Physiol Rev](https://pubmed.ncbi.nlm.nih.gov/20086077/); [Grynberg, 2001, Diabetes Metab](https://pubmed.ncbi.nlm.nih.gov/11910980/); [Chandler et al., 2003, Cardiovasc Res](https://pubmed.ncbi.nlm.nih.gov/12829185/)). Likewise, insulin-stimulated glucose disposal declines in obesity, type 2 diabetes, and aging ([Meneilly et al., 1995, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/7775638/); [Goodpaster & Sparks, 2017, Cell Metab](https://pubmed.ncbi.nlm.nih.gov/28467922/)). However, three major generalizations fail: (1) human skeletal muscle in obesity and type 2 diabetes does NOT show a blanket shift to fat oxidation with lower RQ—instead, basal fasting muscle exhibits INCREASED glucose oxidation and IMPAIRED fat oxidation (higher fasting RQ), coupled with blunted postprandial switching ('metabolic inflexibility'; [Kelley & Mandarino, 2000, Diabetes](https://pubmed.ncbi.nlm.nih.gov/10905472/)); (2) fat-free-mass-adjusted total daily energy expenditure does NOT progressively fall from puberty through midlife, remaining remarkably stable from age 20 to 60 before declining in older adults ([Pontzer et al., 2021, Science](https://pubmed.ncbi.nlm.nih.gov/34385400/)); and (3) obesity raises rather than lowers absolute resting metabolic rate.
+
+### Proposed Mechanism
+Peat's Randle-cycle mechanism—elevated circulating free fatty acids competing with and suppressing cellular glucose oxidation—is partially right for acute experimental lipid elevation and diabetic cardiomyopathy ([Randle et al., 1963, Lancet](https://pubmed.ncbi.nlm.nih.gov/13990765/); [Lopaschuk et al., 2010, Physiol Rev](https://pubmed.ncbi.nlm.nih.gov/20086077/)). However, it fails as the unifying mechanism of insulin resistance, cardiac hypertrophy, and aging: (1) in human skeletal muscle insulin resistance, intramyocellular lipid accumulation (diacylglycerols/ceramides) impairs insulin receptor signaling and produces metabolic inflexibility rather than classical Randle-cycle excess fat oxidation ([Kelley & Mandarino, 2000, Diabetes](https://pubmed.ncbi.nlm.nih.gov/10905472/); [Goodpaster & Sparks, 2017, Cell Metab](https://pubmed.ncbi.nlm.nih.gov/28467922/)); (2) Peat's own cited hypertrophy study ([Mori et al., 2012, Circ Heart Fail](https://pubmed.ncbi.nlm.nih.gov/22705769/)) directly disproved the FFA-shift mechanism in Ang II/phenylephrine cardiac hypertrophy, finding reduced glucose oxidation with NO change in fatty acid beta-oxidation (driven instead by CDK-Rb-E2F upregulation of PDK4) and showing AT1R blockade restored glucose oxidation while INCREASING fatty acid oxidation; and (3) Peat's own cited aging clamp study ([Meneilly et al., 1995, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/7775638/)) attributed age-related insulin resistance in part to impaired insulin-mediated microvascular blood flow.
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `1963` | **Mainstream / Regulatory Consensus:** `N/A`
+
+Randle's glucose-fatty acid cycle was established in 1963 ([Randle et al., 1963, Lancet](https://pubmed.ncbi.nlm.nih.gov/13990765/)), decades before Peat's 1995–2007 assertions (earliest Wayback 2007-12-29), and by 2000 human skeletal-muscle physiology had already replaced the pure excess-fat-oxidation model of insulin resistance with metabolic inflexibility and lipotoxic signaling ([Kelley & Mandarino, 2000, Diabetes](https://pubmed.ncbi.nlm.nih.gov/10905472/)). Peat's unified thesis that puberty, aging, obesity, and all degenerative diseases share a uniform FFA-driven shift from sugar to fat oxidation lowering metabolic rate and RQ remains an idiosyncratic hypothesis never adopted by mainstream metabolism research.
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Randle et al., 1963, Lancet](https://pubmed.ncbi.nlm.nih.gov/13990765/) (PMID:13990765, DOI:10.1016/s0140-6736(63)91500-9) — `primary_literature` / `supports_mechanism`: Foundational glucose-fatty acid cycle establishing reciprocal substrate competition between fatty acid and glucose oxidation.
+- [Meneilly et al., 1995, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/7775638/) (PMID:7775638, DOI:10.1210/jcem.80.6.7775638) — `primary_literature` / `qualifies_phenomenon`: Peat's own cited source (SRC-1421) linking age-related insulin resistance in healthy elderly adults to impaired insulin-mediated vasodilation.
+- [Kelley & Mandarino, 2000, Diabetes](https://pubmed.ncbi.nlm.nih.gov/10905472/) (PMID:10905472, DOI:10.2337/diabetes.49.5.677) — `primary_literature` / `refutes_mechanism`: Demonstrated insulin-resistant human skeletal muscle exhibits INCREASED basal glucose oxidation and impaired fat oxidation ('metabolic inflexibility'), concluding the Randle cycle does not explain skeletal muscle insulin resistance.
+- [Grynberg, 2001, Diabetes Metab](https://pubmed.ncbi.nlm.nih.gov/11910980/) (PMID:11910980) — `primary_literature` / `supports_phenomenon`: Peat's own cited source (SRC-1377) documenting cardiac FA over-consumption in diabetes while also recommending dietary DHA.
+- [Chandler et al., 2003, Cardiovasc Res](https://pubmed.ncbi.nlm.nih.gov/12829185/) (PMID:12829185, DOI:10.1016/s0008-6363(03)00327-4) — `primary_literature` / `supports_phenomenon`: Peat's own cited source (SRC-1335) confirming partial FAO inhibition increases glucose oxidation and myocardial contractile efficiency during acute swine demand ischemia.
+- [Lopaschuk et al., 2010, Physiol Rev](https://pubmed.ncbi.nlm.nih.gov/20086077/) (PMID:20086077, DOI:10.1152/physrev.00015.2009) — `primary_literature` / `supports_phenomenon`: Establishes that diabetic and ischemic hearts over-oxidize fatty acids at the expense of glucose oxidation, impairing cardiac efficiency.
+- [Mori et al., 2012, Circ Heart Fail](https://pubmed.ncbi.nlm.nih.gov/22705769/) (PMID:22705769, DOI:10.1161/CIRCHEARTFAILURE.112.966705) — `primary_literature` / `refutes_mechanism`: Peat's own cited source (SRC-2152) showing Ang II/PE reduced cardiac glucose oxidation via CDK-Rb-E2F/PDK4 with NO change in fatty acid beta-oxidation.
+- [Goodpaster & Sparks, 2017, Cell Metab](https://pubmed.ncbi.nlm.nih.gov/28467922/) (PMID:28467922, DOI:10.1016/j.cmet.2017.04.015) — `primary_literature` / `qualifies_phenomenon`: Modern synthesis defining obesity/T2D fuel pathology as impaired conditional switching (metabolic inflexibility) rather than uniformly elevated fat oxidation.
+- [Pontzer et al., 2021, Science](https://pubmed.ncbi.nlm.nih.gov/34385400/) (PMID:34385400, DOI:10.1126/science.abe5017) — `primary_literature` / `refutes_phenomenon`: Doubly labeled water analysis across ages 8 days to 95 years proving fat-free-mass-adjusted energy expenditure stays stable from age 20 to 60 rather than declining steadily from puberty.
 
 ## Peat's Cited Sources
 - [[SRC-1431 - Unknown (1948)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
@@ -60,18 +83,18 @@ tags:
 - [[SRC-3086 - Malpuech-Brug (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[immunodeficiency]])
 - [[SRC-3083 - F (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[immunodeficiency]])
 - [[SRC-3084 - Hans (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[immunodeficiency]])
-- [[SRC-1421 - Unknown (1899)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
-- [[SRC-1378 - Clejan (1986)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
+- [[SRC-1421 - Unknown (1899)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[diabetes]]) — Supports the observation that normal aging exhibits resistance to insulin-mediated glucose uptake, but Meneilly et al. attribute this to impaired insulin-mediated vasodilation/blood flow and never measure fatty acid oxidation, circulating FFAs, metabolic rate, or respiratory quotient.
+- [[SRC-1378 - Clejan (1986)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `tangential`, in [[glycemia]]) — Biochemical enzyme study showing growth hormone induces mitochondrial 2,4-dienoyl-CoA reductase for PUFA oxidation in hypophysectomized rats; does not assess glucose oxidation, metabolic rate, RQ, aging, obesity, or diabetes.
 - [[SRC-2158 - Burton (1986)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[heart-hormones]])
 - [[SRC-2157 - Jeremy (1992)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[heart-hormones]])
-- [[SRC-1422 - Unknown (1995)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[diabetes]])
+- [[SRC-1422 - Unknown (1995)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[diabetes]]) — Supports an aging-diabetes analogy centered on protein glycation (AGEs) and oxidative stress in Alzheimer's disease, but does not address free fatty acids, selective loss of glucose oxidation, fat-oxidation shift, or lowered metabolic rate/RQ.
 - [[SRC-2153 - Sidossis (1996)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[heart-hormones]])
 - [[SRC-2159 - Zarain-Herzberg (1999)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[heart-hormones]])
 - [[SRC-2160 - McKnight (1999)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[heart-hormones]])
-- [[SRC-1377 - Grynberg (2001)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[glycemia]])
+- [[SRC-1377 - Grynberg (2001)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[glycemia]]) — Supports diabetic cardiac over-reliance on oxygen-expensive fatty acid oxidation and benefit of shifting cardiac FA/glucose balance, but applies specifically to diabetic myocardium rather than systemic aging/obesity metabolic-rate decline—and Grynberg explicitly promotes dietary PUFA (DHA) as cardioprotective.
 - [[SRC-2156 - Ivanics (2001)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[heart-hormones]])
-- [[SRC-1335 - Chandler (2003)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[glucose-sucrose-diabetes]])
-- [[SRC-2152 - Mori (2012)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[heart-hormones]])
+- [[SRC-1335 - Chandler (2003)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[glucose-sucrose-diabetes]]) — Supports Peat's specific adduced statement that partial FAO inhibition improves myocardial glucose oxidation, contractile power, and efficiency during acute demand-induced ischemia in swine, but Peat extrapolates acute ischemic-heart pharmacology into a universal mechanism of aging, obesity, diabetes, and reduced whole-body metabolic rate/RQ.
+- [[SRC-2152 - Mori (2012)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `contradicts/mechanism`, in [[heart-hormones]]) — Supports selective reduction in cardiac glucose oxidation during adrenergic/Ang II hypertrophy, but directly contradicts Peat's claim (heart-hormones p16 & CLM-0487 mechanism) that adrenergic/Ang II stress shifts energy production to fatty acid oxidation via FFAs: Mori et al. explicitly found NO CHANGE in fatty acid beta-oxidation, attributed PDH suppression to cyclin/CDK-Rb-E2F -> PDK4 signaling, and showed therapeutic AT1R blockade restored glucose oxidation while INCREASING fatty acid oxidation.
 - [[SRC-2154 - Unknown (2013)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[heart-hormones]])
 - [[SRC-2155 - Mori (2013)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[heart-hormones]])
 
@@ -175,3 +198,9 @@ tags:
 > Obesity, like diabetes, seems to involve a cellular energy deficiency, resulting from the inability to metabolize sugar.
 - *Local mechanism phrasing:* Inability to oxidize sugar produces a cellular energy deficiency underlying both obesity and diabetes.
 - *Attribution note:* Asserted directly without citation.
+
+## Verification Search Log
+- `pubmed_search.py`: `Kelley DE[Author] AND Mandarino LJ[Author] AND 2000[dp]` → Retrieved Kelley & Mandarino (2000, Diabetes) demonstrating metabolic inflexibility and elevated basal muscle glucose oxidation in insulin resistance.
+- `pubmed_search.py`: `Goodpaster[Author] AND Sparks[Author] AND "Metabolic Flexibility"` → Retrieved Goodpaster & Sparks (2017, Cell Metab) review on metabolic flexibility in obesity and diabetes.
+- `pubmed_search.py`: `Lopaschuk[Author] AND "Myocardial fatty acid metabolism" AND 2010[dp]` → Retrieved Lopaschuk et al. (2010, Physiol Rev) on myocardial fatty acid over-oxidation in diabetes and heart disease.
+- `pubmed_search.py`: `Pontzer H[Author] AND Science[ta] AND 2021[dp] AND "energy expenditure"` → Retrieved Pontzer et al. (2021, Science) life-course human total energy expenditure trajectory.

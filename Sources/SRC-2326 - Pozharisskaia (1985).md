@@ -6,13 +6,13 @@ year: 1985
 journal_or_venue: null
 source_type: journal_article
 doi: null
-pmid: null
+pmid: 4080994
 pmcid: null
-canonical_url: null
+canonical_url: "https://pubmed.ncbi.nlm.nih.gov/4080994/"
 language: null
 region_note: null
 resolution_method: pubmed_checked_miss
-retrieval_status: pending
+retrieval_status: abstract_only
 dependent_claim_count: 1
 sole_source_claim_count: 0
 listed_in_article_count: 0
@@ -27,12 +27,18 @@ tags:
 ## Bibliographic Metadata
 - **Authors:** Pozharisskaia
 - **Year:** `1985` | **Venue:** Unknown
-- **Identifiers:** PMID `none` | DOI `none` | PMCID `none`
-- **URL:** _Unresolved_
-- **Retrieval Status:** `pending` (resolved via `pubmed_checked_miss`)
+- **Identifiers:** PMID `4080994` | DOI `none` | PMCID `none`
+- **URL:** https://pubmed.ncbi.nlm.nih.gov/4080994/
+- **Retrieval Status:** `abstract_only` (resolved via `pubmed_checked_miss`)
 - **Citation Graph Centrality:** `1` dependent claims (`0` sole-source), listed in `0` article(s)
 
+## Verified Source Findings
+Pozharisskaia et al. (1985, Radiobiologiia 25(6):763-767, PMID 4080994; Russian study with English PubMed abstract). Reported pathoanatomical microcirculatory changes and signs of disseminated intravascular coagulation (DIC) in animals exposed to high doses of ionizing radiation (intestinal and cerebral forms of acute radiation sickness). No mention of PUFAs.
+
 ## Dependent Claims
-- [[CLM-0809 - ionizing radiation mimics pufa toxicity by attacking unsta]] (`explicitly_cited`, fidelity: `pending`, in [[fats-degeneration3]])
+- [[CLM-0809 - ionizing radiation mimics pufa toxicity by attacking unsta]] (`explicitly_cited`, fidelity: `extrapolates`, in [[fats-degeneration3]]) — Supports high-dose radiation-induced DIC and microcirculatory disorders in acute radiation sickness, with zero data on PUFAs, lipid peroxidation, or shared PUFA-radiation pathogenesis.
 
 ## Raw Citations in Peat's Articles
+
+## Retrieval Search Log
+- `pubmed_search.py`: `Pozharisskaia[au] AND 1985[dp]` → Resolved PMID 4080994 and retrieved English PubMed abstract for Pozharisskaia et al. (1985).

@@ -24,21 +24,21 @@ tags:
 - **Extracted Canonical Claims:** `15` | **Bibliography Entries:** `46`
 
 ## Claims Asserted in This Article
-- [[CLM-0234 - activated charcoal adsorbs endotoxin reduces serotonin absorption]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0415 - unsaturated oils pufas inhibit thyroid displace cardiolipi]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0418 - bacterial lactic acid fermented foods yogurt sauerkraut to]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0234 - activated charcoal adsorbs endotoxin reduces serotonin absorption]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0415 - unsaturated oils pufas inhibit thyroid displace cardiolipi]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
+- [[CLM-0418 - bacterial lactic acid fermented foods yogurt sauerkraut to]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
 - [[CLM-0453 - anti barrier membrane bulk lipophilicity protein entry]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
-- [[CLM-0587 - endotoxin fasted exercise biophysical water uptake aerobic]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0700 - starch grain persorption causes arteriolar embolisms and t]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0724 - suppressing stored pufa lipolysis via frequent balanced me]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0875 - aging is modifiable failure of scarless regeneration drive]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0936 - estrogen progesterone disturbance peaks coincide with thyr]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0987 - true cows milk allergy is rare and commercial milk reactio]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0998 - carrageenan intact gut penetration macrophage depletion p4]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0999 - sulfite preservatives allergy fatal bronchoconstriction re]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-1000 - post 1940s parallel rise ibd liver tumors cirrhosis young]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-1001 - bowel permeability food and commensal antigens burkitt inf]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-1002 - low cholesterol and protein deficiency impair thyroid horm]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0587 - endotoxin fasted exercise biophysical water uptake aerobic]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0700 - starch grain persorption causes arteriolar embolisms and t]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
+- [[CLM-0724 - suppressing stored pufa lipolysis via frequent balanced me]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
+- [[CLM-0875 - aging is modifiable failure of scarless regeneration drive]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0936 - estrogen progesterone disturbance peaks coincide with thyr]] (`phenomenon: refuted`, `mechanism: none_proposed`)
+- [[CLM-0987 - true cows milk allergy is rare and commercial milk reactio]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
+- [[CLM-0998 - carrageenan intact gut penetration macrophage depletion p4]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
+- [[CLM-0999 - sulfite preservatives allergy fatal bronchoconstriction re]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-1000 - post 1940s parallel rise ibd liver tumors cirrhosis young]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
+- [[CLM-1001 - bowel permeability food and commensal antigens burkitt inf]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-1002 - low cholesterol and protein deficiency impair thyroid horm]] (`phenomenon: partially_confirmed`, `mechanism: none_proposed`)
 
 ## Bibliography
 1. [[SRC-3773 - Roch-Arveiller (1979)]] — Roch-Arveiller (1979). [Biological and pharmacological effects of carrageenan (author's transl)]. Pathologie-biologie.

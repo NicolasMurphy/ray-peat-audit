@@ -12,7 +12,7 @@ canonical_url: null
 language: null
 region_note: null
 resolution_method: pubmed_checked_miss
-retrieval_status: pending
+retrieval_status: unretrievable
 dependent_claim_count: 1
 sole_source_claim_count: 0
 listed_in_article_count: 0
@@ -29,10 +29,16 @@ tags:
 - **Year:** `n.d.` | **Venue:** Unknown
 - **Identifiers:** PMID `none` | DOI `none` | PMCID `none`
 - **URL:** _Unresolved_
-- **Retrieval Status:** `pending` (resolved via `pubmed_checked_miss`)
+- **Retrieval Status:** `unretrievable` (resolved via `pubmed_checked_miss`)
 - **Citation Graph Centrality:** `1` dependent claims (`0` sole-source), listed in `0` article(s)
 
+## Verified Source Findings
+Bare author-name mention of Elwood Jensen's 1950s–1960s isotope-labeled estradiol work with no specific paper citation provided.
+
 ## Dependent Claims
-- [[CLM-0725 - jensen estrogen receptor isotope experiment false er inact]] (`explicitly_cited`, fidelity: `pending`, in [[cancer-progesterone]])
+- [[CLM-0725 - jensen estrogen receptor isotope experiment false er inact]] (`explicitly_cited`, fidelity: `unretrievable`, in [[cancer-progesterone]]) — Adversarial citation: bare mention of Elwood Jensen to criticize his classical estrogen-receptor experiments; no specific article cited or retrieved.
 
 ## Raw Citations in Peat's Articles
+
+## Retrieval Search Log
+- `pubmed_search.py`: `Jensen EV[au] AND "transhydrogenation"` → No PubMed record matching bare name citation to a specific 1950s isotope paper.

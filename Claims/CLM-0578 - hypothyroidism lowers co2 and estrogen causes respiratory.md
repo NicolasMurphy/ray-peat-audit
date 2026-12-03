@@ -4,18 +4,18 @@ claim_id: CLM-0578
 claim_tier: thesis
 claim_type: clinical_outcome
 biological_context: human_clinical
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
-own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+verification_status: verified
+phenomenon_status: refuted
+mechanism_status: wrong_mechanism
+own_source_contradicts: contradicts_both
+own_source_contradiction_count: 1
+evidence_scope: human_rct_or_regulator
+confidence: high
+timing_vs_field: behind_or_outdated
 first_asserted_date: 1997–2006
 date_precision: date_range
-field_first_primary_year: null
-field_consensus_year: null
+field_first_primary_year: 1975
+field_consensus_year: 1999
 citation_rollup: mixed
 article_count: 9
 cited_source_count: 17
@@ -41,27 +41,47 @@ tags:
 - **Proposed Mechanism:** Profoundly lowered basal oxidative metabolism in hypothyroidism decreases metabolic CO2 production, while estrogen excess stimulates respiratory alkalosis.
 - **First Asserted:** `1997–2006` (date_range) — Earliest Wayback verified in coronaryprogesterone (latest ref: 1999, copyright: 2006, Wayback: 2006-06-07); also asserted in 8 other article(s).
 - **Citation Status:** `mixed` (17 Peat-cited source(s) across 9 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `refuted` | **Mechanism Verdict:** `wrong_mechanism` | **Timing vs. Field:** `behind_or_outdated`
+- **Own Cited Source Contradicts Claim:** `contradicts_both` (`1` contradicting source(s)) — [SRC-2011] Orr-Walker et al. (1999, PMID 10372700) directly contradicts CLM-0578 on both phenomenon and mechanism: Peat cited this double-blind RCT to claim estrogen-HRT causes respiratory alkalosis while omitting the next sentence of its abstract—'There were no changes in bicarbonate concentrations or partial pressure of carbon dioxide in those receiving estrogen alone or placebo'—proving the progestogen MPA, not estrogen, drove the respiratory alkalosis.
+
+## Verdict Analysis
+### Phenomenon
+Both halves of this claim invert established human clinical physiology. First, although severe hypothyroidism reduces basal metabolic CO2 production, its classic and clinically dominant acid-base consequence is *alveolar hypoventilation, CO2 retention (hypercapnia), and respiratory acidosis*—not respiratory alkalosis. Landmark physiological testing demonstrated profound depression of hypoxic and hypercapnic ventilatory drive in myxedema and hypothyroidism, reversible with thyroid hormone replacement ([Zwillich et al., 1975, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/1113761/)), and modern critical-care reviews identify hypercapnic/mixed respiratory failure as a defining feature of myxedema coma ([Kruithoff & Gigliotti, 2025, Endocr Pract](https://pubmed.ncbi.nlm.nih.gov/40553957/)). Even Peat's own cited single-patient perioperative case report explicitly characterized its acute respiratory alkalosis as a 'unique presentation' while noting that hypothyroid ventilatory failures are 'associated most frequently with severe hypoxia and carbon dioxide (CO2) retention' ([Lee & Levine, 1999, Can J Anaesth](https://pubmed.ncbi.nlm.nih.gov/10084002/)). Second, estrogen alone does *not* induce respiratory alkalosis in humans: in Peat's own cited double-blind factorial RCT in postmenopausal women, conjugated equine estrogen alone (0.625 mg/d) produced zero change in serum bicarbonate or PCO2 relative to placebo—respiratory alkalosis occurred exclusively in women receiving the progestogen medroxyprogesterone acetate (MPA) alone or CEE+MPA ([Orr-Walker et al., 1999, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/10372700/)).
+
+### Proposed Mechanism
+Both mechanistic assertions fail. In overt hypothyroidism, depression of central and peripheral chemoreceptor ventilatory drive ([Zwillich et al., 1975, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/1113761/)) and respiratory muscle weakness typically outweigh reduced metabolic CO2 generation, yielding hypercapnia rather than hypocarbic alkalosis (making [Lee & Levine, 1999, Can J Anaesth](https://pubmed.ncbi.nlm.nih.gov/10084002/) an extreme perioperative anomaly). For reproductive hormones, respiratory alkalosis in pregnancy, the luteal phase, and combined HRT is driven by *progesterone/progestogens* stimulating central hypothalamic respiratory output (via estrogen-primed progesterone receptors, blocked by RU486; [Bayliss et al., 1990, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/2294002/); [Ejikeme et al., 2025, Respir Med](https://pubmed.ncbi.nlm.nih.gov/40614834/))—NOT by unopposed estrogen excess, as directly confirmed by the estrogen-only arm of [Orr-Walker et al., 1999, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/10372700/).
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `1975` | **Mainstream / Regulatory Consensus:** `1999`
+
+Hypothyroid ventilatory depression/hypercapnia was firmly established in 1975 ([Zwillich et al., 1975, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/1113761/)), progesterone-receptor-mediated central respiratory stimulation was established by 1990 ([Bayliss et al., 1990, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/2294002/)), and the null effect of unopposed estrogen on postmenopausal PCO2/bicarbonate was proven in a double-blind RCT in 1999 ([Orr-Walker et al., 1999, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/10372700/))—all well before Peat's 2006 verified Wayback assertion.
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Zwillich et al., 1975, N Engl J Med](https://pubmed.ncbi.nlm.nih.gov/1113761/) (PMID:1113761, DOI:10.1056/NEJM197503272921302) — `primary_literature` / `refutes_phenomenon`: Classic human study showing markedly depressed hypoxic and hypercapnic ventilatory drives in myxedema/hypothyroidism driving alveolar hypoventilation and CO2 retention.
+- [Bayliss et al., 1990, Endocrinology](https://pubmed.ncbi.nlm.nih.gov/2294002/) (PMID:2294002, DOI:10.1210/endo-126-1-519) — `primary_literature` / `refutes_mechanism`: Demonstrates progesterone stimulates central respiratory output via a genomic hypothalamic PR-dependent mechanism (requiring estrogen priming to induce PRs, blocked by RU486).
+- [Lee & Levine, 1999, Can J Anaesth](https://pubmed.ncbi.nlm.nih.gov/10084002/) (PMID:10084002, DOI:10.1007/BF03012556) — `primary_literature` / `qualifies_phenomenon`: Peat's own cited n=1 case report of perioperative hypothyroid respiratory alkalosis, explicitly noting it was a unique exception to typical hypothyroid CO2 retention.
+- [Orr-Walker et al., 1999, J Clin Endocrinol Metab](https://pubmed.ncbi.nlm.nih.gov/10372700/) (PMID:10372700, DOI:10.1210/jcem.84.6.5797) — `primary_literature` / `refutes_phenomenon`: Peat's own cited factorial double-blind RCT: CEE alone produced zero change in PCO2 or HCO3- vs placebo; respiratory alkalosis occurred only in MPA and CEE+MPA arms.
+- [Kruithoff & Gigliotti, 2025, Endocr Pract](https://pubmed.ncbi.nlm.nih.gov/40553957/) (PMID:40553957, DOI:10.1016/j.eprac.2025.06.010) — `primary_literature` / `refutes_phenomenon`: Modern clinical review confirming mixed/hypercapnic respiratory failure and hypothermia as classic features of decompensated hypothyroidism.
+- [Ejikeme et al., 2025, Respir Med](https://pubmed.ncbi.nlm.nih.gov/40614834/) (PMID:40614834, DOI:10.1016/j.rmed.2025.108245) — `primary_literature` / `qualifies_phenomenon`: Reviews pregnancy respiratory adaptations driven predominantly by progesterone alongside estrogen-primed hormonal and mechanical factors.
 
 ## Peat's Cited Sources
-- [[SRC-4054 - Todd (1995)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[altitude-mortality]])
+- [[SRC-4054 - Todd (1995)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[altitude-mortality]])
 - [[SRC-4055 - Cheung (1996)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[altitude-mortality]])
 - [[SRC-4053 - Folgering (1999)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[altitude-mortality]])
 - [[SRC-3510 - Unknown (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[phosphate-activation-aging]])
 - [[SRC-2012 - Unknown (1979)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[bonedensity]])
 - [[SRC-2013 - Unknown (1984)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[bonedensity]])
-- [[SRC-2010 - Unknown (1992)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[bonedensity]])
+- [[SRC-2010 - Unknown (1992)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `tangential`, in [[bonedensity]]) — Studied renal calcium/phosphate effects of high-altitude respiratory alkalosis in men; provides no evidence that estrogen or hypothyroidism causes respiratory alkalosis.
 - [[SRC-2014 - Unknown (1996)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[bonedensity]])
-- [[SRC-1752 - Frick (1997)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[the-cancer-matrix]])
+- [[SRC-1752 - Frick (1997)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `tangential`, in [[the-cancer-matrix]]) — Supports Peat's sidebar note in the-cancer-matrix that higher medium pH raised osteoblast collagen mRNA in vitro, but does not address hypothyroidism, estrogen, CO2 production, or respiratory alkalosis.
 - [[SRC-2015 - Unknown (1997)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[bonedensity]])
-- [[SRC-0956 - Lee (1999)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[co2]])
-- [[SRC-2011 - Unknown (1999)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[bonedensity]])
+- [[SRC-0956 - Lee (1999)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[co2]]) — Directly supports the rare case-report observation of perioperative respiratory alkalosis with low minute ventilation in severe hypothyroidism, but Peat generalizes an explicitly 'unique' n=1 case while omitting the authors' own baseline statement that hypothyroid ventilatory failure most commonly causes CO2 retention (hypercapnia), and the paper provides no evidence on estrogen.
+- [[SRC-2011 - Unknown (1999)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `contradicts/both`, in [[bonedensity]]) — Direct own-source contradiction on both phenomenon and mechanism: Peat explicitly cites Orr-Walker et al. (1999) as proof that 'estrogen-HRT' causes respiratory alkalosis, quoting the MPA and E+MPA sentences while omitting the very next sentence of the abstract—'There were no changes in bicarbonate concentrations or partial pressure of carbon dioxide in those receiving estrogen alone or placebo.' The RCT's own factorial arms prove the progestogen (MPA), NOT estrogen, drove the respiratory alkalosis.
 - [[SRC-2016 - Unknown (1999)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[bonedensity]])
 - [[SRC-3508 - Han (2002)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[phosphate-activation-aging]])
 - [[SRC-3509 - Xu (2003)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[phosphate-activation-aging]])
-- [[SRC-1753 - Harguindey (2005)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[the-cancer-matrix]])
-- [[SRC-1754 - Parks (2011)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[the-cancer-matrix]])
+- [[SRC-1753 - Harguindey (2005)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `tangential`, in [[the-cancer-matrix]]) — Concerns cancer-specific intracellular alkalinization/interstitial acidosis via NHE1, not systemic respiratory alkalosis from hypothyroidism or estrogen.
+- [[SRC-1754 - Parks (2011)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `tangential`, in [[the-cancer-matrix]]) — Reviews solid-tumor cellular pH regulation (CAIX/HIF-1); unrelated to hypothyroid CO2 production or estrogen-induced respiratory alkalosis.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
@@ -123,3 +143,9 @@ tags:
 > Besides living at a high elevation or breathing extra carbon dioxide, the most certain way to increase the amount of carbon dioxide in the eye, and to prevent an excess of lactic acid, is to make sure that your thyroid function is adequate.
 - *Local mechanism phrasing:* Thyroid-driven oxidative respiration produces endogenous CO2 and suppresses lactic acid.
 - *Attribution note:* Asserted bare.
+
+## Verification Search Log
+- `pubmed_search.py`: `Zwillich[Author] AND hypothyroidism AND ventilatory` → Retrieved Zwillich et al. (1975, NEJM) proving depressed hypoxic/hypercapnic ventilatory drive in hypothyroidism/myxedema.
+- `pubmed_search.py`: `(Bayliss[Author] OR Behan[Author]) AND progesterone AND ventilation AND (estrogen OR CO2)` → Retrieved Bayliss et al. (1990) establishing hypothalamic PR-mediated respiratory stimulation by progesterone.
+- `pubmed_search.py`: `Orr-Walker[Author] AND "Hormone replacement therapy causes a respiratory alkalosis" AND 1999[dp]` → Retrieved Orr-Walker et al. (1999) factorial RCT showing estrogen alone had no effect on PCO2/bicarbonate.
+- `pubmed_search.py`: `hypothyroidism[tiab] AND (hypercapnia OR hypoventilation OR "ventilatory drive" OR "respiratory failure") AND (review[pt] OR human)` → Retrieved Kruithoff & Gigliotti (2025) confirming respiratory failure/hypoventilation in severe hypothyroidism.

@@ -67,7 +67,7 @@ Peat asserted this bare thesis in 1999-2006—decades after rodent hepatic-inact
 - [Ingenbleek, 2018, Front Endocrinol](https://pubmed.ncbi.nlm.nih.gov/30233492/) (PMID:30233492, DOI:10.3389/fendo.2018.00487) — `primary_literature` / `context`: Reviews protein-energy malnutrition effects on transthyretin and thyroid hormone transport/homeostasis.
 
 ## Peat's Cited Sources
-- [[SRC-0826 - Tom (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[multiple-sclerosis]])
+- [[SRC-0826 - Tom (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `pending`, in [[multiple-sclerosis]])
 - [[SRC-3764 - Biskind (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[vegetables]])
 - [[SRC-1940 - Unknown (1941)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[tissue-bound-estrogen]])
 - [[SRC-1941 - Unknown (1946)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[tissue-bound-estrogen]])

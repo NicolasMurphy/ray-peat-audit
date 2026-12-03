@@ -37,7 +37,7 @@ tags:
 - **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
 
 ## Peat's Cited Sources
-- [[SRC-0022 - Miller (1991)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[serotonin-depression-aggression]])
+- [[SRC-0022 - Miller (1991)]] (`bibliography_inferred`, retrieval: `metadata_only`, fidelity: `pending`, in [[serotonin-depression-aggression]])
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions

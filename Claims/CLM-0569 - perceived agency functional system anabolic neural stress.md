@@ -4,18 +4,18 @@ claim_id: CLM-0569
 claim_tier: thesis
 claim_type: physiological
 biological_context: mammalian_general
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
+verification_status: verified
+phenomenon_status: partially_confirmed
+mechanism_status: wrong_mechanism
+own_source_contradicts: "no"
 own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+evidence_scope: animal_in_vivo
+confidence: high
+timing_vs_field: citing_established
 first_asserted_date: 2000–2006
 date_precision: date_range
-field_first_primary_year: null
-field_consensus_year: null
+field_first_primary_year: 1968
+field_consensus_year: 1998
 citation_rollup: mixed
 article_count: 6
 cited_source_count: 12
@@ -38,21 +38,39 @@ tags:
 - **Proposed Mechanism:** Expectations and active adaptive plans represented in the neocortex/frontal lobes shift peripheral organ innervation toward higher oxidative efficiency and anabolic protection against cortisol-driven catabolism, channeling breakdown nutrients from idle tissues to active tissues.
 - **First Asserted:** `2000–2006` (date_range) — Earliest Wayback verified in aging-estrogen-progesterone (latest ref: 2000, copyright: 2006, Wayback: 2006-08-10); also asserted in 5 other article(s).
 - **Citation Status:** `mixed` (12 Peat-cited source(s) across 6 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `wrong_mechanism` | **Timing vs. Field:** `citing_established`
+- **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
+
+## Verdict Analysis
+### Phenomenon
+Peat weaves two genuinely confirmed neurobiological phenomena into an unsubstantiated bioenergetic synthesis. First, it is firmly confirmed that psychological controllability, behavioral feedback, and opportunities for active coping—including specifically allowing restrained rats to **bite a wooden stick**—dramatically reduce stress-induced gastric ulceration: Jay Weiss's classic yoked-control studies proved that rats able to perform coping responses with behavioral feedback developed far less severe gastric pathology than yoked rats receiving identical physical shocks without control ([Weiss, 1968, J Comp Physiol Psychol](https://pubmed.ncbi.nlm.nih.gov/5668311/); [Weiss, 1971, J Comp Physiol Psychol](https://pubmed.ncbi.nlm.nih.gov/5166077/)), and [Tanaka et al., 1998, Pharmacol Biochem Behav](https://pubmed.ncbi.nlm.nih.gov/9443532/) directly demonstrated that allowing cold-restrained rats to bite a wooden stick slashed mean gastric ulcer count from 11.8 ± 1.3 to 1.8 ± 0.7 and cumulative lesion length from 26.2 ± 7.4 mm to 6.8 ± 3.9 mm. Second, sustained purposeful behavioral engagement drives regional use-dependent structural plasticity—exemplified by posterior hippocampal gray-matter enlargement correlating with years of spatial navigation in London taxi drivers ([Maguire et al., 2000, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/10716738/)). However, there is no primary evidence for Peat's overarching claim that neocortical expectations or 'functional systems' directly organize peripheral innervation to raise tissue 'oxidative efficiency' or orchestrate selective transfer of amino acids from idle organs to nourish the active system.
+
+### Proposed Mechanism
+Peat's proposed mechanism—that cortical 'acceptors of action' shift peripheral innervation toward higher oxidative efficiency and anabolic protection against cortisol while channeling breakdown nutrients from idle tissues—is not supported by neurogastroenterology or stress physiology. Intracerebral microdialysis directly proved how aggressive biting protects restrained rats from gastric bleeding and ulcers: biting **attenuated central stress-induced noradrenaline release in the amygdala** (206% vs 304% of basal levels, with immediate post-stress recovery versus 80-minute persistence in non-biting rats), thereby suppressing central limbic-autonomic and sympathetic/vagal ulcerogenic cascades rather than directly increasing gastric mitochondrial oxidative efficiency ([Tanaka et al., 1998, Pharmacol Biochem Behav](https://pubmed.ncbi.nlm.nih.gov/9443532/); [Weiss, 1971, J Comp Physiol Psychol](https://pubmed.ncbi.nlm.nih.gov/5166077/)). Similarly, use-dependent regional brain expansion ([Maguire et al., 2000, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/10716738/)) and skeletal-muscle resistance to glucocorticoid atrophy reflect local activity-dependent synaptic/neurotrophic remodeling and local mechanotransduction/mTOR signaling, not systemic redistribution of idle-tissue protein guided by neocortical trophic nerves.
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `1968` | **Mainstream / Regulatory Consensus:** `1998`
+
+The confirmed behavioral-coping protection against stress ulcers was established in 1968–1971 ([Weiss, 1968, J Comp Physiol Psychol](https://pubmed.ncbi.nlm.nih.gov/5668311/); [Weiss, 1971, J Comp Physiol Psychol](https://pubmed.ncbi.nlm.nih.gov/5166077/)), the biting/restraint-ulcer amygdala-noradrenaline mechanism was published in 1998 ([Tanaka et al., 1998, Pharmacol Biochem Behav](https://pubmed.ncbi.nlm.nih.gov/9443532/)), and the London taxi-driver hippocampal plasticity study appeared in 2000 ([Maguire et al., 2000, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/10716738/))—all prior to or concurrent with Peat's 2000–2006 essays synthesizing Anokhin's 1930s–1970s Soviet functional-systems concepts.
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Weiss, 1968, J Comp Physiol Psychol](https://pubmed.ncbi.nlm.nih.gov/5668311/) (PMID:5668311, DOI:10.1037/h0025562) — `primary_literature` / `supports_phenomenon`: Foundational yoked-control experiment proving behavioral coping/control markedly reduces stress-induced gastric ulceration.
+- [Weiss, 1971, J Comp Physiol Psychol](https://pubmed.ncbi.nlm.nih.gov/5166077/) (PMID:5166077, DOI:10.1037/h0031581) — `primary_literature` / `supports_phenomenon`: Demonstrated that coping responses combined with relevant feedback signals strongly protect against stress ulcer pathology.
+- [Tanaka et al., 1998, Pharmacol Biochem Behav](https://pubmed.ncbi.nlm.nih.gov/9443532/) (PMID:9443532, DOI:10.1016/s0091-3057(97)00312-2) — `primary_literature` / `refutes_mechanism`: Microdialysis study proving wooden-stick biting during cold restraint reduces gastric ulcers (1.8 vs 11.8) by blunting amygdala noradrenaline release (206% vs 304%), rather than peripheral oxidative-efficiency trophic innervation.
+- [Maguire et al., 2000, Proc Natl Acad Sci U S A](https://pubmed.ncbi.nlm.nih.gov/10716738/) (PMID:10716738, DOI:10.1073/pnas.070039597) — `primary_literature` / `supports_phenomenon`: Structural MRI demonstrating enlarged posterior hippocampi correlating with spatial navigation tenure in London taxi drivers.
 
 ## Peat's Cited Sources
-- [[SRC-1039 - Hans (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `pending`, in [[aging-estrogen-progesterone]])
-- [[SRC-1793 - P (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[aging-estrogen-progesterone]])
-- [[SRC-2885 - F (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[adaptive-substance]])
+- [[SRC-1039 - Hans (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[aging-estrogen-progesterone]]) — Author-only inline mention ('Hans Selye') without a specific publication; cannot audit citation fidelity against a specific source text.
+- [[SRC-1793 - P (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[aging-estrogen-progesterone]]) — Author/concept-only inline mention ('P. K. Anokhin') without a specific cited article or page; fidelity cannot be audited against a specific text.
+- [[SRC-2885 - F (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[adaptive-substance]]) — Author-only inline mention ('F.Z. Meerson') without a specific bibliographic reference; fidelity cannot be audited against a specific source text.
 - [[SRC-3651 - M (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[autonomic-systems]])
 - [[SRC-3652 - P (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[autonomic-systems]])
 - [[SRC-3653 - Ray (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[autonomic-systems]])
-- [[SRC-2884 - Ukhtomsky (1950)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[adaptive-substance]])
+- [[SRC-2884 - Ukhtomsky (1950)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[adaptive-substance]]) — 1950 Russian Collected Works volume confirmed bibliographically (metadata_only) without retrievable full text; cannot verify passage-level fidelity.
 - [[SRC-4189 - Unknown (1975)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[howdoyouknow]])
 - [[SRC-4190 - Unknown (1978)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[howdoyouknow]])
-- [[SRC-2882 - Unknown (1979)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[adaptive-substance]])
-- [[SRC-2883 - Unknown (1989)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[adaptive-substance]])
+- [[SRC-2882 - Unknown (1979)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[adaptive-substance]]) — Russian-language monograph confirmed bibliographically (metadata_only) without retrievable full text; cannot verify whether Anokhin's 1979 volume claimed cortical functional systems directly improve peripheral oxidative efficiency or shuttle amino acids from idle to active tissues.
+- [[SRC-2883 - Unknown (1989)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[adaptive-substance]]) — Proceedings book chapter confirmed bibliographically (metadata_only) without retrievable full text; fidelity cannot be directly verified.
 - [[SRC-4191 - Unknown (1998)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[howdoyouknow]])
 
 ## Wording Variants & Adduced Evidence Occurrences
@@ -118,3 +136,8 @@ tags:
 #### [[physiology-texts-and-the-real-world]] (¶1, `asserted_bare`)
 > Acceptor of action, innate and learned models of reality. Intentionality is involved in “reflexes.”
 - *Attribution note:* Asserted without citation.
+
+## Verification Search Log
+- `pubmed_search.py`: `Weiss JM[au] AND (1968[dp] OR 1971[dp]) AND ulcer` → Retrieved Weiss 1968 (PMID 5668311) and Weiss 1971 (PMID 5166077) coping-ulcer landmarks.
+- `pubmed_search.py`: `(biting OR chewing) AND restraint AND (ulcer OR gastric) AND (Tsuda[au] OR Tanaka[au] OR Gomez[au] OR Henke[au])` → Retrieved Tanaka et al. 1998 (PMID 9443532) showing wooden-stick biting attenuates amygdala NA release and restraint gastric ulcers.
+- `pubmed_search.py`: `Maguire EA[au] AND 2000[dp] AND taxi` → Retrieved Maguire et al. 2000 (PNAS, PMID 10716738) on London taxi driver hippocampal structural plasticity.

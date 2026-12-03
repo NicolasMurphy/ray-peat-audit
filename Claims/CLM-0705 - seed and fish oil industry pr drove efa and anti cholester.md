@@ -4,18 +4,18 @@ claim_id: CLM-0705
 claim_tier: thesis
 claim_type: historical_institutional
 biological_context: institutional_historical
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
+verification_status: verified
+phenomenon_status: partially_confirmed
+mechanism_status: none_proposed
+own_source_contradicts: "no"
 own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+evidence_scope: human_rct_or_regulator
+confidence: high
+timing_vs_field: divergent_no_consensus
 first_asserted_date: 1986–2006
 date_precision: date_range
-field_first_primary_year: null
-field_consensus_year: null
+field_first_primary_year: 1929
+field_consensus_year: 1982
 citation_rollup: mixed
 article_count: 10
 cited_source_count: 17
@@ -42,26 +42,50 @@ tags:
 - **Proposed Mechanism:** _None proposed_
 - **First Asserted:** `1986–2006` (date_range) — Earliest Wayback verified in coronaryprogesterone (latest ref: 1999, copyright: 2006, Wayback: 2006-06-07); also asserted in 9 other article(s).
 - **Citation Status:** `mixed` (17 Peat-cited source(s) across 10 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `none_proposed` | **Timing vs. Field:** `divergent_no_consensus`
+- **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
+
+## Verdict Analysis
+### Phenomenon
+Historical evidence partially confirms Peat's institutional observation that commercial food, agricultural, and industry interests actively promoted vegetable-oil shortenings and shaped mid-20th-century cardiovascular nutrition discourse: early 20th-century industrial hydrogenation (e.g., Crisco from cottonseed oil) expanded seed-oil consumption, archival analyses document industry sponsorship biasing coronary heart disease literature ([Kearns et al., 2016, JAMA Intern Med](https://pubmed.ncbi.nlm.nih.gov/27617709/)), historical critiques have scrutinised conflicts of interest and trial selection in the early diet-heart consensus ([Teicholz, 2023, Curr Opin Endocrinol Diabetes Obes](https://pubmed.ncbi.nlm.nih.gov/36477384/)), recovered data from the 1968–1973 Minnesota Coronary Experiment showed linoleic-acid corn oil lowered serum cholesterol without reducing mortality ([Ramsden et al., 2016, BMJ](https://pubmed.ncbi.nlm.nih.gov/27071971/)), and modern Cochrane reviews show omega-3 supplements confer little or no reduction in all-cause or cardiovascular mortality ([Abdelhamid et al., 2020, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/32114706/)). However, Peat's overarching claim that polyunsaturated fatty acid (PUFA) essentiality and cardiovascular dietary guidelines were purely commercial paint-oil/livestock propaganda 'rather than sound scientific evidence'—and that unsaturated oils 'were proven to cause heart disease as well as cancer'—is refuted by primary clinical science. Mammalian and human essentiality of both linoleic acid (omega-6) and alpha-linolenic acid (omega-3) is biochemically established independent of industry marketing, proven from Burr & Burr (1929) through adult and pediatric fat-free total parenteral nutrition deficiency cases cured by linoleic and linolenic acids ([Spector & Kim, 2015, J Lipid Res](https://pubmed.ncbi.nlm.nih.gov/25339684/); [Collins et al., 1971, Nutr Metab](https://pubmed.ncbi.nlm.nih.gov/5001758/); [Holman et al., 1982, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/6801965/)). Moreover, long-term RCT meta-analyses demonstrate that reducing saturated fat reduces combined cardiovascular events by 17% (RR 0.83, 95% CI 0.70–0.98; [Hooper et al., 2020, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/32827219/); [Sacks et al., 2017, Circulation](https://pubmed.ncbi.nlm.nih.gov/28620111/)), while across 47 RCTs (108,194 participants) increasing omega-3 or PUFA does not establish a major cancer hazard (LCn3 cancer diagnosis RR 1.02, 95% CI 0.98–1.07; total PUFA RR 1.19, 95% CI 0.99–1.42, offset by cardiovascular reductions; [Hanson et al., 2020, Br J Cancer](https://pubmed.ncbi.nlm.nih.gov/32114592/)).
+
+### Proposed Mechanism
+No canonical physiological mechanism was proposed on this historical-institutional thesis (mechanism_status='none_proposed'). Biochemically, mammals lack delta-12 and delta-15 desaturases required to synthesize linoleic and alpha-linolenic acids de novo, rendering these PUFAs true essential nutrients ([Spector & Kim, 2015, J Lipid Res](https://pubmed.ncbi.nlm.nih.gov/25339684/)), while replacing saturated fatty acids with unsaturated fatty acids lowers LDL cholesterol via hepatic LDL-receptor upregulation ([Sacks et al., 2017, Circulation](https://pubmed.ncbi.nlm.nih.gov/28620111/)).
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `1929` | **Mainstream / Regulatory Consensus:** `1982`
+
+Human biochemical essentiality of linoleic acid ([Collins et al., 1971, Nutr Metab](https://pubmed.ncbi.nlm.nih.gov/5001758/)) and alpha-linolenic acid ([Holman et al., 1982, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/6801965/)) was already confirmed prior to Peat's 1986–2006 essays. While historians and re-analyses ([Ramsden et al., 2016, BMJ](https://pubmed.ncbi.nlm.nih.gov/27071971/); [Kearns et al., 2016, JAMA Intern Med](https://pubmed.ncbi.nlm.nih.gov/27617709/)) later documented genuine industry influence and nuance in single-oil linoleic trials, Peat's overarching thesis rejecting PUFA essentiality and characterizing seed-oil nutrition science as paint-industry fraud remains a contrarian position outside mainstream biomedical and historical consensus.
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Collins et al., 1971, Nutr Metab](https://pubmed.ncbi.nlm.nih.gov/5001758/) (PMID:5001758, DOI:10.1159/000175332) — `primary_literature` / `refutes_phenomenon`: Direct clinical demonstration of adult human linoleic acid deficiency on fat-free parenteral nutrition.
+- [Holman et al., 1982, Am J Clin Nutr](https://pubmed.ncbi.nlm.nih.gov/6801965/) (PMID:6801965, DOI:10.1093/ajcn/35.3.617) — `primary_literature` / `refutes_phenomenon`: Documented human alpha-linolenic acid (omega-3) deficiency causing neuropathy and visual blurring during TPN, reversed by linolenic acid.
+- [Spector & Kim, 2015, J Lipid Res](https://pubmed.ncbi.nlm.nih.gov/25339684/) (PMID:25339684, DOI:10.1194/jlr.R055095) — `primary_literature` / `refutes_phenomenon`: Historical/biochemical review documenting Burr & Burr (1929) and establishing why mammals strictly require dietary linoleic and linolenic acids.
+- [Ramsden et al., 2016, BMJ](https://pubmed.ncbi.nlm.nih.gov/27071971/) (PMID:27071971, DOI:10.1136/bmj.i1246) — `systematic_review_or_meta` / `qualifies_phenomenon`: Recovered Minnesota Coronary Experiment data showing linoleic-acid corn oil lowered serum cholesterol without reducing mortality, highlighting incomplete publication in early diet-heart trials.
+- [Kearns et al., 2016, JAMA Intern Med](https://pubmed.ncbi.nlm.nih.gov/27617709/) (PMID:27617709, DOI:10.1001/jamainternmed.2016.5394) — `primary_literature` / `supports_phenomenon`: Archival document analysis confirming food-industry sponsorship (Sugar Research Foundation, 1965-1967) actively shaped mid-century CHD dietary fat debates.
+- [Sacks et al., 2017, Circulation](https://pubmed.ncbi.nlm.nih.gov/28620111/) (PMID:28620111, DOI:10.1161/CIR.0000000000000510) — `systematic_review_or_meta` / `refutes_phenomenon`: AHA Presidential Advisory synthesizing controlled clinical trials supporting replacement of saturated fat with PUFA to lower LDL and CVD risk.
+- [Hooper et al., 2020, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/32827219/) (PMID:32827219, DOI:10.1002/14651858.CD011737.pub3) — `systematic_review_or_meta` / `refutes_phenomenon`: Cochrane meta-analysis of 15 RCTs (56,675 adults): reducing saturated fat lowers combined CVD events by 17% (RR 0.83) with no evidence of harm.
+- [Hanson et al., 2020, Br J Cancer](https://pubmed.ncbi.nlm.nih.gov/32114592/) (PMID:32114592, DOI:10.1038/s41416-020-0761-6) — `systematic_review_or_meta` / `qualifies_phenomenon`: Meta-analysis of 47 RCTs (108,194 participants): LCn3 has little/no effect on cancer (RR 1.02) and total PUFA shows at most a borderline/very small signal (RR 1.19, 95% CI 0.99-1.42) offset by CVD benefit.
+- [Abdelhamid et al., 2020, Cochrane Database Syst Rev](https://pubmed.ncbi.nlm.nih.gov/32114706/) (PMID:32114706, DOI:10.1002/14651858.CD003177.pub5) — `systematic_review_or_meta` / `supports_phenomenon`: Cochrane meta-analysis showing increased omega-3 supplements produce little or no effect on all-cause or cardiovascular mortality, qualifying aggressive fish-oil marketing.
+- [Teicholz, 2023, Curr Opin Endocrinol Diabetes Obes](https://pubmed.ncbi.nlm.nih.gov/36477384/) (PMID:36477384, DOI:10.1097/MED.0000000000000791) — `primary_literature` / `supports_phenomenon`: Historical review examining AHA institutional conflicts and early diet-heart guideline formation.
 
 ## Peat's Cited Sources
-- [[SRC-1474 - Unknown (1929)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
+- [[SRC-1474 - Unknown (1929)]] (`bibliography_inferred`, retrieval: `metadata_only`, fidelity: `pending`, in [[unsaturatedfats]])
 - [[SRC-1480 - Unknown (1982)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
-- [[SRC-2107 - Hulley (1998)]] (`bibliography_inferred`, retrieval: `pending`, fidelity: `pending`, in [[coronaryprogesterone]])
-- [[SRC-1497 - John (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
+- [[SRC-2107 - Hulley (1998)]] (`bibliography_inferred`, retrieval: `abstract_only`, fidelity: `pending`, in [[coronaryprogesterone]])
+- [[SRC-1497 - John (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[unsaturatedfats]]) — Bare inline surname reference ('Northrup') with no publication title, year, or bibliography record; exact cited work cannot be audited.
 - [[SRC-2118 - Mark (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[coronaryprogesterone]])
 - [[SRC-2274 - Frederick (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[fats-degeneration3]])
 - [[SRC-2183 - Rudolph (1847)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cholesterol-longevity]])
 - [[SRC-1536 - Mark (1883)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsuitablefats]])
-- [[SRC-1484 - Unknown (1912)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
-- [[SRC-2178 - Unknown (1913)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cholesterol-longevity]])
-- [[SRC-1493 - Unknown (1917)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
-- [[SRC-1496 - Unknown (1917)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
-- [[SRC-1483 - Drummond (1920)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
-- [[SRC-1492 - Unknown (1927)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturatedfats]])
+- [[SRC-1484 - Unknown (1912)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[unsaturatedfats]]) — Pre-MEDLINE 1912 JBC paper verified at metadata/secondary-review level only (metadata_only); primary text not directly retrieved.
+- [[SRC-2178 - Unknown (1913)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `pending`, in [[cholesterol-longevity]])
+- [[SRC-1493 - Unknown (1917)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[unsaturatedfats]]) — PubMed contains metadata only (no abstract) and PMC1263868 lacks machine-readable XML text (metadata_only); exact findings cannot be verified without full-text PDF OCR.
+- [[SRC-1496 - Unknown (1917)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[unsaturatedfats]]) — PubMed has metadata only and Science 1917 full text is paywalled (metadata_only); exact text could not be audited directly.
+- [[SRC-1483 - Drummond (1920)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[unsaturatedfats]]) — Pre-MEDLINE 1920 Proceedings communication verified bibliographically only (metadata_only); neither abstract nor full text was retrieved to audit exact experimental findings.
+- [[SRC-1492 - Unknown (1927)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[unsaturatedfats]]) — Pre-MEDLINE 1927 German journal article confirmed via bibliographic metadata only (metadata_only); neither abstract nor full text could be retrieved.
 - [[SRC-1537 - G (1929)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsuitablefats]])
-- [[SRC-1601 - Unknown (1971)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[unsaturated-oils]])
+- [[SRC-1601 - Unknown (1971)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `pending`, in [[unsaturated-oils]])
 - [[SRC-2184 - Unknown (2002)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cholesterol-longevity]])
 
 ## Wording Variants & Adduced Evidence Occurrences
@@ -192,3 +216,8 @@ tags:
 #### [[vitamin-e]] (¶29, `asserted_bare`)
 > The influence of the food oil industry kept researchers away from the idea that these oils were not safe for food use, and instead tended to support the idea that vitamin E is just an antioxidant, and that the seed oils were the best way to get vitamin E in the diet.
 - *Attribution note:* Institutional claim asserted without citation.
+
+## Verification Search Log
+- `pubmed_search.py`: `Spector AA[Author] AND Kim HY[Author] AND "essential fatty acids" AND 2015[dp]` → Retrieved Spector & Kim (2015, J Lipid Res, PMID 25339684) plus Collins (1971) and Holman (1982) documenting human essentiality of LA and ALA.
+- `pubmed_search.py`: `Hooper L[Author] AND "polyunsaturated" AND Cochrane AND (2018[dp] OR 2020[dp])` → Retrieved Cochrane 2020 meta-analyses on saturated fat replacement (PMID 32827219) and omega-3 CVD prevention (PMID 32114706), plus Hanson et al. (2020) on PUFA and cancer (PMID 32114592).
+- `pubmed_search.py`: `Kearns CE[Author] AND "Sugar Industry and Coronary Heart Disease" AND 2016[dp]` → Retrieved Kearns et al. (2016, JAMA Intern Med) and Ramsden et al. (2016, BMJ) on mid-century nutrition industry influence and trial publication bias.

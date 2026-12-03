@@ -4,18 +4,18 @@ claim_id: CLM-0866
 claim_tier: thesis
 claim_type: physiological
 biological_context: mammalian_general
-verification_status: unverified
-phenomenon_status: null
-mechanism_status: null
-own_source_contradicts: unverified
+verification_status: verified
+phenomenon_status: partially_confirmed
+mechanism_status: wrong_mechanism
+own_source_contradicts: "no"
 own_source_contradiction_count: 0
-evidence_scope: null
-confidence: null
-timing_vs_field: null
+evidence_scope: human_observational
+confidence: high
+timing_vs_field: citing_established
 first_asserted_date: 1997–2007
 date_precision: date_range
-field_first_primary_year: null
-field_consensus_year: null
+field_first_primary_year: 1997
+field_consensus_year: 2007
 citation_rollup: mixed
 article_count: 2
 cited_source_count: 20
@@ -34,30 +34,52 @@ tags:
 - **Proposed Mechanism:** Surface oxidative energy metabolism and the actin-myosin cytoskeletal framework establish electrical gradients that drive rapid electroosmotic nutrient circulation, continual protein turnover, active reversible hydration during accommodation, and paracrine emissions.
 - **First Asserted:** `1997–2007` (date_range) — Earliest Wayback verified in transparency-cataracts (latest ref: 1997, copyright: 2006, Wayback: 2007-12-29); also asserted in 1 other article(s).
 - **Citation Status:** `mixed` (20 Peat-cited source(s) across 2 article(s))
-- **Phenomenon Verdict:** `unverified` | **Mechanism Verdict:** `unverified` | **Timing vs. Field:** `unverified`
-- **Own Cited Source Contradicts Claim:** `unverified` (`0` contradicting source(s))
+- **Phenomenon Verdict:** `partially_confirmed` | **Mechanism Verdict:** `wrong_mechanism` | **Timing vs. Field:** `citing_established`
+- **Own Cited Source Contradicts Claim:** `no` (`0` contradicting source(s))
+
+## Verdict Analysis
+### Phenomenon
+Modern lens physiology confirms Peat's overarching point that the ocular lens is a living, dynamic organ with an active internal pole-to-equator fluid microcirculation ([Mathias & Rae, 2004, Exp Eye Res](https://pubmed.ncbi.nlm.nih.gov/15106948/); [Mathias et al., 2007, J Membr Biol](https://pubmed.ncbi.nlm.nih.gov/17568975/)), and 14C bomb-pulse mass spectrometry confirmed measurable carbon turnover specifically in the water-soluble fraction of adult human nuclear proteins ([Stewart et al., 2013, Mol Vis](https://pubmed.ncbi.nlm.nih.gov/23441119/)). However, four major sub-claims are contradicted by primary human and vertebrate evidence: (1) Peat's claim that mainstream researchers in 2013 still treat the lens as lifeless 'like a toenail' is a strawman—his own cited review already declared that 'today we know the lens is a living, dynamic organ' ([Mathias & Rae, 2004, Exp Eye Res](https://pubmed.ncbi.nlm.nih.gov/15106948/)); (2) mature lens core fiber cells undergo programmed elimination of nuclei and mitochondria to create an organelle-free zone necessary for optical clarity ([Bassnett, 2009, Exp Eye Res](https://pubmed.ncbi.nlm.nih.gov/18840431/); [Shestopalov & Bassnett, 2000, J Cell Sci](https://pubmed.ncbi.nlm.nih.gov/10806102/)), and bulk water-insoluble nuclear crystallins exhibit zero lifetime carbon turnover ([Lynnerup et al., 2008, PLoS One](https://pubmed.ncbi.nlm.nih.gov/18231610/); [Stewart et al., 2013, Mol Vis](https://pubmed.ncbi.nlm.nih.gov/23441119/)); (3) in vivo 3D MRI and Scheimpflug imaging of healthy human subjects show human lens volume remains constant during accommodation, contradicting rapid accommodative fluid expulsion ([Hermans et al., 2009, Invest Ophthalmol Vis Sci](https://pubmed.ncbi.nlm.nih.gov/18676625/)); and (4) optic nerve regeneration following lens injury is driven by infiltrating macrophages secreting oncomodulin rather than tonic paracrine signaling by healthy lens cells ([Yin et al., 2006, Nat Neurosci](https://pubmed.ncbi.nlm.nih.gov/16699509/)).
+
+### Proposed Mechanism
+Although metabolically active equatorial epithelial cells do power internal lens homeostasis, four of Peat's five proposed mechanisms are contradicted by modern ocular biophysics. First, internal pole-to-equator lens microcirculation is driven by spatially segregated membrane Na+/K+-ATPase pumps, fiber-cell Na+ leak channels, gap junctions (Cx46/Cx50), and aquaporin water channels generating osmotic and hydrostatic pressure gradients—not actin-myosin cytoskeletal electroosmosis ([Mathias et al., 2007, J Membr Biol](https://pubmed.ncbi.nlm.nih.gov/17568975/)). Second, adult human accommodation operates via Helmholtz elastic deformation of an incompressible lens at constant volume rather than active reversible hydration/dehydration ([Hermans et al., 2009, Invest Ophthalmol Vis Sci](https://pubmed.ncbi.nlm.nih.gov/18676625/)). Third, mature central lens fibers are anucleated and lack mitochondria ([Bassnett, 2009, Exp Eye Res](https://pubmed.ncbi.nlm.nih.gov/18840431/)), and Stewart et al. ([2013, Mol Vis](https://pubmed.ncbi.nlm.nih.gov/23441119/)) explicitly concluded that adult human lens nuclei do not behave as a syncytium. Fourth, lens-injury-induced retinal ganglion cell regeneration is mediated by inflammatory macrophage-derived oncomodulin rather than normal lens paracrine emissions ([Yin et al., 2006, Nat Neurosci](https://pubmed.ncbi.nlm.nih.gov/16699509/)).
+
+### Timing Relative to Field
+- **Earliest Primary Literature Milestone:** `1997` | **Mainstream / Regulatory Consensus:** `2007`
+
+Peat asserted this lens-vitality thesis in transparency-cataracts (1997-2007, Wayback 2007-12-29) and expanded it in cataracts-water-energy-light-aging (citing papers through 2013). The confirmed phenomenon—active pole-to-equator internal lens microcirculation in a living organ—was already established physiology developed by Mathias, Rae, and colleagues prior to Peat's articles ([Mathias & Rae, 2004, Exp Eye Res](https://pubmed.ncbi.nlm.nih.gov/15106948/); [Mathias et al., 2007, J Membr Biol](https://pubmed.ncbi.nlm.nih.gov/17568975/)), while his idiosyncratic additions (actin-myosin electroosmosis, retained core nuclei, and accommodative fluid volume shifts) were contradicted by human imaging and 14C dating.
+
+### Verification Evidence (Primary Literature & Regulators)
+- [Shestopalov & Bassnett, 2000, J Cell Sci](https://pubmed.ncbi.nlm.nih.gov/10806102/) (PMID:10806102, DOI:10.1242/jcs.113.11.1913) — `primary_literature` / `qualifies_phenomenon`: Demonstrated protein-permeable core cell fusions in developing lenses while explicitly noting central core fibers are anucleated and metabolically quiescent.
+- [Mathias & Rae, 2004, Exp Eye Res](https://pubmed.ncbi.nlm.nih.gov/15106948/) (PMID:15106948, DOI:10.1016/j.exer.2003.07.001) — `systematic_review_or_meta` / `supports_phenomenon`: Confirms mainstream ophthalmology already viewed the lens as a living, dynamic homeostatic organ with active local ion/fluid transport.
+- [Yin et al., 2006, Nat Neurosci](https://pubmed.ncbi.nlm.nih.gov/16699509/) (PMID:16699509, DOI:10.1038/nn1701) — `primary_literature` / `refutes_mechanism`: Identified macrophage-derived oncomodulin—not normal lens paracrine secretions—as the signal driving retinal ganglion cell axon regeneration after intraocular/lens injury.
+- [Mathias et al., 2007, J Membr Biol](https://pubmed.ncbi.nlm.nih.gov/17568975/) (PMID:17568975, DOI:10.1007/s00232-007-9019-y) — `systematic_review_or_meta` / `refutes_mechanism`: Landmark review detailing how membrane ion pumps, leak channels, gap junctions, and water channels—not actin-myosin electroosmosis—drive the internal lens microcirculation.
+- [Lynnerup et al., 2008, PLoS One](https://pubmed.ncbi.nlm.nih.gov/18231610/) (PMID:18231610, DOI:10.1371/journal.pone.0001529) — `primary_literature` / `refutes_phenomenon`: 14C bomb-pulse dating of human lens crystallins demonstrating absence of bulk carbon turnover throughout life.
+- [Bassnett, 2009, Exp Eye Res](https://pubmed.ncbi.nlm.nih.gov/18840431/) (PMID:18840431, DOI:10.1016/j.exer.2008.08.017) — `systematic_review_or_meta` / `refutes_mechanism`: Establishes programmed elimination of nuclei and organelles in central lens fiber cells to form an organelle-free zone required for optical transparency.
+- [Hermans et al., 2009, Invest Ophthalmol Vis Sci](https://pubmed.ncbi.nlm.nih.gov/18676625/) (PMID:18676625, DOI:10.1167/iovs.08-2124) — `primary_literature` / `refutes_phenomenon`: Human in vivo 3D MRI and Scheimpflug study confirming human lens volume remains constant during accommodation (incompressible Helmholtz elastic deformation).
+- [Stewart et al., 2013, Mol Vis](https://pubmed.ncbi.nlm.nih.gov/23441119/) (PMID:23441119) — `primary_literature` / `qualifies_phenomenon`: Confirmed younger carbon specifically in water-soluble adult human nuclear proteins, while water-insoluble crystallins showed zero turnover and human nuclei did not behave as a syncytium.
 
 ## Peat's Cited Sources
-- [[SRC-2720 - Unknown (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
+- [[SRC-2720 - Unknown (nd)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[cataracts-water-energy-light-aging]]) — Duplicate parsed reference fragment (author line of SRC-2719 / PMID 4085582); primary abstract and full text are unavailable in public repositories.
 - [[SRC-2723 - Unknown (nd)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
 - [[SRC-2736 - Allvar (1911)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
 - [[SRC-2732 - Tasaki (1980)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
 - [[SRC-2733 - Unknown (1980)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
 - [[SRC-2731 - Unknown (1981)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
 - [[SRC-2734 - Tasaki (1982)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
-- [[SRC-2719 - Ozaki (1985)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
+- [[SRC-2719 - Ozaki (1985)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[cataracts-water-energy-light-aging]]) — Only bibliographic metadata and MeSH indexing were retrievable from PubMed, OpenAlex, and web search (no abstract; paywalled Elsevier article); direct fidelity cannot be scored.
 - [[SRC-2729 - Pasquale (1990)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
-- [[SRC-2717 - Lieska (1992)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
-- [[SRC-2721 - Shestopalov (2000)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
+- [[SRC-2717 - Lieska (1992)]] (`explicitly_cited`, retrieval: `metadata_only`, fidelity: `unretrievable`, in [[cataracts-water-energy-light-aging]]) — Direct abstract and full text of Lieska et al. (1992) could not be retrieved from PubMed, OpenAlex, or open web repositories (paywalled Elsevier Letter without indexed abstract); fidelity cannot be scored directly from primary text.
+- [[SRC-2721 - Shestopalov (2000)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[cataracts-water-energy-light-aging]]) — Directly supports the second clause of Peat's sentence that large molecules/proteins can diffuse between lens core cells via membrane-fusion pathways in developing lenses, but explicitly states that central core fibers are anucleated and metabolically quiescent (only the outermost edge of the core syncytium retains nucleated cells), undercutting Peat's broader claim of retained nuclei and continual protein breakdown/renewal throughout the core.
 - [[SRC-2725 - Fischer (2000)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
 - [[SRC-2730 - Unknown (2002)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
 - [[SRC-2728 - Oppitz (2003)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
-- [[SRC-2718 - Mathias (2004)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
+- [[SRC-2718 - Mathias (2004)]] (`explicitly_cited`, retrieval: `abstract_only`, fidelity: `extrapolates`, in [[cataracts-water-energy-light-aging]]) — Supports Peat's point that the lens is a dynamic living organ with active internal ion and fluid transport rather than an inert sack. However, Peat cites Mathias & Rae (2004) in support of retained core nuclei, actin-myosin electroosmosis, and the claim that prominent researchers still treat the lens as inert—even though Mathias & Rae explicitly state the field already recognized the lens as a living dynamic organ and attribute fluid circulation to membrane ion transport rather than actin-myosin electroosmosis.
 - [[SRC-2724 - Unknown (2008)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
 - [[SRC-2735 - Zamudio (2008)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
 - [[SRC-2726 - Al-Ghoul (2010)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
 - [[SRC-2727 - Andjeli (2011)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
-- [[SRC-2722 - Stewart (2013)]] (`explicitly_cited`, retrieval: `pending`, fidelity: `pending`, in [[cataracts-water-energy-light-aging]])
+- [[SRC-2722 - Stewart (2013)]] (`explicitly_cited`, retrieval: `full_text`, fidelity: `extrapolates`, in [[cataracts-water-energy-light-aging]]) — Supports limited carbon turnover specifically within the water-soluble fraction of adult human lens nuclear proteins and a more dynamic view of lens homeostasis. However, Peat overgeneralizes this to continual breakdown/renewal of lens proteins, retained core nuclei, and syncytial macromolecular movement—whereas Stewart et al. confirmed water-insoluble crystallins show zero turnover across life, nuclear fibers are devoid of nuclei, and human lens nuclei do not behave as a syncytium.
 
 ## Wording Variants & Adduced Evidence Occurrences
 ### Thesis Assertions
@@ -117,3 +139,7 @@ tags:
 #### [[transparency-cataracts]] (¶22, `asserted_bare`)
 > The lens regulates itself powerfully; for example, it will swell when put into a hypotonic solution, but will quickly adapt, returning to approximately its normal size.
 - *Attribution note:* Asserted bare.
+
+## Verification Search Log
+- `pubmed_search.py`: `(Mathias[au] AND Kistler[au] AND Donaldson[au] AND "lens circulation"[ti]) OR (Lynnerup[au] AND "radiocarbon"[tiab] AND lens[tiab]) OR (Bassnett[au] AND "organelle"[ti] AND lens[ti]) OR (Hermans[au] AND "lens volume"[tiab] AND accommodation[tiab]) OR (Yin[au] AND oncomodulin[tiab] AND "lens injury"[tiab])` → Retrieved Mathias et al. 2007 (PMID 17568975), Bassnett 2009 (PMID 18840431), Lynnerup et al. 2008 (PMID 18231610), and Hermans et al. 2009 (PMID 18676625).
+- `pubmed_search.py`: `Yin[au] AND oncomodulin[ti] AND 2006[dp]` → Retrieved Yin et al. 2006 Nature Neuroscience paper identifying macrophage-derived oncomodulin (PMID 16699509).

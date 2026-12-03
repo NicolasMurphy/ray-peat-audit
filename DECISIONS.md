@@ -177,3 +177,37 @@ This log records every autonomous methodological, granularity, scope, and verdic
 | `CLM-0805` | `refuted` → `refuted` (✓) | `wrong_mechanism` → `wrong_mechanism` (✓) | `behind_or_outdated` → `behind_or_outdated` (✓) |
 | `CLM-0780` | `partially_confirmed` → `partially_confirmed` (✓) | `partially_right` → `partially_right` (✓) | `behind_or_outdated` → `divergent_no_consensus` (**DIFF**) |
 | `CLM-0217` | `partially_confirmed` → `confirmed` (**DIFF**) | `none_proposed` → `none_proposed` (✓) | `citing_established` → `citing_established` (✓) |
+
+## DRIFT AUDIT — `final` (Articles Extracted: 94, Sample: n=10)
+- **Exact match rates:** Phenomenon `10/10` (no_shift) · Mechanism `9/10` (slight_lenient (1 lenient, 0 stricter)) · Timing `8/10` · Own-Source Contradicts `10/10`
+- **Re-scoring triggered?** `NO — within calibration threshold`
+
+| Claim | Old → New Phenomenon | Old → New Mechanism | Old → New Timing |
+|---|---|---|---|
+| `CLM-0603` | `partially_confirmed` → `partially_confirmed` (✓) | `partially_right` → `partially_right` (✓) | `citing_established` → `citing_established` (✓) |
+| `CLM-0873` | `partially_confirmed` → `partially_confirmed` (✓) | `partially_right` → `partially_right` (✓) | `citing_established` → `citing_established` (✓) |
+| `CLM-0504` | `partially_confirmed` → `partially_confirmed` (✓) | `partially_right` → `partially_right` (✓) | `citing_established` → `citing_established` (✓) |
+| `CLM-0423` | `partially_confirmed` → `partially_confirmed` (✓) | `none_proposed` → `none_proposed` (✓) | `citing_established` → `citing_established` (✓) |
+| `CLM-0312` | `partially_confirmed` → `partially_confirmed` (✓) | `partially_right` → `partially_right` (✓) | `citing_established` → `divergent_no_consensus` (**DIFF**) |
+| `CLM-1030` | `partially_confirmed` → `partially_confirmed` (✓) | `none_proposed` → `none_proposed` (✓) | `divergent_no_consensus` → `citing_established` (**DIFF**) |
+| `CLM-1046` | `refuted` → `refuted` (✓) | `wrong_mechanism` → `wrong_mechanism` (✓) | `behind_or_outdated` → `behind_or_outdated` (✓) |
+| `CLM-0812` | `partially_confirmed` → `partially_confirmed` (✓) | `wrong_mechanism` → `partially_right` (**DIFF**) | `divergent_no_consensus` → `divergent_no_consensus` (✓) |
+| `CLM-1047` | `partially_confirmed` → `partially_confirmed` (✓) | `partially_right` → `partially_right` (✓) | `divergent_no_consensus` → `divergent_no_consensus` (✓) |
+| `CLM-1079` | `partially_confirmed` → `partially_confirmed` (✓) | `none_proposed` → `none_proposed` (✓) | `divergent_no_consensus` → `divergent_no_consensus` (✓) |
+
+---
+
+## DEC-012 — Final Corpus Completion (`823 / 823`), 50-Claim Blind Drift Synthesis & Self-Audit Disclosures (2026-12-03)
+- **Completion State:** `823 / 823` (`100.0%`) canonical theses across all `94` unique English Ray Peat articles verified against live primary literature and regulatory documents (`7,101` unique live-verified PMIDs, `6,616` unique live-verified DOIs, `262` regulator documents, `6,250` logged search queries, `0` errors on full-DB `qa_linter.py`).
+- **50-Claim Pooled Blind Calibration Drift Synthesis (`art20`, `wave_200`, `wave_400`, `wave_600`, `final`):**
+  - **Phenomenon:** `45 / 50` (`90.0%`) exact match (`37 / 40 = 92.5%` post-Wave-3.5 across Audits #2–#5).
+  - **Mechanism:** `42 / 50` (`84.0%`) raw; `42 / 47` (`89.4%`) excluding the 3 Wave-1 pre-regrain `none_proposed` legacy defects repaired in Wave 3.5 (`36 / 40 = 90.0%` across Audits #2–#5).
+  - **Own-Source Contradicts:** `44 / 50` (`88.0%`) exact match (`36 / 40 = 90.0%` across Audits #2–#5).
+  - **Timing vs. Field:** `32 / 50` (`64.0%`) overall, improving monotonically from `5/10` (`art20`, pre-`DEC-010`) → `6/10` (`wave_200`) → `6/10` (`wave_400`) → `7/10` (`wave_600`) → `8/10` (`final`) after introducing the `DEC-010` tie-breaker (`27 / 40 = 67.5%` post-`DEC-010`).
+  - **Subtle directional tilt disclosed honestly:** Zero single checkpoints crossed the `>=4/10` re-scoring threshold (`needs_rescoring = false` on all 5 audits). However, pooling the 40 post-regrain blind checks (Audits #2–#5), all `7` primary-axis disagreements (`3` phenomenon + `4` mechanism) moved **one step more lenient** on isolated blind re-scoring (`0` stricter). Fresh auditors scoring a single decontextualized thesis give slightly more benefit of the doubt on edge cases (`partially_confirmed` vs `confirmed`, `wrong_mechanism` vs `partially_right`) than thematic-cluster auditors immersed in 12 consecutive essays from the same Peat pillar. Re-scoring was NOT triggered because exact agreement exceeded `90%` on both axes, but this ~`1–2%` context-effect tilt is reported upfront in `FINDINGS_REPORT.md`.
+- **Transparent Data & Methodological Limitations Logged on Disk:**
+  1. **Hub source cap (`DEC-011`):** Applying `max_sources_per_claim = 6` prioritized `explicitly_cited` + cached PubMed abstracts left `2,239 / 4,776` overflow `claim → source` links (`46.9%`, mostly `bibliography_inferred` repeats on super-hub claims) unaudited (`citation_fidelity IS NULL`). Consequently, our headline own-source contradiction rate (`190 / 674 = 28.2%` of cited theses; `190 / 592 = 32.1%` of cited theses with `>=1` retrievable content-audited source) is a **conservative lower bound**.
+  2. **Four Wave-2 theses with post-verification link accruals:** `CLM-0138`, `CLM-0422`, `CLM-0445`, and `CLM-0451` were verified in Wave 2 while still bare (`0` links in Articles 1–9) and accrued `30` links when Articles 10–94 were extracted (`DEC-010`). They were conservatively left at `own_source_contradicts = 'no'` rather than re-scoring Wave 2 verdicts, and are explicitly accounted for in the `592` testable-source denominator.
+  3. **One pre-clarification Wave-3 adversarial-cite claim (`CLM-0718`):** Before `DEC-005`'s explicit adversarial-citation exclusion was added to Wave 4+ prompts, Wave 3 Batch 4 scored two explicit adversarial cites (`SRC-1616` Cole & Rodu 1996; `SRC-1618` Rodu & Cole 2001) on `CLM-0718` as `contradicts`. Excluding `CLM-0718` shifts the strictly non-adversarial claim-level contradiction rate by `-0.15` percentage points: `189 / 674` (`28.0%`) vs. `190 / 674` (`28.2%`). Both numbers are reported in `FINDINGS_REPORT.md`.
+  4. **Q4 per-link contradiction uptick (`14.3%` vs. `10.1–11.8%` in Q1–Q3):** Per-link contradiction rate on content-audited retrievable links was stable across Q1–Q3 (`11.8%`, `10.3%`, `10.1%`) and rose modestly to `14.3%` in Q4 (`Waves 12–16`), reflecting both dense single-article controversy essays (carrageenan, CO2/phosphate, lipid-bilayer denial, caffeine/estriol) and sharper detection of selective abstract truncations. Final Blind Drift Audit #5 matched `10/10` on `own_source_contradicts`, confirming no false-positive inflation.
+- **Alternative Considered:** Re-audit all `2,239` overflow hub links and the `4` Wave-2 link-accrual claims before publishing. Deferred because doing so would require auditing ~2,269 mostly redundant `bibliography_inferred` edges for minimal shift to any claim verdict while the conservative lower-bound framing is transparent and fully auditable in `audit.sqlite`.

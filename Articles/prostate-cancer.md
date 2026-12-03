@@ -24,21 +24,21 @@ tags:
 - **Extracted Canonical Claims:** `15` | **Bibliography Entries:** `39`
 
 ## Claims Asserted in This Article
-- [[CLM-0452 - pufa displace t4 vit a from ttr and estrogen from ssbg]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0475 - host vitality governs tumor rejection occult cancers]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0452 - pufa displace t4 vit a from ttr and estrogen from ssbg]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
+- [[CLM-0475 - host vitality governs tumor rejection occult cancers]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
 - [[CLM-0478 - aspirin synergizes niacinamide prog sugar co2 red light]] (`phenomenon: mixed_or_contested`, `mechanism: partially_right`)
 - [[CLM-0525 - estrogen industry pr campaign pricing whi compounding peti]] (`phenomenon: partially_confirmed`, `mechanism: none_proposed`)
-- [[CLM-0647 - estrogen drives chronic lipolysis hepatic lipogenesis and]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0661 - hormones act immediately on mitochondria and chromatin not]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0647 - estrogen drives chronic lipolysis hepatic lipogenesis and]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
+- [[CLM-0661 - hormones act immediately on mitochondria and chromatin not]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
 - [[CLM-0718 - cancer mortality decline and cure rates artifacts of age r]] (`phenomenon: refuted`, `mechanism: none_proposed`)
-- [[CLM-0722 - tissue estrogen synthesis and reactivation via aromatase c]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0733 - estrogen dominance increases with aging driving degenerati]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0754 - environmental estrogenic pollutants synergize cause wildli]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0884 - estrogen not testosterone causes prostate enlargement dysp]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0885 - estrogen therapy for prostate cancer lacks survival benefi]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0886 - vitamin a antagonizes estrogen to restrain glandular epith]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0887 - pituitary hormones prolactin gh acth lh drive prostate gro]] (`phenomenon: unverified`, `mechanism: unverified`)
-- [[CLM-0888 - progesterone pregnenolone saw palmetto and progestins shri]] (`phenomenon: unverified`, `mechanism: unverified`)
+- [[CLM-0722 - tissue estrogen synthesis and reactivation via aromatase c]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0733 - estrogen dominance increases with aging driving degenerati]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
+- [[CLM-0754 - environmental estrogenic pollutants synergize cause wildli]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0884 - estrogen not testosterone causes prostate enlargement dysp]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0885 - estrogen therapy for prostate cancer lacks survival benefi]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0886 - vitamin a antagonizes estrogen to restrain glandular epith]] (`phenomenon: refuted`, `mechanism: partially_right`)
+- [[CLM-0887 - pituitary hormones prolactin gh acth lh drive prostate gro]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
+- [[CLM-0888 - progesterone pregnenolone saw palmetto and progestins shri]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
 
 ## Bibliography
 1. [[SRC-2928 - Unknown (1996)]] — Unknown (1996). M.C. Audy, et al., "17beta-Estradiol stimulates a rapid Ca2+ influx in LNCaP human prostate cancer cells," Eur. J. Endocrionol.135, 367-373,.
