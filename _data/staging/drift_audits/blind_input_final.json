@@ -1,0 +1,926 @@
+{
+  "checkpoint": "final",
+  "blind_mode": true,
+  "instructions": "Score these theses from scratch using fresh live searches without inspecting existing database verdicts or Claims/*.md notes.",
+  "sample_size": 10,
+  "claims": [
+    {
+      "claim_id": "CLM-0603",
+      "canonical_statement": "Drinking coffee with iron-rich meals (such as meat) strongly inhibits intestinal iron absorption and reduces iron's toxic effects, whereas vitamin C (such as orange juice) stimulates iron absorption and is best avoided alongside iron-rich foods.",
+      "claim_type": "dietary",
+      "biological_context": "human_clinical",
+      "proposed_mechanism": "Coffee strongly blocks gastrointestinal absorption of dietary iron when consumed concurrently with food, whereas vitamin C enhances iron absorption.",
+      "citation_rollup": "always_bare",
+      "first_asserted_date": "1994–2006",
+      "date_precision": "date_range",
+      "date_provenance": "Earliest Wayback verified in caffeine (latest ref: 2000, copyright: 2006, Wayback: 2006-08-10); also asserted in 1 other article(s).",
+      "occurrences": [
+        {
+          "article_id": "iron-dangers",
+          "paragraph_index": 43,
+          "occurrence_role": "thesis_assertion",
+          "verbatim_quote": "Coffee, when taken with food, strongly inhibits the absorption of iron, so I always try to drink coffee with meat. Decreasing your consumption of unsaturated fats makes the iron less harmful. Vitamin C stimulates the absorption of iron, so it might be a good idea to avoid drinking orange juice at the same meal with iron-rich foods.",
+          "local_proposed_mechanism": "Coffee strongly blocks gastrointestinal absorption of dietary iron when consumed concurrently with food, whereas vitamin C enhances iron absorption.",
+          "attribution_status": "asserted_bare",
+          "attribution_note": "Asserted directly without inline or bibliographic citation."
+        },
+        {
+          "article_id": "iron-dangers",
+          "paragraph_index": 50,
+          "occurrence_role": "adduced_evidence",
+          "verbatim_quote": "Drinking coffee with iron rich foods can reduce iron's toxic effects.",
+          "local_proposed_mechanism": null,
+          "attribution_status": "asserted_bare",
+          "attribution_note": "Summary restatement without citation."
+        },
+        {
+          "article_id": "caffeine",
+          "paragraph_index": 14,
+          "occurrence_role": "thesis_assertion",
+          "verbatim_quote": "Coffee inhibits iron absorption if taken with meals, helping to prevent iron overload.",
+          "local_proposed_mechanism": "Coffee constituents bind/inhibit dietary iron uptake in the intestine, preventing tissue iron overload and iron-catalyzed oxidative stress.",
+          "attribution_status": "asserted_bare",
+          "attribution_note": "Asserted without a direct iron-absorption citation in this article's bottom bibliography."
+        },
+        {
+          "article_id": "caffeine",
+          "paragraph_index": 42,
+          "occurrence_role": "adduced_evidence",
+          "verbatim_quote": "coffee is known to inhibit the absorption of iron by the intestine, helping to prevent iron overload.",
+          "local_proposed_mechanism": null,
+          "attribution_status": "asserted_bare",
+          "attribution_note": "Asserted as established fact without bibliographic citation."
+        }
+      ],
+      "peat_cited_sources": []
+    },
+    {
+      "claim_id": "CLM-0873",
+      "canonical_statement": "Iodide is a broad-spectrum free-radical-scavenging therapeutic agent historically effective across inflammatory, infectious, and granulomatous diseases (including asthma, parasites, syphilis, leprosy, tuberculosis, cancer, Graves' disease, periodontal disease, and arteriosclerosis)—acting by neutralizing free radicals, potentially countering bacterial endotoxin, and combining with protease-inhibiting unsaturated fatty acids to permit clearance of abnormal tissue—and delays cataract formation in experimental animals.",
+      "claim_type": "pharmacological",
+      "biological_context": "mammalian_general",
+      "proposed_mechanism": "Scavenges hydroxyl/free radicals, potentially protects against intestinal endotoxin, and combines with unsaturated fatty acids that otherwise inhibit proteolytic enzymes, allowing proteolytic breakdown and removal of granulomas.",
+      "citation_rollup": "mixed",
+      "first_asserted_date": "1997–2007",
+      "date_precision": "date_range",
+      "date_provenance": "Earliest Wayback verified in transparency-cataracts (latest ref: 1997, copyright: 2006, Wayback: 2007-12-29).",
+      "occurrences": [
+        {
+          "article_id": "transparency-cataracts",
+          "paragraph_index": 33,
+          "occurrence_role": "thesis_assertion",
+          "verbatim_quote": "One of the best-known free radical scavenging substances that has been widely used as a drug is iodide. It has been used to treat asthma, parasites, syphilis, cancer, Graves disease, periodontal disease, and arteriosclerosis. Diseases that produce tissue overgrowth associated with inflammation--granulomas--have been treated with iodides, and although the iodide doesnt necessarily kill the germ, it does help to break down and remove the granuloma. Leprosy and syphilis were among the diseases involving granulomas* that were treated in this way. In the case of tuberculosis, it has been suggested that iodides combine with unsaturated fatty acids which inhibit proteolytic enzymes, and thus allow for the removal of the abnormal tissue.",
+          "local_proposed_mechanism": "Scavenges hydroxyl/free radicals, potentially protects against intestinal endotoxin, and combines with unsaturated fatty acids that otherwise inhibit proteolytic enzymes, allowing proteolytic breakdown and removal of granulomas.",
+          "attribution_status": "vague_attribution",
+          "attribution_note": "Refers to 'it has been suggested' for tuberculosis unsaturated-fatty-acid/protease mechanism without citing specific authors; historical clinical uses asserted bare."
+        },
+        {
+          "article_id": "transparency-cataracts",
+          "paragraph_index": 34,
+          "occurrence_role": "adduced_evidence",
+          "verbatim_quote": "In experimental animals, iodide clearly delays the appearance of cataracts. (Buchberger, et al., 199l.)",
+          "local_proposed_mechanism": "Hydroxyl-radical scavenging and antioxidant protection of the lens.",
+          "attribution_status": "explicitly_cited",
+          "attribution_note": "Explicitly cites Buchberger et al. 1991 [17] (printed as '199l' typo in prose)."
+        },
+        {
+          "article_id": "transparency-cataracts",
+          "paragraph_index": 36,
+          "occurrence_role": "adduced_evidence",
+          "verbatim_quote": "The wide spectrum of benefit that iodide has, especially in diseases with an inflammatory component, suggests first that it protects tissue by blocking free radical damage, but it also suggests the possibility that it might specifically protect against endotoxin.",
+          "local_proposed_mechanism": "Blocks free-radical damage and possibly counteracts bacterial endotoxin.",
+          "attribution_status": "asserted_bare",
+          "attribution_note": "Mechanistic hypothesis asserted bare."
+        }
+      ],
+      "peat_cited_sources": [
+        {
+          "source_id": "SRC-2785",
+          "article_id": "transparency-cataracts",
+          "attribution_type": "explicitly_cited",
+          "canonical_citation": "Unknown (1991). Buchberger W; Winkler R; Moser M; Rieger G, \"Influence of iodide on cataractogenesis in Emory mice,\" Ophthalmic Res, 1991, 23:6, 303-8. Cata.",
+          "pmid": "1803312",
+          "doi": "10.1159/000267127",
+          "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/1803312/",
+          "retrieval_status": "abstract_only",
+          "source_findings_summary": "Buchberger W, Winkler R, Moser M, Rieger G (1991, Ophthalmic Res 23(6):303-308; PMID 1803312). Emory mice given 256 ug iodide/kg body weight in drinking water from 5 weeks of age exhibited a statistically significant delay in cataract progression from grade 1 to grade 2 (12.8 +/- 1.7 vs. 9.9 +/- 1.0 weeks, p < 0.025) and lower cataract severity at week 47, without changing lens water-soluble SH groups; authors discussed iodide's antioxidant and hydroxyl-radical-scavenging effects."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0504",
+      "canonical_statement": "Elevated serum phosphate—even within the normal reference range—is associated with premature aging, cardiovascular disease, prostate cancer, and osteoporosis, whereas modestly lowering serum phosphate (via Klotho signaling, elevated blood CO2 at high altitude or with carbonic anhydrase inhibitors, or fruit/phosphate-lowering treatments) is protective and improves bone mineralization.",
+      "claim_type": "physiological",
+      "biological_context": "human_clinical",
+      "proposed_mechanism": "Klotho suppresses renal phosphate reabsorption (and inhibits active vitamin D formation) to prevent hyperphosphatemic premature aging; elevated blood CO2 lowers serum phosphate; and lowering serum phosphate promotes bone calcium-phosphate retention and lowers cardiovascular and prostate cancer risk.",
+      "citation_rollup": "mixed",
+      "first_asserted_date": "2010–2012",
+      "date_precision": "date_range",
+      "date_provenance": "Earliest Wayback verified in sugar-issues (latest ref: 2010, copyright: 2006, Wayback: 2012-05-31); also asserted in 2 other article(s).",
+      "occurrences": [
+        {
+          "article_id": "sugar-issues",
+          "paragraph_index": 1,
+          "occurrence_role": "thesis_assertion",
+          "verbatim_quote": "There are many reasons to think that a slight reduction of serum phosphate would be beneficial. It has been suggested that eating fruit is protective against prostate cancer, by lowering serum phosphate (Kapur, 2000). The aging suppressing gene discovered in 1997, named after the Greek life-promoting goddess Klotho, suppresses the reabsorption of phosphate by the kidney (which is also a function of the parathyroid hormone), and inhibits the formation of the activated form of vitamin D, opposing the effect of the parathyroid hormone. In the absence of the gene, serum phosphate is high, and the animal ages and dies prematurely. In humans, in recent years a very close association has been has been documented between increased phosphate levels, within the normal range, and increased risk of cardiovascular disease.",
+          "local_proposed_mechanism": "Klotho suppresses renal phosphate reabsorption (and inhibits active vitamin D formation) to prevent hyperphosphatemic premature aging; elevated blood CO2 lowers serum phosphate; and lowering serum phosphate promotes bone calcium-phosphate retention and lowers cardiovascular and prostate cancer risk.",
+          "attribution_status": "explicitly_cited",
+          "attribution_note": "Explicitly cites Kapur (2000) for fruit lowering serum phosphate against prostate cancer (journal/title in concatenated ref_index 10, author tail 'Kapur S.' spilled onto ref_index 11). Klotho gene biology and the human normal-range serum phosphate-CVD association are asserted without inline citations."
+        },
+        {
+          "article_id": "sugar-issues",
+          "paragraph_index": 1,
+          "occurrence_role": "adduced_evidence",
+          "verbatim_quote": "Serum phosphate is increased in people with osteoporosis (Gallagher, et al., 1980), and various treatments that lower serum phosphate improve bone mineralization, with the retention of calcium phosphate (Ma and Fu, 2010; Batista, et al., 2010; Kelly, et al., 1967; Parfitt, 1965; Kim, et al., 2003).",
+          "local_proposed_mechanism": "Lowering serum phosphate improves bone mineralization via calcium-phosphate retention.",
+          "attribution_status": "explicitly_cited",
+          "attribution_note": "Explicitly cites Gallagher et al. (1980) (in ref_index 9), Batista et al. (2010) (ref_index 3), Kelly et al. (1967) and Kim et al. (2003) (in ref_index 11), Parfitt (1965) (journal/title in ref_index 14, author tail 'PARFITT AM.' in ref_index 15), and Ma and Fu (2010) (absent from bottom references)."
+        },
+        {
+          "article_id": "sugar-issues",
+          "paragraph_index": 1,
+          "occurrence_role": "adduced_evidence",
+          "verbatim_quote": "At high altitude, or when taking a carbonic anhydrase inhibitor, there is more carbon dioxide in the blood, and the serum phosphate is lower; sucrose and fructose increase the respiratory quotient and carbon dioxide production, and this is probably a factor in lowering the serum phosphate.",
+          "local_proposed_mechanism": "Increased blood carbon dioxide (from high altitude, carbonic anhydrase inhibition, or fructose/sucrose elevating the respiratory quotient) lowers serum phosphate.",
+          "attribution_status": "asserted_bare",
+          "attribution_note": "Asserted directly without citation."
+        },
+        {
+          "article_id": "heart-hormones",
+          "paragraph_index": 23,
+          "occurrence_role": "thesis_assertion",
+          "verbatim_quote": "The calcification of blood vessels caused by phosphate excess and vitamin K deficiency involves the expression of a protein which has its proper place in the skeleton.",
+          "local_proposed_mechanism": "Phosphate excess (compounded by vitamin K deficiency) induces ectopic expression of skeletal bone-mineralizing proteins in blood vessels, driving vascular calcification.",
+          "attribution_status": "asserted_bare",
+          "attribution_note": "Asserted without direct bibliography citation."
+        },
+        {
+          "article_id": "heart-hormones",
+          "paragraph_index": 28,
+          "occurrence_role": "adduced_evidence",
+          "verbatim_quote": "The simplicity of things such as supplementing thyroid, progesterone, and sugar, avoiding an excess of phosphate in relation to calcium, and avoiding polyunsaturated fats, makes it possible for people to take action themselves, without having to depend on the medical system.",
+          "local_proposed_mechanism": null,
+          "attribution_status": "asserted_bare",
+          "attribution_note": "Dietary recommendation asserted without citation."
+        },
+        {
+          "article_id": "phosphate-activation-aging",
+          "paragraph_index": 0,
+          "occurrence_role": "thesis_assertion",
+          "verbatim_quote": "Recent publications are showing that excess phosphate can increase inflammation, tissue atrophy, calcification of blood vessels, cancer, dementia, and, in general, the processes of aging. This is especially important, because of the increasing use of phosphates as food additives.",
+          "local_proposed_mechanism": "Excess phosphate depresses mitochondrial oxidative phosphorylation, triggers Ca2+-mediated mitochondrial lipid peroxidation, induces inflammatory osteopontin (driving bone decalcification and arterial/renal calcification), stimulates aromatase and protein kinase B (Akt) tumorigenesis, and causes Klotho-deficiency-like aging atrophy—whereas Klotho promotes renal phosphate excretion and thermogenic energy production.",
+          "attribution_status": "bibliography_inferred",
+          "attribution_note": "Opening summary supported by bibliography reviews/studies Ohnishi & Razzaque (2010, ref 41), Osuka & Razzaque (2012, ref 42), Razzaque (2011, ref 43), Kuro-o et al. (1997, ref 36), and Shiraki-Iida et al. (2000, ref 46)."
+        },
+        {
+          "article_id": "phosphate-activation-aging",
+          "paragraph_index": 0,
+          "occurrence_role": "adduced_evidence",
+          "verbatim_quote": "Increased phosphate decreases mitochondrial energy production (Duan and Karmazyn, 1989), causes lipid peroxidation (Kowaltowski, et al., 1996), and activates inflammation, increasing the processes of tissue atrophy, fibrosis, and cancer.",
+          "local_proposed_mechanism": "Excess phosphate disrupts mitochondrial energy production and induces inner-membrane lipid peroxidation.",
+          "attribution_status": "explicitly_cited",
+          "attribution_note": "Explicitly cites Duan & Karmazyn (1989, ref 16) and Kowaltowski et al. (1996, ref 34)."
+        },
+        {
+          "article_id": "phosphate-activation-aging",
+          "paragraph_index": 0,
+          "occurrence_role": "adduced_evidence",
+          "verbatim_quote": "For example, increased phosphate increases the inflammatory cytokine, osteopontin (Fatherazi, et al., 2009), which in bone is known to activate the process of decalcification, and in arteries is involved in calcification processes (Tousoulis, et al., 2012). In the kidneys, phosphate promotes calcification (Bois and Selye, 1956), and osteopontin, by its activation of inflammatory T-cells, is involved in the development of glomerulonephritis, as well as in inflammatory skin reactions (Yu, et al., 1998). High dietary phosphate increases serum osteopontin, as well as serum phosphate and parathyroid hormone, and increases the formation of tumors in skin (Camalier, et al., 2010).",
+          "local_proposed_mechanism": "Phosphate activates osteopontin gene transcription, driving inflammatory T-cell injury, bone resorption, soft-tissue calcification, and tumorigenesis.",
+          "attribution_status": "explicitly_cited",
+          "attribution_note": "Explicitly cites Fatherazi et al. (2009, ref 18), Tousoulis et al. (2012, refs 49–50 where ref 50 is split abstract continuation), Bois & Selye (1956, ref 6), Yu et al. (1998, ref 60), and Camalier et al. (2010, inline-only)."
+        },
+        {
+          "article_id": "phosphate-activation-aging",
+          "paragraph_index": 0,
+          "occurrence_role": "adduced_evidence",
+          "verbatim_quote": "Aromatase, the enzyme that synthesizes estrogen, is an enzyme that's sensitive to the concentration of phosphate (Bellino and Holben, 1989). More generally, increased dietary phosphate increases the activity of an important regulatory enzyme, protein kinase B, which promotes organ growth. A high phosphate diet increases the growth of liver (Xu, et al., 2008) and lung (Jin, et al., 2007), and promotes the growth of lung cancer (Jin, et al., 2009). An extreme reduction of phosphate in the diet wouldn't be appropriate, however, because a phosphate deficiency stimulates cells to increase the phosphate transporter, increasing the cellular uptake of phosphate, with an effect similar to the dietary excess of phosphate, i.e., promotion of lung cancer (Xu, et al., 2010).",
+          "local_proposed_mechanism": "High phosphate activates aromatase and Akt-mediated translation/cell-cycle growth, while extreme phosphate restriction paradoxically elevates intracellular phosphate uptake via transporter upregulation.",
+          "attribution_status": "explicitly_cited",
+          "attribution_note": "Explicitly cites Bellino & Holben (1989, ref 4), Xu et al. (2008, ref 53), Jin et al. (2007, ref 27; 2009, ref 28), and Xu et al. (2010, ref 54)."
+        },
+        {
+          "article_id": "phosphate-activation-aging",
+          "paragraph_index": 0,
+          "occurrence_role": "adduced_evidence",
+          "verbatim_quote": "The \"anti-aging\" protein, klotho, increases the ability of the kidneys to excrete phosphate (Dërmaku-Sopjani, et al., 2011), and like fructose, it supports energy production and maintains thermogenesis (Mori, et al., 2000).",
+          "local_proposed_mechanism": "Klotho lowers systemic phosphate via renal excretion while sustaining mitochondrial thermogenesis.",
+          "attribution_status": "explicitly_cited",
+          "attribution_note": "Explicitly cites Dërmaku-Sopjani et al. (2011, ref 15) and Mori et al. (2000, ref 39)."
+        },
+        {
+          "article_id": "phosphate-activation-aging",
+          "paragraph_index": 0,
+          "occurrence_role": "adduced_evidence",
+          "verbatim_quote": "some of the degenerative processes associated with high phosphate: fatigue, heart failure, movement discoordination, hypogonadism, infertility, vascular calcification, emphysema, cancer, osteoporosis, and atrophy of skin, skeletal muscle, intestine, thymus, and spleen (Ohnishi and Razzaque, 2010; Shiraki-Iida, et al., 2000; Kuro-o, et al., 1997; Osuka and Razzaque, 2012).",
+          "local_proposed_mechanism": null,
+          "attribution_status": "explicitly_cited",
+          "attribution_note": "Explicitly cites Ohnishi & Razzaque (2010, ref 41), Shiraki-Iida et al. (2000, ref 46), Kuro-o et al. (1997, ref 36), and Osuka & Razzaque (2012, ref 42)."
+        }
+      ],
+      "peat_cited_sources": [
+        {
+          "source_id": "SRC-0629",
+          "article_id": "sugar-issues",
+          "attribution_type": "explicitly_cited",
+          "canonical_citation": "Jauniaux (2005). Polyol concentrations in the fluid compartments of the human conceptus during the first trimester of pregnancy: maintenance of redox potential in a low oxygen environment. The Journal of clinical endocrinology and metabolism.",
+          "pmid": "15562012",
+          "doi": "10.1210/jc.2004-1513",
+          "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/15562012/",
+          "retrieval_status": "abstract_only",
+          "source_findings_summary": "[CONCATENATED REF NOTE: sugar-issues ref_index 10 merges Jauniaux E et al. (2005, J Clin Endocrinol Metab 90(2):1171-1175, PMID 15562012, DB head record—Peat's inline citation for CLM-0494) with Jentjens RL & Jeukendrup AE (2005, Br J Nutr 93(4):485-492, PMID 15946410, DOI 10.1079/bjn20041368—Peat's inline citation for CLM-0502) and Kapur (2000).] Jauniaux et al. (2005, PMID 15562012) measured sugars and polyols in matched maternal serum and human conceptus fluids at 5-12 wk gestation: fructose, inositol, sorbitol, erythritol, and ribitol were significantly higher in coelomic and amniotic fluids than in maternal serum (reverse for glucose and glycerol), demonstrating an active early-pregnancy polyol pathway that may help maintain ATP and cellular redox potential under low oxygen. Jentjens & Jeukendrup (2005, PMID 15946410) tested 8 trained male cyclists over 150 min at 60% VO2max ingesting water, 1.2 g/min glucose, or 1.2 g/min glucose + 1.2 g/min fructose (2.4 g/min total CHO): adding fructose raised peak exogenous CHO oxidation (1.75 vs 1.06 g/min, P<0.01) and last-90-min exogenous CHO oxidation by ~50% (1.49 vs 0.99 g/min, P<0.05) by engaging dual intestinal transport."
+        },
+        {
+          "source_id": "SRC-0645",
+          "article_id": "sugar-issues",
+          "attribution_type": "explicitly_cited",
+          "canonical_citation": "Batista (2010). The bone histology spectrum in experimental renal failure: adverse effects of phosphate and parathyroid hormone disturbances. Calcified tissue international.",
+          "pmid": "20428857",
+          "doi": "10.1007/s00223-010-9367-y",
+          "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/20428857/",
+          "retrieval_status": "abstract_only",
+          "source_findings_summary": "Batista DG et al. (2010, Calcif Tissue Int 87(1):60-7; PMID 20428857, DOI 10.1007/s00223-010-9367-y). Examined isolated effects of dietary phosphate and PTH infusion in parathyroidectomized 5/6-nephrectomized rats with moderate renal failure. High dietary phosphate caused hyperphosphatemia, hypocalcemia, microarchitectural deterioration, and decreased bone volume (most pronounced at physiological PTH), whereas supraphysiological PTH minimized phosphate-induced osteopenia."
+        },
+        {
+          "source_id": "SRC-0634",
+          "article_id": "sugar-issues",
+          "attribution_type": "explicitly_cited",
+          "canonical_citation": "Dulloo (1989). Energy expenditure and diet-induced thermogenesis in presence and absence of hyperphagia induced by insulin. The American journal of physiology.",
+          "pmid": "2679150",
+          "doi": "10.1152/ajpregu.1989.257.4.R717",
+          "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/2679150/",
+          "retrieval_status": "abstract_only",
+          "source_findings_summary": "[CONCATENATED REF NOTE: sugar-issues ref_index 9 merges eight papers led by DB head Dulloo AG & Girardier L (1989, Am J Physiol 257:R717-R725, PMID 2679150, insulin-induced hyperphagia thermogenesis) with Peat's inline-cited papers for CLM-0512 (Guala A et al., 2001, Minerva Pediatr 53(4):271-274, PMID 11573063) and CLM-0496 (Ghanim H et al., 2007, Diabetes Care 30(6):1406-1411, PMID 17384340; Girard A et al., 2005, Nutrition 21(2):240-248, PMID 15723754).] Guala et al. (2001, PMID 11573063) tested oral glucose (5/33/50%) and sucrose (33/50%) in 140 term newborns before heelstick: heart-rate trends did not reach statistical significance, though authors concluded 33-50% glucose was most effective. Ghanim et al. (2007, PMID 17384340) found 300 kcal fructose or orange juice did not induce the acute mononuclear ROS (+130%) and NF-kB (+82%) surge triggered by 75 g glucose in healthy humans, though in vitro fructose itself did not reduce ROS (only citrus flavonoids hesperetin/naringenin did). Girard et al. (2005, PMID 15723754) found an 8-week 18% fructose + 11% SFA diet in rats lowered VLDL-LDL PUFA/arachidonate and raised tissue total antioxidant capacity while causing significant hypertriglyceridemia (and hyperinsulinemia in Wistar rats)."
+        },
+        {
+          "source_id": "SRC-0630",
+          "article_id": "sugar-issues",
+          "attribution_type": "explicitly_cited",
+          "canonical_citation": "Kelly (1967). Relationship between serum phosphate concentration and bone resorption in osteoporosis. The Journal of laboratory and clinical medicine.",
+          "pmid": "6018063",
+          "doi": null,
+          "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/6018063/",
+          "retrieval_status": "metadata_only",
+          "source_findings_summary": "Kelly PJ, Jowsey J, Riggs BL, Elveback LR (1967, J Lab Clin Med 69(1):110-115; PMID 6018063). Pre-abstract 1967 MEDLINE record on serum phosphate concentration and bone resorption in osteoporosis; no abstract or open full text is retrievable. NOTE: In sugar-issues ref_index 11, Peat concatenated six separate references into one block, ending with Macchioni L, Corazzi T, Davidescu M, Francescangeli E, Roberti R, Corazzi L (2010, Mol Cell Biochem 341(1-2):149-157; PMID 20352475; DOI 10.1007/s11010-010-0446-1), which is the paper Peat actually cited inline in CLM-0501. Independently retrieved PubMed abstract of Macchioni et al. (2010) shows that NaN3-induced Complex IV inhibition (not Complex I/III inhibition or fatty-acid oxidation) caused cytochrome c release in brain mitochondria, that oxidized cyt c exhibited stronger hydrophobic cardiolipin binding than reduced cyt c in liposomes, and that free fatty acids (palmitate < linoleate < oleate) complexed exclusively with reduced cyt c, hypothesized to promote dislocation from cardiolipin during Complex IV block or hypoxia."
+        },
+        {
+          "source_id": "SRC-0618",
+          "article_id": "sugar-issues",
+          "attribution_type": "explicitly_cited",
+          "canonical_citation": "Moyer (2003). Acute gout precipitated by total parenteral nutrition. The Journal of rheumatology.",
+          "pmid": "12672211",
+          "doi": null,
+          "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/12672211/",
+          "retrieval_status": "abstract_only",
+          "source_findings_summary": "[CONCATENATED REF NOTE: sugar-issues ref_index 14 merges six papers led by DB head record Moyer RA & John DS (2003, J Rheumatol 30(4):849-850, PMID 12672211, acute gout from TPN) with Peat's actual relevant papers for CLM-0512 (Okan F et al., 2007, Eur J Pediatr 166(10):1017-1024, PMID 17203281, DOI 10.1007/s00431-006-0373-z) and CLM-0496 (Niknahad H, Khan S & O'Brien PJ, 1995, Chem Biol Interact 98(1):27-44, PMID 7586049, DOI 10.1016/0009-2797(95)03631-u).] Okan et al. (2007, PMID 17203281) showed in 31 preterm infants undergoing heel prick that 2 mL oral 20% sucrose or 20% glucose significantly reduced crying duration (p=0.005/0.007), NFCS pain scores at 4-5 min, and 1-min heart rate rise vs sterile water placebo. Niknahad et al. (1995, PMID 7586049) showed in isolated rat hepatocytes poisoned with hypoxia/cyanide/antimycin or NADH-generating substrates (ethanol, glycerol, beta-hydroxybutyrate) that elevated NADH/NAD+ reductive stress released intracellular non-heme iron and caused H2O2 cytotoxicity, which was prevented by glycolytic/NADH-oxidizing substrates including fructose."
+        },
+        {
+          "source_id": "SRC-0646",
+          "article_id": "sugar-issues",
+          "attribution_type": "explicitly_cited",
+          "canonical_citation": "Cai (2010). Response to \"Standard and nonstandard craniospinal radiotherapy using helical tomotherapy.\" (Int J Radiat Oncol Biol Phys 2010;77:926-931). International journal of radiation oncology, biology, physics.",
+          "pmid": "20970036",
+          "doi": "10.1016/j.ijrobp.2010.05.067",
+          "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/20970036/",
+          "retrieval_status": "metadata_only",
+          "source_findings_summary": "Cai BN, Feng LC, Ma L (2010, Int J Radiat Oncol Biol Phys 78(4):1284; PMID 20970036, DOI 10.1016/j.ijrobp.2010.05.067). Correspondence letter responding to a paper on craniospinal helical tomotherapy radiotherapy; lacks a PubMed abstract and has no raw Peat bibliography text attached, indicating an automated resolution mismatch unrelated to serum phosphate."
+        },
+        {
+          "source_id": "SRC-3452",
+          "article_id": "phosphate-activation-aging",
+          "attribution_type": "explicitly_cited",
+          "canonical_citation": "Kuro-o (1997). Mutation of the mouse klotho gene leads to a syndrome resembling ageing. Nature.",
+          "pmid": "9363890",
+          "doi": "10.1038/36285",
+          "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9363890/",
+          "retrieval_status": "abstract_only",
+          "source_findings_summary": "Kuro-o M, Matsumura Y, Aizawa H, Kawaguchi H, Suga T, et al. (1997, Nature 390(6655):45-51; PMID 9363890). Discovery of the mouse klotho gene; homozygous klotho deficiency produced premature-aging phenotypes including shortened lifespan, infertility, arteriosclerosis, skin atrophy, osteoporosis, and emphysema. Did not test dietary phosphate, calcium, sugar, or PUFAs."
+        },
+        {
+          "source_id": "SRC-3453",
+          "article_id": "phosphate-activation-aging",
+          "attribution_type": "explicitly_cited",
+          "canonical_citation": "Ohnishi (2010). Dietary and genetic evidence for phosphate toxicity accelerating mammalian aging. FASEB journal : official publication of the Federation of American Societies for Experimental Biology.",
+          "pmid": "20418498",
+          "doi": "10.1096/fj.09-152488",
+          "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/20418498/",
+          "retrieval_status": "abstract_only",
+          "source_findings_summary": "Ohnishi M, Razzaque MS (2010, FASEB J 24(9):3562-3571; PMID 20418498, PMCID PMC2923352). In klotho-/- mice, elevated renal NaPi2a causes severe hyperphosphatemia and premature aging (uncoordinated movement, hypogonadism, infertility, skeletal muscle wasting, emphysema, osteopenia, atrophy of skin, intestine, thymus, and spleen, ectopic calcifications). Genetic phosphate lowering (NaPi2a-/-/klotho-/- double KO) rescued these phenotypes and extended survival, whereas high-phosphate feeding re-induced premature aging in double-KO mice."
+        },
+        {
+          "source_id": "SRC-3454",
+          "article_id": "phosphate-activation-aging",
+          "attribution_type": "explicitly_cited",
+          "canonical_citation": "Osuka (2012). Can features of phosphate toxicity appear in normophosphatemia?. Journal of bone and mineral metabolism.",
+          "pmid": "22219005",
+          "doi": "10.1007/s00774-011-0343-z",
+          "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/22219005/",
+          "retrieval_status": "abstract_only",
+          "source_findings_summary": "Osuka S, Razzaque MS (2012, J Bone Miner Metab 30(1):10-18; PMID 22219005, PMCID PMC3804315). Review highlighting that phosphate is indispensable for nucleic acids, membranes, and energy metabolism, while impaired phosphate balance harms muscular, skeletal, and vascular systems; suggests early consequences of phosphate overload may occur even before overt hyperphosphatemia is detected in serum."
+        },
+        {
+          "source_id": "SRC-3455",
+          "article_id": "phosphate-activation-aging",
+          "attribution_type": "bibliography_inferred",
+          "canonical_citation": "Razzaque (2011). Phosphate toxicity: new insights into an old problem. Clinical science (London, England : 1979).",
+          "pmid": "20958267",
+          "doi": "10.1042/CS20100377",
+          "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/20958267/",
+          "retrieval_status": "pending",
+          "source_findings_summary": null
+        },
+        {
+          "source_id": "SRC-3456",
+          "article_id": "phosphate-activation-aging",
+          "attribution_type": "explicitly_cited",
+          "canonical_citation": "Shiraki-Iida (2000). Improvement of multiple pathophysiological phenotypes of klotho (kl/kl) mice by adenovirus-mediated expression of the klotho gene. The journal of gene medicine.",
+          "pmid": "10953914",
+          "doi": "10.1002/1521-2254(200007/08)2:4<233::AID-JGM110>3.0.CO;2-5",
+          "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/10953914/",
+          "retrieval_status": "abstract_only",
+          "source_findings_summary": "Shiraki-Iida T, Iida A, Nabeshima Y, Anazawa H, Nishikawa S, et al. (2000, J Gene Med 2(4):233-242; PMID 10953914). Intravenous adenoviral klotho gene delivery in 4-5-week-old klotho-/- mice extended lifespan, increased body weight, and partially reversed atrophy in gonads, immune tissues, and subcutaneous fat."
+        },
+        {
+          "source_id": "SRC-3457",
+          "article_id": "phosphate-activation-aging",
+          "attribution_type": "explicitly_cited",
+          "canonical_citation": "Duan (1989). A rapid phosphate-induced depression of heart subsarcolemmal mitochondrial oxidative phosphorylation. Research communications in chemical pathology and pharmacology.",
+          "pmid": "2727388",
+          "doi": null,
+          "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/2727388/",
+          "retrieval_status": "pending",
+          "source_findings_summary": null
+        },
+        {
+          "source_id": "SRC-3458",
+          "article_id": "phosphate-activation-aging",
+          "attribution_type": "explicitly_cited",
+          "canonical_citation": "Kowaltowski (1996). Effect of inorganic phosphate concentration on the nature of inner mitochondrial membrane alterations mediated by Ca2+ ions. A proposed model for phosphate-stimulated lipid peroxidation. The Journal of biological chemistry.",
+          "pmid": "8621682",
+          "doi": "10.1074/jbc.271.6.2929",
+          "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/8621682/",
+          "retrieval_status": "pending",
+          "source_findings_summary": null
+        },
+        {
+          "source_id": "SRC-3459",
+          "article_id": "phosphate-activation-aging",
+          "attribution_type": "explicitly_cited",
+          "canonical_citation": "BOIS (1956). Effect of corticoids on the resistance of the kidney to an excess of phosphates. The American journal of physiology.",
+          "pmid": "13362586",
+          "doi": "10.1152/ajplegacy.1956.187.1.41",
+          "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/13362586/",
+          "retrieval_status": "pending",
+          "source_findings_summary": null
+        },
+        {
+          "source_id": "SRC-3460",
+          "article_id": "phosphate-activation-aging",
+          "attribution_type": "explicitly_cited",
+          "canonical_citation": "Unknown (2009). J of Dental Res. JDR January 2009 vol. 88 no. 1 39-44. Phosphate Regulates Osteopontin Gene Transcription. Fatherazi S, Matsa-Dunn D, Foster.",
+          "pmid": null,
+          "doi": null,
+          "canonical_url": null,
+          "retrieval_status": "pending",
+          "source_findings_summary": null
+        },
+        {
+          "source_id": "SRC-3461",
+          "article_id": "phosphate-activation-aging",
+          "attribution_type": "explicitly_cited",
+          "canonical_citation": "Unknown (2012). Int J Cardiol. 2012 May 26. Serum osteoprotegerin and osteopontin levels are associated with arterial stiffness and the presence and severit.",
+          "pmid": null,
+          "doi": null,
+          "canonical_url": null,
+          "retrieval_status": "pending",
+          "source_findings_summary": null
+        },
+        {
+          "source_id": "SRC-3462",
+          "article_id": "phosphate-activation-aging",
+          "attribution_type": "explicitly_cited",
+          "canonical_citation": "Unknown (n.d.). key factors in both vascular remodeling and development of atherosclerosis.\" \"These preliminary results suggest that OPG and OPN levels are.",
+          "pmid": null,
+          "doi": null,
+          "canonical_url": null,
+          "retrieval_status": "pending",
+          "source_findings_summary": null
+        },
+        {
+          "source_id": "SRC-3463",
+          "article_id": "phosphate-activation-aging",
+          "attribution_type": "explicitly_cited",
+          "canonical_citation": "Yu (1998). A functional role for osteopontin in experimental crescentic glomerulonephritis in the rat. Proceedings of the Association of American Physicians.",
+          "pmid": "9460083",
+          "doi": null,
+          "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/9460083/",
+          "retrieval_status": "pending",
+          "source_findings_summary": null
+        },
+        {
+          "source_id": "SRC-3464",
+          "article_id": "phosphate-activation-aging",
+          "attribution_type": "explicitly_cited",
+          "canonical_citation": "Camalier, et al., 2010",
+          "pmid": null,
+          "doi": null,
+          "canonical_url": null,
+          "retrieval_status": "pending",
+          "source_findings_summary": null
+        },
+        {
+          "source_id": "SRC-3465",
+          "article_id": "phosphate-activation-aging",
+          "attribution_type": "explicitly_cited",
+          "canonical_citation": "Bellino (1989). Placental estrogen synthetase (aromatase): evidence for phosphatase-dependent inactivation. Biochemical and biophysical research communications.",
+          "pmid": "2546553",
+          "doi": "10.1016/0006-291x(89)92025-1",
+          "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/2546553/",
+          "retrieval_status": "pending",
+          "source_findings_summary": null
+        },
+        {
+          "source_id": "SRC-3466",
+          "article_id": "phosphate-activation-aging",
+          "attribution_type": "explicitly_cited",
+          "canonical_citation": "Jin (2007). High dietary inorganic phosphate affects lung through altering protein translation, cell cycle, and angiogenesis in developing mice. Toxicological sciences : an official journal of the Society of Toxicology.",
+          "pmid": "17698515",
+          "doi": "10.1093/toxsci/kfm202",
+          "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/17698515/",
+          "retrieval_status": "pending",
+          "source_findings_summary": null
+        },
+        {
+          "source_id": "SRC-3467",
+          "article_id": "phosphate-activation-aging",
+          "attribution_type": "explicitly_cited",
+          "canonical_citation": "Jin (2009). High dietary inorganic phosphate increases lung tumorigenesis and alters Akt signaling. American journal of respiratory and critical care medicine.",
+          "pmid": "18849498",
+          "doi": "10.1164/rccm.200802-306OC",
+          "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/18849498/",
+          "retrieval_status": "pending",
+          "source_findings_summary": null
+        },
+        {
+          "source_id": "SRC-3468",
+          "article_id": "phosphate-activation-aging",
+          "attribution_type": "explicitly_cited",
+          "canonical_citation": "Xu (2008). High dietary inorganic phosphate enhances cap-dependent protein translation, cell-cycle progression, and angiogenesis in the livers of young mice. American journal of physiology. Gastrointestinal and liver physiology.",
+          "pmid": "18703640",
+          "doi": "10.1152/ajpgi.90213.2008",
+          "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/18703640/",
+          "retrieval_status": "pending",
+          "source_findings_summary": null
+        },
+        {
+          "source_id": "SRC-3469",
+          "article_id": "phosphate-activation-aging",
+          "attribution_type": "explicitly_cited",
+          "canonical_citation": "Xu (2010). Low dietary inorganic phosphate stimulates lung tumorigenesis through altering protein translation and cell cycle in K-ras(LA1) mice. Nutrition and cancer.",
+          "pmid": "20432174",
+          "doi": "10.1080/01635580903532432",
+          "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/20432174/",
+          "retrieval_status": "pending",
+          "source_findings_summary": null
+        },
+        {
+          "source_id": "SRC-3470",
+          "article_id": "phosphate-activation-aging",
+          "attribution_type": "explicitly_cited",
+          "canonical_citation": "D (2011). Downregulation of NaPi-IIa and NaPi-IIb Na-coupled phosphate transporters by coexpression of Klotho. Cellular physiology and biochemistry : international journal of experimental cellular physiology, biochemistry, and pharmacology.",
+          "pmid": "21865732",
+          "doi": "10.1159/000331737",
+          "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/21865732/",
+          "retrieval_status": "pending",
+          "source_findings_summary": null
+        },
+        {
+          "source_id": "SRC-3471",
+          "article_id": "phosphate-activation-aging",
+          "attribution_type": "explicitly_cited",
+          "canonical_citation": "Mori (2000). Disruption of klotho gene causes an abnormal energy homeostasis in mice. Biochemical and biophysical research communications.",
+          "pmid": "11095966",
+          "doi": "10.1006/bbrc.2000.3864",
+          "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/11095966/",
+          "retrieval_status": "pending",
+          "source_findings_summary": null
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0423",
+      "canonical_statement": "The 1906 US Pure Food and Drugs Act and Meat Inspection Act were enacted due to public and presidential (Theodore Roosevelt) pressure triggered by Upton Sinclair's 1905 novel The Jungle exposing poisonous preservatives and deodorants in rotten meat—contrary to the USDA's claim that the food industry demanded them.",
+      "claim_type": "historical_institutional",
+      "biological_context": "institutional_historical",
+      "proposed_mechanism": null,
+      "citation_rollup": "always_cited",
+      "first_asserted_date": "2005–2014",
+      "date_precision": "date_range",
+      "date_provenance": "Earliest Wayback verified in meat-physiology-stress (latest ref: 2005, copyright: 2006, Wayback: 2014-02-13).",
+      "occurrences": [
+        {
+          "article_id": "meat-physiology-stress",
+          "paragraph_index": 1,
+          "occurrence_role": "thesis_assertion",
+          "verbatim_quote": "The US Department of Agriculture claims that the Pure Food and Drugs Act of 1906 and the Meat Inspection Act of the same year were passed because the food industry demanded them. Ordinary historians believe that Upton Sinclair's 1905 serial publication of his novel about the meat industry, The Jungle, caused the public and Theodore Roosevelt to pressure Congress to pass the laws. Sinclair's descriptions of the use of poisonous preservatives and deodorants to disguise the smell of rotten meat angered the public and the president enough to overcome the industry pressure that had kept the US Congress from regulating the commercial food supply long after European governments had begun regulating food production and sales.",
+          "local_proposed_mechanism": null,
+          "attribution_status": "explicitly_cited",
+          "attribution_note": "Explicitly cites Upton Sinclair's 1905 serial publication The Jungle inline (absent from bottom bibliography)."
+        }
+      ],
+      "peat_cited_sources": [
+        {
+          "source_id": "SRC-0382",
+          "article_id": "meat-physiology-stress",
+          "attribution_type": "explicitly_cited",
+          "canonical_citation": "Upton Sinclair, The Jungle (1905)",
+          "pmid": null,
+          "doi": null,
+          "canonical_url": "https://www.gutenberg.org/ebooks/140",
+          "retrieval_status": "full_text",
+          "source_findings_summary": "Upton Sinclair's muckraking novel The Jungle (serialized in the socialist weekly Appeal to Reason in 1905 and published in book form by Doubleday, Page & Co. in February 1906; public-domain full text archived at Project Gutenberg eBook #140) portrays immigrant labor exploitation and unsanitary meatpacking practices in Chicago's Union Stockyards. In Chapter 14 and adjacent passages, Sinclair explicitly describes chemical adulteration and odor-masking of spoiled meat—including dosing moldy, returned European sausage with borax and glycerine to remake it for domestic sale, rubbing sour pickled meat with soda to remove foul odor, and injecting rotting hams with strong pickle via hollow needles to destroy putrid smell. Because it is a 1905–1906 novel published before the June 30, 1906 federal enactments, The Jungle itself does not document the subsequent passage of the Pure Food and Drugs Act or Federal Meat Inspection Act, Theodore Roosevelt's legislative negotiations, meatpacker lobbying, or later USDA historical claims."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-0312",
+      "canonical_statement": "Many fruits are low in tryptophan while supplying significant other amino acids and alpha-keto acid ('carbon skeleton') equivalents of essential amino acids convertible into body protein.",
+      "claim_type": "dietary",
+      "biological_context": "human_clinical",
+      "proposed_mechanism": "Dietary alpha-keto acids from fruit undergo transamination into essential amino acids for endogenous protein synthesis.",
+      "citation_rollup": "always_bare",
+      "first_asserted_date": "2001–2006",
+      "date_precision": "date_range",
+      "date_provenance": "Latest cited ref Oct 2001 (hard floor); Wayback first capture 2006-07-16 & ©2006 (hard ceiling).",
+      "occurrences": [
+        {
+          "article_id": "tryptophan-serotonin-aging",
+          "paragraph_index": 28,
+          "occurrence_role": "adduced_evidence",
+          "verbatim_quote": "Many fruits are deficient in tryptophan, yet have very significant quantities of the other amino acids.",
+          "local_proposed_mechanism": null,
+          "attribution_status": "asserted_bare",
+          "attribution_note": "Food composition claim asserted without inline citation or matching reference."
+        },
+        {
+          "article_id": "tryptophan-serotonin-aging",
+          "paragraph_index": 28,
+          "occurrence_role": "thesis_assertion",
+          "verbatim_quote": "They also contain some of the \"carbon skeleton\" (keto-acid) equivalents of the essential amino acids, which can be converted to protein in the body.",
+          "local_proposed_mechanism": null,
+          "attribution_status": "asserted_bare",
+          "attribution_note": "Biochemical/dietary claim asserted without inline citation or matching reference."
+        }
+      ],
+      "peat_cited_sources": []
+    },
+    {
+      "claim_id": "CLM-1030",
+      "canonical_statement": "Early 20th-century medicine submerged Elie Mechnikov's morphogenic view of immunity (maintaining organismic integrity) under Paul Ehrlich's pathogen- and cell-killing 'magic bullet' paradigm—concurrent with genetic-mutagenesis cancer theory displacing developmental-environmental cancer theory—driving continued clinical use of cardiotoxic cytotoxic chemotherapy such as doxorubicin (adriamycin) despite causing heart failure in many 'cured' patients.",
+      "claim_type": "historical_institutional",
+      "biological_context": "institutional_historical",
+      "proposed_mechanism": null,
+      "citation_rollup": "always_bare",
+      "first_asserted_date": "2009–2012",
+      "date_precision": "date_range",
+      "date_provenance": "Earliest Wayback verified in cascara-energy-cancer-fda-laxative-abuse (latest ref: 2009, copyright: 2006, Wayback: 2012-06-02).",
+      "occurrences": [
+        {
+          "article_id": "cascara-energy-cancer-fda-laxative-abuse",
+          "paragraph_index": 0,
+          "occurrence_role": "thesis_assertion",
+          "verbatim_quote": "Mechnikov's morphogenic view, in which the essential function of \"the immune system\" was to maintain the integrity of the organism, was submerged by Ehrlich's approach, which emphasized killing pathogens, and at the same time, the genetic theory of cancer was replacing the developmental-environmental theory.",
+          "local_proposed_mechanism": null,
+          "attribution_status": "asserted_bare",
+          "attribution_note": "Historical-institutional thesis contrasting Mechnikov and Ehrlich asserted without bibliographic citation."
+        },
+        {
+          "article_id": "cascara-energy-cancer-fda-laxative-abuse",
+          "paragraph_index": 0,
+          "occurrence_role": "adduced_evidence",
+          "verbatim_quote": "But the fact that the polycyclic molecules could interact with the new model of the DNA gene caused the Pullmans\" work to be reduced to nothing but a minor theory of mutagenesis.",
+          "local_proposed_mechanism": null,
+          "attribution_status": "asserted_bare",
+          "attribution_note": "Historical assessment asserted without bibliographic citation."
+        },
+        {
+          "article_id": "cascara-energy-cancer-fda-laxative-abuse",
+          "paragraph_index": 0,
+          "occurrence_role": "adduced_evidence",
+          "verbatim_quote": "When a polycyclic bacterial antibiotic, adriamycyn (later called doxorubicin), was found to be too toxic to use as an antibiotic, the fact that it was toxic to cancer cells caused it to be developed as a cancer drug. It continued to be widely used even after it was found to cause heart failure in many of the \"cured\" patients, because of its \"success\" in killing cancer cells.",
+          "local_proposed_mechanism": null,
+          "attribution_status": "asserted_bare",
+          "attribution_note": "Clinical-historical critique of doxorubicin asserted without bottom-bibliography citation."
+        }
+      ],
+      "peat_cited_sources": [
+        {
+          "source_id": "SRC-3946",
+          "article_id": "cascara-energy-cancer-fda-laxative-abuse",
+          "attribution_type": "explicitly_cited",
+          "canonical_citation": "A. and B. Pullman (electronic carcinogenesis theory)",
+          "pmid": "13248740",
+          "doi": "10.1016/s0065-230x(08)60919-7",
+          "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/13248740/",
+          "retrieval_status": "metadata_only",
+          "source_findings_summary": "Generic citation ('A. and B. Pullman (electronic carcinogenesis theory)') without a specific paper in Peat's bibliography. Maps to Alberte and Bernard Pullman's classic quantum-chemical K-region/L-region theory of polycyclic aromatic hydrocarbon carcinogenesis (Pullman A & Pullman B, 1955, Adv Cancer Res 3:117-169, PMID 13248740; 1962 Nature, PMID 13972509; 1963 Nature, PMID 14058603). None of these 1950s–1960s MEDLINE records contain abstracts or open-access full text."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-1046",
+      "canonical_statement": "Variations in intelligence, learning, memory, and problem-solving speed primarily reflect modifiable physiological and metabolic vigor rather than fixed genetic limits—correlating closely with physiological speed and metabolic indices (pupillary light-reflex contraction speed, reaction time, resting heart rate, and body temperature) and improving therapeutically with balanced amino acids, carbohydrates, and avoidance of antimetabolic unsaturated fatty acids even after cognitive dullness develops.",
+      "claim_type": "physiological",
+      "biological_context": "human_clinical",
+      "proposed_mechanism": "Cognitive performance reflects overall metabolic vigor and speed of physiological processes, which respond dynamically to environmental, social, and nutritional factors that raise or suppress cellular metabolism.",
+      "citation_rollup": "vague_only",
+      "first_asserted_date": "2000–2010",
+      "date_precision": "date_range",
+      "date_provenance": "Earliest Wayback verified in intelligence (latest ref: 2000, copyright: 2006, Wayback: 2010-01-20); also asserted in 1 other article(s).",
+      "occurrences": [
+        {
+          "article_id": "intelligence",
+          "paragraph_index": 21,
+          "occurrence_role": "thesis_assertion",
+          "verbatim_quote": "But apart from ideologically institutionalized stupidity, there are real variations in the ability to learn, to remember and to apply knowledge, and to solve problems. These variations are generally metabolic differences, and so will change according to circumstances that affect metabolism. Everyday social experiences affect metabolism, stimulating and supporting some kinds of brain activity, suppressing and punishing others.",
+          "local_proposed_mechanism": "Cognitive performance reflects overall metabolic vigor and speed of physiological processes, which respond dynamically to environmental, social, and nutritional factors that raise or suppress cellular metabolism.",
+          "attribution_status": "asserted_bare",
+          "attribution_note": "Asserted without inline or bottom-bibliography citation."
+        },
+        {
+          "article_id": "intelligence",
+          "paragraph_index": 16,
+          "occurrence_role": "adduced_evidence",
+          "verbatim_quote": "About thirty years ago, someone found that the speed with which the iris contracts in response to a flash of light corresponds very closely to the I.Q. measured by a psychologist using a standard intelligence test. The devices used to measure reaction time in drivers' education courses also give a good indication of a person's intelligence, but so does measuring their heart rate, or taking their temperature.",
+          "local_proposed_mechanism": null,
+          "attribution_status": "vague_attribution",
+          "attribution_note": "Vaguely attributes pupillary contraction speed correlation to 'About thirty years ago, someone found...' with no matching bibliography entry."
+        },
+        {
+          "article_id": "intuitive-knowledge",
+          "paragraph_index": 32,
+          "occurrence_role": "thesis_assertion",
+          "verbatim_quote": "The amazing speed with which young animals can solve problems is undoubtedly a reflection of their metabolic vigor, and it is probably partly because they haven't yet experienced the paralysis that can result from repeated or prolonged and inescapable stress. Many of the factors responsible for the metabolic intensity of youth can be used therapeutically, even after dullness has developed. The right balance of amino acids and carbohydrates, and the avoidance of the antimetabolic unsaturated fatty acids, can make a great difference in mental functioning, even though we still don't know what the ideal formulas are.",
+          "local_proposed_mechanism": "High cellular metabolic intensity—supported by balanced amino acids and carbohydrates and uninhibited by antimetabolic polyunsaturated fatty acids—sustains rapid problem-solving and can restore cognitive function even after stress- or age-related dullness develops.",
+          "attribution_status": "asserted_bare",
+          "attribution_note": "Asserted without inline or bottom-bibliography citation."
+        }
+      ],
+      "peat_cited_sources": []
+    },
+    {
+      "claim_id": "CLM-0812",
+      "canonical_statement": "Brain cells remain in a continuous, environmentally guided developmental process throughout life rather than reaching a fixed genetic limit in youth, so the same energetic and hormonal stressors that reduce fetal brain size at birth—lack of oxygen, glucose, carbon dioxide, exogenous saturated fats, or progesterone, alongside excess unsaturated fats and estrogen—also drive neuronal death, reactive gliosis, and brain degeneration in old age and Alzheimer's disease.",
+      "claim_type": "physiological",
+      "biological_context": "mammalian_general",
+      "proposed_mechanism": "Because brain cells remain in an active developmental process throughout life rather than reaching a genetic ceiling in youth, deficits in energy substrates or protective steroids and excesses of PUFAs or estrogen cause developing or mature neurons to die instead of differentiating into greater complexity.",
+      "citation_rollup": "mixed",
+      "first_asserted_date": "1995–2006",
+      "date_precision": "date_range",
+      "date_provenance": "Earliest Wayback verified in alzheimers2 (latest ref: 1995, copyright: 2006, Wayback: 2006-10-31); also asserted in 1 other article(s).",
+      "occurrences": [
+        {
+          "article_id": "alzheimers",
+          "paragraph_index": 18,
+          "occurrence_role": "thesis_assertion",
+          "verbatim_quote": "The factors that are known to reduce the brain size at birth are also factors that are involved in the degenerating brain in old age or Alzheimer's disease: lack of oxygen, excess unsaturated fats or deficiency of saturated fats, estrogen excess, progesterone deficiency, and lack of glucose. A lack of carbon dioxide is probably harmful in both.",
+          "local_proposed_mechanism": "Because brain cells remain in an active developmental process throughout life rather than reaching a genetic ceiling in youth, deficits in energy substrates or protective steroids and excesses of PUFAs or estrogen cause developing or mature neurons to die instead of differentiating into greater complexity.",
+          "attribution_status": "bibliography_inferred",
+          "attribution_note": "Supported in bibliography by Martinez et al. (1995, ref 15, glucose deprivation), Chan & Fishman (1978, ref 29, PUFA brain edema), and Vannucci et al. (1995, ref 30, CO2 perinatal brain protection)."
+        },
+        {
+          "article_id": "alzheimers",
+          "paragraph_index": 18,
+          "occurrence_role": "adduced_evidence",
+          "verbatim_quote": "In the human fetus at 6 months of development, there are about twice as many brain cells as there are at the time of birth, and in old age the number of cells in the brain keeps increasing with age, so that at the age of 90 the amount of DNA in the brain (36.94 grams) is about 50%.greater than at the age of 16-20 (23.04 grams). In the aged brain, glial cells multiply while neurons die.",
+          "local_proposed_mechanism": null,
+          "attribution_status": "explicitly_cited",
+          "attribution_note": "Followed immediately in p19 by inline citations to Diamond (1988) and Finch & Hayflick (1977), absent from bottom bibliography."
+        },
+        {
+          "article_id": "alzheimers",
+          "paragraph_index": 21,
+          "occurrence_role": "adduced_evidence",
+          "verbatim_quote": "if rats are given a stimulating environment, each generation gets a slightly bigger, slightly more intelligent brain. If rats are treated during pregnancy to increase the amount of progesterone, the offspring have bigger brains and learn more efficiently.",
+          "local_proposed_mechanism": null,
+          "attribution_status": "explicitly_cited",
+          "attribution_note": "Refers to Diamond's enrichment studies (cited inline in p19) alongside unreferenced prenatal progesterone rat experiments."
+        },
+        {
+          "article_id": "alzheimers",
+          "paragraph_index": 22,
+          "occurrence_role": "adduced_evidence",
+          "verbatim_quote": "an experimenter (Zamenhof) opened the egg shells at the stage of development when the brain normally stops growing, and added glucose, and found that the brain continued growing, producing chickens with bigger brains.",
+          "local_proposed_mechanism": "Continued environmental glucose supply enables embryonic brain cells to keep dividing and growing beyond their typical nutrient-limited stop point.",
+          "attribution_status": "explicitly_cited",
+          "attribution_note": "Names Zamenhof inline without bibliographic citation."
+        },
+        {
+          "article_id": "alzheimers",
+          "paragraph_index": 23,
+          "occurrence_role": "adduced_evidence",
+          "verbatim_quote": "My position is that the brain cells are in a vital developmental process at all times, and that the same things that injure the brain of a fetus also injure the brain of an aging person.",
+          "local_proposed_mechanism": null,
+          "attribution_status": "asserted_bare",
+          "attribution_note": "Author's theoretical synthesis."
+        },
+        {
+          "article_id": "alzheimers2",
+          "paragraph_index": 21,
+          "occurrence_role": "thesis_assertion",
+          "verbatim_quote": "Prenatal exposure to estrogen, to oxygen deficiency, or to unsaturated fats decreases the size of the brain at birth. There is apparently a requirement for saturated fats during development (J. M. Bourre, N. Gozlan-Devillierre, O. Morand, and N. Baumann, \"Importance of exogenous saturated fatty acids during brain development and myelination in mice,\" Ann. Biol. Anim., Biochim., Biophys. 19(1B), 172-180, 1979.",
+          "local_proposed_mechanism": "Developing brain growth and myelination require exogenous saturated fatty acids and adequate oxygen, whereas prenatal estrogen, hypoxia, and unsaturated fats restrict brain growth at birth.",
+          "attribution_status": "explicitly_cited",
+          "attribution_note": "Explicitly cites Bourre et al. (1979) inline, absent from bottom bibliography."
+        }
+      ],
+      "peat_cited_sources": [
+        {
+          "source_id": "SRC-2365",
+          "article_id": "alzheimers",
+          "attribution_type": "bibliography_inferred",
+          "canonical_citation": "Unknown (1995). M. Martinez, et al., \"Glucose deprivation increases aspartic acid release from synaptosomes of aged mice,\" Brain Res. 673(1), 149-152, 1995.",
+          "pmid": "7757468",
+          "doi": "10.1016/0006-8993(94)01423-f",
+          "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/7757468/",
+          "retrieval_status": "abstract_only",
+          "source_findings_summary": "Martínez M, Ferrándiz ML, Diez A, Miquel J (1995, Brain Res 673(1):149-52). In isolated cerebral synaptosomes from young (12 mo) vs aged (24 mo) mice, baseline endogenous aspartate and glutamate release did not differ by age, but under glucose deprivation in vitro, aspartate (P<0.05) and glutamate (P=0.09) release was higher in aged synaptosomes, indicating age-dependent sensitivity to energy-metabolism disturbance."
+        },
+        {
+          "source_id": "SRC-2366",
+          "article_id": "alzheimers",
+          "attribution_type": "bibliography_inferred",
+          "canonical_citation": "Unknown (1978). P. H. Chan and R. A. Fishman, \"Brain edema: Induction in cortical slices by polyunsaturated fatty acids,\" Science 201, 358-369, 1978. \"This.",
+          "pmid": "663662",
+          "doi": "10.1126/science.663662",
+          "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/663662/",
+          "retrieval_status": "abstract_only",
+          "source_findings_summary": "Chan PH, Fishman RA (1978, Science 201(4353):358-60). Exogenous unesterified polyunsaturated fatty acids (sodium arachidonate, linoleate, linolenate, DHA) induced cellular swelling/edema in rat brain cortical slices in vitro, whereas saturated fatty acids and monounsaturated oleic acid did not. Modeled acute leukocyte-membrane FFA release in brain injury."
+        },
+        {
+          "source_id": "SRC-2367",
+          "article_id": "alzheimers",
+          "attribution_type": "bibliography_inferred",
+          "canonical_citation": "Unknown (1995). R. C. Vannucci, et al., \"Carbon dioxide protects the perinatal brain from hypoxic-ischemic damage: An experimental study in the immature rat.",
+          "pmid": null,
+          "doi": null,
+          "canonical_url": null,
+          "retrieval_status": "pending",
+          "source_findings_summary": null
+        },
+        {
+          "source_id": "SRC-2368",
+          "article_id": "alzheimers",
+          "attribution_type": "explicitly_cited",
+          "canonical_citation": "M. C. Diamond, Enriching Heredity: The Importance of the Environment on the Anatomy of the Brain. Free Press, N.Y., 1988.",
+          "pmid": null,
+          "doi": null,
+          "canonical_url": null,
+          "retrieval_status": "metadata_only",
+          "source_findings_summary": "Diamond MC (1988). Enriching Heredity: The Impact of the Environment on the Anatomy of the Brain. Free Press, New York. Print neuroanatomy monograph summarizing Marian Diamond's environmental-enrichment studies showing cortical structural plasticity (thickening, dendritic/glial changes) across the rodent lifespan including aged rats and maternal enrichment effects. Exact pages/tables for Peat's transgenerational and human DNA figures could not be directly retrieved."
+        },
+        {
+          "source_id": "SRC-2369",
+          "article_id": "alzheimers",
+          "attribution_type": "explicitly_cited",
+          "canonical_citation": "C. Finch and L. Hayflick, Handbook of the Biology of Aging. Van Nostrand Reinhold, N.Y., 1977.",
+          "pmid": null,
+          "doi": null,
+          "canonical_url": null,
+          "retrieval_status": "metadata_only",
+          "source_findings_summary": "Finch CE, Hayflick L, eds. (1977). Handbook of the Biology of Aging. Van Nostrand Reinhold, New York. Landmark print gerontology handbook confirmed bibliographically; specific chapter/table text underlying Peat's quantitatively anomalous human brain DNA figures ('36.94 grams' at age 90 vs '23.04 grams' at age 16–20) could not be directly retrieved."
+        },
+        {
+          "source_id": "SRC-2370",
+          "article_id": "alzheimers",
+          "attribution_type": "explicitly_cited",
+          "canonical_citation": "Zamenhof (chick embryo glucose brain-growth experiment, year/journal not specified)",
+          "pmid": "510956",
+          "doi": null,
+          "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/510956/",
+          "retrieval_status": "abstract_only",
+          "source_findings_summary": "Zamenhof S, Ahmad G (1979, Growth 43(3):160-7, PMID 510956; companion to Zamenhof & Klimuszko 1977, Brain Res 132(2):385-9, PMID 871920). Nutrients introduced onto chick embryo chorioallantoic membrane at embryonic day 6–7 (during early neuronal proliferation) showed cerebral hemisphere weight and DNA correlated significantly with blood glucose (glycine stimulated growth via conversion to glucose; L-tryptophan and 5-methyltryptophan inhibited growth, noting serotonin as an early brain growth factor). Explicitly concluded that early brain growth can be manipulated 'within genetic limits' during the sensitive period of neuronal proliferation."
+        },
+        {
+          "source_id": "SRC-2443",
+          "article_id": "alzheimers2",
+          "attribution_type": "explicitly_cited",
+          "canonical_citation": "J. M. Bourre, N. Gozlan-Devillierre, O. Morand, and N. Baumann, \"Importance of exogenous saturated fatty acids during brain development and myelination in mice,\" Ann. Biol. Anim., Biochim., Biophys. 19(1B), 172-180, 1979.",
+          "pmid": null,
+          "doi": null,
+          "canonical_url": "https://hal.science/hal-00897441",
+          "retrieval_status": "abstract_only",
+          "source_findings_summary": "Bourre JM, Gozlan-Devillierre N, Morand O, Baumann N (1979, Ann Biol Anim Biochim Biophys 19(1B):173-180; HAL archive hal-00897441; companion to Bourre et al. 1978 Biol Neonate PMID 737240). Demonstrated that injected labeled stearic acid (C18:0) crosses the mouse blood-brain barrier and is incorporated into developing brain lipids/myelin (and partly elongated, degraded/resynthesized, or desaturated to oleic acid) with age-dependent kinetics peaking during myelination. Does not establish an essential dietary requirement for saturated fats (as endogenous brain de novo saturated fatty acid synthesis is vigorous) or harm from PUFAs."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-1047",
+      "canonical_statement": "Measured IQ and academic achievement are environmentally plastic rather than fixed genetic limits: unstimulating, conformity-focused schooling causes students' IQ scores to decline year by year, whereas stimulating or self-directed educational environments raise IQ scores over time and enable students to outperform national standardized exam averages without compulsory class attendance (as demonstrated at Summerhill School).",
+      "claim_type": "clinical_outcome",
+      "biological_context": "human_clinical",
+      "proposed_mechanism": "Freedom, variety, and stimulating engagement elevate mental liveliness and brain development, whereas boring, confining routines induce boredom, despair, and suppressed mental energy.",
+      "citation_rollup": "mixed",
+      "first_asserted_date": "2000–2010",
+      "date_precision": "date_range",
+      "date_provenance": "Earliest Wayback verified in intelligence (latest ref: 2000, copyright: 2006, Wayback: 2010-01-20).",
+      "occurrences": [
+        {
+          "article_id": "intelligence",
+          "paragraph_index": 30,
+          "occurrence_role": "thesis_assertion",
+          "verbatim_quote": "Some schools are worse than others. For example, slum children were given I.Q. tests when they started school, and each subsequent year, and their I.Q.s dropped with each year of school. In a stimulating environment, the reverse can happen, the I.Q. can rise each year.",
+          "local_proposed_mechanism": "Freedom, variety, and stimulating engagement elevate mental liveliness and brain development, whereas boring, confining routines induce boredom, despair, and suppressed mental energy.",
+          "attribution_status": "vague_attribution",
+          "attribution_note": "Refers to longitudinal IQ testing of slum children without naming authors or matching a bottom-bibliography reference."
+        },
+        {
+          "article_id": "intelligence",
+          "paragraph_index": 40,
+          "occurrence_role": "adduced_evidence",
+          "verbatim_quote": "In schools like Summerhill, which was founded in 1921 by A. S. Neill, students aren't required to attend classes when they would rather do something else, but at graduation they usually do better on their standardized national examinations than students who have dutifully attended classes for years.",
+          "local_proposed_mechanism": "Freedom and variety foster brain development and exploratory interest, whereas tedious conformity harms intellectual development.",
+          "attribution_status": "asserted_bare",
+          "attribution_note": "Supported contextually by Baroness Blatch's 1999 House of Lords exam figures quoted earlier in p8–10, though asserted without a formal bibliography entry."
+        },
+        {
+          "article_id": "intelligence",
+          "paragraph_index": 9,
+          "occurrence_role": "adduced_evidence",
+          "verbatim_quote": "\"This is a school which attained 75 per cent A to C passes in 1998, and 63.9 per cent in 1999. Those figures are well above national averages. There is no truancy; and there is the highest possible level of parental satisfaction with the school. When those parents are paying their money and know what they are paying for, who are we to take a different view about the philosophy of education in a private school?\"",
+          "local_proposed_mechanism": null,
+          "attribution_status": "explicitly_cited",
+          "attribution_note": "Explicitly attributed in p8 and p10 to Baroness Blatch during the June 30, 1999 House of Lords debate (absent from bottom bibliography)."
+        },
+        {
+          "article_id": "intelligence",
+          "paragraph_index": 11,
+          "occurrence_role": "adduced_evidence",
+          "verbatim_quote": "In 1927, the government inspectors had recommended that 'all educationalists' should come to Summerhill to see its 'invaluable' research, which demonstrated that students' development is better when they regulate themselves and are not required to attend lessons.",
+          "local_proposed_mechanism": null,
+          "attribution_status": "explicitly_cited",
+          "attribution_note": "Explicitly cites the 1927 government inspectors' report inline (absent from bottom bibliography)."
+        }
+      ],
+      "peat_cited_sources": [
+        {
+          "source_id": "SRC-4163",
+          "article_id": "intelligence",
+          "attribution_type": "explicitly_cited",
+          "canonical_citation": "Baroness Blatch, House of Lords debate, June 30, 1999",
+          "pmid": null,
+          "doi": null,
+          "canonical_url": "https://hansard.parliament.uk/lords/1999-06-30/debates/74189e3a-e9fa-4786-9a2f-7551cc3748bc/SummerhillSchool",
+          "retrieval_status": "full_text",
+          "source_findings_summary": "Official UK Parliament House of Lords Hansard record, 30 June 1999 (Vol 603, 'Summerhill School'). During a debate over Ofsted's critical 1999 inspection and notice of complaint against Summerhill School, Conservative peer Baroness Blatch defended the private school, stating verbatim: 'This is a school which attained 75 per cent A to C passes in 1998, and 63.9 per cent in 1999. Those figures are well above national averages. There is no truancy; and there is the highest possible level of parental satisfaction with the school. When those parents are paying their money and know what they are paying for, who are we to take a different view about the philosophy of education in a private school?'"
+        },
+        {
+          "source_id": "SRC-4164",
+          "article_id": "intelligence",
+          "attribution_type": "explicitly_cited",
+          "canonical_citation": "UK government school inspectors' report on Summerhill, 1927",
+          "pmid": null,
+          "doi": null,
+          "canonical_url": null,
+          "retrieval_status": "unretrievable",
+          "source_findings_summary": "Peat cites a '1927' UK government school inspectors' report recommending 'all educationalists' visit Summerhill to see its 'invaluable' research. Archival web searches reveal no retrievable 1927 Board of Education report containing those quotes (1927 was the year Summerhill moved to Leiston, Suffolk); rather, the famous line—'What cannot be doubted is that a piece of fascinating and invaluable educational research is going on here which it would do all educationalists good to see'—originates from the June 1949 Ministry of Education HM Inspectors (HMI) report, whose complete official primary text is not openly digitized online."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-1079",
+      "canonical_statement": "C.C. Lindegren (Cold War in Biology) documented that Cold War political forces in the United States and England suppressed anti-Mendelian biological ideas by branding them politically subversive, thereby imposing the Central Dogma of genetics.",
+      "claim_type": "historical_institutional",
+      "biological_context": "institutional_historical",
+      "proposed_mechanism": null,
+      "citation_rollup": "always_cited",
+      "first_asserted_date": "2006–2016",
+      "date_precision": "date_range",
+      "date_provenance": "Earliest Wayback verified in physiology-texts-and-the-real-world (latest ref: none, copyright: 2006, Wayback: 2016-02-04).",
+      "occurrences": [
+        {
+          "article_id": "physiology-texts-and-the-real-world",
+          "paragraph_index": 1,
+          "occurrence_role": "thesis_assertion",
+          "verbatim_quote": "C.C. Lindegren, in Cold War in Biology, showed that political forces in the U.S. and England suppressed anti-Mendelian ideas by identifying them as subversive, imposing the Central Dogma of genetics.",
+          "local_proposed_mechanism": null,
+          "attribution_status": "explicitly_cited",
+          "attribution_note": "Explicitly cites C.C. Lindegren, Cold War in Biology inline (article has no bibliography)."
+        }
+      ],
+      "peat_cited_sources": [
+        {
+          "source_id": "SRC-4264",
+          "article_id": "physiology-texts-and-the-real-world",
+          "attribution_type": "explicitly_cited",
+          "canonical_citation": "C. C. Lindegren, Cold War in Biology",
+          "pmid": null,
+          "doi": null,
+          "canonical_url": null,
+          "retrieval_status": "metadata_only",
+          "source_findings_summary": "Lindegren CC (1966), The Cold War in Biology (Planarian Press, Ann Arbor, MI). Print monograph by American yeast geneticist Carl C. Lindegren critiquing dogmatism on both sides of the Cold War biological divide—both Soviet Lysenkoism and Western Mendelian/neo-Darwinian orthodoxy that marginalized cytoplasmic and non-Mendelian inheritance. Bibliographic existence and contemporary academic reception (e.g., L.R. Livingston review in Yale J Biol Med 1968; Jan Sapp historical analyses) confirmed via web/catalog searches, but full book text was not directly retrieved."
+        }
+      ]
+    }
+  ]
+}
