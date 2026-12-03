@@ -25,7 +25,7 @@ tags:
 
 ## Claims Asserted in This Article
 - [[CLM-0234 - activated charcoal adsorbs endotoxin reduces serotonin absorption]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
-- [[CLM-0415 - unsaturated oils pufas inhibit thyroid displace cardiolipi]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
+- [[CLM-0415 - unsaturated oils pufas inhibit thyroid displace cardiolipi]] (`phenomenon: mixed_or_contested`, `mechanism: wrong_mechanism`)
 - [[CLM-0418 - bacterial lactic acid fermented foods yogurt sauerkraut to]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
 - [[CLM-0453 - anti barrier membrane bulk lipophilicity protein entry]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
 - [[CLM-0587 - endotoxin fasted exercise biophysical water uptake aerobic]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)

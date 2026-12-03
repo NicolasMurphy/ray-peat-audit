@@ -29,7 +29,7 @@ tags:
 - [[CLM-0366 - saturated fats reversal liver cirrhosis tissue fibrosis]] (`phenomenon: mixed_or_contested`, `mechanism: none_proposed`)
 - [[CLM-0368 - excess tryptophan estrogen pufas drive aging degeneration]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
 - [[CLM-0399 - torpor opposes restorative slow wave sleep and serotonin d]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
-- [[CLM-0415 - unsaturated oils pufas inhibit thyroid displace cardiolipi]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
+- [[CLM-0415 - unsaturated oils pufas inhibit thyroid displace cardiolipi]] (`phenomenon: mixed_or_contested`, `mechanism: wrong_mechanism`)
 - [[CLM-0446 - pufa vitamin e deficiency stress estrogen drive lipofuscin]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
 - [[CLM-0447 - elevated pufa ffas drive shock and poor prognosis]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
 - [[CLM-0448 - endogenous sfa omega9 support cell structure and energy]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)

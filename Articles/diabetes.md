@@ -26,7 +26,7 @@ tags:
 ## Claims Asserted in This Article
 - [[CLM-0360 - estrogen collagen formation]] (`phenomenon: mixed_or_contested`, `mechanism: partially_right`)
 - [[CLM-0411 - lactic acidosis randle effect free fatty acids women diabe]] (`phenomenon: refuted`, `mechanism: partially_right`)
-- [[CLM-0415 - unsaturated oils pufas inhibit thyroid displace cardiolipi]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
+- [[CLM-0415 - unsaturated oils pufas inhibit thyroid displace cardiolipi]] (`phenomenon: mixed_or_contested`, `mechanism: wrong_mechanism`)
 - [[CLM-0461 - estrogen and pufa amplify neural excitotoxicity and aging]] (`phenomenon: mixed_or_contested`, `mechanism: partially_right`)
 - [[CLM-0486 - fructose sucrose therapeutic in diabetes glucose tolerance]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
 - [[CLM-0487 - aging obesity diabetes impaired sugar oxidation]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)

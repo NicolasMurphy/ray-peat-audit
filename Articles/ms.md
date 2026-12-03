@@ -31,7 +31,7 @@ tags:
 - [[CLM-0064 - serotonin multiple sclerosis nerve damage]] (`phenomenon: mixed_or_contested`, `mechanism: wrong_mechanism`)
 - [[CLM-0174 - estrogen increased serotonin synthesis activity]] (`phenomenon: confirmed`, `mechanism: partially_right`)
 - [[CLM-0302 - traditional whole animal diets dietary tryptophan proportion]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
-- [[CLM-0415 - unsaturated oils pufas inhibit thyroid displace cardiolipi]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
+- [[CLM-0415 - unsaturated oils pufas inhibit thyroid displace cardiolipi]] (`phenomenon: mixed_or_contested`, `mechanism: wrong_mechanism`)
 - [[CLM-0455 - pufa increase cell barrier permeability swelling ca death]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
 - [[CLM-0511 - hypoglycemia worsens inflammation insulin sugar reduces]] (`phenomenon: confirmed`, `mechanism: none_proposed`)
 - [[CLM-0540 - magnesium is basic protective calcium antagonist and defic]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)

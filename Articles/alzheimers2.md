@@ -25,7 +25,7 @@ tags:
 
 ## Claims Asserted in This Article
 - [[CLM-0378 - cholinesterase inhibitor drugs harmful and ineffective in]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
-- [[CLM-0415 - unsaturated oils pufas inhibit thyroid displace cardiolipi]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
+- [[CLM-0415 - unsaturated oils pufas inhibit thyroid displace cardiolipi]] (`phenomenon: mixed_or_contested`, `mechanism: wrong_mechanism`)
 - [[CLM-0446 - pufa vitamin e deficiency stress estrogen drive lipofuscin]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
 - [[CLM-0452 - pufa displace t4 vit a from ttr and estrogen from ssbg]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
 - [[CLM-0455 - pufa increase cell barrier permeability swelling ca death]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)

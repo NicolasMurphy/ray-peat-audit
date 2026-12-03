@@ -28,7 +28,7 @@ tags:
 - [[CLM-0292 - antiserotonin drugs diabetes hypertension obesity diabetic foot ulcers]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
 - [[CLM-0409 - hypoxia co2 adaptation muscle efficiency glucose vs fat ef]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
 - [[CLM-0411 - lactic acidosis randle effect free fatty acids women diabe]] (`phenomenon: refuted`, `mechanism: partially_right`)
-- [[CLM-0415 - unsaturated oils pufas inhibit thyroid displace cardiolipi]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
+- [[CLM-0415 - unsaturated oils pufas inhibit thyroid displace cardiolipi]] (`phenomenon: mixed_or_contested`, `mechanism: wrong_mechanism`)
 - [[CLM-0448 - endogenous sfa omega9 support cell structure and energy]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
 - [[CLM-0452 - pufa displace t4 vit a from ttr and estrogen from ssbg]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
 - [[CLM-0455 - pufa increase cell barrier permeability swelling ca death]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)

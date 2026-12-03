@@ -24,7 +24,7 @@ tags:
 - **Extracted Canonical Claims:** `18` | **Bibliography Entries:** `0`
 
 ## Claims Asserted in This Article
-- [[CLM-0415 - unsaturated oils pufas inhibit thyroid displace cardiolipi]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
+- [[CLM-0415 - unsaturated oils pufas inhibit thyroid displace cardiolipi]] (`phenomenon: mixed_or_contested`, `mechanism: wrong_mechanism`)
 - [[CLM-0422 - protein deficiency increases estrogen exposure]] (`phenomenon: mixed_or_contested`, `mechanism: none_proposed`)
 - [[CLM-0514 - progesterone protects against cancer not carcinogenic]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
 - [[CLM-0532 - progesterone in tocopherol chylomicron lymphatic bioavaila]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)

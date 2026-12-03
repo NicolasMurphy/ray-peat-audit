@@ -490,7 +490,8 @@ def main() -> int:
     dec014_snippets = [
         (f"`{a25_lenient} / 40` claims (`{a25_lenient/40*100:.1f}%`) moved one step more lenient", "DEC-014 7/40 lenient"),
         (f"`{a25_new_conf} / 40` (`{a25_new_conf/40*100:.1f}%`) `confirmed` vs. `{a25_old_conf} / 40` (`{a25_old_conf/40*100:.1f}%`) originally", "DEC-014 4/40 vs 2/40 confirmed"),
-        (f"`{non_timing_high} / {non_timing_total}` (`{non_timing_high/non_timing_total*100:.1f}%`)", "DEC-014 18/19 high-conf drift diffs"),
+        (f"`{non_timing_high} / {non_timing_total}` (`{non_timing_high/non_timing_total*100:.1f}%`)", "DEC-014/015 live high-conf drift diffs"),
+        ("`18 / 19` (`94.7%`)", "DEC-014 original audit-time 18/19 high-conf drift diffs"),
         (f"`{ci_ph[0]:.1f}%–{ci_ph[1]:.1f}%`", "DEC-014 phenomenon Wilson 95% CI"),
         (f"`{ci_me[0]:.1f}%–{ci_me[1]:.1f}%`", "DEC-014 mechanism Wilson 95% CI"),
         (f"`{ci_co[0]:.1f}%–{ci_co[1]:.1f}%`", "DEC-014 own-source Wilson 95% CI"),
@@ -505,6 +506,24 @@ def main() -> int:
     ]
     for snippet, label in dec014_snippets:
         check(snippet in report_text, f"FINDINGS_REPORT.md missing verified {label}: {snippet}")
+
+    # 13. DEC-015 human-flagged verdict review parity (CLM-0415, CLM-0685 & 5 flagged PUFA verdicts)
+    c415 = conn.execute("SELECT phenomenon_status, mechanism_status, confidence FROM claims WHERE claim_id='CLM-0415'").fetchone()
+    c685 = conn.execute("SELECT phenomenon_status, mechanism_status, confidence FROM claims WHERE claim_id='CLM-0685'").fetchone()
+    check(c415["phenomenon_status"] == "mixed_or_contested" and c415["mechanism_status"] == "wrong_mechanism" and c415["confidence"] == "medium",
+          f"DEC-015 CLM-0415 DB state mismatch: {dict(c415)}")
+    check(c685["phenomenon_status"] == "refuted" and c685["mechanism_status"] == "wrong_mechanism" and c685["confidence"] == "medium",
+          f"DEC-015 CLM-0685 DB state mismatch: {dict(c685)}")
+    pmids_415 = {r[0] for r in conn.execute("SELECT pmid FROM verification_evidence WHERE claim_id='CLM-0415' AND pmid IS NOT NULL")}
+    for req_pmid in ("31434641", "32428300", "30019765", "23386268", "27071971", "32114592"):
+        check(req_pmid in pmids_415, f"DEC-015 CLM-0415 missing long-term trial PMID {req_pmid}")
+    pmids_685 = {r[0] for r in conn.execute("SELECT pmid FROM verification_evidence WHERE claim_id='CLM-0685' AND pmid IS NOT NULL")}
+    check("31434641" in pmids_685, "DEC-015 CLM-0685 missing Brown 2019 BMJ PMID 31434641")
+    for fname, txt in [("DECISIONS.md", decisions_text), ("FINDINGS_REPORT.md", report_text), ("README.md", readme_text)]:
+        check("DEC-015" in txt, f"{fname} missing DEC-015 reference")
+    for flagged_id in ("CLM-0491", "CLM-0704", "CLM-0724", "CLM-0713", "CLM-0804"):
+        check(flagged_id in report_text, f"FINDINGS_REPORT.md missing DEC-015 flagged claim {flagged_id}")
+        check(flagged_id in decisions_text, f"DECISIONS.md missing DEC-015 flagged claim {flagged_id}")
 
     # Also assert the obsolete "~1–2%" drift wording is completely gone
     check("1–2%" not in report_text and "1-2%" not in report_text, "FINDINGS_REPORT.md still contains obsolete 1-2% drift wording")

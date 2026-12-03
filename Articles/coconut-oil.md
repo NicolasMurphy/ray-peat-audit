@@ -25,7 +25,7 @@ tags:
 
 ## Claims Asserted in This Article
 - [[CLM-0013 - tryptophan sole carcinogenic amino acid]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
-- [[CLM-0415 - unsaturated oils pufas inhibit thyroid displace cardiolipi]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
+- [[CLM-0415 - unsaturated oils pufas inhibit thyroid displace cardiolipi]] (`phenomenon: mixed_or_contested`, `mechanism: wrong_mechanism`)
 - [[CLM-0446 - pufa vitamin e deficiency stress estrogen drive lipofuscin]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
 - [[CLM-0450 - pufa promote cancer metastasis sfa stearate resist cancer]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
 - [[CLM-0459 - maternal dha pufa impairs fetal memory estrogen prog]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)

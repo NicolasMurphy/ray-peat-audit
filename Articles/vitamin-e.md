@@ -24,7 +24,7 @@ tags:
 - **Extracted Canonical Claims:** `19` | **Bibliography Entries:** `36`
 
 ## Claims Asserted in This Article
-- [[CLM-0415 - unsaturated oils pufas inhibit thyroid displace cardiolipi]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
+- [[CLM-0415 - unsaturated oils pufas inhibit thyroid displace cardiolipi]] (`phenomenon: mixed_or_contested`, `mechanism: wrong_mechanism`)
 - [[CLM-0450 - pufa promote cancer metastasis sfa stearate resist cancer]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
 - [[CLM-0457 - tissue pufa proportion progressively accumulates with age]] (`phenomenon: partially_confirmed`, `mechanism: wrong_mechanism`)
 - [[CLM-0464 - low tissue pufa unsaturation correlates with longevity]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)

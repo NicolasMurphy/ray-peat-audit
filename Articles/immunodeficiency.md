@@ -24,7 +24,7 @@ tags:
 - **Extracted Canonical Claims:** `16` | **Bibliography Entries:** `52`
 
 ## Claims Asserted in This Article
-- [[CLM-0415 - unsaturated oils pufas inhibit thyroid displace cardiolipi]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
+- [[CLM-0415 - unsaturated oils pufas inhibit thyroid displace cardiolipi]] (`phenomenon: mixed_or_contested`, `mechanism: wrong_mechanism`)
 - [[CLM-0487 - aging obesity diabetes impaired sugar oxidation]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
 - [[CLM-0554 - salt losing diuretics and salt restriction cause edema and]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
 - [[CLM-0647 - estrogen drives chronic lipolysis hepatic lipogenesis and]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)

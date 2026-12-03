@@ -24,7 +24,7 @@ tags:
 - **Extracted Canonical Claims:** `15` | **Bibliography Entries:** `35`
 
 ## Claims Asserted in This Article
-- [[CLM-0415 - unsaturated oils pufas inhibit thyroid displace cardiolipi]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
+- [[CLM-0415 - unsaturated oils pufas inhibit thyroid displace cardiolipi]] (`phenomenon: mixed_or_contested`, `mechanism: wrong_mechanism`)
 - [[CLM-0422 - protein deficiency increases estrogen exposure]] (`phenomenon: mixed_or_contested`, `mechanism: none_proposed`)
 - [[CLM-0452 - pufa displace t4 vit a from ttr and estrogen from ssbg]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
 - [[CLM-0525 - estrogen industry pr campaign pricing whi compounding peti]] (`phenomenon: partially_confirmed`, `mechanism: none_proposed`)

@@ -26,7 +26,7 @@ tags:
 ## Claims Asserted in This Article
 - [[CLM-0047 - receptor theory invalid due to membrane theory]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
 - [[CLM-0138 - estrogen cellular atp depletion impaired oxidative metabolism]] (`phenomenon: refuted`, `mechanism: none_proposed`)
-- [[CLM-0415 - unsaturated oils pufas inhibit thyroid displace cardiolipi]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
+- [[CLM-0415 - unsaturated oils pufas inhibit thyroid displace cardiolipi]] (`phenomenon: mixed_or_contested`, `mechanism: wrong_mechanism`)
 - [[CLM-0477 - opiates stimulate histamine release promoting tumor growth]] (`phenomenon: mixed_or_contested`, `mechanism: wrong_mechanism`)
 - [[CLM-0478 - aspirin synergizes niacinamide prog sugar co2 red light]] (`phenomenon: mixed_or_contested`, `mechanism: partially_right`)
 - [[CLM-0525 - estrogen industry pr campaign pricing whi compounding peti]] (`phenomenon: partially_confirmed`, `mechanism: none_proposed`)

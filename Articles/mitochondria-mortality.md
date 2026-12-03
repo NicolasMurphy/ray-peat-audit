@@ -36,7 +36,7 @@ tags:
 - [[CLM-0412 - progesterone protects restores mitochondria brain opposes]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
 - [[CLM-0413 - estrogenic phytotoxins tofu damage mitochondria brain deme]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
 - [[CLM-0414 - palmitic acid suppresses glycolysis activates cytochrome o]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
-- [[CLM-0415 - unsaturated oils pufas inhibit thyroid displace cardiolipi]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
+- [[CLM-0415 - unsaturated oils pufas inhibit thyroid displace cardiolipi]] (`phenomenon: mixed_or_contested`, `mechanism: wrong_mechanism`)
 - [[CLM-0416 - light activates cytochrome oxidase glucose oxidation darkn]] (`phenomenon: partially_confirmed`, `mechanism: partially_right`)
 - [[CLM-0417 - lactated ringers solution toxic shock resuscitation apopto]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
 - [[CLM-0418 - bacterial lactic acid fermented foods yogurt sauerkraut to]] (`phenomenon: refuted`, `mechanism: wrong_mechanism`)
